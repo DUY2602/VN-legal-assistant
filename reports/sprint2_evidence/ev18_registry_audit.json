@@ -1,0 +1,64 @@
+{
+  "total_nodes_audited": 6198,
+  "total_unique_documents": 254,
+  "legal_documents_count": 204,
+  "internal_policy_documents_count": 50,
+  "nodes_by_domain": {
+    "legal": 6000,
+    "internal_policy": 198
+  },
+  "untagged_core_nodes_count": 0,
+  "field_coverage_across_nodes": {
+    "domain": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "doc_id": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "doc_no": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "doc_title": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "doc_type": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "status": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    },
+    "effective_date": {
+      "populated": 6196,
+      "total": 6198,
+      "pct": 99.97
+    },
+    "version": {
+      "populated": 198,
+      "total": 6198,
+      "pct": 3.19
+    },
+    "issuing_agency": {
+      "populated": 6000,
+      "total": 6198,
+      "pct": 96.81
+    },
+    "article_number": {
+      "populated": 6198,
+      "total": 6198,
+      "pct": 100.0
+    }
+  },
+  "sample_untagged_nodes": []
+}

@@ -16,6 +16,7 @@ from mcp.server.mcpserver import MCPServer
 from src.mcp_server.tools.metadata_tools import register_metadata_tools
 from src.mcp_server.tools.crawler_tools import register_crawler_tools
 from src.mcp_server.tools.document_tools import register_document_tools
+from src.mcp_server.tools.llamaindex_tools import register_llamaindex_tools
 from src.mcp_server.resources.legal_resources import register_legal_resources
 
 # Initialize MCP Server
@@ -28,6 +29,7 @@ mcp = MCPServer(
 register_metadata_tools(mcp)
 register_crawler_tools(mcp)
 register_document_tools(mcp)
+register_llamaindex_tools(mcp)
 register_legal_resources(mcp)
 
 if __name__ == "__main__":

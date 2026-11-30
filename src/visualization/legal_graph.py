@@ -214,9 +214,21 @@ PAGE = """<!doctype html>
       if (!state.node.title) return "#65748b";
       return state.node.type ? "#4adea1" : "#f4b860";
     }
+    let rafPending = false;
+    function scheduleDraw() {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(() => {
+          rafPending = false;
+          draw();
+        });
+      }
+    }
     function draw() {
       ctx.clearRect(0, 0, width, height);
       ctx.save();
+      ctx.translate(width / 2 + offsetX, height / 2 + offsetY);
+      ctx.scale(scale, scale);
       ctx.lineWidth = 1 / scale;
       for (const edge of edges) {
         if (!edge.a || !edge.b) continue;
@@ -246,7 +258,7 @@ PAGE = """<!doctype html>
         }
       }
       ctx.restore();
-      requestAnimationFrame(draw);
+      scheduleDraw();
     }
     function worldPoint(event) {
       const rect = canvas.getBoundingClientRect();
@@ -377,7 +389,7 @@ PAGE = """<!doctype html>
       }
     }
     setInterval(simulate, 30);
-    new ResizeObserver(() => { resize(); fit(); }).observe(canvas);
+    new ResizeObserver(() => { resize(); fit(); draw(); }).observe(canvas);
     resize(); fit(); draw();
   </script>
 </body>

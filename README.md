@@ -71,3 +71,31 @@ python -m src.visualization.lightrag_graph --retry-failed-only
 ```
 
 Ingesting all documents will send content to Gemini and may incur costs. Please check the provider's data policy and fees before running. The graph may vary by model and does not replace legal verification. The direct reference graph by document number (without LLM) can also be created separately with `python -m src.visualization.legal_graph`, saved at `data/legal_reference_graph.html`.
+
+## 4. LlamaIndex Hierarchical Legal RAG & Citation Engine
+
+Hệ thống sử dụng **LlamaIndex** để thực hiện phân đoạn (chunking) theo đúng cấu trúc văn bản quy phạm pháp luật Việt Nam (**Chương → Mục → Điều → Khoản**) và truy xuất lai (Hybrid Search: Dense Vector BGE-M3 + BM25 Sparse Keyword) kết hợp thuật toán RRF (Reciprocal Rank Fusion) và LLM Gemini để trích dẫn chính xác điều luật (Citation & Grounding).
+
+### 4.1. Lập chỉ mục (Indexing)
+```bash
+# Xây dựng hoặc làm mới chỉ mục VectorStoreIndex & BM25Retriever:
+python -m src.llamaindex_rag.pipeline --index
+```
+Chỉ mục được lưu trữ bền vững tại `data/llamaindex_storage/`. Các lần chạy truy vấn tiếp theo sẽ tải ngay lập tức trong 1 giây mà không cần tính toán lại embedding.
+
+### 4.2. Tra cứu câu hỏi pháp lý qua CLI
+```bash
+# Truy vấn cơ bản:
+python -m src.llamaindex_rag.pipeline --query "Quyền tác giả đối với chương trình máy tính được bảo hộ như thế nào?"
+
+# Truy vấn chỉ trong văn bản còn hiệu lực:
+python -m src.llamaindex_rag.pipeline --query "Xử phạt hành vi xâm phạm quyền tác giả" --in-force-only
+
+# Lọc theo loại văn bản:
+python -m src.llamaindex_rag.pipeline --query "Quy định về thời hạn bảo hộ" --doc-type "Luật"
+```
+
+### 4.3. Tích hợp MCP Server
+Module LlamaIndex tự động cung cấp 2 công cụ MCP trong `src/mcp_server/server.py`:
+- `query_legal_assistant`: Giải đáp pháp lý thông minh kèm trích dẫn nguồn luật.
+- `search_legal_provisions`: Tìm kiếm các điều khoản pháp luật tương thích cao theo từ khóa.

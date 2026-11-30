@@ -1,0 +1,57 @@
+{
+  "full_index_6198_nodes_comparison": {
+    "Dense Only (BAAI/bge-m3, 6,198 nodes)": {
+      "n_queries": 16,
+      "recall_at_1": 0.9375,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 0.9688,
+      "mean_latency_ms": 242.24
+    },
+    "Sparse Only (BM25, 6,198 nodes)": {
+      "n_queries": 16,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "mean_latency_ms": 0.57
+    },
+    "Hybrid (BGE-M3 + BM25 + RRF, 6,198 nodes)": {
+      "n_queries": 16,
+      "recall_at_1": 0.9375,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 0.9688,
+      "mean_latency_ms": 214.2
+    }
+  },
+  "embedding_models_head_to_head": {
+    "BAAI/bge-m3": {
+      "pool_chunks": 1619,
+      "n_queries": 16,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "elapsed_seconds": 38.51
+    },
+    "intfloat/multilingual-e5-base": {
+      "pool_chunks": 1619,
+      "n_queries": 16,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "elapsed_seconds": 18.48
+    },
+    "vinai/phobert-base-v2": {
+      "pool_chunks": 1619,
+      "n_queries": 16,
+      "recall_at_1": 0.75,
+      "recall_at_3": 0.9375,
+      "recall_at_5": 1.0,
+      "mrr": 0.8281,
+      "elapsed_seconds": 27.36
+    }
+  }
+}

@@ -1,11 +1,27 @@
+# Environment variables
 .env
 .env.*
 !.env.example
 
+# Python cache & artifacts
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.pytest_cache/
 
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project generated storages & logs
+*.log
 data/lightrag_storage/
-data/legal_graph.html
+data/llamaindex_storage/
+data/legal_graph*.html
 data/legal_reference_graph.html
-lightrag.log
+data/corrupted_backup/
+data/evaluation/results/
+

@@ -11,7 +11,6 @@ import pandas as pd
 BASE_DIR = Path(__file__).resolve().parents[3]
 METADATA_CSV = BASE_DIR / "data" / "metadata" / "vbpl_master.csv"
 RAW_TEXT_DIR = BASE_DIR / "data" / "raw_text"
-RAW_HTML_DIR = BASE_DIR / "data" / "raw_html"
 RAW_PDF_DIR = BASE_DIR / "data" / "raw_pdf"
 
 class VBPLCrawlerEngine:
@@ -47,24 +46,39 @@ class VBPLCrawlerEngine:
             matches = re.findall(r'self\.__next_f\.push\(\[1,\"(.*?)\"\]\)', raw_html)
             full_html = ""
             for m in matches:
-                if "\\u003chtml" in m or "<html" in m or "\\u003cdiv" in m or "Điều 1" in m:
+                # Skip React Flight protocol chunks, metadata, breadcrumbs
+                if m.startswith('d:[[[') or m.startswith('1d:[') or m.startswith('15:[') or 'breadcrumb-jsonld' in m:
+                    continue
+                if "\\u003chtml" in m or "<html" in m or "\\u003cbody" in m or "\\u003ctable" in m or "\\u003cdiv" in m:
                     try:
-                        full_html += json.loads(f'"{m}"')
+                        decoded = json.loads(f'"{m}"')
                     except Exception:
-                        full_html += m
+                        decoded = m
+                    if decoded.startswith('d:[[[') or 'dangerouslySetInnerHTML' in decoded:
+                        continue
+                    full_html += decoded
 
             if full_html:
                 content_soup = BeautifulSoup(full_html, "html.parser")
-                res["html"] = full_html
-                res["text"] = content_soup.get_text(separator="\n", strip=True)
-                res["success"] = True
-            else:
-                body_text = soup.body.get_text(separator="\n", strip=True) if soup.body else ""
-                if len(body_text) > 500:
+                for s in content_soup(["script", "style", "noscript"]):
+                    s.extract()
+                text = content_soup.get_text(separator="\n", strip=True)
+                if len(text.strip()) > 200 and not text.startswith('d:[[["$'):
+                    res["html"] = full_html
+                    res["text"] = text
+                    res["success"] = True
+
+            if not res["success"]:
+                soup_fallback = BeautifulSoup(resp.content, "html.parser")
+                for s in soup_fallback(["script", "style", "noscript"]):
+                    s.extract()
+                body_text = soup_fallback.body.get_text(separator="\n", strip=True) if soup_fallback.body else ""
+                if len(body_text) > 500 and not body_text.startswith('d:[[["$'):
                     res["text"] = body_text
+                    res["html"] = raw_html
                     res["success"] = True
                 else:
-                    res["error"] = "Document content not found"
+                    res["error"] = "Document content not found or requires PDF attachment"
 
             time.sleep(self.delay_seconds)
             return res
@@ -126,11 +140,9 @@ def register_crawler_tools(mcp):
             doc_no = doc_identifier.strip()
 
         RAW_TEXT_DIR.mkdir(parents=True, exist_ok=True)
-        RAW_HTML_DIR.mkdir(parents=True, exist_ok=True)
 
         base_name = sanitize_filename(doc_no if doc_no and doc_no.lower() != "không số" else doc_id)
         text_file = RAW_TEXT_DIR / f"{base_name}.txt"
-        html_file = RAW_HTML_DIR / f"{base_name}.html"
 
         result = crawler_engine.fetch_document(doc_id)
         if not result["success"]:
@@ -138,10 +150,6 @@ def register_crawler_tools(mcp):
 
         with open(text_file, "w", encoding="utf-8") as f:
             f.write(result["text"])
-
-        if result["html"]:
-            with open(html_file, "w", encoding="utf-8") as f:
-                f.write(result["html"])
 
         return {
             "status": "success",
@@ -184,7 +192,6 @@ def register_crawler_tools(mcp):
             base_name = sanitize_filename(doc_no if doc_no and doc_no.lower() != "không số" else doc_id)
 
             text_file = RAW_TEXT_DIR / f"{base_name}.txt"
-            html_file = RAW_HTML_DIR / f"{base_name}.html"
 
             if text_file.exists() and text_file.stat().st_size > 500:
                 skipped_count += 1
@@ -194,9 +201,6 @@ def register_crawler_tools(mcp):
             if res["success"]:
                 with open(text_file, "w", encoding="utf-8") as f:
                     f.write(res["text"])
-                if res["html"]:
-                    with open(html_file, "w", encoding="utf-8") as f:
-                        f.write(res["html"])
                 success_count += 1
             else:
                 failed_count += 1

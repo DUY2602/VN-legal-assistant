@@ -1,0 +1,91 @@
+Loaded LightRAG GraphML: 2069 nodes, 2049 edges
+Total amendment / cross-reference / legal-link edges matched: 356
+
+=== 1. Sample Amendment & Legal Cross-Reference Edges ===
+   1. [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 54/2003/NĐ-CP] (weight=1.0)
+      Desc: Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 54/2003/NĐ-CP.
+   2. [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 28/2004/NĐ-CP] (weight=1.0)
+      Desc: Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 28/2004/NĐ-CP.
+   3. [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 105/2006/NĐ-CP] (weight=1.0)
+      Desc: Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 105/2006/NĐ-CP.
+   4. [01/2008/TT-BKHCN] --(hướng dẫn cấp thu hồi)--> [Thẻ giám định viên sở hữu công nghiệp] (weight=1.0)
+      Desc: Thông tư số 01/2008/TT-BKHCN hướng dẫn việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp.
+   5. [01/2008/TT-BKHCN] --(hướng dẫn cấp thu hồi)--> [Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp] (weight=1.0)
+      Desc: Thông tư số 01/2008/TT-BKHCN hướng dẫn việc cấp, thu hồi Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp.
+   6. [01/2008/TT-BKHCN] --(bổ sung,sửa đổi)--> [04/2009/TT-BKHCN] (weight=1.0)
+      Desc: Thông tư số 04/2009/TT-BKHCN thực hiện sửa đổi, bổ sung một số điều của Thông tư số 01/2008/TT-BKHCN.
+   7. [01/2008/TT-BKHCN] --(bổ sung,sửa đổi)--> [04/2012/TT-BKHCN] (weight=1.0)
+      Desc: Thông tư số 04/2012/TT-BKHCN sửa đổi, bổ sung một số quy định của Thông tư số 01/2008/TT-BKHCN.
+   8. [01/2008/TT-BKHCN] --(bổ sung,sửa đổi)--> [Điều 1] (weight=1.0)
+      Desc: Điều 1 sửa đổi, bổ sung một số quy định của Thông tư số 01/2008/TT-BKHCN.
+   9. [01/2008/TT-BKHCN] --(thuộc)--> [Khoản 1 Mục I] (weight=1.0)
+      Desc: Khoản 1 Mục I là nội dung thuộc Thông tư số 01/2008/TT-BKHCN được sửa đổi.
+  10. [01/2008/TT-BKHCN] --(thuộc)--> [Khoản 2 Mục I] (weight=1.0)
+      Desc: Khoản 2 Mục I là nội dung thuộc Thông tư số 01/2008/TT-BKHCN được sửa đổi, bổ sung.
+  11. [Bộ Khoa học và Công nghệ] --(báo cáo,hướng dẫn)--> [Toà án các cấp] (weight=1.0)
+      Desc: Toà án các cấp báo cáo bằng văn bản cho Bộ Khoa học và Công nghệ khi có vướng mắc.
+  12. [Bộ Khoa học và Công nghệ] --(căn cứ pháp lý)--> [Nghị định số 28/2008/NĐ-CP] (weight=1.0)
+      Desc: Nghị định số 28/2008/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ.
+  13. [Bộ Khoa học và Công nghệ] --(xem xét,xử lý)--> [Hồ sơ đề nghị chấp thuận chuyển giao công nghệ] (weight=1.0)
+      Desc: Bộ Khoa học và Công nghệ có trách nhiệm xem xét hồ sơ và yêu cầu bổ sung nếu không đầy đủ.
+  14. [Bộ Khoa học và Công nghệ] --(căn cứ pháp lý)--> [Điều 145] (weight=1.0)
+      Desc: Bộ Khoa học và Công nghệ ban hành quyết định chuyển giao quyền sử dụng sáng chế trên cơ sở xem xét yêu cầu theo quy định tại Điều 145.
+  15. [Nghị định số 54/2003/NĐ-CP] --(sửa đổi bổ sung)--> [Nghị định số 28/2004/NĐ-CP] (weight=1.0)
+      Desc: Nghị định số 28/2004/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 54/2003/NĐ-CP.
+
+=== 2. Multi-Hop BFS Traversal from '01/2008/TT-BKHCN' (Amendment + Basis Chain) ===
+  Hop 1: [01/2008/TT-BKHCN] --(cơ quan ban hành)--> [Bộ Khoa học và Công nghệ] | Bộ Khoa học và Công nghệ là cơ quan ban hành Thông tư số 01/2008/TT-BKHCN.
+     Hop 2: [Bộ Khoa học và Công nghệ] --(ban hành,phản ánh vướng mắc,tiếp nhận)--> [Thông tư] | Trong quá trình thực hiện Thông tư, nếu có khó khăn, vướng mắc thì phản ánh về Bộ Khoa học và Công nghệ để giải quyết.<SEP>Bộ Khoa học và Công nghệ là cơ quan tiếp nhận các phản ánh, khó khăn, vướng mắc liên quan đến Thông tư.
+  Hop 1: [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 54/2003/NĐ-CP] | Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 54/2003/NĐ-CP.
+     Hop 2: [Nghị định số 54/2003/NĐ-CP] --(sửa đổi bổ sung)--> [Nghị định số 28/2004/NĐ-CP] | Nghị định số 28/2004/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 54/2003/NĐ-CP.
+  Hop 1: [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 28/2004/NĐ-CP] | Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 28/2004/NĐ-CP.
+     Hop 2: [Nghị định số 28/2004/NĐ-CP] --(sửa đổi bổ sung)--> [Nghị định số 54/2003/NĐ-CP] | Nghị định số 28/2004/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 54/2003/NĐ-CP.
+  Hop 1: [01/2008/TT-BKHCN] --(căn cứ pháp lý)--> [Nghị định số 105/2006/NĐ-CP] | Thông tư số 01/2008/TT-BKHCN căn cứ vào Nghị định số 105/2006/NĐ-CP.
+     Hop 2: [Nghị định số 105/2006/NĐ-CP] --(hướng dẫn thi hành)--> [Luật Sở hữu trí tuệ] | Nghị định số 105/2006/NĐ-CP quy định chi tiết và hướng dẫn thi hành Luật Sở hữu trí tuệ.<SEP>Nghị định số 105/2006/NĐ-CP hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ.<SEP>Nghị định số 105/2006/NĐ-CP hướng dẫn thi hành Luật Sở hữu trí tuệ.
+  Hop 1: [01/2008/TT-BKHCN] --(quy định chuyên ngành)--> [Giám định sáng chế và thiết kế bố trí mạch tích hợp bán dẫn] | Thông tư số 01/2008/TT-BKHCN quy định chuyên ngành giám định sáng chế và thiết kế bố trí mạch tích hợp bán dẫn.
+  Hop 1: [01/2008/TT-BKHCN] --(quy định chuyên ngành)--> [Giám định kiểu dáng công nghiệp] | Thông tư số 01/2008/TT-BKHCN quy định chuyên ngành giám định kiểu dáng công nghiệp.
+  Hop 1: [01/2008/TT-BKHCN] --(quy định chuyên ngành)--> [Giám định nhãn hiệu và chỉ dẫn địa lý] | Thông tư số 01/2008/TT-BKHCN quy định chuyên ngành giám định nhãn hiệu và chỉ dẫn địa lý.
+  Hop 1: [01/2008/TT-BKHCN] --(quy định chuyên ngành)--> [Giám định các quyền sở hữu công nghiệp khác] | Thông tư số 01/2008/TT-BKHCN quy định chuyên ngành giám định các quyền sở hữu công nghiệp khác.
+  Hop 1: [01/2008/TT-BKHCN] --(hướng dẫn cấp thu hồi)--> [Thẻ giám định viên sở hữu công nghiệp] | Thông tư số 01/2008/TT-BKHCN hướng dẫn việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp.
+     Hop 2: [Thẻ giám định viên sở hữu công nghiệp] --(quy định điều kiện)--> [Luật Sở hữu trí tuệ] | Luật Sở hữu trí tuệ quy định các điều kiện để cá nhân được cấp Thẻ giám định viên sở hữu công nghiệp.
+  Hop 1: [01/2008/TT-BKHCN] --(hướng dẫn cấp thu hồi)--> [Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp] | Thông tư số 01/2008/TT-BKHCN hướng dẫn việc cấp, thu hồi Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp.
+     Hop 2: [Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp] --(điều kiện hoạt động)--> [Tổ chức khoa học và công nghệ] | Tổ chức khoa học và công nghệ được hoạt động giám định sở hữu công nghiệp khi đáp ứng các điều kiện liên quan đến Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp.
+
+=== 3. 1-Hop Traversal from 'Luật Sở hữu trí tuệ' ===
+Total incident edges: 128
+  -> [Bộ Khoa học và Công nghệ] | keywords=thực hiện,tuân thủ | weight=1.0 | Thực hiện quyền bắt buộc chuyển giao quyền sử dụng sáng chế theo quy định của Luật Sở hữu trí tuệ.
+  -> [Nghị định số 105/2006/NĐ-CP] | keywords=hướng dẫn thi hành | weight=4.0 | Nghị định số 105/2006/NĐ-CP quy định chi tiết và hướng dẫn thi hành Luật Sở hữu trí tuệ.<SEP>Nghị định số 105/2006/NĐ-CP hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ.<SEP>Nghị định số 105/2006/NĐ-CP hướng dẫn thi hành Luật Sở hữu trí tuệ.
+  -> [Điều 28 Luật Sở hữu trí tuệ] | keywords=thuộc về | weight=1.0 | Điều 28 là một điều khoản thuộc Luật Sở hữu trí tuệ.
+  -> [Điều 35 Luật Sở hữu trí tuệ] | keywords=thuộc về | weight=1.0 | Điều 35 là một điều khoản thuộc Luật Sở hữu trí tuệ.
+  -> [Khoản 2 Điều 213 Luật Sở hữu trí tuệ] | keywords=thuộc về | weight=1.0 | Khoản 2 Điều 213 là một phần của Luật Sở hữu trí tuệ.
+  -> [Khoản 5 Điều 202 Luật Sở hữu trí tuệ] | keywords=thuộc về | weight=1.0 | Khoản 5 Điều 202 là một phần của Luật Sở hữu trí tuệ.
+  -> [Điều 20 Luật Sở hữu trí tuệ] | keywords=bao gồm,thuộc về | weight=3.0 | Luật Sở hữu trí tuệ chứa đựng Điều 20.<SEP>Luật Sở hữu trí tuệ chứa đựng Điều 20 quy định về quyền tài sản.<SEP>Điều 20 thuộc văn bản Luật Sở hữu trí tuệ.
+  -> [Khoản 3 Điều 19 Luật Sở hữu trí tuệ] | keywords=bao gồm | weight=1.0 | Luật Sở hữu trí tuệ chứa đựng Khoản 3 Điều 19.
+  -> [Điều 20] | keywords=thuộc về | weight=1.0 | Điều 20 là một điều khoản quy định trong Luật Sở hữu trí tuệ.
+  -> [Khoản 3 Điều 19] | keywords=thuộc về | weight=1.0 | Khoản 3 Điều 19 là một phần quy định thuộc Luật Sở hữu trí tuệ.
+
+=== 4. Live LightRAG Hybrid Graph Retrieval Query ===
+Query : Thông tư 01/2008/TT-BKHCN đã được sửa đổi, bổ sung bởi những văn bản nào và căn cứ vào các Nghị định nào? Đồng thời Nghị định 105/2006/NĐ-CP hướng dẫn thi hành Luật nào?
+Answer:
+Dựa trên thông tin từ ngữ liệu được cung cấp, các vấn đề bạn quan tâm được giải đáp như sau:
+
+### 1. Các văn bản sửa đổi, bổ sung Thông tư số 01/2008/TT-BKHCN
+Thông tư số 01/2008/TT-BKHCN (hướng dẫn về việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp và Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp) đã được sửa đổi, bổ sung bởi các văn bản sau:
+*   **Thông tư số 04/2009/TT-BKHCN** ngày 27/03/2009.
+*   **Thông tư số 04/2012/TT-BKHCN**.
+*   **Thông tư số 18/2011/TT-BKHCN** (được nhắc đến trong hệ thống kiến thức).
+
+### 2. Các Nghị định làm căn cứ ban hành Thông tư số 01/2008/TT-BKHCN
+Thông tư số 01/2008/TT-BKHCN được ban hành dựa trên căn cứ của các Nghị định sau:
+*   **Nghị định số 105/2006/NĐ-CP** ngày 22/09/2006 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ.
+*   **Nghị định số 54/2003/NĐ-CP**.
+*   **Nghị định số 28/2004/NĐ-CP**.
+
+### 3. Nghị định số 105/2006/NĐ-CP hướng dẫn thi hành luật nào?
+Nghị định số 105/2006/NĐ-CP ngày 22 tháng 9 năm 2006 là văn bản quy định chi tiết và hướng dẫn thi hành một số điều của **Luật Sở hữu trí tuệ**.
+
+### ### References
+
+- [1] 04_VBHN-BKHCN.txt
+- [3] 07_VBHN-BKHCN.txt
+- [6] 04_2009_TT-BKHCN.txt
