@@ -6,6 +6,7 @@ import LawsPage from './components/LawsPage';
 import PoliciesPage from './components/PoliciesPage';
 import ErrorDocsPage from './components/ErrorDocsPage';
 import EmployeesPage from './components/EmployeesPage';
+import AdminProfileMenu from './components/AdminProfileMenu';
 import Toast from './components/Toast';
 import {
   INITIAL_LAWS,
@@ -96,6 +97,8 @@ export default function App() {
               </p>
             </div>
           </div>
+
+          <AdminProfileMenu onNotify={notify} />
         </header>
 
         <main className="flex-1 p-4 sm:p-6">
