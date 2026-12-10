@@ -1,0 +1,56 @@
+{
+  "id": "10954",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "10954",
+    "Số ký hiệu": "68-TT-LB",
+    "Tên văn bản": "Thông tư liên tịch số 68-TT-LB Quy định việc thu nộp, sử dụng, quản lý \"Phí dịch vụ hợp đồng kinh tế đối ngoại\" đối với các cơ quan thương vụ, các đoàn đại diện thương mại Việt Nam tại nước ngoài",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/10954",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/10954/20261210T124933+0700/10954.html",
+      "format": "html",
+      "size_bytes": 103403,
+      "page_count": null,
+      "sha256": "d8a47bfbae4665cfbafe15afcb043593c9d29c03a05e812143c1beefbfb6700f"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:47+07:00",
+  "extracted_at": "2026-12-10T12:49:47+07:00",
+  "reviewed_at": "2026-12-10T12:49:47+07:00",
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "df3eae845e37190ce81e15a30fe5d0dca91a9f23c7ce0c85eff506c9d0968edb",
+  "normalized_sha256": "c561c1fc61eb578fac5c8d073a1b0951fc1b4bc89b5ef70e8b3e0e41d859ae3f",
+  "extracted_char_count": 336,
+  "normalized_char_count": 326,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

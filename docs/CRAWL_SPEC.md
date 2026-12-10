@@ -1,0 +1,88 @@
+# Đặc tả Quy trình Re-Crawl & Toàn vẹn Dữ liệu (`CRAWL_SPEC`)
+
+Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái khép kín**, **quy trình loại trùng/phân quyền** và **thiết kế đầu ra** cho crawler mới trước khi triển khai mã nguồn.
+
+---
+
+## 1. Năm quyết định đã duyệt
+
+1. **Phạm vi văn bản chuẩn & Định danh:**
+   - Phạm vi chuẩn là danh sách **mã định danh `vbpl.vn` (`ID`)** đóng băng theo phiên bản, kèm quyết định `in_scope` / `out_of_scope` / `duplicate` / `quarantined` cho từng bản ghi.
+   - **Khóa chính là `ID` trên `vbpl.vn`**, không dùng cặp `(Số ký hiệu, Ngày ban hành)`.
+   - Bản ghi trùng: chọn 1 bản chính theo độ đầy đủ và nhất quán, ghi vào `data/metadata/dedup_log.csv` và giữ bản còn lại trỏ về `canonical_id` của bản chính.
+
+2. **Nơi lưu bản gốc, Cơ chế Append-only & Phân quyền:**
+   - Bản gốc (PDF/HTML) lưu ở **kho lưu trữ riêng của dự án** theo cấu trúc `<id>/<crawl_timestamp>/`, **chỉ thêm phiên bản (append-only), không sửa, không xóa**.
+   - **Cơ chế thực thi append-only:** Thư mục `<id>/<crawl_timestamp>/` chỉ được tạo mới theo timestamp UTC/ISO; script crawler kiểm tra tồn tại trước khi ghi (từ chối ghi đè nếu thư mục đã có) và lưu kèm `raw_sha256` vào manifest. Trên kho lưu trữ đám mây/Drive bật quyền không ghi đè (object versioning / restrict delete).
+   - **Phân quyền cụ thể (theo phân công nhóm):**
+     - **Quyền thêm phiên bản (Write/Append):** **TV1 (Đoàn)** và **TV4 (Khang)**.
+     - **Quyền đọc (Read-only):** Toàn bộ 5 thành viên (Đoàn, Trung, Duy, Khang, Thiên Anh).
+     - **Quyền kiểm tra độc lập (Independent Review/QA):** **TV5 (Thiên Anh)** hoặc thành viên **khác với người chạy OCR/crawl**.
+   - Kho mã nguồn (Git) chỉ giữ **manifest**, **text trích xuất** và **text chuẩn hóa**.
+
+3. **Bộ giá trị khép kín của 3 trường trạng thái & Điều kiện chuyển trạng thái:**
+   Tách riêng 3 trường trong `vbpl_master.csv` và từng manifest:
+   - **`scope_status` (Phạm vi):**
+     - `in_scope`: Thuộc 3 mảng của dự án và có giá trị trích dẫn nội dung.
+     - `out_of_scope`: Ngoài 3 mảng hoặc văn bản tổ chức/tài chính nội bộ không chứa quy định nội dung (vẫn giữ dòng trong bảng chính kèm `scope_reason`, không crawl/không vào chỉ mục).
+     - `duplicate`: Bản ghi trùng, trỏ `canonical_id` về bản chính, không crawl/không vào chỉ mục.
+     *(Lưu ý: Trạng thái `quarantined` chỉ nằm ở `review_status`, không dùng trong `scope_status`.)*
+   - **`crawl_status` (Tiến độ crawl):**
+     - `not_started`: Chưa chạy crawler mới.
+     - `crawled`: Đã tải xong bản gốc + sinh manifest/text thành công.
+     - `empty_source`: Trang nguồn `vbpl.vn` không có nội dung text/file tải về.
+     - `failed`: Lỗi mạng/HTTP/trích xuất (ghi rõ `failure_reason` trong manifest).
+   - **`review_status` (Kiểm tra & Điều kiện vào chỉ mục):**
+     - `pending_review`: Mới crawl/trích xuất xong, chưa qua kiểm tra cấu trúc & hash.
+     - `ocr_unverified`: Văn bản dùng OCR nhưng chưa được người khác người chạy OCR duyệt.
+     - `verified`: Đã kiểm tra cấu trúc đạt (`structure_ok == true`) + khớp mã băm (`hash_match == true`) + (nếu OCR) đã được duyệt độc lập.
+     - `quarantined`: Cách ly vì lỗi cấu trúc, dính văn bản khác sau phần ký, hoặc lệch bản ghi nguồn.
+
+   **Điều kiện chuyển trạng thái & Vào chỉ mục:**
+   - `not_started` → `crawled` (tải đủ 4 thành phần) | `empty_source` (nguồn trống) | `failed` (lỗi tải).
+   - `crawled` → `verified` (đạt hash + cấu trúc, không phải OCR) | `ocr_unverified` (nguồn OCR) | `quarantined` (lỗi cấu trúc/dính văn bản).
+   - `ocr_unverified` → `verified` (khi `reviewed_by != ocr_runner` xác nhận từ không chắc chắn & con số) | `quarantined` (nếu sai lệch nặng).
+   - **Điều kiện vào chỉ mục (Vector/Graph):** `scope_status == "in_scope"` AND `crawl_status == "crawled"` AND `review_status == "verified"` AND `hash_match == true` AND `structure_ok == true` (ngoại lệ khai báo rõ cho **Văn bản hợp nhất (VBHN)** không hiển thị tình trạng hiệu lực).
+
+4. **Quy tắc chuẩn hóa Text:**
+   - Phép biến đổi được phép (ghi rõ `norm_version`, ví dụ `v1.0`): chuẩn hóa Unicode NFC, loại bỏ ký tự điều khiển (`\x00`–`\x08`, `\x0b`, `\x0c`, `\x0e`–`\x1f`), chuẩn hóa khoảng trắng thừa/dòng trống liên tiếp, gộp dòng ngắt giữa câu (không áp dụng tại đầu Chương/Mục/Điều/Khoản/Điểm), xóa header/footer lặp lại của trang PDF.
+   - **Bắt buộc giữ nguyên:** phụ lục, biểu mẫu, bảng biểu, chú thích, phần ký và dấu từ không chắc chắn (OCR).
+   - **Cấm** gắn phần đầu tự tạo (metadata header nhân tạo) vào thân text chuẩn hóa.
+
+5. **Xử lý văn bản nguồn trống & OCR chưa duyệt:**
+   - Mặc định **loại khỏi chỉ mục** (`empty_source`, `ocr_unverified` bị chặn ở cổng chỉ mục).
+   - Thứ tự ưu tiên nguồn thay thế khi `vbpl.vn` nguồn trống: (1) File PDF/DOC đính kèm chính thức trên `vbpl.vn` → (2) Cổng thông tin điện tử Chính phủ / Quốc hội / Bộ ban hành chính thức → (3) Bản OCR tự tạo từ bản scan chính thức. Mọi nguồn thay thế phải khai báo đầy đủ `source_type`, `fallback_url`.
+   - Văn bản OCR phải được duyệt theo các từ không chắc chắn và con số bởi **người khác với người chạy OCR** (`reviewed_by != ocr_runner`).
+   - Văn bản `empty_source` được quét kiểm tra lại theo đợt định kỳ.
+
+---
+
+## 2. Nhật ký loại trùng (`dedup_log`) & Nhật ký thay đổi dữ liệu (`data_changelog`)
+
+- **`data/metadata/dedup_log.csv`:** Lưu các bản ghi bị loại trùng với các cột:
+  `duplicate_id, canonical_id, so_ky_hieu, reason, decided_by, decided_at`
+  *(Và trên `vbpl_master.csv`, bản ghi trùng mang `scope_status = "duplicate"` và cột `canonical_id` trỏ về `ID` bản chính).*
+- **`data/metadata/data_changelog.csv`:** Lưu mọi chỉnh sửa dữ liệu chuẩn (ví dụ sửa ký tự Kirin `С` → `C`, sửa `Loại văn bản`) với các cột:
+  `id, field, old_value, new_value, reason, changed_at`
+
+---
+
+## 3. Thiết kế đầu ra của Crawler mới
+
+Mỗi lần crawl một văn bản (khóa theo `vbpl.vn ID`, tạo thư mục phiên bản `<id>/<crawl_timestamp>/`, không ghi đè) phải sinh **4 thành phần**:
+
+1. **Bản gốc tải về:** lưu nguyên trạng tại kho lưu trữ dự án (`<storage_root>/<id>/<crawl_timestamp>/<filename>`).
+2. **Text trích xuất (`<id>/<crawl_timestamp>/extracted.txt`):** raw text ngay sau bước extract.
+3. **Text chuẩn hóa (`<id>/<crawl_timestamp>/normalized.txt`):**
+   - Chứa toàn văn của **đúng một** văn bản, không gắn phần đầu tự tạo, không chứa ký tự điều khiển.
+   - Giữ nguyên Chương, Điều, Khoản, Điểm, Phụ lục và Phần ký; chỉ áp dụng các quy tắc đã khai báo kèm `norm_version`.
+4. **Manifest (`<id>/<crawl_timestamp>/manifest.json`):**
+   - Định danh & thuộc tính văn bản kèm **tên trường gốc trên nguồn**.
+   - Đường dẫn trang chi tiết và file gốc; thời điểm crawl, trích xuất và kiểm tra kèm **múi giờ** (ISO-8601 `+07:00`).
+   - Danh sách file gốc: `format`, `size_bytes`, `page_count`, `sha256`.
+   - `extracted_sha256`, `normalized_sha256`, phương pháp và phiên bản công cụ trích xuất, `norm_version`.
+   - Thống kê & kiểm tra cấu trúc (tách riêng số ký tự): `extracted_char_count`, `normalized_char_count`, `num_chapters`, `num_articles_main`, `first_article`, `last_article`, `missing_or_duplicate_articles`, `num_clauses`, `num_points`, `num_appendices`, `has_signature_block`, `trailing_text_after_signature`.
+   - **So sánh với phiên bản crawl trước:** `previous_crawl_timestamp`, `previous_raw_sha256`, `diff_status` (`first_crawl` | `unchanged` | `source_changed`), `diff_summary`.
+   - Trạng thái tách biệt (`scope_status`, `crawl_status`, `review_status`); mọi ca thất bại/nguồn trống/cách ly đều phải có manifest ghi rõ `failure_reason` và danh sách `issues`.
+
+> **Tổng hợp tự động:** Chỉ mục tổng hợp và báo cáo đợt crawl phải được sinh **tự động** từ manifest từng văn bản, không sửa tay.
