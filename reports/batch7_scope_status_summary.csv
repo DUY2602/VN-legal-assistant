@@ -1,0 +1,6 @@
+﻿crawl_status,review_status,document_count
+crawled,ocr_unverified,2
+crawled,quarantined,5
+crawled,verified,209
+empty_source,pending_review,5
+ocr_pending,ocr_unverified,15
