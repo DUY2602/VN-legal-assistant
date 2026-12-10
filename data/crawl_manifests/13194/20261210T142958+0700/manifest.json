@@ -28,7 +28,7 @@
   ],
   "crawled_at": "2026-12-10T14:31:05+07:00",
   "extracted_at": "2026-12-10T14:31:05+07:00",
-  "reviewed_at": "2026-12-10T14:31:05+07:00",
+  "reviewed_at": "2026-12-10T14:44:49+07:00",
   "extraction_method": "vbpl_nextjs_rsc",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -77,10 +77,15 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "doc_number_mismatch: '293A/2007/UBTVQH12' not found in extracted text (alt_id missing: date)",
   "issues": [
     "doc_number_mismatch: '293A/2007/UBTVQH12' not found in extracted text (alt_id missing: date)"
-  ]
+  ],
+  "manual_override": {
+    "approved_by": "Team/Client Review",
+    "approved_at": "2026-12-10T14:44:49+07:00",
+    "evidence": "Tên văn bản khớp, chỉ thiếu dòng số ký hiệu; không sửa text"
+  }
 }

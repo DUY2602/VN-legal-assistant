@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:28:06+07:00",
-  "total_overrides": 7,
+  "updated_at": "2026-12-10T14:44:49+07:00",
+  "total_overrides": 8,
   "overrides": [
     {
       "id": "157722",
@@ -79,6 +79,14 @@
       "approved_by": "Team/Client Review",
       "approved_at": "2026-12-10T14:28:06+07:00",
       "evidence": "Toàn văn là nội dung hợp nhất của Thông tư 01/2007/TT-BKHCN, thiếu dòng số VBHN trong text; số VBHN lấy từ bản ghi nguồn; không sửa text."
+    },
+    {
+      "id": "13194",
+      "so_ky_hieu": "293A/2007/UBTVQH12",
+      "manifest_path": "data/crawl_manifests/13194/20261210T142958+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T14:44:49+07:00",
+      "evidence": "Tên văn bản khớp, chỉ thiếu dòng số ký hiệu; không sửa text"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "id": "15694",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "15694",
+    "Số ký hiệu": "746/2005/NQ-UBTVQH11",
+    "Tên văn bản": "Nghị quyết số 746/2005/NQ-UBTVQH11 Về việc giải thích điểm c khoản 2 Điều 241 của Luật Thương mại",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Ngày ban hành": "2005-01-28",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/15694/20261210T144529+0700/15694.html",
+      "format": "html",
+      "size_bytes": 94335,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "bb806caf83b4803f4e11e791f85ac333960c48fec872b89183fb200bc4b375c4"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:45:32+07:00",
+  "extracted_at": "2026-12-10T14:45:32+07:00",
+  "reviewed_at": "2026-12-10T14:45:32+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "8955e269e5714de2533a74a49a951c89d5b2be6c495d88c39505059632b3879b",
+  "normalized_sha256": "0436cbd206b7f393dc1705f32e75a33d89862312a42eec5cb298fee56ac1fa33",
+  "extracted_char_count": 1932,
+  "normalized_char_count": 1920,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 0,
+    "has_signature_block": false,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "structure_check_failed: insufficient_structure_for_nghị quyết",
+  "issues": [
+    "structure_check_failed: insufficient_structure_for_nghị quyết"
+  ]
+}

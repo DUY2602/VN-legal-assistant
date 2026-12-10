@@ -1,0 +1,86 @@
+{
+  "id": "186164",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "186164",
+    "Số ký hiệu": "50/2025/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 50/2025/TT-BKHCN Ban hành \"Quy chuẩn kỹ thuật quốc gia về yêu cầu đối với dịch vụ chứng thực chữ ký số công cộng\"",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Ngày ban hành": "2025-12-31",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/186164",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/186164/20261210T144529+0700/186164.html",
+      "format": "html",
+      "size_bytes": 140791,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "081f59c55481889bcbdb975003c810c44ef6f609247ab3ad7e4663d2133ec879"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:46:14+07:00",
+  "extracted_at": "2026-12-10T14:46:14+07:00",
+  "reviewed_at": "2026-12-10T14:46:14+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "52b3e69aceda33f1e179e89b8017b29158d795b236d99b5c3016cc284c9dacfa",
+  "normalized_sha256": "43df504f0ee454611ee149205f75cf134447150f16e47ac7ba6020c84258b346",
+  "extracted_char_count": 19334,
+  "normalized_char_count": 19189,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 4,
+    "num_articles_main": 14,
+    "first_article": "1",
+    "last_article": "14",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 58,
+    "num_points": 51,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 58,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": false,
+      "matched_title": null,
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Khoa học và Công nghệ"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "31/12/2025",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date)",
+  "issues": [
+    "doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date)"
+  ]
+}

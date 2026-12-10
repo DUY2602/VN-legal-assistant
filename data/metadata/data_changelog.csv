@@ -11,3 +11,6 @@ REPO,git_tracking (data/raw_archive/),19 tracked files under data/raw_archive/,0
 109502,review_status (manual_override),quarantined,verified,"Manual override approved by Team/Client Review: 139/1998/TTLT-BTC-KHCNMT; Định danh rõ, cấu trúc cũ theo mục đánh số, không theo Điều; không sửa text.",2026-12-10T14:28:06+07:00
 9707,review_status (manual_override),quarantined,verified,"Manual override approved by Team/Client Review: Không số; Định danh rõ, cấu trúc cũ theo mục đánh số, không theo Điều; không sửa text.",2026-12-10T14:28:06+07:00
 128988,review_status (manual_override),quarantined,verified,"Manual override approved by Team/Client Review: 07/VBHN-BKHCN; Toàn văn là nội dung hợp nhất của Thông tư 01/2007/TT-BKHCN, thiếu dòng số VBHN trong text; số VBHN lấy từ bản ghi nguồn; không sửa text.",2026-12-10T14:28:06+07:00
+13194,review_status (manual_override),quarantined,verified,"Manual override approved by Team/Client Review: 293A/2007/UBTVQH12; Tên văn bản khớp, chỉ thiếu dòng số ký hiệu; không sửa text",2026-12-10T14:44:49+07:00
+152248,crawl_status,crawled,ocr_pending,Định danh rõ nhưng text mất dấu/lỗi OCR nặng; chuyển tồn đọng OCR,2026-12-10T14:44:49+07:00
+152248,review_status,quarantined,ocr_unverified,Định danh rõ nhưng text mất dấu/lỗi OCR nặng; chuyển tồn đọng OCR,2026-12-10T14:44:49+07:00

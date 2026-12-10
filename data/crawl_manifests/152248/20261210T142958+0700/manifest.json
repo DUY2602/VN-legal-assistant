@@ -37,7 +37,7 @@
   ],
   "crawled_at": "2026-12-10T14:30:12+07:00",
   "extracted_at": "2026-12-10T14:30:12+07:00",
-  "reviewed_at": "2026-12-10T14:30:12+07:00",
+  "reviewed_at": "2026-12-10T14:44:49+07:00",
   "extraction_method": "vbpl_attached_pdf_pymupdf",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -85,11 +85,12 @@
   "diff_status": "first_crawl",
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
-  "crawl_status": "crawled",
-  "review_status": "quarantined",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
   "in_batch_index": false,
-  "failure_reason": "doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title)",
+  "failure_reason": "ocr_quality_failure: Định danh rõ nhưng text mất dấu/lỗi OCR nặng; chuyển tồn đọng OCR",
   "issues": [
-    "doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title)"
+    "doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title)",
+    "ocr_quality_failure: Định danh rõ nhưng text mất dấu/lỗi OCR nặng; chuyển tồn đọng OCR"
   ]
 }
