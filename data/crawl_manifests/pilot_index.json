@@ -1,97 +1,109 @@
 {
-  "generated_at": "2026-12-10T12:49:48+07:00",
-  "total_pilot_samples": 20,
-  "indexed_count": 15,
+  "generated_at": "2026-12-10T13:14:30+07:00",
+  "total_pilot_samples": 23,
+  "indexed_count": 17,
   "documents": [
     {
       "id": "187492",
       "so_ky_hieu": "131/2025/QH15",
-      "manifest_path": "data/crawl_manifests/187492/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "cd76111468eaaed14a507b5d0e0697511e4875bc194884bc38056ad939dd2c93"
+      "manifest_path": "data/crawl_manifests/187492/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "80dc3abb3d302dbd7287dc049624f6922da17770895e48357a700fe46d55fa39"
     },
     {
       "id": "185823",
       "so_ky_hieu": "341/2025/NĐ-CP",
-      "manifest_path": "data/crawl_manifests/185823/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "bfeaa144af0881fe81545fb0de0b1306c9cf3d1f0a71d6b24424ca310153f8a5"
+      "manifest_path": "data/crawl_manifests/185823/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "0e0e1e9ac10ffe41f102d138ad4b7007277b7e25ece7e582d08dca2656f34569"
+    },
+    {
+      "id": "186984",
+      "so_ky_hieu": "06/2026/TT-BTC",
+      "manifest_path": "data/crawl_manifests/186984/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "83997350f9133a0dbd8a0afab9c7f86b3233126d795f6ff1b1fbef1cc93d4966"
     },
     {
       "id": "155691",
       "so_ky_hieu": "129/2021/NĐ-CP",
-      "manifest_path": "data/crawl_manifests/155691/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "c72c3c603bfda8405978e6fefe899e5c785ec1fcf4c204b9fd2043bbe1bfede2"
+      "manifest_path": "data/crawl_manifests/155691/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6bb99e6a1e62dc3518a34635676a5dc7de80c2e69e8ae26164275207e9bb7d5b"
     },
     {
       "id": "160235",
       "so_ky_hieu": "17/2023/NĐ-CP",
-      "manifest_path": "data/crawl_manifests/160235/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "01777d244b0e89ea000e114e8af86c4a34b90045dc144f8061b0cb2d0052e3ef"
+      "manifest_path": "data/crawl_manifests/160235/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6ed3ac3d9b21db3069325465092d30fbd759bf30165d3ab9f4b2194e8f451f24"
     },
     {
       "id": "179725",
       "so_ky_hieu": "42/2025/TT-BCT",
-      "manifest_path": "data/crawl_manifests/179725/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "15b9a2930808bad664e396dd6ef2330514edad6d1a6d3d69dd6f76c04a345e9c"
+      "manifest_path": "data/crawl_manifests/179725/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "d76d2275cefda1d53eb3ed5cb04e1e601ab7ac95c24a667110399bb0a91ec43c"
     },
     {
       "id": "165576",
       "so_ky_hieu": "03/2024/TT-BCT",
-      "manifest_path": "data/crawl_manifests/165576/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "a0682226dc413466a939d7c1523dc02b097e1a63929434039c31ad65f6f51bc7"
+      "manifest_path": "data/crawl_manifests/165576/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "889d5a6d5570834fcb9d5f54e4872c88232918dffadca91865f923a44382049f"
     },
     {
       "id": "95942",
       "so_ky_hieu": "91/2015/QH13",
-      "manifest_path": "data/crawl_manifests/95942/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "17770f1bce09a69dbd11afb3e4d03ebd8d64b61377452667aebaec37404ada65"
+      "manifest_path": "data/crawl_manifests/95942/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "62049c64380575a1c240abc9f6c1f1e7a3d08aefac9a23fb4363596eaa78d90a"
     },
     {
       "id": "26117",
       "so_ky_hieu": "36/2005/QH11",
-      "manifest_path": "data/crawl_manifests/26117/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "a4caaa505827bb3f552ab28aefb414ed7859b3d3cbe90412e51fc7b6c11f690e"
+      "manifest_path": "data/crawl_manifests/26117/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "48fda52d968354b0c0ab6847b9e6b6f838ef0bd3b50d400a05f1bf50045a904b"
     },
     {
       "id": "105007",
       "so_ky_hieu": "04/2016/TT-BCT",
-      "manifest_path": "data/crawl_manifests/105007/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "7725dc855e9db83e415a97cba603bd255e6e02c588fafa350469d178f0330145"
+      "manifest_path": "data/crawl_manifests/105007/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "daff41d0ebed4f82e59c40699832736d051d15ba76c157c09a4a9a68da5171c8"
+    },
+    {
+      "id": "136337",
+      "so_ky_hieu": "45/2015/TT-BTNMT",
+      "manifest_path": "data/crawl_manifests/136337/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6d0c7f2e8b48313838524c98ce9bda9b7745751e1acc9b582c5f271277548d98"
     },
     {
       "id": "162126",
       "so_ky_hieu": "14/2023/TT-BKHCN",
-      "manifest_path": "data/crawl_manifests/162126/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "666391fc3dddba4b3f8e2cc5dc0841cff6d101b02a8aa9781bc30d130b97afce"
+      "manifest_path": "data/crawl_manifests/162126/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "a8f5ddccc6918fda812612c488ae334ef80614228daef56c07ddf30651a70d0c"
     },
     {
       "id": "89fa0ef0-b245-11f1-887d-83005783852f",
       "so_ky_hieu": "04/VBHN-BKHCN",
-      "manifest_path": "data/crawl_manifests/89fa0ef0-b245-11f1-887d-83005783852f/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "959320e9bb95b47bc754133351d8d80bd9af12c2c409850946655d2283f14f33"
-    },
-    {
-      "id": "154197",
-      "so_ky_hieu": "01/VBHN-BKHCN",
-      "manifest_path": "data/crawl_manifests/154197/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "b9211f6b3dfd060b1ddf0c42d381689cf8b75ea7eaf51488bf2a20586340d1cc"
+      "manifest_path": "data/crawl_manifests/89fa0ef0-b245-11f1-887d-83005783852f/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "56da2c855d6e95d38efdd266dddbdac7f04a09324784fdebd30b8202a2461629"
     },
     {
       "id": "167804",
       "so_ky_hieu": "07/2024/QĐ-TTg",
-      "manifest_path": "data/crawl_manifests/167804/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "3468654a52e1bbea2874dcff2ebbbf282f97c9ef5e26d1bc6bc54f581ada7c7d"
+      "manifest_path": "data/crawl_manifests/167804/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "b050b944762e3503dc35db5625aa877c077b8e3643eaf047d0920fd09fa2c448"
     },
     {
       "id": "141690",
       "so_ky_hieu": "35/2020/NĐ-CP",
-      "manifest_path": "data/crawl_manifests/141690/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "1644d241f708a7c14461fdd8e4c553e2bed42b40fab78febcbceff5010e8963c"
+      "manifest_path": "data/crawl_manifests/141690/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "09cbc5364f6d601ea43bef1164487c895235b1c8b369f8b959a4ee5655f74bfa"
     },
     {
       "id": "10954",
       "so_ky_hieu": "68-TT-LB",
-      "manifest_path": "data/crawl_manifests/10954/20261210T124933+0700/manifest.json",
-      "normalized_sha256": "c561c1fc61eb578fac5c8d073a1b0951fc1b4bc89b5ef70e8b3e0e41d859ae3f"
+      "manifest_path": "data/crawl_manifests/10954/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "f2f8f149c2501c5a33b9c4755714e837a7aa854804ff81543e20b5456a93c642"
+    },
+    {
+      "id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "manifest_path": "data/crawl_manifests/165913/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "2239c9a2c0e1104e947ef3000c0c9fc8c17d72a12ccb1f5952fe34e67c15416a"
     }
   ]
 }

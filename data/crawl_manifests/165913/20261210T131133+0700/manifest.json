@@ -1,0 +1,62 @@
+{
+  "id": "165913",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "165913",
+    "Số ký hiệu": "20/2023/QH15",
+    "Tên văn bản": "Luật Giao dịch điện tử số 20/2023/QH15",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/165913",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/165913/20261210T131133+0700/165913.html",
+      "format": "html",
+      "size_bytes": 343808,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "277c53700475c9debba977ec4b3f27739b88fd4caaefcca2cba456cae93ffaad"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:12:07+07:00",
+  "extracted_at": "2026-12-10T13:12:07+07:00",
+  "reviewed_at": "2026-12-10T13:12:07+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "5f82b35b19cf91e4e035429c65b4bc06f5e96e6c140e2819482fcca97a117a46",
+  "normalized_sha256": "2239c9a2c0e1104e947ef3000c0c9fc8c17d72a12ccb1f5952fe34e67c15416a",
+  "extracted_char_count": 56576,
+  "normalized_char_count": 56193,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 8,
+    "num_articles_main": 53,
+    "first_article": "1",
+    "last_article": "53",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 191,
+    "num_points": 95,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:10:36+07:00",
+  "previous_raw_sha256": "bb70c23f23bf7c8e081344666bf860dc7a512ddd2fc6ffb569252ff98b8063e3",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T13:10:36+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

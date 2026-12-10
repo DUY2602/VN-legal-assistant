@@ -1,0 +1,62 @@
+{
+  "id": "141690",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "141690",
+    "Số ký hiệu": "35/2020/NĐ-CP",
+    "Tên văn bản": "Nghị định số 35/2020/NĐ-CP Quy định chi tiết một số điều của Luật Cạnh tranh",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/141690",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/141690/20261210T131355+0700/141690.html",
+      "format": "html",
+      "size_bytes": 180604,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2511a164823752dd5c502eeae496aa3e5e6b387cd72810989b37b9df9e5fe087"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:14:24+07:00",
+  "extracted_at": "2026-12-10T13:14:24+07:00",
+  "reviewed_at": "2026-12-10T13:14:24+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "35dba909b1cab477a5adc276c02d023f554d1571b55acea2201842fec33fbb1d",
+  "normalized_sha256": "09cbc5364f6d601ea43bef1164487c895235b1c8b369f8b959a4ee5655f74bfa",
+  "extracted_char_count": 41533,
+  "normalized_char_count": 40992,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 30,
+    "first_article": "1",
+    "last_article": "30",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 92,
+    "num_points": 77,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:13:55+07:00",
+  "previous_raw_sha256": "c925fc3de46f1aeb4ba8ba902ff0a22bcbc14df7e5c64ae6de3e6a61989b439a",
+  "diff_status": "unchanged",
+  "diff_summary": "normalized_sha256 không đổi so với phiên bản 2026-12-10T13:13:55+07:00 (raw_sha256 khác do token động trên HTML)",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

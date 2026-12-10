@@ -1,0 +1,83 @@
+{
+  "id": "174351",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "174351",
+    "Số ký hiệu": "14/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 14/VBHN-BCT Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/174351",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/174351/1_VBHN-BCT_2024_14_a3155.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/174351/20261210T131006+0700/174351.html",
+      "format": "html",
+      "size_bytes": 85445,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "19529c4db4a138e223fba40e2d9bd45b9f35797df6e28ef20a816fa60f9d4904"
+    },
+    {
+      "path": "../VN-legal-raw-archive/174351/20261210T131006+0700/1_VBHN-BCT_2024_14_a3155.pdf",
+      "format": "pdf",
+      "size_bytes": 11409765,
+      "page_count": 41,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "c6903b28cba1556aaf955ccbd73006a8bdfc68396de65077fb711f0866f51a11"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:10:24+07:00",
+  "extracted_at": "2026-12-10T13:10:24+07:00",
+  "reviewed_at": null,
+  "extraction_method": "EasyOCR_1.7.2_from_ocr_metadata",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "0cde517de5158f1461dd0d6f4bce1c412b7e0ab44e7bb7d71fff361895883e38",
+  "normalized_sha256": "548c5b11cc45ce946a34a9b70f0c7ffcff39bca95f17a33e0b527546c108b3fb",
+  "extracted_char_count": 51758,
+  "normalized_char_count": 51749,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 10,
+    "first_article": "2",
+    "last_article": "2",
+    "missing_or_duplicate_articles": [
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "miss:1"
+    ],
+    "num_clauses": 63,
+    "num_points": 11,
+    "num_appendices": 2,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false
+  },
+  "previous_crawl_timestamp": "2026-12-10T12:49:45+07:00",
+  "previous_raw_sha256": "69e887b0b3dba6c0b0b2c1fee3f769323343156b4d1207545584f7b333999bca",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T12:49:45+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "ocr_unverified",
+  "in_pilot_index": false,
+  "failure_reason": null,
+  "issues": [
+    "ocr_unverified: awaiting independent human review of uncertain tokens & numbers"
+  ]
+}

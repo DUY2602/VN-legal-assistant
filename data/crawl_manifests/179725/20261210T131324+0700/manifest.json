@@ -1,0 +1,62 @@
+{
+  "id": "179725",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "179725",
+    "Số ký hiệu": "42/2025/TT-BCT",
+    "Tên văn bản": "Thông tư số 42/2025/TT-BCT Ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/179725",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/179725/20261210T131324+0700/179725.html",
+      "format": "html",
+      "size_bytes": 93878,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8364dc4a896683c45cbebfe17f6c7304d465f0decf52f5df4b2d2a26bfc86487"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:13:28+07:00",
+  "extracted_at": "2026-12-10T13:13:28+07:00",
+  "reviewed_at": "2026-12-10T13:13:28+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "e1699413867a310a6c2122cb4752c3ad8f877f19932d16f4f4ff2f8a63fbb1e1",
+  "normalized_sha256": "d76d2275cefda1d53eb3ed5cb04e1e601ab7ac95c24a667110399bb0a91ec43c",
+  "extracted_char_count": 2063,
+  "normalized_char_count": 2036,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 2,
+    "num_points": 3,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:11:37+07:00",
+  "previous_raw_sha256": "cc28888832971c5b9a051ba8f2e963b6d1e88d46ebddb1bebbb64826680636d6",
+  "diff_status": "unchanged",
+  "diff_summary": "normalized_sha256 không đổi so với phiên bản 2026-12-10T13:11:37+07:00 (raw_sha256 khác do token động trên HTML)",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

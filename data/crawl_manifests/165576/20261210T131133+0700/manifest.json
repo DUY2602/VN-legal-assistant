@@ -1,0 +1,62 @@
+{
+  "id": "165576",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "165576",
+    "Số ký hiệu": "03/2024/TT-BCT",
+    "Tên văn bản": "Thông tư số 03/2024/TT-BCT sửa đổi, bổ sung một số điều của các Thông tư của Bộ trưởng  Bộ Công Thương trong lĩnh vực nhượng quyền thương mại, văn phòng đại diện và chi nhánh của thương nhân nước ngoài,  hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến mua bán hàng hóa của nhà cung cấp dịch vụ nước ngoài",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/165576",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/165576/20261210T131133+0700/165576.html",
+      "format": "html",
+      "size_bytes": 113623,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b44f71b6765b3ab219242d5728843b10e2d741d1f24bdf7cbbdc799323e30ae2"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:11:38+07:00",
+  "extracted_at": "2026-12-10T13:11:38+07:00",
+  "reviewed_at": "2026-12-10T13:11:38+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "cb3ae055bfcc535b1013b677c47566ad8881d7b0ed7653f3c5960f3db0f8f8e2",
+  "normalized_sha256": "889d5a6d5570834fcb9d5f54e4872c88232918dffadca91865f923a44382049f",
+  "extracted_char_count": 7479,
+  "normalized_char_count": 7408,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 10,
+    "num_points": 10,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:10:11+07:00",
+  "previous_raw_sha256": "65d2089d2ac99f832a7a3a8ae2ea2db9eec4c41834e218ee24bf375971023b4b",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T13:10:11+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

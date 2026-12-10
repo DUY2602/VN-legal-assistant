@@ -1,19 +1,26 @@
 """
-Pilot Crawler (20 Hard Samples) implementing docs/CRAWL_SPEC.md.
+Pilot Crawler implementing docs/CRAWL_SPEC.md.
 Generates 4 components per document:
-1. Raw original file in append-only archive: data/raw_archive/<id>/<ts>/
+1. Raw original file in append-only external archive:
+   <RAW_ARCHIVE_ROOT>/<id>/<ts>/ (default: ../VN-legal-raw-archive)
 2. Extracted text: data/crawl_manifests/<id>/<ts>/extracted.txt
 3. Normalized text: data/crawl_manifests/<id>/<ts>/normalized.txt
 4. Manifest JSON: data/crawl_manifests/<id>/<ts>/manifest.json
 
-Also verifies append-only overwrite rejection and builds pilot_index.json automatically.
+Also verifies append-only overwrite rejection, builds pilot_index.json automatically,
+supports re-crawl diff_status='unchanged' checks, and optionally writes back
+crawl_status / review_status to data/metadata/vbpl_master.csv (--update-master).
 """
 
+import argparse
 import hashlib
+import html as html_lib
 import json
 import os
 import re
+import time
 import unicodedata
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -22,22 +29,28 @@ from typing import Any, Dict, List, Optional, Tuple
 import pandas as pd
 import requests
 
-TZ = timezone(timedelta(hours=7))
-NORM_VERSION = "v1.0"
-EXTRACTION_METHOD = "vbpl_nextjs_rsc_html_bs4"
-EXTRACTION_TOOL_VERSION = "bs4-4.x+python3"
+try:
+    import pymupdf  # type: ignore
+except ImportError:
+    pymupdf = None  # type: ignore
 
-RAW_ARCHIVE_ROOT = Path("data/raw_archive")
+TZ = timezone(timedelta(hours=7))
+NORM_VERSION = "v1.1"
+EXTRACTION_TOOL_VERSION = "htmlparser+pymupdf+python3"
+
+RAW_ARCHIVE_ROOT = Path(os.environ.get("RAW_ARCHIVE_ROOT", "../VN-legal-raw-archive"))
 MANIFEST_ROOT = Path("data/crawl_manifests")
 MASTER_CSV = Path("data/metadata/vbpl_master.csv")
 OCR_META_JSON = Path("data/metadata/ocr_metadata.json")
+VBPL_GATEWAY_API = "https://vbpl-bientap-gateway.moj.gov.vn/api"
+HTTP_HEADERS = {"User-Agent": "Mozilla/5.0"}
 
-# 20 Hard Sample Documents covering all required categories
+# Hard Sample Documents + Supplemental Pilot Samples
 PILOT_SAMPLES: List[Tuple[str, str]] = [
     # Nhóm 1: SHTT / Bản quyền / Phần mềm (văn bản thường + VBHN + sửa đổi)
     ("187492", "Văn bản thường (Nhóm 1 - SHTT): Luật sửa đổi Luật SHTT 2025"),
     ("185823", "Văn bản thường (Nhóm 1 - SHTT): NĐ 341/2025 xử phạt quyền tác giả"),
-    ("186984", "Văn bản thường (Nhóm 1 - SHTT): TT 06/2026/TT-BTC (vừa sửa ký tự Kirin)"),
+    ("186984", "Văn bản thường (Nhóm 1 - SHTT): TT 06/2026/TT-BTC (phụ lục/mẫu sau phần ký)"),
     ("155691", "Văn bản biên được giữ (Nhóm 1 - SHTT): NĐ 129/2021/NĐ-CP"),
     ("160235", "Văn bản thường (Nhóm 1 - SHTT): NĐ 17/2023/NĐ-CP"),
     # Nhóm 2: Hợp đồng / Dân sự / Thương mại (văn bản thường + dính văn bản sau phần ký)
@@ -47,22 +60,39 @@ PILOT_SAMPLES: List[Tuple[str, str]] = [
     ("26117", "Văn bản từng dính văn bản khác sau phần ký (Nhóm 2): Luật Thương mại 36/2005/QH11"),
     # Nhóm 3: Công nghệ / Giao dịch điện tử / Dữ liệu
     ("105007", "Văn bản thường (Nhóm 3 - Công nghệ/TMĐT): TT 04/2016/TT-BCT"),
-    ("136337", "Văn bản thường (Nhóm 3 - CNTT): TT 45/2015/TT-BTNMT"),
+    ("136337", "Văn bản thường (Nhóm 3 - CNTT): TT 45/2015/TT-BTNMT (phụ lục/mẫu sau phần ký)"),
     ("162126", "Văn bản thường (Nhóm 3 - Chuyển giao CN): TT 14/2023/TT-BKHCN"),
     # VBHN (file đính kèm / không hiển thị tình trạng hiệu lực)
     ("89fa0ef0-b245-11f1-887d-83005783852f", "VBHN (UUID, Nhóm 1): 04/VBHN-BKHCN"),
-    ("154197", "VBHN thiếu text trên repo (Nhóm 1): 01/VBHN-BKHCN"),
+    ("154197", "VBHN scan PDF không text layer (Nhóm 1): 01/VBHN-BKHCN"),
     # Bản quét qua OCR
     ("174351", "Văn bản bản quét qua OCR (Nhóm 2): 14/VBHN-BCT (41 trang, 35 uncertain tokens)"),
-    # Nguồn trống (needs_text)
-    ("167804", "Văn bản nguồn trống (Nhóm 2): 07/2024/QĐ-TTg"),
-    ("141690", "Văn bản nguồn trống (Nhóm 2): 35/2020/NĐ-CP"),
+    # Nguồn trống / kiểm tra fallback
+    ("167804", "Văn bản nguồn trống/API (Nhóm 2): 07/2024/QĐ-TTg"),
+    ("141690", "Văn bản nguồn trống/API (Nhóm 2): 35/2020/NĐ-CP"),
     # Trùng số ký hiệu (68-TT-LB)
     ("10954", "Văn bản trùng số ký hiệu - Bản chính (Nhóm 2): 68-TT-LB"),
     ("108863", "Văn bản trùng số ký hiệu - Bản trùng (Nhóm 2): 68-TT-LB"),
     # Ngoài phạm vi (kiểm chứng chặn không crawl / không vào chỉ mục)
     ("17057", "Ngoài phạm vi (Kế hoạch triển khai): 1985/2005/QĐ-BTP"),
+    # Supplemental pilot samples
+    ("176657", "VBHN bổ sung (empty_source): 11/VBHN-VPQH"),
+    ("165913", "Luật bổ sung (Nhóm 3 - Viễn thông): 20/2023/QH15"),
 ]
+
+_CYRILLIC_HOMOGLYPHS = str.maketrans({
+    "\u0410": "A", "\u0430": "a",
+    "\u0412": "B",
+    "\u0421": "C", "\u0441": "c",
+    "\u0415": "E", "\u0435": "e",
+    "\u041a": "K", "\u043a": "k",
+    "\u041c": "M",
+    "\u041d": "H",
+    "\u041e": "O", "\u043e": "o",
+    "\u0420": "P", "\u0440": "p",
+    "\u0422": "T",
+    "\u0425": "X", "\u0445": "x",
+})
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -84,9 +114,25 @@ def write_append_only(target_dir: Path, filename: str, content: bytes) -> Path:
     return target_path
 
 
+def _decode_js_and_html_entities(text: str) -> str:
+    """Decode literal JS unicode escapes (\\u0026, \\u003c, \\u003e) and HTML entities."""
+    s = (
+        text.replace("\\u0026", "&")
+        .replace("\\u003c", "<")
+        .replace("\\u003e", ">")
+        .replace("\\u0027", "'")
+        .replace("\\/", "/")
+    )
+    # Unescape twice in case of double-encoded entities like &amp;nbsp;
+    s = html_lib.unescape(html_lib.unescape(s))
+    return s
+
+
 def normalize_legal_text(raw_text: str) -> str:
-    """Apply declared normalization rules (v1.0): NFC, strip control chars, clean blank lines."""
-    txt = unicodedata.normalize("NFC", raw_text)
+    """Apply declared normalization rules (v1.1): decode entities, NFC, strip control chars, clean blank lines."""
+    txt = _decode_js_and_html_entities(raw_text)
+    txt = txt.replace("\xa0", " ")
+    txt = unicodedata.normalize("NFC", txt)
     txt = txt.replace("\r\n", "\n").replace("\r", "\n")
     # Remove ASCII control characters except \n and \t
     txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", txt)
@@ -97,13 +143,71 @@ def normalize_legal_text(raw_text: str) -> str:
     return txt
 
 
+def is_loading_or_boilerplate(text: str) -> bool:
+    """Detect vbpl.vn loading skeletons and portal boilerplate without legal body."""
+    stripped = text.strip()
+    if len(stripped) < 150:
+        return True
+    loading_markers = (
+        "Đang tải dữ liệu",
+        "Vui lòng chờ trong giây lát",
+        "Portal VBPL - Đang tải nội dung",
+    )
+    if any(m.lower() in stripped.lower() for m in loading_markers):
+        return True
+    if "CƠ SỞ DỮ LIỆU QUỐC GIA" in stripped and "Đơn vị chủ quản" in stripped and len(stripped) < 1200:
+        if not re.search(r"(?m)^\s*(?:Điều\s+\d+|1\.\s+)", stripped):
+            return True
+    return False
+
+
+def _normalize_doc_num_for_match(s: str) -> str:
+    s = unicodedata.normalize("NFC", s).translate(_CYRILLIC_HOMOGLYPHS).upper()
+    s = re.sub(r"\s+", "", s)
+    return s
+
+
+def has_doc_number(text: str, so_kh: str) -> bool:
+    """Check whether the document's Số ký hiệu appears in extracted/normalized text."""
+    target = _normalize_doc_num_for_match(so_kh)
+    if not target or target == "NAN":
+        return False
+    norm_txt = _normalize_doc_num_for_match(text)
+    return target in norm_txt
+
+
+def _is_appendix_or_form_header(text: str, sig_end: int, match_start: int, match_end: int) -> bool:
+    """Distinguish valid attached appendices/forms from a genuinely concatenated separate document."""
+    before_window = text[max(sig_end, match_start - 350):match_start]
+    after_window = text[match_end:min(len(text), match_end + 450)]
+
+    # Explicit appendix / form markers right before the national motto
+    if re.search(
+        r"(?im)(?:Phụ\s+lục|Mẫu\s*(?:số|\d+|[A-Z]{1,4}-\d+)|Biểu\s+mẫu|Kèm\s+theo\s+(?:Thông\s+tư|Nghị\s+định|Quyết\s+định|Luật))",
+        before_window,
+    ):
+        return True
+
+    # Standard form titles or placeholder date/number lines right after the motto
+    if re.search(
+        r"(?im)(?:ĐƠN\s+ĐỀ\s+NGHỊ|BÁO\s+CÁO|KẾ\s+HOẠCH|ĐỀ\s+BÀI|PHIẾU\s+|TỜ\s+KHAI|BIÊN\s+BẢN|DANH\s+SÁCH|BẢNG\s+)",
+        after_window,
+    ):
+        return True
+
+    if re.search(r"(?:ngày\s*[.…_]+\s*tháng|Số:\s*[.…_\s]+/[A-ZĐ0-9-]+)", after_window, re.I):
+        return True
+
+    return False
+
+
 def analyze_structure(text: str) -> Dict[str, Any]:
-    """Extract structural metrics and check for trailing text after signature."""
+    """Extract structural metrics and check for genuinely concatenated trailing documents after signature."""
     chapters = re.findall(r"(?m)^\s*Chương\s+[IVXLCDM0-9]+", text)
     articles = re.findall(r"(?m)^\s*Điều\s+(\d+[a-z]?)\b", text)
     clauses = re.findall(r"(?m)^\s*\d+\.\s+", text)
     points = re.findall(r"(?m)^\s*[a-zđ]\)\s+", text)
-    appendices = re.findall(r"(?im)^\s*Phụ\s+lục\b", text)
+    appendices = re.findall(r"(?im)^\s*(?:Phụ\s+lục|Mẫu\s+(?:số|\d+|[A-Z]{1,4}-\d+))\b", text)
 
     art_nums = []
     for a in articles:
@@ -123,14 +227,41 @@ def analyze_structure(text: str) -> Dict[str, Any]:
             if len(missing_or_dup) < 10:
                 missing_or_dup.append(f"miss:{m_num}")
 
-    sig_matches = list(re.finditer(r"(?im)(?:Nơi nhận:|KT\.\s*(?:BỘ TRƯỞNG|THỦ TƯỚNG)|TM\.\s*CHÍNH PHỦ|CHỦ TỊCH\s+QUỐC HỘI)", text))
+    sig_matches = list(
+        re.finditer(
+            r"(?im)(?:Nơi nhận:|KT\.\s*(?:BỘ TRƯỞNG|THỦ TƯỚNG)|TM\.\s*CHÍNH PHỦ|CHỦ TỊCH\s+QUỐC HỘI)",
+            text,
+        )
+    )
     has_sig = len(sig_matches) > 0
     trailing_after_sig = False
     if has_sig:
-        # Check if another full document header appears after the first signature block
-        after_first_sig = text[sig_matches[0].end():]
-        if re.search(r"CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", after_first_sig, re.I):
-            trailing_after_sig = True
+        sig_end = sig_matches[0].end()
+        after_first_sig = text[sig_end:]
+        in_appendix_section = False
+        for m in re.finditer(r"CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", after_first_sig, re.I):
+            abs_start = sig_end + m.start()
+            abs_end = sig_end + m.end()
+            # Once we've seen a Phụ lục / Mẫu header after signature, forms inside it belong to the same doc
+            between_sig_and_match = text[sig_end:abs_start]
+            if re.search(r"(?im)^\s*(?:Phụ\s+lục|Mẫu\s*(?:số|\d+|[A-Z]{1,4}-\d+))", between_sig_and_match):
+                in_appendix_section = True
+            if _is_appendix_or_form_header(text, sig_end, abs_start, abs_end):
+                in_appendix_section = True
+                continue
+            if in_appendix_section:
+                # Inside appendix section, only flag if a full separate Law/Decree/Circular with real date & number starts
+                after_win = text[abs_end:min(len(text), abs_end + 450)]
+                has_real_legal_doc = bool(
+                    re.search(r"(?m)^\s*(?:LUẬT|BỘ LUẬT|NGHỊ ĐỊNH|THÔNG TƯ|PHÁP LỆNH|NGHỊ QUYẾT)\b", after_win)
+                    and re.search(r"ngày\s+\d{1,2}\s+tháng\s+\d{1,2}\s+năm\s+\d{4}", after_win, re.I)
+                )
+                if has_real_legal_doc:
+                    trailing_after_sig = True
+                    break
+            else:
+                trailing_after_sig = True
+                break
 
     return {
         "num_chapters": len(chapters),
@@ -144,6 +275,23 @@ def analyze_structure(text: str) -> Dict[str, Any]:
         "has_signature_block": has_sig,
         "trailing_text_after_signature": trailing_after_sig,
     }
+
+
+def check_min_structure(struct: Dict[str, Any], loai_vb: str, norm_chars: int) -> Tuple[bool, Optional[str]]:
+    """Enforce minimum clause/article structure by document type."""
+    if norm_chars < 300:
+        return False, "norm_chars_below_300"
+    if struct["trailing_text_after_signature"]:
+        return False, "trailing_text_after_signature"
+
+    doc_type_norm = unicodedata.normalize("NFC", loai_vb).strip().lower()
+    if doc_type_norm in ("luật", "bộ luật", "nghị định"):
+        if struct["num_articles_main"] < 1:
+            return False, f"missing_articles_for_{doc_type_norm}"
+    else:
+        if struct["num_articles_main"] < 1 and struct["num_clauses"] < 2:
+            return False, f"insufficient_structure_for_{doc_type_norm or 'unknown'}"
+    return True, None
 
 
 class _TextExtractor(HTMLParser):
@@ -172,24 +320,35 @@ class _TextExtractor(HTMLParser):
 def _html_to_text(html_fragment: str) -> str:
     p = _TextExtractor()
     p.feed(html_fragment)
-    return re.sub(r"\n{2,}", "\n", "".join(p.chunks)).strip()
+    raw = re.sub(r"\n{2,}", "\n", "".join(p.chunks)).strip()
+    return _decode_js_and_html_entities(raw)
+
+
+def _strip_rsc_wrapper(js_payload: str) -> str:
+    """Strip Next.js self.__next_f.push([1,"..."]) wrapper and unescape JS string."""
+    s = js_payload.strip()
+    m = re.match(r'^self\.__next_f\.push\(\[\s*\d+\s*,\s*"(.*)"\s*\]\)\s*;?\s*$', s, re.S)
+    if m:
+        s = m.group(1)
+    s = (
+        s.replace("\\r\\n", "\n")
+        .replace("\\n", "\n")
+        .replace('\\"', '"')
+        .replace("\\t", " ")
+    )
+    return _decode_js_and_html_entities(s)
 
 
 def extract_vbpl_content(html_bytes: bytes) -> Tuple[str, str]:
     """Extract main legal document text from vbpl.vn HTML (Next.js RSC or classic)."""
-    html = html_bytes.decode("utf-8", errors="replace")
+    html_str = html_bytes.decode("utf-8", errors="replace")
 
     # 1. Try Next.js RSC script payloads containing full legal text
     candidates = []
-    for m in re.finditer(r"<script[^>]*>(.*?)</script>", html, re.S | re.I):
+    for m in re.finditer(r"<script[^>]*>(.*?)</script>", html_str, re.S | re.I):
         s = m.group(1)
         if "Điều 1" in s or "CỘNG HÒA XÃ HỘI" in s:
-            unescaped = (
-                s.replace("\\n", "\n")
-                .replace('\\"', '"')
-                .replace("\\u003c", "<")
-                .replace("\\u003e", ">")
-            )
+            unescaped = _strip_rsc_wrapper(s)
             txt = _html_to_text(unescaped)
             if len(txt) > 300:
                 candidates.append(txt)
@@ -198,11 +357,347 @@ def extract_vbpl_content(html_bytes: bytes) -> Tuple[str, str]:
         return max(candidates, key=len), "vbpl_nextjs_rsc"
 
     # 2. Fallback to full HTML body text
-    return _html_to_text(html), "vbpl_html_body"
+    return _html_to_text(html_str), "vbpl_html_body"
 
 
-def run_pilot():
-    master = pd.read_csv(MASTER_CSV, dtype={"ID": str})
+def fetch_vbpl_gateway_doc(doc_id: str) -> Tuple[Optional[Dict[str, Any]], Optional[int], Optional[str]]:
+    """Fetch document metadata, HTML content, and attachment names from vbpl.vn gateway API."""
+    url = f"{VBPL_GATEWAY_API}/qtdc/public/doc/{urllib.parse.quote(doc_id)}"
+    resp = requests.get(url, timeout=20, headers=HTTP_HEADERS)
+    ct = resp.headers.get("Content-Type")
+    if resp.status_code != 200:
+        return None, resp.status_code, ct
+    payload = resp.json()
+    return payload.get("data"), resp.status_code, ct
+
+
+def extract_pdf_text_and_pages(pdf_bytes: bytes) -> Tuple[str, Optional[int]]:
+    """Extract text layer and page count from PDF bytes using PyMuPDF."""
+    if pymupdf is None:
+        return "", None
+    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
+    try:
+        pages = len(doc)
+        text = "\n".join(page.get_text() for page in doc)
+        return text, pages
+    finally:
+        doc.close()
+
+
+def find_previous_manifest(doc_id: str, current_run_ts: str) -> Optional[Dict[str, Any]]:
+    """Find the most recent prior manifest.json for doc_id before current_run_ts."""
+    doc_dir = MANIFEST_ROOT / doc_id
+    if not doc_dir.exists():
+        return None
+    versions = sorted(
+        [p for p in doc_dir.iterdir() if p.is_dir() and p.name != current_run_ts and (p / "manifest.json").exists()]
+    )
+    if not versions:
+        return None
+    latest = versions[-1]
+    try:
+        return json.loads((latest / "manifest.json").read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def _process_single_doc(
+    doc_id: str,
+    reason: str,
+    row: pd.Series,
+    run_ts: str,
+    ocr_ids: set,
+) -> Tuple[Dict[str, Any], Dict[str, Any], Optional[Dict[str, Any]]]:
+    so_kh = str(row["Số ký hiệu"])
+    ten_vb = str(row["Tên văn bản"])
+    loai_vb = str(row["Loại văn bản"])
+    domain_label = str(row["Nhãn chính"]) if pd.notna(row["Nhãn chính"]) and str(row["Nhãn chính"]).strip() else str(row["Lĩnh vực"])
+    scope_status = str(row["scope_status"])
+    canonical_id = str(row["canonical_id"]).strip() if pd.notna(row["canonical_id"]) and str(row["canonical_id"]).strip() else None
+
+    is_uuid = "-" in doc_id
+    source_url = f"https://vbpl.vn/van-ban/chi-tiet/{doc_id}" if is_uuid else f"https://vbpl.vn/van-ban/noi-dung/{doc_id}"
+
+    ver_manifest_dir = MANIFEST_ROOT / doc_id / run_ts
+    ver_manifest_dir.mkdir(parents=True, exist_ok=True)
+    ver_raw_dir = RAW_ARCHIVE_ROOT / doc_id / run_ts
+
+    crawled_at = datetime.now(TZ).isoformat(timespec="seconds")
+    issues: List[str] = []
+    failure_reason: Optional[str] = None
+    raw_files_meta: List[Dict[str, Any]] = []
+    ext_sha: Optional[str] = None
+    norm_sha: Optional[str] = None
+    ext_chars = 0
+    norm_chars = 0
+    struct: Dict[str, Any] = {
+        "num_chapters": 0, "num_articles_main": 0, "first_article": None, "last_article": None,
+        "missing_or_duplicate_articles": [], "num_clauses": 0, "num_points": 0,
+        "num_appendices": 0, "has_signature_block": False, "trailing_text_after_signature": False,
+        "doc_number_found": False,
+    }
+    method_used: Optional[str] = None
+    hash_match = False
+    structure_ok = False
+    fallback_url: Optional[str] = None
+    source_http_status: Optional[int] = None
+    source_content_type: Optional[str] = None
+
+    if scope_status in ("out_of_scope", "duplicate"):
+        crawl_status = "not_started"
+        review_status = "pending_review"
+        failure_reason = f"Skipped crawl because scope_status={scope_status}"
+        issues.append(str(row["scope_reason"]))
+    else:
+        try:
+            resp = requests.get(source_url, timeout=25, headers=HTTP_HEADERS)
+            source_http_status = resp.status_code
+            source_content_type = resp.headers.get("Content-Type")
+            raw_bytes = resp.content
+            raw_sha = sha256_bytes(raw_bytes)
+            raw_path = write_append_only(ver_raw_dir, f"{doc_id}.html", raw_bytes)
+            raw_files_meta.append({
+                "path": str(raw_path).replace("\\", "/"),
+                "format": "html",
+                "size_bytes": len(raw_bytes),
+                "page_count": None,
+                "http_status": source_http_status,
+                "content_type": source_content_type,
+                "sha256": raw_sha,
+            })
+
+            extracted_txt, method_used = extract_vbpl_content(raw_bytes)
+
+            # Fallback to vbpl.vn gateway API when HTML is loading/placeholder or empty
+            if is_loading_or_boilerplate(extracted_txt):
+                gw_data, gw_status, gw_ct = fetch_vbpl_gateway_doc(doc_id)
+                if gw_data:
+                    doc_content_obj = gw_data.get("documentContent") or {}
+                    gw_html = doc_content_obj.get("content", "") if isinstance(doc_content_obj, dict) else ""
+                    if gw_data.get("hasContent") and gw_html and len(gw_html.strip()) > 200:
+                        gw_txt = _html_to_text(gw_html)
+                        if not is_loading_or_boilerplate(gw_txt):
+                            extracted_txt = gw_txt
+                            method_used = "vbpl_gateway_api_html"
+                            fallback_url = f"{VBPL_GATEWAY_API}/qtdc/public/doc/{doc_id}"
+                            gw_raw_path = write_append_only(ver_raw_dir, f"{doc_id}_api.html", gw_html.encode("utf-8"))
+                            gw_raw_sha = sha256_bytes(gw_html.encode("utf-8"))
+                            raw_files_meta.append({
+                                "path": str(gw_raw_path).replace("\\", "/"),
+                                "format": "html",
+                                "size_bytes": len(gw_html.encode("utf-8")),
+                                "page_count": None,
+                                "http_status": gw_status,
+                                "content_type": gw_ct,
+                                "sha256": gw_raw_sha,
+                            })
+
+                    # Fetch attached PDF/DOC if still loading/empty or if VBHN/scan doc has original PDF
+                    attach_name = gw_data.get("documentContentFileName") or gw_data.get("documentContentFileDocName")
+                    if attach_name and (is_loading_or_boilerplate(extracted_txt) or doc_id in ocr_ids or gw_data.get("isConsolidatedDocument")):
+                        dl_url = f"{VBPL_GATEWAY_API}/qtdc/public/doc/minio/buckets/vbpl/{urllib.parse.quote(doc_id)}/{urllib.parse.quote(attach_name)}/download"
+                        dl_resp = requests.get(dl_url, timeout=60, headers=HTTP_HEADERS)
+                        if dl_resp.status_code == 200 and len(dl_resp.content) > 0:
+                            dl_bytes = dl_resp.content
+                            dl_sha = sha256_bytes(dl_bytes)
+                            safe_name = re.sub(r'[<>:"/\\|?*]', "_", attach_name)
+                            dl_path = write_append_only(ver_raw_dir, safe_name, dl_bytes)
+                            ext_lower = Path(safe_name).suffix.lower().lstrip(".") or "bin"
+                            pdf_text = ""
+                            page_cnt: Optional[int] = None
+                            if ext_lower == "pdf":
+                                pdf_text, page_cnt = extract_pdf_text_and_pages(dl_bytes)
+                            raw_files_meta.append({
+                                "path": str(dl_path).replace("\\", "/"),
+                                "format": ext_lower,
+                                "size_bytes": len(dl_bytes),
+                                "page_count": page_cnt,
+                                "http_status": dl_resp.status_code,
+                                "content_type": dl_resp.headers.get("Content-Type"),
+                                "sha256": dl_sha,
+                            })
+                            if is_loading_or_boilerplate(extracted_txt) and len(pdf_text.strip()) >= 150:
+                                extracted_txt = pdf_text
+                                method_used = f"vbpl_attached_{ext_lower}_pymupdf"
+                                fallback_url = dl_url
+                            elif is_loading_or_boilerplate(extracted_txt):
+                                fallback_url = dl_url
+
+            # For OCR docs, check local OCR text when HTML/PDF text layer is insufficient
+            if doc_id in ocr_ids and len(extracted_txt.strip()) < 500:
+                local_txt_path = Path("data/raw_text") / (so_kh.replace("/", "_") + ".txt")
+                if local_txt_path.exists():
+                    extracted_txt = local_txt_path.read_text(encoding="utf-8", errors="replace")
+                    method_used = "EasyOCR_1.7.2_from_ocr_metadata"
+
+            # Verification Gate
+            if is_loading_or_boilerplate(extracted_txt):
+                crawl_status = "empty_source"
+                review_status = "pending_review"
+                has_pdf = any(f["format"] == "pdf" for f in raw_files_meta)
+                if has_pdf:
+                    failure_reason = "Attached PDF has no extractable text layer (scanned PDF needs OCR)"
+                    issues.append("scanned_pdf_needs_ocr")
+                else:
+                    failure_reason = "Source page returned loading placeholder or empty content"
+                    issues.append("empty_source_or_loading_placeholder")
+            else:
+                crawl_status = "crawled"
+                norm_txt = normalize_legal_text(extracted_txt)
+                ext_sha = sha256_text(extracted_txt)
+                norm_sha = sha256_text(norm_txt)
+                ext_chars = len(extracted_txt)
+                norm_chars = len(norm_txt)
+
+                (ver_manifest_dir / "extracted.txt").write_bytes(extracted_txt.encode("utf-8"))
+                (ver_manifest_dir / "normalized.txt").write_bytes(norm_txt.encode("utf-8"))
+                hash_match = all(sha256_bytes(Path(f["path"]).read_bytes()) == f["sha256"] for f in raw_files_meta)
+
+                struct = analyze_structure(norm_txt)
+                doc_num_ok = has_doc_number(norm_txt, so_kh)
+                struct["doc_number_found"] = doc_num_ok
+                min_struct_ok, struct_reason = check_min_structure(struct, loai_vb, norm_chars)
+                structure_ok = min_struct_ok and doc_num_ok
+
+                if doc_id in ocr_ids:
+                    review_status = "ocr_unverified"
+                    issues.append("ocr_unverified: awaiting independent human review of uncertain tokens & numbers")
+                elif struct["trailing_text_after_signature"]:
+                    review_status = "quarantined"
+                    issues.append("trailing_text_after_signature: detected another separate document after signature")
+                elif not doc_num_ok:
+                    review_status = "quarantined"
+                    issues.append(f"doc_number_mismatch: '{so_kh}' not found in extracted text")
+                elif not min_struct_ok:
+                    review_status = "quarantined"
+                    issues.append(f"structure_check_failed: {struct_reason}")
+                else:
+                    review_status = "verified"
+
+        except Exception as exc:
+            crawl_status = "failed"
+            review_status = "pending_review"
+            failure_reason = str(exc)
+            issues.append(f"exception:{type(exc).__name__}")
+
+    # Previous crawl comparison (compare normalized_sha256 / extracted_sha256 first so dynamic HTML tokens don't false-trigger source_changed)
+    prev_manifest = find_previous_manifest(doc_id, run_ts)
+    prev_ts = prev_manifest.get("crawled_at") if prev_manifest else None
+    prev_raw_files = (prev_manifest.get("raw_files") or []) if prev_manifest else []
+    prev_raw_sha = prev_raw_files[0].get("sha256") if prev_raw_files else None
+    prev_norm_sha = prev_manifest.get("normalized_sha256") if prev_manifest else None
+    prev_ext_sha = prev_manifest.get("extracted_sha256") if prev_manifest else None
+    curr_raw_sha = raw_files_meta[0].get("sha256") if raw_files_meta else None
+
+    if crawl_status != "crawled":
+        diff_status = "not_applicable"
+        diff_summary = failure_reason
+    elif prev_manifest is None or (prev_norm_sha is None and prev_raw_sha is None):
+        diff_status = "first_crawl"
+        diff_summary = "Lần crawl đầu tiên theo CRAWL_SPEC"
+    elif norm_sha and prev_norm_sha and norm_sha == prev_norm_sha:
+        diff_status = "unchanged"
+        if curr_raw_sha == prev_raw_sha:
+            diff_summary = f"Nội dung gốc và chuẩn hóa không đổi so với phiên bản {prev_ts}"
+        else:
+            diff_summary = f"normalized_sha256 không đổi so với phiên bản {prev_ts} (raw_sha256 khác do token động trên HTML)"
+    elif ext_sha and prev_ext_sha and ext_sha == prev_ext_sha:
+        diff_status = "unchanged"
+        diff_summary = f"extracted_sha256 không đổi so với phiên bản {prev_ts}"
+    elif curr_raw_sha and prev_raw_sha and curr_raw_sha == prev_raw_sha:
+        diff_status = "unchanged"
+        diff_summary = f"Nội dung gốc không đổi so với phiên bản {prev_ts}"
+    else:
+        diff_status = "source_changed"
+        diff_summary = f"Nội dung văn bản thay đổi so với phiên bản {prev_ts}"
+
+    in_pilot_index = (
+        scope_status == "in_scope"
+        and crawl_status == "crawled"
+        and review_status == "verified"
+        and hash_match
+        and structure_ok
+    )
+
+    manifest = {
+        "id": doc_id,
+        "canonical_id": canonical_id,
+        "source_fields": {
+            "ID": doc_id,
+            "Số ký hiệu": so_kh,
+            "Tên văn bản": ten_vb,
+            "Loại văn bản": loai_vb,
+            "Tình trạng hiệu lực": str(row["Tình trạng hiệu lực"]),
+        },
+        "domain_label": domain_label,
+        "source_url": source_url,
+        "fallback_url": fallback_url,
+        "source_http_status": source_http_status,
+        "source_content_type": source_content_type,
+        "raw_files": raw_files_meta,
+        "crawled_at": crawled_at,
+        "extracted_at": crawled_at if crawl_status == "crawled" else None,
+        "reviewed_at": crawled_at if review_status in ("verified", "quarantined") else None,
+        "extraction_method": method_used,
+        "extraction_tool_version": EXTRACTION_TOOL_VERSION,
+        "norm_version": NORM_VERSION,
+        "extracted_sha256": ext_sha,
+        "normalized_sha256": norm_sha,
+        "extracted_char_count": ext_chars,
+        "normalized_char_count": norm_chars,
+        "hash_match": hash_match,
+        "structure_ok": structure_ok,
+        "structure": struct,
+        "previous_crawl_timestamp": prev_ts,
+        "previous_raw_sha256": prev_raw_sha,
+        "diff_status": diff_status,
+        "diff_summary": diff_summary,
+        "scope_status": scope_status,
+        "crawl_status": crawl_status,
+        "review_status": review_status,
+        "in_pilot_index": in_pilot_index,
+        "failure_reason": failure_reason,
+        "issues": issues,
+    }
+
+    manifest_path = ver_manifest_dir / "manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    index_entry = None
+    if in_pilot_index:
+        index_entry = {
+            "id": doc_id,
+            "so_ky_hieu": so_kh,
+            "manifest_path": str(manifest_path).replace("\\", "/"),
+            "normalized_sha256": norm_sha,
+        }
+
+    result_row = {
+        "ID": doc_id,
+        "Số ký hiệu": so_kh,
+        "Nhãn mảng": domain_label,
+        "Lý do chọn mẫu": reason,
+        "scope_status": scope_status,
+        "crawl_status": crawl_status,
+        "review_status": review_status,
+        "raw_sha256": raw_files_meta[0]["sha256"][:12] if raw_files_meta else "-",
+        "extracted_sha256": ext_sha[:12] if ext_sha else "-",
+        "normalized_sha256": norm_sha[:12] if norm_sha else "-",
+        "num_articles_main": struct["num_articles_main"],
+        "trailing_after_sig": struct["trailing_text_after_signature"],
+        "diff_status": diff_status,
+        "in_pilot_index": in_pilot_index,
+        "issues": "; ".join(issues) if issues else "-",
+    }
+    return manifest, result_row, index_entry
+
+
+def run_pilot(
+    only_ids: Optional[List[str]] = None,
+    recrawl_id: Optional[str] = None,
+    update_master: bool = False,
+) -> None:
+    master = pd.read_csv(MASTER_CSV, dtype=str, keep_default_na=False)
     master["ID"] = master["ID"].str.strip()
     master_map = master.set_index("ID")
 
@@ -215,221 +710,52 @@ def run_pilot():
     run_ts = datetime.now(TZ).strftime("%Y%m%dT%H%M%S+0700")
     results_rows = []
     pilot_index_docs = []
+    latest_status_by_id: Dict[str, Tuple[str, str]] = {}
 
-    # Verify append-only overwrite rejection on a test path
+    # Verify append-only overwrite rejection on external raw archive
     test_dir = RAW_ARCHIVE_ROOT / "_append_only_test" / run_ts
     write_append_only(test_dir, "probe.txt", b"initial_version")
     overwrite_blocked = False
+    overwrite_error_msg = ""
     try:
         write_append_only(test_dir, "probe.txt", b"overwrite_attempt")
     except FileExistsError as e:
         overwrite_blocked = True
         overwrite_error_msg = str(e)
-    print(f"[APPEND-ONLY CHECK] Overwrite blocked = {overwrite_blocked} | {overwrite_error_msg}")
+    print(f"[APPEND-ONLY CHECK] Root={RAW_ARCHIVE_ROOT} | Overwrite blocked = {overwrite_blocked} | {overwrite_error_msg}")
 
-    for doc_id, reason in PILOT_SAMPLES:
+    samples = PILOT_SAMPLES
+    if only_ids:
+        only_set = set(only_ids)
+        samples = [s for s in PILOT_SAMPLES if s[0] in only_set]
+
+    for doc_id, reason in samples:
         if doc_id not in master_map.index:
-            print(f"[WARN] {doc_id} not in vbpl_master.csv")
+            print(f"[WARN] {doc_id} not in vbpl_master.csv; skipping gracefully.")
             continue
-
         row = master_map.loc[doc_id]
-        so_kh = str(row["Số ký hiệu"])
-        ten_vb = str(row["Tên văn bản"])
-        loai_vb = str(row["Loại văn bản"])
-        domain_label = str(row["Nhãn chính"]) if pd.notna(row["Nhãn chính"]) else str(row["Lĩnh vực"])
-        scope_status = str(row["scope_status"])
-        canonical_id = str(row["canonical_id"]) if pd.notna(row["canonical_id"]) and str(row["canonical_id"]).strip() else None
+        manifest, res_row, idx_entry = _process_single_doc(doc_id, reason, row, run_ts, ocr_ids)
+        results_rows.append(res_row)
+        latest_status_by_id[doc_id] = (manifest["crawl_status"], manifest["review_status"])
+        if idx_entry:
+            pilot_index_docs.append(idx_entry)
 
-        is_uuid = "-" in doc_id
-        source_url = f"https://vbpl.vn/van-ban/chi-tiet/{doc_id}" if is_uuid else f"https://vbpl.vn/van-ban/noi-dung/{doc_id}"
-
-        ver_manifest_dir = MANIFEST_ROOT / doc_id / run_ts
-        ver_manifest_dir.mkdir(parents=True, exist_ok=True)
-        ver_raw_dir = RAW_ARCHIVE_ROOT / doc_id / run_ts
-
-        crawled_at = datetime.now(TZ).isoformat(timespec="seconds")
-        issues: List[str] = []
-        failure_reason: Optional[str] = None
-        raw_files_meta = []
-        ext_sha = None
-        norm_sha = None
-        ext_chars = 0
-        norm_chars = 0
-        struct = {
-            "num_chapters": 0, "num_articles_main": 0, "first_article": None, "last_article": None,
-            "missing_or_duplicate_articles": [], "num_clauses": 0, "num_points": 0,
-            "num_appendices": 0, "has_signature_block": False, "trailing_text_after_signature": False,
-        }
-        method_used = None
-        hash_match = False
-        structure_ok = False
-
-        if scope_status in ("out_of_scope", "duplicate"):
-            crawl_status = "not_started"
-            review_status = "pending_review"
-            failure_reason = f"Skipped crawl because scope_status={scope_status}"
-            issues.append(str(row["scope_reason"]))
+    # Optional re-crawl pass on 1 doc to verify diff_status='unchanged'
+    if recrawl_id:
+        if recrawl_id not in master_map.index:
+            print(f"[WARN] recrawl_id={recrawl_id} not in vbpl_master.csv")
         else:
-            try:
-                resp = requests.get(source_url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
-                raw_bytes = resp.content
-                raw_sha = sha256_bytes(raw_bytes)
-                raw_path = write_append_only(ver_raw_dir, f"{doc_id}.html", raw_bytes)
-                raw_files_meta.append({
-                    "path": str(raw_path).replace("\\", "/"),
-                    "format": "html",
-                    "size_bytes": len(raw_bytes),
-                    "page_count": None,
-                    "sha256": raw_sha,
-                })
-
-                extracted_txt, method_used = extract_vbpl_content(raw_bytes)
-                # Check if OCR doc or empty source
-                if doc_id in ocr_ids:
-                    # For OCR docs, also check local raw_text if vbpl HTML only has PDF attachment
-                    local_txt_path = Path("data/raw_text") / (so_kh.replace("/", "_") + ".txt")
-                    if len(extracted_txt) < 500 and local_txt_path.exists():
-                        extracted_txt = local_txt_path.read_text(encoding="utf-8", errors="replace")
-                        method_used = "EasyOCR_1.7.2_from_ocr_metadata"
-
-                if len(extracted_txt.strip()) < 150 or "Tìm kiếm nâng cao" in extracted_txt[:200] and "Điều 1" not in extracted_txt:
-                    # Check if vbpl.vn had empty body
-                    if len(extracted_txt.strip()) < 150:
-                        crawl_status = "empty_source"
-                        review_status = "pending_review"
-                        failure_reason = "Source page returned empty or non-content text (<150 chars)"
-                        issues.append("empty_source")
-                    else:
-                        crawl_status = "crawled"
-                        norm_txt = normalize_legal_text(extracted_txt)
-                        ext_sha = sha256_text(extracted_txt)
-                        norm_sha = sha256_text(norm_txt)
-                        ext_chars = len(extracted_txt)
-                        norm_chars = len(norm_txt)
-
-                        (ver_manifest_dir / "extracted.txt").write_text(extracted_txt, encoding="utf-8")
-                        (ver_manifest_dir / "normalized.txt").write_text(norm_txt, encoding="utf-8")
-                        hash_match = (sha256_bytes(raw_path.read_bytes()) == raw_sha)
-                        struct = analyze_structure(norm_txt)
-                        structure_ok = not struct["trailing_text_after_signature"] and norm_chars > 150
-
-                        if doc_id in ocr_ids:
-                            review_status = "ocr_unverified"
-                            issues.append("ocr_unverified: awaiting independent human review of uncertain tokens & numbers")
-                        elif struct["trailing_text_after_signature"]:
-                            review_status = "quarantined"
-                            issues.append("trailing_text_after_signature: detected another document header after signature")
-                        elif not structure_ok:
-                            review_status = "quarantined"
-                            issues.append("structure_check_failed")
-                        else:
-                            review_status = "verified"
-                else:
-                    crawl_status = "crawled"
-                    norm_txt = normalize_legal_text(extracted_txt)
-                    ext_sha = sha256_text(extracted_txt)
-                    norm_sha = sha256_text(norm_txt)
-                    ext_chars = len(extracted_txt)
-                    norm_chars = len(norm_txt)
-
-                    (ver_manifest_dir / "extracted.txt").write_text(extracted_txt, encoding="utf-8")
-                    (ver_manifest_dir / "normalized.txt").write_text(norm_txt, encoding="utf-8")
-                    hash_match = (sha256_bytes(raw_path.read_bytes()) == raw_sha)
-                    struct = analyze_structure(norm_txt)
-                    structure_ok = not struct["trailing_text_after_signature"] and norm_chars > 150
-
-                    if doc_id in ocr_ids:
-                        review_status = "ocr_unverified"
-                        issues.append("ocr_unverified: awaiting independent human review of uncertain tokens & numbers")
-                    elif struct["trailing_text_after_signature"]:
-                        review_status = "quarantined"
-                        issues.append("trailing_text_after_signature: detected another document header after signature")
-                    elif not structure_ok:
-                        review_status = "quarantined"
-                        issues.append("structure_check_failed")
-                    else:
-                        review_status = "verified"
-            except Exception as exc:
-                crawl_status = "failed"
-                review_status = "pending_review"
-                failure_reason = str(exc)
-                issues.append(f"exception:{type(exc).__name__}")
-
-        # Check index gating
-        in_pilot_index = (
-            scope_status == "in_scope"
-            and crawl_status == "crawled"
-            and review_status == "verified"
-            and hash_match
-            and structure_ok
-        )
-
-        manifest = {
-            "id": doc_id,
-            "canonical_id": canonical_id,
-            "source_fields": {
-                "ID": doc_id,
-                "Số ký hiệu": so_kh,
-                "Tên văn bản": ten_vb,
-                "Loại văn bản": loai_vb,
-                "Tình trạng hiệu lực": str(row["Tình trạng hiệu lực"]),
-            },
-            "domain_label": domain_label,
-            "source_url": source_url,
-            "raw_files": raw_files_meta,
-            "crawled_at": crawled_at,
-            "extracted_at": crawled_at if crawl_status == "crawled" else None,
-            "reviewed_at": crawled_at if review_status in ("verified", "quarantined") else None,
-            "extraction_method": method_used,
-            "extraction_tool_version": EXTRACTION_TOOL_VERSION,
-            "norm_version": NORM_VERSION,
-            "extracted_sha256": ext_sha,
-            "normalized_sha256": norm_sha,
-            "extracted_char_count": ext_chars,
-            "normalized_char_count": norm_chars,
-            "hash_match": hash_match,
-            "structure_ok": structure_ok,
-            "structure": struct,
-            "previous_crawl_timestamp": None,
-            "previous_raw_sha256": None,
-            "diff_status": "first_crawl" if crawl_status == "crawled" else "not_applicable",
-            "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC" if crawl_status == "crawled" else failure_reason,
-            "scope_status": scope_status,
-            "crawl_status": crawl_status,
-            "review_status": review_status,
-            "in_pilot_index": in_pilot_index,
-            "failure_reason": failure_reason,
-            "issues": issues,
-        }
-
-        manifest_path = ver_manifest_dir / "manifest.json"
-        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-
-        if in_pilot_index:
-            pilot_index_docs.append({
-                "id": doc_id,
-                "so_ky_hieu": so_kh,
-                "manifest_path": str(manifest_path).replace("\\", "/"),
-                "normalized_sha256": norm_sha,
-            })
-
-        results_rows.append({
-            "ID": doc_id,
-            "Số ký hiệu": so_kh,
-            "Nhãn mảng": domain_label,
-            "Lý do chọn mẫu": reason,
-            "scope_status": scope_status,
-            "crawl_status": crawl_status,
-            "review_status": review_status,
-            "raw_sha256": raw_files_meta[0]["sha256"][:12] if raw_files_meta else "-",
-            "extracted_sha256": ext_sha[:12] if ext_sha else "-",
-            "normalized_sha256": norm_sha[:12] if norm_sha else "-",
-            "num_articles_main": struct["num_articles_main"],
-            "trailing_after_sig": struct["trailing_text_after_signature"],
-            "diff_status": manifest["diff_status"],
-            "in_pilot_index": in_pilot_index,
-            "issues": "; ".join(issues) if issues else "-",
-        })
+            time.sleep(1.1)
+            recrawl_ts = datetime.now(TZ).strftime("%Y%m%dT%H%M%S+0700")
+            row = master_map.loc[recrawl_id]
+            manifest, res_row, _ = _process_single_doc(
+                recrawl_id, f"Re-crawl pass ({recrawl_ts})", row, recrawl_ts, ocr_ids
+            )
+            print(
+                f"[RECRAWL CHECK] id={recrawl_id} ts={recrawl_ts} "
+                f"diff_status={manifest['diff_status']} prev_ts={manifest['previous_crawl_timestamp']}"
+            )
+            results_rows.append(res_row)
 
     # Write pilot_index.json and report CSV
     pilot_index_path = MANIFEST_ROOT / "pilot_index.json"
@@ -444,6 +770,16 @@ def run_pilot():
     df_res = pd.DataFrame(results_rows)
     df_res.to_csv("reports/pilot_crawl_report.csv", index=False, encoding="utf-8-sig")
 
+    if update_master and latest_status_by_id:
+        for idx, r in master.iterrows():
+            did = r["ID"]
+            if did in latest_status_by_id:
+                c_stat, r_stat = latest_status_by_id[did]
+                master.at[idx, "crawl_status"] = c_stat
+                master.at[idx, "review_status"] = r_stat
+        master.to_csv(MASTER_CSV, index=False, encoding="utf-8-sig")
+        print(f"[MASTER UPDATE] Updated crawl_status & review_status for {len(latest_status_by_id)} pilot docs in {MASTER_CSV}")
+
     print("\n=== PILOT CRAWL SUMMARY ===")
     print("crawl_status:\n", df_res["crawl_status"].value_counts())
     print("\nreview_status:\n", df_res["review_status"].value_counts())
@@ -451,8 +787,21 @@ def run_pilot():
     blocked = df_res[~df_res["in_pilot_index"]]
     print(f"Blocked from index: {len(blocked)}")
     print("\n=== RESULTS TABLE ===")
-    print(df_res[["ID", "Số ký hiệu", "scope_status", "crawl_status", "review_status", "num_articles_main", "trailing_after_sig", "in_pilot_index"]].to_string(index=False))
+    print(
+        df_res[
+            ["ID", "Số ký hiệu", "scope_status", "crawl_status", "review_status", "num_articles_main", "trailing_after_sig", "diff_status", "in_pilot_index"]
+        ].to_string(index=False)
+    )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Run VBPL pilot crawler")
+    parser.add_argument("--only", nargs="*", help="Only crawl specified document IDs")
+    parser.add_argument("--recrawl-id", help="Run a second crawl pass on 1 doc ID to test diff_status='unchanged'")
+    parser.add_argument("--update-master", action="store_true", help="Write back crawl_status & review_status to vbpl_master.csv")
+    args = parser.parse_args()
+    run_pilot(only_ids=args.only, recrawl_id=args.recrawl_id, update_master=args.update_master)
 
 
 if __name__ == "__main__":
-    run_pilot()
+    main()

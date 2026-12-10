@@ -24,4 +24,5 @@ data/legal_graph*.html
 data/legal_reference_graph.html
 data/corrupted_backup/
 data/evaluation/results/
+data/raw_archive/
 

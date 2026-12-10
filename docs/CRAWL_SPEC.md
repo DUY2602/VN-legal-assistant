@@ -12,8 +12,8 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
    - Bản ghi trùng: chọn 1 bản chính theo độ đầy đủ và nhất quán, ghi vào `data/metadata/dedup_log.csv` và giữ bản còn lại trỏ về `canonical_id` của bản chính.
 
 2. **Nơi lưu bản gốc, Cơ chế Append-only & Phân quyền:**
-   - Bản gốc (PDF/HTML) lưu ở **kho lưu trữ riêng của dự án** theo cấu trúc `<id>/<crawl_timestamp>/`, **chỉ thêm phiên bản (append-only), không sửa, không xóa**.
-   - **Cơ chế thực thi append-only:** Thư mục `<id>/<crawl_timestamp>/` chỉ được tạo mới theo timestamp UTC/ISO; script crawler kiểm tra tồn tại trước khi ghi (từ chối ghi đè nếu thư mục đã có) và lưu kèm `raw_sha256` vào manifest. Trên kho lưu trữ đám mây/Drive bật quyền không ghi đè (object versioning / restrict delete).
+   - Bản gốc (HTML/JSON/PDF/DOC) lưu ở **kho lưu trữ ngoài repo Git** tại đường dẫn mặc định `../VN-legal-raw-archive` (có thể cấu hình qua biến môi trường `RAW_ARCHIVE_ROOT`) theo cấu trúc `<id>/<crawl_timestamp>/`, **chỉ thêm phiên bản (append-only), không sửa, không xóa**.
+   - **Cơ chế thực thi append-only:** Thư mục `<id>/<crawl_timestamp>/` chỉ được tạo mới theo timestamp `+07:00` / ISO-8601; hàm `write_append_only` kiểm tra tồn tại và mở file ở chế độ exclusive (`"xb"`), ném `FileExistsError` từ chối ghi đè nếu file/phiên bản đã tồn tại, đồng thời lưu kèm `http_status`, `content_type`, `size_bytes`, `page_count` (nếu PDF) và `sha256` vào `raw_files` trong manifest. Trên kho lưu trữ đám mây/Drive bật quyền không ghi đè (object versioning / restrict delete).
    - **Phân quyền cụ thể (theo phân công nhóm):**
      - **Quyền thêm phiên bản (Write/Append):** **TV1 (Đoàn)** và **TV4 (Khang)**.
      - **Quyền đọc (Read-only):** Toàn bộ 5 thành viên (Đoàn, Trung, Duy, Khang, Thiên Anh).
@@ -42,10 +42,14 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
    - `not_started` → `crawled` (tải đủ 4 thành phần) | `empty_source` (nguồn trống) | `failed` (lỗi tải).
    - `crawled` → `verified` (đạt hash + cấu trúc, không phải OCR) | `ocr_unverified` (nguồn OCR) | `quarantined` (lỗi cấu trúc/dính văn bản).
    - `ocr_unverified` → `verified` (khi `reviewed_by != ocr_runner` xác nhận từ không chắc chắn & con số) | `quarantined` (nếu sai lệch nặng).
-   - **Điều kiện vào chỉ mục (Vector/Graph):** `scope_status == "in_scope"` AND `crawl_status == "crawled"` AND `review_status == "verified"` AND `hash_match == true` AND `structure_ok == true` (ngoại lệ khai báo rõ cho **Văn bản hợp nhất (VBHN)** không hiển thị tình trạng hiệu lực).
+   - **Điều kiện vào chỉ mục (Vector/Graph) & Cổng kiểm chứng (`verification gate`):**
+     - `scope_status == "in_scope"` AND `crawl_status == "crawled"` AND `review_status == "verified"` AND `hash_match == true` AND `structure_ok == true` (ngoại lệ khai báo rõ cho **Văn bản hợp nhất (VBHN)** không hiển thị tình trạng hiệu lực).
+     - **Chặn trang chờ/rỗng:** Từ chối mọi trang loading/placeholder (ví dụ chứa `"Đang tải dữ liệu"`, `"Vui lòng chờ trong giây lát"`, hoặc boilerplate cổng thông tin không có thân văn bản) và PDF bản quét chưa có lớp text/OCR (`empty_source` / `pending_review`).
+     - **Kiểm tra định danh & cấu trúc tối thiểu:** Bắt buộc `Số ký hiệu` (chuẩn hóa chữ cái tương đồng Kirin/khoảng trắng/gạch nối) xuất hiện trong văn bản trích xuất; yêu cầu cấu trúc tối thiểu theo `Loại văn bản` (Luật/Bộ luật/Pháp lệnh/Nghị định/VBHN: `>= 2 Điều` hoặc `>= 1 Điều` & `>= 2 Khoản`; Thông tư/Quyết định/Nghị quyết: `>= 1 Điều` hoặc `>= 2 Khoản`) trước khi đánh dấu `verified`.
+     - **Phân biệt phụ lục/biểu mẫu hợp lệ với dính văn bản:** Các mẫu `Phụ lục`, `Mẫu số`, `ĐƠN ĐỀ NGHỊ`, `BÁO CÁO`, `KẾ HOẠCH` sau phần ký thuộc cùng văn bản không bị gắn cờ `trailing_text_after_signature`.
 
 4. **Quy tắc chuẩn hóa Text:**
-   - Phép biến đổi được phép (ghi rõ `norm_version`, ví dụ `v1.0`): chuẩn hóa Unicode NFC, loại bỏ ký tự điều khiển (`\x00`–`\x08`, `\x0b`, `\x0c`, `\x0e`–`\x1f`), chuẩn hóa khoảng trắng thừa/dòng trống liên tiếp, gộp dòng ngắt giữa câu (không áp dụng tại đầu Chương/Mục/Điều/Khoản/Điểm), xóa header/footer lặp lại của trang PDF.
+   - Phép biến đổi được phép (ghi rõ `norm_version`, ví dụ `v1.0`): giải mã chuỗi thoát JS/RSC và thực thể HTML (`html.unescape`, không để sót `&nbsp;`, `&amp;`, `\u0026nbsp;`), chuẩn hóa Unicode NFC, loại bỏ ký tự điều khiển (`\x00`–`\x08`, `\x0b`, `\x0c`, `\x0e`–`\x1f`), chuẩn hóa khoảng trắng thừa/dòng trống liên tiếp, gộp dòng ngắt giữa câu (không áp dụng tại đầu Chương/Mục/Điều/Khoản/Điểm), xóa header/footer lặp lại của trang PDF.
    - **Bắt buộc giữ nguyên:** phụ lục, biểu mẫu, bảng biểu, chú thích, phần ký và dấu từ không chắc chắn (OCR).
    - **Cấm** gắn phần đầu tự tạo (metadata header nhân tạo) vào thân text chuẩn hóa.
 
@@ -71,7 +75,7 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
 
 Mỗi lần crawl một văn bản (khóa theo `vbpl.vn ID`, tạo thư mục phiên bản `<id>/<crawl_timestamp>/`, không ghi đè) phải sinh **4 thành phần**:
 
-1. **Bản gốc tải về:** lưu nguyên trạng tại kho lưu trữ dự án (`<storage_root>/<id>/<crawl_timestamp>/<filename>`).
+1. **Bản gốc tải về:** lưu nguyên trạng tại kho lưu trữ ngoài repo (`$RAW_ARCHIVE_ROOT/<id>/<crawl_timestamp>/<filename>`, mặc định `../VN-legal-raw-archive/<id>/<crawl_timestamp>/<filename>`), kèm bản JSON từ gateway API và file PDF/DOC đính kèm khi trang HTML rỗng/loading.
 2. **Text trích xuất (`<id>/<crawl_timestamp>/extracted.txt`):** raw text ngay sau bước extract.
 3. **Text chuẩn hóa (`<id>/<crawl_timestamp>/normalized.txt`):**
    - Chứa toàn văn của **đúng một** văn bản, không gắn phần đầu tự tạo, không chứa ký tự điều khiển.
