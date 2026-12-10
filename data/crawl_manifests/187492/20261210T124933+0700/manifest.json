@@ -1,0 +1,64 @@
+{
+  "id": "187492",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "187492",
+    "Số ký hiệu": "131/2025/QH15",
+    "Tên văn bản": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ số 131/2025/QH15",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/187492",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/187492/20261210T124933+0700/187492.html",
+      "format": "html",
+      "size_bytes": 197742,
+      "page_count": null,
+      "sha256": "f684820b2a5b9c2bdbe1cfb848bbc3d35be958992d2eee29759c184f4c5b79f1"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:33+07:00",
+  "extracted_at": "2026-12-10T12:49:33+07:00",
+  "reviewed_at": "2026-12-10T12:49:33+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "eada530e7d5ce90cfc8bb8fbc41929143a1563bf77e24a2a0348af4c3b5347ca",
+  "normalized_sha256": "cd76111468eaaed14a507b5d0e0697511e4875bc194884bc38056ad939dd2c93",
+  "extracted_char_count": 58801,
+  "normalized_char_count": 57479,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "miss:4",
+      "miss:5",
+      "miss:6",
+      "miss:7",
+      "miss:8",
+      "miss:9",
+      "miss:10"
+    ],
+    "num_clauses": 128,
+    "num_points": 91,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,10 +1,11 @@
+import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 
 export default function Modal({ open, title, onClose, children, maxWidth = 'max-w-lg' }) {
   if (!open) return null;
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+  return createPortal(
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-6 sm:p-10">
       <div
         className="fixed inset-0 bg-slate-900/50 backdrop-blur-xs"
         onClick={onClose}
@@ -25,6 +26,7 @@ export default function Modal({ open, title, onClose, children, maxWidth = 'max-
         </div>
         <div className="max-h-[80vh] overflow-y-auto px-5 py-4">{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

@@ -1,0 +1,4 @@
+﻿id,field,old_value,new_value,reason,changed_at
+186984,Số ký hiệu,06/2026/TT-BTС,06/2026/TT-BTC,Thay ký tự Kirin U+0421 (С) bằng C Latinh,2026-12-10T12:39:40+07:00
+186984,filename (data/raw_text),06_2026_TT-BTС.txt,06_2026_TT-BTC.txt,Thay ký tự Kirin U+0421 (С) bằng C Latinh trong tên file,2026-12-10T12:39:40+07:00
+186984,filename (data/unlabelled_files),06_2026_TT-BTС.txt,06_2026_TT-BTC.txt,Thay ký tự Kirin U+0421 (С) bằng C Latinh trong tên file,2026-12-10T12:39:40+07:00
