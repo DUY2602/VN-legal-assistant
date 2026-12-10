@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-10T14:31:09+07:00",
+  "batch_name": "batch4",
+  "total_batch_docs": 30,
+  "indexed_count": 26,
+  "documents": [
+    {
+      "id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "manifest_path": "data/crawl_manifests/179252/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "05179c9dfa71e2c6ac82c7b26b8966b3d613d02f4398e7d96a9e2f28765e878d"
+    },
+    {
+      "id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "manifest_path": "data/crawl_manifests/187276/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "01979da56f73f6597ffb1ebd4fa57b9150c0505eca9f0fbbaae5ce9af8912b3c"
+    },
+    {
+      "id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "manifest_path": "data/crawl_manifests/170010/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "fe90294f8e52c329c3bece1fda366ec7753451244966493e945cd49fc6afbf7a"
+    },
+    {
+      "id": "150947",
+      "so_ky_hieu": "20/2021/TT-BTTTT",
+      "manifest_path": "data/crawl_manifests/150947/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "2e6ee35b3ad15af5ac29ddbd3a093fdd4e1509a0bf8a9170129c73e02886fcf5"
+    },
+    {
+      "id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "manifest_path": "data/crawl_manifests/147143/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "7e7ccb0ca13fc8a06e000050a7844ddb0c61928ed842fcd16b0709e596556ff0"
+    },
+    {
+      "id": "30426",
+      "so_ky_hieu": "09/2013/TT-BTTTT",
+      "manifest_path": "data/crawl_manifests/30426/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "5b2323aab13e58f8f10fe3737e21c96ce4d7d69c21dd4b22617bc481c79d3d5f"
+    },
+    {
+      "id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "manifest_path": "data/crawl_manifests/25653/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "ee8e04eb0f8fd96968df0c4c8f52ac619acf10861a6570b74eb6cb2981dcc772"
+    },
+    {
+      "id": "23586",
+      "so_ky_hieu": "07/2000/NQ-CP",
+      "manifest_path": "data/crawl_manifests/23586/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "af8543e873b57b2211d4a5f32fed83b8eb4b2390338d7957775099a9ddfa343b"
+    },
+    {
+      "id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "manifest_path": "data/crawl_manifests/180820/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "900c79bedfbc070a9110ff560bf6b6aa45bf039e71f6cc95c7182793e91ea402"
+    },
+    {
+      "id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "manifest_path": "data/crawl_manifests/146205/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "dc73c78d634e35ebe518fdb42482478d7ec27aced726081a3f4982c0170cc4f0"
+    },
+    {
+      "id": "131266",
+      "so_ky_hieu": "124/2018/NĐ-CP",
+      "manifest_path": "data/crawl_manifests/131266/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "954a0f04aaa880184624b85b140737cf9836e9a8219caf3fbe6285269de81ad4"
+    },
+    {
+      "id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "manifest_path": "data/crawl_manifests/128068/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "3bfd6d31db97178a7f254df4b40b09ce8e1823639472e1bbdb062ff78138785e"
+    },
+    {
+      "id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "manifest_path": "data/crawl_manifests/121554/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "ca76eb020c76e4b4a6a20e6dd477c2dc4c99ee0900828df8ddfcf93c56282fc1"
+    },
+    {
+      "id": "153920",
+      "so_ky_hieu": "01/2017/NQ-HĐTP",
+      "manifest_path": "data/crawl_manifests/153920/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "b2e9be8c4b5cb2aadfc76c33d5e639ea666aa5256032ba14d8c073d37e893078"
+    },
+    {
+      "id": "153919",
+      "so_ky_hieu": "04/2016/NQ-HĐTP",
+      "manifest_path": "data/crawl_manifests/153919/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "a1520a214b2b7a35581686e19a59fa3a9bf53021e5a127930927fc9019174348"
+    },
+    {
+      "id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "manifest_path": "data/crawl_manifests/119163/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "bce88e7f73ac0516a8059dc1083c5ef00c26183a47fd555dc40d4aa3b3bcf314"
+    },
+    {
+      "id": "121224",
+      "so_ky_hieu": "02/2016/NQ-HĐTP",
+      "manifest_path": "data/crawl_manifests/121224/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "efd6f02e6423f0ed8c2a89e7150cef3f369efa7bf806b7e2a96cf185cc8c0ce1"
+    },
+    {
+      "id": "153918",
+      "so_ky_hieu": "103/2015/QH13",
+      "manifest_path": "data/crawl_manifests/153918/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "05cdeceec182677f9b7a89f287cc3ff493af030913cdca498c4774a247b84fe2"
+    },
+    {
+      "id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "manifest_path": "data/crawl_manifests/36685/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "dfc21dbef1a1c4e9e620ff8f74d5e50a6ea99bbdd8b96527c38658608c05bfeb"
+    },
+    {
+      "id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "manifest_path": "data/crawl_manifests/126384/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "70401bc49cb83fcd336fd645d95912e4e0d8eeb7faef1cf0e6bb8f48f9ae64f4"
+    },
+    {
+      "id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "manifest_path": "data/crawl_manifests/37334/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "b3a9403209f6fece4e85d0ce6786eb3d41888818af810b48d488909f5829bc84"
+    },
+    {
+      "id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "manifest_path": "data/crawl_manifests/27892/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "fb39959d4fb65ee7a542ab0dbb7437095f14041e28aebaa837e5dd9ee5b446cd"
+    },
+    {
+      "id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "manifest_path": "data/crawl_manifests/27260/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "77fd71d17803b5ba8a11cc3eb3a99c0f96f905e63f7b46500d2deab30cc2333b"
+    },
+    {
+      "id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "manifest_path": "data/crawl_manifests/26687/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "5b38860c3760dc76873587eff6c8fe2fc0290ad0d2a12972eda6032f1196e905"
+    },
+    {
+      "id": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "manifest_path": "data/crawl_manifests/26675/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "0286061c96d0156ea42de6631451acfcecc8533ce316ede0f8a0261b13e320c2"
+    },
+    {
+      "id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "manifest_path": "data/crawl_manifests/15659/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "e44d6d7d85fb9f3969ee0700cf284b960b7b129b464e0ac052c11ca8463563dc"
+    }
+  ]
+}

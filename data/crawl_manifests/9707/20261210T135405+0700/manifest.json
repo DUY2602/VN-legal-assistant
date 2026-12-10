@@ -37,7 +37,7 @@
   ],
   "crawled_at": "2026-12-10T13:54:30+07:00",
   "extracted_at": "2026-12-10T13:54:30+07:00",
-  "reviewed_at": "2026-12-10T13:54:30+07:00",
+  "reviewed_at": "2026-12-10T14:28:06+07:00",
   "extraction_method": "vbpl_gateway_api_html",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -83,11 +83,16 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "structure_check_failed: insufficient_structure_for_nghị quyết",
   "issues": [
     "doc_number_mismatch_alt_id_verified: 'Không số' not found; verified via title='về việc thi hành bộ luật dân sự', authority=['Quốc hội'], date='ngày 28 tháng 10 năm 1995'",
     "structure_check_failed: insufficient_structure_for_nghị quyết"
-  ]
+  ],
+  "manual_override": {
+    "approved_by": "Team/Client Review",
+    "approved_at": "2026-12-10T14:28:06+07:00",
+    "evidence": "Định danh rõ, cấu trúc cũ theo mục đánh số, không theo Điều; không sửa text."
+  }
 }

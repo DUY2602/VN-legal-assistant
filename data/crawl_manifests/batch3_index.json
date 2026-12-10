@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T13:56:06+07:00",
+  "generated_at": "2026-12-10T14:28:06+07:00",
   "batch_name": "batch3",
   "total_batch_docs": 30,
-  "indexed_count": 20,
+  "indexed_count": 23,
   "documents": [
     {
       "id": "16748",
@@ -123,6 +123,24 @@
       "so_ky_hieu": "71/2025/QH15",
       "manifest_path": "data/crawl_manifests/179989/20261210T135405+0700/manifest.json",
       "normalized_sha256": "c2e5792bb92560a72227006f2579aa62de726431f4409628ec94e8086b171d7f"
+    },
+    {
+      "id": "109502",
+      "so_ky_hieu": "139/1998/TTLT-BTC-KHCNMT",
+      "manifest_path": "data/crawl_manifests/109502/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "3669db41dec6a2a45453a3e464ba8f106ea18176a1988eb0e13b09a7a4df1574"
+    },
+    {
+      "id": "9707",
+      "so_ky_hieu": "Không số",
+      "manifest_path": "data/crawl_manifests/9707/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "164f80dc3d47773b595578d6e2d1a5e187c02812e516518e7a6c98ade128084e"
+    },
+    {
+      "id": "128988",
+      "so_ky_hieu": "07/VBHN-BKHCN",
+      "manifest_path": "data/crawl_manifests/128988/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "c8c9b4f69e793a08a9a40a5ba4fbdd9e99f00b5c87d58b09300938effd8e8927"
     }
   ]
 }

@@ -37,7 +37,7 @@
   ],
   "crawled_at": "2026-12-10T13:55:12+07:00",
   "extracted_at": "2026-12-10T13:55:12+07:00",
-  "reviewed_at": "2026-12-10T13:55:12+07:00",
+  "reviewed_at": "2026-12-10T14:28:06+07:00",
   "extraction_method": "vbpl_attached_pdf_pymupdf",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -94,10 +94,15 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "doc_number_mismatch: '07/VBHN-BKHCN' not found in extracted text (alt_id missing: title, date)",
   "issues": [
     "doc_number_mismatch: '07/VBHN-BKHCN' not found in extracted text (alt_id missing: title, date)"
-  ]
+  ],
+  "manual_override": {
+    "approved_by": "Team/Client Review",
+    "approved_at": "2026-12-10T14:28:06+07:00",
+    "evidence": "Toàn văn là nội dung hợp nhất của Thông tư 01/2007/TT-BKHCN, thiếu dòng số VBHN trong text; số VBHN lấy từ bản ghi nguồn; không sửa text."
+  }
 }

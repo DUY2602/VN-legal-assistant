@@ -1,0 +1,86 @@
+{
+  "id": "147587",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "147587",
+    "Số ký hiệu": "02/2020/NQ-HĐTP",
+    "Tên văn bản": "Nghị quyết số 02/2020/NQ-HĐTP Hướng dẫn áp dụng một số quy định về các biện pháp khẩn cấp tạm thời của Bộ luật Tố tụng dân sự",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Ngày ban hành": "2020-09-24",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/147587",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/147587/20261210T142958+0700/147587.html",
+      "format": "html",
+      "size_bytes": 135686,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2d2910c8a0a81d1cffa24ea092dce58fc5d7f0133d84d0f5efb958cee9ce7aa5"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:30:33+07:00",
+  "extracted_at": "2026-12-10T14:30:33+07:00",
+  "reviewed_at": "2026-12-10T14:30:33+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "aef97915607dd0cea5924c78a3d47c3fda82a9df9f97563400011d5f09886e35",
+  "normalized_sha256": "1924cfdced5079e3a59a2f50e15a682276847532a5d62546df2b5e60d690d1ef",
+  "extracted_char_count": 17018,
+  "normalized_char_count": 16888,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 8,
+    "first_article": "1",
+    "last_article": "8",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 22,
+    "num_points": 80,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 22,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": false,
+      "matched_title": null,
+      "authority_ok": true,
+      "matched_authorities": [
+        "Tòa án nhân dân tối cao"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "24/09/2020",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '02/2020/NQ-HĐTP' not found in extracted text (alt_id missing: title, date)",
+  "issues": [
+    "doc_number_mismatch: '02/2020/NQ-HĐTP' not found in extracted text (alt_id missing: title, date)"
+  ]
+}

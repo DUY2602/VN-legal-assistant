@@ -1,0 +1,95 @@
+{
+  "id": "152248",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "152248",
+    "Số ký hiệu": "1/VBHN-BTTTT",
+    "Tên văn bản": "Văn bản hợp nhất số 1/VBHN-BTTTT V/v hợp nhất Thông tư 20/2021/TT-BTTTT và Thông tư số 09/2013/TT-BTTTT ban hành Danh mục sản phẩm phần mềm và phần cứng, điện tử",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Ngày ban hành": "2022-01-06",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/152248",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/152248/01VBHN.PDF/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/152248/20261210T142958+0700/152248.html",
+      "format": "html",
+      "size_bytes": 87344,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "aea807a97815dfe21c7dd23f57a6d36ab8154e16d61b3416b24120ca40d327d8"
+    },
+    {
+      "path": "../VN-legal-raw-archive/152248/20261210T142958+0700/01VBHN.PDF",
+      "format": "pdf",
+      "size_bytes": 4133103,
+      "page_count": 18,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "a55b276aef2d18f64b99ba45acf029a8485bf0f0aa097b92fb7453529520995c"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:30:12+07:00",
+  "extracted_at": "2026-12-10T14:30:12+07:00",
+  "reviewed_at": "2026-12-10T14:30:12+07:00",
+  "extraction_method": "vbpl_attached_pdf_pymupdf",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "0d1000c6af60f7c746d7e8edb6229ae814b1f4ec4e67482267b51f5ff7f1f1b9",
+  "normalized_sha256": "3df911228c833f30b8eb4e5f69e3a2d6f0765ad4aec7b80a2c9064fb85350478",
+  "extracted_char_count": 30479,
+  "normalized_char_count": 28967,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 9,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 1,
+    "num_numbered_sections": 9,
+    "has_signature_block": false,
+    "has_clear_ending": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": false,
+      "matched_title": null,
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Thông tin và Truyền thông"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "06/01/2022",
+      "matched_date": "06/01/2022"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title)",
+  "issues": [
+    "doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title)"
+  ]
+}

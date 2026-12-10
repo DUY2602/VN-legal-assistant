@@ -1,0 +1,95 @@
+{
+  "id": "23586",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "23586",
+    "Số ký hiệu": "07/2000/NQ-CP",
+    "Tên văn bản": "Nghị quyết số 07/2000/NQ-CP Về xây dựng và phát triển công nghiệp phần mềm giai đoạn 2000 - 2005",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Chính phủ",
+    "Ngày ban hành": "2000-06-05",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/23586",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/23586",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/23586/20261210T142958+0700/23586.html",
+      "format": "html",
+      "size_bytes": 116549,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "6a80e0be7952d251812d348637264fcec1f587a4768ad22b6959f8732445e645"
+    },
+    {
+      "path": "../VN-legal-raw-archive/23586/20261210T142958+0700/23586_api.html",
+      "format": "html",
+      "size_bytes": 27781,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "9d4bcf2175d294f35828cac56edef065373859a7550b3bcddda0ee1ada99d24c"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:30:25+07:00",
+  "extracted_at": "2026-12-10T14:30:25+07:00",
+  "reviewed_at": "2026-12-10T14:30:25+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "4a66d7d5adf8426ef66494dbdb6df39d2e99430a92532703cc49ad175f6318c6",
+  "normalized_sha256": "af8543e873b57b2211d4a5f32fed83b8eb4b2390338d7957775099a9ddfa343b",
+  "extracted_char_count": 10589,
+  "normalized_char_count": 10537,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 8,
+    "num_points": 3,
+    "num_appendices": 0,
+    "num_roman_sections": 3,
+    "num_numbered_sections": 8,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "nghị quyết về xây dựng và phát triển công nghiệp phần mềm giai đọan 2000 2005",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Chính phủ"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "05/06/2000",
+      "matched_date": "ngày 05 tháng 6 năm 2000"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: '07/2000/NQ-CP' not found; verified via title='nghị quyết về xây dựng và phát triển công nghiệp phần mềm giai đọan 2000 2005', authority=['Chính phủ'], date='ngày 05 tháng 6 năm 2000'"
+  ]
+}

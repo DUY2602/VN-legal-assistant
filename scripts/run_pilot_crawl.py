@@ -453,6 +453,155 @@ def verify_alternative_identity(
     return all_ok, evidence
 
 
+def _is_vbhn_document(so_kh: str, loai_vb: str = "") -> bool:
+    """Detect whether a document is a Văn bản hợp nhất (VBHN)."""
+    if "VBHN" in _normalize_doc_num_for_match(so_kh or ""):
+        return True
+    loai_norm = _normalize_vn_for_identity(loai_vb or "")
+    return "văn bản hợp nhất" in loai_norm or "vbhn" in loai_norm
+
+
+def _extract_vbhn_underlying_title_candidates(ten_vb: str, so_kh: str) -> List[str]:
+    """Derive underlying original document title candidates from VBHN metadata without stripping internal doc numbers."""
+    raw = unicodedata.normalize("NFC", ten_vb or "").strip()
+    if not raw or raw.lower() == "nan":
+        return []
+
+    cleaned = raw
+    # Strip only leading "Văn bản hợp nhất [số <so_kh>]" prefix, preserving internal doc references (e.g. Nghị định số 103/2006/NĐ-CP)
+    cleaned = re.sub(r"^\s*văn\s+bản\s+hợp\s+nhất\s*", "", cleaned, flags=re.I)
+    if so_kh and so_kh.lower() != "nan":
+        cleaned = re.sub(r"^\s*số\s+" + re.escape(so_kh.strip()) + r"\b", "", cleaned, flags=re.I)
+        cleaned = re.sub(r"^\s*" + re.escape(so_kh.strip()) + r"\b", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"^\s*số\s+\d+/VBHN[\w\-]*\b", "", cleaned, flags=re.I)
+    cleaned = cleaned.strip(" :-–—")
+
+    candidates: List[str] = []
+    norm_full = _normalize_vn_for_identity(cleaned)
+    if len(norm_full) >= 10:
+        candidates.append(norm_full)
+
+    for prefix in (
+        "về việc ",
+        "về ",
+        "thông tư liên tịch ",
+        "thông tư ",
+        "nghị định ",
+        "quyết định ",
+        "pháp lệnh ",
+        "bộ luật ",
+        "luật ",
+        "nghị quyết ",
+    ):
+        if norm_full.startswith(prefix):
+            stripped = norm_full[len(prefix):].strip()
+            if len(stripped) >= 10 and stripped not in candidates:
+                candidates.append(stripped)
+                for sub_pref in ("về việc ", "về "):
+                    if stripped.startswith(sub_pref) and len(stripped[len(sub_pref):].strip()) >= 10:
+                        sub = stripped[len(sub_pref):].strip()
+                        if sub not in candidates:
+                            candidates.append(sub)
+    return candidates
+
+
+def verify_vbhn_source_identity(
+    norm_txt: str,
+    ten_vb: str,
+    co_quan: str,
+    so_kh: str = "",
+    loai_vb: str = "",
+) -> Tuple[bool, Dict[str, Any]]:
+    """
+    VBHN rule when the VBHN document number is omitted from the consolidated text:
+    Accept identity from the source record when the extracted text matches the underlying
+    original document title/content (e.g. Thông tư/Nghị định gốc) and issuing authority.
+    """
+    is_vbhn = _is_vbhn_document(so_kh, loai_vb)
+    if not is_vbhn:
+        return False, {"is_vbhn": False, "verified": False}
+
+    norm_body = _normalize_vn_for_identity(norm_txt)
+    norm_head = _normalize_vn_for_identity(norm_txt[:5000])
+
+    # 1. Underlying original document title check
+    title_candidates = _extract_vbhn_underlying_title_candidates(ten_vb, so_kh)
+    matched_title: Optional[str] = None
+    for cand in title_candidates:
+        if cand in norm_body:
+            matched_title = cand
+            break
+    if matched_title is None:
+        head_words = set(norm_head.split())
+        for cand in title_candidates:
+            cand_words = cand.split()
+            if len(cand_words) >= 6:
+                overlap = sum(1 for w in cand_words if w in head_words) / len(cand_words)
+                if overlap >= 0.85:
+                    matched_title = cand
+                    break
+    title_ok = matched_title is not None
+
+    # 2. Underlying consolidated/original document content cue
+    head_raw = norm_txt[:5000]
+    has_consolidation_cue = bool(
+        re.search(
+            r"(?i)(?:được\s+sửa\s+đổi,\s*bổ\s+sung\s+bởi|văn\s+bản\s+hợp\s+nhất|hợp\s+nhất\s+(?:thông\s+tư|nghị\s+định|luật|bộ\s+luật|pháp\s+lệnh|quyết\s+định))",
+            head_raw,
+        )
+    )
+    has_underlying_doc_ref = bool(
+        re.search(
+            r"(?im)^\s*(?:THÔNG\s+TƯ|NGHỊ\s+ĐỊNH|LUẬT|BỘ\s+LUẬT|QUYẾT\s+ĐỊNH|PHÁP\s+LỆNH|NGHỊ\s+QUYẾT)\b",
+            head_raw,
+        )
+        and re.search(
+            r"(?i)(?:Thông\s+tư|Nghị\s+định|Luật|Bộ\s+luật|Quyết\s+định|Pháp\s+lệnh|Nghị\s+quyết)\s+số\s+\d+[\w/\-.]+",
+            head_raw,
+        )
+    )
+    underlying_content_ok = has_consolidation_cue or has_underlying_doc_ref
+
+    # 3. Issuing authority check (if metadata has co_quan)
+    raw_agencies = [
+        a.strip()
+        for a in re.split(r"[;]", unicodedata.normalize("NFC", co_quan or ""))
+        if a.strip() and a.strip().lower() != "nan"
+    ]
+    matched_agencies: List[str] = []
+    missing_agencies: List[str] = []
+    for ag in raw_agencies:
+        ag_norm = _normalize_vn_for_identity(ag)
+        variants = [ag_norm]
+        for lead in ("viện trưởng ", "chánh án ", "bộ trưởng ", "thủ trưởng "):
+            if ag_norm.startswith(lead):
+                variants.append(ag_norm[len(lead):].strip())
+        for v in list(variants):
+            for alias in _AGENCY_NAME_ALIASES.get(v, ()):
+                if alias not in variants:
+                    variants.append(alias)
+        if any(v and v in norm_body for v in variants):
+            matched_agencies.append(ag)
+        else:
+            missing_agencies.append(ag)
+    authority_ok = (len(raw_agencies) == 0) or (len(missing_agencies) == 0)
+
+    verified = is_vbhn and title_ok and underlying_content_ok and authority_ok
+    evidence = {
+        "is_vbhn": True,
+        "verified": verified,
+        "title_ok": title_ok,
+        "matched_title": matched_title,
+        "underlying_content_ok": underlying_content_ok,
+        "has_consolidation_cue": has_consolidation_cue,
+        "has_underlying_doc_ref": has_underlying_doc_ref,
+        "authority_ok": authority_ok,
+        "matched_authorities": matched_agencies,
+        "missing_authorities": missing_agencies,
+    }
+    return verified, evidence
+
+
 def _is_appendix_or_form_header(text: str, sig_end: int, match_start: int, match_end: int) -> bool:
     """Distinguish valid attached appendices/forms from a genuinely concatenated separate document."""
     before_window = text[max(sig_end, match_start - 350):match_start]
@@ -485,6 +634,11 @@ def analyze_structure(text: str) -> Dict[str, Any]:
     clauses = re.findall(r"(?m)^\s*\d+\.\s+", text)
     points = re.findall(r"(?m)^\s*[a-zđ]\)\s+", text)
     appendices = re.findall(r"(?im)^\s*(?:Phụ\s+lục|Mẫu\s+(?:số|\d+|[A-Z]{1,4}-\d+))\b", text)
+    roman_sections = re.findall(
+        r"(?m)^\s*(?:(?:Mục|Phần)\s+)?(?:(?:X{1,3}(?:IX|IV|V?I{0,3}))|(?:IX|IV|VI{0,3}|I{1,3}))[./\-:]\s+\S",
+        text,
+    )
+    numbered_sections = re.findall(r"(?m)^\s*\d+(?:\.\d+)*\s*[./\-]\s+\S", text)
 
     art_nums = []
     for a in articles:
@@ -506,11 +660,18 @@ def analyze_structure(text: str) -> Dict[str, Any]:
 
     sig_matches = list(
         re.finditer(
-            r"(?im)(?:Nơi nhận:|KT\.\s*(?:BỘ TRƯỞNG|THỦ TƯỚNG)|TM\.\s*CHÍNH PHỦ|CHỦ TỊCH\s+QUỐC HỘI)",
+            r"(?im)(?:Nơi nhận\s*:|KT[./]\s*(?:BỘ TRƯỞNG|THỦ TƯỚNG)|TM[./]\s*CHÍNH PHỦ|CHỦ TỊCH\s+QUỐC HỘI)",
             text,
         )
     )
     has_sig = len(sig_matches) > 0
+    tail_region = text[-1500:] if len(text) > 1500 else text
+    has_clear_ending = has_sig or bool(
+        re.search(
+            r"(?im)(?:\(\s*Đã\s+ký\s*\)|Nơi\s+nhận\s*:|KT[./]\s*(?:BỘ\s+TRƯỞNG|THỦ\s+TƯỚNG|CHỦ\s+TỊCH)|TM[./]\s*(?:CHÍNH\s+PHỦ|QUỐC\s+HỘI)|Thứ\s+trưởng|Bộ\s+trưởng|Thủ\s+tướng|Chủ\s+tịch\s+Quốc\s+hội|thông\s+qua\s+ngày\s+\d{1,2}\s+tháng|\./\.\s*$)",
+            tail_region,
+        )
+    )
     trailing_after_sig = False
     if has_sig:
         sig_end = sig_matches[0].end()
@@ -549,13 +710,21 @@ def analyze_structure(text: str) -> Dict[str, Any]:
         "num_clauses": len(clauses),
         "num_points": len(points),
         "num_appendices": len(appendices),
+        "num_roman_sections": len(roman_sections),
+        "num_numbered_sections": len(numbered_sections),
         "has_signature_block": has_sig,
+        "has_clear_ending": has_clear_ending,
         "trailing_text_after_signature": trailing_after_sig,
     }
 
 
-def check_min_structure(struct: Dict[str, Any], loai_vb: str, norm_chars: int) -> Tuple[bool, Optional[str]]:
-    """Enforce minimum clause/article structure by document type."""
+def check_min_structure(
+    struct: Dict[str, Any],
+    loai_vb: str,
+    norm_chars: int,
+    identity_ok: bool = True,
+) -> Tuple[bool, Optional[str]]:
+    """Enforce minimum clause/article structure by document type, allowing legacy non-Article structures."""
     if norm_chars < 300:
         return False, "norm_chars_below_300"
     if struct["trailing_text_after_signature"]:
@@ -563,12 +732,32 @@ def check_min_structure(struct: Dict[str, Any], loai_vb: str, norm_chars: int) -
 
     doc_type_norm = unicodedata.normalize("NFC", loai_vb).strip().lower()
     if doc_type_norm in ("luật", "bộ luật", "nghị định"):
-        if struct["num_articles_main"] < 1:
-            return False, f"missing_articles_for_{doc_type_norm}"
+        if struct["num_articles_main"] >= 1:
+            return True, None
+        fail_reason = f"missing_articles_for_{doc_type_norm}"
     else:
-        if struct["num_articles_main"] < 1 and struct["num_clauses"] < 2:
-            return False, f"insufficient_structure_for_{doc_type_norm or 'unknown'}"
-    return True, None
+        if struct["num_articles_main"] >= 1 or struct["num_clauses"] >= 2:
+            return True, None
+        fail_reason = f"insufficient_structure_for_{doc_type_norm or 'unknown'}"
+
+    # Non-Article structure rule: older documents using Roman numerals (I., II., I/) or
+    # numbered sections (1., 2., 1/, 1-) without Điều are accepted if sufficiently long,
+    # identity matches, and has signature/clear ending.
+    has_non_article_sections = (
+        struct.get("num_roman_sections", 0) >= 2
+        or struct.get("num_numbered_sections", 0) >= 2
+    )
+    has_ending = bool(struct.get("has_signature_block") or struct.get("has_clear_ending"))
+    if (
+        struct["num_articles_main"] == 0
+        and norm_chars >= 800
+        and identity_ok
+        and has_non_article_sections
+        and has_ending
+    ):
+        return True, "non_article_structure_accepted"
+
+    return False, fail_reason
 
 
 class _TextExtractor(HTMLParser):
@@ -875,11 +1064,35 @@ def _process_single_doc(
                                 f"authority={alt_id_evidence['matched_authorities']}, "
                                 f"date='{alt_id_evidence['matched_date']}'"
                             )
+                    else:
+                        vbhn_ok, vbhn_evidence = verify_vbhn_source_identity(
+                            norm_txt,
+                            ten_vb=ten_vb,
+                            co_quan=co_quan,
+                            so_kh=so_kh,
+                            loai_vb=loai_vb,
+                        )
+                        if vbhn_ok:
+                            alt_id_ok = True
+                            struct["alt_identity_verified"] = True
+                            struct["vbhn_source_identity"] = vbhn_evidence
+                            issues.append(
+                                f"vbhn_id_from_source_record: '{so_kh}' not found in text; "
+                                f"accepted via source record + underlying title='{vbhn_evidence['matched_title']}'"
+                            )
                 else:
                     struct["alt_identity_verified"] = False
 
-                min_struct_ok, struct_reason = check_min_structure(struct, loai_vb, norm_chars)
                 identity_ok = doc_num_ok or alt_id_ok
+                min_struct_ok, struct_reason = check_min_structure(
+                    struct, loai_vb, norm_chars, identity_ok=identity_ok
+                )
+                if min_struct_ok and struct_reason == "non_article_structure_accepted":
+                    issues.append(
+                        f"non_article_structure_accepted: roman_sections={struct.get('num_roman_sections', 0)}, "
+                        f"numbered_sections={struct.get('num_numbered_sections', 0)}, "
+                        f"norm_chars={norm_chars}"
+                    )
                 structure_ok = min_struct_ok and identity_ok
 
                 if doc_id in ocr_ids:

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T13:52:18+07:00",
-  "total_overrides": 4,
+  "updated_at": "2026-12-10T14:28:06+07:00",
+  "total_overrides": 7,
   "overrides": [
     {
       "id": "157722",
@@ -55,6 +55,30 @@
       "approved_at": "2026-12-10T13:52:18+07:00",
       "variant_doc_no": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT&DL-BKH&CN-BTP",
       "evidence": "Đủ 5 cơ quan ban hành, ngày 03/4/2008, đúng tên thông tư liên tịch về tranh chấp SHTT; không sửa text ép khớp"
+    },
+    {
+      "id": "109502",
+      "so_ky_hieu": "139/1998/TTLT-BTC-KHCNMT",
+      "manifest_path": "data/crawl_manifests/109502/20261210T135405+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T14:28:06+07:00",
+      "evidence": "Định danh rõ, cấu trúc cũ theo mục đánh số, không theo Điều; không sửa text."
+    },
+    {
+      "id": "9707",
+      "so_ky_hieu": "Không số",
+      "manifest_path": "data/crawl_manifests/9707/20261210T135405+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T14:28:06+07:00",
+      "evidence": "Định danh rõ, cấu trúc cũ theo mục đánh số, không theo Điều; không sửa text."
+    },
+    {
+      "id": "128988",
+      "so_ky_hieu": "07/VBHN-BKHCN",
+      "manifest_path": "data/crawl_manifests/128988/20261210T135405+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T14:28:06+07:00",
+      "evidence": "Toàn văn là nội dung hợp nhất của Thông tư 01/2007/TT-BKHCN, thiếu dòng số VBHN trong text; số VBHN lấy từ bản ghi nguồn; không sửa text."
     }
   ]
 }

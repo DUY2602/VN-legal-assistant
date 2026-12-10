@@ -63,6 +63,7 @@ from run_pilot_crawl import (  # noqa: E402
     sha256_bytes,
     sha256_text,
     verify_alternative_identity,
+    verify_vbhn_source_identity,
     write_append_only,
 )
 
@@ -391,11 +392,35 @@ def process_batch_doc(
                                 f"authority={alt_id_evidence['matched_authorities']}, "
                                 f"date='{alt_id_evidence['matched_date']}'"
                             )
+                    else:
+                        vbhn_ok, vbhn_evidence = verify_vbhn_source_identity(
+                            norm_txt,
+                            ten_vb=ten_vb,
+                            co_quan=co_quan,
+                            so_kh=so_kh,
+                            loai_vb=loai_vb,
+                        )
+                        if vbhn_ok:
+                            alt_id_ok = True
+                            struct["alt_identity_verified"] = True
+                            struct["vbhn_source_identity"] = vbhn_evidence
+                            issues.append(
+                                f"vbhn_id_from_source_record: '{so_kh}' not found in text; "
+                                f"accepted via source record + underlying title='{vbhn_evidence['matched_title']}'"
+                            )
                 else:
                     struct["alt_identity_verified"] = False
 
-                min_struct_ok, struct_reason = check_min_structure(struct, loai_vb, norm_chars)
                 identity_ok = doc_num_ok or alt_id_ok
+                min_struct_ok, struct_reason = check_min_structure(
+                    struct, loai_vb, norm_chars, identity_ok=identity_ok
+                )
+                if min_struct_ok and struct_reason == "non_article_structure_accepted":
+                    issues.append(
+                        f"non_article_structure_accepted: roman_sections={struct.get('num_roman_sections', 0)}, "
+                        f"numbered_sections={struct.get('num_numbered_sections', 0)}, "
+                        f"norm_chars={norm_chars}"
+                    )
                 structure_ok = min_struct_ok and identity_ok
 
                 if doc_id in ocr_ids:

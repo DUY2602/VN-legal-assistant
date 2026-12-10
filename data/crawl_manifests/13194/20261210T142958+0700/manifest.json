@@ -1,0 +1,86 @@
+{
+  "id": "13194",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "13194",
+    "Số ký hiệu": "293A/2007/UBTVQH12",
+    "Tên văn bản": "Nghị quyết số 293A/2007/UBTVQH12 Về việc giao thẩm quyền xét xử các vụ án hình sự quy định tại khoản 1 Điều 170 của Bộ luật tố tụng hình sự và thẩm quyền giải quyết các vụ việc dân sự quy định tại Điều 33 của Bộ luật tố tụng dân sự cho các toà án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Ngày ban hành": "2007-09-27",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/13194",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/13194/20261210T142958+0700/13194.html",
+      "format": "html",
+      "size_bytes": 168425,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "63dbddb19e65097b0243d30cf9bc417d48b96596f7ebcb5f85d2d8caf787ad55"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:31:05+07:00",
+  "extracted_at": "2026-12-10T14:31:05+07:00",
+  "reviewed_at": "2026-12-10T14:31:05+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "cf863ba09e955f9bbce55cd012e483136b2ffd10689197a5272be9604d749f8f",
+  "normalized_sha256": "243243d5cf0c3589d625e01b4f32c3ddc067414f117b5d888f0d75b4f3b5f233",
+  "extracted_char_count": 13224,
+  "normalized_char_count": 12993,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 2,
+    "first_article": "1",
+    "last_article": "2",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 221,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 221,
+    "has_signature_block": false,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "nghị quyết về việc giao thẩm quyền xét xử các vụ án hình sự quy định tại khỏan 1 điều 170 của bộ luật tố tụng hình sự và thẩm quyền giải quyết các vụ việc dân sự quy định tại điều 33 của bộ luật tố tụng dân sự cho các tòa án nhân dân huyện quận thị xã thành phố thuộc tỉnh",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Uỷ ban Thường vụ Quốc hội"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "27/09/2007",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '293A/2007/UBTVQH12' not found in extracted text (alt_id missing: date)",
+  "issues": [
+    "doc_number_mismatch: '293A/2007/UBTVQH12' not found in extracted text (alt_id missing: date)"
+  ]
+}
