@@ -1,0 +1,51 @@
+{
+  "updated_at": "2026-12-10T13:38:24+07:00",
+  "total_overrides": 3,
+  "overrides": [
+    {
+      "id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "manifest_path": "data/crawl_manifests/157722/20261210T132627+0700/manifest.json",
+      "reviewer": "Team Review / Client Approved",
+      "reviewed_at": "2026-12-10T13:38:24+07:00",
+      "variant_doc_number_in_text": null,
+      "alternative_identity_evidence": {
+        "title": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT SỞ HỮU TRÍ TUỆ (lines 1-2; line 5 cites Luật Sở hữu trí tuệ số 50/2005/QH11 đã được sửa đổi, bổ sung theo Luật số 36/2009/QH12 và Luật số 42/2019/QH14)",
+        "issuing_authority": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 3 (lines 5, 803)",
+        "issue_date": "2022-06-16 (text line 803: thông qua ngày 16 tháng 6 năm 2022; effective date Điều 3: ngày 01 tháng 01 năm 2023)",
+        "structure": "4 main articles (Điều 1-4) amending Luật Sở hữu trí tuệ with 331 clauses, 278 points, 149,211 normalized chars; hash_match=true"
+      },
+      "reason": "vbpl.vn HTML body omits the document number header line (07/2022/QH15), triggering doc_number_mismatch. Alternative identity evidence (exact title, Quốc hội khóa XV kỳ họp thứ 3, passing date 16/06/2022, effective date 01/01/2023, and full legislative text) confirms authenticity."
+    },
+    {
+      "id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "manifest_path": "data/crawl_manifests/123514/20261210T132627+0700/manifest.json",
+      "reviewer": "Team Review / Client Approved",
+      "reviewed_at": "2026-12-10T13:38:24+07:00",
+      "variant_doc_number_in_text": "07/2017/QH16",
+      "alternative_identity_evidence": {
+        "title": "LUẬT CHUYỂN GIAO CÔNG NGHỆ (lines 5-6, 8)",
+        "issuing_authority": "QUỐC HỘI / Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 3 (lines 1, 8, 558)",
+        "issue_date": "2017-06-19 (text line 558: thông qua ngày 19 tháng 6 năm 2017; effective date Điều 59: ngày 01 tháng 7 năm 2018)",
+        "structure": "6 chapters (Chương I-VI), 60 articles (Điều 1-60, 0 missing/duplicate), 264 clauses, 186 points, 74,117 normalized chars; hash_match=true"
+      },
+      "reason": "vbpl.vn HTML body contains a source typo in line 2 (Luật số: 07/2017/QH16 instead of 07/2017/QH14), triggering doc_number_mismatch. Alternative identity evidence (exact title, Quốc hội khóa XIV kỳ họp thứ 3 in line 558, passing date 19/06/2017, effective date 01/07/2018, and complete 6-chapter/60-article structure) confirms authenticity."
+    },
+    {
+      "id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "manifest_path": "data/crawl_manifests/113462/20261210T132627+0700/manifest.json",
+      "reviewer": "Team Review / Client Approved",
+      "reviewed_at": "2026-12-10T13:38:24+07:00",
+      "variant_doc_number_in_text": "14/2016/TTLT-BKHCN",
+      "alternative_identity_evidence": {
+        "title": "THÔNG TƯ LIÊN TỊCH Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ (lines 7-8, 14)",
+        "issuing_authority": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG - BỘ KHOA HỌC VÀ CÔNG NGHỆ (lines 1-2, 14; dual signature blocks lines 81-90: Thứ trưởng Trần Quốc Khánh - Bộ KH&CN, Thứ trưởng Phan Tâm - Bộ TTTT)",
+        "issue_date": "2016-06-08 (text line 6: Hà Nội, ngày 08 tháng 6 năm 2016; effective date Điều 15: ngày 25 tháng 7 năm 2016)",
+        "structure": "4 chapters (Chương I-IV), 16 articles (Điều 1-16, 0 missing/duplicate), 32 clauses, 4 points, has_signature_block=true, 13,412 normalized chars; hash_match=true"
+      },
+      "reason": "vbpl.vn HTML body abbreviates the document number in line 5 as Số: 14/2016/TTLT-BKHCN (omitting -BTTTT), triggering doc_number_mismatch. Alternative identity evidence (exact title, both issuing ministries in header/preamble/dual signatures, issue date 08/06/2016, effective date 25/07/2016, and complete 4-chapter/16-article structure) confirms authenticity."
+    }
+  ]
+}

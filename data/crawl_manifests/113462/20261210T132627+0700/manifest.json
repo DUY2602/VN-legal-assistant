@@ -26,7 +26,7 @@
   ],
   "crawled_at": "2026-12-10T13:27:23+07:00",
   "extracted_at": "2026-12-10T13:27:23+07:00",
-  "reviewed_at": "2026-12-10T13:27:23+07:00",
+  "reviewed_at": "2026-12-10T13:38:24+07:00",
   "extraction_method": "vbpl_nextjs_rsc",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -55,10 +55,22 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "doc_number_mismatch: '14/2016/TTLT-BTTTT-BKHCN' not found in extracted text",
   "issues": [
     "doc_number_mismatch: '14/2016/TTLT-BTTTT-BKHCN' not found in extracted text"
-  ]
+  ],
+  "manual_override": {
+    "reviewer": "Team Review / Client Approved",
+    "reviewed_at": "2026-12-10T13:38:24+07:00",
+    "variant_doc_number_in_text": "14/2016/TTLT-BKHCN",
+    "alternative_identity_evidence": {
+      "title": "THÔNG TƯ LIÊN TỊCH Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ (lines 7-8, 14)",
+      "issuing_authority": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG - BỘ KHOA HỌC VÀ CÔNG NGHỆ (lines 1-2, 14; dual signature blocks lines 81-90: Thứ trưởng Trần Quốc Khánh - Bộ KH&CN, Thứ trưởng Phan Tâm - Bộ TTTT)",
+      "issue_date": "2016-06-08 (text line 6: Hà Nội, ngày 08 tháng 6 năm 2016; effective date Điều 15: ngày 25 tháng 7 năm 2016)",
+      "structure": "4 chapters (Chương I-IV), 16 articles (Điều 1-16, 0 missing/duplicate), 32 clauses, 4 points, has_signature_block=true, 13,412 normalized chars; hash_match=true"
+    },
+    "reason": "vbpl.vn HTML body abbreviates the document number in line 5 as Số: 14/2016/TTLT-BKHCN (omitting -BTTTT), triggering doc_number_mismatch. Alternative identity evidence (exact title, both issuing ministries in header/preamble/dual signatures, issue date 08/06/2016, effective date 25/07/2016, and complete 4-chapter/16-article structure) confirms authenticity."
+  }
 }

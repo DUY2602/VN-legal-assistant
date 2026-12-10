@@ -176,6 +176,170 @@ def has_doc_number(text: str, so_kh: str) -> bool:
     return target in norm_txt
 
 
+_VN_ORTHO_PAIRS = (
+    ("hoá", "hóa"),
+    ("hoà", "hòa"),
+    ("hoả", "hỏa"),
+    ("hoã", "hõa"),
+    ("hoạ", "họa"),
+    ("toà", "tòa"),
+    ("toá", "tóa"),
+    ("toả", "tỏa"),
+    ("toạ", "tọa"),
+    ("uỷ", "ủy"),
+    ("uý", "úy"),
+    ("uỳ", "ùy"),
+    ("uỹ", "ũy"),
+    ("uỵ", "ụy"),
+    ("oà", "òa"),
+    ("oá", "óa"),
+    ("oả", "ỏa"),
+    ("oã", "õa"),
+    ("oạ", "ọa"),
+    ("quí", "quý"),
+)
+
+
+def _normalize_vn_for_identity(s: str) -> str:
+    """Normalize Vietnamese text for identity matching (NFC, homoglyphs, tone placement, whitespace)."""
+    s = unicodedata.normalize("NFC", s).translate(_CYRILLIC_HOMOGLYPHS).lower()
+    for old_form, new_form in _VN_ORTHO_PAIRS:
+        s = s.replace(old_form, new_form)
+    s = re.sub(r"[^\w\s]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def _extract_core_title_candidates(ten_vb: str, so_kh: str, loai_vb: str) -> List[str]:
+    """Derive core title candidate strings from metadata Tên văn bản."""
+    raw = unicodedata.normalize("NFC", ten_vb or "").strip()
+    if not raw or raw.lower() == "nan":
+        return []
+
+    cleaned = raw
+    if so_kh and so_kh.lower() != "nan":
+        cleaned = re.sub(r"\bsố\s+" + re.escape(so_kh.strip()), " ", cleaned, flags=re.I)
+        cleaned = cleaned.replace(so_kh.strip(), " ")
+    # Also strip generic "số XX/YYYY/..." if slightly different spacing
+    cleaned = re.sub(r"\bsố\s+\d+[\w/\-.]+", " ", cleaned, flags=re.I)
+    # Strip trailing date clause if present in title metadata (e.g., "ngày 08/6/2016")
+    cleaned = re.sub(r"\bngày\s+\d{1,2}[/\-.]\d{1,2}[/\-.]\d{4}\b", " ", cleaned, flags=re.I)
+
+    candidates: List[str] = []
+    norm_full = _normalize_vn_for_identity(cleaned)
+    if len(norm_full) >= 10:
+        candidates.append(norm_full)
+
+    # Also try stripping leading document type (e.g., "thông tư liên tịch", "nghị định", "luật")
+    loai_norm = _normalize_vn_for_identity(loai_vb or "")
+    if loai_norm and norm_full.startswith(loai_norm + " "):
+        stripped = norm_full[len(loai_norm):].strip()
+        if len(stripped) >= 10:
+            candidates.append(stripped)
+            # Also handle optional leading "về việc" / "về"
+            for prefix in ("về việc ", "về "):
+                if stripped.startswith(prefix) and len(stripped[len(prefix):].strip()) >= 10:
+                    candidates.append(stripped[len(prefix):].strip())
+    return candidates
+
+
+def _parse_issue_date(ngay_bh: str) -> Optional[Tuple[int, int, int]]:
+    """Parse (year, month, day) from metadata Ngày ban hành."""
+    s = (ngay_bh or "").strip()
+    if not s or s.lower() == "nan":
+        return None
+    m = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    if m:
+        return int(m.group(1)), int(m.group(2)), int(m.group(3))
+    m = re.match(r"^(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{4})", s)
+    if m:
+        return int(m.group(3)), int(m.group(2)), int(m.group(1))
+    return None
+
+
+def verify_alternative_identity(
+    norm_txt: str,
+    ten_vb: str,
+    co_quan: str,
+    ngay_bh: str,
+    so_kh: str = "",
+    loai_vb: str = "",
+) -> Tuple[bool, Dict[str, Any]]:
+    """
+    Alternative identity check when Số ký hiệu is missing/typo/abbreviated in extracted text.
+    Requires ALL THREE evidences in normalized text:
+      1. Core document title (Tên văn bản)
+      2. Issuing authority (Cơ quan ban hành) - all semicolon-separated authorities
+      3. Issue date (Ngày ban hành) - 'ngày DD tháng MM năm YYYY' or 'DD/MM/YYYY'
+    """
+    norm_body = _normalize_vn_for_identity(norm_txt)
+
+    # 1. Core document title check
+    title_candidates = _extract_core_title_candidates(ten_vb, so_kh, loai_vb)
+    matched_title: Optional[str] = None
+    for cand in title_candidates:
+        if cand in norm_body:
+            matched_title = cand
+            break
+    title_ok = matched_title is not None
+
+    # 2. Issuing authority check (all listed agencies must appear)
+    raw_agencies = [
+        a.strip()
+        for a in re.split(r"[;]", unicodedata.normalize("NFC", co_quan or ""))
+        if a.strip() and a.strip().lower() != "nan"
+    ]
+    matched_agencies: List[str] = []
+    missing_agencies: List[str] = []
+    for ag in raw_agencies:
+        ag_norm = _normalize_vn_for_identity(ag)
+        variants = [ag_norm]
+        for lead in ("viện trưởng ", "chánh án ", "bộ trưởng ", "thủ trưởng "):
+            if ag_norm.startswith(lead):
+                variants.append(ag_norm[len(lead):].strip())
+        if any(v and v in norm_body for v in variants):
+            matched_agencies.append(ag)
+        else:
+            missing_agencies.append(ag)
+    authority_ok = len(raw_agencies) > 0 and len(missing_agencies) == 0
+
+    # 3. Issue date check
+    parsed_date = _parse_issue_date(ngay_bh)
+    date_ok = False
+    matched_date_str: Optional[str] = None
+    if parsed_date is not None:
+        year, month, day = parsed_date
+        pat_long = (
+            rf"ngày\s+0?{day}\s+tháng\s+0?{month}\s+năm\s+{year}\b"
+        )
+        pat_short = (
+            rf"(?<!\d)0?{day}[/\-.]0?{month}[/\-.]{year}(?!\d)"
+        )
+        m_long = re.search(pat_long, norm_txt, re.I)
+        if m_long:
+            date_ok = True
+            matched_date_str = re.sub(r"\s+", " ", m_long.group(0)).strip()
+        else:
+            m_short = re.search(pat_short, norm_txt)
+            if m_short:
+                date_ok = True
+                matched_date_str = m_short.group(0).strip()
+
+    all_ok = title_ok and authority_ok and date_ok
+    evidence = {
+        "verified": all_ok,
+        "title_ok": title_ok,
+        "matched_title": matched_title,
+        "authority_ok": authority_ok,
+        "matched_authorities": matched_agencies,
+        "missing_authorities": missing_agencies,
+        "date_ok": date_ok,
+        "expected_date": f"{parsed_date[2]:02d}/{parsed_date[1]:02d}/{parsed_date[0]}" if parsed_date else None,
+        "matched_date": matched_date_str,
+    }
+    return all_ok, evidence
+
+
 def _is_appendix_or_form_header(text: str, sig_end: int, match_start: int, match_end: int) -> bool:
     """Distinguish valid attached appendices/forms from a genuinely concatenated separate document."""
     before_window = text[max(sig_end, match_start - 350):match_start]

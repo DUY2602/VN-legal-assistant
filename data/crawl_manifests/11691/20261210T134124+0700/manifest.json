@@ -1,0 +1,85 @@
+{
+  "id": "11691",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "11691",
+    "Số ký hiệu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+    "Tên văn bản": "Thông tư liên tịch số 02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP Hướng dẫn áp dụng một số quy định của pháp luật trong việc giải quyết các tranh chấp về quyền sở hữu trí tuệ tại Toà án nhân dân",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao; Viện trưởng Viện kiểm sát nhân dân tối cao; Bộ Văn hoá, Thông tin và Thể thao; Bộ Khoa học và Công nghệ; Bộ Tư pháp",
+    "Ngày ban hành": "2008-04-03 00:00:00",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/11691",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/11691/20261210T134124+0700/11691.html",
+      "format": "html",
+      "size_bytes": 224066,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e8383e56b8bb4642b87e260078d7299ef2728d8a8836e367d8fb1f335b8e3747"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:41:54+07:00",
+  "extracted_at": "2026-12-10T13:41:54+07:00",
+  "reviewed_at": "2026-12-10T13:41:54+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "29bbbd38d28a0abf607fe7847019611b7c00ab4843d2f0e779ba7c333d939ee2",
+  "normalized_sha256": "a1c0fc2ac2b28fb7c6f248a484f78159fa133e0dd1f6323be29c8d1795df9975",
+  "extracted_char_count": 67722,
+  "normalized_char_count": 67521,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 12,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 74,
+    "num_points": 94,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "title_ok": true,
+      "matched_title": "thông tư liên tịch hướng dẫn áp dụng một số quy định của pháp luật trong việc giải quyết các tranh chấp về quyền sở hữu trí tuệ tại tòa án nhân dân",
+      "authority_ok": false,
+      "matched_authorities": [
+        "Tòa án nhân dân tối cao",
+        "Viện trưởng Viện kiểm sát nhân dân tối cao",
+        "Bộ Khoa học và Công nghệ",
+        "Bộ Tư pháp"
+      ],
+      "missing_authorities": [
+        "Bộ Văn hoá, Thông tin và Thể thao"
+      ],
+      "date_ok": true,
+      "expected_date": "03/04/2008",
+      "matched_date": "ngày 03 tháng 4 năm 2008"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP' not found in extracted text (alt_id missing: authority)",
+  "issues": [
+    "doc_number_mismatch: '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP' not found in extracted text (alt_id missing: authority)"
+  ]
+}

@@ -26,7 +26,7 @@
   ],
   "crawled_at": "2026-12-10T13:26:57+07:00",
   "extracted_at": "2026-12-10T13:26:57+07:00",
-  "reviewed_at": "2026-12-10T13:26:57+07:00",
+  "reviewed_at": "2026-12-10T13:38:24+07:00",
   "extraction_method": "vbpl_nextjs_rsc",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -66,10 +66,22 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "doc_number_mismatch: '07/2022/QH15' not found in extracted text",
   "issues": [
     "doc_number_mismatch: '07/2022/QH15' not found in extracted text"
-  ]
+  ],
+  "manual_override": {
+    "reviewer": "Team Review / Client Approved",
+    "reviewed_at": "2026-12-10T13:38:24+07:00",
+    "variant_doc_number_in_text": null,
+    "alternative_identity_evidence": {
+      "title": "LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT SỞ HỮU TRÍ TUỆ (lines 1-2; line 5 cites Luật Sở hữu trí tuệ số 50/2005/QH11 đã được sửa đổi, bổ sung theo Luật số 36/2009/QH12 và Luật số 42/2019/QH14)",
+      "issuing_authority": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 3 (lines 5, 803)",
+      "issue_date": "2022-06-16 (text line 803: thông qua ngày 16 tháng 6 năm 2022; effective date Điều 3: ngày 01 tháng 01 năm 2023)",
+      "structure": "4 main articles (Điều 1-4) amending Luật Sở hữu trí tuệ with 331 clauses, 278 points, 149,211 normalized chars; hash_match=true"
+    },
+    "reason": "vbpl.vn HTML body omits the document number header line (07/2022/QH15), triggering doc_number_mismatch. Alternative identity evidence (exact title, Quốc hội khóa XV kỳ họp thứ 3, passing date 16/06/2022, effective date 01/01/2023, and full legislative text) confirms authenticity."
+  }
 }

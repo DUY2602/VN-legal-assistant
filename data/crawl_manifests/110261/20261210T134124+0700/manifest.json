@@ -1,0 +1,67 @@
+{
+  "id": "110261",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "110261",
+    "Số ký hiệu": "01/2008/TTLT-TANDTC-VKSNDTC-BTC-BTP",
+    "Tên văn bản": "Thông tư liên tịch số 01/2008/TTLT-TANDTC-VKSNDTC-BTC-BTP Thông tư hướng dẫn việc truy cứu trách nhiệm hình sự đối với các hành vi xâm phạm quyền sở hữu trí tuệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Cơ quan ban hành": "Bộ Tư pháp; Bộ Tài chính; Tòa án nhân dân tối cao; Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Ngày ban hành": "2008-02-29 00:00:00",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/110261",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/110261/20261210T134124+0700/110261.html",
+      "format": "html",
+      "size_bytes": 88447,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d0a6ee616893a2d1341f60e1dda9ffe6c74a2cf067314618ec5d6c0109167dfe"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:41:56+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "not_applicable",
+  "diff_summary": "Source page returned loading placeholder or empty content and no usable attachment",
+  "scope_status": "in_scope",
+  "crawl_status": "empty_source",
+  "review_status": "pending_review",
+  "in_batch_index": false,
+  "failure_reason": "Source page returned loading placeholder or empty content and no usable attachment",
+  "issues": [
+    "empty_source_or_loading_placeholder"
+  ]
+}

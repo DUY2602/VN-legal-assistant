@@ -62,6 +62,7 @@ from run_pilot_crawl import (  # noqa: E402
     normalize_legal_text,
     sha256_bytes,
     sha256_text,
+    verify_alternative_identity,
     write_append_only,
 )
 
@@ -149,6 +150,8 @@ def process_batch_doc(
     so_kh = str(row["Số ký hiệu"])
     ten_vb = str(row["Tên văn bản"])
     loai_vb = str(row["Loại văn bản"])
+    co_quan = str(row["Cơ quan ban hành"]) if "Cơ quan ban hành" in row.index else ""
+    ngay_bh = str(row["Ngày ban hành"]) if "Ngày ban hành" in row.index else ""
     domain_label = (
         str(row["Nhãn chính"])
         if pd.notna(row["Nhãn chính"]) and str(row["Nhãn chính"]).strip()
@@ -192,6 +195,7 @@ def process_batch_doc(
         "has_signature_block": False,
         "trailing_text_after_signature": False,
         "doc_number_found": False,
+        "alt_identity_verified": False,
     }
     method_used: Optional[str] = None
     hash_match = False
@@ -358,8 +362,32 @@ def process_batch_doc(
                 struct = analyze_structure(norm_txt)
                 doc_num_ok = has_doc_number(norm_txt, so_kh)
                 struct["doc_number_found"] = doc_num_ok
+                alt_id_ok = False
+                alt_id_evidence: Optional[Dict[str, Any]] = None
+                if not doc_num_ok:
+                    alt_id_ok, alt_id_evidence = verify_alternative_identity(
+                        norm_txt,
+                        ten_vb=ten_vb,
+                        co_quan=co_quan,
+                        ngay_bh=ngay_bh,
+                        so_kh=so_kh,
+                        loai_vb=loai_vb,
+                    )
+                    struct["alt_identity_verified"] = alt_id_ok
+                    struct["alt_identity_evidence"] = alt_id_evidence
+                    if alt_id_ok:
+                        issues.append(
+                            f"doc_number_mismatch_alt_id_verified: '{so_kh}' not found; "
+                            f"verified via title='{alt_id_evidence['matched_title']}', "
+                            f"authority={alt_id_evidence['matched_authorities']}, "
+                            f"date='{alt_id_evidence['matched_date']}'"
+                        )
+                else:
+                    struct["alt_identity_verified"] = False
+
                 min_struct_ok, struct_reason = check_min_structure(struct, loai_vb, norm_chars)
-                structure_ok = min_struct_ok and doc_num_ok
+                identity_ok = doc_num_ok or alt_id_ok
+                structure_ok = min_struct_ok and identity_ok
 
                 if doc_id in ocr_ids:
                     review_status = "ocr_unverified"
@@ -373,9 +401,20 @@ def process_batch_doc(
                     issues.append(
                         "trailing_text_after_signature: detected another separate document after signature"
                     )
-                elif not doc_num_ok:
+                elif not identity_ok:
+                    missing_parts = []
+                    if alt_id_evidence is not None:
+                        if not alt_id_evidence.get("title_ok"):
+                            missing_parts.append("title")
+                        if not alt_id_evidence.get("authority_ok"):
+                            missing_parts.append("authority")
+                        if not alt_id_evidence.get("date_ok"):
+                            missing_parts.append("date")
+                    missing_suffix = f" (alt_id missing: {', '.join(missing_parts)})" if missing_parts else ""
                     review_status = "quarantined"
-                    failure_reason = f"doc_number_mismatch: '{so_kh}' not found in extracted text"
+                    failure_reason = (
+                        f"doc_number_mismatch: '{so_kh}' not found in extracted text{missing_suffix}"
+                    )
                     issues.append(failure_reason)
                 elif not min_struct_ok:
                     review_status = "quarantined"
@@ -451,6 +490,8 @@ def process_batch_doc(
             "Số ký hiệu": so_kh,
             "Tên văn bản": ten_vb,
             "Loại văn bản": loai_vb,
+            "Cơ quan ban hành": co_quan,
+            "Ngày ban hành": ngay_bh,
             "Tình trạng hiệu lực": str(row["Tình trạng hiệu lực"]),
         },
         "domain_label": domain_label,
@@ -685,15 +726,17 @@ def run_batch(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run VBPL batch crawler (CRAWL_SPEC)")
+    parser.add_argument("--batch-num", type=int, default=None, help="Batch number (e.g. 2 -> batch2_index.json, batch2_crawl_report.csv)")
     parser.add_argument("--batch-size", type=int, default=30, help="Number of unverified scope_v1 docs to crawl")
     parser.add_argument("--sleep-seconds", type=float, default=DEFAULT_SLEEP_SECONDS, help="Minimum delay (>=2.0s) between HTTP requests")
-    parser.add_argument("--batch-name", default="batch1", help="Batch name prefix for index and report files")
+    parser.add_argument("--batch-name", default="batch1", help="Batch name prefix for index and report files (overridden by --batch-num)")
     parser.add_argument("--no-update-master", action="store_true", help="Do not write back statuses to vbpl_master.csv")
     args = parser.parse_args()
+    batch_name = f"batch{args.batch_num}" if args.batch_num is not None else args.batch_name
     run_batch(
         batch_size=args.batch_size,
         sleep_seconds=args.sleep_seconds,
-        batch_name=args.batch_name,
+        batch_name=batch_name,
         update_master=not args.no_update_master,
     )
 
