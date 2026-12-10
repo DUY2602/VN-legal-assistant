@@ -176,6 +176,103 @@ def has_doc_number(text: str, so_kh: str) -> bool:
     return target in norm_txt
 
 
+_JOINT_AGENCY_ABBREV_ALIASES: Dict[str, Tuple[str, ...]] = {
+    "BVHTT": ("BVHTTDL", "BVHTT"),
+    "BVHTTDL": ("BVHTT", "BVHTTDL"),
+    "BKH": ("BKHCN", "BKHCNMT", "BKH"),
+    "BKHCN": ("BKH", "BKHCNMT", "BKHCN"),
+    "BKHĐT": ("BKHDT", "BKHĐT"),
+    "BKHDT": ("BKHĐT", "BKHDT"),
+    "BGD": ("BGDĐT", "BGDDT", "BGD"),
+    "BGDĐT": ("BGD", "BGDDT", "BGDĐT"),
+    "BNN": ("BNNPTNT", "BNN"),
+    "BNNPTNT": ("BNN", "BNNPTNT"),
+    "BLĐTBXH": ("BLDTBXH", "BLĐTBXH"),
+    "BTNMT": ("BTNMT",),
+    "BTTTT": ("BTTTT", "BBCVT"),
+    "BGTVT": ("BGTVT",),
+}
+
+_AGENCY_NAME_ALIASES: Dict[str, Tuple[str, ...]] = {
+    "bộ văn hóa thông tin và thể thao": (
+        "bộ văn hóa thể thao và du lịch",
+        "bộ văn hóa thông tin",
+    ),
+    "bộ văn hóa thể thao và du lịch": (
+        "bộ văn hóa thông tin và thể thao",
+        "bộ văn hóa thông tin",
+    ),
+    "bộ thương mại": ("bộ công thương",),
+    "bộ công thương": ("bộ thương mại",),
+    "bộ bưu chính viễn thông": ("bộ thông tin và truyền thông",),
+    "bộ thông tin và truyền thông": ("bộ bưu chính viễn thông",),
+    "bộ khoa học công nghệ và môi trường": ("bộ khoa học và công nghệ",),
+    "bộ khoa học và công nghệ": ("bộ khoa học công nghệ và môi trường",),
+}
+
+
+def _is_joint_document(so_kh: str, loai_vb: str = "", co_quan: str = "") -> bool:
+    """Detect whether a document is a multi-agency joint document (TTLT / văn bản liên tịch)."""
+    skh = _normalize_doc_num_for_match(so_kh or "")
+    if any(tag in skh for tag in ("TTLT", "TT-LB", "TTLB", "NQLT", "QĐLT", "QDLT")):
+        return True
+    loai_norm = _normalize_vn_for_identity(loai_vb or "")
+    if "liên tịch" in loai_norm or "liên bộ" in loai_norm:
+        return True
+    agencies = [a.strip() for a in re.split(r"[;]", co_quan or "") if a.strip() and a.strip().lower() != "nan"]
+    return len(agencies) >= 2
+
+
+def _joint_agency_token_matches(meta_tok: str, text_tok: str) -> bool:
+    """Compare two joint-document agency abbreviation tokens allowing '&' and known abbreviation variants."""
+    m = re.sub(r"[&\s]+", "", _normalize_doc_num_for_match(meta_tok))
+    t = re.sub(r"[&\s]+", "", _normalize_doc_num_for_match(text_tok))
+    if not m or not t:
+        return False
+    if m == t:
+        return True
+    if t in _JOINT_AGENCY_ABBREV_ALIASES.get(m, ()) or m in _JOINT_AGENCY_ABBREV_ALIASES.get(t, ()):
+        return True
+    # Allow strict abbreviation prefix (e.g. BVHTT vs BVHTTDL, BKH vs BKHCN) when len >= 3
+    if len(m) >= 3 and len(t) >= 3 and (t.startswith(m) or m.startswith(t)):
+        return True
+    return False
+
+
+def find_joint_doc_number_variant(text: str, so_kh: str) -> Optional[str]:
+    """
+    Find an abbreviation / '&' variant of a joint-document Số ký hiệu in text
+    (e.g., metadata '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP' vs text
+    '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT&DL -BKH&CN-BTP').
+    Returns the matched variant string as it appears in text, or None.
+    """
+    skh_norm = _normalize_doc_num_for_match(so_kh or "")
+    if not skh_norm or skh_norm == "NAN":
+        return None
+    m_meta = re.match(r"^(\d+/\d{4}/(?:TTLT|TT-LB|TTLB|NQLT|QĐLT|QDLT))-(.+)$", skh_norm)
+    if not m_meta:
+        return None
+    prefix = m_meta.group(1)
+    meta_tokens = [tok for tok in m_meta.group(2).split("-") if tok]
+    if len(meta_tokens) < 2:
+        return None
+
+    # Search candidate joint doc numbers in the document header / body
+    cand_pat = re.compile(
+        re.escape(prefix) + r"\s*-\s*([A-ZĐ0-9&]+(?:\s*-\s*[A-ZĐ0-9&]+)+)",
+        re.I,
+    )
+    search_region = unicodedata.normalize("NFC", text[:4000]).translate(_CYRILLIC_HOMOGLYPHS)
+    for m_cand in cand_pat.finditer(search_region):
+        raw_match = re.sub(r"\s+", " ", m_cand.group(0)).strip()
+        cand_tokens = [tok.strip() for tok in re.split(r"\s*-\s*", m_cand.group(1)) if tok.strip()]
+        if len(cand_tokens) != len(meta_tokens):
+            continue
+        if all(_joint_agency_token_matches(mt, ct) for mt, ct in zip(meta_tokens, cand_tokens)):
+            return raw_match
+    return None
+
+
 _VN_ORTHO_PAIRS = (
     ("hoá", "hóa"),
     ("hoà", "hòa"),
@@ -266,13 +363,17 @@ def verify_alternative_identity(
     loai_vb: str = "",
 ) -> Tuple[bool, Dict[str, Any]]:
     """
-    Alternative identity check when Số ký hiệu is missing/typo/abbreviated in extracted text.
-    Requires ALL THREE evidences in normalized text:
+    Alternative identity check when Số ký hiệu is missing/typo/abbreviated in extracted text,
+    including joint-document (TTLT) abbreviation/'&' variants and multi-agency header lists.
+    Requires ALL THREE evidences in normalized text (never auto-overrides if any is missing):
       1. Core document title (Tên văn bản)
       2. Issuing authority (Cơ quan ban hành) - all semicolon-separated authorities
       3. Issue date (Ngày ban hành) - 'ngày DD tháng MM năm YYYY' or 'DD/MM/YYYY'
     """
     norm_body = _normalize_vn_for_identity(norm_txt)
+    norm_header = _normalize_vn_for_identity(norm_txt[:1500])
+    is_joint = _is_joint_document(so_kh, loai_vb, co_quan)
+    joint_variant = find_joint_doc_number_variant(norm_txt, so_kh) if is_joint else None
 
     # 1. Core document title check
     title_candidates = _extract_core_title_candidates(ten_vb, so_kh, loai_vb)
@@ -283,7 +384,7 @@ def verify_alternative_identity(
             break
     title_ok = matched_title is not None
 
-    # 2. Issuing authority check (all listed agencies must appear)
+    # 2. Issuing authority check (all listed agencies must appear; allow title prefixes & historical aliases)
     raw_agencies = [
         a.strip()
         for a in re.split(r"[;]", unicodedata.normalize("NFC", co_quan or ""))
@@ -291,17 +392,26 @@ def verify_alternative_identity(
     ]
     matched_agencies: List[str] = []
     missing_agencies: List[str] = []
+    header_agency_hits = 0
     for ag in raw_agencies:
         ag_norm = _normalize_vn_for_identity(ag)
         variants = [ag_norm]
         for lead in ("viện trưởng ", "chánh án ", "bộ trưởng ", "thủ trưởng "):
             if ag_norm.startswith(lead):
                 variants.append(ag_norm[len(lead):].strip())
+        # Expand known historical / restructured agency name aliases
+        for v in list(variants):
+            for alias in _AGENCY_NAME_ALIASES.get(v, ()):
+                if alias not in variants:
+                    variants.append(alias)
         if any(v and v in norm_body for v in variants):
             matched_agencies.append(ag)
+            if any(v and v in norm_header for v in variants):
+                header_agency_hits += 1
         else:
             missing_agencies.append(ag)
     authority_ok = len(raw_agencies) > 0 and len(missing_agencies) == 0
+    multi_agency_header_found = is_joint and len(raw_agencies) >= 2 and header_agency_hits >= 2
 
     # 3. Issue date check
     parsed_date = _parse_issue_date(ngay_bh)
@@ -328,6 +438,9 @@ def verify_alternative_identity(
     all_ok = title_ok and authority_ok and date_ok
     evidence = {
         "verified": all_ok,
+        "is_joint_document": is_joint,
+        "joint_doc_variant": joint_variant,
+        "multi_agency_header_found": multi_agency_header_found,
         "title_ok": title_ok,
         "matched_title": matched_title,
         "authority_ok": authority_ok,
@@ -731,8 +844,43 @@ def _process_single_doc(
                 struct = analyze_structure(norm_txt)
                 doc_num_ok = has_doc_number(norm_txt, so_kh)
                 struct["doc_number_found"] = doc_num_ok
+                alt_id_ok = False
+                alt_id_evidence: Optional[Dict[str, Any]] = None
+                if not doc_num_ok:
+                    co_quan = str(row["Cơ quan ban hành"]) if "Cơ quan ban hành" in row.index else ""
+                    ngay_bh = str(row["Ngày ban hành"]) if "Ngày ban hành" in row.index else ""
+                    alt_id_ok, alt_id_evidence = verify_alternative_identity(
+                        norm_txt,
+                        ten_vb=ten_vb,
+                        co_quan=co_quan,
+                        ngay_bh=ngay_bh,
+                        so_kh=so_kh,
+                        loai_vb=loai_vb,
+                    )
+                    struct["alt_identity_verified"] = alt_id_ok
+                    struct["alt_identity_evidence"] = alt_id_evidence
+                    if alt_id_ok:
+                        variant = alt_id_evidence.get("joint_doc_variant")
+                        if variant:
+                            issues.append(
+                                f"joint_doc_number_variant_verified: expected '{so_kh}', found variant '{variant}'; "
+                                f"verified via title='{alt_id_evidence['matched_title']}', "
+                                f"authority={alt_id_evidence['matched_authorities']}, "
+                                f"date='{alt_id_evidence['matched_date']}'"
+                            )
+                        else:
+                            issues.append(
+                                f"doc_number_mismatch_alt_id_verified: '{so_kh}' not found; "
+                                f"verified via title='{alt_id_evidence['matched_title']}', "
+                                f"authority={alt_id_evidence['matched_authorities']}, "
+                                f"date='{alt_id_evidence['matched_date']}'"
+                            )
+                else:
+                    struct["alt_identity_verified"] = False
+
                 min_struct_ok, struct_reason = check_min_structure(struct, loai_vb, norm_chars)
-                structure_ok = min_struct_ok and doc_num_ok
+                identity_ok = doc_num_ok or alt_id_ok
+                structure_ok = min_struct_ok and identity_ok
 
                 if doc_id in ocr_ids:
                     review_status = "ocr_unverified"
@@ -740,9 +888,21 @@ def _process_single_doc(
                 elif struct["trailing_text_after_signature"]:
                     review_status = "quarantined"
                     issues.append("trailing_text_after_signature: detected another separate document after signature")
-                elif not doc_num_ok:
+                elif not identity_ok:
+                    missing_parts = []
+                    variant_note = ""
+                    if alt_id_evidence is not None:
+                        if not alt_id_evidence.get("title_ok"):
+                            missing_parts.append("title")
+                        if not alt_id_evidence.get("authority_ok"):
+                            missing_parts.append("authority")
+                        if not alt_id_evidence.get("date_ok"):
+                            missing_parts.append("date")
+                        if alt_id_evidence.get("joint_doc_variant"):
+                            variant_note = f"; variant='{alt_id_evidence['joint_doc_variant']}'"
+                    missing_suffix = f" (alt_id missing: {', '.join(missing_parts)}{variant_note})" if missing_parts else ""
                     review_status = "quarantined"
-                    issues.append(f"doc_number_mismatch: '{so_kh}' not found in extracted text")
+                    issues.append(f"doc_number_mismatch: '{so_kh}' not found in extracted text{missing_suffix}")
                 elif not min_struct_ok:
                     review_status = "quarantined"
                     issues.append(f"structure_check_failed: {struct_reason}")

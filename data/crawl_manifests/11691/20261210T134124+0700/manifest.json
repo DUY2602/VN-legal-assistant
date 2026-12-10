@@ -28,7 +28,7 @@
   ],
   "crawled_at": "2026-12-10T13:41:54+07:00",
   "extracted_at": "2026-12-10T13:41:54+07:00",
-  "reviewed_at": "2026-12-10T13:41:54+07:00",
+  "reviewed_at": "2026-12-10T13:52:18+07:00",
   "extraction_method": "vbpl_nextjs_rsc",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -76,10 +76,16 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "doc_number_mismatch: '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP' not found in extracted text (alt_id missing: authority)",
   "issues": [
     "doc_number_mismatch: '02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP' not found in extracted text (alt_id missing: authority)"
-  ]
+  ],
+  "manual_override": {
+    "approved_by": "Team/Client Review",
+    "approved_at": "2026-12-10T13:52:18+07:00",
+    "variant_doc_no": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT&DL-BKH&CN-BTP",
+    "evidence": "Đủ 5 cơ quan ban hành, ngày 03/4/2008, đúng tên thông tư liên tịch về tranh chấp SHTT; không sửa text ép khớp"
+  }
 }

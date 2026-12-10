@@ -1,0 +1,103 @@
+{
+  "id": "128988",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "128988",
+    "Số ký hiệu": "07/VBHN-BKHCN",
+    "Tên văn bản": "Văn bản hợp nhất số 07/VBHN-BKHCN Hướng dẫn thi hành Nghị định số 103/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Ngày ban hành": "2017-12-29 00:00:00",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/128988",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/128988/B%E1%BA%A2N%20H%E1%BB%A2P%20NH%E1%BA%A4T%20TH%C3%94NG%20T%C6%AF%2001%20-%20final%20version.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/128988/20261210T135405+0700/128988.html",
+      "format": "html",
+      "size_bytes": 89156,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "77abba2fc4678f34a306efa6dc956ae8d53e2f6cb23a4216b36964dec7efd223"
+    },
+    {
+      "path": "../VN-legal-raw-archive/128988/20261210T135405+0700/BẢN HỢP NHẤT THÔNG TƯ 01 - final version.pdf",
+      "format": "pdf",
+      "size_bytes": 1336869,
+      "page_count": 144,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "b834a1e4dcc585df202175ee777bccb341487823e120a57ecc62c25f18eb4099"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:55:12+07:00",
+  "extracted_at": "2026-12-10T13:55:12+07:00",
+  "reviewed_at": "2026-12-10T13:55:12+07:00",
+  "extraction_method": "vbpl_attached_pdf_pymupdf",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "5ec958c828f100d908bbb694888649295bf97d2d08ce65ac2c125a3705493e25",
+  "normalized_sha256": "c8c9b4f69e793a08a9a40a5ba4fbdd9e99f00b5c87d58b09300938effd8e8927",
+  "extracted_char_count": 381959,
+  "normalized_char_count": 369217,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 5,
+    "num_articles_main": 22,
+    "first_article": "6",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "dup:87",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:2",
+      "dup:3",
+      "miss:1"
+    ],
+    "num_clauses": 119,
+    "num_points": 444,
+    "num_appendices": 2,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": false,
+      "matched_title": null,
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Khoa học và Công nghệ"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "29/12/2017",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '07/VBHN-BKHCN' not found in extracted text (alt_id missing: title, date)",
+  "issues": [
+    "doc_number_mismatch: '07/VBHN-BKHCN' not found in extracted text (alt_id missing: title, date)"
+  ]
+}

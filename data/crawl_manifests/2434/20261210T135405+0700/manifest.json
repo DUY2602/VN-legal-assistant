@@ -1,0 +1,97 @@
+{
+  "id": "2434",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "2434",
+    "Số ký hiệu": "63/VH-TT",
+    "Tên văn bản": "Thông tư số 63/VH-TT Hướng dẫn việc sử dụng và phân phối nhuận bút đối với các tác phẩm văn học, nghệ thuật, khoa học hết thời hạn hưởng quyền tác giả",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Văn hoá",
+    "Ngày ban hành": "1988-07-16 00:00:00",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/2434",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/2434",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/2434/20261210T135405+0700/2434.html",
+      "format": "html",
+      "size_bytes": 105115,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8b9f613463af6db134ca38c2b4ba171bc3e53f0bdf742a8445d15763f74dbe1a"
+    },
+    {
+      "path": "../VN-legal-raw-archive/2434/20261210T135405+0700/2434_api.html",
+      "format": "html",
+      "size_bytes": 15740,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "272479cd79db3b7d0c4fee74563be182a0752c300ced46df5973b02bf8cc6701"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:54:36+07:00",
+  "extracted_at": "2026-12-10T13:54:36+07:00",
+  "reviewed_at": "2026-12-10T13:54:36+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "46a0bc217402d811a4a4dc655dd5b4e584d85d6a3741903ac1141832c1bd3bc5",
+  "normalized_sha256": "26f61f19462efb90c3821df853781c29e0d1d791f3897527b6bae2638860e6d3",
+  "extracted_char_count": 4831,
+  "normalized_char_count": 4793,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 1,
+    "first_article": "5",
+    "last_article": "5",
+    "missing_or_duplicate_articles": [
+      "miss:1",
+      "miss:2",
+      "miss:3",
+      "miss:4"
+    ],
+    "num_clauses": 7,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "hướng dẫn việc sử dụng và phân phối nhuận bút đối với các tác phẩm văn học nghệ thuật khoa học hết thời hạn hưởng quyền tác giả",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Văn hoá"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "16/07/1988",
+      "matched_date": "ngày 16 tháng 7 năm 1988"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: '63/VH-TT' not found; verified via title='hướng dẫn việc sử dụng và phân phối nhuận bút đối với các tác phẩm văn học nghệ thuật khoa học hết thời hạn hưởng quyền tác giả', authority=['Bộ Văn hoá'], date='ngày 16 tháng 7 năm 1988'"
+  ]
+}

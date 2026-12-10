@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T13:38:24+07:00",
-  "total_overrides": 3,
+  "updated_at": "2026-12-10T13:52:18+07:00",
+  "total_overrides": 4,
   "overrides": [
     {
       "id": "157722",
@@ -46,6 +46,15 @@
         "structure": "4 chapters (Chương I-IV), 16 articles (Điều 1-16, 0 missing/duplicate), 32 clauses, 4 points, has_signature_block=true, 13,412 normalized chars; hash_match=true"
       },
       "reason": "vbpl.vn HTML body abbreviates the document number in line 5 as Số: 14/2016/TTLT-BKHCN (omitting -BTTTT), triggering doc_number_mismatch. Alternative identity evidence (exact title, both issuing ministries in header/preamble/dual signatures, issue date 08/06/2016, effective date 25/07/2016, and complete 4-chapter/16-article structure) confirms authenticity."
+    },
+    {
+      "id": "11691",
+      "so_ky_hieu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+      "manifest_path": "data/crawl_manifests/11691/20261210T134124+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T13:52:18+07:00",
+      "variant_doc_no": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT&DL-BKH&CN-BTP",
+      "evidence": "Đủ 5 cơ quan ban hành, ngày 03/4/2008, đúng tên thông tư liên tịch về tranh chấp SHTT; không sửa text ép khớp"
     }
   ]
 }

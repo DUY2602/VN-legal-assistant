@@ -376,12 +376,21 @@ def process_batch_doc(
                     struct["alt_identity_verified"] = alt_id_ok
                     struct["alt_identity_evidence"] = alt_id_evidence
                     if alt_id_ok:
-                        issues.append(
-                            f"doc_number_mismatch_alt_id_verified: '{so_kh}' not found; "
-                            f"verified via title='{alt_id_evidence['matched_title']}', "
-                            f"authority={alt_id_evidence['matched_authorities']}, "
-                            f"date='{alt_id_evidence['matched_date']}'"
-                        )
+                        variant = alt_id_evidence.get("joint_doc_variant")
+                        if variant:
+                            issues.append(
+                                f"joint_doc_number_variant_verified: expected '{so_kh}', found variant '{variant}'; "
+                                f"verified via title='{alt_id_evidence['matched_title']}', "
+                                f"authority={alt_id_evidence['matched_authorities']}, "
+                                f"date='{alt_id_evidence['matched_date']}'"
+                            )
+                        else:
+                            issues.append(
+                                f"doc_number_mismatch_alt_id_verified: '{so_kh}' not found; "
+                                f"verified via title='{alt_id_evidence['matched_title']}', "
+                                f"authority={alt_id_evidence['matched_authorities']}, "
+                                f"date='{alt_id_evidence['matched_date']}'"
+                            )
                 else:
                     struct["alt_identity_verified"] = False
 
@@ -403,6 +412,7 @@ def process_batch_doc(
                     )
                 elif not identity_ok:
                     missing_parts = []
+                    variant_note = ""
                     if alt_id_evidence is not None:
                         if not alt_id_evidence.get("title_ok"):
                             missing_parts.append("title")
@@ -410,7 +420,9 @@ def process_batch_doc(
                             missing_parts.append("authority")
                         if not alt_id_evidence.get("date_ok"):
                             missing_parts.append("date")
-                    missing_suffix = f" (alt_id missing: {', '.join(missing_parts)})" if missing_parts else ""
+                        if alt_id_evidence.get("joint_doc_variant"):
+                            variant_note = f"; variant='{alt_id_evidence['joint_doc_variant']}'"
+                    missing_suffix = f" (alt_id missing: {', '.join(missing_parts)}{variant_note})" if missing_parts else ""
                     review_status = "quarantined"
                     failure_reason = (
                         f"doc_number_mismatch: '{so_kh}' not found in extracted text{missing_suffix}"
@@ -626,14 +638,18 @@ def run_batch(
             for item in json.load(f):
                 ocr_ids.add(str(item["doc_id"]).strip())
 
-    # Select first N documents in scope_v1.csv exact order whose review_status != 'verified'
+    # Select first N documents in scope_v1.csv exact order that have not been started yet
+    # (skipping verified docs and previously attempted empty_source/ocr_pending/quarantined docs)
     selected_ids: List[str] = []
     for _, srow in scope_df.iterrows():
         did = srow["ID"]
         if did not in master_map.index:
             print(f"[WARN] {did} in scope_v1.csv not found in vbpl_master.csv; skipping.")
             continue
-        if master_map.loc[did, "review_status"] != "verified":
+        if (
+            master_map.loc[did, "crawl_status"] == "not_started"
+            and master_map.loc[did, "review_status"] != "verified"
+        ):
             selected_ids.append(did)
         if len(selected_ids) >= batch_size:
             break

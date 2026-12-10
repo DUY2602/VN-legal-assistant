@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T13:42:34+07:00",
+  "generated_at": "2026-12-10T13:52:18+07:00",
   "batch_name": "batch2",
   "total_batch_docs": 30,
-  "indexed_count": 28,
+  "indexed_count": 29,
   "documents": [
     {
       "id": "110813",
@@ -93,6 +93,12 @@
       "so_ky_hieu": "78/2008/QĐ-BGDĐT",
       "manifest_path": "data/crawl_manifests/12377/20261210T134124+0700/manifest.json",
       "normalized_sha256": "61942cf224e6a3a56ac08495f8d2a146e496d9bb3b22c538a9ebbea3cee70d0e"
+    },
+    {
+      "id": "11691",
+      "so_ky_hieu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+      "manifest_path": "data/crawl_manifests/11691/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "a1c0fc2ac2b28fb7c6f248a484f78159fa133e0dd1f6323be29c8d1795df9975"
     },
     {
       "id": "11640",

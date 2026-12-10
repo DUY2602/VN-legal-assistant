@@ -1,0 +1,93 @@
+{
+  "id": "9707",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "9707",
+    "Số ký hiệu": "Không số",
+    "Tên văn bản": "Nghị quyết số Không số Về việc thi hành Bộ luật dân sự",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Quốc hội",
+    "Ngày ban hành": "1995-10-28 00:00:00",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/9707",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/9707",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/9707/20261210T135405+0700/9707.html",
+      "format": "html",
+      "size_bytes": 98772,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e3ef4e73104dce300eccce6b648efb063dc7dca441dc9fe936044708b18f66d0"
+    },
+    {
+      "path": "../VN-legal-raw-archive/9707/20261210T135405+0700/9707_api.html",
+      "format": "html",
+      "size_bytes": 12465,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "bd463405f90f0e8c613f7d4e823e7fd0c70d0c36bcfe9fdaf835531a31802b73"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:54:30+07:00",
+  "extracted_at": "2026-12-10T13:54:30+07:00",
+  "reviewed_at": "2026-12-10T13:54:30+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "ceba2a828ab73ae539b0bb500695b1af65bccf359eafcd1613860355c3a4776d",
+  "normalized_sha256": "164f80dc3d47773b595578d6e2d1a5e187c02812e516518e7a6c98ade128084e",
+  "extracted_char_count": 4686,
+  "normalized_char_count": 4655,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 6,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "về việc thi hành bộ luật dân sự",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Quốc hội"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "28/10/1995",
+      "matched_date": "ngày 28 tháng 10 năm 1995"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "structure_check_failed: insufficient_structure_for_nghị quyết",
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: 'Không số' not found; verified via title='về việc thi hành bộ luật dân sự', authority=['Quốc hội'], date='ngày 28 tháng 10 năm 1995'",
+    "structure_check_failed: insufficient_structure_for_nghị quyết"
+  ]
+}

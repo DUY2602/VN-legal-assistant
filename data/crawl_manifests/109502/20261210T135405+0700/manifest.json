@@ -1,0 +1,76 @@
+{
+  "id": "109502",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "109502",
+    "Số ký hiệu": "139/1998/TTLT-BTC-KHCNMT",
+    "Tên văn bản": "Thông tư số 139/1998/TTLT-BTC-KHCNMT liên tịch hướng dẫn chế độ thu và sử dụng phí thẩm định, lệ phí đăng ký hợp đồng chuyển giao công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường; Bộ Tài chính",
+    "Ngày ban hành": "1998-11-01 00:00:00",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/109502",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/109502",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/109502/20261210T135405+0700/109502.html",
+      "format": "html",
+      "size_bytes": 104503,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0c8d496b014bf13174100bd705dee74d33072156aaa92c272314ba8570ddd3e9"
+    },
+    {
+      "path": "../VN-legal-raw-archive/109502/20261210T135405+0700/109502_api.html",
+      "format": "html",
+      "size_bytes": 14971,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "80a07404d80b518d1ee80d844072c193dc0762d300fe1a8107faf8bd27b48669"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:54:16+07:00",
+  "extracted_at": "2026-12-10T13:54:16+07:00",
+  "reviewed_at": "2026-12-10T13:54:16+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "4f2f40cee185193e3bb6d3f14be0ea61355ca2d312148647f974e5f12c2a78ac",
+  "normalized_sha256": "3669db41dec6a2a45453a3e464ba8f106ea18176a1988eb0e13b09a7a4df1574",
+  "extracted_char_count": 7804,
+  "normalized_char_count": 7735,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "structure_check_failed: insufficient_structure_for_thông tư",
+  "issues": [
+    "structure_check_failed: insufficient_structure_for_thông tư"
+  ]
+}
