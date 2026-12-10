@@ -757,6 +757,17 @@ def check_min_structure(
     ):
         return True, "non_article_structure_accepted"
 
+    # Short-document structure rule: short documents (e.g. interpretive resolutions,
+    # directives, decisions without Điều) whose identity matches and that have a
+    # signature block or clear ending (e.g. (Đã ký), Nơi nhận, ./.) pass validation.
+    if (
+        struct["num_articles_main"] == 0
+        and 300 <= norm_chars <= 5000
+        and identity_ok
+        and has_ending
+    ):
+        return True, "short_doc_structure_accepted"
+
     return False, fail_reason
 
 
@@ -1092,6 +1103,12 @@ def _process_single_doc(
                         f"non_article_structure_accepted: roman_sections={struct.get('num_roman_sections', 0)}, "
                         f"numbered_sections={struct.get('num_numbered_sections', 0)}, "
                         f"norm_chars={norm_chars}"
+                    )
+                elif min_struct_ok and struct_reason == "short_doc_structure_accepted":
+                    issues.append(
+                        f"short_doc_structure_accepted: norm_chars={norm_chars}, "
+                        f"has_signature_block={struct.get('has_signature_block', False)}, "
+                        f"has_clear_ending={struct.get('has_clear_ending', False)}"
                     )
                 structure_ok = min_struct_ok and identity_ok
 

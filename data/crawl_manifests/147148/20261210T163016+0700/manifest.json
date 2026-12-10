@@ -1,0 +1,72 @@
+{
+  "id": "147148",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "147148",
+    "Số ký hiệu": "03/2020/TT-BTTTT",
+    "Tên văn bản": "Thông tư số 03/2020/TT-BTTTT Ban hành Thông tư quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Ngày ban hành": "2020-02-24",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/147148",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/147148/20261210T163016+0700/147148.html",
+      "format": "html",
+      "size_bytes": 388585,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f9b4ff7d047b4cf3a50b2f5c25fe6cadaffddec95c990f2b91df74a939d11b33"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:31:03+07:00",
+  "extracted_at": "2026-12-10T16:31:03+07:00",
+  "reviewed_at": "2026-12-10T16:31:03+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "565ed44fb9757e8bb7a6de57628e1721346d14d484137d4b179e54c8bdc6a9f2",
+  "normalized_sha256": "5cccdf907f62e6c2e8411a17acbea968fe97aa3b69178d241838885369f0c5bf",
+  "extracted_char_count": 28413,
+  "normalized_char_count": 27988,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 3,
+    "num_articles_main": 13,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "dup:1",
+      "dup:2",
+      "dup:3"
+    ],
+    "num_clauses": 54,
+    "num_points": 56,
+    "num_appendices": 13,
+    "num_roman_sections": 2,
+    "num_numbered_sections": 54,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

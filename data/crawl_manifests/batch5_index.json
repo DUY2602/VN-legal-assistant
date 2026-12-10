@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T14:46:49+07:00",
+  "generated_at": "2026-12-10T16:29:01+07:00",
   "batch_name": "batch5",
   "total_batch_docs": 30,
-  "indexed_count": 25,
+  "indexed_count": 26,
   "documents": [
     {
       "id": "74176",
@@ -153,6 +153,12 @@
       "so_ky_hieu": "48/2024/NĐ-CP",
       "manifest_path": "data/crawl_manifests/166970/20261210T144529+0700/manifest.json",
       "normalized_sha256": "70f87ee4a9bc5d7edaff68ca1f89cf8e8bd88c5e6d306fa5fe46e1778069f42d"
+    },
+    {
+      "id": "15694",
+      "so_ky_hieu": "746/2005/NQ-UBTVQH11",
+      "manifest_path": "data/crawl_manifests/15694/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "0436cbd206b7f393dc1705f32e75a33d89862312a42eec5cb298fee56ac1fa33"
     }
   ]
 }

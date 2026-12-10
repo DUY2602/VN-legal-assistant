@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:44:49+07:00",
-  "total_overrides": 8,
+  "updated_at": "2026-12-10T16:29:01+07:00",
+  "total_overrides": 9,
   "overrides": [
     {
       "id": "157722",
@@ -87,6 +87,14 @@
       "approved_by": "Team/Client Review",
       "approved_at": "2026-12-10T14:44:49+07:00",
       "evidence": "Tên văn bản khớp, chỉ thiếu dòng số ký hiệu; không sửa text"
+    },
+    {
+      "id": "15694",
+      "so_ky_hieu": "746/2005/NQ-UBTVQH11",
+      "manifest_path": "data/crawl_manifests/15694/20261210T144529+0700/manifest.json",
+      "approved_by": "Team/Client Review",
+      "approved_at": "2026-12-10T16:29:01+07:00",
+      "evidence": "Nghị quyết ngắn, định danh rõ, chỉ thiếu cấu trúc Điều; không sửa text"
     }
   ]
 }

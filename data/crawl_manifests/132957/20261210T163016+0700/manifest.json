@@ -1,0 +1,86 @@
+{
+  "id": "132957",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "132957",
+    "Số ký hiệu": "24/2018/QH14",
+    "Tên văn bản": "Luật An ninh mạng số 24/2018/QH14",
+    "Loại văn bản": "Luật",
+    "Cơ quan ban hành": "Quốc hội",
+    "Ngày ban hành": "2018-06-12",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/132957",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/132957/20261210T163016+0700/132957.html",
+      "format": "html",
+      "size_bytes": 288379,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e183359b5cb35896fc3149f3c5df3543e2e9bacb9b85758010d48f9d6767c017"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:31:31+07:00",
+  "extracted_at": "2026-12-10T16:31:31+07:00",
+  "reviewed_at": "2026-12-10T16:31:31+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "c745189269b807b046bf9e284cedbb0f6f697f6cfb214ba3a5a6e2941ae12a2c",
+  "normalized_sha256": "6e5b543a92adf5c039cf4573ae5bd140bf32f50431c26d794c30d7d5f00e1eea",
+  "extracted_char_count": 62974,
+  "normalized_char_count": 62548,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 43,
+    "first_article": "1",
+    "last_article": "43",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 163,
+    "num_points": 175,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 164,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "luật an ninh mạng",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Quốc hội"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "12/06/2018",
+      "matched_date": "ngày 12 tháng 6 năm 2018"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: '24/2018/QH14' not found; verified via title='luật an ninh mạng', authority=['Quốc hội'], date='ngày 12 tháng 6 năm 2018'"
+  ]
+}

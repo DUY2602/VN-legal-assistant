@@ -28,7 +28,7 @@
   ],
   "crawled_at": "2026-12-10T14:45:32+07:00",
   "extracted_at": "2026-12-10T14:45:32+07:00",
-  "reviewed_at": "2026-12-10T14:45:32+07:00",
+  "reviewed_at": "2026-12-10T16:29:01+07:00",
   "extraction_method": "vbpl_nextjs_rsc",
   "extraction_tool_version": "htmlparser+pymupdf+python3",
   "norm_version": "v1.1",
@@ -61,10 +61,15 @@
   "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
   "scope_status": "in_scope",
   "crawl_status": "crawled",
-  "review_status": "quarantined",
-  "in_batch_index": false,
+  "review_status": "verified",
+  "in_batch_index": true,
   "failure_reason": "structure_check_failed: insufficient_structure_for_nghị quyết",
   "issues": [
     "structure_check_failed: insufficient_structure_for_nghị quyết"
-  ]
+  ],
+  "manual_override": {
+    "approved_by": "Team/Client Review",
+    "approved_at": "2026-12-10T16:29:01+07:00",
+    "evidence": "Nghị quyết ngắn, định danh rõ, chỉ thiếu cấu trúc Điều; không sửa text"
+  }
 }

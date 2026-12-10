@@ -421,6 +421,12 @@ def process_batch_doc(
                         f"numbered_sections={struct.get('num_numbered_sections', 0)}, "
                         f"norm_chars={norm_chars}"
                     )
+                elif min_struct_ok and struct_reason == "short_doc_structure_accepted":
+                    issues.append(
+                        f"short_doc_structure_accepted: norm_chars={norm_chars}, "
+                        f"has_signature_block={struct.get('has_signature_block', False)}, "
+                        f"has_clear_ending={struct.get('has_clear_ending', False)}"
+                    )
                 structure_ok = min_struct_ok and identity_ok
 
                 if doc_id in ocr_ids:

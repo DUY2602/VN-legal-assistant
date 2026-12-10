@@ -81,6 +81,22 @@
   "in_batch_index": false,
   "failure_reason": "doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date)",
   "issues": [
-    "doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date)"
-  ]
+    "doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date)",
+    "source_mismatch_confirmed: vbpl.vn source record ID=186164 metadata is 50/2025/TT-BKHCN (31/12/2025, QCVN dịch vụ chứng thực chữ ký số công cộng), but both vbpl.vn HTML documentContent.content and attached DOCX '1. Thongtu 50.docx' contain 47/2025/TT-BKHCN (24/12/2025, chế độ báo cáo định kỳ); attached PDF 'VanBanGoc_50-bkhcn.pdf' (16 pages, stamped 31/12/2025) is scanned without text layer. Extraction step is faithful to HTML."
+  ],
+  "investigation_conclusion": {
+    "investigated_at": "2026-12-10T16:29:01+07:00",
+    "root_cause": "vbpl_source_record_and_docx_mismatch",
+    "extraction_step_ok": true,
+    "source_metadata_doc_num": "50/2025/TT-BKHCN",
+    "source_metadata_title": "Thông tư số 50/2025/TT-BKHCN Ban hành \"Quy chuẩn kỹ thuật quốc gia về yêu cầu đối với dịch vụ chứng thực chữ ký số công cộng\"",
+    "source_html_doc_num": "47/2025/TT-BKHCN",
+    "source_html_title": "Thông tư Quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ (24/12/2025)",
+    "attached_files_checked": {
+      "VanBanGoc_50-bkhcn.pdf": "16-page scanned PDF (5,556,219 bytes), digital stamp 'SAO Y; Bộ Khoa học và Công nghệ; 31/12/2025; 19:13:39; +07:00', no extractable text layer",
+      "1. Thongtu 50.docx": "46,161 bytes DOCX whose body contains 47/2025/TT-BKHCN (24/12/2025, chế độ báo cáo định kỳ) despite filename"
+    },
+    "raw_archive_verified": "../VN-legal-raw-archive/186164/20261210T144529+0700/186164.html (140,791 bytes, RSC payload contains 47/2025/TT-BKHCN)",
+    "decision": "Keep review_status=quarantined and excluded from batch5_index.json; do not override or alter text."
+  }
 }

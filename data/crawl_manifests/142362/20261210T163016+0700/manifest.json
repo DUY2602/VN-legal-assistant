@@ -1,0 +1,115 @@
+{
+  "id": "142362",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "142362",
+    "Số ký hiệu": "20/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 20/VBHN-BCT Quy định về quản lý website thương mại điện tử",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2020-03-18",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/142362",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/142362/_VB_1585195314093_VB_VBHN%2020%202020.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/142362/20261210T163016+0700/142362.html",
+      "format": "html",
+      "size_bytes": 85032,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1c57e400256500a81025fc9645b9c38a7af8a021fc688b83c3ef9db9e3c56481"
+    },
+    {
+      "path": "../VN-legal-raw-archive/142362/20261210T163016+0700/_VB_1585195314093_VB_VBHN 20 2020.pdf",
+      "format": "pdf",
+      "size_bytes": 780460,
+      "page_count": 26,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "bd3c7eda8b19e271c9090f62ff9bf66a8049bfa8f276e905b0a6db0e6a4e9dfc"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:31:07+07:00",
+  "extracted_at": "2026-12-10T16:31:07+07:00",
+  "reviewed_at": "2026-12-10T16:31:07+07:00",
+  "extraction_method": "vbpl_attached_pdf_pymupdf",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "f0953597cf87fa9241a4d362f798fabfb2c49f2dd09ef745f7b5c8dc3815f11e",
+  "normalized_sha256": "a17dd95396d4ebd397e6b7ed357a0e44ddffd631bc9f1e32395c1e310ccb93e1",
+  "extracted_char_count": 59052,
+  "normalized_char_count": 57859,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 5,
+    "num_articles_main": 36,
+    "first_article": "1",
+    "last_article": "37",
+    "missing_or_duplicate_articles": [
+      "dup:9",
+      "dup:3",
+      "miss:34",
+      "miss:35",
+      "miss:36"
+    ],
+    "num_clauses": 137,
+    "num_points": 56,
+    "num_appendices": 1,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 138,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "quy định về quản lý website thương mại điện tử",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Công Thương"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "18/03/2020",
+      "matched_date": null
+    },
+    "vbhn_source_identity": {
+      "is_vbhn": true,
+      "verified": true,
+      "title_ok": true,
+      "matched_title": "quy định về quản lý website thương mại điện tử",
+      "underlying_content_ok": true,
+      "has_consolidation_cue": true,
+      "has_underlying_doc_ref": true,
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Công Thương"
+      ],
+      "missing_authorities": []
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "vbhn_id_from_source_record: '20/VBHN-BCT' not found in text; accepted via source record + underlying title='quy định về quản lý website thương mại điện tử'"
+  ]
+}
