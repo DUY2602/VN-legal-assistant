@@ -1,0 +1,64 @@
+{
+  "id": "118373",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "118373",
+    "Số ký hiệu": "169/2016/TT-BTC",
+    "Tên văn bản": "Thông tư số 169/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng chuyển giao công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Chuyển giao công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/118373",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/118373/20261210T132627+0700/118373.html",
+      "format": "html",
+      "size_bytes": 105195,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9f16c74f366205f0be938eb4abcf129546661062d723b735a35bec522d5a5e88"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:21+07:00",
+  "extracted_at": "2026-12-10T13:27:21+07:00",
+  "reviewed_at": "2026-12-10T13:27:21+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "5841db10ce42a733a71b171cd88155406dac7d57c9fb329fe98b6741f36f82b2",
+  "normalized_sha256": "47133a68161f161b06c3213521cf0c02e58a94afcae2c30bead37e9b73f28097",
+  "extracted_char_count": 7298,
+  "normalized_char_count": 7249,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 6,
+    "first_article": "1",
+    "last_article": "7",
+    "missing_or_duplicate_articles": [
+      "miss:2"
+    ],
+    "num_clauses": 12,
+    "num_points": 6,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

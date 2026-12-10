@@ -1,0 +1,62 @@
+{
+  "id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+    "Số ký hiệu": "08/2026/TT-BVHTTDL",
+    "Tên văn bản": "Thông tư số 08/2026/TT-BVHTTDL quy định các mẫu văn bản trong hoạt động đăng ký quyền tác giả, đăng ký quyền liên quan",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Bản quyền tác giả",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37/20261210T132627+0700/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37.html",
+      "format": "html",
+      "size_bytes": 842570,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "6a57a7740f378b1c5ef1895b4e8d5b4eacd1ccc24a00660f219f8c4bd6baa3ba"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:27+07:00",
+  "extracted_at": "2026-12-10T13:26:27+07:00",
+  "reviewed_at": "2026-12-10T13:26:27+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "806d699cfba997b9c26df87108e3d3aa30e873dec9d1536147df5e6cf635ab35",
+  "normalized_sha256": "8fa38bda97f62721c59dfbebe524a6b2e4f041355565bb9202e5edb53925a1e0",
+  "extracted_char_count": 105487,
+  "normalized_char_count": 104075,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 6,
+    "first_article": "1",
+    "last_article": "6",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 80,
+    "num_points": 26,
+    "num_appendices": 40,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -442,6 +442,7 @@ def _process_single_doc(
     fallback_url: Optional[str] = None
     source_http_status: Optional[int] = None
     source_content_type: Optional[str] = None
+    has_attachment_on_source = False
 
     if scope_status in ("out_of_scope", "duplicate"):
         crawl_status = "not_started"
@@ -494,6 +495,8 @@ def _process_single_doc(
 
                     # Fetch attached PDF/DOC if still loading/empty or if VBHN/scan doc has original PDF
                     attach_name = gw_data.get("documentContentFileName") or gw_data.get("documentContentFileDocName")
+                    if attach_name:
+                        has_attachment_on_source = True
                     if attach_name and (is_loading_or_boilerplate(extracted_txt) or doc_id in ocr_ids or gw_data.get("isConsolidatedDocument")):
                         dl_url = f"{VBPL_GATEWAY_API}/qtdc/public/doc/minio/buckets/vbpl/{urllib.parse.quote(doc_id)}/{urllib.parse.quote(attach_name)}/download"
                         dl_resp = requests.get(dl_url, timeout=60, headers=HTTP_HEADERS)
@@ -532,26 +535,34 @@ def _process_single_doc(
 
             # Verification Gate
             if is_loading_or_boilerplate(extracted_txt):
-                crawl_status = "empty_source"
-                review_status = "pending_review"
-                has_pdf = any(f["format"] == "pdf" for f in raw_files_meta)
-                if has_pdf:
-                    failure_reason = "Attached PDF has no extractable text layer (scanned PDF needs OCR)"
-                    issues.append("scanned_pdf_needs_ocr")
+                has_attach_raw = any(f["format"] in ("pdf", "doc", "docx") for f in raw_files_meta)
+                if has_attach_raw or has_attachment_on_source:
+                    crawl_status = "ocr_pending"
+                    review_status = "ocr_unverified"
+                    failure_reason = "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)"
+                    issues.append("scanned_pdf_or_attachment_needs_ocr")
                 else:
-                    failure_reason = "Source page returned loading placeholder or empty content"
+                    crawl_status = "empty_source"
+                    review_status = "pending_review"
+                    failure_reason = "Source page returned loading placeholder or empty content and no usable attachment"
                     issues.append("empty_source_or_loading_placeholder")
             else:
                 crawl_status = "crawled"
+                extracted_txt = extracted_txt.replace("\r\n", "\n").replace("\r", "\n")
                 norm_txt = normalize_legal_text(extracted_txt)
                 ext_sha = sha256_text(extracted_txt)
                 norm_sha = sha256_text(norm_txt)
                 ext_chars = len(extracted_txt)
                 norm_chars = len(norm_txt)
 
-                (ver_manifest_dir / "extracted.txt").write_bytes(extracted_txt.encode("utf-8"))
-                (ver_manifest_dir / "normalized.txt").write_bytes(norm_txt.encode("utf-8"))
-                hash_match = all(sha256_bytes(Path(f["path"]).read_bytes()) == f["sha256"] for f in raw_files_meta)
+                ext_path = ver_manifest_dir / "extracted.txt"
+                norm_path = ver_manifest_dir / "normalized.txt"
+                ext_path.write_bytes(extracted_txt.encode("utf-8"))
+                norm_path.write_bytes(norm_txt.encode("utf-8"))
+                raw_hash_ok = all(sha256_bytes(Path(f["path"]).read_bytes()) == f["sha256"] for f in raw_files_meta)
+                ext_hash_ok = sha256_bytes(ext_path.read_bytes()) == ext_sha
+                norm_hash_ok = sha256_bytes(norm_path.read_bytes()) == norm_sha
+                hash_match = raw_hash_ok and ext_hash_ok and norm_hash_ok
 
                 struct = analyze_structure(norm_txt)
                 doc_num_ok = has_doc_number(norm_txt, so_kh)

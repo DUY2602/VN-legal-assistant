@@ -1,0 +1,64 @@
+{
+  "id": "113462",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "113462",
+    "Số ký hiệu": "14/2016/TTLT-BTTTT-BKHCN",
+    "Tên văn bản": "Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của sở Thông tin và Truyền thông; Hoạt động khoa học và công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/113462",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/113462/20261210T132627+0700/113462.html",
+      "format": "html",
+      "size_bytes": 137267,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "effda9170ee3c4776111cd5542fad2a405696d6880ad219cec3297409c2f59bc"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:23+07:00",
+  "extracted_at": "2026-12-10T13:27:23+07:00",
+  "reviewed_at": "2026-12-10T13:27:23+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "00f12547ee0f606745caa6273c36fc84702db461c9fdac8da984c48149e7e4de",
+  "normalized_sha256": "60a992281716adc55aed6c0ccc6b40aba98d711b90c4c020825a39c4ac7d0a61",
+  "extracted_char_count": 13518,
+  "normalized_char_count": 13412,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 4,
+    "num_articles_main": 16,
+    "first_article": "1",
+    "last_article": "16",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 32,
+    "num_points": 4,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '14/2016/TTLT-BTTTT-BKHCN' not found in extracted text",
+  "issues": [
+    "doc_number_mismatch: '14/2016/TTLT-BTTTT-BKHCN' not found in extracted text"
+  ]
+}

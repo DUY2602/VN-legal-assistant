@@ -1,0 +1,62 @@
+{
+  "id": "170641",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "170641",
+    "Số ký hiệu": "06/2024/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 06/2024/TT-BKHCN Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp.",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/170641",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/170641/20261210T132627+0700/170641.html",
+      "format": "html",
+      "size_bytes": 159427,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e157a74dd22184773f585440dedafeaa7e123fb85fbd73a306a1ed3d790d54f4"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:41+07:00",
+  "extracted_at": "2026-12-10T13:26:41+07:00",
+  "reviewed_at": "2026-12-10T13:26:41+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "104543689f741f75cb7e19b2d7ce955b2505fbdc001d62b1f37e852c37c6a8a9",
+  "normalized_sha256": "21c099aeb1614279e09f5cf388b146112c687986fb088ae060785ea9d8433546",
+  "extracted_char_count": 34935,
+  "normalized_char_count": 34771,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 47,
+    "num_points": 50,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

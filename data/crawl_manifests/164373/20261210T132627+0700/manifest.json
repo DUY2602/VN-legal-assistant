@@ -1,0 +1,62 @@
+{
+  "id": "164373",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "164373",
+    "Số ký hiệu": "23/2023/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/164373",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/164373/20261210T132627+0700/164373.html",
+      "format": "html",
+      "size_bytes": 471730,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "eb886d45d10bffde773b66dd2e80dcb0ae79f9f7db5ee613256bb04d772975ea"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:45+07:00",
+  "extracted_at": "2026-12-10T13:26:45+07:00",
+  "reviewed_at": "2026-12-10T13:26:45+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "daf1b24f3871daacdb6c9cd2eb59159e8c119bbedd570897ab59994afeb36365",
+  "normalized_sha256": "bf34db1f0f6400a0b574dd4b2706883909523c7fecb40f59eceeb25f8c63962a",
+  "extracted_char_count": 158437,
+  "normalized_char_count": 157677,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 6,
+    "num_articles_main": 48,
+    "first_article": "1",
+    "last_article": "48",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 169,
+    "num_points": 268,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

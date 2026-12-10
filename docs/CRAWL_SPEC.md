@@ -30,7 +30,8 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
    - **`crawl_status` (Tiến độ crawl):**
      - `not_started`: Chưa chạy crawler mới.
      - `crawled`: Đã tải xong bản gốc + sinh manifest/text thành công.
-     - `empty_source`: Trang nguồn `vbpl.vn` không có nội dung text/file tải về.
+     - `ocr_pending`: Văn bản có PDF scan/file đính kèm chờ OCR, chưa có text layer.
+     - `empty_source`: Chỉ dùng khi trang nguồn `vbpl.vn` không có toàn văn và không có file đính kèm dùng được.
      - `failed`: Lỗi mạng/HTTP/trích xuất (ghi rõ `failure_reason` trong manifest).
    - **`review_status` (Kiểm tra & Điều kiện vào chỉ mục):**
      - `pending_review`: Mới crawl/trích xuất xong, chưa qua kiểm tra cấu trúc & hash.
@@ -39,12 +40,13 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
      - `quarantined`: Cách ly vì lỗi cấu trúc, dính văn bản khác sau phần ký, hoặc lệch bản ghi nguồn.
 
    **Điều kiện chuyển trạng thái & Vào chỉ mục:**
-   - `not_started` → `crawled` (tải đủ 4 thành phần) | `empty_source` (nguồn trống) | `failed` (lỗi tải).
+   - `not_started` → `crawled` (tải đủ 4 thành phần) | `ocr_pending` (có PDF scan/file đính kèm chờ OCR, chưa có text layer) | `empty_source` (nguồn không có toàn văn và không có file đính kèm dùng được) | `failed` (lỗi tải).
+   - `ocr_pending` → `crawled` (sau khi chạy OCR thành công và sinh đủ 4 thành phần, đặt `review_status = ocr_unverified`) | `failed` (lỗi OCR/trích xuất).
    - `crawled` → `verified` (đạt hash + cấu trúc, không phải OCR) | `ocr_unverified` (nguồn OCR) | `quarantined` (lỗi cấu trúc/dính văn bản).
    - `ocr_unverified` → `verified` (khi `reviewed_by != ocr_runner` xác nhận từ không chắc chắn & con số) | `quarantined` (nếu sai lệch nặng).
    - **Điều kiện vào chỉ mục (Vector/Graph) & Cổng kiểm chứng (`verification gate`):**
      - `scope_status == "in_scope"` AND `crawl_status == "crawled"` AND `review_status == "verified"` AND `hash_match == true` AND `structure_ok == true` (ngoại lệ khai báo rõ cho **Văn bản hợp nhất (VBHN)** không hiển thị tình trạng hiệu lực).
-     - **Chặn trang chờ/rỗng:** Từ chối mọi trang loading/placeholder (ví dụ chứa `"Đang tải dữ liệu"`, `"Vui lòng chờ trong giây lát"`, hoặc boilerplate cổng thông tin không có thân văn bản) và PDF bản quét chưa có lớp text/OCR (`empty_source` / `pending_review`).
+     - **Chặn trang chờ/rỗng:** Từ chối mọi trang loading/placeholder (ví dụ chứa `"Đang tải dữ liệu"`, `"Vui lòng chờ trong giây lát"`, hoặc boilerplate cổng thông tin không có thân văn bản), PDF bản quét chưa có lớp text/OCR (`ocr_pending` / `ocr_unverified`), và nguồn trống không có toàn văn cũng như không có file đính kèm dùng được (`empty_source`).
      - **Kiểm tra định danh & cấu trúc tối thiểu:** Bắt buộc `Số ký hiệu` (chuẩn hóa chữ cái tương đồng Kirin/khoảng trắng/gạch nối) xuất hiện trong văn bản trích xuất; yêu cầu cấu trúc tối thiểu theo `Loại văn bản` (Luật/Bộ luật/Pháp lệnh/Nghị định/VBHN: `>= 2 Điều` hoặc `>= 1 Điều` & `>= 2 Khoản`; Thông tư/Quyết định/Nghị quyết: `>= 1 Điều` hoặc `>= 2 Khoản`) trước khi đánh dấu `verified`.
      - **Phân biệt phụ lục/biểu mẫu hợp lệ với dính văn bản:** Các mẫu `Phụ lục`, `Mẫu số`, `ĐƠN ĐỀ NGHỊ`, `BÁO CÁO`, `KẾ HOẠCH` sau phần ký thuộc cùng văn bản không bị gắn cờ `trailing_text_after_signature`.
 
@@ -53,11 +55,11 @@ Tài liệu này chốt **5 quyết định kiến trúc**, **bộ trạng thái
    - **Bắt buộc giữ nguyên:** phụ lục, biểu mẫu, bảng biểu, chú thích, phần ký và dấu từ không chắc chắn (OCR).
    - **Cấm** gắn phần đầu tự tạo (metadata header nhân tạo) vào thân text chuẩn hóa.
 
-5. **Xử lý văn bản nguồn trống & OCR chưa duyệt:**
-   - Mặc định **loại khỏi chỉ mục** (`empty_source`, `ocr_unverified` bị chặn ở cổng chỉ mục).
+5. **Xử lý văn bản nguồn trống, chờ OCR & OCR chưa duyệt:**
+   - Mặc định **loại khỏi chỉ mục** (`empty_source`, `ocr_pending`, `ocr_unverified` bị chặn ở cổng chỉ mục).
    - Thứ tự ưu tiên nguồn thay thế khi `vbpl.vn` nguồn trống: (1) File PDF/DOC đính kèm chính thức trên `vbpl.vn` → (2) Cổng thông tin điện tử Chính phủ / Quốc hội / Bộ ban hành chính thức → (3) Bản OCR tự tạo từ bản scan chính thức. Mọi nguồn thay thế phải khai báo đầy đủ `source_type`, `fallback_url`.
    - Văn bản OCR phải được duyệt theo các từ không chắc chắn và con số bởi **người khác với người chạy OCR** (`reviewed_by != ocr_runner`).
-   - Văn bản `empty_source` được quét kiểm tra lại theo đợt định kỳ.
+   - Văn bản `ocr_pending` (có PDF scan/file đính kèm chờ OCR, chưa có text layer) được đưa vào hàng đợi OCR; văn bản `empty_source` (không có toàn văn và không có file đính kèm dùng được) được quét kiểm tra lại theo đợt định kỳ.
 
 ---
 

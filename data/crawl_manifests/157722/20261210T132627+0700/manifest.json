@@ -1,0 +1,75 @@
+{
+  "id": "157722",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "157722",
+    "Số ký hiệu": "07/2022/QH15",
+    "Tên văn bản": "Luật Sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ số 07/2022/QH15",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/157722",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/157722/20261210T132627+0700/157722.html",
+      "format": "html",
+      "size_bytes": 317218,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1be299fa3b8e73c295daae6fc167bbe9c8eca81222d4458bf94fa7abed57e6c7"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:57+07:00",
+  "extracted_at": "2026-12-10T13:26:57+07:00",
+  "reviewed_at": "2026-12-10T13:26:57+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "e6ed0126a8a0e278cc69f3216ad06265ce6dabafa236c2315e336271240e4614",
+  "normalized_sha256": "c0c628e94f100bf6f19842b43320c621c52422b90d2bacdb737d10b3a1ab16a1",
+  "extracted_char_count": 150013,
+  "normalized_char_count": 149211,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 24,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [
+      "dup:44",
+      "dup:191",
+      "miss:5",
+      "miss:6",
+      "miss:7",
+      "miss:8",
+      "miss:9",
+      "miss:10",
+      "miss:11",
+      "miss:12"
+    ],
+    "num_clauses": 331,
+    "num_points": 278,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '07/2022/QH15' not found in extracted text",
+  "issues": [
+    "doc_number_mismatch: '07/2022/QH15' not found in extracted text"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+    "Số ký hiệu": "09/2026/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 09/2026/TT-BKHCN QUY ĐỊNH BIỂU MẪU PHỤC VỤ THẨM ĐỊNH CÔNG NGHỆ TRONG DỰ ÁN ĐẦU TƯ, ĐĂNG KÝ, CẤP PHÉP CHUYỂN GIAO CÔNG NGHỆ, CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG DỊCH VỤ ĐÁNH GIÁ, GIÁM ĐỊNH CÔNG NGHỆ VÀ BÁO CÁO TÌNH HÌNH THỰC HIỆN",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/1a902710-b179-11f1-ba0a-b9e37e0b9d54/20261210T132627+0700/1a902710-b179-11f1-ba0a-b9e37e0b9d54.html",
+      "format": "html",
+      "size_bytes": 1011051,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "20a36220bfbd90d036f0cdfc7a7fef4954eef0616898b46c83d27f44f21d1eaa"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:35+07:00",
+  "extracted_at": "2026-12-10T13:26:35+07:00",
+  "reviewed_at": "2026-12-10T13:26:35+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "e90ede39181f83408e16f86c884325764588ac24e07310123d54f762886b0700",
+  "normalized_sha256": "60b1c7c3e290d673113173677f505c0aa2b21183494a086d9f0e5627f9d2aaf5",
+  "extracted_char_count": 133118,
+  "normalized_char_count": 130863,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 11,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [
+      "dup:1",
+      "dup:2",
+      "dup:3",
+      "dup:1",
+      "dup:2",
+      "dup:3",
+      "dup:4"
+    ],
+    "num_clauses": 317,
+    "num_points": 52,
+    "num_appendices": 69,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

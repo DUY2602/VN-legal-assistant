@@ -1,0 +1,62 @@
+{
+  "id": "154199",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "154199",
+    "Số ký hiệu": "126/2021/NĐ-CP",
+    "Tên văn bản": "Nghị định số 126/2021/NĐ-CP Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp; tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa; hoạt động khoa học và công nghệ, chuyển giao công nghệ; năng lượng nguyên tử",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "An toàn bức xạ và hạt nhân; Công nghệ cao, chuyển giao công nghệ; Năng lượng nguyên tử, an toàn bức xạ và hạt nhân; Tiêu chuẩn đo lường chất lượng",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/154199",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/154199/20261210T132627+0700/154199.html",
+      "format": "html",
+      "size_bytes": 527632,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "bf4d5c6b2a4d6f36bbf7905b6bcce41a60d8c82755dc262b4a07f9015b23b1bd"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:59+07:00",
+  "extracted_at": "2026-12-10T13:26:59+07:00",
+  "reviewed_at": "2026-12-10T13:26:59+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "ac7801f4796f2d262b69f64e08ab870ec44b4901640f384b925323795cbf1cc9",
+  "normalized_sha256": "355605c120f50d678dd18a008e9b5304b1fd449f7f3ae564736b2daf73f7ede0",
+  "extracted_char_count": 127268,
+  "normalized_char_count": 126259,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 7,
+    "first_article": "1",
+    "last_article": "7",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 227,
+    "num_points": 457,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

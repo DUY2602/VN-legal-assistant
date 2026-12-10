@@ -1,0 +1,64 @@
+{
+  "id": "123514",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "123514",
+    "Số ký hiệu": "07/2017/QH14",
+    "Tên văn bản": "Luật chuyển giao công nghệ số 07/2017/QH14",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Đánh giá, thẩm định và giám định công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/123514",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/123514/20261210T132627+0700/123514.html",
+      "format": "html",
+      "size_bytes": 272961,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c3534507a7a139bc7deb677cc43481a2fd4d5c19d7fa155b9650002659bca160"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:13+07:00",
+  "extracted_at": "2026-12-10T13:27:13+07:00",
+  "reviewed_at": "2026-12-10T13:27:13+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "6710537a838e93a6fe28530fa64b39182459cd5421261ae2d04bc0d94a3e767e",
+  "normalized_sha256": "cac9931f4758ee268e54b787b7ec5a866cf1c0f650e6de4fdefab08d21058d20",
+  "extracted_char_count": 74673,
+  "normalized_char_count": 74117,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 6,
+    "num_articles_main": 60,
+    "first_article": "1",
+    "last_article": "60",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 264,
+    "num_points": 186,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '07/2017/QH14' not found in extracted text",
+  "issues": [
+    "doc_number_mismatch: '07/2017/QH14' not found in extracted text"
+  ]
+}

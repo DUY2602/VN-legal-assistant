@@ -1,0 +1,73 @@
+{
+  "id": "136041",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "136041",
+    "Số ký hiệu": "42/2019/QH14",
+    "Tên văn bản": "Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, Luật sở hữu trí tuệ số 42/2019/QH14",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/136041",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/136041/20261210T132627+0700/136041.html",
+      "format": "html",
+      "size_bytes": 146673,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a94870a10c146aeadf8c478c3d3d61d89853e2f780d06ab4492f0d5e75b51632"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:05+07:00",
+  "extracted_at": "2026-12-10T13:27:05+07:00",
+  "reviewed_at": "2026-12-10T13:27:05+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "4970d69b788abce35a138ee36066be9829e603855eea3cd4ed92369406fb3cfa",
+  "normalized_sha256": "404c4d6a9190c90f49d0f003f6c5e1a882698a5fca1f290eeda0a84d9cf98780",
+  "extracted_char_count": 18836,
+  "normalized_char_count": 18716,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 6,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [
+      "dup:93",
+      "miss:5",
+      "miss:6",
+      "miss:7",
+      "miss:8",
+      "miss:9",
+      "miss:10",
+      "miss:11",
+      "miss:12",
+      "miss:13"
+    ],
+    "num_clauses": 50,
+    "num_points": 25,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2e11a490-607e-11f1-8ef2-132418de204d",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "2e11a490-607e-11f1-8ef2-132418de204d",
+    "Số ký hiệu": "134/2026/NĐ-CP",
+    "Tên văn bản": "Nghị định số 134/2026/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 17/2023/NĐ-CP ngày 26 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan.",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/2e11a490-607e-11f1-8ef2-132418de204d",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/2e11a490-607e-11f1-8ef2-132418de204d/20261210T132627+0700/2e11a490-607e-11f1-8ef2-132418de204d.html",
+      "format": "html",
+      "size_bytes": 366044,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "07b2b4cc1fb2cf686d3d098cb3526ddd632d702a05f870f5e20ec1e45ac49d59"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:29+07:00",
+  "extracted_at": "2026-12-10T13:26:29+07:00",
+  "reviewed_at": "2026-12-10T13:26:29+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "a3c17faddc197e04302c9d0dc9d6db58c49f6fc2b98f384c23eb98e620546f9b",
+  "normalized_sha256": "ed827ae9f804c54fe3f95505bbf12ff5c17176bb72898102c05291b81ab2084b",
+  "extracted_char_count": 82652,
+  "normalized_char_count": 81977,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 38,
+    "first_article": "1",
+    "last_article": "38",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 132,
+    "num_points": 111,
+    "num_appendices": 13,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}
