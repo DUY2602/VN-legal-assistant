@@ -1,0 +1,1484 @@
+{
+  "generated_at": "2026-12-11T10:22:53+07:00",
+  "index_version": "official_index_v1",
+  "document_count": 211,
+  "documents": [
+    {
+      "ID": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/fbd2b880-b243-11f1-a157-8d1a07230100/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "0ea8c5e624b60bd4b987aea131375f86ec3dca10a569fafc57df2d1edebc90dd"
+    },
+    {
+      "ID": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "nhan_mang": "Bản quyền tác giả",
+      "manifest_path": "data/crawl_manifests/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "8fa38bda97f62721c59dfbebe524a6b2e4f041355565bb9202e5edb53925a1e0"
+    },
+    {
+      "ID": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/2e11a490-607e-11f1-8ef2-132418de204d/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "ed827ae9f804c54fe3f95505bbf12ff5c17176bb72898102c05291b81ab2084b"
+    },
+    {
+      "ID": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "nhan_mang": "Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",
+      "manifest_path": "data/crawl_manifests/5cd10f40-b179-11f1-9f95-4b11c946190b/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "31478f668f487f59182f2683bd9c2fd5877080cd08023ec28992ca8e7c45ac42"
+    },
+    {
+      "ID": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/77f6ec20-b243-11f1-92d7-a3066cdef145/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "c28761f6499746594e7e9f5e1874d5e5144d2211d0df4491af20e907399def9b"
+    },
+    {
+      "ID": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "nhan_mang": "Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",
+      "manifest_path": "data/crawl_manifests/1a902710-b179-11f1-ba0a-b9e37e0b9d54/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "60b1c7c3e290d673113173677f505c0aa2b21183494a086d9f0e5627f9d2aaf5"
+    },
+    {
+      "ID": "186984",
+      "so_ky_hieu": "06/2026/TT-BTC",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/186984/20261210T131429+0700/manifest.json",
+      "normalized_sha256": "83997350f9133a0dbd8a0afab9c7f86b3233126d795f6ff1b1fbef1cc93d4966"
+    },
+    {
+      "ID": "185823",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/185823/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "0e0e1e9ac10ffe41f102d138ad4b7007277b7e25ece7e582d08dca2656f34569"
+    },
+    {
+      "ID": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/187492/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "80dc3abb3d302dbd7287dc049624f6922da17770895e48357a700fe46d55fa39"
+    },
+    {
+      "ID": "179725",
+      "so_ky_hieu": "42/2025/TT-BCT",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/179725/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "d76d2275cefda1d53eb3ed5cb04e1e601ab7ac95c24a667110399bb0a91ec43c"
+    },
+    {
+      "ID": "174969",
+      "so_ky_hieu": "173/2024/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/174969/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "72d21b39cd1d4f3c5b4f7e3c2f8a5fdd75c2b2254e84ad79fd5109ff0bccd2ef"
+    },
+    {
+      "ID": "170282",
+      "so_ky_hieu": "07/2024/TT-BVHTTDL",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/170282/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "7304b0dc54bf36f1d4629d5a16be4e29aac2c8ee2169cacc5f6ef6d95147aab2"
+    },
+    {
+      "ID": "170641",
+      "so_ky_hieu": "06/2024/TT-BKHCN",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/170641/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "21c099aeb1614279e09f5cf388b146112c687986fb088ae060785ea9d8433546"
+    },
+    {
+      "ID": "167804",
+      "so_ky_hieu": "07/2024/QĐ-TTg",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/167804/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "b050b944762e3503dc35db5625aa877c077b8e3643eaf047d0920fd09fa2c448"
+    },
+    {
+      "ID": "170812",
+      "so_ky_hieu": "46/2024/NĐ-CP",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/170812/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "c013f9a9343bc41ee06f9fa1d37ce75d5e19cb1ad58d6ad36bc6f95e7be17e4d"
+    },
+    {
+      "ID": "165576",
+      "so_ky_hieu": "03/2024/TT-BCT",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/165576/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "889d5a6d5570834fcb9d5f54e4872c88232918dffadca91865f923a44382049f"
+    },
+    {
+      "ID": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/164373/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "bf34db1f0f6400a0b574dd4b2706883909523c7fecb40f59eceeb25f8c63962a"
+    },
+    {
+      "ID": "168894",
+      "so_ky_hieu": "21/2023/TT-BKHCN",
+      "nhan_mang": "Ứng dụng và Phát triển công nghệ",
+      "manifest_path": "data/crawl_manifests/168894/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "32f762b7623cd1d95b33ece5cba3daea01b4da0fcca3cfcd896a8d8ae18741a6"
+    },
+    {
+      "ID": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "nhan_mang": "Thanh tra",
+      "manifest_path": "data/crawl_manifests/164800/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "9db6e6aa9420920a7d684d989f783e1376fe10be64c33a1c5fa7b99523947308"
+    },
+    {
+      "ID": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/164372/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "fb9433a1cdff18784cf5b6b6f4d9b90a720ed5091f07fcea7e32de6dfeda01d4"
+    },
+    {
+      "ID": "162126",
+      "so_ky_hieu": "14/2023/TT-BKHCN",
+      "nhan_mang": "Công nghệ cao, chuyển giao công nghệ",
+      "manifest_path": "data/crawl_manifests/162126/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "a8f5ddccc6918fda812612c488ae334ef80614228daef56c07ddf30651a70d0c"
+    },
+    {
+      "ID": "160708",
+      "so_ky_hieu": "08/2023/TT-BVHTTDL",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/160708/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "361b4d6cf597efb5723da82927fe9029a041f61b90b81220eb84c0c719c70678"
+    },
+    {
+      "ID": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "nhan_mang": "Đánh giá, thẩm định và giám định công nghệ",
+      "manifest_path": "data/crawl_manifests/160854/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "bbc085841e0c2503114473fa78f9c757adc4ca4586cfe7e5a64d8309eca91e6e"
+    },
+    {
+      "ID": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/160235/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6ed3ac3d9b21db3069325465092d30fbd759bf30165d3ab9f4b2194e8f451f24"
+    },
+    {
+      "ID": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/157722/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "c0c628e94f100bf6f19842b43320c621c52422b90d2bacdb737d10b3a1ab16a1"
+    },
+    {
+      "ID": "154199",
+      "so_ky_hieu": "126/2021/NĐ-CP",
+      "nhan_mang": "An toàn bức xạ và hạt nhân; Công nghệ cao, chuyển giao công nghệ; Năng lượng nguyên tử, an toàn bức xạ và hạt nhân; Tiêu chuẩn đo lường chất lượng",
+      "manifest_path": "data/crawl_manifests/154199/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "355605c120f50d678dd18a008e9b5304b1fd449f7f3ae564736b2daf73f7ede0"
+    },
+    {
+      "ID": "155691",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/155691/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6bb99e6a1e62dc3518a34635676a5dc7de80c2e69e8ae26164275207e9bb7d5b"
+    },
+    {
+      "ID": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/150673/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "53802253b7d88f9156a8fd14e3940de2897c7c78aa3df77a02f24e84c54f9445"
+    },
+    {
+      "ID": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "nhan_mang": "Dân sự - Kinh tế",
+      "manifest_path": "data/crawl_manifests/147004/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "0ce2bed76168f2cc9a49a752fa2b268163aba71b34be02db42a6548c78638948"
+    },
+    {
+      "ID": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/141690/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "09cbc5364f6d601ea43bef1164487c895235b1c8b369f8b959a4ee5655f74bfa"
+    },
+    {
+      "ID": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/136041/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "404c4d6a9190c90f49d0f003f6c5e1a882698a5fca1f290eeda0a84d9cf98780"
+    },
+    {
+      "ID": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "nhan_mang": "Hoạt động khoa học và công nghệ",
+      "manifest_path": "data/crawl_manifests/135704/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "fda942913181a56d971bd19634e23c0ba09a2d5f1fe49ee8584e1b5471b2147e"
+    },
+    {
+      "ID": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "nhan_mang": "Quản lý cạnh tranh",
+      "manifest_path": "data/crawl_manifests/133401/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "be2ba77cc42ef2183e905b3f67b0c83f562244f7ac39a17a71bc907c211179cd"
+    },
+    {
+      "ID": "129313",
+      "so_ky_hieu": "02/2018/TT-BKHCN",
+      "nhan_mang": "Đánh giá, thẩm định và giám định công nghệ",
+      "manifest_path": "data/crawl_manifests/129313/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "9840221ce48bae8987c249f38167576a7218491db73359bef693edb81431b25a"
+    },
+    {
+      "ID": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "nhan_mang": "Đánh giá, thẩm định và giám định công nghệ",
+      "manifest_path": "data/crawl_manifests/123514/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "cac9931f4758ee268e54b787b7ec5a866cf1c0f650e6de4fdefab08d21058d20"
+    },
+    {
+      "ID": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "nhan_mang": "Sở hữu trí tuệ",
+      "manifest_path": "data/crawl_manifests/120360/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "da14790951de8cf71547202144b468f6d8fd4efc552b99b125dc592a66b9a5af"
+    },
+    {
+      "ID": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/119129/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "43a13378e189ae56a1a02cf5f4aca29229040ad8b783c900672633027f049473"
+    },
+    {
+      "ID": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/119147/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "2dcbfc1473bc939584d09b35cc12893d0f0c4bfa337b7ca451a4047060546892"
+    },
+    {
+      "ID": "118373",
+      "so_ky_hieu": "169/2016/TT-BTC",
+      "nhan_mang": "Chuyển giao công nghệ",
+      "manifest_path": "data/crawl_manifests/118373/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "47133a68161f161b06c3213521cf0c02e58a94afcae2c30bead37e9b73f28097"
+    },
+    {
+      "ID": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "nhan_mang": "chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của sở Thông tin và Truyền thông; Hoạt động khoa học và công nghệ",
+      "manifest_path": "data/crawl_manifests/113462/20261210T132627+0700/manifest.json",
+      "normalized_sha256": "60a992281716adc55aed6c0ccc6b40aba98d711b90c4c020825a39c4ac7d0a61"
+    },
+    {
+      "ID": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/105007/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "daff41d0ebed4f82e59c40699832736d051d15ba76c157c09a4a9a68da5171c8"
+    },
+    {
+      "ID": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/110813/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "21e9134ceebe3bad7f3d920deb83bddf6e166244e363e01fa0a129e22d21d4ea"
+    },
+    {
+      "ID": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/95942/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "62049c64380575a1c240abc9f6c1f1e7a3d08aefac9a23fb4363596eaa78d90a"
+    },
+    {
+      "ID": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/92839/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "cbb1cf88b354d067fbaf4ed488b58ec7409911f770e3f7fcf119ef7f05f71de3"
+    },
+    {
+      "ID": "136337",
+      "so_ky_hieu": "45/2015/TT-BTNMT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/136337/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "6d0c7f2e8b48313838524c98ce9bda9b7745751e1acc9b582c5f271277548d98"
+    },
+    {
+      "ID": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/69640/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "74a3b81c53b247030b6ca4d3f0f9c9b2116df9343355fbf42936eb12f2cfdb8e"
+    },
+    {
+      "ID": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "nhan_mang": "Dân sự - Kinh tế",
+      "manifest_path": "data/crawl_manifests/46783/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "ffe43317e5a33a21f9f87ca43b34b425b856e272e45a5e130aaad000d62909ac"
+    },
+    {
+      "ID": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/37215/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "cb10a1b8e18f187f6e18a6ce45cd110ae770a23720f7cc511adeff6dfa5ca45d"
+    },
+    {
+      "ID": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/31905/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "c5c17d2a82c8b21a28f54ccbb759dc030c4b8c94a083bb1ad20a860a50cfdba9"
+    },
+    {
+      "ID": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/32527/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "49ca1e4bb9e3fc41c9833bba0a452b2c74937149ce81dca686334232cc96ea91"
+    },
+    {
+      "ID": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/41219/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "5fbc088f5e4b05da14bfa41d6795520544906a1b9932bab0081589ff8563ea76"
+    },
+    {
+      "ID": "27529",
+      "so_ky_hieu": "04/2012/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/27529/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "afce515eb38ba9b53878566b938aeb6be4a7c4a2aa4dca9b3e2ecf001e6b4306"
+    },
+    {
+      "ID": "25484",
+      "so_ky_hieu": "04/2010/TT-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/25484/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "1e133b62e1046e8e4903c0adde4c6bffd335175987ce825ef6eb02ea31241989"
+    },
+    {
+      "ID": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/25044/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "2e8983c7de622446eab1a656f6336b19fe5f8f0d5bea75ea8e7ed15278af55c1"
+    },
+    {
+      "ID": "11716",
+      "so_ky_hieu": "36/2009/QH12",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/11716/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "dd2d8072ad2254f693e2ece818ffee6da037a602f4c97f9e7bd1b5680a43d728"
+    },
+    {
+      "ID": "12113",
+      "so_ky_hieu": "04/2009/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/12113/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "8cece65c195eabd8316fc6c6d73abf58d4d7b007a636edb0f7da38200e041b9d"
+    },
+    {
+      "ID": "12627",
+      "so_ky_hieu": "07/2008/CT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/12627/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "06941418cdd80ff6315229faf33dfdfc9ff40f647d110330ab94b0c72b9420c5"
+    },
+    {
+      "ID": "12377",
+      "so_ky_hieu": "78/2008/QĐ-BGDĐT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/12377/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "61942cf224e6a3a56ac08495f8d2a146e496d9bb3b22c538a9ebbea3cee70d0e"
+    },
+    {
+      "ID": "11691",
+      "so_ky_hieu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/11691/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "a1c0fc2ac2b28fb7c6f248a484f78159fa133e0dd1f6323be29c8d1795df9975"
+    },
+    {
+      "ID": "11640",
+      "so_ky_hieu": "01/2008/TTLT-TANDTC-VKSNDTC-BCA-BTP",
+      "nhan_mang": "Hình sự - hành chính",
+      "manifest_path": "data/crawl_manifests/11640/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "190f37e1e585e1b567f9c37ac80646f0a695a6b06e6c0db94521fec2a7d82b2b"
+    },
+    {
+      "ID": "24409",
+      "so_ky_hieu": "01/2008/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/24409/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "adb5eaaf55b79ae366820041977fe62aa7ee7903834244803570c05faa3d2824"
+    },
+    {
+      "ID": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/46197/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "645fd83c8782b7d16e145949a863cfdd7178e1247e70c1dedab1760146a7bc08"
+    },
+    {
+      "ID": "14633",
+      "so_ky_hieu": "04/2007/CT-TTg",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/14633/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "7c494cde08d6fe07145891f1d1237e6ca11ffb4db082a1a0957aab356993df0d"
+    },
+    {
+      "ID": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "nhan_mang": "Dân sự - Kinh tế",
+      "manifest_path": "data/crawl_manifests/14957/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "91a71bc0349c4d9442d2b2a81460220237e34bbdb0e6d8ba8cae734338fd4994"
+    },
+    {
+      "ID": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/41624/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "ccb58376ffbeecb4358bf150c44a42b9102595ca9a1cfef8827f4d50857feceb"
+    },
+    {
+      "ID": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/15526/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "5d97876d475e64dfb03c4771cfc90c17ffd609c2f6065e660ee6a2618a243da9"
+    },
+    {
+      "ID": "16019",
+      "so_ky_hieu": "59/2006/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/16019/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "76a84919677dfd1b0a00edadabd6d3029d1f47e99af2eb5dc67e2b40332bb28b"
+    },
+    {
+      "ID": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/15928/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "3654758b943e96742196aa5859c2298030dc2c70821fca3b7c147b159c7fd830"
+    },
+    {
+      "ID": "16388",
+      "so_ky_hieu": "08/2006/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/16388/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "ccb2106647a54b9cde007fdebb4b964235abe01581e9bf354ea302f7f07eda34"
+    },
+    {
+      "ID": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "nhan_mang": "Thị trường trong nước",
+      "manifest_path": "data/crawl_manifests/16348/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "eadef79f2e06536776da96669cbf2819bb4d73c04b9f8307c76ae9afb5cbaf0e"
+    },
+    {
+      "ID": "16668",
+      "so_ky_hieu": "20/2006/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/16668/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "444bf7be22552aec482c74e2f33527ba38356520945f5ff2fed2507733639723"
+    },
+    {
+      "ID": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/16732/20261210T134124+0700/manifest.json",
+      "normalized_sha256": "da51ee317fdb109179e6e6edd0db640a673a8fbe41174fe9e78deb080cd1f5f8"
+    },
+    {
+      "ID": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/16748/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "8153677ddb9463fcde56f9866f2d1f8dbd2ff131e7f6210caac1dd7c52860a9c"
+    },
+    {
+      "ID": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/26117/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "48fda52d968354b0c0ab6847b9e6b6f838ef0bd3b50d400a05f1bf50045a904b"
+    },
+    {
+      "ID": "19365",
+      "so_ky_hieu": "18/2004/CT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/19365/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "d8052508c353ef52c8d14a1a436eabf7f0eeada172e131be1ecae40c6c3d797a"
+    },
+    {
+      "ID": "18763",
+      "so_ky_hieu": "37/2003/QĐ-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/18763/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "1c37a344a3b8f7e24af723f3518dc23e1cb9093d9edaff1239d4a3b8b63b2a14"
+    },
+    {
+      "ID": "39543",
+      "so_ky_hieu": "30/2003/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/39543/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "e27f9bc4a7efba15a506cfa8a7d3958e01613760a5a639c64487a60ffae7c405"
+    },
+    {
+      "ID": "6260",
+      "so_ky_hieu": "825/2000/TT-BKHCNMT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/6260/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "4b863ae7ef95fd00a57d3c92a34f66aa0731c73f9dbe5546bc98ec2b2fd0ca04"
+    },
+    {
+      "ID": "109502",
+      "so_ky_hieu": "139/1998/TTLT-BTC-KHCNMT",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/109502/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "3669db41dec6a2a45453a3e464ba8f106ea18176a1988eb0e13b09a7a4df1574"
+    },
+    {
+      "ID": "7492",
+      "so_ky_hieu": "05/1998/TT-BVHTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/7492/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "9425a6bc4d3062213ea50517ba93f0a67a1288ab27daec5f0df5dba4b8204839"
+    },
+    {
+      "ID": "8018",
+      "so_ky_hieu": "04/1998/CT-TTg",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/8018/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "c154a1e34f9d049061cb9d148ff7d7487f6dfcd2da5fe2a8e7d85887e47e1c97"
+    },
+    {
+      "ID": "88024",
+      "so_ky_hieu": "60-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/88024/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "eea415f04dd38a700dd755377d2954748343813d9635971dc250857850489db1"
+    },
+    {
+      "ID": "9707",
+      "so_ky_hieu": "Không số",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/9707/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "164f80dc3d47773b595578d6e2d1a5e187c02812e516518e7a6c98ade128084e"
+    },
+    {
+      "ID": "10549",
+      "so_ky_hieu": "99/TC-KHCNMT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/10549/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "627005ab9fe5778fee2b03749b990a3cdf2eb387161513faa340e30153e5ef4e"
+    },
+    {
+      "ID": "10954",
+      "so_ky_hieu": "68-TT-LB",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/10954/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "f2f8f149c2501c5a33b9c4755714e837a7aa854804ff81543e20b5456a93c642"
+    },
+    {
+      "ID": "2434",
+      "so_ky_hieu": "63/VH-TT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/2434/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "26f61f19462efb90c3821df853781c29e0d1d791f3897527b6bae2638860e6d3"
+    },
+    {
+      "ID": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/89fa0ef0-b245-11f1-887d-83005783852f/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "56da2c855d6e95d38efdd266dddbdac7f04a09324784fdebd30b8202a2461629"
+    },
+    {
+      "ID": "142735",
+      "so_ky_hieu": "29/VBHN-BTC",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/142735/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "125a3830265a244c3bcded07728e43e40b1a57665153c28040f4345da86e149e"
+    },
+    {
+      "ID": "128988",
+      "so_ky_hieu": "07/VBHN-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/128988/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "c8c9b4f69e793a08a9a40a5ba4fbdd9e99f00b5c87d58b09300938effd8e8927"
+    },
+    {
+      "ID": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/92536/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "b22fa16b5fa5de5a55b8f596fca0e70d246cd8909ac4173a2eb3d56a243bf635"
+    },
+    {
+      "ID": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/64612/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "ca2e85eefb7f4b56476966940cea49a0b8926ced8402d2b691cd4bc196b49fab"
+    },
+    {
+      "ID": "42802",
+      "so_ky_hieu": "20/2014/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/42802/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "6a5ca58111488ca49625313afc38520e989915243eb7fa13f1c1f64c50f083ce"
+    },
+    {
+      "ID": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "1ede5b214b89205ef8441ed2430575e04236b043037de67cb714355030c5708d"
+    },
+    {
+      "ID": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/119091/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "9b71dbe8edbc9a3773373e0b7ad5751016588e03dbaec19e676b3e29e12eadc2"
+    },
+    {
+      "ID": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/96115/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "c6d5c7c24c03fea4422c0057b7db3e72353a41854dec3431bbfd558bbde98fa1"
+    },
+    {
+      "ID": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/25700/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "e54dbd146e851d519a26a8b3c6a9f1a3ec4258732d7c02e350a29b2b3d4c1ed4"
+    },
+    {
+      "ID": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/179830/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "60f17b5f82608e485da785a5b886ce303a261838ba208bd6ac3234d438d40ab2"
+    },
+    {
+      "ID": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/179989/20261210T135405+0700/manifest.json",
+      "normalized_sha256": "c2e5792bb92560a72227006f2579aa62de726431f4409628ec94e8086b171d7f"
+    },
+    {
+      "ID": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/179252/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "05179c9dfa71e2c6ac82c7b26b8966b3d613d02f4398e7d96a9e2f28765e878d"
+    },
+    {
+      "ID": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/187276/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "01979da56f73f6597ffb1ebd4fa57b9150c0505eca9f0fbbaae5ce9af8912b3c"
+    },
+    {
+      "ID": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/165913/20261210T131355+0700/manifest.json",
+      "normalized_sha256": "2239c9a2c0e1104e947ef3000c0c9fc8c17d72a12ccb1f5952fe34e67c15416a"
+    },
+    {
+      "ID": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/170010/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "fe90294f8e52c329c3bece1fda366ec7753451244966493e945cd49fc6afbf7a"
+    },
+    {
+      "ID": "150947",
+      "so_ky_hieu": "20/2021/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/150947/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "2e6ee35b3ad15af5ac29ddbd3a093fdd4e1509a0bf8a9170129c73e02886fcf5"
+    },
+    {
+      "ID": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/147143/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "7e7ccb0ca13fc8a06e000050a7844ddb0c61928ed842fcd16b0709e596556ff0"
+    },
+    {
+      "ID": "30426",
+      "so_ky_hieu": "09/2013/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/30426/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "5b2323aab13e58f8f10fe3737e21c96ce4d7d69c21dd4b22617bc481c79d3d5f"
+    },
+    {
+      "ID": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/25653/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "ee8e04eb0f8fd96968df0c4c8f52ac619acf10861a6570b74eb6cb2981dcc772"
+    },
+    {
+      "ID": "23586",
+      "so_ky_hieu": "07/2000/NQ-CP",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm",
+      "manifest_path": "data/crawl_manifests/23586/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "af8543e873b57b2211d4a5f32fed83b8eb4b2390338d7957775099a9ddfa343b"
+    },
+    {
+      "ID": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm ; 3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/180820/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "900c79bedfbc070a9110ff560bf6b6aa45bf039e71f6cc95c7182793e91ea402"
+    },
+    {
+      "ID": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "nhan_mang": "1. Bản quyền / SHTT / phần mềm ; 3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/146205/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "dc73c78d634e35ebe518fdb42482478d7ec27aced726081a3f4982c0170cc4f0"
+    },
+    {
+      "ID": "131266",
+      "so_ky_hieu": "124/2018/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/131266/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "954a0f04aaa880184624b85b140737cf9836e9a8219caf3fbe6285269de81ad4"
+    },
+    {
+      "ID": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/128068/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "3bfd6d31db97178a7f254df4b40b09ce8e1823639472e1bbdb062ff78138785e"
+    },
+    {
+      "ID": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/121554/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "ca76eb020c76e4b4a6a20e6dd477c2dc4c99ee0900828df8ddfcf93c56282fc1"
+    },
+    {
+      "ID": "153920",
+      "so_ky_hieu": "01/2017/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/153920/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "b2e9be8c4b5cb2aadfc76c33d5e639ea666aa5256032ba14d8c073d37e893078"
+    },
+    {
+      "ID": "153919",
+      "so_ky_hieu": "04/2016/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/153919/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "a1520a214b2b7a35581686e19a59fa3a9bf53021e5a127930927fc9019174348"
+    },
+    {
+      "ID": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/119163/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "bce88e7f73ac0516a8059dc1083c5ef00c26183a47fd555dc40d4aa3b3bcf314"
+    },
+    {
+      "ID": "121224",
+      "so_ky_hieu": "02/2016/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/121224/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "efd6f02e6423f0ed8c2a89e7150cef3f369efa7bf806b7e2a96cf185cc8c0ce1"
+    },
+    {
+      "ID": "153918",
+      "so_ky_hieu": "103/2015/QH13",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/153918/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "05cdeceec182677f9b7a89f287cc3ff493af030913cdca498c4774a247b84fe2"
+    },
+    {
+      "ID": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/36685/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "dfc21dbef1a1c4e9e620ff8f74d5e50a6ea99bbdd8b96527c38658608c05bfeb"
+    },
+    {
+      "ID": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/126384/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "70401bc49cb83fcd336fd645d95912e4e0d8eeb7faef1cf0e6bb8f48f9ae64f4"
+    },
+    {
+      "ID": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/37334/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "b3a9403209f6fece4e85d0ce6786eb3d41888818af810b48d488909f5829bc84"
+    },
+    {
+      "ID": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/27892/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "fb39959d4fb65ee7a542ab0dbb7437095f14041e28aebaa837e5dd9ee5b446cd"
+    },
+    {
+      "ID": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/27260/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "77fd71d17803b5ba8a11cc3eb3a99c0f96f905e63f7b46500d2deab30cc2333b"
+    },
+    {
+      "ID": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/26687/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "5b38860c3760dc76873587eff6c8fe2fc0290ad0d2a12972eda6032f1196e905"
+    },
+    {
+      "ID": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/26675/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "0286061c96d0156ea42de6631451acfcecc8533ce316ede0f8a0261b13e320c2"
+    },
+    {
+      "ID": "13194",
+      "so_ky_hieu": "293A/2007/UBTVQH12",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/13194/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "243243d5cf0c3589d625e01b4f32c3ddc067414f117b5d888f0d75b4f3b5f233"
+    },
+    {
+      "ID": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/15659/20261210T142958+0700/manifest.json",
+      "normalized_sha256": "e44d6d7d85fb9f3969ee0700cf284b960b7b129b464e0ac052c11ca8463563dc"
+    },
+    {
+      "ID": "74176",
+      "so_ky_hieu": "45/2005/NQ-QH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/74176/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "13522f34a0d07596f3ac5ebddf59e4b94231756be169eb58dda4293d9a1eafa6"
+    },
+    {
+      "ID": "15694",
+      "so_ky_hieu": "746/2005/NQ-UBTVQH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/15694/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "0436cbd206b7f393dc1705f32e75a33d89862312a42eec5cb298fee56ac1fa33"
+    },
+    {
+      "ID": "15833",
+      "so_ky_hieu": "742/2004/NQ-UBTVQH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/15833/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "c1680729d77b3357105493a1152588313a6f153aedc738c841068c1ad753147f"
+    },
+    {
+      "ID": "19390",
+      "so_ky_hieu": "32/2004/QH11",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/19390/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "ac6ebaf3b321500e8a2410a8c88696ae967d6ae7944434c8e0133e7ece08fe56"
+    },
+    {
+      "ID": "19381",
+      "so_ky_hieu": "05/2003/NQ-HĐTP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "manifest_path": "data/crawl_manifests/19381/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "5a3df073fb5b542a8c219f8176826e52d3a68a47aebb68c991aad514ba2ff784"
+    },
+    {
+      "ID": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "nhan_mang": "2. Hợp đồng / dân sự / thương mại / tranh chấp ; 3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/914f2b30-7ab5-11f1-9e84-897d9939f4f2/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "bb431e968bbbfa3ed935d9b84c991b0ea76dc8c3961128668cfdfd2995a09bd3"
+    },
+    {
+      "ID": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "92109c19cf8367b0430996e247300931082fb333035baf11c0b9fb379e177031"
+    },
+    {
+      "ID": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/2f245690-acfd-11f1-830c-7f60c727e0b1/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "a485055d678d2b38501e2a44c1a61ecaf593dc0f427bfa9be0f8ce0ab973ada2"
+    },
+    {
+      "ID": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/6538c270-83f9-11f1-bdde-91b39b676347/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "5caa99688a596051d57381886075d84eec57cf13e697123bfada10a8d6e0073a"
+    },
+    {
+      "ID": "03658420-541f-11f1-86b5-0754077bcc19",
+      "so_ky_hieu": "47/2026/TT-BCA",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/03658420-541f-11f1-86b5-0754077bcc19/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "9e388be6034a12fc0916c217eb05d063f7aaca6bc27dade1c329a41880594704"
+    },
+    {
+      "ID": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/9048b740-541f-11f1-b175-1fe27ccb5c48/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "7cfd16cc05e7d32636fd94bce09d29f338c869910ef9dfd6a792544a48527bae"
+    },
+    {
+      "ID": "a1949f80-688f-11f1-86d3-03b574f4bb73",
+      "so_ky_hieu": "42/VBHN-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/a1949f80-688f-11f1-86d3-03b574f4bb73/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "3cccd4ca680a340ceb597b2c95038ff6d2db6b84dcad48fdc3aa4a6eaf8c8abc"
+    },
+    {
+      "ID": "5aff0330-688f-11f1-8729-87811117236f",
+      "so_ky_hieu": "41/VBHN-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/5aff0330-688f-11f1-8729-87811117236f/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "b8313ff3e5570037559c83f27d1835ca1550956b2fed1ce0b71b0a15d6c06d3b"
+    },
+    {
+      "ID": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/186184/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "4acaa141f32e480a36ed5ab9d71c344532a4a516958a9ea626dbaa6be5778aaa"
+    },
+    {
+      "ID": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/187039/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "d273d503fc3c0032e35afb81f44839ea83c7a222b04531ab0421d2722212d6c9"
+    },
+    {
+      "ID": "185049",
+      "so_ky_hieu": "28/2025/TT-BKHCN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/185049/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "8133f75be1b92213743c02e22c2eea530f6298247c03db932325de876092bc59"
+    },
+    {
+      "ID": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/186084/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "35a3eeac0c2424ac5f367246c50469e0f16feca6c01727dd2ce4a60eb6ca295f"
+    },
+    {
+      "ID": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/179572/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "870ebf947fee1172b928d0e6d554d2e37b8702d2bf359da5b1790534eb53d30f"
+    },
+    {
+      "ID": "179123",
+      "so_ky_hieu": "179/2025/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/179123/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "4b01086a19744c5a08796b83b218ffd4aa933371b84d0b774812478ef72c5469"
+    },
+    {
+      "ID": "177575",
+      "so_ky_hieu": "13/2025/TT-BTC",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/177575/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "c7e66606e12455f964c950999f639be8dc0748b3f64cb2155a1bc8a0fb166c60"
+    },
+    {
+      "ID": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/174931/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "8465ecae88cb81dee912862f67c038071dac6fadc7e354daeb9ba1ba7110b930"
+    },
+    {
+      "ID": "172448",
+      "so_ky_hieu": "18/2024/TT-BGDĐT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/172448/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "acfb178b64dc8640644982bc81c64d4316bf0b14119c47e4635a23b5f34001a3"
+    },
+    {
+      "ID": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/171147/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "c44a58e04083221298f7f63bfa4275d565355dacf652a5dc59ab5f1886e0780c"
+    },
+    {
+      "ID": "168401",
+      "so_ky_hieu": "82/2024/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/168401/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "22346ab253534807d7e220d532326396dc196bbdd886763886f565326737ac29"
+    },
+    {
+      "ID": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/168208/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "91a537448b9ee0123f52f798578b7552e6205c90767c4f2d83cccd42a56b975a"
+    },
+    {
+      "ID": "166970",
+      "so_ky_hieu": "48/2024/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/166970/20261210T144529+0700/manifest.json",
+      "normalized_sha256": "70f87ee4a9bc5d7edaff68ca1f89cf8e8bd88c5e6d306fa5fe46e1778069f42d"
+    },
+    {
+      "ID": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/165770/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "6aebb1968d27e0f8ab386dd1baa2503fd0412bc3fc43eda5b3ce7049120c10ec"
+    },
+    {
+      "ID": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/180306/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "336ece8fe907e5cffabbd4f50de882b086d6ef0000321bcb6e3190b89c9db786"
+    },
+    {
+      "ID": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/155189/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "4fd26cae52e6ed0ef410a2d9105b835915ca5924256e6f6ea0f4712d490f0546"
+    },
+    {
+      "ID": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/152615/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "87fb08018f337a40ecdf4ca51638724186c70abedc955de5116015bd38d59711"
+    },
+    {
+      "ID": "150512",
+      "so_ky_hieu": "87/2021/TT-BTC",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/150512/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "f3e841271500478caf5a63c518f6277ad14b044396b06889b97d702a42685e43"
+    },
+    {
+      "ID": "146204",
+      "so_ky_hieu": "10/2020/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/146204/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "a0148eca2af58375656120c7f8faf2e0056f2cf90200d7286f35940a06daee9c"
+    },
+    {
+      "ID": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/147148/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "5cccdf907f62e6c2e8411a17acbea968fe97aa3b69178d241838885369f0c5bf"
+    },
+    {
+      "ID": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/146441/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "98c9305372561e90bc2174fde0d8c0f8f6d9e97f606ce3eea8161d8e25dac39a"
+    },
+    {
+      "ID": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/142362/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "a17dd95396d4ebd397e6b7ed357a0e44ddffd631bc9f1e32395c1e310ccb93e1"
+    },
+    {
+      "ID": "141011",
+      "so_ky_hieu": "21/2019/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/141011/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "6b287b2b859f591168bd9609405e5e22c475a6ce81d04927443ca2fedf050cd9"
+    },
+    {
+      "ID": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/147157/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "1a12afd9428493ff23c57933834375b886e4a26ded91a3e8b84dc53daa0cdb1a"
+    },
+    {
+      "ID": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/137805/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "0d0192d5974d20d5bd67b60ed9061f9e2083dac71d1d287026c00b36f51f4047"
+    },
+    {
+      "ID": "137408",
+      "so_ky_hieu": "44/2018/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/137408/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "2aad0d5b7763c2fd01f3bfd8da09072d02be2933ee748467311dccbd76e2f141"
+    },
+    {
+      "ID": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/132713/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "c43fc2a595e75224e1837a5751ab35986fe121a1ce776a84e66174ca596e6f78"
+    },
+    {
+      "ID": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/133255/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "64071fa8077595202be57372e58eeef8def1465069261c8a7a86936a1d66bbff"
+    },
+    {
+      "ID": "137479",
+      "so_ky_hieu": "11/2018/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/137479/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "c2d2ddf1dd7f60cf6e9b396eac2dc5b4e71a54751cc3b37002b9aacc770f4edf"
+    },
+    {
+      "ID": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/134267/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "a7d40c503bf05be9c0182b71462ff19f9e91aa327a20fa35f13f60d4f3e25f32"
+    },
+    {
+      "ID": "130669",
+      "so_ky_hieu": "21/2018/TT-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/130669/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "29039bdede86a62f69207931bcdcbaf885cba1351f9105f0fa2f3ee1e63daf69"
+    },
+    {
+      "ID": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/132957/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "6e5b543a92adf5c039cf4573ae5bd140bf32f50431c26d794c30d7d5f00e1eea"
+    },
+    {
+      "ID": "128228",
+      "so_ky_hieu": "02/2018/TT-BNV",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/128228/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "11e92afa1c5d35b7b5b33552f003cbc0d192c170c38341e4ef5e3429b4c1bda9"
+    },
+    {
+      "ID": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/128249/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "f053014454cfaab4f5d89ffc5ad6c2ca69b562d5a2b45104edd836ecff99d099"
+    },
+    {
+      "ID": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/126906/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "b13d212b23f8c5ca7e0b0fca8e48f536c42b35c9004ec193b4389dbd4e7a85dd"
+    },
+    {
+      "ID": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/126903/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "b3fc3797077ce810a0a662c72a550ac1a36e41d7e3a06e6b8014a5843a1ea8cb"
+    },
+    {
+      "ID": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/128331/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "401c36f1594218cc9c3db9c38e404690f386a01430d7d8e0af987e73ec0e3fb0"
+    },
+    {
+      "ID": "115470",
+      "so_ky_hieu": "156/2016/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/115470/20261210T163016+0700/manifest.json",
+      "normalized_sha256": "33000660d820babdc9a42c173384e30070c5cd18f9e93b563c43b9d1576179fa"
+    },
+    {
+      "ID": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/113460/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "1a85cc96920e2985c3fbde11c24fee509f4d73589efb95e67d8744a57ca261df"
+    },
+    {
+      "ID": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/105747/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "7020de3326d14025c39eb0bf50f83028a4bbedb166c92cb2f295d55cfa0f13ce"
+    },
+    {
+      "ID": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/150226/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "c812d5c763b568c6a627b7c565a6d8640e8716eb0b68bbef763b81dbc8260b8e"
+    },
+    {
+      "ID": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/92668/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "93defdf4c838d969b3ec8338f74ba818dc3cff70d2706f79e59bce0caee1077e"
+    },
+    {
+      "ID": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/59813/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "56667fe8a01af5aa49e0dfc13438fafadf3be1edd2779ee6f71c42cedd394b5b"
+    },
+    {
+      "ID": "44378",
+      "so_ky_hieu": "47/2014/TT-BCT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/44378/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "e5246a0ac13504a13c8d832b6689d91136e9d05616531a49694a7f6364af888f"
+    },
+    {
+      "ID": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/38037/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "7a5255b6f683cf830957a7063139e2f144f2e1fccd9e3fb989c6521fc4952530"
+    },
+    {
+      "ID": "36681",
+      "so_ky_hieu": "10/2014/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/36681/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "efd48f0cded2ad95e89b555bd5954c1d9be7e049d083f33fdd7f804c70f1829c"
+    },
+    {
+      "ID": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/168852/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "8ef9a2ce63abc4d9afc7a5d12d8e765a64bcce50602436895de16f1c989f1ddc"
+    },
+    {
+      "ID": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/27487/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "8f1b65351a5e2ded374ebd7b301d05fb73e273254b40223033c044137b04f84b"
+    },
+    {
+      "ID": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/110240/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "b8bc37da86fa947bae3ba07b2c8306c1bdee2112220003c3aa16f605082688d4"
+    },
+    {
+      "ID": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/27144/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "bd0a757a6a7b169da1da603f6dfcd088f5f58cdac77e4caef919fa4ecfda45d4"
+    },
+    {
+      "ID": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/27071/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "32cb1478882d23a0262c3a2cf715ea8252b0433acbec1f29f3259d8191a94026"
+    },
+    {
+      "ID": "26837",
+      "so_ky_hieu": "21/2011/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/26837/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "08ecaa75337f02b725819b3046247f9908fed4c07af0ebd6cd92674dcc334ac3"
+    },
+    {
+      "ID": "26490",
+      "so_ky_hieu": "10/2011/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/26490/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "08834f88988887d32a43a35c7862096e37872d465ecf000d02506b826221e819"
+    },
+    {
+      "ID": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/26527/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "24896f352f2f2251bdabfa4c37dc7a27ac55013d5655b85a11a8b4bc38b4f72b"
+    },
+    {
+      "ID": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/26150/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "f55f5f411ad13769d5279e4c7f1e07ddd822c9e3a60e2e07789210ce7adaef6b"
+    },
+    {
+      "ID": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/25768/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "fdec8bf9577c5ac2b604f5d45f6becf84e37a6604522aa5507a5f87e7f6c0447"
+    },
+    {
+      "ID": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/25599/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "7471c8bff198bf121c7024eb2ef03fd1d7280cbb97da4ddf8860d49931282fe2"
+    },
+    {
+      "ID": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/25436/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "86517359bf351cbc7300bdd4331c59d3e22849b1365fbabc963d0b459019d3bc"
+    },
+    {
+      "ID": "25310",
+      "so_ky_hieu": "07/2010/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/25310/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "0dfa8f61aab21ba795a831f577bbfc804412c7b2a5f3b6bd6b7363857425904e"
+    },
+    {
+      "ID": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/26001/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "1fd9c3dd8bc789cd90822ea174f691bb3827fb28eeaf1592339e0fb8489cd1d4"
+    },
+    {
+      "ID": "11850",
+      "so_ky_hieu": "20/2009/TT-BLĐTBXH",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/11850/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "f5853e58c1ccacc2d9c3477949e9693610104c26dd55d71ab25ed87464f50dfb"
+    },
+    {
+      "ID": "12604",
+      "so_ky_hieu": "78/2008/TT-BTC",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/12604/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "f633f4e4f217a16ad0b0820a92c03aba402110a6293293ec8214181b0675be80"
+    },
+    {
+      "ID": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/14363/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "34b8f280230eb131abcc9b382f76838042c8c13bf8991f1b6f086c06ee57c47f"
+    },
+    {
+      "ID": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/14476/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "13991c8a2886ea6844f6625d238afe0460be37bec110bf7f89543d938707e676"
+    },
+    {
+      "ID": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/14644/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "17d78680ea645107715a6bac75670f3ef75020598f0fff0c54ae88bdf4ddf5d9"
+    },
+    {
+      "ID": "6810",
+      "so_ky_hieu": "260/1999/TT-BKHCNMT",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/6810/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "c48e665ce772c091201acfa642f2084144ffb207a38f605ec24cfb830605445d"
+    },
+    {
+      "ID": "8588",
+      "so_ky_hieu": "19/TC-HCSN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/8588/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "bf2b3f2111cf15897a3b5de129453f528d15facbfde6f7372b32ddd4f1492cb2"
+    },
+    {
+      "ID": "30948",
+      "so_ky_hieu": "19/1997/TC-HCSN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/30948/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "101647a297b87dfd5b014e3f47bbf5662c62235cee49b343d4a7c2b17da893bc"
+    },
+    {
+      "ID": "107727",
+      "so_ky_hieu": "19-TC/HCSN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/107727/20261211T094551+0700/manifest.json",
+      "normalized_sha256": "1a6fdc5aeb0ab4ed4d183c5bb0e2c909652241157e5626e9c3bdd7e6a34fe161"
+    },
+    {
+      "ID": "9181",
+      "so_ky_hieu": "37/TC-HCSN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/9181/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "99b52859c985a33c880d3eba5a1fedc3c3db45563aca2a4ea89915eed75773c9"
+    },
+    {
+      "ID": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/110180/20261211T094551+0700/manifest.json",
+      "normalized_sha256": "4d39a92ef1051066937d2597245c22a0177d5e4709a879c4b0d37b391b952398"
+    },
+    {
+      "ID": "10624",
+      "so_ky_hieu": "49/CP",
+      "nhan_mang": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "manifest_path": "data/crawl_manifests/10624/20261210T163856+0700/manifest.json",
+      "normalized_sha256": "f21da2fdc17cd8a6d63f9772aad031999e53a056f11d40230546b8a3bc5cc299"
+    }
+  ]
+}
