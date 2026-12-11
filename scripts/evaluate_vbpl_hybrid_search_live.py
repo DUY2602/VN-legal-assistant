@@ -107,6 +107,119 @@ def duplicate_provisions(records: list[dict]) -> list[dict]:
     return duplicates
 
 
+def gold_key(gold: dict) -> str:
+    value = gold["expected_vbpl_id"]
+    if gold.get("expected_article_number"):
+        value += f" Điều {gold['expected_article_number']}"
+    if gold.get("expected_clause_number"):
+        value += f" khoản {gold['expected_clause_number']}"
+    if gold.get("expected_heading_contains"):
+        value += f" {gold['expected_heading_contains']}"
+    return value
+
+
+def miss_reason(gold: dict, rows: list[dict]) -> str:
+    same_document = [row for row in rows if row.get("vbpl_id") == gold["expected_vbpl_id"]]
+    if same_document:
+        passages = []
+        for row in same_document:
+            part = f"Điều {row.get('article_number') or '—'} khoản {row.get('clause_number') or '—'}"
+            if part not in passages:
+                passages.append(part)
+        return "Gold document returned, expected provision absent; found " + "; ".join(passages) + "."
+    docs = []
+    for row in rows:
+        doc = row.get("vbpl_id")
+        if doc and doc not in docs:
+            docs.append(doc)
+    return "Gold document absent from top 5; returned document IDs: " + (", ".join(docs) or "no rows") + "."
+
+
+def render_report(summary: dict) -> str:
+    records = summary["results"]
+    changed_order = summary.get("questions_order_changed_vs_semantic")
+    if changed_order is None:
+        changed_order = [
+            record["id"] for record in records
+            if [row.get("chunk_id") for row in record["modes"]["semantic"]["top_results"]]
+            != [row.get("chunk_id") for row in record["modes"]["hybrid"]["top_results"]]
+        ]
+    changed_gold = summary.get("gold_rank_changed_vs_semantic")
+    if changed_gold is None:
+        changed_gold = [
+            {
+                "id": record["id"],
+                "semantic_rank": record["modes"]["semantic"]["rank"],
+                "hybrid_rank": record["modes"]["hybrid"]["rank"],
+            }
+            for record in records
+            if record["modes"]["semantic"]["rank"] != record["modes"]["hybrid"]["rank"]
+        ]
+    lines = [
+        "# VBPL live hybrid-search quick check",
+        "",
+        f"- Source: `{summary['source']}`.",
+        "- Quick check only: the question/answer set was hand-curated in the repository and is not the team's approved benchmark.",
+        "- Scores are direct calls to `public.search_vbpl_chunks`; semantic-only uses empty query text, keyword-only uses a NULL vector, hybrid passes both.",
+        "- Hybrid RRF: 70% semantic rank + 30% PostgreSQL simple-config `ts_rank_cd` keyword rank; constant 60.",
+        "",
+        "| Mode | Hit@5 |",
+        "|---|---:|",
+    ]
+    for mode in MODES:
+        hits = sum(bool(record["modes"][mode]["hit_at_5"]) for record in records)
+        lines.append(f"| {mode} | {hits}/{len(records)} |" if records else f"| {mode} | unavailable |")
+    lines.extend([
+        "",
+        f"Hybrid top-5 rows with a keyword rank: {summary['hybrid_keyword_ranked_top5']}/{summary['hybrid_top5_row_count']}.",
+        f"Top-5 ordering differed from semantic-only on {len(changed_order)}/{len(records)} questions: {', '.join(changed_order) or 'none'}.",
+        f"Gold passage rank changed on {len(changed_gold)}/{len(records)} questions: " + (
+            ", ".join(f"{item['id']} {item['semantic_rank'] or 'out'}->{item['hybrid_rank'] or 'out'}" for item in changed_gold) or "none"
+        ) + ".",
+        "",
+        "## Misses",
+        "",
+    ])
+    misses = [
+        (record, mode)
+        for record in records for mode in MODES
+        if not record["modes"][mode]["hit_at_5"]
+    ]
+    if misses:
+        lines.extend(["| Query | Mode | Gold | Reason |", "|---|---|---|---|"])
+        for record, mode in misses:
+            result = record["modes"][mode]
+            lines.append(
+                f"| {record['id']} | {mode} | {gold_key(record['gold'])} | "
+                f"{miss_reason(record['gold'], result['top_results'])} |"
+            )
+    else:
+        lines.append("No misses.")
+    version_check = summary["version_check"]
+    lines.extend(["", "## Latest-version and duplication checks", ""])
+    if version_check["error_code"]:
+        lines.append(f"Version check failed with database code `{version_check['error_code']}`.")
+    else:
+        lines.append(
+            f"Returned rows from latest versions: {version_check['latest_chunks']}/{version_check['checked_chunks']}; "
+            f"outdated rows: {version_check['outdated_chunks']}."
+        )
+    repeated = summary["repeated_provisions"]
+    if repeated:
+        lines.append(f"Repeated same-document/article/clause keys: {len(repeated)} query/mode lists.")
+    elif records:
+        lines.append("No repeated same-document/article/clause key in any top-five list.")
+    if summary["blocked"]:
+        blocked = summary["blocked"]
+        lines.extend([
+            "",
+            "## Blocker",
+            "",
+            f"Stopped at {blocked['mode']} ({blocked['exception_type']}, code `{blocked.get('code')}`); no hit rate is claimed.",
+        ])
+    return "\n".join(lines) + "\n"
+
+
 def main() -> None:
     questions = json.loads(GOLD.read_text(encoding="utf-8"))
     client = get_client()
@@ -150,6 +263,26 @@ def main() -> None:
         "checked_chunks": 0, "latest_chunks": 0, "outdated_chunks": 0, "error_code": None
     }
     repeated_provisions = duplicate_provisions(records)
+    order_changed = []
+    gold_rank_changed = []
+    for record in records:
+        semantic = record["modes"]["semantic"]
+        hybrid = record["modes"]["hybrid"]
+        semantic_order = [row.get("chunk_id") for row in semantic["top_results"]]
+        hybrid_order = [row.get("chunk_id") for row in hybrid["top_results"]]
+        if semantic_order != hybrid_order:
+            order_changed.append(record["id"])
+        if semantic["rank"] != hybrid["rank"]:
+            gold_rank_changed.append({
+                "id": record["id"],
+                "semantic_rank": semantic["rank"],
+                "hybrid_rank": hybrid["rank"],
+            })
+    hybrid_keyword_ranked_top5 = sum(
+        row.get("keyword_rank") is not None
+        for record in records
+        for row in record["modes"]["hybrid"]["top_results"]
+    )
     summary = {
         "measured_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": "data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark",
@@ -163,79 +296,14 @@ def main() -> None:
         "hybrid_has_keyword_candidates": hybrid_has_keyword_candidates,
         "version_check": version_check,
         "repeated_provisions": repeated_provisions,
+        "hybrid_keyword_ranked_top5": hybrid_keyword_ranked_top5,
+        "hybrid_top5_row_count": sum(len(record["modes"]["hybrid"]["top_results"]) for record in records),
+        "questions_order_changed_vs_semantic": order_changed,
+        "gold_rank_changed_vs_semantic": gold_rank_changed,
         "results": records,
     }
     JSON_REPORT.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-    lines = [
-        "# VBPL live hybrid-search quick check",
-        "",
-        f"- Source: `{summary['source']}`.",
-        "- This is a quick check, not an official evaluation: the question/answer set was hand-curated in this repository.",
-        "- Modes call the live RPC separately: semantic (empty text), keyword (NULL vector), and hybrid (both).",
-        "- Hybrid weighting: 70% semantic RRF + 30% PostgreSQL simple-config `ts_rank_cd`, RRF constant 60.",
-        "- The script only calls the live RPC; it does not apply SQL migrations. The migration in `database/08_vbpl_hybrid_search.sql` must match the deployed function.",
-        "",
-        "| Method | Hit@5 |",
-        "|---|---:|",
-    ]
-    for mode in MODES:
-        count = sum(bool(record["modes"][mode]["hit_at_5"]) for record in records)
-        if mode == "keyword" and records and not keyword_mode_pure:
-            value = "unavailable (RPC still returned semantic ranks)"
-        else:
-            value = f"{count}/{len(records)}" if records else "unavailable"
-        lines.append(f"| {mode} | {value} |")
-    misses = [
-        (record, mode)
-        for record in records for mode in MODES
-        if mode != "keyword" or keyword_mode_pure
-        if not record["modes"][mode]["hit_at_5"]
-    ]
-    lines.extend(["", "## Misses", ""])
-    if misses:
-        lines.extend(["| Query | Method | Gold | Top-5 reason |", "|---|---|---|---|"])
-        for record, mode in misses:
-            result = record["modes"][mode]
-            gold = record["gold"]
-            key = f"{gold['expected_vbpl_id']} Điều {gold.get('expected_article_number') or '—'} khoản {gold.get('expected_clause_number') or '—'}"
-            no_lexical_rank = mode == "keyword" and all(
-                row.get("keyword_rank") is None for row in result["top_results"]
-            )
-            reason = (
-                "No keyword-ranked candidates in the returned top 5 (keyword_rank is NULL)."
-                if no_lexical_rank
-                else "Gold passage did not rank in the returned top 5."
-            )
-            lines.append(f"| {record['id']} | {mode} | {key} | {reason} |")
-    else:
-        lines.append("No completed query misses.")
-    lines.extend(["", "## Version and provision checks", ""])
-    if version_check["error_code"]:
-        lines.append(f"Could not verify returned chunks against the latest document versions (database code `{version_check['error_code']}`).")
-    else:
-        lines.append(f"Returned chunks belonging to latest versions: {version_check['latest_chunks']}/{version_check['checked_chunks']}; outdated: {version_check['outdated_chunks']}.")
-    if repeated_provisions:
-        lines.append(f"Repeated same-document/article/clause keys in top-five lists: {len(repeated_provisions)} query/mode combinations.")
-    elif records:
-        lines.append("No repeated same-document/article/clause key in any completed top-five list.")
-    else:
-        lines.append("Not checked because the live RPC returned no results.")
-    if blocked:
-        lines.extend([
-            "",
-            "## Blocker",
-            "",
-            f"Live RPC stopped at the first failed call (mode `{blocked['mode']}`, {blocked['exception_type']}, code `{blocked.get('code')}`). The database cancelled the query; no hit rate is claimed. Apply the latest SQL in `database/08_vbpl_hybrid_search.sql` and rerun this script. This run did not complete the requested comparison.",
-        ])
-    if records and (not keyword_mode_pure or not hybrid_has_keyword_candidates):
-        lines.extend([
-            "",
-            "## Live behavior observed",
-            "",
-            "The live RPC did not demonstrate a valid keyword-only mode: keyword calls still returned semantic ranks. In addition, no hybrid top-5 row had a keyword rank, so the tested hybrid results received no lexical contribution. The working migration makes NULL-vector calls suppress semantic ranking, matches natural-language terms with OR, limits results to the latest version, and caps duplicate chunks per provision. Apply that migration, then rerun this live check before treating the revised function as measured.",
-        ])
-    REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    REPORT.write_text(render_report(summary), encoding="utf-8")
     print(json.dumps({key: summary[key] for key in ("completed_query_count", "blocked", "source")}, ensure_ascii=False))
 
 

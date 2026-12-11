@@ -1,23 +1,2269 @@
 {
-  "measured_at_utc": "2026-12-11T12:38:45.038851+00:00",
+  "measured_at_utc": "2026-12-11T12:49:40.791160+00:00",
   "source": "data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark",
   "classification": "quick check",
   "rpc": "public.search_vbpl_chunks",
   "hybrid_formula": "0.70/(60+semantic_rank) + 0.30/(60+keyword_rank)",
   "query_count": 10,
-  "completed_query_count": 0,
-  "blocked": {
-    "mode": "semantic",
-    "exception_type": "APIError",
-    "code": "57014"
+  "completed_query_count": 10,
+  "blocked": null,
+  "keyword_mode_pure": true,
+  "hybrid_has_keyword_candidates": true,
+  "version_check": {
+    "checked_chunks": 150,
+    "latest_chunks": 150,
+    "outdated_chunks": 0,
+    "error_code": null
   },
-  "keyword_mode_pure": false,
-  "hybrid_has_keyword_candidates": false,
-  "results": [],
-  "previous_direct_snapshot": {
-    "rpc_revision": "before the reported reapplication",
-    "semantic_hit_at_5": "10/10",
-    "keyword_only": "unavailable; RPC retained semantic ranks",
-    "hybrid_hit_at_5": "10/10; no keyword_rank observed in top five"
-  }
+  "repeated_provisions": [],
+  "results": [
+    {
+      "id": "Q01",
+      "question": "Thời hạn khiếu nại trong mua bán hàng hóa khi bên vi phạm nghĩa vụ hợp đồng là bao lâu?",
+      "gold": {
+        "id": "Q01",
+        "question": "Thời hạn khiếu nại trong mua bán hàng hóa khi bên vi phạm nghĩa vụ hợp đồng là bao lâu?",
+        "expected_vbpl_id": "26117",
+        "expected_article_number": "318",
+        "expected_clause_number": "1–3"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "26117",
+              "article_number": "318",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VII",
+                "MỤC 2",
+                "Điều 318. Thời hạn khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "7c8462c0-64f3-5e65-a75e-271dbcf9ed62"
+            },
+            {
+              "vbpl_id": "15694",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "a483b12a-d8ff-5daf-9987-36180f373419"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "77",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 4",
+                "Điều 77. Khiếu nại vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "7be3a9ab-82f6-599a-b4c2-07237f2ed14b"
+            },
+            {
+              "vbpl_id": "96115",
+              "article_number": "502",
+              "clause_number": null,
+              "heading_path": [
+                "Chương XLI",
+                "Điều 502. Thời hiệu khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/96115",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "d8aa1507-7349-5b19-8fb1-a32ff5adfb8e"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "100",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 5",
+                "Điều 100. Giải quyết khiếu nại quyết định xử lý vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "3c502155-47fc-598f-b8a3-1a4f3ab01e32"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "154199",
+              "article_number": "2",
+              "clause_number": "52",
+              "heading_path": [
+                "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 119/2017/NĐ-CP ngày 01 tháng 11 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/154199",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "06d06db6-1562-5ecd-a62e-f3a792fe27d4"
+            },
+            {
+              "vbpl_id": "154199",
+              "article_number": "2",
+              "clause_number": "29–2",
+              "heading_path": [
+                "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 119/2017/NĐ-CP ngày 01 tháng 11 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/154199",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "03b9207b-b8a7-5f26-a721-387471ffd4bf"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "66",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương II",
+                "MỤC 3",
+                "Điều 66. Quyền và nghĩa vụ của các bên trong hợp đồng quyền chọn"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "5c83a12b-c9d7-5428-a319-897458ac42a9"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "36",
+              "clause_number": "1",
+              "heading_path": [
+                "Chương II",
+                "Mục 1. HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 36. Hành vi vận chuyển, tàng trữ hàng hóa sao chép lậu"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "9e17f864-e12e-5f63-9b9b-98b5190cb79a"
+            },
+            {
+              "vbpl_id": "154199",
+              "article_number": "2",
+              "clause_number": "49",
+              "heading_path": [
+                "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 119/2017/NĐ-CP ngày 01 tháng 11 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/154199",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "0138eb6f-cf81-5205-8f03-b30cae576aed"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 3,
+          "top_results": [
+            {
+              "vbpl_id": "15694",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+              "semantic_rank": 2,
+              "keyword_rank": 7,
+              "chunk_id": "a483b12a-d8ff-5daf-9987-36180f373419"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "296",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VII",
+                "MỤC 1",
+                "Điều 296. Kéo dài thời hạn, từ chối thực hiện hợp đồng trong trường hợp bất khả kháng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 9,
+              "keyword_rank": 16,
+              "chunk_id": "70c474b3-9ace-5f42-ab2e-1eda198d9f93"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "318",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VII",
+                "MỤC 2",
+                "Điều 318. Thời hạn khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 1,
+              "keyword_rank": 99,
+              "chunk_id": "7c8462c0-64f3-5e65-a75e-271dbcf9ed62"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "78",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 4",
+                "Điều 78. Tiếp nhận, xem xét hồ sơ khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 12,
+              "keyword_rank": 56,
+              "chunk_id": "a0d14f03-9e61-5a25-9f41-86b4a4d4ca40"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "40",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương II",
+                "MỤC 2",
+                "Điều 40. Trách nhiệm đối với hàng hóa không phù hợp với hợp đồng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 6,
+              "keyword_rank": 145,
+              "chunk_id": "78c176c7-f211-55a5-8adf-60fac030a1a3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?",
+      "gold": {
+        "id": "Q02",
+        "question": "Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?",
+        "expected_vbpl_id": "95942",
+        "expected_article_number": "524"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "95942",
+              "article_number": "524",
+              "clause_number": "1–5",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 524. Nghĩa vụ của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "35d0b288-e936-5609-bf14-42d2e50db39d"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "526",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 526. Nghĩa vụ của hành khách"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "86edde2c-ead5-5724-a2ab-df2e9640b164"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "534",
+              "clause_number": "1–5",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 534. Nghĩa vụ của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "cf50dc0a-b9b0-5966-9825-8152e12da938"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "536",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 536. Nghĩa vụ của bên thuê vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "054b334a-16f0-5d66-b155-f79b2ec4743f"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "525",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 525. Quyền của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "a05bab8c-dadd-50ab-a606-0f82e86c00e6"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "13194",
+              "article_number": "1",
+              "clause_number": "1–14",
+              "heading_path": [
+                "Điều 1. Những Tòa án nhân dân huyện, quận, thị xã sau đây được thực hiện thẩm quyền xét xử các vụ án hình sự quy định tại khoản 1 Điều 170 của Bộ luật tố tụng hình sự và thẩm quyền giải quyết các vụ việc dân sự quy định tại Điều 33 của Bộ luật tố tụng dân sự từ ngày 01 tháng 11 năm 2007:"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/13194",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "bed19dfd-7b15-5f33-8d81-55266517731a"
+            },
+            {
+              "vbpl_id": "96115",
+              "article_number": "1",
+              "clause_number": null,
+              "heading_path": [
+                "Chương I",
+                "Điều 1. Phạm vi điều chỉnh và nhiệm vụ của Bộ luật tố tụng dân sự"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/96115",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "69e527f1-b255-5c27-8adc-31e242661b62"
+            },
+            {
+              "vbpl_id": "36685",
+              "article_number": "1",
+              "clause_number": null,
+              "heading_path": [
+                "Điều 1. Phạm vi điều chỉnh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/36685",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "8d591e41-8581-54ad-9c89-a0caf98fbc54"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "688",
+              "clause_number": "1",
+              "heading_path": [
+                "Chương XXVII",
+                "Phần thứ sáu ĐIỀU KHOẢN THI HÀNH",
+                "Điều 688. Điều khoản chuyển tiếp"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "46cb1083-f8f8-5991-956a-d4ed440a4cef"
+            },
+            {
+              "vbpl_id": "96115",
+              "article_number": "47",
+              "clause_number": "1",
+              "heading_path": [
+                "Chương IV",
+                "Điều 47. Nhiệm vụ, quyền hạn của Chánh án Tòa án"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/96115",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "a5aa15b2-6c67-5ba6-a3b2-228ddb31e337"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 3,
+          "top_results": [
+            {
+              "vbpl_id": "95942",
+              "article_number": "525",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 525. Quyền của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 5,
+              "keyword_rank": 46,
+              "chunk_id": "a05bab8c-dadd-50ab-a606-0f82e86c00e6"
+            },
+            {
+              "vbpl_id": "96115",
+              "article_number": "1",
+              "clause_number": null,
+              "heading_path": [
+                "Chương I",
+                "Điều 1. Phạm vi điều chỉnh và nhiệm vụ của Bộ luật tố tụng dân sự"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/96115",
+              "semantic_rank": 43,
+              "keyword_rank": 2,
+              "chunk_id": "69e527f1-b255-5c27-8adc-31e242661b62"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "524",
+              "clause_number": "1–5",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 524. Nghĩa vụ của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "35d0b288-e936-5609-bf14-42d2e50db39d"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "526",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 526. Nghĩa vụ của hành khách"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "86edde2c-ead5-5724-a2ab-df2e9640b164"
+            },
+            {
+              "vbpl_id": "95942",
+              "article_number": "534",
+              "clause_number": "1–5",
+              "heading_path": [
+                "Chương XVI",
+                "Mục 10",
+                "Điều 534. Nghĩa vụ của bên vận chuyển"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "cf50dc0a-b9b0-5966-9825-8152e12da938"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q03",
+      "question": "Quyền tác giả đối với chương trình máy tính được quy định như thế nào?",
+      "gold": {
+        "id": "Q03",
+        "question": "Quyền tác giả đối với chương trình máy tính được quy định như thế nào?",
+        "expected_vbpl_id": "160235",
+        "expected_article_number": "12"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "160235",
+              "article_number": "12",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương II QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Mục 1 QUYỀN TÁC GIẢ",
+                "Điều 12. Quyền tác giả đối với chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "3ae76509-0f5f-5e39-93a8-5c530b9a2e00"
+            },
+            {
+              "vbpl_id": "16748",
+              "article_number": "22",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 1",
+                "Điều 22. Quyền tác giả đối với chương trình máy tính, sưu tập dữ liệu"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "079656d5-89df-588b-9574-e3579d745f0e"
+            },
+            {
+              "vbpl_id": "157722",
+              "article_number": "21",
+              "clause_number": "6–7",
+              "heading_path": [
+                "Điều 21. Quyền tác giả đối với tác phẩm điện ảnh, tác phẩm sân khấu"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/157722",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "57f2bddc-ad3a-5f91-94ea-e0794060ccb4"
+            },
+            {
+              "vbpl_id": "14633",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "3fd65e38-ff7f-59d0-8bed-2afae52c7890"
+            },
+            {
+              "vbpl_id": "14633",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "eab46c4c-13ae-51d9-a0cf-0da07cff4d11"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 04. Mẫu Giấy chứng nhận đăng ký quyền liên quan (Trường hợp cấp đổi hoặc cấp lại)"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "e753af91-a5fa-54d9-b5d8-082c5f003e39"
+            },
+            {
+              "vbpl_id": "11691",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "Chương III. ĐIỀU KIỆN KHỞI KIỆN VỤ ÁN DÂN SỰ VỀ QUYỀN SỞ HỮU TRÍ TUỆ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/11691",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "e306b4f3-1a54-5509-bb8f-7abf1d7d1b1f"
+            },
+            {
+              "vbpl_id": "160235",
+              "article_number": "5",
+              "clause_number": "2",
+              "heading_path": [
+                "Chương I",
+                "Điều 5. Trách nhiệm và nội dung quản lý nhà nước về quyền tác giả, quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "b4783b39-66b8-5aae-8058-462444824086"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 03. Mẫu Giấy chứng nhận đăng ký quyền tác giả (Trường hợp cấp đổi hoặc cấp lại)"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "95f82f5f-9ab3-5c5f-83dc-9b9fbe6fe877"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 01. Mẫu Giấy chứng nhận đăng ký quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "ec5cdbfe-9e99-5f48-bc1c-e02aede0d573"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "160235",
+              "article_number": "12",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương II QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Mục 1 QUYỀN TÁC GIẢ",
+                "Điều 12. Quyền tác giả đối với chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": 1,
+              "keyword_rank": 57,
+              "chunk_id": "3ae76509-0f5f-5e39-93a8-5c530b9a2e00"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 04. Mẫu Giấy chứng nhận đăng ký quyền liên quan (Trường hợp cấp đổi hoặc cấp lại)"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 19,
+              "keyword_rank": 1,
+              "chunk_id": "e753af91-a5fa-54d9-b5d8-082c5f003e39"
+            },
+            {
+              "vbpl_id": "14633",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633",
+              "semantic_rank": 4,
+              "keyword_rank": 90,
+              "chunk_id": "3fd65e38-ff7f-59d0-8bed-2afae52c7890"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 03. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 10,
+              "keyword_rank": 43,
+              "chunk_id": "9b110234-06d2-5fd4-ade6-7ff0c9495ea0"
+            },
+            {
+              "vbpl_id": "14633",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633",
+              "semantic_rank": 5,
+              "keyword_rank": 123,
+              "chunk_id": "eab46c4c-13ae-51d9-a0cf-0da07cff4d11"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "Tờ khai đề nghị cấp giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào?",
+      "gold": {
+        "id": "Q04",
+        "question": "Tờ khai đề nghị cấp giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào?",
+        "expected_vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+        "expected_heading_contains": "Mẫu số 03"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 03"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "34e58aa1-5ba5-5caf-91b4-c26f7d749a3e"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 03. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "9b110234-06d2-5fd4-ade6-7ff0c9495ea0"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 02. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm mỹ thuật ứng dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "659795a3-8bd3-5dcd-90ac-14f6394fd807"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": "3",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 3. Các mẫu văn bản ban hành kèm theo Thông tư"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "957e7091-a2d9-5688-bdc7-b93d84256cae"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 02"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "d39f668e-95fb-5dbd-bd77-ccf7130f4e38"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": "3",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 3. Các mẫu văn bản ban hành kèm theo Thông tư"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "957e7091-a2d9-5688-bdc7-b93d84256cae"
+            },
+            {
+              "vbpl_id": "157722",
+              "article_number": "50",
+              "clause_number": "2–5",
+              "heading_path": [
+                "Điều 50. Hồ sơ đăng ký quyền tác giả, đăng ký quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/157722",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "87bd3f7b-f67c-5f27-b2c7-4e1d5de66156"
+            },
+            {
+              "vbpl_id": "157722",
+              "article_number": "50",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Điều 50. Hồ sơ đăng ký quyền tác giả, đăng ký quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/157722",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "06128b93-db50-5dfd-836f-83e1deea2715"
+            },
+            {
+              "vbpl_id": "160708",
+              "article_number": "3",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 3. Các mẫu ban hành kèm theo Thông tư"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160708",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "e965c3ee-9516-5884-a2e5-deaa7bd37dc2"
+            },
+            {
+              "vbpl_id": "160235",
+              "article_number": "41",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương IV ĐĂNG KÝ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 41. Cấp đổi Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "fdcc6e05-44eb-550b-874d-b36734606f14"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 2,
+          "top_results": [
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": "3",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 3. Các mẫu văn bản ban hành kèm theo Thông tư"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 4,
+              "keyword_rank": 1,
+              "chunk_id": "957e7091-a2d9-5688-bdc7-b93d84256cae"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 03. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 2,
+              "keyword_rank": 16,
+              "chunk_id": "9b110234-06d2-5fd4-ade6-7ff0c9495ea0"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 02. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm mỹ thuật ứng dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 3,
+              "keyword_rank": 31,
+              "chunk_id": "659795a3-8bd3-5dcd-90ac-14f6394fd807"
+            },
+            {
+              "vbpl_id": "160708",
+              "article_number": "3",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 3. Các mẫu ban hành kèm theo Thông tư"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160708",
+              "semantic_rank": 17,
+              "keyword_rank": 4,
+              "chunk_id": "e965c3ee-9516-5884-a2e5-deaa7bd37dc2"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 05. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm mỹ thuật, tác phẩm nhiếp ảnh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": 11,
+              "keyword_rank": 26,
+              "chunk_id": "ac5eb8be-964e-56ae-b297-dd18fc34c01f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "question": "Giấy phép cấp cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?",
+      "gold": {
+        "id": "Q05",
+        "question": "Giấy phép cấp cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?",
+        "expected_vbpl_id": "134267",
+        "expected_article_number": "12"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "134267",
+              "article_number": "12",
+              "clause_number": null,
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 12. Thời hạn giấy phép"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "9436cf00-ee3a-5a6c-ab08-d523795297a7"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "19",
+              "clause_number": null,
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 19. Thời hạn chứng thư số cấp cho các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "3d3b2a93-2470-5b5d-a6de-efe04a7ca87a"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "17",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 17. Tạm đình chỉ giấy phép, tạm dừng cấp chứng thư số"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "6908c7f0-6e27-5241-8916-67f6d675e958"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "8",
+              "clause_number": "3",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 8. Thủ tục cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "c940c511-8cee-5eb3-bb57-344d4d1b143c"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 05"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "c83fb232-bc5c-5f82-8e2d-688402cd5339"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "134267",
+              "article_number": "52",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương VI",
+                "Điều 52. Vị trí, chức năng, nhiệm vụ, quyền hạn của Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "13a8dd7e-7965-57dc-a8bc-c6617615717c"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "3",
+              "clause_number": "15–17",
+              "heading_path": [
+                "Chương I",
+                "Điều 3. Giải thích từ ngữ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "04a00334-a276-53ff-82cf-0b40b0990bd1"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 05"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "c83fb232-bc5c-5f82-8e2d-688402cd5339"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "53",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương VI",
+                "Điều 53. Hoạt động cung cấp dịch vụ của Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "02fe2af6-9a1b-5983-ad01-f5126c1c3369"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "10",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 10. Thủ tục cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "0522fef3-eb1e-5396-a6e5-fad1dbf7c177"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "134267",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 05"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 5,
+              "keyword_rank": 3,
+              "chunk_id": "c83fb232-bc5c-5f82-8e2d-688402cd5339"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "17",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 17. Tạm đình chỉ giấy phép, tạm dừng cấp chứng thư số"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 3,
+              "keyword_rank": 33,
+              "chunk_id": "6908c7f0-6e27-5241-8916-67f6d675e958"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "1",
+              "clause_number": "1–6",
+              "heading_path": [
+                "Chương I",
+                "Điều 1. Phạm vi điều chỉnh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": 16,
+              "keyword_rank": 12,
+              "chunk_id": "bdaa640d-31e1-547f-b1d9-0f9f4b332184"
+            },
+            {
+              "vbpl_id": "168208",
+              "article_number": "23",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương III",
+                "Mục 1.",
+                "Điều 23. Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm tra hộ chiếu có gắn chíp điện tử"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/168208",
+              "semantic_rank": 9,
+              "keyword_rank": 37,
+              "chunk_id": "a6d3b6bc-bb67-5cac-a89e-05995be16ec4"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "22",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 22. Thẩm tra và cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 13,
+              "keyword_rank": 28,
+              "chunk_id": "960edc6e-320a-59da-9511-6d4290505458"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "Trong thời hạn bao nhiêu ngày làm việc hồ sơ cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng được thẩm tra?",
+      "gold": {
+        "id": "Q06",
+        "question": "Trong thời hạn bao nhiêu ngày làm việc hồ sơ cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng được thẩm tra?",
+        "expected_vbpl_id": "134267",
+        "expected_article_number": "22"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "134267",
+              "article_number": "22",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 22. Thẩm tra và cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "960edc6e-320a-59da-9511-6d4290505458"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "10",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 10. Thủ tục cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "0522fef3-eb1e-5396-a6e5-fad1dbf7c177"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "8",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 8. Thủ tục cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "4a0aa78a-08d2-59df-a853-96e13def7d98"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "15",
+              "clause_number": null,
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 15. Thẩm tra hồ sơ và cấp phép"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "98aec670-3471-5a39-a22d-cb0741e48989"
+            },
+            {
+              "vbpl_id": "26527",
+              "article_number": "1",
+              "clause_number": "2–6",
+              "heading_path": [
+                "Điều 1 . Sửa đổi, bổ sung khoản 4 và khoản 5 Điều 1; khoản 1 và khoản 2 Điều 6; Điều 8; khoản 1 Điều 10; Điều 11; Điều 12; Điều 13 của Thông tư số 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số."
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26527",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "f79f9eda-eea2-5bde-ae20-6bf60ec8b959"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "134267",
+              "article_number": "52",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương VI",
+                "Điều 52. Vị trí, chức năng, nhiệm vụ, quyền hạn của Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "13a8dd7e-7965-57dc-a8bc-c6617615717c"
+            },
+            {
+              "vbpl_id": "26001",
+              "article_number": "10",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 10. Thủ tục cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "0522fef3-eb1e-5396-a6e5-fad1dbf7c177"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "3",
+              "clause_number": "15–17",
+              "heading_path": [
+                "Chương I",
+                "Điều 3. Giải thích từ ngữ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "04a00334-a276-53ff-82cf-0b40b0990bd1"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "53",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương VI",
+                "Điều 53. Hoạt động cung cấp dịch vụ của Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "02fe2af6-9a1b-5983-ad01-f5126c1c3369"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 05"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "c83fb232-bc5c-5f82-8e2d-688402cd5339"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 2,
+          "top_results": [
+            {
+              "vbpl_id": "26001",
+              "article_number": "10",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương II",
+                "Mục 2. QUY TRÌNH THỦ TỤC",
+                "Điều 10. Thủ tục cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001",
+              "semantic_rank": 2,
+              "keyword_rank": 2,
+              "chunk_id": "0522fef3-eb1e-5396-a6e5-fad1dbf7c177"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "22",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương III",
+                "Mục 1",
+                "Điều 22. Thẩm tra và cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 1,
+              "keyword_rank": 14,
+              "chunk_id": "960edc6e-320a-59da-9511-6d4290505458"
+            },
+            {
+              "vbpl_id": "26527",
+              "article_number": "1",
+              "clause_number": "4",
+              "heading_path": [
+                "Điều 1 . Sửa đổi, bổ sung khoản 4 và khoản 5 Điều 1; khoản 1 và khoản 2 Điều 6; Điều 8; khoản 1 Điều 10; Điều 11; Điều 12; Điều 13 của Thông tư số 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số."
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26527",
+              "semantic_rank": 7,
+              "keyword_rank": 15,
+              "chunk_id": "da679d94-7678-5fcf-bf88-47259e9c86ea"
+            },
+            {
+              "vbpl_id": "134267",
+              "article_number": "62",
+              "clause_number": "2–4",
+              "heading_path": [
+                "Chương VII",
+                "Điều 62. Trình tự, thủ tục cấp chứng thư số"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267",
+              "semantic_rank": 13,
+              "keyword_rank": 24,
+              "chunk_id": "f8bb1948-935a-5078-b123-a9936df46a51"
+            },
+            {
+              "vbpl_id": "168208",
+              "article_number": "11",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Chương II",
+                "Điều 11. Hồ sơ, trình tự, thủ tục cấp chứng thư chữ ký số chuyên dùng công vụ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/168208",
+              "semantic_rank": 6,
+              "keyword_rank": 59,
+              "chunk_id": "cf237201-f76c-5612-9d7e-f3dc271b86d6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "Các bộ ngành và địa phương lập kế hoạch, dự trù kinh phí đào tạo chương trình mục tiêu công nghệ thông tin thế nào?",
+      "gold": {
+        "id": "Q07",
+        "question": "Các bộ ngành và địa phương lập kế hoạch, dự trù kinh phí đào tạo chương trình mục tiêu công nghệ thông tin thế nào?",
+        "expected_vbpl_id": "30948",
+        "expected_clause_number": "2"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 3,
+          "top_results": [
+            {
+              "vbpl_id": "107727",
+              "article_number": null,
+              "clause_number": "2",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "7a78202d-e0d4-58b6-a758-883aeaee6fc9"
+            },
+            {
+              "vbpl_id": "8588",
+              "article_number": null,
+              "clause_number": "2",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "9cf510ed-c9ad-50d2-8fca-43a8f342ca9f"
+            },
+            {
+              "vbpl_id": "30948",
+              "article_number": null,
+              "clause_number": "2",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/30948",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "b49872dc-5fd8-5d0d-a5aa-619168b58653"
+            },
+            {
+              "vbpl_id": "8588",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "db646439-8984-5ff3-9968-192ab7f862ab"
+            },
+            {
+              "vbpl_id": "107727",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "414fee4d-6a7b-5d55-b047-1af510968a80"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "8588",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "db646439-8984-5ff3-9968-192ab7f862ab"
+            },
+            {
+              "vbpl_id": "107727",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "414fee4d-6a7b-5d55-b047-1af510968a80"
+            },
+            {
+              "vbpl_id": "168852",
+              "article_number": "10",
+              "clause_number": "2",
+              "heading_path": [
+                "Chương II QUY ĐỊNH CỤ THỂ",
+                "Điều 10. Lập dự toán ngân sách nhà nước"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/168852",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "3ec5bba1-953d-5b44-8cb4-f3022ff295f9"
+            },
+            {
+              "vbpl_id": "30948",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/30948",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "59b095fb-3e19-51c0-a1b1-e6ea60e67467"
+            },
+            {
+              "vbpl_id": "30948",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/30948",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "854e1c41-892f-5ce0-bc72-0cc4f5cb5e91"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "8588",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588",
+              "semantic_rank": 4,
+              "keyword_rank": 1,
+              "chunk_id": "db646439-8984-5ff3-9968-192ab7f862ab"
+            },
+            {
+              "vbpl_id": "107727",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+              "semantic_rank": 5,
+              "keyword_rank": 2,
+              "chunk_id": "414fee4d-6a7b-5d55-b047-1af510968a80"
+            },
+            {
+              "vbpl_id": "107727",
+              "article_number": null,
+              "clause_number": "2",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+              "semantic_rank": 1,
+              "keyword_rank": 25,
+              "chunk_id": "7a78202d-e0d4-58b6-a758-883aeaee6fc9"
+            },
+            {
+              "vbpl_id": "30948",
+              "article_number": null,
+              "clause_number": "5",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/30948",
+              "semantic_rank": 9,
+              "keyword_rank": 5,
+              "chunk_id": "854e1c41-892f-5ce0-bc72-0cc4f5cb5e91"
+            },
+            {
+              "vbpl_id": "8588",
+              "article_number": null,
+              "clause_number": "2",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588",
+              "semantic_rank": 2,
+              "keyword_rank": 27,
+              "chunk_id": "9cf510ed-c9ad-50d2-8fca-43a8f342ca9f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "Luật Chuyển giao công nghệ quy định những hình thức chuyển giao nào?",
+      "gold": {
+        "id": "Q08",
+        "question": "Luật Chuyển giao công nghệ quy định những hình thức chuyển giao nào?",
+        "expected_vbpl_id": "123514",
+        "expected_article_number": "5"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "123514",
+              "article_number": "5",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương I",
+                "Điều 5. Hình thức chuyển giao công nghệ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "8f9f934a-02c8-5626-81f8-a8dfd0491eb6"
+            },
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 4.1 …./2026/TT-BKHCN"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "f50952d4-0e9d-5763-bc24-d90f9c51020a"
+            },
+            {
+              "vbpl_id": "123514",
+              "article_number": "1",
+              "clause_number": null,
+              "heading_path": [
+                "Chương I",
+                "Điều 1. Phạm vi điều chỉnh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "11e52208-0f7c-587b-af3a-179b882dabf9"
+            },
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 5.6 ……/2026/TT-BKHCN"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "2dd975d4-113a-5d7b-b178-4d4858e4ae57"
+            },
+            {
+              "vbpl_id": "123514",
+              "article_number": "6",
+              "clause_number": "1–5",
+              "heading_path": [
+                "Chương I",
+                "Điều 6. Phương thức chuyển giao công nghệ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "73521a17-5a14-503c-bb09-b03da2429014"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 5.8 …/2026/TT-BKHCN"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "870b3ead-451d-5056-86df-1c52f23d4547"
+            },
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": "1",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "05aef542-7523-5367-bd9b-541c4a010c20"
+            },
+            {
+              "vbpl_id": "129313",
+              "article_number": "1",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/129313",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "93112799-79cd-5fa5-a49a-d73c71167362"
+            },
+            {
+              "vbpl_id": "64612",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Phụ lục V của Nghị định này."
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/64612",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "270e119e-42b7-55f4-b246-084eaa2337d6"
+            },
+            {
+              "vbpl_id": "64612",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Phụ lục V của Nghị định này."
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/64612",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "dd453d36-c2ad-56f7-a713-f13626df44ed"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 4.1 …./2026/TT-BKHCN"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": 2,
+              "keyword_rank": 7,
+              "chunk_id": "f50952d4-0e9d-5763-bc24-d90f9c51020a"
+            },
+            {
+              "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 5.6 ……/2026/TT-BKHCN"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+              "semantic_rank": 4,
+              "keyword_rank": 11,
+              "chunk_id": "2dd975d4-113a-5d7b-b178-4d4858e4ae57"
+            },
+            {
+              "vbpl_id": "129313",
+              "article_number": "1",
+              "clause_number": "1",
+              "heading_path": [
+                "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/129313",
+              "semantic_rank": 10,
+              "keyword_rank": 3,
+              "chunk_id": "93112799-79cd-5fa5-a49a-d73c71167362"
+            },
+            {
+              "vbpl_id": "123514",
+              "article_number": "28",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương III",
+                "Điều 28. Chuyển giao công nghệ hạn chế chuyển giao"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514",
+              "semantic_rank": 6,
+              "keyword_rank": 28,
+              "chunk_id": "c6a0d2de-34f3-5e77-b607-f602273be4a5"
+            },
+            {
+              "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+              "article_number": "19",
+              "clause_number": "1–2",
+              "heading_path": [
+                "Chương III",
+                "Điều 19. Khuyến khích cung cấp thông tin về hoạt động chuyển giao công nghệ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5cd10f40-b179-11f1-9f95-4b11c946190b",
+              "semantic_rank": 20,
+              "keyword_rank": 6,
+              "chunk_id": "e6442b5f-308b-5e8a-b4b2-9328570a1a01"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "Các hành vi chiếm đoạt quyền tác giả và mạo danh tác giả được quy định thế nào?",
+      "gold": {
+        "id": "Q09",
+        "question": "Các hành vi chiếm đoạt quyền tác giả và mạo danh tác giả được quy định thế nào?",
+        "expected_vbpl_id": "16748",
+        "expected_article_number": "28"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "16748",
+              "article_number": "28",
+              "clause_number": "1–9",
+              "heading_path": [
+                "Chương II",
+                "Mục 1",
+                "Điều 28. Hành vi xâm phạm quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "103fffcc-20b0-5110-8f78-14b39269410e"
+            },
+            {
+              "vbpl_id": "160235",
+              "article_number": "66",
+              "clause_number": "1",
+              "heading_path": [
+                "Chương VI BẢO VỆ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Mục 2 TRANH CHẤP VỀ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN XÁC ĐỊNH HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 66. Xác định yếu tố xâm phạm quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "c71868f9-dae0-5858-957e-db9d9baa526e"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "7",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương II",
+                "Mục 1. HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 7. Hành vi xâm phạm quyền đặt tên, quyền đứng tên trên tác phẩm, nêu tên thật hoặc bút danh tác giả khi tác phẩm được công bố, sử dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "f5882d48-e1ad-52c5-9cf9-e4fde8593e5b"
+            },
+            {
+              "vbpl_id": "16748",
+              "article_number": "28",
+              "clause_number": "10–16",
+              "heading_path": [
+                "Chương II",
+                "Mục 1",
+                "Điều 28. Hành vi xâm phạm quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "eed11a13-f38a-5264-bce9-ea868e5e19a4"
+            },
+            {
+              "vbpl_id": "157722",
+              "article_number": "26",
+              "clause_number": "2–1",
+              "heading_path": [
+                "Điều 26. Giới hạn quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/157722",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "cc7a023d-b776-58fe-8b64-45698f625042"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": false,
+          "rank": null,
+          "top_results": [
+            {
+              "vbpl_id": "11691",
+              "article_number": null,
+              "clause_number": "1",
+              "heading_path": [
+                "Chương III. ĐIỀU KIỆN KHỞI KIỆN VỤ ÁN DÂN SỰ VỀ QUYỀN SỞ HỮU TRÍ TUỆ"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/11691",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "e306b4f3-1a54-5509-bb8f-7abf1d7d1b1f"
+            },
+            {
+              "vbpl_id": "160235",
+              "article_number": "5",
+              "clause_number": "2",
+              "heading_path": [
+                "Chương I",
+                "Điều 5. Trách nhiệm và nội dung quản lý nhà nước về quyền tác giả, quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "b4783b39-66b8-5aae-8058-462444824086"
+            },
+            {
+              "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [
+                "Mẫu số 01. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm văn học, khoa học; bài giảng, bài phát biểu và bài nói khác; sưu tập dữ liệu; tác phẩm báo chí; tác phẩm văn học, nghệ thuật dân gian và tác phẩm khác được thể hiện dưới dạng chữ viết hoặc ký tự khác"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "72f4a324-b3e1-5faf-b5a8-7007e491f3e3"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "2",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Chương I",
+                "Điều 2. Đối tượng có quyền yêu cầu cơ quan nhà nước có thẩm quyền xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan và đối tượng bị xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "1392e402-e9c7-562e-9c7d-d8caf66a5bde"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "51",
+              "clause_number": "3",
+              "heading_path": [
+                "Chương III",
+                "Điều 51. Phân định thẩm quyền xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "3a79790b-72bf-54c6-8c8f-303a0328756e"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 2,
+          "top_results": [
+            {
+              "vbpl_id": "160235",
+              "article_number": "66",
+              "clause_number": "1",
+              "heading_path": [
+                "Chương VI BẢO VỆ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Mục 2 TRANH CHẤP VỀ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN XÁC ĐỊNH HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 66. Xác định yếu tố xâm phạm quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": 2,
+              "keyword_rank": 20,
+              "chunk_id": "c71868f9-dae0-5858-957e-db9d9baa526e"
+            },
+            {
+              "vbpl_id": "16748",
+              "article_number": "28",
+              "clause_number": "1–9",
+              "heading_path": [
+                "Chương II",
+                "Mục 1",
+                "Điều 28. Hành vi xâm phạm quyền tác giả"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748",
+              "semantic_rank": 1,
+              "keyword_rank": 52,
+              "chunk_id": "103fffcc-20b0-5110-8f78-14b39269410e"
+            },
+            {
+              "vbpl_id": "160235",
+              "article_number": "64",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VI BẢO VỆ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Mục 2 TRANH CHẤP VỀ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN XÁC ĐỊNH HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 64. Căn cứ xác định hành vi xâm phạm quyền tác giả, quyền liên quan"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+              "semantic_rank": 6,
+              "keyword_rank": 30,
+              "chunk_id": "4560629c-a0eb-53b7-83bb-2232423d85c8"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "7",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương II",
+                "Mục 1. HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+                "Điều 7. Hành vi xâm phạm quyền đặt tên, quyền đứng tên trên tác phẩm, nêu tên thật hoặc bút danh tác giả khi tác phẩm được công bố, sử dụng"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": 3,
+              "keyword_rank": 51,
+              "chunk_id": "f5882d48-e1ad-52c5-9cf9-e4fde8593e5b"
+            },
+            {
+              "vbpl_id": "7492",
+              "article_number": null,
+              "clause_number": "4",
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/7492",
+              "semantic_rank": 15,
+              "keyword_rank": 7,
+              "chunk_id": "9a4d3b2c-0df3-5d9c-aa96-b81ba472b3ee"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "Thời hạn khiếu nại với vi phạm nghĩa vụ thanh toán và các hành vi thương mại khác là bao lâu?",
+      "gold": {
+        "id": "Q10",
+        "question": "Thời hạn khiếu nại với vi phạm nghĩa vụ thanh toán và các hành vi thương mại khác là bao lâu?",
+        "expected_vbpl_id": "15694"
+      },
+      "modes": {
+        "semantic": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "15694",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+              "semantic_rank": 1,
+              "keyword_rank": null,
+              "chunk_id": "a483b12a-d8ff-5daf-9987-36180f373419"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "318",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VII",
+                "MỤC 2",
+                "Điều 318. Thời hạn khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 2,
+              "keyword_rank": null,
+              "chunk_id": "7c8462c0-64f3-5e65-a75e-271dbcf9ed62"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "100",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 5",
+                "Điều 100. Giải quyết khiếu nại quyết định xử lý vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "3c502155-47fc-598f-b8a3-1a4f3ab01e32"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "77",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 4",
+                "Điều 77. Khiếu nại vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "7be3a9ab-82f6-599a-b4c2-07237f2ed14b"
+            },
+            {
+              "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+              "article_number": "21",
+              "clause_number": "4–5",
+              "heading_path": [
+                "Chương III TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN",
+                "Điều 21. Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng hoặc chấm dứt cung cấp dịch vụ liên quan đến hành vi vi phạm pháp luật của các chủ thể hoạt động thương mại điện tử"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+              "semantic_rank": 5,
+              "keyword_rank": null,
+              "chunk_id": "2c4a500e-350d-53ec-bd64-6473ef77117f"
+            }
+          ]
+        },
+        "keyword": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "15694",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+              "semantic_rank": null,
+              "keyword_rank": 1,
+              "chunk_id": "a483b12a-d8ff-5daf-9987-36180f373419"
+            },
+            {
+              "vbpl_id": "155691",
+              "article_number": "1",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 45/2019/NĐ-CP ngày 21 tháng 5 năm 2019 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực du lịch"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/155691",
+              "semantic_rank": null,
+              "keyword_rank": 2,
+              "chunk_id": "7f237bd3-ef1d-5c7c-b57e-50581cacef86"
+            },
+            {
+              "vbpl_id": "185823",
+              "article_number": "6",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương I",
+                "Điều 6. Hành vi vi phạm hành chính đã kết thúc, hành vi vi phạm hành chính đang được thực hiện và việc xử lý vi phạm hành chính đối với trường hợp vi phạm hành chính nhiều lần"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823",
+              "semantic_rank": null,
+              "keyword_rank": 3,
+              "chunk_id": "69334f42-c4b0-5a80-86a1-6346edaa3f0e"
+            },
+            {
+              "vbpl_id": "41624",
+              "article_number": "13",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương II",
+                "Mục 1",
+                "Điều 13. Yếu tố xâm phạm quyền đối với tên thương mại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/41624",
+              "semantic_rank": null,
+              "keyword_rank": 4,
+              "chunk_id": "6778e6ac-50e3-50e9-bd04-47abeb6afd63"
+            },
+            {
+              "vbpl_id": "154199",
+              "article_number": "4",
+              "clause_number": "4",
+              "heading_path": [
+                "Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 107/2013/NĐ-CP ngày 20 tháng 9 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/154199",
+              "semantic_rank": null,
+              "keyword_rank": 5,
+              "chunk_id": "f32e5736-b9f2-5bd2-b732-7df7e3262712"
+            }
+          ]
+        },
+        "hybrid": {
+          "hit_at_5": true,
+          "rank": 1,
+          "top_results": [
+            {
+              "vbpl_id": "15694",
+              "article_number": null,
+              "clause_number": null,
+              "heading_path": [],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694",
+              "semantic_rank": 1,
+              "keyword_rank": 1,
+              "chunk_id": "a483b12a-d8ff-5daf-9987-36180f373419"
+            },
+            {
+              "vbpl_id": "26117",
+              "article_number": "318",
+              "clause_number": "1–3",
+              "heading_path": [
+                "Chương VII",
+                "MỤC 2",
+                "Điều 318. Thời hạn khiếu nại"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+              "semantic_rank": 2,
+              "keyword_rank": 150,
+              "chunk_id": "7c8462c0-64f3-5e65-a75e-271dbcf9ed62"
+            },
+            {
+              "vbpl_id": "128988",
+              "article_number": "119",
+              "clause_number": "20",
+              "heading_path": [
+                "Chương I",
+                "mục tương ứng với từng tổ chức dịch vụ đại diện sở hữu công nghiệp, cụ thể là:",
+                "Điều 119 của Luật Sở hữu trí tuệ."
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/128988",
+              "semantic_rank": 8,
+              "keyword_rank": 68,
+              "chunk_id": "1ba94a07-59cf-57b3-92dd-67de332e2c4a"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "100",
+              "clause_number": "2–3",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 5",
+                "Điều 100. Giải quyết khiếu nại quyết định xử lý vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 3,
+              "keyword_rank": null,
+              "chunk_id": "3c502155-47fc-598f-b8a3-1a4f3ab01e32"
+            },
+            {
+              "vbpl_id": "133401",
+              "article_number": "77",
+              "clause_number": "1–4",
+              "heading_path": [
+                "Chương VIII",
+                "Mục 4",
+                "Điều 77. Khiếu nại vụ việc cạnh tranh"
+              ],
+              "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+              "semantic_rank": 4,
+              "keyword_rank": null,
+              "chunk_id": "7be3a9ab-82f6-599a-b4c2-07237f2ed14b"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "questions_order_changed_vs_semantic": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10"
+  ],
+  "gold_rank_changed_vs_semantic": [
+    {
+      "id": "Q01",
+      "semantic_rank": 1,
+      "hybrid_rank": 3
+    },
+    {
+      "id": "Q02",
+      "semantic_rank": 1,
+      "hybrid_rank": 3
+    },
+    {
+      "id": "Q04",
+      "semantic_rank": 1,
+      "hybrid_rank": 2
+    },
+    {
+      "id": "Q05",
+      "semantic_rank": 1,
+      "hybrid_rank": null
+    },
+    {
+      "id": "Q06",
+      "semantic_rank": 1,
+      "hybrid_rank": 2
+    },
+    {
+      "id": "Q07",
+      "semantic_rank": 3,
+      "hybrid_rank": null
+    },
+    {
+      "id": "Q08",
+      "semantic_rank": 1,
+      "hybrid_rank": null
+    },
+    {
+      "id": "Q09",
+      "semantic_rank": 1,
+      "hybrid_rank": 2
+    }
+  ],
+  "hybrid_keyword_ranked_top5": 45,
+  "hybrid_top5_row_count": 50
 }

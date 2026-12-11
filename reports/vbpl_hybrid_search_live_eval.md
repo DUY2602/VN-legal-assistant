@@ -1,29 +1,38 @@
 # VBPL live hybrid-search quick check
 
 - Source: `data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark`.
-- This is a quick check, not an official evaluation: the question/answer set was hand-curated in this repository.
-- Modes call the live RPC separately: semantic (empty text), keyword (NULL vector), and hybrid (both).
-- Hybrid weighting: 70% semantic RRF + 30% PostgreSQL simple-config `ts_rank_cd`, RRF constant 60.
-- The script only calls the live RPC; it does not apply SQL migrations. The migration in `database/08_vbpl_hybrid_search.sql` must match the deployed function.
+- Quick check only: the question/answer set was hand-curated in the repository and is not the team's approved benchmark.
+- Scores are direct calls to `public.search_vbpl_chunks`; semantic-only uses empty query text, keyword-only uses a NULL vector, hybrid passes both.
+- Hybrid RRF: 70% semantic rank + 30% PostgreSQL simple-config `ts_rank_cd` keyword rank; constant 60.
 
-| Method | Hit@5 |
+| Mode | Hit@5 |
 |---|---:|
-| semantic | unavailable |
-| keyword | unavailable |
-| hybrid | unavailable |
+| semantic | 10/10 |
+| keyword | 1/10 |
+| hybrid | 7/10 |
+
+Hybrid top-5 rows with a keyword rank: 45/50.
+Top-5 ordering differed from semantic-only on 10/10 questions: Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10.
+Gold passage rank changed on 8/10 questions: Q01 1->3, Q02 1->3, Q04 1->2, Q05 1->out, Q06 1->2, Q07 3->out, Q08 1->out, Q09 1->2.
 
 ## Misses
 
-No question completed; misses cannot be classified.
+| Query | Mode | Gold | Reason |
+|---|---|---|---|
+| Q01 | keyword | 26117 Điều 318 khoản 1–3 | Gold document returned, expected provision absent; found Điều 66 khoản 1–3. |
+| Q02 | keyword | 95942 Điều 524 | Gold document returned, expected provision absent; found Điều 688 khoản 1. |
+| Q03 | keyword | 160235 Điều 12 | Gold document returned, expected provision absent; found Điều 5 khoản 2. |
+| Q04 | keyword | 5f3b1630-58ec-11f1-baf0-b7b2f44c4f37 Mẫu số 03 | Gold document returned, expected provision absent; found Điều 3 khoản 1. |
+| Q05 | keyword | 134267 Điều 12 | Gold document returned, expected provision absent; found Điều 52 khoản 1–2; Điều 3 khoản 15–17; Điều — khoản —; Điều 53 khoản 1–2. |
+| Q05 | hybrid | 134267 Điều 12 | Gold document returned, expected provision absent; found Điều — khoản —; Điều 17 khoản 1–3; Điều 22 khoản 1–2. |
+| Q06 | keyword | 134267 Điều 22 | Gold document returned, expected provision absent; found Điều 52 khoản 1–2; Điều 3 khoản 15–17; Điều 53 khoản 1–2; Điều — khoản —. |
+| Q07 | keyword | 30948 khoản 2 | Gold document returned, expected provision absent; found Điều — khoản 1; Điều — khoản 5. |
+| Q07 | hybrid | 30948 khoản 2 | Gold document returned, expected provision absent; found Điều — khoản 5. |
+| Q08 | keyword | 123514 Điều 5 | Gold document absent from top 5; returned document IDs: 1a902710-b179-11f1-ba0a-b9e37e0b9d54, 129313, 64612. |
+| Q08 | hybrid | 123514 Điều 5 | Gold document returned, expected provision absent; found Điều 28 khoản 1–3. |
+| Q09 | keyword | 16748 Điều 28 | Gold document absent from top 5; returned document IDs: 11691, 160235, 5f3b1630-58ec-11f1-baf0-b7b2f44c4f37, 185823. |
 
-## Blocker
+## Latest-version and duplication checks
 
-Live RPC stopped at the first call (mode `semantic`, APIError, code `57014`). The database cancelled the query, so no hit rate is claimed and this comparison is incomplete. The in-repo migration now skips keyword scoring when the query text is empty; apply the latest SQL in `database/08_vbpl_hybrid_search.sql` and rerun this script.
-
-## Result
-
-The RPC call did not return rows, so this run cannot confirm the latest-version filter, keyword contribution, or duplicate-provision behavior.
-
-## Previous direct snapshot (before this reported reapplication)
-
-The prior live RPC snapshot recorded semantic 10/10, hybrid 10/10 with no lexical ranks among returned top-five rows, and keyword-only unavailable. Those numbers describe the earlier deployed RPC and must not be presented as results for the latest database revision.
+Returned rows from latest versions: 150/150; outdated rows: 0.
+No repeated same-document/article/clause key in any top-five list.
