@@ -15,6 +15,7 @@ __pycache__/
 .idea/
 *.swp
 *.swo
+node_modules/
 
 # Project generated storages & logs
 *.log
