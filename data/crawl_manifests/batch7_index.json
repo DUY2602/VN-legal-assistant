@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T16:40:17+07:00",
+  "generated_at": "2026-12-11T10:02:36+07:00",
   "batch_name": "batch7",
   "total_batch_docs": 36,
-  "indexed_count": 32,
+  "indexed_count": 34,
   "documents": [
     {
       "id": "113460",
@@ -185,10 +185,22 @@
       "normalized_sha256": "101647a297b87dfd5b014e3f47bbf5662c62235cee49b343d4a7c2b17da893bc"
     },
     {
+      "id": "107727",
+      "so_ky_hieu": "19-TC/HCSN",
+      "manifest_path": "data/crawl_manifests/107727/20261211T094551+0700/manifest.json",
+      "normalized_sha256": "1a6fdc5aeb0ab4ed4d183c5bb0e2c909652241157e5626e9c3bdd7e6a34fe161"
+    },
+    {
       "id": "9181",
       "so_ky_hieu": "37/TC-HCSN",
       "manifest_path": "data/crawl_manifests/9181/20261210T163856+0700/manifest.json",
       "normalized_sha256": "99b52859c985a33c880d3eba5a1fedc3c3db45563aca2a4ea89915eed75773c9"
+    },
+    {
+      "id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "manifest_path": "data/crawl_manifests/110180/20261211T094551+0700/manifest.json",
+      "normalized_sha256": "4d39a92ef1051066937d2597245c22a0177d5e4709a879c4b0d37b391b952398"
     },
     {
       "id": "10624",

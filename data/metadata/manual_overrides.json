@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T16:29:01+07:00",
-  "total_overrides": 9,
+  "updated_at": "2026-12-11T09:45:51+07:00",
+  "total_overrides": 11,
   "overrides": [
     {
       "id": "157722",
@@ -95,6 +95,41 @@
       "approved_by": "Team/Client Review",
       "approved_at": "2026-12-10T16:29:01+07:00",
       "evidence": "Nghị quyết ngắn, định danh rõ, chỉ thiếu cấu trúc Điều; không sửa text"
+    },
+    {
+      "id": "107727",
+      "so_ky_hieu": "19-TC/HCSN",
+      "manifest_path": "data/crawl_manifests/107727/20261211T094551+0700/manifest.json",
+      "approved_by": "User-approved in conversation; Codex recorded",
+      "approved_at": "2026-12-11T09:45:51+07:00",
+      "variant_doc_no": "19 TC/HCSN",
+      "evidence": {
+        "document_number_in_text": "19 TC/HCSN",
+        "title": "Huong dan quan ly va su dung kinh phi dao tao thuoc chuong trinh quoc gia ve cong nghe thong tin",
+        "issuing_authority": "Bo Tai chinh",
+        "body_date": "14/04/1997",
+        "source_metadata_date": "13/04/1997",
+        "note": "Source/text date conflict preserved; user approved identity override; no text correction."
+      },
+      "reason": "User-directed manual identity override: source ID, title, issuing authority, body variant 19 TC/HCSN, and program-specific content identify the record; source metadata/body date conflict is preserved."
+    },
+    {
+      "id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "manifest_path": "data/crawl_manifests/110180/20261211T094551+0700/manifest.json",
+      "approved_by": "User-approved in conversation; Codex recorded",
+      "approved_at": "2026-12-11T09:45:51+07:00",
+      "variant_doc_no": "37 TC/HCSN",
+      "evidence": {
+        "document_number_in_text": "37 TC/HCSN",
+        "title": "Quy dinh ve cong tac quan ly ngan sach chuong trinh quoc gia ve cong nghe thong tin",
+        "issuing_authority": "Bo Tai chinh",
+        "body_date": "17/07/1996",
+        "source_metadata_date": "16/07/1996",
+        "duplicate_record": "30951 reports 17/07/1996 and the same instrument; user designated 110180 canonical",
+        "note": "Source/text date conflict is preserved; user approved identity override; no text correction."
+      },
+      "reason": "User-directed manual identity override: exact subject/title, issuing authority, document number variant, 17/07/1996 body date and duplicate corroboration establish the canonical instrument; metadata date conflict is preserved."
     }
   ]
 }

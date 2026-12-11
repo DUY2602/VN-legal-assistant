@@ -1,28 +1,25 @@
 ﻿ID,so_ky_hieu,crawl_status,review_status,nhom_ly_do,ly_do
-110261,01/2008/TTLT-TANDTC-VKSNDTC-BTC-BTP,empty_source,pending_review,Ngu?n tr?ng,empty_source_or_loading_placeholder
+110261,01/2008/TTLT-TANDTC-VKSNDTC-BTC-BTP,empty_source,pending_review,Nguồn trống,empty_source_or_loading_placeholder
 174351,14/VBHN-BCT,crawled,ocr_unverified,OCR,ocr_unverified: awaiting independent human review of uncertain tokens & numbers
-174350,13/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-154198,03/VBHN-BKHCN,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-154197,01/VBHN-BKHCN,ocr_pending,ocr_unverified,OCR,scanned_pdf_needs_ocr
-137984,07/VBHN-BCT,empty_source,pending_review,Ngu?n tr?ng,empty_source_or_loading_placeholder
-106969,12/VBHN-BCT,empty_source,pending_review,Ngu?n tr?ng,empty_source_or_loading_placeholder
-106559,19/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-106467,15/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-176657,11/VBHN-VPQH,empty_source,pending_review,Ngu?n tr?ng,empty_source_or_loading_placeholder
+174350,13/VBHN-BCT,crawled,ocr_unverified,OCR,independent_review_pending: Tesseract vs RapidOCR numeric sequences differ on 16/17 pages; visual check against PDF not completed; 863 marked uncertain tokens.
+154198,03/VBHN-BKHCN,crawled,ocr_unverified,OCR,independent_review_pending: Tesseract vs RapidOCR numeric sequences differ on 31/31 pages; visual check against PDF not completed; 1830 marked uncertain tokens.
+154197,01/VBHN-BKHCN,crawled,ocr_unverified,OCR,independent_review_pending: Tesseract vs RapidOCR numeric sequences differ on 41/43 pages; visual check against PDF not completed; 3255 marked uncertain tokens.
+137984,07/VBHN-BCT,empty_source,pending_review,Nguồn trống,empty_source_or_loading_placeholder
+106969,12/VBHN-BCT,empty_source,pending_review,Nguồn trống,empty_source_or_loading_placeholder
+106559,19/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr; OCR source retrieval blocked by official gateway HTTP 404; no source PDF available.
+106467,15/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr; OCR not attempted after the preceding source HTTP 404; prior official attachment attempt for ID 106467 records HTTP 404.
+176657,11/VBHN-VPQH,empty_source,pending_review,Nguồn trống,empty_source_or_loading_placeholder
 187318,42/VBHN-VPQH,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 172299,10/VBHN-BTTTT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 152248,1/VBHN-BTTTT,ocr_pending,ocr_unverified,OCR,doc_number_mismatch: '1/VBHN-BTTTT' not found in extracted text (alt_id missing: title); ocr_quality_failure: Định danh rõ nhưng text mất dấu/lỗi OCR nặng; chuyển tồn đọng OCR
-147587,02/2020/NQ-HĐTP,crawled,quarantined,Sai l?ch ngu?n,"doc_number_mismatch: '02/2020/NQ-HĐTP' not found in extracted text (alt_id missing: title, date)"
+147587,02/2020/NQ-HĐTP,crawled,quarantined,Sai lệch nguồn,"doc_number_mismatch: '02/2020/NQ-HĐTP' not found in extracted text (alt_id missing: title, date)"
 186804,09/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 186803,08/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-186164,50/2025/TT-BKHCN,crawled,quarantined,Sai l?ch ngu?n,"doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date); source_mismatch_confirmed: vbpl.vn source record ID=186164 metadata is 50/2025/TT-BKHCN (31/12/2025, QCVN dịch vụ chứng thực chữ ký số công cộng), but both vbpl.vn HTML documentContent.content and attached DOCX '1. Thongtu 50.docx' contain 47/2025/TT-BKHCN (24/12/2025, chế độ báo cáo định kỳ); attached PDF 'VanBanGoc_50-bkhcn.pdf' (16 pages, stamped 31/12/2025) is scanned without text layer. Extraction step is faithful to HTML."
+186164,50/2025/TT-BKHCN,crawled,quarantined,Sai lệch nguồn,"doc_number_mismatch: '50/2025/TT-BKHCN' not found in extracted text (alt_id missing: title, date); source_mismatch_confirmed: vbpl.vn source record ID=186164 metadata is 50/2025/TT-BKHCN (31/12/2025, QCVN dịch vụ chứng thực chữ ký số công cộng), but both vbpl.vn HTML documentContent.content and attached DOCX '1. Thongtu 50.docx' contain 47/2025/TT-BKHCN (24/12/2025, chế độ báo cáo định kỳ); attached PDF 'VanBanGoc_50-bkhcn.pdf' (16 pages, stamped 31/12/2025) is scanned without text layer. Extraction step is faithful to HTML."
 172300,11/VBHN-BTTTT,crawled,ocr_unverified,OCR,"doc_number_mismatch_alt_id_verified: '11/VBHN-BTTTT' not found; verified via title='nghị định quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước', authority=['Bộ Thông tin và Truyền thông'], date='25/10/2024'; ocr_unverified: awaiting independent human review of uncertain tokens & numbers"
 168841,06/VBHN-BTTTT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 153385,06/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 153335,05/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 151062,14 /VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
 133354,21/VBHN-BCT,ocr_pending,ocr_unverified,OCR,scanned_pdf_or_attachment_needs_ocr
-106949,06/VBHN-BCT,empty_source,pending_review,Ngu?n tr?ng,empty_source_or_loading_placeholder
-107727,19-TC/HCSN,crawled,quarantined,Kh?c,doc_number_mismatch: '19-TC/HCSN' not found in extracted text (alt_id missing: date)
-30951,37-TC/HCSN,crawled,quarantined,Kh?c,doc_number_mismatch: '37-TC/HCSN' not found in extracted text (alt_id missing: date)
-110180,37-TC/HCSN,crawled,quarantined,Kh?c,doc_number_mismatch: '37-TC/HCSN' not found in extracted text (alt_id missing: date)
+106949,06/VBHN-BCT,empty_source,pending_review,Nguồn trống,empty_source_or_loading_placeholder
