@@ -23,3 +23,35 @@ REPO,git_tracking (data/raw_archive/),19 tracked files under data/raw_archive/,0
 30951,crawl_status,crawled,not_started,User-approved deduplication: same 37-TC/HCSN instrument as canonical ID 110180; text at 110180 has number variant and body date 17/07/1996; exclude 30951 from effective scope.,2026-12-11T09:45:51+07:00
 30951,review_status,quarantined,pending_review,User-approved deduplication: same 37-TC/HCSN instrument as canonical ID 110180; text at 110180 has number variant and body date 17/07/1996; exclude 30951 from effective scope.,2026-12-11T09:45:51+07:00
 30951,scope_reason,,User-approved deduplication: same 37-TC/HCSN instrument as canonical ID 110180; text at 110180 has number variant and body date 17/07/1996; exclude 30951 from effective scope.,User-approved deduplication: same 37-TC/HCSN instrument as canonical ID 110180; text at 110180 has number variant and body date 17/07/1996; exclude 30951 from effective scope.,2026-12-11T09:45:51+07:00
+fbd2b880-b243-11f1-a157-8d1a07230100,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Administrative sanctions concern industrial property infringement.,2026-12-11T15:28:44+07:00
+5f3b1630-58ec-11f1-baf0-b7b2f44c4f37,Nhãn chính,Bản quyền tác giả,1. Bản quyền / SHTT / phần mềm,Prescribes forms for copyright and related-right registration.,2026-12-11T15:28:44+07:00
+2e11a490-607e-11f1-8ef2-132418de204d,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Amends implementation rules for copyright and related rights.,2026-12-11T15:28:44+07:00
+5cd10f40-b179-11f1-9f95-4b11c946190b,Nhãn chính,"Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",3. Công nghệ / giao dịch điện tử / dữ liệu,"Implements the Technology Transfer Law, including transfer agreements.",2026-12-11T15:28:44+07:00
+77f6ec20-b243-11f1-92d7-a3066cdef145,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Amends detailed rules on intellectual property rights.,2026-12-11T15:28:44+07:00
+1a902710-b179-11f1-ba0a-b9e37e0b9d54,Nhãn chính,"Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",3. Công nghệ / giao dịch điện tử / dữ liệu,Forms cover technology appraisal and technology transfer procedures.,2026-12-11T15:28:44+07:00
+170641,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Amends administrative sanctions for intellectual property violations.,2026-12-11T15:28:44+07:00
+170812,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Administrative sanctions concern industrial property violations.,2026-12-11T15:28:44+07:00
+164373,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Implements the Intellectual Property Law.,2026-12-11T15:28:44+07:00
+168894,Nhãn chính,Ứng dụng và Phát triển công nghệ,3. Công nghệ / giao dịch điện tử / dữ liệu,Sets technical service standards for technology assessment and innovation.,2026-12-11T15:28:44+07:00
+164800,Nhãn chính,Thanh tra,1. Bản quyền / SHTT / phần mềm,Implements intellectual property rights for plant varieties.,2026-12-11T15:28:44+07:00
+164372,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,"Implements industrial property, protection, and plant-variety rights.",2026-12-11T15:28:44+07:00
+162126,Nhãn chính,"Công nghệ cao, chuyển giao công nghệ",3. Công nghệ / giao dịch điện tử / dữ liệu,Administrative forms concern high technology and technology transfer.,2026-12-11T15:28:44+07:00
+160854,Nhãn chính,"Đánh giá, thẩm định và giám định công nghệ",3. Công nghệ / giao dịch điện tử / dữ liệu,Provides certification for encouraged technology transfer.,2026-12-11T15:28:44+07:00
+157722,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Amends the Intellectual Property Law.,2026-12-11T15:28:44+07:00
+154199,Nhãn chính,"An toàn bức xạ và hạt nhân; Công nghệ cao, chuyển giao công nghệ; Năng lượng nguyên tử, an toàn bức xạ và hạt nhân; Tiêu chuẩn đo lường chất lượng",1. Bản quyền / SHTT / phần mềm,Amends sanctions including industrial property and technology-transfer violations.,2026-12-11T15:28:44+07:00
+150673,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Manages the national program for development of intellectual assets.,2026-12-11T15:28:44+07:00
+147004,Nhãn chính,Dân sự - Kinh tế,2. Hợp đồng / dân sự / thương mại / tranh chấp,Implements Civil Code rules on security for obligations.,2026-12-11T15:28:44+07:00
+135704,Nhãn chính,Hoạt động khoa học và công nghệ,3. Công nghệ / giao dịch điện tử / dữ liệu,"Administrative sanctions cover science, technology, and technology transfer.",2026-12-11T15:28:44+07:00
+133401,Nhãn chính,Quản lý cạnh tranh,2. Hợp đồng / dân sự / thương mại / tranh chấp,Regulates competition and commercial market conduct.,2026-12-11T15:28:44+07:00
+129313,Nhãn chính,"Đánh giá, thẩm định và giám định công nghệ",3. Công nghệ / giao dịch điện tử / dữ liệu,Reporting and forms concern technology-transfer contracts.,2026-12-11T15:28:44+07:00
+123514,Nhãn chính,"Đánh giá, thẩm định và giám định công nghệ",3. Công nghệ / giao dịch điện tử / dữ liệu,The Technology Transfer Law governs transfer transactions and agreements.,2026-12-11T15:28:44+07:00
+120360,Nhãn chính,Sở hữu trí tuệ,1. Bản quyền / SHTT / phần mềm,Sets the financial mechanism for the Intellectual Property Office.,2026-12-11T15:28:44+07:00
+118373,Nhãn chính,Chuyển giao công nghệ,3. Công nghệ / giao dịch điện tử / dữ liệu,Sets appraisal fees for technology-transfer contracts.,2026-12-11T15:28:44+07:00
+113462,Nhãn chính,"chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của sở Thông tin và Truyền thông; Hoạt động khoa học và công nghệ",1. Bản quyền / SHTT / phần mềm,Procedures address domain names violating intellectual-property rights.,2026-12-11T15:28:44+07:00
+46783,Nhãn chính,Dân sự - Kinh tế,2. Hợp đồng / dân sự / thương mại / tranh chấp,Organizes public consultation on the draft Civil Code.,2026-12-11T15:28:44+07:00
+11640,Nhãn chính,Hình sự - hành chính,1. Bản quyền / SHTT / phần mềm,Guides criminal prosecution of intellectual-property infringement.,2026-12-11T15:28:44+07:00
+14957,Nhãn chính,Dân sự - Kinh tế,2. Hợp đồng / dân sự / thương mại / tranh chấp,Implements civil relations involving a foreign element.,2026-12-11T15:28:44+07:00
+16348,Nhãn chính,Thị trường trong nước,2. Hợp đồng / dân sự / thương mại / tranh chấp,Implements commercial franchising under the Commercial Law.,2026-12-11T15:28:44+07:00
+180820,Nhãn chính,1. Bản quyền / SHTT / phần mềm ; 3. Công nghệ / giao dịch điện tử / dữ liệu,3. Công nghệ / giao dịch điện tử / dữ liệu,Sets requirements for digital-signature software and certification services.,2026-12-11T15:28:44+07:00
+146205,Nhãn chính,1. Bản quyền / SHTT / phần mềm ; 3. Công nghệ / giao dịch điện tử / dữ liệu,3. Công nghệ / giao dịch điện tử / dữ liệu,Sets technical requirements for digital-signature software.,2026-12-11T15:28:44+07:00
+914f2b30-7ab5-11f1-9e84-897d9939f4f2,Nhãn chính,2. Hợp đồng / dân sự / thương mại / tranh chấp ; 3. Công nghệ / giao dịch điện tử / dữ liệu,3. Công nghệ / giao dịch điện tử / dữ liệu,Implements the Law on E-commerce and online commercial activity.,2026-12-11T15:28:44+07:00
