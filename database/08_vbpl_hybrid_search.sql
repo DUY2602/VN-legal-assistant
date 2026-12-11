@@ -1,5 +1,5 @@
 -- Hybrid retrieval RPC for the official VBPL warehouse.
--- Apply once in the Supabase SQL editor or with an authorized database migration.
+-- Apply or reapply in the Supabase SQL editor after reviewing changes.
 -- Keyword ranking uses PostgreSQL text search (simple config), not the project's
 -- original/BM25 keyword ranker. The returned point_number is derived from content
 -- because the current chunk table has no dedicated point_number column.
@@ -78,64 +78,91 @@ eligible AS MATERIALIZED (
       AND (filter_effective_status IS NULL
            OR d.tinh_trang_hieu_luc ILIKE filter_effective_status)
 ),
-scored AS (
+parsed_query AS MATERIALIZED (
     SELECT
-        e.*,
-        CASE WHEN query_embedding IS NOT NULL
-             THEN (1 - (e.embedding <=> query_embedding))::REAL
-        END AS semantic_score,
-        ts_rank_cd(
-            to_tsvector(
-                'simple',
-                concat_ws(' ', e.content, e.title, e.so_ky_hieu)
-            ),
-            coalesce(q.keyword_query, ''::TSQUERY)
-        )::REAL AS keyword_score
-    FROM eligible AS e
-    CROSS JOIN LATERAL (
-        SELECT to_tsquery(
+        NULLIF(trim(query_text), '') IS NOT NULL AS has_terms,
+        CASE WHEN NULLIF(trim(query_text), '') IS NULL THEN ''::TSQUERY
+        ELSE to_tsquery(
             'simple',
             coalesce(
                 (
                     SELECT string_agg(term, ' | ')
                     FROM unnest(
-                        tsvector_to_array(to_tsvector('simple', coalesce(query_text, '')))
+                        tsvector_to_array(to_tsvector('simple', query_text))
                     ) AS terms(term)
                 ),
                 ''
             )
-        ) AS keyword_query
-    ) AS q
+        )
+        END AS keyword_query
 ),
-ranked AS (
+semantic_candidates AS MATERIALIZED (
     SELECT
-        s.*,
-        CASE WHEN query_embedding IS NOT NULL THEN
-            row_number() OVER (
-                ORDER BY s.semantic_score DESC, s.chunk_id
-            )
-        END AS semantic_rank,
-        CASE WHEN s.keyword_score > 0 THEN
-            row_number() OVER (
-                ORDER BY s.keyword_score DESC, s.semantic_score DESC, s.chunk_id
-            )
-        END AS keyword_rank
-    FROM scored AS s
+        e.chunk_id,
+        (1 - (e.embedding <=> query_embedding))::REAL AS semantic_score
+    FROM eligible AS e
+    WHERE query_embedding IS NOT NULL
+    ORDER BY e.embedding <=> query_embedding, e.chunk_id
+    LIMIT 200
+),
+semantic_ranked AS (
+    SELECT
+        s.chunk_id,
+        s.semantic_score,
+        row_number() OVER (ORDER BY s.semantic_score DESC, s.chunk_id) AS semantic_rank
+    FROM semantic_candidates AS s
+),
+keyword_scored AS MATERIALIZED (
+    SELECT
+        e.chunk_id,
+        ts_rank_cd(
+            to_tsvector('simple', concat_ws(' ', e.content, e.title, e.so_ky_hieu)),
+            pq.keyword_query
+        )::REAL AS keyword_score
+    FROM parsed_query AS pq
+    CROSS JOIN eligible AS e
+    WHERE pq.has_terms
+),
+keyword_candidates AS MATERIALIZED (
+    SELECT k.chunk_id, k.keyword_score
+    FROM keyword_scored AS k
+    WHERE k.keyword_score > 0
+    ORDER BY k.keyword_score DESC, k.chunk_id
+    LIMIT 200
+),
+keyword_ranked AS (
+    SELECT
+        k.chunk_id,
+        k.keyword_score,
+        row_number() OVER (ORDER BY k.keyword_score DESC, k.chunk_id) AS keyword_rank
+    FROM keyword_candidates AS k
+),
+candidate_ids AS (
+    SELECT chunk_id FROM semantic_ranked
+    UNION
+    SELECT chunk_id FROM keyword_ranked
 ),
 combined AS (
     SELECT
-        r.*,
+        e.*,
+        s.semantic_score,
+        k.keyword_score,
+        s.semantic_rank,
+        k.keyword_rank,
         (
-            CASE WHEN r.semantic_rank IS NOT NULL
-                 THEN 0.70 / (60.0 + r.semantic_rank)
+            CASE WHEN s.semantic_rank IS NOT NULL
+                 THEN 0.70 / (60.0 + s.semantic_rank)
                  ELSE 0.0
             END
-            + CASE WHEN r.keyword_rank IS NOT NULL
-                   THEN 0.30 / (60.0 + r.keyword_rank)
+            + CASE WHEN k.keyword_rank IS NOT NULL
+                   THEN 0.30 / (60.0 + k.keyword_rank)
                    ELSE 0.0
               END
         )::DOUBLE PRECISION AS combined_score
-    FROM ranked AS r
+    FROM candidate_ids AS ids
+    JOIN eligible AS e ON e.chunk_id = ids.chunk_id
+    LEFT JOIN semantic_ranked AS s ON s.chunk_id = ids.chunk_id
+    LEFT JOIN keyword_ranked AS k ON k.chunk_id = ids.chunk_id
 ),
 provision_ranked AS (
     SELECT

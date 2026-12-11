@@ -1,25 +1,29 @@
 # VBPL live hybrid-search quick check
 
 - Source: `data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark`.
-- Quick check only; this hand-curated question/answer set is not an approved team benchmark.
-- Directly called the deployed `public.search_vbpl_chunks` RPC for semantic-only, attempted keyword-only, and hybrid modes.
-- Hit@5 checks exact document ID plus expected article/clause or heading marker. Intended hybrid weighting: 70% semantic RRF + 30% PostgreSQL simple-config `ts_rank_cd`, RRF constant 60.
-- Snapshot is from the deployed function before current edits to `database/08_vbpl_hybrid_search.sql`; the revised migration has not been applied.
+- This is a quick check, not an official evaluation: the question/answer set was hand-curated in this repository.
+- Modes call the live RPC separately: semantic (empty text), keyword (NULL vector), and hybrid (both).
+- Hybrid weighting: 70% semantic RRF + 30% PostgreSQL simple-config `ts_rank_cd`, RRF constant 60.
+- The script only calls the live RPC; it does not apply SQL migrations. The migration in `database/08_vbpl_hybrid_search.sql` must match the deployed function.
 
-| Method | Hit@5 / status |
+| Method | Hit@5 |
 |---|---:|
-| Semantic | 10/10 |
-| Keyword-only | unavailable |
-| Hybrid | 10/10; no lexical contribution observed |
+| semantic | unavailable |
+| keyword | unavailable |
+| hybrid | unavailable |
 
-## Misses / unavailable mode
+## Misses
 
-| Queries | Method | Reason |
-|---|---|---|
-| Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10 | Keyword-only | Passing a NULL vector still returned semantic ranks; all 50 returned top-five rows had `keyword_rank = NULL`, so this was not an isolated keyword-only ranking. |
+No question completed; misses cannot be classified.
 
-## Interpretation
+## Blocker
 
-The tested hybrid result lists matched semantic-only results on all ten questions. This does not validate hybrid retrieval: the live RPC returned no keyword-ranked rows in the top five. The revised SQL separates semantic and keyword-only modes, tokenizes natural-language terms with OR, selects only each document latest version, and returns at most one chunk for a given document/article/clause. Apply that SQL migration and rerun the live script before using the new behavior.
+Live RPC stopped at the first call (mode `semantic`, APIError, code `57014`). The database cancelled the query, so no hit rate is claimed and this comparison is incomplete. The in-repo migration now skips keyword scoring when the query text is empty; apply the latest SQL in `database/08_vbpl_hybrid_search.sql` and rerun this script.
 
-The captured hybrid top-five lists had no repeated `(vbpl_id, article_number, clause_number)` key. Different clauses from the same article remain separate provisions and may both appear.
+## Result
+
+The RPC call did not return rows, so this run cannot confirm the latest-version filter, keyword contribution, or duplicate-provision behavior.
+
+## Previous direct snapshot (before this reported reapplication)
+
+The prior live RPC snapshot recorded semantic 10/10, hybrid 10/10 with no lexical ranks among returned top-five rows, and keyword-only unavailable. Those numbers describe the earlier deployed RPC and must not be presented as results for the latest database revision.

@@ -8,8 +8,10 @@ not supplied as an approved team benchmark.
 from __future__ import annotations
 
 import json
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Any
 
 from evaluate_vbpl_hybrid_search import GOLD, ROOT, encode, get_client, get_model
 
@@ -46,11 +48,63 @@ def summarize_rows(rows: list[dict]) -> list[dict]:
             key: row.get(key)
             for key in (
                 "vbpl_id", "article_number", "clause_number", "heading_path",
-                "source_document_url", "semantic_rank", "keyword_rank",
+                "source_document_url", "semantic_rank", "keyword_rank", "chunk_id",
             )
         }
         for row in rows
     ]
+
+
+def verify_latest_versions(client: Any, records: list[dict]) -> dict:
+    rows = [
+        (record["id"], mode, row)
+        for record in records
+        for mode in MODES
+        for row in record["modes"][mode]["top_results"]
+    ]
+    chunk_ids = sorted({row["chunk_id"] for _, _, row in rows if row.get("chunk_id")})
+    document_ids = sorted({row["vbpl_id"] for _, _, row in rows if row.get("vbpl_id")})
+    if not chunk_ids:
+        return {"checked_chunks": 0, "latest_chunks": 0, "outdated_chunks": 0, "error_code": None}
+    try:
+        chunks = client.table("vbpl_document_chunks").select("chunk_id,vbpl_id,version_id").in_("chunk_id", chunk_ids).execute().data or []
+        versions = client.table("vbpl_document_versions").select("version_id,vbpl_id,version_number").in_("vbpl_id", document_ids).execute().data or []
+    except Exception as exc:
+        return {"checked_chunks": 0, "latest_chunks": 0, "outdated_chunks": 0, "error_code": getattr(exc, "code", None)}
+    chunk_by_id = {item["chunk_id"]: item for item in chunks}
+    latest_number: dict[str, int] = {}
+    for version in versions:
+        latest_number[version["vbpl_id"]] = max(latest_number.get(version["vbpl_id"], 0), version["version_number"])
+    latest_version_id = {
+        version["vbpl_id"]: version["version_id"]
+        for version in versions
+        if version["version_number"] == latest_number.get(version["vbpl_id"])
+    }
+    latest = sum(
+        chunk_by_id.get(row["chunk_id"], {}).get("version_id") == latest_version_id.get(row["vbpl_id"])
+        for _, _, row in rows
+    )
+    return {
+        "checked_chunks": len(rows),
+        "latest_chunks": latest,
+        "outdated_chunks": len(rows) - latest,
+        "error_code": None,
+    }
+
+
+def duplicate_provisions(records: list[dict]) -> list[dict]:
+    duplicates = []
+    for record in records:
+        for mode in MODES:
+            counts = Counter(
+                (row["vbpl_id"], row["article_number"], row.get("clause_number"))
+                for row in record["modes"][mode]["top_results"]
+                if row.get("article_number") is not None
+            )
+            repeated = [key for key, count in counts.items() if count > 1]
+            if repeated:
+                duplicates.append({"id": record["id"], "mode": mode, "repeated_provisions": repeated})
+    return duplicates
 
 
 def main() -> None:
@@ -92,6 +146,10 @@ def main() -> None:
         for record in records
         for row in record["modes"]["hybrid"]["top_results"]
     )
+    version_check = verify_latest_versions(client, records) if records else {
+        "checked_chunks": 0, "latest_chunks": 0, "outdated_chunks": 0, "error_code": None
+    }
+    repeated_provisions = duplicate_provisions(records)
     summary = {
         "measured_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": "data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark",
@@ -103,6 +161,8 @@ def main() -> None:
         "blocked": blocked,
         "keyword_mode_pure": keyword_mode_pure,
         "hybrid_has_keyword_candidates": hybrid_has_keyword_candidates,
+        "version_check": version_check,
+        "repeated_provisions": repeated_provisions,
         "results": records,
     }
     JSON_REPORT.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -150,14 +210,25 @@ def main() -> None:
             lines.append(f"| {record['id']} | {mode} | {key} | {reason} |")
     else:
         lines.append("No completed query misses.")
+    lines.extend(["", "## Version and provision checks", ""])
+    if version_check["error_code"]:
+        lines.append(f"Could not verify returned chunks against the latest document versions (database code `{version_check['error_code']}`).")
+    else:
+        lines.append(f"Returned chunks belonging to latest versions: {version_check['latest_chunks']}/{version_check['checked_chunks']}; outdated: {version_check['outdated_chunks']}.")
+    if repeated_provisions:
+        lines.append(f"Repeated same-document/article/clause keys in top-five lists: {len(repeated_provisions)} query/mode combinations.")
+    elif records:
+        lines.append("No repeated same-document/article/clause key in any completed top-five list.")
+    else:
+        lines.append("Not checked because the live RPC returned no results.")
     if blocked:
         lines.extend([
             "",
             "## Blocker",
             "",
-            f"Live RPC stopped at the first failed call (mode `{blocked['mode']}`, {blocked['exception_type']}, code `{blocked.get('code')}`). No hit rate is claimed. Reapply the current SQL migration and rerun this script; do not treat the earlier shadow score as a live result.",
+            f"Live RPC stopped at the first failed call (mode `{blocked['mode']}`, {blocked['exception_type']}, code `{blocked.get('code')}`). The database cancelled the query; no hit rate is claimed. Apply the latest SQL in `database/08_vbpl_hybrid_search.sql` and rerun this script. This run did not complete the requested comparison.",
         ])
-    if not keyword_mode_pure or not hybrid_has_keyword_candidates:
+    if records and (not keyword_mode_pure or not hybrid_has_keyword_candidates):
         lines.extend([
             "",
             "## Live behavior observed",
