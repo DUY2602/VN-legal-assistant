@@ -59,12 +59,22 @@ def fetch_all(client, table: str, columns: str, *, filters: list[tuple[str, str,
 
 def fetch_eligible_corpus(client) -> list[dict]:
     versions = fetch_all(
-        client, "vbpl_document_versions", "version_id,vbpl_id,index_eligible",
-        filters=[("eq", "index_eligible", "true")],
+        client, "vbpl_document_versions",
+        "version_id,vbpl_id,index_eligible,version_number,crawled_at,created_at",
     )
-    allowed = {r["version_id"] for r in versions}
-    if len(versions) != 211 or len(allowed) != 211:
-        raise RuntimeError(f"expected 211 eligible versions; got {len(versions)}")
+    latest_by_document = {}
+    for version in versions:
+        key = (version["version_number"], version["crawled_at"], version["created_at"])
+        current = latest_by_document.get(version["vbpl_id"])
+        if current is None or key > current[0]:
+            latest_by_document[version["vbpl_id"]] = (key, version)
+    allowed = {
+        version["version_id"]
+        for _, version in latest_by_document.values()
+        if version["index_eligible"] is True
+    }
+    if len(allowed) != 211 or len(latest_by_document) < len(allowed):
+        raise RuntimeError(f"expected 211 eligible latest versions; got {len(allowed)}")
     docs = fetch_all(
         client, "vbpl_documents",
         "vbpl_id,so_ky_hieu,title,domain,domain_label,tinh_trang_hieu_luc,scope_status",
@@ -216,7 +226,7 @@ def main() -> None:
     lines = [
         "# VBPL hybrid-search gold-set evaluation",
         "",
-        "- Shadow evaluation reads only rows whose version has `index_eligible=true`; corpus checked: 211 versions / 10,118 chunks.",
+        "- Shadow evaluation reads only the latest version per document, and only if it has `index_eligible=true`; corpus checked: 211 versions / 10,118 chunks.",
         "- Hybrid score: weighted reciprocal-rank fusion, 70% semantic rank + 30% keyword rank, RRF constant 60. SQL keyword ranking is PostgreSQL `ts_rank_cd` with `simple` text configuration; it is not BM25 or the original keyword ranking algorithm.",
         "- This run evaluates a local shadow implementation because `search_vbpl_chunks` is not yet installed in Supabase. Its token-overlap keyword rank approximates, but does not exactly reproduce, PostgreSQL `ts_rank_cd`.",
         f"- Hit@5: {summary['hit_at_5']}/{summary['questions']} ({summary['hit_at_5_rate']:.1%}).",

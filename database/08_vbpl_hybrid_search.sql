@@ -37,7 +37,15 @@ STABLE
 SECURITY INVOKER
 SET search_path = public, extensions
 AS $function$
-WITH eligible AS MATERIALIZED (
+WITH latest_versions AS MATERIALIZED (
+    SELECT DISTINCT ON (v0.vbpl_id)
+        v0.vbpl_id,
+        v0.version_id,
+        v0.index_eligible
+    FROM public.vbpl_document_versions AS v0
+    ORDER BY v0.vbpl_id, v0.version_number DESC, v0.crawled_at DESC, v0.created_at DESC
+),
+eligible AS MATERIALIZED (
     SELECT
         c.chunk_id,
         c.vbpl_id,
@@ -57,9 +65,12 @@ WITH eligible AS MATERIALIZED (
     JOIN public.vbpl_document_versions AS v
       ON v.version_id = c.version_id
      AND v.vbpl_id = c.vbpl_id
+    JOIN latest_versions AS lv
+      ON lv.version_id = v.version_id
+     AND lv.vbpl_id = v.vbpl_id
     JOIN public.vbpl_documents AS d
       ON d.vbpl_id = c.vbpl_id
-    WHERE v.index_eligible IS TRUE
+    WHERE lv.index_eligible IS TRUE
       AND d.scope_status = 'in_scope'
       AND c.embedding IS NOT NULL
       AND (filter_label IS NULL OR d.domain_label = filter_label)
@@ -70,22 +81,40 @@ WITH eligible AS MATERIALIZED (
 scored AS (
     SELECT
         e.*,
-        (1 - (e.embedding <=> query_embedding))::REAL AS semantic_score,
+        CASE WHEN query_embedding IS NOT NULL
+             THEN (1 - (e.embedding <=> query_embedding))::REAL
+        END AS semantic_score,
         ts_rank_cd(
             to_tsvector(
                 'simple',
                 concat_ws(' ', e.content, e.title, e.so_ky_hieu)
             ),
-            websearch_to_tsquery('simple', coalesce(nullif(trim(query_text), ''), ''))
+            coalesce(q.keyword_query, ''::TSQUERY)
         )::REAL AS keyword_score
     FROM eligible AS e
+    CROSS JOIN LATERAL (
+        SELECT to_tsquery(
+            'simple',
+            coalesce(
+                (
+                    SELECT string_agg(term, ' | ')
+                    FROM unnest(
+                        tsvector_to_array(to_tsvector('simple', coalesce(query_text, '')))
+                    ) AS terms(term)
+                ),
+                ''
+            )
+        ) AS keyword_query
+    ) AS q
 ),
 ranked AS (
     SELECT
         s.*,
-        row_number() OVER (
-            ORDER BY s.semantic_score DESC, s.chunk_id
-        ) AS semantic_rank,
+        CASE WHEN query_embedding IS NOT NULL THEN
+            row_number() OVER (
+                ORDER BY s.semantic_score DESC, s.chunk_id
+            )
+        END AS semantic_rank,
         CASE WHEN s.keyword_score > 0 THEN
             row_number() OVER (
                 ORDER BY s.keyword_score DESC, s.semantic_score DESC, s.chunk_id
@@ -97,13 +126,27 @@ combined AS (
     SELECT
         r.*,
         (
-            0.70 / (60.0 + r.semantic_rank)
+            CASE WHEN r.semantic_rank IS NOT NULL
+                 THEN 0.70 / (60.0 + r.semantic_rank)
+                 ELSE 0.0
+            END
             + CASE WHEN r.keyword_rank IS NOT NULL
                    THEN 0.30 / (60.0 + r.keyword_rank)
                    ELSE 0.0
               END
         )::DOUBLE PRECISION AS combined_score
     FROM ranked AS r
+),
+provision_ranked AS (
+    SELECT
+        c.*,
+        CASE WHEN c.article_number IS NOT NULL THEN
+            row_number() OVER (
+                PARTITION BY c.vbpl_id, c.article_number, coalesce(c.clause_number, '')
+                ORDER BY c.combined_score DESC, c.semantic_score DESC, c.chunk_id
+            )
+        ELSE 1 END AS same_provision_rank
+    FROM combined AS c
 )
 SELECT
     c.chunk_id,
@@ -124,7 +167,8 @@ SELECT
     c.semantic_rank,
     c.keyword_rank,
     c.combined_score
-FROM combined AS c
+FROM provision_ranked AS c
+WHERE c.article_number IS NULL OR c.same_provision_rank = 1
 ORDER BY c.combined_score DESC, c.semantic_score DESC, c.chunk_id
 LIMIT least(greatest(coalesce(match_count, 5), 1), 100);
 $function$;
