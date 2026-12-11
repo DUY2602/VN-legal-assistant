@@ -1,7 +1,8 @@
 -- Hybrid retrieval RPC for the official VBPL warehouse.
 -- Apply or reapply in the Supabase SQL editor after reviewing changes.
--- Keyword ranking uses PostgreSQL text search (simple config), not the project's
--- original/BM25 keyword ranker. The returned point_number is derived from content
+-- Default RRF uses 85% semantic rank and 15% keyword rank. Keyword ranking uses
+-- PostgreSQL text search (simple config), not the project's original/BM25 ranker.
+-- The returned point_number is derived from content
 -- because the current chunk table has no dedicated point_number column.
 
 CREATE OR REPLACE FUNCTION public.search_vbpl_chunks (
@@ -151,11 +152,11 @@ combined AS (
         k.keyword_rank,
         (
             CASE WHEN s.semantic_rank IS NOT NULL
-                 THEN 0.70 / (60.0 + s.semantic_rank)
+                 THEN 0.85 / (60.0 + s.semantic_rank)
                  ELSE 0.0
             END
             + CASE WHEN k.keyword_rank IS NOT NULL
-                   THEN 0.30 / (60.0 + k.keyword_rank)
+                   THEN 0.15 / (60.0 + k.keyword_rank)
                    ELSE 0.0
               END
         )::DOUBLE PRECISION AS combined_score

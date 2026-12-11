@@ -1,8 +1,8 @@
 """Evaluate hybrid retrieval against a frozen, answer-keyed VBPL question set.
 
 When the SQL RPC is not yet installed, this runs a local shadow implementation
-against eligible rows fetched from Supabase. The shadow uses the same weighted
-RRF combination (70% vector rank / 30% keyword rank); its lexical term score is
+against eligible rows fetched from Supabase. The shadow uses the current weighted
+RRF combination (85% vector rank / 15% keyword rank); its lexical term score is
 an approximation of PostgreSQL simple-config ts_rank_cd.
 """
 from __future__ import annotations
@@ -25,8 +25,8 @@ JSON_REPORT = ROOT / "reports/vbpl_hybrid_search_eval.json"
 MODEL_DEFAULT = ROOT.parent / "VN-legal-models/BAAI-bge-m3"
 PAGE = 400
 DIM = 1024
-VECTOR_WEIGHT = 0.70
-KEYWORD_WEIGHT = 0.30
+VECTOR_WEIGHT = 0.85
+KEYWORD_WEIGHT = 0.15
 RRF_K = 60
 
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -198,7 +198,7 @@ def main() -> None:
             "miss_reason": None if rank else reason_for_miss(case, hits, records, case["question"]),
         })
     summary = {
-        "method": "local shadow RRF: 0.70/(60+semantic_rank) + 0.30/(60+keyword_rank); keyword score approximates PostgreSQL simple-config ts_rank_cd",
+        "method": "local shadow RRF: 0.85/(60+semantic_rank) + 0.15/(60+keyword_rank); keyword score approximates PostgreSQL simple-config ts_rank_cd",
         "eligible_versions": 211,
         "eligible_chunks": len(records),
         "questions": len(cases),
@@ -227,7 +227,7 @@ def main() -> None:
         "# VBPL hybrid-search gold-set evaluation",
         "",
         "- Shadow evaluation reads only the latest version per document, and only if it has `index_eligible=true`; corpus checked: 211 versions / 10,118 chunks.",
-        "- Hybrid score: weighted reciprocal-rank fusion, 70% semantic rank + 30% keyword rank, RRF constant 60. SQL keyword ranking is PostgreSQL `ts_rank_cd` with `simple` text configuration; it is not BM25 or the original keyword ranking algorithm.",
+        "- Hybrid score: weighted reciprocal-rank fusion, 85% semantic rank + 15% keyword rank, RRF constant 60. SQL keyword ranking is PostgreSQL `ts_rank_cd` with `simple` text configuration; it is not BM25 or the original keyword ranking algorithm.",
         "- This run evaluates a local shadow implementation because `search_vbpl_chunks` is not yet installed in Supabase. Its token-overlap keyword rank approximates, but does not exactly reproduce, PostgreSQL `ts_rank_cd`.",
         f"- Hit@5: {summary['hit_at_5']}/{summary['questions']} ({summary['hit_at_5_rate']:.1%}).",
         "",

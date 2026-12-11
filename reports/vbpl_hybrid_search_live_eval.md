@@ -2,6 +2,7 @@
 
 - Source: `data/evaluation/vbpl_hybrid_search_gold.json; locally hand-curated, not an approved team benchmark`.
 - Quick check only: the question/answer set was hand-curated in the repository and is not the team's approved benchmark.
+- Historical snapshot before the 85/15 default was selected; the live RPC at that time used 70/30.
 - Scores are direct calls to `public.search_vbpl_chunks`; semantic-only uses empty query text, keyword-only uses a NULL vector, hybrid passes both.
 - Hybrid RRF: 70% semantic rank + 30% PostgreSQL simple-config `ts_rank_cd` keyword rank; constant 60.
 

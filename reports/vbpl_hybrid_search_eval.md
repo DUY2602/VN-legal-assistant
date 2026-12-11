@@ -1,5 +1,6 @@
 # VBPL hybrid-search gold-set evaluation
 
+- Historical 70/30 local shadow run, superseded by the direct RPC measurements in `reports/vbpl_hybrid_search_live_eval.md` and the weight tuning in `reports/vbpl_search_weight_tuning.md`.
 - Shadow evaluation reads only rows whose version has `index_eligible=true`; corpus checked: 211 versions / 10,118 chunks.
 - Hybrid score: weighted reciprocal-rank fusion, 70% semantic rank + 30% keyword rank, RRF constant 60. SQL keyword ranking is PostgreSQL `ts_rank_cd` with `simple` text configuration; it is not BM25 or the original keyword ranking algorithm.
 - This run evaluates a local shadow implementation because `search_vbpl_chunks` is not yet installed in Supabase. Its token-overlap keyword rank approximates, but does not exactly reproduce, PostgreSQL `ts_rank_cd`.
