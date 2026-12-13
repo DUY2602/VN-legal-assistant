@@ -2070,7 +2070,7 @@
   init();
 })();
 
-    (function initStage3Clusters() {
+    function initStage3Clusters() {
       const btnOpen = document.getElementById('btnClusterView');
       const btnClose = document.getElementById('btnCloseCluster');
       const panel = document.getElementById('clusterPanel');
@@ -2174,7 +2174,12 @@
       btnOpen.addEventListener('click', () => { panel.classList.add('open'); renderClusters(); });
       btnClose.addEventListener('click', () => { panel.classList.remove('open'); });
       levelSel.addEventListener('change', renderClusters);
-    })();
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initStage3Clusters);
+    } else {
+      initStage3Clusters();
+    }
     
 </script>
 
