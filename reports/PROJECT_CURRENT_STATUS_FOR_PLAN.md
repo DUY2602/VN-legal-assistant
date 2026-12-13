@@ -6,6 +6,8 @@
 
 > Use this document as a snapshot of the repository and evidence available on 30 November 2026. Historical commits are only milestones. The current status below is based on the checked-out files, current source code, data inventory and latest saved evaluation artifacts. No tests or live cloud deployment checks were run while preparing this document. Evaluation numbers below are results recorded in the repository, not a fresh run.
 
+> **Latest handoff (13 December 2026):** this file includes a current GraphRAG Stage 3 status section at the end. Use that section for the active branch, latest commit, sample-10 cluster results and next actions; the original status below remains a historical snapshot from 30 November.
+
 ## 1. Executive progress summary
 
 The project has delivered a working **CLI/MCP prototype** for answering questions across Vietnamese legal documents and synthetic internal company policies. The current core combines document parsing and metadata tagging, local BGE-M3 embeddings, BM25 keyword retrieval, Reciprocal Rank Fusion (RRF), domain routing and result diversification, Gemini answer generation, citations, and deterministic refusal/abstention checks. A separate LightRAG knowledge-graph spike has evidence of graph traversal and query behavior.
@@ -252,3 +254,73 @@ Current data and evaluation evidence:
 - `reports/sprint2_evidence/by_ev/EV-11_ground_truth_dataset_note.md`
 - `reports/sprint2_evidence/by_ev/EV-12_to_EV-15_approaches_abc_carryover.md`
 
+
+
+---
+
+## Current handoff: GraphRAG Stage 3 cluster correction (2026-12-13)
+
+This section supersedes older repository/branch snapshots in this file for the current GraphRAG work. The sections above are historical project-plan evidence and were not refreshed as part of this handoff update.
+
+### Current repository state
+
+- Repository: `DUY2602/VN-legal-assistant`.
+- Working branch: `Test-and-changing-data-crawling`; do not merge to `main`.
+- Latest pushed commit: `d451a0b652c8997108aaed3aa0e124ecf98abcb9` (`fix(graphrag): balance and clarify sample 10 clusters`). Local HEAD and remote branch matched after push.
+- The Stage 3 correction was done against actual starting HEAD `ede18680d153c4fe4741b52d32c01add54ad5f89`; this differed from the stale checkpoint `d5071e8` mentioned in the request.
+- Existing untracked paths `data/chunk_samples/`, `data/warehouse_staging/` and `reports/sample10_chunking_report.md` were already in the working tree and were intentionally left untouched/uncommitted.
+- No `.env`, key, downloaded model or `node_modules` content was included in the Stage 3 commit.
+
+### Scope and non-negotiable boundaries
+
+- The frozen official manifest has 211 verified documents. Another 24 in-scope records remain blocked (17 scan/OCR review, 5 empty source, 2 source/metadata mismatch or quarantine cases); they must not appear in the GraphRAG graph, cluster, search result or citation. Keep the two metadata/text mismatch cases quarantined. Earlier recovery cases with source 404 remain manual-source work.
+- The effective deduplicated legal scope was 235 records after `30951` was marked duplicate of canonical `110180`. Do not alter keep/exclude decisions or silently change the frozen scope.
+- The current GraphRAG phase is limited to the exact 10 sample documents listed in `reports/sample10_graph_viewer/graph_snapshot.json`. The other verified documents appear only as mapped target-document stubs where needed; no full 211-document graph expansion was performed.
+- The verified warehouse remains the source of legal text. Neo4j is a local, rebuildable projection; the JSON snapshot is retained for audit/demo. No live Supabase table/function was changed for this Stage 3 correction.
+- No answer-generation model is attached to GraphRAG yet. Stage 4/211 expansion is blocked until the team reviews the 12 sampled clusters and resolves remaining quality issues.
+- Summary content is extractive evidence only, not LLM-written paraphrase. Evidence ranges are checked against normalized text and SHA-256. Do not alter source text to improve a cluster label or summary.
+
+### GraphRAG progress and design decisions
+
+- Earlier graph pruning (Stage 2.5) was completed on the 10-document sample. The current input snapshot reports 10 documents, 1,283 entities, 857 relations, 187 triples and 1,170 structural nodes.
+- Of the 1,170 structural nodes, 1,048 are article/section provision nodes eligible for clustering; the remaining 122 are document/chapter/section containers. The new maximum cluster size is `floor(1,048 * 25%) = 262`.
+- Previous clustering was too broad: coarse 8 clusters (average 131, min 17, max 567); fine 15 (average 69.87, min 6, max 388). The old projection added dense same-document and same-chapter links, which pulled unrelated provisions into giant clusters.
+- Corrected algorithm uses Neo4j GDS Leiden on shared-entity links only. Coarse gamma is 0.3; Fine gamma is 0.7. Dense same-document/chapter cliques are excluded. Nodes without shared-entity edges are grouped by source chapter/document and recorded as structural fallback, not dropped or made into hundreds of singletons.
+- Corrected result: coarse 57 clusters (average 18.39, min 1, max 222); fine 59 (average 17.76, min 1, max 189). Both satisfy the 262 cap; all 1,048 provisions appear exactly once at each level; 404 provisions use structural fallback; 0 provisions are unclustered.
+- Names prioritize repeated phrases in member provision headings, with concise entities as optional secondary labels. Each cluster stores `naming_reason`. Summary excerpts remain exact source text with source IDs, offsets and SHA-256.
+- Comparable shared-entity edge coverage improved from 0.585 to 0.657 (coarse) and from 0.523 to 0.611 (fine). New GDS modularity is 0.843575/0.716634, measured on the shared-entity connected subgraph; do not compare modularity naively with the old graph because its edge projection changed.
+
+### External target count reconciliation
+
+- Previous Stage 3 mapping code reported 458 identities keyed by relation type + normalized target text. That count included some targets already resolved to internal LegalNode provisions.
+- Loader scope has 303 actual external target identities. The sets contain 161 internal identities, with 6 overlapping the external-identity set, so `458 - 161 + 6 = 303`.
+- Corrected mapping: 25 external identities match a unique official symbol with issuer-code support; 278 remain exceptions. Four of the old 29 "mapped" entries were internal LegalNode targets and are no longer counted as external mappings. No additional candidate in the frozen 211 index had enough corroborating title/issuer evidence; do not guess.
+- The 278 exception groups are 63 provision references without a document number, 196 legal terms/definitions, and 19 cited documents outside the official 211 index.
+- The rebuilt local graph currently has 278 `ExternalTarget` nodes and 5 mapped official `Document` target stubs, in addition to the 10 sample documents.
+
+### Files changed in the Stage 3 correction commit
+
+- `scripts/build_sample10_clusters_stage3.py` ? strict internal/external target distinction, reason categories, shared-entity-only Leiden projection, structural fallback, concise heading-based names, membership/cap assertions, local Neo4j endpoint guard and idempotency check.
+- `reports/sample10_graph_viewer/graph_snapshot.json` ? regenerated clusters/mapping metadata and citations.
+- `reports/sample10_graph_stage3_report.json` ? comparison, external mapping, manual sampling and reload results.
+- `reports/sample10_graph_viewer/index.html` ? both levels, all members visible, naming basis/entities and exact-highlight source viewer; values rendered as text rather than interpolated HTML.
+- `reports/sample10_cluster_manual_review.csv` ? 12 stratified coarse clusters, each marked `pending_group_review`.
+- `reports/stage3_cluster_quality_correction.md` ? human-readable methods, count reconciliation, metrics and viewer instructions.
+
+### Verification completed
+
+- Python `py_compile` passed for the Stage 3 builder.
+- Node `--check` passed for the inline JavaScript in the static viewer.
+- Independent audit passed: exactly 10 sample documents; 1,048/1,048 provisions exactly once per level; maximum sizes 222/189; all evidence excerpts match exact normalized-text ranges and SHA-256; 12 review rows; backlog overlap 0.
+- Two consecutive Neo4j cluster `MERGE` reloads returned the same counts: 2,862 nodes, 9,549 edges, 116 clusters (57 coarse + 59 fine). Current local DB check showed 278 ExternalTarget nodes.
+- `git diff --check` passed. Only the six listed Stage 3 artifacts were committed; untracked staging paths were not added.
+- The build script clears and rebuilds Neo4j, but now refuses any non-local `NEO4J_URI`. Keep that guard; do not point it at a hosted database.
+
+### Remaining work / next agent entry point
+
+1. Have the group manually review the 12 rows in `reports/sample10_cluster_manual_review.csv` for legal meaning of the name and evidence excerpts. Status is still pending; current results are not legal approval.
+2. Apply only evidence-backed naming or grouping corrections on the same 10 documents, regenerate snapshot/viewer/report, and repeat coverage/hash/idempotency checks.
+3. Do not proceed to Stage 4, expand to 211 documents, attach an answer model, deploy the graph to cloud, or change the live warehouse until explicitly requested after this review.
+4. Process the 24 blocked documents in their later OCR/source/mismatch workstream; keep them excluded from current graph and citations.
+
+Viewer: from the repo root run `python -m http.server 8000 --directory reports/sample10_graph_viewer` and open `http://localhost:8000`.
