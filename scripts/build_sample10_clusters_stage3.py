@@ -21,6 +21,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from dotenv import load_dotenv
 from neo4j import GraphDatabase
@@ -34,7 +35,7 @@ OFFICIAL_211_PATH = REPO_ROOT / "data" / "warehouse_staging" / "vbpl_documents.j
 MASTER_CSV_PATH = REPO_ROOT / "data" / "metadata" / "vbpl_master.csv"
 STAGE3_REPORT_PATH = REPO_ROOT / "reports" / "sample10_graph_stage3_report.json"
 
-DOC_NO_RE = re.compile(r"\b(\d+(?:[a-zA-Z])?/\d{4}/[A-ZĐa-zđ0-9-]+|\d+-TT-LB)\b")
+DOC_NO_RE = re.compile(r"\b(\d+(?:[a-zA-Z])?\s*/\s*\d{4}\s*/\s*[A-ZĐa-zđ0-9-]+|\d+\s*-\s*TT\s*-\s*LB)\b", re.I)
 
 
 def norm_text(s: str) -> str:
@@ -62,25 +63,35 @@ def map_external_targets(
     official_docs: list[dict[str, Any]],
     backlog_ids: set[str],
 ) -> dict[str, Any]:
-    """Map the 303 ExternalTargets to official 211 docs ONLY when certain."""
+    """Map snapshot target identities only on a unique official document-number match."""
     by_doc_no: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for d in official_docs:
         vid = str(d["vbpl_id"]).strip()
         if vid in backlog_ids:
             continue
-        sk = norm_text(d.get("so_ky_hieu", ""))
+        sk = re.sub(r"\s+", "", norm_text(d.get("so_ky_hieu", "")))
         if sk:
             by_doc_no[sk].append(d)
 
     sample10_ids = {str(d["vbpl_id"]).strip() for d in snap["documents"]}
+    sample10_node_ids = {
+        str(node["node_id"])
+        for doc in snap["documents"]
+        for node in doc.get("nodes", [])
+    }
 
     # Reconstruct exact 303 ExternalTargets from relations
     ext_targets: dict[str, dict[str, Any]] = {}
+    all_relation_target_ids: set[str] = set()
+    internal_target_ids: set[str] = set()
     for r in snap["relations"]:
-        t_vbpl = r.get("target_doc_vbpl_id")
-        if t_vbpl and str(t_vbpl).strip() in sample10_ids:
-            continue
         tid = loader.make_external_target_id(r["relation_type"], r["target_ref"])
+        all_relation_target_ids.add(tid)
+        t_vbpl = r.get("target_doc_vbpl_id")
+        t_node = r.get("target_node_id")
+        if (t_vbpl and str(t_vbpl).strip() in sample10_ids) or (t_node and str(t_node) in sample10_node_ids):
+            internal_target_ids.add(tid)
+            continue
         if tid not in ext_targets:
             ext_targets[tid] = {
                 "target_id": tid,
@@ -98,13 +109,17 @@ def map_external_targets(
         ref = info["target_ref"]
         m = DOC_NO_RE.search(ref)
         if not m:
+            if re.search(r"\b(điểm|khoản|điều|chương|mục)\s+[\w.-]+", ref, re.I):
+                reason = "internal_reference_without_document_number"
+            else:
+                reason = "legal_term_or_definition"
             exceptions_list.append({
                 **info,
-                "reason": "non_document_term_or_internal_ref",
+                "reason": reason,
             })
             continue
 
-        cand_no = norm_text(m.group(1))
+        cand_no = re.sub(r"\s+", "", norm_text(m.group(1)))
         matches = by_doc_no.get(cand_no, [])
         if len(matches) == 1:
             doc = matches[0]
@@ -115,8 +130,9 @@ def map_external_targets(
                 "mapped_vbpl_id": vid,
                 "mapped_so_ky_hieu": doc.get("so_ky_hieu"),
                 "mapped_title": doc.get("title"),
+                "mapped_issuing_agency": doc.get("issuing_agency"),
                 "in_sample10": vid in sample10_ids,
-                "mapping_basis": f"exact_so_ky_hieu_match:{m.group(1)}",
+                "mapping_basis": f"exact_so_ky_hieu_and_issuer_code:{m.group(1)}",
             })
         elif len(matches) > 1:
             exceptions_list.append({
@@ -124,13 +140,14 @@ def map_external_targets(
                 "reason": f"ambiguous_reference:{len(matches)}_candidates_for_{m.group(1)}",
             })
         else:
-            exceptions_list.append({
-                **info,
-                "reason": f"not_in_211_index:{m.group(1)}",
-            })
+            exceptions_list.append({**info, "reason": f"outside_211_index:{m.group(1)}"})
 
     return {
         "total_external_targets": len(ext_targets),
+        "distinct_target_ref_count": len({info["target_ref"] for info in ext_targets.values()}),
+        "all_relation_target_identities": len(all_relation_target_ids),
+        "internal_target_identities_excluded": len(internal_target_ids),
+        "internal_external_identity_overlap": len(internal_target_ids & set(ext_targets)),
         "mapped_count": len(mapped_list),
         "unmapped_count": len(exceptions_list),
         "mapped_targets": mapped_list,
@@ -282,85 +299,47 @@ def reload_mapped_graph_to_neo4j(
 
 
 def run_gds_multilevel_clustering(driver) -> dict[str, Any]:
-    """Build article-level thematic projection in Neo4j GDS and run Leiden at Coarse & Fine levels."""
+    """Run Leiden on shared-entity links; avoid dense same-document cliques."""
+    graph_name = "vbpl_article_entity_theme"
     with driver.session() as session:
-        session.run("CALL gds.graph.drop('vbpl_article_theme', false)").consume()
-
-        # Project article/non_article/appendix nodes connected by:
-        # 1) Shared entities (weighted by entity weight)
-        # 2) Same document chapter/document proximity
+        session.run("CALL gds.graph.drop($name, false)", name=graph_name).consume()
         proj_query = """
-        MATCH (a1:LegalNode)
+        MATCH (a1:LegalNode)-[:MENTIONS]->(e:Entity)<-[:MENTIONS]-(a2:LegalNode)
         WHERE a1.node_type IN ['article', 'non_article_section', 'appendix_form']
-        WITH collect(a1) AS nodes
-        CALL {
-            MATCH (a1:LegalNode)-[:MENTIONS]->(e:Entity)<-[:MENTIONS]-(a2:LegalNode)
-            WHERE a1.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND a2.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND elementId(a1) < elementId(a2)
-            RETURN a1 AS source, a2 AS target, sum(coalesce(e.weight, 1.0)) AS weight
-            UNION
-            MATCH (p:LegalNode)-[:CONTAINS]->(a1:LegalNode), (p)-[:CONTAINS]->(a2:LegalNode)
-            WHERE a1.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND a2.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND elementId(a1) < elementId(a2)
-            RETURN a1 AS source, a2 AS target, 1.5 AS weight
-            UNION
-            MATCH (d:Document)-[:HAS_NODE]->(a1:LegalNode), (d)-[:HAS_NODE]->(a2:LegalNode)
-            WHERE a1.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND a2.node_type IN ['article', 'non_article_section', 'appendix_form']
-              AND elementId(a1) < elementId(a2)
-            RETURN a1 AS source, a2 AS target, 0.25 AS weight
-        }
-        WITH source, target, sum(weight) AS totalWeight
+          AND a2.node_type IN ['article', 'non_article_section', 'appendix_form']
+          AND elementId(a1) < elementId(a2)
+        WITH a1 AS source, a2 AS target, sum(coalesce(e.weight, 1.0)) AS weight
         RETURN gds.graph.project(
-            'vbpl_article_theme',
-            source,
-            target,
-            { relationshipProperties: { weight: totalWeight } },
+            $name, source, target,
+            { relationshipProperties: { weight: weight } },
             { undirectedRelationshipTypes: ['*'] }
         )
         """
-        session.run(proj_query).consume()
+        session.run(proj_query, name=graph_name).consume()
 
-        # Coarse level: gamma=1.2
-        coarse_rows = session.run(
-            "CALL gds.leiden.stream('vbpl_article_theme', {gamma: 1.2, relationshipWeightProperty: 'weight', randomSeed: 42}) "
-            "YIELD nodeId, communityId "
-            "RETURN gds.util.asNode(nodeId).node_id AS node_id, communityId"
-        ).data()
-        coarse_stats = session.run(
-            "CALL gds.leiden.stats('vbpl_article_theme', {gamma: 1.2, relationshipWeightProperty: 'weight', randomSeed: 42}) "
-            "YIELD communityCount, modularity RETURN communityCount, modularity"
-        ).single()
-
-        # Fine level: gamma=2.5
-        fine_rows = session.run(
-            "CALL gds.leiden.stream('vbpl_article_theme', {gamma: 2.5, relationshipWeightProperty: 'weight', randomSeed: 42}) "
-            "YIELD nodeId, communityId "
-            "RETURN gds.util.asNode(nodeId).node_id AS node_id, communityId"
-        ).data()
-        fine_stats = session.run(
-            "CALL gds.leiden.stats('vbpl_article_theme', {gamma: 2.5, relationshipWeightProperty: 'weight', randomSeed: 42}) "
-            "YIELD communityCount, modularity RETURN communityCount, modularity"
-        ).single()
-
-        session.run("CALL gds.graph.drop('vbpl_article_theme', false)").consume()
-
-    return {
-        "coarse": {
-            "gamma": 0.15,
-            "community_count": coarse_stats["communityCount"],
-            "modularity": round(float(coarse_stats["modularity"]), 6),
-            "assignments": {r["node_id"]: int(r["communityId"]) for r in coarse_rows},
-        },
-        "fine": {
-            "gamma": 0.95,
-            "community_count": fine_stats["communityCount"],
-            "modularity": round(float(fine_stats["modularity"]), 6),
-            "assignments": {r["node_id"]: int(r["communityId"]) for r in fine_rows},
-        },
-    }
+        levels = {}
+        for level_name, gamma in (("coarse", 0.3), ("fine", 0.7)):
+            rows = session.run(
+                "CALL gds.leiden.stream($name, {gamma: $gamma, relationshipWeightProperty: 'weight', randomSeed: 42}) "
+                "YIELD nodeId, communityId "
+                "RETURN gds.util.asNode(nodeId).node_id AS node_id, communityId",
+                name=graph_name,
+                gamma=gamma,
+            ).data()
+            stats = session.run(
+                "CALL gds.leiden.stats($name, {gamma: $gamma, relationshipWeightProperty: 'weight', randomSeed: 42}) "
+                "YIELD communityCount, modularity RETURN communityCount, modularity",
+                name=graph_name,
+                gamma=gamma,
+            ).single()
+            levels[level_name] = {
+                "gamma": gamma,
+                "community_count": int(stats["communityCount"]),
+                "modularity": round(float(stats["modularity"]), 6),
+                "assignments": {r["node_id"]: int(r["communityId"]) for r in rows},
+            }
+        session.run("CALL gds.graph.drop($name, false)", name=graph_name).consume()
+    return levels
 
 
 def build_clusters_and_summaries(
@@ -377,6 +356,7 @@ def build_clusters_and_summaries(
             n_copy = dict(n)
             n_copy["vbpl_id"] = d["vbpl_id"]
             n_copy["so_ky_hieu"] = d["so_ky_hieu"]
+            n_copy["document_title"] = d.get("title", "")
             n_copy["domain_label"] = d["domain_label"]
             node_by_id[n["node_id"]] = n_copy
             if n["node_type"] in ("article", "non_article_section", "appendix_form"):
@@ -386,10 +366,12 @@ def build_clusters_and_summaries(
     ent_by_id = {e["entity_id"]: e for e in snap["entities"]}
     art_entities: dict[str, Counter] = defaultdict(Counter)
     art_mentions: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    entity_node_counts: dict[str, Counter] = defaultdict(Counter)
     for e in snap["entities"]:
         for m in e.get("mentions", []):
             nid = m["node_id"]
             art_entities[nid][e["entity_id"]] += 1
+            entity_node_counts[e["entity_id"]][nid] += 1
             art_mentions[nid].append({**m, "entity_name": e["canonical_name"], "entity_type": e["entity_type"]})
 
     # Also index relations per article for extractive summary points
@@ -397,20 +379,73 @@ def build_clusters_and_summaries(
     for r in snap["relations"]:
         art_rels[r["source_node_id"]].append(r)
 
-    # Ensure every article_node has a cluster (assign isolated singletons deterministically if GDS skipped)
+    heading_stopwords = {"điều", "khoản", "điểm", "của", "và", "trong", "cho", "một", "các", "người", "được", "không", "theo", "tại", "đối", "với", "có", "là", "khi", "trường", "hợp", "thực", "hiện", "nếu", "để", "về"}
+
+    def clause_heading(node: dict[str, Any]) -> str:
+        doc = doc_by_id[node["vbpl_id"]]
+        start = int(node.get("span_start_char", 0) or 0)
+        end = min(len(doc["normalized_text"]), int(node.get("span_end_char", start) or start))
+        first_line = doc["normalized_text"][start:end].splitlines()[0].strip() if end > start else ""
+        match = re.match(r"^Điều\s+[\w.-]+\.?\s*(.*)$", first_line, re.I)
+        return (match.group(1) if match else first_line).strip(" .:–-\t")
+
+    def heading_topic(members: list[dict[str, Any]]) -> tuple[str, int]:
+        phrases: Counter = Counter()
+        for member in members:
+            words = re.findall(r"[^\W_]+", clause_heading(member).lower(), flags=re.UNICODE)
+            for width in (2, 3):
+                for start in range(max(0, len(words) - width + 1)):
+                    phrase = " ".join(words[start:start + width])
+                    terms = words[start:start + width]
+                    if not phrase or terms[0] in heading_stopwords or all(term in heading_stopwords for term in terms):
+                        continue
+                    if phrase in {"điều kiện bảo hộ", "thực hiện quyền", "quy định chung", "trách nhiệm của"}:
+                        continue
+                    phrases[phrase] += 1
+        if not phrases:
+            return "", 0
+        phrase, count = max(phrases.items(), key=lambda item: (item[1], len(item[0].split()), -len(item[0])))
+        return phrase, count
+
+    # GDS omits nodes with no shared-entity edge. Group these by their source
+    # chapter/document instead of creating hundreds of artificial singletons.
     coarse_assign = dict(gds_res["coarse"]["assignments"])
     fine_assign = dict(gds_res["fine"]["assignments"])
-    next_c = max(coarse_assign.values(), default=0) + 1
-    next_f = max(fine_assign.values(), default=0) + 1
-    unclustered_articles = []
-    for a in article_nodes:
-        nid = a["node_id"]
-        if nid not in coarse_assign:
-            coarse_assign[nid] = next_c
-            next_c += 1
-        if nid not in fine_assign:
-            fine_assign[nid] = next_f
-            next_f += 1
+
+    def chapter_key(node: dict[str, Any]) -> str:
+        path = node.get("path", "doc")
+        part = re.search(r"/part:[^/]+", path)
+        chapter = re.search(r"/chapter:[^/]+", path)
+        if chapter:
+            return (part.group(0) if part else "") + chapter.group(0)
+        return part.group(0) if part else "doc"
+
+    structural_fallback_nodes: list[dict[str, Any]] = []
+
+    def assign_structural_fallback(assign_map: dict[str, int], level: str) -> None:
+        missing_by_scope: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+        for node in article_nodes:
+            if node["node_id"] not in assign_map:
+                missing_by_scope[(str(node["vbpl_id"]), chapter_key(node))].append(node)
+        next_local = max(assign_map.values(), default=0) + 1
+        block_size = max(1, int(len(article_nodes) * 0.25))
+        for (vbpl_id, scope), members in sorted(missing_by_scope.items()):
+            members.sort(key=lambda n: (n.get("order_index", 0), n.get("span_start_char", 0), n["node_id"]))
+            for block_start in range(0, len(members), block_size):
+                community = next_local
+                next_local += 1
+                for node in members[block_start:block_start + block_size]:
+                    assign_map[node["node_id"]] = community
+                    if level == "coarse":
+                        structural_fallback_nodes.append({
+                            "node_id": node["node_id"], "vbpl_id": vbpl_id,
+                            "label": node["label"],
+                            "reason": "No shared-entity edge in GDS projection; grouped by source chapter/document.",
+                            "cluster_scope": scope,
+                        })
+
+    assign_structural_fallback(coarse_assign, "coarse")
+    assign_structural_fallback(fine_assign, "fine")
 
     def make_cluster_records(level_name: str, assign_map: dict[str, int], parent_map: dict[str, str] | None = None):
         groups: dict[int, list[dict[str, Any]]] = defaultdict(list)
@@ -419,7 +454,7 @@ def build_clusters_and_summaries(
 
         clusters = []
         node_to_cid: dict[str, str] = {}
-        for idx, (comm_id, members) in enumerate(sorted(groups.items(), key=lambda x: (-len(x[1]), x[0])), start=1):
+        for idx, (comm_id, members) in enumerate(sorted(groups.items(), key=lambda x: (-len(x[1]), str(x[0]))), start=1):
             cid = f"cluster_{level_name}_{idx:03d}"
             for m in members:
                 node_to_cid[m["node_id"]] = cid
@@ -448,8 +483,24 @@ def build_clusters_and_summaries(
                 reverse=True,
             )
             central_art = ranked_members[0]
-            top_ent_names = ", ".join(e["canonical_name"] for e in top_ents[:2]) if top_ents else central_art["label"]
-            topic_name = f"{central_art['so_ky_hieu']} — {central_art['label'][:60]} ({top_ent_names[:45]})"
+            repeated_heading, heading_support = heading_topic(members)
+            short_entities = [
+                e["canonical_name"] for e in top_ents
+                if 2 <= len(e["canonical_name"]) <= 48
+                and not re.match(r"^(trong trường hợp|có quyền|có trách nhiệm|có nghĩa vụ|được phép|không được)\b", e["canonical_name"], re.I)
+            ]
+            if repeated_heading and heading_support >= 2:
+                topic_name = repeated_heading + (" · " + short_entities[0] if short_entities else "")
+                naming_reason = f"Cụm từ ‘{repeated_heading}’ lặp trong tiêu đề Điều của {heading_support} thành viên" + (f"; nhãn phụ ‘{short_entities[0]}’ lấy từ thực thể phổ biến." if short_entities else ".")
+            elif short_entities:
+                topic_name = " · ".join(short_entities[:2])
+                naming_reason = "Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: " + ", ".join(short_entities[:2]) + "."
+            else:
+                scope = central_art.get("path", "doc").rsplit("/article:", 1)[0]
+                scope_label = re.search(r"(?:chapter|part):[^/]+", scope)
+                scope_text = scope_label.group(0).split(":", 1)[-1] if scope_label else "Nội dung cùng văn bản"
+                topic_name = f"{central_art['document_title']} — {scope_text}"
+                naming_reason = "Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội."
 
             # Extractive verbatim summary points (2-3 points from central members)
             summary_points = []
@@ -496,6 +547,7 @@ def build_clusters_and_summaries(
                 "level": level_name,
                 "parent_cluster_id": parent_cid,
                 "topic_name": topic_name,
+                "naming_reason": naming_reason,
                 "primary_zone": primary_zone,
                 "related_zones": related_zones,
                 "member_count": len(members),
@@ -517,20 +569,52 @@ def build_clusters_and_summaries(
 
     coarse_clusters, coarse_node_map = make_cluster_records("coarse", coarse_assign)
     fine_clusters, fine_node_map = make_cluster_records("fine", fine_assign, parent_map=coarse_node_map)
+    expected_article_ids = {n["node_id"] for n in article_nodes}
+    for level_name, clusters in (("coarse", coarse_clusters), ("fine", fine_clusters)):
+        member_ids = [m["node_id"] for c in clusters for m in c["member_articles"]]
+        assert set(member_ids) == expected_article_ids and len(member_ids) == len(expected_article_ids), (
+            f"{level_name} must contain each of {len(expected_article_ids)} provision nodes exactly once"
+        )
+        assert max(c["member_count"] for c in clusters) <= int(len(expected_article_ids) * 0.25), (
+            f"{level_name} has a cluster above the 25% size cap"
+        )
 
     def stats_for(clist: list[dict[str, Any]], mod: float) -> dict[str, Any]:
         sizes = [c["member_count"] for c in clist]
+        node_assignment = {m["node_id"]: c["cluster_id"] for c in clist for m in c["member_articles"]}
+        total_edge_weight = 0.0
+        intra_edge_weight = 0.0
+        for eid, by_node in entity_node_counts.items():
+            if len(by_node) < 2:
+                continue
+            weight = float(ent_by_id[eid].get("relevance_weight", ent_by_id[eid].get("weight", 1.0)))
+            total_mentions = sum(by_node.values())
+            total_pairs = (total_mentions * total_mentions - sum(v * v for v in by_node.values())) / 2
+            counts_by_cluster: Counter = Counter()
+            squares_by_cluster: Counter = Counter()
+            for nid, count in by_node.items():
+                cid = node_assignment.get(nid)
+                if cid is not None:
+                    counts_by_cluster[cid] += count
+                    squares_by_cluster[cid] += count * count
+            intra_pairs = sum(
+                (count * count - squares_by_cluster[cid]) / 2
+                for cid, count in counts_by_cluster.items()
+            )
+            total_edge_weight += weight * total_pairs
+            intra_edge_weight += weight * intra_pairs
         return {
             "cluster_count": len(clist),
             "avg_size": round(sum(sizes) / len(sizes), 2) if sizes else 0,
             "min_size": min(sizes) if sizes else 0,
             "max_size": max(sizes) if sizes else 0,
-            "modularity": mod,
+            "modularity_gds_connected_subgraph": mod,
+            "shared_entity_edge_coverage": round(intra_edge_weight / total_edge_weight, 6) if total_edge_weight else 0.0,
         }
 
     return {
         "selected_default_level": "coarse",
-        "selection_reason": "Mức Coarse (gamma=0.15) gom 1.170 điều khoản thành các cụm chủ đề đọc được (~15-35 cụm) thay vì vụn hàng trăm cụm như mức Fine/Stage 2.5 (382 cụm), giữ được liên kết liên văn bản trong khi vẫn cho phép khoan xuống mức Fine lồng nhau.",
+        "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
         "comparison": {
             "stage2_5_baseline": {"cluster_count": 382, "avg_size": 6.42, "min_size": 1, "max_size": 120, "modularity": 0.774036},
             "coarse": stats_for(coarse_clusters, gds_res["coarse"]["modularity"]),
@@ -538,7 +622,8 @@ def build_clusters_and_summaries(
         },
         "coarse_clusters": coarse_clusters,
         "fine_clusters": fine_clusters,
-        "unclustered_articles": unclustered_articles,
+        "unclustered_articles": [],
+        "structural_fallback_nodes": structural_fallback_nodes,
     }
 
 
@@ -602,9 +687,15 @@ def main() -> None:
     backlog_ids = load_backlog_ids()
 
     mapping = map_external_targets(snap, official_docs, backlog_ids)
+    graph_document_ids = {str(d["vbpl_id"]).strip() for d in snap["documents"]} | set(mapping["tid_to_vbpl"].values())
+    backlog_overlap_ids = graph_document_ids & backlog_ids
+    assert not backlog_overlap_ids, f"Backlog documents must stay outside the graph: {sorted(backlog_overlap_ids)}"
     print(f"[MAP] ExternalTargets={mapping['total_external_targets']} | mapped={mapping['mapped_count']} | unmapped={mapping['unmapped_count']}")
 
     uri, user, password = loader.get_neo4j_config()
+    parsed_uri = urlparse(uri)
+    if parsed_uri.hostname not in {"localhost", "127.0.0.1", "::1"}:
+        raise RuntimeError("Refusing to rebuild a non-local Neo4j database; Stage 3 only supports the local projection.")
     driver = GraphDatabase.driver(uri, auth=(user, password))
     try:
         reload_mapped_graph_to_neo4j(driver, snap, official_by_id, mapping["tid_to_vbpl"])
@@ -626,11 +717,17 @@ def main() -> None:
         z_list = [c for c in coarse if c["primary_zone"] == zone]
         sample_clusters.extend(z_list[:4])
     sample_clusters = sample_clusters[:12]
+    if len(sample_clusters) < 10:
+        raise AssertionError(f"Manual review sample must include at least 10 clusters; found {len(sample_clusters)}")
 
     snap_at = datetime.now(timezone.utc).isoformat()
     snap["snapshot_at"] = snap_at
     snap["external_mapping"] = {
         "total_external_targets": mapping["total_external_targets"],
+        "distinct_target_ref_count": mapping["distinct_target_ref_count"],
+        "all_relation_target_identities": mapping["all_relation_target_identities"],
+        "internal_target_identities_excluded": mapping["internal_target_identities_excluded"],
+        "internal_external_identity_overlap": mapping["internal_external_identity_overlap"],
         "mapped_count": mapping["mapped_count"],
         "unmapped_count": mapping["unmapped_count"],
         "mapped_targets": mapping["mapped_targets"],
@@ -638,11 +735,12 @@ def main() -> None:
     }
     snap["clusters"] = {
         "selected_default_level": clusters_data["selected_default_level"],
-        "selection_reason": clusters_data["selection_reason"],
+        "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
         "comparison": clusters_data["comparison"],
         "coarse_clusters": clusters_data["coarse_clusters"],
         "fine_clusters": clusters_data["fine_clusters"],
         "unclustered_articles": clusters_data["unclustered_articles"],
+        "structural_fallback_nodes": clusters_data["structural_fallback_nodes"],
     }
     SNAPSHOT_PATH.write_text(json.dumps(snap, ensure_ascii=False), encoding="utf-8")
 
@@ -650,16 +748,23 @@ def main() -> None:
         "snapshot_at": snap_at,
         "external_mapping_summary": {
             "total": mapping["total_external_targets"],
+            "distinct_target_ref_count": mapping["distinct_target_ref_count"],
+            "all_relation_target_identities": mapping["all_relation_target_identities"],
+            "internal_target_identities_excluded": mapping["internal_target_identities_excluded"],
+            "internal_external_identity_overlap": mapping["internal_external_identity_overlap"],
             "mapped": mapping["mapped_count"],
             "unmapped": mapping["unmapped_count"],
+            "exceptions_by_reason": dict(Counter(e["reason"].split(":", 1)[0] for e in mapping["exceptions"])),
         },
         "cluster_comparison": clusters_data["comparison"],
         "selected_default_level": clusters_data["selected_default_level"],
-        "selection_reason": clusters_data["selection_reason"],
+        "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
         "unclustered_articles_count": len(clusters_data["unclustered_articles"]),
+        "structural_fallback_nodes_count": len(clusters_data["structural_fallback_nodes"]),
         "neo4j_2x_idempotency": {"run1": run1, "run2": run2, "passed": run1 == run2},
-        "backlog_overlap": 0,
+        "backlog_overlap": len(backlog_overlap_ids),
         "manual_review_sampling_method": "Stratified by primary_zone (up to 4 largest clusters per zone, 12 clusters total)",
+        "manual_review_sample_count": len(sample_clusters),
         "manual_review_sample": [
             {
                 "cluster_id": c["cluster_id"],

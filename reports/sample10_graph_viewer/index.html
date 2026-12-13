@@ -2081,15 +2081,15 @@
       const statsTxt = document.getElementById('clusterStatsText');
       if (!btnOpen || !panel) return;
 
-      function zoneClass(z) {
-        if (!z) return 'zone-1';
-        if (z.startsWith('1.')) return 'zone-1';
-        if (z.startsWith('2.')) return 'zone-2';
+      function zoneClass(zone) {
+        if (!zone) return 'zone-1';
+        if (zone.startsWith('1.')) return 'zone-1';
+        if (zone.startsWith('2.')) return 'zone-2';
         return 'zone-3';
       }
 
       function openInternalDoc(vbplId, start, end, label) {
-        const snap = window.__GRAPH_SNAPSHOT__ || (typeof snapshot !== 'undefined' ? snapshot : null);
+        const snap = window.__GRAPH_SNAPSHOT__ || null;
         if (!snap || !snap.documents) return;
         const doc = snap.documents.find(d => String(d.vbpl_id) === String(vbplId));
         if (!doc) return;
@@ -2099,7 +2099,7 @@
         const before = txt.slice(Math.max(0, s - 300), s);
         const mid = txt.slice(s, e);
         const after = txt.slice(e, Math.min(txt.length, e + 400));
-        const esc = str => str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+        const esc = str => String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
         let modal = document.getElementById('stage3DocModal');
         if (!modal) {
           modal = document.createElement('div');
@@ -2108,66 +2108,75 @@
           document.body.appendChild(modal);
         }
         modal.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">'
-          + '<strong>Văn bản nội bộ: ' + esc(doc.so_ky_hieu || vbplId) + ' — ' + esc(label || '') + '</strong>'
-          + '<button type="button" onclick="this.closest(\'#stage3DocModal\').style.display=\'none\'" style="background:#ef4444;color:#fff;border:none;padding:4px 10px;border-radius:6px;cursor:pointer;">Đóng</button></div>'
+          + '<strong>V?n b?n n?i b?: ' + esc(doc.so_ky_hieu || vbplId) + ' ? ' + esc(label || '') + '</strong>'
+          + '<button type="button" onclick="this.closest(\'#stage3DocModal\').style.display=\'none\'" style="background:#ef4444;color:#fff;border:none;padding:4px 10px;border-radius:6px;cursor:pointer;">??ng</button></div>'
           + '<pre style="white-space:pre-wrap;font-family:inherit;line-height:1.55;background:#111827;padding:14px;border-radius:8px;">'
           + esc(before) + '<mark style="background:#facc15;color:#000;padding:1px 2px;">' + esc(mid) + '</mark>' + esc(after) + '</pre>';
         modal.style.display = 'block';
       }
 
       function renderClusters() {
-        const snap = window.__GRAPH_SNAPSHOT__ || (typeof snapshot !== 'undefined' ? snapshot : null);
+        const snap = window.__GRAPH_SNAPSHOT__ || null;
         if (!snap || !snap.clusters) {
-          grid.innerHTML = '<p>Chưa nạp dữ liệu cụm Stage 3 (hãy mở graph_snapshot.json).</p>';
+          grid.textContent = 'Ch?a n?p d? li?u c?m Stage 3. H?y m? graph_snapshot.json.';
           return;
         }
-        const lvl = levelSel.value;
-        const list = lvl === 'fine' ? (snap.clusters.fine_clusters || []) : (snap.clusters.coarse_clusters || []);
-        statsTxt.textContent = 'Tổng: ' + list.length + ' cụm | Ảnh chụp: ' + (snap.snapshot_at || '');
+        const level = levelSel.value;
+        const list = level === 'fine' ? (snap.clusters.fine_clusters || []) : (snap.clusters.coarse_clusters || []);
+        statsTxt.textContent = `M?c ${level}: ${list.length} c?m ? ?nh ch?p ${snap.snapshot_at || ''}`;
         detail.style.display = 'none';
-        grid.innerHTML = '';
-        list.forEach(c => {
-          const card = document.createElement('div');
+        grid.replaceChildren();
+        list.forEach(cluster => {
+          const card = document.createElement('button');
+          card.type = 'button';
           card.className = 'cluster-card';
-          card.innerHTML = '<span class="cluster-zone-badge ' + zoneClass(c.primary_zone) + '">' + c.primary_zone + '</span>'
-            + '<div style="font-weight:600;margin-bottom:6px;">' + c.topic_name + '</div>'
-            + '<div style="font-size:12px;color:#94a3b8;">' + c.member_count + ' điều khoản · ' + (c.summary_points || []).length + ' ý tóm tắt</div>';
-          card.onclick = () => {
+          card.style.textAlign = 'left';
+          const badge = document.createElement('span');
+          badge.className = 'cluster-zone-badge ' + zoneClass(cluster.primary_zone);
+          badge.textContent = cluster.primary_zone || 'Ch?a ph?n v?ng';
+          const title = document.createElement('div');
+          title.style.cssText = 'font-weight:600;margin-bottom:6px;';
+          title.textContent = cluster.topic_name || 'Ch? ?? ch?a ??t t?n';
+          const count = document.createElement('div');
+          count.style.cssText = 'font-size:12px;color:#94a3b8;';
+          count.textContent = `${cluster.member_count} ?i?u kho?n ? ${(cluster.summary_points || []).length} ?o?n ch?ng c?`;
+          card.append(badge, title, count);
+          card.addEventListener('click', () => {
+            detail.replaceChildren();
             detail.style.display = 'block';
-            const ents = (c.key_entities || []).map(e => e.canonical_name + ' (' + e.count_in_cluster + ')').join(', ');
-            let htmlOut = '<h3 style="margin-top:0;">' + c.topic_name + '</h3>'
-              + '<p style="font-size:13px;color:#94a3b8;">Khu vực chính: ' + c.primary_zone + ' | Thực thể chính: ' + ents + '</p>'
-              + '<h4>Tóm tắt trích xuất nguyên văn (bấm để mở văn bản gốc nội bộ):</h4>';
-            (c.summary_points || []).forEach(sp => {
-              const btn = document.createElement('button');
-              btn.className = 'ev-btn';
-              btn.type = 'button';
-              btn.textContent = '[' + sp.so_ky_hieu + ' — ' + sp.node_label + '] ' + sp.evidence_text;
-              btn.onclick = () => openInternalDoc(sp.vbpl_id, sp.evidence_start, sp.evidence_end, sp.node_label);
-              htmlOut += '';
+            const heading = document.createElement('h3');
+            heading.textContent = cluster.topic_name || 'Ch? ?? ch?a ??t t?n';
+            detail.appendChild(heading);
+            const reason = document.createElement('p');
+            reason.textContent = 'C?n c? ??t t?n: ' + (cluster.naming_reason || 'd?a tr?n ?i?u kho?n th?nh vi?n.');
+            detail.appendChild(reason);
+            const metadata = document.createElement('p');
+            metadata.textContent = `Khu v?c ch?nh: ${cluster.primary_zone || '?'} ? Khu v?c li?n quan: ${(cluster.related_zones || []).join(', ') || '?'} ? Th?c th?: ${(cluster.key_entities || []).map(e => `${e.canonical_name} (${e.count_in_cluster})`).join(', ') || '?'}`;
+            detail.appendChild(metadata);
+            const evidenceHeading = document.createElement('h4');
+            evidenceHeading.textContent = '?o?n tr?ch nguy?n v?n l?m c?n c? (b?m ?? m? v?n b?n v? t? s?ng)';
+            detail.appendChild(evidenceHeading);
+            (cluster.summary_points || []).forEach(point => {
+              const button = document.createElement('button');
+              button.type = 'button';
+              button.className = 'ev-btn';
+              button.textContent = `[${point.so_ky_hieu} ? ${point.node_label}] ${point.evidence_text}`;
+              button.addEventListener('click', () => openInternalDoc(point.vbpl_id, point.evidence_start, point.evidence_end, point.node_label));
+              detail.appendChild(button);
             });
-            detail.innerHTML = htmlOut;
-            (c.summary_points || []).forEach(sp => {
-              const btn = document.createElement('button');
-              btn.className = 'ev-btn';
-              btn.type = 'button';
-              btn.textContent = '[' + sp.so_ky_hieu + ' — ' + sp.node_label + '] ' + sp.evidence_text;
-              btn.onclick = () => openInternalDoc(sp.vbpl_id, sp.evidence_start, sp.evidence_end, sp.node_label);
-              detail.appendChild(btn);
-            });
-            const h4 = document.createElement('h4');
-            h4.textContent = 'Điều khoản thành viên (' + c.member_count + '):';
-            detail.appendChild(h4);
-            (c.member_articles || []).slice(0, 30).forEach(m => {
-              const b = document.createElement('button');
-              b.className = 'ev-btn';
-              b.type = 'button';
-              b.textContent = m.so_ky_hieu + ' — ' + m.label;
-              b.onclick = () => openInternalDoc(m.vbpl_id, m.span_start_char || 0, m.span_end_char || 200, m.label);
-              detail.appendChild(b);
+            const memberHeading = document.createElement('h4');
+            memberHeading.textContent = `?i?u kho?n th?nh vi?n (${cluster.member_count})`;
+            detail.appendChild(memberHeading);
+            (cluster.member_articles || []).forEach(member => {
+              const button = document.createElement('button');
+              button.type = 'button';
+              button.className = 'ev-btn';
+              button.textContent = `${member.so_ky_hieu} ? ${member.label}`;
+              button.addEventListener('click', () => openInternalDoc(member.vbpl_id, member.span_start_char || 0, member.span_end_char || 200, member.label));
+              detail.appendChild(button);
             });
             detail.scrollIntoView({ behavior: 'smooth' });
-          };
+          });
           grid.appendChild(card);
         });
       }
