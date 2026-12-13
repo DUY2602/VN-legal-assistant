@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_166",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Thẩm quyền cấp giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ; văn bản nguồn: 101/2026/NĐ-CP.",
+  "topic_name": "Thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ; văn bản nguồn: 101/2026/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 6,
@@ -102,7 +102,7 @@
   ],
   "source_topic_name": "công nghệ · 20 ngày làm việc kể từ ngày nhận được văn bản yêu cầu",
   "topic_keywords": [
-    "Thẩm quyền cấp giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công…",
+    "Thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ",
     "công nghệ · 20 ngày làm việc kể từ ngày nhận được văn bản yêu cầu",
     "20 ngày làm việc kể từ ngày nhận được văn bản yêu cầu"
   ]

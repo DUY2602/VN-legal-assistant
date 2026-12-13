@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_127",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu… — cụm 127",
-  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 186/2026/NĐ-CP; thành viên gồm Bãi bỏ khoản 2 và 3 Điều 35 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 186/2026/NĐ-CP, Điều 1, 2, 5, 10. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Sửa đổi quy định xử phạt vi phạm sở hữu công nghiệp",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 186/2026/NĐ-CP; thành viên gồm Bãi bỏ khoản 2 và 3 Điều 35 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 186/2026/NĐ-CP, Điều 1, 2, 5, 10. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "1. Bản quyền / SHTT / phần mềm",
   "related_zones": [],
   "member_count": 8,
@@ -111,7 +111,7 @@
   ],
   "source_topic_name": "sửa đổi bổ · Điều 1",
   "topic_keywords": [
-    "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu… — cụm 127",
+    "Sửa đổi quy định xử phạt vi phạm sở hữu công nghiệp",
     "sửa đổi bổ · Điều 1"
   ]
 }

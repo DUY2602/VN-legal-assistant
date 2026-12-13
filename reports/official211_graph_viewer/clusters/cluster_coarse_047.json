@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_047",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_47",
-  "topic_name": "Thông tin và phương pháp xác định sơ bộ tổng mức đầu tư (ban hành kèm theo thông tư số…",
-  "naming_reason": "Chủ đề thông tin; tiêu đề thành viên: PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ (Ban hành kèm theo Thông tư số 18/2024 /TT-BTTTT ngày 30 tháng 12 năm 2024 của Bộ trưởng Bộ Thông tin và Truyền thông); văn bản nguồn 130/2018/NĐ-CP; 53/2022/NĐ-CP.",
+  "topic_name": "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ",
+  "naming_reason": "Chủ đề thông tin; tiêu đề thành viên: PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ (Ban hành kèm theo Thông tư số 18/2024 /TT-BTTTT ngày 30 tháng 12 năm 2024 của Bộ trưởng Bộ Thông tin và Truyền thông); văn bản nguồn 130/2018/NĐ-CP; 53/2022/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [
     "1. Bản quyền / SHTT / phần mềm"
@@ -231,7 +231,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
   "source_topic_name": "thông tin · Bộ Thông tin và Truyền thông",
   "topic_keywords": [
-    "Thông tin và phương pháp xác định sơ bộ tổng mức đầu tư (ban hành kèm theo thông tư số…",
+    "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ",
     "thông tin · Bộ Thông tin và Truyền thông",
     "Bộ Thông tin và Truyền thông",
     "dữ liệu",

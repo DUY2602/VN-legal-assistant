@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_468",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của…",
-  "naming_reason": "Mục đích lấy từ tên văn bản 14/2023/TT-BKHCN; số mẫu chỉ là nhãn biểu mẫu.",
+  "topic_name": "Biểu mẫu hồ sơ thủ tục chuyển giao công nghệ",
+  "naming_reason": "Mục đích lấy từ tên văn bản 14/2023/TT-BKHCN; số mẫu chỉ là nhãn biểu mẫu. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -52,7 +52,7 @@
   ],
   "source_topic_name": "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ — Nội dung cùng văn bản · Điều 1",
   "topic_keywords": [
-    "Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của…",
+    "Biểu mẫu hồ sơ thủ tục chuyển giao công nghệ",
     "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ — Nội dung cùng văn bản · Điều 1"
   ]
 }

@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_527",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng; văn bản nguồn: 343/2026/NĐ-CP.",
+  "topic_name": "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng; văn bản nguồn: 343/2026/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -52,7 +52,7 @@
   ],
   "source_topic_name": "bảo vệ an · Điều 3",
   "topic_keywords": [
-    "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi…",
+    "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng",
     "bảo vệ an · Điều 3"
   ]
 }

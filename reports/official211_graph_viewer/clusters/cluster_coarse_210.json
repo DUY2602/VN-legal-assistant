@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_210",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Phân chia di sản trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phân chia di sản trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ quyền thừa kế; văn bản nguồn: 91/2015/QH13.",
+  "topic_name": "Phân chia di sản khi phát sinh hoặc thay đổi người thừa kế",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phân chia di sản trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ quyền thừa kế; văn bản nguồn: 91/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 5,
@@ -100,7 +100,7 @@
   ],
   "source_topic_name": "chia di sản · có quyền yêu cầu phân chia di sản bằng hiện vật",
   "topic_keywords": [
-    "Phân chia di sản trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ…",
+    "Phân chia di sản khi phát sinh hoặc thay đổi người thừa kế",
     "chia di sản · có quyền yêu cầu phân chia di sản bằng hiện vật",
     "có quyền yêu cầu phân chia di sản bằng hiện vật",
     "trong trường hợp có người thừa kế mới hoặc có người thừa kế bị bác bỏ quyền thừa kế"

@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_354",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền… — cụm 354",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng; văn bản nguồn: 04/VBHN-BKHCN. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/VBHN-BKHCN, Điều 99, 100, 104. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng (04/VBHN-BKHCN, Điều 99, 100, 104)",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng; văn bản nguồn: 04/VBHN-BKHCN. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/VBHN-BKHCN, Điều 99, 100, 104. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "1. Bản quyền / SHTT / phần mềm",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "sở hữu công · Điều 99 · Điều 99",
   "topic_keywords": [
-    "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền… — cụm 354",
+    "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng",
     "sở hữu công · Điều 99 · Điều 99"
   ]
 }

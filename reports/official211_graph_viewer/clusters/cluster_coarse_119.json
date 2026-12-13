@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_119",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Sửa đổi, bổ sung một số thông tư của bộ trưởng bộ công thương về thủ… — cụm 119",
-  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; đối chiếu tiêu đề thành viên: Bãi bỏ Thông tư số 09/2011/TT-BCT ngày 30 tháng 3 năm 2011 của Bộ trưởng Bộ Công Thương quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Bộ Công Thương. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 6, 7, 8. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Bãi bỏ quy định về chữ ký số, chứng thư số và dịch vụ chứng thực",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; đối chiếu tiêu đề thành viên: Bãi bỏ Thông tư số 09/2011/TT-BCT ngày 30 tháng 3 năm 2011 của Bộ trưởng Bộ Công Thương quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Bộ Công Thương. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 6, 7, 8. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 8,
@@ -111,7 +111,7 @@
   ],
   "source_topic_name": "quy định · Điều 1",
   "topic_keywords": [
-    "Sửa đổi, bổ sung một số thông tư của bộ trưởng bộ công thương về thủ… — cụm 119",
+    "Bãi bỏ quy định về chữ ký số, chứng thư số và dịch vụ chứng thực",
     "quy định · Điều 1"
   ]
 }

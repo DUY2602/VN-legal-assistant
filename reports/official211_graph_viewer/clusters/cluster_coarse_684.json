@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_684",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Sửa đổi thông tư 37/2009/TT-BTTTT quy định về hồ sơ và thủ tục liên quan…",
-  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 08/2011/TT-BTTTT; đối chiếu tiêu đề thành viên: Thay thế các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI của Thông tư 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số bằng các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI tương ứng được ban hành kèm theo Thông tư này.",
+  "topic_name": "Thay thế phụ lục về thủ tục dịch vụ chứng thực chữ ký số",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 08/2011/TT-BTTTT; đối chiếu tiêu đề thành viên: Thay thế các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI của Thông tư 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số bằng các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI tương ứng được ban hành kèm theo Thông tư này. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 1,
@@ -33,7 +33,7 @@
   ],
   "source_topic_name": "phụ lục · Điều 2",
   "topic_keywords": [
-    "Sửa đổi thông tư 37/2009/TT-BTTTT quy định về hồ sơ và thủ tục liên quan…",
+    "Thay thế phụ lục về thủ tục dịch vụ chứng thực chữ ký số",
     "phụ lục · Điều 2"
   ]
 }

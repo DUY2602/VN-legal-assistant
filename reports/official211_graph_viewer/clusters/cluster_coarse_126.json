@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_126",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Bản án, quyết định dân sự của tòa án nước ngoài, quyết định của cơ quan khác có thẩm…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của cơ quan khác có thẩm quyền của nước ngoài đương nhiên được công nhận tại Việt Nam; văn bản nguồn: 92/2015/QH13.",
+  "topic_name": "Công nhận bản án, quyết định dân sự của tòa án nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của cơ quan khác có thẩm quyền của nước ngoài đương nhiên được công nhận tại Việt Nam; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 8,
@@ -124,7 +124,7 @@
   ],
   "source_topic_name": "công nhận · trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
   "topic_keywords": [
-    "Bản án, quyết định dân sự của tòa án nước ngoài, quyết định của cơ quan khác có thẩm…",
+    "Công nhận bản án, quyết định dân sự của tòa án nước ngoài",
     "công nhận · trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
     "trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
     "không được Tòa án Việt Nam công nhận thì không có hiệu lực pháp luật tại Việt Nam"

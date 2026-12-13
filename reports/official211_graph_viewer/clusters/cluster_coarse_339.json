@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_339",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Sửa đổi, bổ sung thủ tục hành chính tại một số nghị định của chính phủ…",
-  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 120/2011/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi, bổ sung thủ tục hành chính tại một số nghị định của chính phủ….",
+  "topic_name": "Sửa đổi, bổ sung thủ tục hành chính tại một số Nghị định của Chính phủ quy định chi tiết Luật Thương mại",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 120/2011/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi, bổ sung thủ tục hành chính tại một số nghị định của chính phủ…. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "hàng hóa · Điều 1",
   "topic_keywords": [
-    "Sửa đổi, bổ sung thủ tục hành chính tại một số nghị định của chính phủ…",
+    "Sửa đổi, bổ sung thủ tục hành chính tại một số Nghị định của Chính phủ quy định chi tiết Luật Thương mại",
     "hàng hóa · Điều 1"
   ]
 }

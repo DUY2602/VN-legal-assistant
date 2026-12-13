@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_324",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Chánh văn phòng, vụ trưởng vụ giáo dục thường xuyên, thủ trưởng các đơn vị có liên quan…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chánh Văn phòng, Vụ trưởng Vụ Giáo dục thường xuyên, Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Giám đốc Sở Giáo dục và Đào tạo và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này./; văn bản nguồn: 18/2024/TT-BGDĐT.",
+  "topic_name": "Trách nhiệm thi hành thông tư về giáo dục thường xuyên",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chánh Văn phòng, Vụ trưởng Vụ Giáo dục thường xuyên, Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Giám đốc Sở Giáo dục và Đào tạo và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này./; văn bản nguồn: 18/2024/TT-BGDĐT. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "giáo dục · Điều 2",
   "topic_keywords": [
-    "Chánh văn phòng, vụ trưởng vụ giáo dục thường xuyên, thủ trưởng các đơn vị có liên quan…",
+    "Trách nhiệm thi hành thông tư về giáo dục thường xuyên",
     "giáo dục · Điều 2"
   ]
 }

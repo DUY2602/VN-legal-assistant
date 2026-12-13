@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_484",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 484",
-  "naming_reason": "Rút từ tên văn bản nguồn: Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ… (137/2024/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 137/2024/NĐ-CP, Điều 23–24. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử (137/2024/NĐ-CP, Điều 23–24)",
+  "naming_reason": "Rút từ tên văn bản nguồn: Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ… (137/2024/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 137/2024/NĐ-CP, Điều 23–24. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -52,7 +52,7 @@
   ],
   "source_topic_name": "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương V · Điều 23",
   "topic_keywords": [
-    "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 484",
+    "Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử",
     "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương V · Điều 23"
   ]
 }

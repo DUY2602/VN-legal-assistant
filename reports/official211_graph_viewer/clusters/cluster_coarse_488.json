@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_488",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý…",
-  "naming_reason": "Rút từ tên văn bản nguồn: Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý… (12/2025/TT-BKHCN).",
+  "topic_name": "Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước",
+  "naming_reason": "Rút từ tên văn bản nguồn: Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý… (12/2025/TT-BKHCN). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -52,7 +52,7 @@
   ],
   "source_topic_name": "Thông tư số 12/2025/TT-BKHCN Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước — Chương I · Điều 1",
   "topic_keywords": [
-    "Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý…",
+    "Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước",
     "Thông tư số 12/2025/TT-BKHCN Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước — Chương I · Điều 1"
   ]
 }

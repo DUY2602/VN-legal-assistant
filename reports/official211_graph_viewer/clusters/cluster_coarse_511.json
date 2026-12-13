@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_511",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức…",
-  "naming_reason": "Rút từ tên văn bản nguồn: Hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức… (37/2009/TT-BTTTT).",
+  "topic_name": "Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+  "naming_reason": "Rút từ tên văn bản nguồn: Hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức… (37/2009/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -59,7 +59,7 @@
   ],
   "source_topic_name": "tượng áp dụng · có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
   "topic_keywords": [
-    "Hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức…",
+    "Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số",
     "tượng áp dụng · có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
     "có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá"
   ]

@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_585",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_10",
-  "topic_name": "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu… — cụm 585",
-  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 46/2024/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 46/2024/NĐ-CP, Điều 2. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp (46/2024/NĐ-CP, Điều 2)",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 46/2024/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 46/2024/NĐ-CP, Điều 2. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "1. Bản quyền / SHTT / phần mềm",
   "related_zones": [],
   "member_count": 2,
@@ -60,7 +60,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
   "source_topic_name": "chính phủ · CHÍNH PHỦ",
   "topic_keywords": [
-    "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu… — cụm 585",
+    "Sửa đổi quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
     "chính phủ · CHÍNH PHỦ",
     "CHÍNH PHỦ"
   ]

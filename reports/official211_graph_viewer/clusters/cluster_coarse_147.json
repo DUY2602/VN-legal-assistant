@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_147",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Đơn yêu cầu không công nhận bản án, quyết định dân sự của tòa án nước ngoài không có yêu…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam; văn bản nguồn: 92/2015/QH13.",
+  "topic_name": "Yêu cầu không công nhận bản án dân sự nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 7,
@@ -116,7 +116,7 @@
   ],
   "source_topic_name": "yêu cầu · không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
   "topic_keywords": [
-    "Đơn yêu cầu không công nhận bản án, quyết định dân sự của tòa án nước ngoài không có yêu…",
+    "Yêu cầu không công nhận bản án dân sự nước ngoài",
     "yêu cầu · không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
     "không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
     "có quyền ra một trong các quyết định sau đây"

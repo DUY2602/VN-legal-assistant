@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_256",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi; văn bản nguồn: 92/2015/QH13.",
+  "topic_name": "Tuyên bố mất năng lực hành vi hoặc hạn chế năng lực dân sự",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 4,
@@ -79,7 +79,7 @@
   ],
   "source_topic_name": "hành vi · Điều 377",
   "topic_keywords": [
-    "Quyết định tuyên bố một người mất năng lực hành vi dân sự, bị hạn chế năng lực hành vi…",
+    "Tuyên bố mất năng lực hành vi hoặc hạn chế năng lực dân sự",
     "hành vi · Điều 377"
   ]
 }

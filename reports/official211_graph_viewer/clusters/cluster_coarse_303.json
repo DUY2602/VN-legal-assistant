@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_303",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo…",
-  "naming_reason": "Tiêu đề điều khoản tiêu biểu: DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA (Ban hành kèm theo Thông tư số 16 /201 9/TT-BTTTT ngày 05 thá ng 12 năm 2019 của Bộ trưởng Bộ Thông tin và Truyền thông); thuộc văn bản về Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực… (16/2019/TT-BTTTT).",
+  "topic_name": "DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA (Ban hành kèm theo Thông tư số 16 /201 9/TT-BTTTT ngày 05 thá ng 12 năm 2019 của Bộ trưởng Bộ Thông tin và Truyền thông); thuộc văn bản về Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực… (16/2019/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "Thông tư số 16/2019/TT-BTTTT Quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo mô hình ký sô trên thiết bị di động và ký số từ xa — Nội dung cùng văn bản · Điều 1",
   "topic_keywords": [
-    "Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo…",
+    "DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA",
     "Thông tư số 16/2019/TT-BTTTT Quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo mô hình ký sô trên thiết bị di động và ký số từ xa — Nội dung cùng văn bản · Điều 1"
   ]
 }

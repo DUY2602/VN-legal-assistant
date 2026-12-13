@@ -5023,10 +5023,10 @@
   ],
   "snapshot_artifact": {
     "path": "reports/official211_graph_viewer/graph_snapshot.json.gz",
-    "compressed_bytes": 9423704,
-    "compressed_sha256": "f5babf25918cd6800a61682681d4332031e7f13c3687eef920a7c0677664b77d",
-    "payload_bytes": 73599174,
-    "payload_sha256": "871e0f00480ebb6ad42748dba93eddd505722f26dff396577ae31947858dc588",
+    "compressed_bytes": 9424994,
+    "compressed_sha256": "8d9bc6770f2709de56ffb91fc085cff9bb6021a9a5c63827d14227bc9b70545d",
+    "payload_bytes": 73619124,
+    "payload_sha256": "79d70fb3ac762716ccb47e266b1d060627be1786ebf74ba8b564f762f11f759d",
     "compression": "gzip level 9, deterministic timestamp"
   },
   "presentation_cleanup": {

@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_426",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_47",
-  "topic_name": "Dữ liệu và yêu cầu về hiệu năng hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà…",
-  "naming_reason": "Chủ đề dữ liệu; tiêu đề thành viên: YÊU CẦU VỀ HIỆU NĂNG HỆ THỐNG TIẾP NHẬN, TỔNG HỢP DỮ LIỆU PHỤC VỤ QUẢN LÝ NHÀ NƯỚC VỀ GIAO DỊCH ĐIỆN TỬ CỦA CƠ QUAN NHÀ NƯỚC; văn bản nguồn 20/2023/QH15; 12/2025/TT-BKHCN.",
+  "topic_name": "YÊU CẦU VỀ HIỆU NĂNG HỆ THỐNG TIẾP NHẬN, TỔNG HỢP DỮ LIỆU PHỤC VỤ QUẢN LÝ NHÀ NƯỚC VỀ GIAO DỊCH ĐIỆN TỬ CỦA CƠ QUAN NHÀ NƯỚC",
+  "naming_reason": "Chủ đề dữ liệu; tiêu đề thành viên: YÊU CẦU VỀ HIỆU NĂNG HỆ THỐNG TIẾP NHẬN, TỔNG HỢP DỮ LIỆU PHỤC VỤ QUẢN LÝ NHÀ NƯỚC VỀ GIAO DỊCH ĐIỆN TỬ CỦA CƠ QUAN NHÀ NƯỚC; văn bản nguồn 20/2023/QH15; 12/2025/TT-BKHCN. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 3,
@@ -85,7 +85,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
   "source_topic_name": "dữ liệu · CHÍNH PHỦ",
   "topic_keywords": [
-    "Dữ liệu và yêu cầu về hiệu năng hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà…",
+    "YÊU CẦU VỀ HIỆU NĂNG HỆ THỐNG TIẾP NHẬN, TỔNG HỢP DỮ LIỆU PHỤC VỤ QUẢN LÝ NHÀ NƯỚC VỀ GIAO DỊCH ĐIỆN TỬ CỦA CƠ QUAN NHÀ NƯỚC",
     "dữ liệu · CHÍNH PHỦ",
     "dữ liệu",
     "CHÍNH PHỦ"

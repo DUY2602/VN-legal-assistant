@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_205",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Quản lý website thương mại điện tử: điều khoản sửa đổi, bãi bỏ — 41/VBHN-bct, điều 8…",
-  "naming_reason": "Tên lấy từ chủ đề văn bản và tiêu đề thành viên 41/VBHN-BCT: (được bãi bỏ). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 41/VBHN-BCT, Điều 8, 10, 13, 17.",
+  "topic_name": "được bãi bỏ",
+  "naming_reason": "Tên lấy từ chủ đề văn bản và tiêu đề thành viên 41/VBHN-BCT: (được bãi bỏ). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 41/VBHN-BCT, Điều 8, 10, 13, 17. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 5,
@@ -87,7 +87,7 @@
   ],
   "source_topic_name": "bãi bỏ · Điều 8",
   "topic_keywords": [
-    "Quản lý website thương mại điện tử: điều khoản sửa đổi, bãi bỏ — 41/VBHN-bct, điều 8…",
+    "được bãi bỏ",
     "bãi bỏ · Điều 8"
   ]
 }

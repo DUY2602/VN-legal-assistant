@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_352",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Trách nhiệm của cơ quan đại diện ngoại giao việt nam ở nước ngoài đối với hoạt động…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ; văn bản nguồn: 07/2017/QH14.",
+  "topic_name": "Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ; văn bản nguồn: 07/2017/QH14. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "giao công nghệ · Điều 34",
   "topic_keywords": [
-    "Trách nhiệm của cơ quan đại diện ngoại giao việt nam ở nước ngoài đối với hoạt động…",
+    "Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ",
     "giao công nghệ · Điều 34"
   ]
 }

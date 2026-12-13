@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_613",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_10",
-  "topic_name": "Xử phạt vi phạm hành chính trong khoa học, công nghệ và chuyển giao… — cụm 613",
-  "naming_reason": "Tên rút từ phạm vi điều chỉnh của văn bản thành viên về xử phạt và chuyển giao công nghệ. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 20/2015/TT-BKHCN, Điều 2–3. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Xử phạt vi phạm hành chính trong khoa học và công nghệ",
+  "naming_reason": "Tên rút từ phạm vi điều chỉnh của văn bản thành viên về xử phạt và chuyển giao công nghệ. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 20/2015/TT-BKHCN, Điều 2–3. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 2,
@@ -60,7 +60,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
   "source_topic_name": "CHÍNH PHỦ · Điều 2",
   "topic_keywords": [
-    "Xử phạt vi phạm hành chính trong khoa học, công nghệ và chuyển giao… — cụm 613",
+    "Xử phạt vi phạm hành chính trong khoa học và công nghệ",
     "CHÍNH PHỦ · Điều 2",
     "CHÍNH PHỦ"
   ]

@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_168",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Ban hành kèm theo thông tư này danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Thông tư này Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước (sau đây gọi là Danh mục); văn bản nguồn: 39/2017/TT-BTTTT.",
+  "topic_name": "Danh mục tiêu chuẩn kỹ thuật ứng dụng CNTT trong cơ quan nhà nước",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Thông tư này Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước (sau đây gọi là Danh mục); văn bản nguồn: 39/2017/TT-BTTTT. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 6,
@@ -95,7 +95,7 @@
   ],
   "source_topic_name": "cơ quan · Điều 1",
   "topic_keywords": [
-    "Ban hành kèm theo thông tư này danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông…",
+    "Danh mục tiêu chuẩn kỹ thuật ứng dụng CNTT trong cơ quan nhà nước",
     "cơ quan · Điều 1"
   ]
 }

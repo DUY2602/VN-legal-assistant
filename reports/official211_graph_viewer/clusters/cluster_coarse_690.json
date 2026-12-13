@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_690",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục…",
-  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự; thuộc văn bản về Một số điều của luật an ninh mạng thuộc phạm vi quản lý của bộ quốc… (343/2026/NĐ-CP).",
+  "topic_name": "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự; thuộc văn bản về Một số điều của luật an ninh mạng thuộc phạm vi quản lý của bộ quốc… (343/2026/NĐ-CP). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 1,
@@ -33,7 +33,7 @@
   ],
   "source_topic_name": "Nghị định số 343/2026/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU CỦA LUẬT AN NINH MẠNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG VÀ NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG — Chương III · Điều 28",
   "topic_keywords": [
-    "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục…",
+    "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự",
     "Nghị định số 343/2026/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU CỦA LUẬT AN NINH MẠNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG VÀ NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG — Chương III · Điều 28"
   ]
 }

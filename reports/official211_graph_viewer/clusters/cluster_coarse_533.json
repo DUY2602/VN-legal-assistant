@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_533",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn; văn bản nguồn: 07/2017/QH14.",
+  "topic_name": "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn; văn bản nguồn: 07/2017/QH14. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [],
   "member_count": 2,
@@ -52,7 +52,7 @@
   ],
   "source_topic_name": "khó khăn · Điều 45",
   "topic_keywords": [
-    "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
+    "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn",
     "khó khăn · Điều 45"
   ]
 }

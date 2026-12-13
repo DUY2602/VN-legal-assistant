@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_247",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Ban hành kèm theo quyết định này \"mẫu hợp đồng nghiên cứu khoa học và phát triển công…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Quyết định này \"Mẫu hợp đồng nghiên cứu khoa học và phát triển công nghệ\" và \"Mẫu báo cáo định kỳ\" để thực hiện các đề tài, dự án khoa học và công nghệ thuộc các Chương trình khoa học và công nghệ trọng điểm cấp nhà nước; văn bản nguồn: 293/QĐ-BKHCN.",
+  "topic_name": "Biểu mẫu hợp đồng nghiên cứu khoa học và báo cáo định kỳ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Quyết định này \"Mẫu hợp đồng nghiên cứu khoa học và phát triển công nghệ\" và \"Mẫu báo cáo định kỳ\" để thực hiện các đề tài, dự án khoa học và công nghệ thuộc các Chương trình khoa học và công nghệ trọng điểm cấp nhà nước; văn bản nguồn: 293/QĐ-BKHCN. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 4,
@@ -79,7 +79,7 @@
   ],
   "source_topic_name": "khoa học và · Điều 1",
   "topic_keywords": [
-    "Ban hành kèm theo quyết định này \"mẫu hợp đồng nghiên cứu khoa học và phát triển công…",
+    "Biểu mẫu hợp đồng nghiên cứu khoa học và báo cáo định kỳ",
     "khoa học và · Điều 1"
   ]
 }

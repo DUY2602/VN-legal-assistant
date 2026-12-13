@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_350",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại điều 4 nghị định…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại Điều 4 Nghị định 99/2013/NĐ-CP; văn bản nguồn: 11/2015/TT-BKHCN.",
+  "topic_name": "Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại Điều 4 Nghị định 99/2013/NĐ-CP",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại Điều 4 Nghị định 99/2013/NĐ-CP; văn bản nguồn: 11/2015/TT-BKHCN. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "1. Bản quyền / SHTT / phần mềm",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "vi phạm · Điều 3",
   "topic_keywords": [
-    "Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại điều 4 nghị định…",
+    "Xác định giá trị hàng hóa, dịch vụ vi phạm theo quy định tại Điều 4 Nghị định 99/2013/NĐ-CP",
     "vi phạm · Điều 3"
   ]
 }

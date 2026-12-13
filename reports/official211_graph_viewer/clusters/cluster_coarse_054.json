@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_054",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_10",
-  "topic_name": "Sửa đổi, bổ sung một số thông tư của bộ trưởng bộ công thương về thủ… — cụm 054",
-  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; 186/2026/NĐ-CP; đối chiếu tiêu đề thành viên: Bãi bỏ, sửa đổi, bổ sung một số điều của Thông tư số 60/2014/TT-BCT ngày 27 tháng 12 năm 2014 của Bộ trưởng Bộ Công Thương quy định chi tiết một số Điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 2, 3, 4. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "topic_name": "Sửa đổi quy định về sản xuất, kinh doanh rượu",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; 186/2026/NĐ-CP; đối chiếu tiêu đề thành viên: Bãi bỏ, sửa đổi, bổ sung một số điều của Thông tư số 60/2014/TT-BCT ngày 27 tháng 12 năm 2014 của Bộ trưởng Bộ Công Thương quy định chi tiết một số Điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 2, 3, 4. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
   "related_zones": [
     "2. Hợp đồng / dân sự / thương mại / tranh chấp",
@@ -224,7 +224,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
   "source_topic_name": "số điều · CHÍNH PHỦ",
   "topic_keywords": [
-    "Sửa đổi, bổ sung một số thông tư của bộ trưởng bộ công thương về thủ… — cụm 054",
+    "Sửa đổi quy định về sản xuất, kinh doanh rượu",
     "số điều · CHÍNH PHỦ",
     "CHÍNH PHỦ",
     "Bộ Công Thương",

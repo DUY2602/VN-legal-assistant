@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_332",
   "level": "shelf",
   "parent_cluster_id": null,
-  "topic_name": "Áp dụng luật đối với các trung tâm trọng tài được thành lập trước ngày luật này có hiệu…",
-  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực; văn bản nguồn: 54/2010/QH12.",
+  "topic_name": "Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực; văn bản nguồn: 54/2010/QH12. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 3,
@@ -71,7 +71,7 @@
   ],
   "source_topic_name": "hiệu lực · Điều 80",
   "topic_keywords": [
-    "Áp dụng luật đối với các trung tâm trọng tài được thành lập trước ngày luật này có hiệu…",
+    "Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực",
     "hiệu lực · Điều 80"
   ]
 }

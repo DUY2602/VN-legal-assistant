@@ -2,8 +2,8 @@
   "cluster_id": "cluster_coarse_577",
   "level": "compartment",
   "parent_cluster_id": "parent_shelf_10",
-  "topic_name": "Kinh doanh và danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh…",
-  "naming_reason": "Chủ đề kinh doanh; tiêu đề thành viên: Danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh doanh có điều kiện; văn bản nguồn 59/2006/NĐ-CP.",
+  "topic_name": "Danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh doanh có điều kiện",
+  "naming_reason": "Chủ đề kinh doanh; tiêu đề thành viên: Danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh doanh có điều kiện; văn bản nguồn 59/2006/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
   "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
   "related_zones": [],
   "member_count": 2,
@@ -66,7 +66,7 @@
   "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
   "source_topic_name": "kinh doanh · CHÍNH PHỦ",
   "topic_keywords": [
-    "Kinh doanh và danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh…",
+    "Danh mục hàng hóa, dịch vụ cấm kinh doanh, bạn chế kinh doanh và kinh doanh có điều kiện",
     "kinh doanh · CHÍNH PHỦ",
     "CHÍNH PHỦ",
     "Trong trường hợp cần thiết, Bộ trưởng Bộ Thương mại trình Chính phủ bổ sung, sửa đổi các dan"
