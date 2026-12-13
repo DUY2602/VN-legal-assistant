@@ -993,6 +993,7 @@
   }
 
   function buildGraph(data) {
+    window.__GRAPH_SNAPSHOT__ = data;
     state.raw = data;
     state.docsByVbplId.clear();
     state.nodes = [];
