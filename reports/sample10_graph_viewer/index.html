@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VN Legal GraphRAG — Sample 10 Interactive Knowledge Graph</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafd;
+      --border: #dce3ef;
+      --border-strong: #c0cbe0;
+      --text: #141e30;
+      --text-muted: #58657d;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --err: #b91c1c;
+      --err-bg: #fee2e2;
+      --mark-bg: #fde047;
+      --mark-border: #ca8a04;
+      --z1: #2563eb;
+      --z2: #059669;
+      --z3: #d97706;
+      --radius: 8px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--text);
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+      z-index: 10;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .verif-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .pill strong { color: var(--text); }
+    .pill.ok {
+      background: var(--ok-bg);
+      border-color: #86efac;
+      color: var(--ok);
+    }
+    .pill.ok strong { color: var(--ok); }
+    .pill.warn {
+      background: var(--warn-bg);
+      border-color: #fcd34d;
+      color: var(--warn);
+    }
+
+    /* Toolbar */
+    .toolbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 7px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      z-index: 9;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 380px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 6px 10px 6px 28px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-family: var(--sans);
+      background: var(--surface-alt);
+      color: var(--text);
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--primary);
+      background: var(--surface);
+      box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.12);
+    }
+    .search-icon {
+      position: absolute;
+      left: 9px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 12px;
+      pointer-events: none;
+    }
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
+      max-height: 280px;
+      overflow-y: auto;
+      z-index: 50;
+      display: none;
+    }
+    .search-dropdown.open { display: block; }
+    .search-item {
+      padding: 7px 10px;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .search-item:last-child { border-bottom: none; }
+    .search-item:hover { background: var(--primary-soft); }
+    .search-item-title {
+      font-weight: 600;
+      font-size: 12px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .search-item-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    select.ctrl, button.ctrl {
+      padding: 5px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
+      font-family: var(--sans);
+      cursor: pointer;
+    }
+    button.ctrl:hover { background: var(--surface-alt); }
+    button.ctrl.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    button.ctrl.primary:hover { background: #1e40af; }
+
+    .file-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 9px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface-alt);
+      font-size: 12px;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .file-label:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .file-label input { display: none; }
+
+    /* Fallback banner */
+    .fallback-banner {
+      display: none;
+      background: var(--warn-bg);
+      border-bottom: 1px solid #fcd34d;
+      padding: 8px 14px;
+      font-size: 12.5px;
+      color: var(--warn);
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .fallback-banner.show { display: flex; }
+
+    /* Main Workspace */
+    .workspace {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      position: relative;
+    }
+
+    .canvas-pane {
+      flex: 1;
+      position: relative;
+      background: #f8fafc;
+      overflow: hidden;
+      min-width: 0;
+    }
+    canvas#graphCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    canvas#graphCanvas.dragging { cursor: grabbing; }
+    canvas#graphCanvas.pointer { cursor: pointer; }
+
+    /* Floating Zone Header Badges / Controls */
+    .canvas-controls {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 5;
+    }
+    .canvas-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+    .canvas-btn:hover { background: var(--surface); border-color: var(--primary); color: var(--primary); }
+    .canvas-btn.text-btn {
+      width: auto;
+      padding: 0 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .canvas-stats {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+      pointer-events: none;
+    }
+
+    /* Legend */
+    .legend {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 11px;
+      max-width: 350px;
+      font-size: 11px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      z-index: 5;
+    }
+    .legend-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      margin-bottom: 6px;
+      cursor: pointer;
+    }
+    .legend-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 12px;
+    }
+    .legend.collapsed .legend-body { display: none; }
+    .legend.collapsed .legend-head { margin-bottom: 0; }
+    .leg-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .leg-swatch {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .leg-line {
+      width: 18px;
+      height: 3px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    /* Tooltip */
+    .tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(15, 23, 42, 0.92);
+      color: #ffffff;
+      padding: 6px 9px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      max-width: 280px;
+      z-index: 20;
+      display: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .tooltip-sub {
+      font-size: 10.5px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    /* Detail Side Panel */
+    .detail-panel {
+      width: 390px;
+      max-width: 45vw;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      z-index: 6;
+    }
+    .detail-panel.empty {
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+    .detail-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+      flex-shrink: 0;
+    }
+    .detail-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 6px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .badge-doc { background: #dbeafe; color: #1e40af; }
+    .badge-art { background: #e0e7ff; color: #3730a3; }
+    .badge-ent { background: #fce7f3; color: #9d174d; }
+    .badge-edge { background: #fef3c7; color: #92400e; }
+    .badge-z1 { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .badge-z2 { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .badge-z3 { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+
+    .detail-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin: 0;
+      word-break: break-word;
+    }
+    .detail-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .kv-grid {
+      display: grid;
+      grid-template-columns: 105px 1fr;
+      gap: 5px 8px;
+      font-size: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 9px 10px;
+    }
+    .kv-k { color: var(--text-muted); font-weight: 600; }
+    .kv-v { word-break: break-word; }
+    .meta-code {
+      font-family: var(--mono);
+      font-size: 11px;
+      background: #eef2f7;
+      padding: 1px 4px;
+      border-radius: 4px;
+      word-break: break-all;
+    }
+
+    .evidence-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: var(--radius);
+      padding: 9px 10px;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .evidence-box-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #92400e;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+    }
+
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .link-item {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 9px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.12s, background 0.12s;
+    }
+    .link-item:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .link-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    .link-item-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .mini-btn {
+      padding: 2px 6px;
+      font-size: 10.5px;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      background: #ffffff;
+      border-radius: 4px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .mini-btn:hover { background: var(--primary); color: #ffffff; }
+
+    /* Internal Document Viewer Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 960px;
+      max-width: 96vw;
+      height: 88vh;
+      background: var(--surface);
+      border-radius: 10px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-head {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin: 0 0 4px 0;
+    }
+    .modal-meta {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .modal-evidence-bar {
+      padding: 8px 16px;
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .doc-text-container {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 22px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: #ffffff;
+    }
+    mark.evidence-mark {
+      background: var(--mark-bg);
+      border: 1px solid var(--mark-border);
+      border-radius: 3px;
+      padding: 1px 2px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+<div class="app">
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">VN Legal GraphRAG — Sample 10 Knowledge Graph</span>
+      <span class="brand-sub">Offline Static Viewer</span>
+    </div>
+    <div class="verif-bar" id="verifBar">
+      <span class="pill">Docs: <strong id="statDocs">-</strong></span>
+      <span class="pill">Relations: <strong id="statRels">-</strong></span>
+      <span class="pill">Entities: <strong id="statEnts">-</strong></span>
+      <span class="pill">Triples: <strong id="statTriples">-</strong></span>
+      <span class="pill ok">Pending: <strong id="statPending">-</strong></span>
+      <span class="pill">snapshot_at: <strong id="statSnapshot">-</strong></span>
+    </div>
+  </header>
+
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <div class="search-wrap">
+      <span class="search-icon">&#128269;</span>
+      <input type="text" id="searchInput" class="search-input" placeholder="Tìm Số ký hiệu, Tên văn bản, Điều/Khoản, Thực thể..." autocomplete="off" />
+      <div id="searchDropdown" class="search-dropdown"></div>
+    </div>
+
+    <select id="zoneFilter" class="ctrl" title="Lọc theo vùng miền">
+      <option value="all">Tất cả 3 vùng (Domain Zones)</option>
+      <option value="1">1. Phần mềm &amp; SHTT</option>
+      <option value="2">2. Hợp đồng &amp; Thương mại</option>
+      <option value="3">3. Công nghệ &amp; Dữ liệu</option>
+    </select>
+
+    <select id="nodeTypeFilter" class="ctrl" title="Lọc theo loại nút">
+      <option value="all">Tất cả loại nút</option>
+      <option value="document">Văn bản (document)</option>
+      <option value="article_clause">Điều / Khoản (article/clause)</option>
+      <option value="entity">Thực thể (entity)</option>
+    </select>
+
+    <select id="relTypeFilter" class="ctrl" title="Lọc theo loại quan hệ">
+      <option value="all">Tất cả quan hệ (Edges)</option>
+      <optgroup label="Quan hệ văn bản / Điều">
+        <option value="amends">amends (sửa đổi)</option>
+        <option value="supplements">supplements (bổ sung)</option>
+        <option value="supersedes">supersedes (thay thế)</option>
+        <option value="guides">guides (hướng dẫn)</option>
+        <option value="refers_to">refers_to (dẫn chiếu)</option>
+        <option value="defines">defines (định nghĩa)</option>
+        <option value="sanctions">sanctions (chế tài)</option>
+      </optgroup>
+      <optgroup label="Bộ ba thực thể (Triples)">
+        <option value="có_quyền">có_quyền</option>
+        <option value="có_nghĩa_vụ">có_nghĩa_vụ</option>
+        <option value="bị_cấm">bị_cấm</option>
+        <option value="được_phép">được_phép</option>
+        <option value="quản_lý">quản_lý</option>
+        <option value="chuyển_giao">chuyển_giao</option>
+        <option value="bồi_thường">bồi_thường</option>
+      </optgroup>
+      <optgroup label="Cấu trúc &amp; Xuất hiện">
+        <option value="contains">contains (chứa Điều/Khoản)</option>
+        <option value="mentions">mentions (thực thể xuất hiện)</option>
+      </optgroup>
+    </select>
+
+    <button id="btnFocusToggle" class="ctrl" title="Chỉ hiện nút lân cận của nút đang chọn">Lân cận: Tắt</button>
+    <button id="btnResetFilters" class="ctrl">Đặt lại lọc</button>
+
+    <label class="file-label" title="Mở graph_snapshot.json thủ công">
+      &#128194; Chọn JSON
+      <input type="file" id="fileInput" accept=".json,application/json" />
+    </label>
+  </div>
+
+  <!-- file:// fallback banner -->
+  <div id="fallbackBanner" class="fallback-banner">
+    <span>Không thể tự động <code>fetch('graph_snapshot.json')</code> (thường do mở trực tiếp qua <code>file://</code>). Vui lòng chọn tệp <strong>reports/sample10_graph_viewer/graph_snapshot.json</strong> thủ công.</span>
+    <label class="ctrl primary" style="cursor:pointer;">
+      Chọn graph_snapshot.json
+      <input type="file" id="fileInputBanner" accept=".json,application/json" style="display:none;" />
+    </label>
+  </div>
+
+  <!-- Workspace -->
+  <div class="workspace">
+    <div class="canvas-pane" id="canvasPane">
+      <canvas id="graphCanvas"></canvas>
+
+      <div class="canvas-stats" id="canvasStats">Đang tải dữ liệu đồ thị...</div>
+
+      <div class="canvas-controls">
+        <button class="canvas-btn" id="btnZoomIn" title="Phóng to">+</button>
+        <button class="canvas-btn" id="btnZoomOut" title="Thu nhỏ">&minus;</button>
+        <button class="canvas-btn text-btn" id="btnFit" title="Căn vừa màn hình">Fit</button>
+        <button class="canvas-btn text-btn" id="btnRelayout" title="Sắp xếp lại bố cục">Reset</button>
+      </div>
+
+      <div class="legend" id="legendBox">
+        <div class="legend-head" id="legendToggle">
+          <span>Chú giải đồ thị (Legend)</span>
+          <span id="legendArrow">&#9662;</span>
+        </div>
+        <div class="legend-body">
+          <div class="leg-item"><span class="leg-swatch"><svg width="12" height="12"><polygon points="6,1 11,3.5 11,8.5 6,11 1,8.5 1,3.5" fill="#2563eb"/></svg></span> Văn bản (document)</div>
+          <div class="leg-item"><span class="leg-swatch"><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="#6366f1"/></svg></span> Điều (article)</div>
+          <div class="leg-item"><span class="leg-swatch"><svg width="12" height="12"><polygon points="6,1 11,6 6,11 1,6" fill="#0ea5e9"/></svg></span> Khoản / Mục (clause)</div>
+          <div class="leg-item"><span class="leg-swatch"><svg width="12" height="12"><polygon points="6,1 11,10 1,10" fill="#ec4899"/></svg></span> Thực thể (entity)</div>
+
+          <div class="leg-item"><span class="leg-line" style="background:#94a3b8;"></span> contains (cấu trúc)</div>
+          <div class="leg-item"><span class="leg-line" style="background:#dc2626;"></span> amends / supersedes</div>
+          <div class="leg-item"><span class="leg-line" style="background:#ea580c;"></span> sanctions (chế tài)</div>
+          <div class="leg-item"><span class="leg-line" style="background:#2563eb;"></span> refers_to / guides</div>
+          <div class="leg-item"><span class="leg-line" style="background:#059669;"></span> defines / supplements</div>
+          <div class="leg-item"><span class="leg-line" style="background:#9333ea;"></span> Entity Triples</div>
+          <div class="leg-item"><span class="leg-line" style="background:#cbd5e1; border-top:1px dashed #64748b;"></span> mentions (xuất hiện)</div>
+        </div>
+      </div>
+
+      <div class="tooltip" id="tooltip"></div>
+    </div>
+
+    <!-- Detail Side Panel -->
+    <aside class="detail-panel empty" id="detailPanel">
+      <div>
+        <div style="font-size:28px; margin-bottom:8px;">&#128300;</div>
+        <div style="font-weight:700; font-size:14px; color:var(--text); margin-bottom:6px;">Chọn một nút hoặc cạnh trên đồ thị</div>
+        <div style="font-size:12px; line-height:1.5;">
+          Nhấn vào <strong>Văn bản</strong>, <strong>Điều/Khoản</strong>, <strong>Thực thể</strong> hoặc <strong>Quan hệ</strong> để xem chi tiết, các liên kết kết nối và mở trình xem văn bản nội bộ có tô sáng bằng chứng nguyên văn.
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- Internal Document Viewer Modal -->
+<div class="modal-backdrop" id="docModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h3 class="modal-title" id="modalDocTitle">Văn bản pháp luật</h3>
+        <div class="modal-meta" id="modalDocMeta"></div>
+      </div>
+      <div style="display:flex; gap:8px; flex-shrink:0;">
+        <button class="ctrl" id="btnScrollToMark">Cuộn tới bằng chứng</button>
+        <button class="ctrl primary" id="btnCloseModal">Đóng</button>
+      </div>
+    </div>
+    <div class="modal-evidence-bar" id="modalEvidenceBar"></div>
+    <div class="doc-text-container" id="modalDocText"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Domain zone configuration
+  const ZONES = {
+    1: {
+      id: 1,
+      short: "Phần mềm & SHTT",
+      match: "1.",
+      color: "#2563eb",
+      bg: "rgba(37, 99, 235, 0.055)",
+      border: "rgba(37, 99, 235, 0.30)",
+      cx: -680,
+      cy: -360,
+      rx: 560,
+      ry: 440
+    },
+    2: {
+      id: 2,
+      short: "Hợp đồng & Thương mại",
+      match: "2.",
+      color: "#059669",
+      bg: "rgba(5, 150, 105, 0.055)",
+      border: "rgba(5, 150, 105, 0.30)",
+      cx: 680,
+      cy: -360,
+      rx: 560,
+      ry: 440
+    },
+    3: {
+      id: 3,
+      short: "Công nghệ & Dữ liệu",
+      match: "3.",
+      color: "#d97706",
+      bg: "rgba(217, 119, 6, 0.055)",
+      border: "rgba(217, 119, 6, 0.30)",
+      cx: 0,
+      cy: 480,
+      rx: 640,
+      ry: 420
+    }
+  };
+
+  const EDGE_COLORS = {
+    contains: "#94a3b8",
+    amends: "#dc2626",
+    supersedes: "#b91c1c",
+    supplements: "#10b981",
+    guides: "#0284c7",
+    refers_to: "#2563eb",
+    defines: "#059669",
+    sanctions: "#ea580c",
+    mentions: "#cbd5e1",
+    triple: "#9333ea"
+  };
+
+  const state = {
+    raw: null,
+    docsByVbplId: new Map(),
+    nodes: [],
+    nodesById: new Map(),
+    edges: [],
+    edgesByNode: new Map(),
+    visibleNodes: [],
+    visibleEdges: [],
+    selectedNodeId: null,
+    selectedEdgeId: null,
+    hoveredNodeId: null,
+    hoveredEdgeId: null,
+    focusNeighborhood: false,
+    filters: {
+      zone: "all",
+      nodeType: "all",
+      relType: "all",
+      search: ""
+    },
+    camera: { x: 0, y: 0, scale: 0.48 },
+    drag: { active: false, mode: null, nodeId: null, startX: 0, startY: 0, moved: false }
+  };
+
+  // DOM elements
+  const canvas = document.getElementById("graphCanvas");
+  const ctx = canvas.getContext("2d");
+  const canvasPane = document.getElementById("canvasPane");
+  const tooltip = document.getElementById("tooltip");
+  const detailPanel = document.getElementById("detailPanel");
+  const searchInput = document.getElementById("searchInput");
+  const searchDropdown = document.getElementById("searchDropdown");
+  const zoneFilter = document.getElementById("zoneFilter");
+  const nodeTypeFilter = document.getElementById("nodeTypeFilter");
+  const relTypeFilter = document.getElementById("relTypeFilter");
+  const btnFocusToggle = document.getElementById("btnFocusToggle");
+  const btnResetFilters = document.getElementById("btnResetFilters");
+  const fallbackBanner = document.getElementById("fallbackBanner");
+  const canvasStats = document.getElementById("canvasStats");
+  const docModal = document.getElementById("docModal");
+
+  function zoneIdFromLabel(label) {
+    if (!label) return 3;
+    if (label.startsWith("1.")) return 1;
+    if (label.startsWith("2.")) return 2;
+    return 3;
+  }
+
+  function escapeHtml(str) {
+    if (str == null) return "";
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  // Deterministic PRNG for clean repeatable layout
+  function hashFloat(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return ((h >>> 0) % 100000) / 100000;
+  }
+
+  function buildGraph(data) {
+    state.raw = data;
+    state.docsByVbplId.clear();
+    state.nodes = [];
+    state.nodesById.clear();
+    state.edges = [];
+    state.edgesByNode.clear();
+
+    // Topbar stats
+    const sum = data.summary || {};
+    document.getElementById("statDocs").textContent = sum.total_docs ?? (data.documents ? data.documents.length : 0);
+    document.getElementById("statRels").textContent = sum.total_relations ?? (data.relations ? data.relations.length : 0);
+    document.getElementById("statEnts").textContent = sum.total_entities ?? (data.entities ? data.entities.length : 0);
+    document.getElementById("statTriples").textContent = sum.total_triples ?? (data.triples ? data.triples.length : 0);
+    document.getElementById("statPending").textContent = sum.pending_verification_count ?? 0;
+    document.getElementById("statSnapshot").textContent = data.snapshot_at || "-";
+
+    // 1. Index documents & structure nodes
+    const docsByZone = { 1: [], 2: [], 3: [] };
+    for (const doc of (data.documents || [])) {
+      state.docsByVbplId.set(doc.vbpl_id, doc);
+      const zId = zoneIdFromLabel(doc.domain_label);
+      docsByZone[zId].push(doc);
+    }
+
+    // Place document hubs inside each zone
+    for (const zId of [1, 2, 3]) {
+      const z = ZONES[zId];
+      const zDocs = docsByZone[zId];
+      const count = zDocs.length || 1;
+      zDocs.forEach((doc, idx) => {
+        const angle = (idx / count) * Math.PI * 2 - Math.PI / 2;
+        const rad = count === 1 ? 0 : Math.min(z.rx, z.ry) * 0.45;
+        const docX = z.cx + Math.cos(angle) * rad;
+        const docY = z.cy + Math.sin(angle) * rad;
+
+        const docNodes = doc.nodes || [];
+        const subNodes = docNodes.filter(n => n.node_type !== "document");
+        const docNodeMeta = docNodes.find(n => n.node_type === "document");
+        const docNodeId = docNodeMeta ? docNodeMeta.node_id : ("doc:" + doc.vbpl_id);
+
+        addNode({
+          id: docNodeId,
+          kind: "document",
+          rawType: "document",
+          zoneId: zId,
+          label: doc.so_ky_hieu || doc.title,
+          title: doc.title,
+          vbpl_id: doc.vbpl_id,
+          so_ky_hieu: doc.so_ky_hieu,
+          span_start_char: 0,
+          span_end_char: doc.normalized_char_count || 0,
+          x: docX,
+          y: docY,
+          vx: 0,
+          vy: 0,
+          radius: 19,
+          searchText: `${doc.so_ky_hieu} ${doc.title} ${doc.doc_type || ""}`.toLowerCase(),
+          meta: doc
+        });
+
+        // Orbit article/clause nodes around their document hub
+        const subCount = subNodes.length || 1;
+        subNodes.forEach((sn, sIdx) => {
+          const ring = Math.floor(sIdx / 28);
+          const posInRing = sIdx % 28;
+          const itemsInRing = Math.min(28, subCount - ring * 28);
+          const sAng = (posInRing / itemsInRing) * Math.PI * 2 + ring * 0.35;
+          const sRad = 52 + ring * 28 + hashFloat(sn.node_id) * 10;
+          const sx = docX + Math.cos(sAng) * sRad;
+          const sy = docY + Math.sin(sAng) * sRad;
+          const isClause = sn.node_type === "clause" || sn.node_type === "point";
+
+          addNode({
+            id: sn.node_id,
+            kind: "article_clause",
+            rawType: sn.node_type,
+            zoneId: zId,
+            label: sn.label || sn.path,
+            title: sn.title || sn.label,
+            vbpl_id: doc.vbpl_id,
+            so_ky_hieu: doc.so_ky_hieu,
+            path: sn.path,
+            span_start_char: sn.span_start_char,
+            span_end_char: sn.span_end_char,
+            x: sx,
+            y: sy,
+            vx: 0,
+            vy: 0,
+            radius: isClause ? 5.5 : 7.5,
+            searchText: `${doc.so_ky_hieu} ${sn.label || ""} ${sn.title || ""} ${sn.path || ""}`.toLowerCase(),
+            meta: sn
+          });
+
+          const parentId = state.nodesById.has(sn.parent_node_id) ? sn.parent_node_id : docNodeId;
+          addEdge({
+            id: "contains:" + sn.node_id,
+            edgeType: "contains",
+            edgeGroup: "contains",
+            source: parentId,
+            target: sn.node_id,
+            zoneId: zId,
+            label: "contains",
+            vbpl_id: doc.vbpl_id,
+            so_ky_hieu: doc.so_ky_hieu,
+            evidence_start: sn.span_start_char,
+            evidence_end: sn.span_end_char,
+            evidence_text: sn.title || sn.label,
+            meta: sn
+          });
+        });
+      });
+    }
+
+    // 2. Add entity nodes
+    const entsByZone = { 1: [], 2: [], 3: [] };
+    for (const ent of (data.entities || [])) {
+      const primaryDomain = (ent.domain_labels && ent.domain_labels[0]) || "";
+      const zId = zoneIdFromLabel(primaryDomain);
+      entsByZone[zId].push(ent);
+    }
+
+    for (const zId of [1, 2, 3]) {
+      const z = ZONES[zId];
+      const list = entsByZone[zId];
+      list.forEach((ent, idx) => {
+        // Golden angle spiral in outer band of zone
+        const t = (idx + 1) / (list.length + 1);
+        const angle = idx * 2.39996323;
+        const rNorm = 0.35 + 0.62 * Math.sqrt(t);
+        const ex = z.cx + Math.cos(angle) * z.rx * rNorm;
+        const ey = z.cy + Math.sin(angle) * z.ry * rNorm;
+        const mCount = ent.mention_count || 1;
+        const radius = Math.min(13, 5.5 + Math.log2(mCount + 1) * 1.3);
+
+        addNode({
+          id: ent.entity_id,
+          kind: "entity",
+          rawType: ent.entity_type || "entity",
+          zoneId: zId,
+          label: ent.canonical_name,
+          title: `${ent.canonical_name} (${ent.entity_type})`,
+          vbpl_id: (ent.vbpl_ids && ent.vbpl_ids[0]) || null,
+          x: ex,
+          y: ey,
+          vx: 0,
+          vy: 0,
+          radius: radius,
+          searchText: `${ent.canonical_name} ${ent.entity_type || ""} ${(ent.aliases || []).join(" ")}`.toLowerCase(),
+          meta: ent
+        });
+      });
+    }
+
+    // 3. Add relations (doc/article -> target_node_id or target_ref)
+    for (const rel of (data.relations || [])) {
+      if (!state.nodesById.has(rel.source_node_id)) continue;
+      let targetId = rel.target_node_id && state.nodesById.has(rel.target_node_id) ? rel.target_node_id : null;
+      if (!targetId) {
+        // Connect to a virtual or matched node? If target_ref matches an entity or doc, link; else create lightweight ref target or skip edge drawing if no target node
+        // Better: create a compact target node only if needed, OR link to doc node if same doc, so every relation is clickable!
+        // Let's check if target_ref matches a document so_ky_hieu
+        const docNode = state.nodes.find(n => n.kind === "document" && rel.target_ref && n.so_ky_hieu && rel.target_ref.includes(n.so_ky_hieu));
+        if (docNode) {
+          targetId = docNode.id;
+        } else {
+          // Link back to document hub of same vbpl_id if self-referential (like defines/sanctions) so it's visible on graph!
+          const doc = state.docsByVbplId.get(rel.vbpl_id);
+          const docMetaNode = doc && doc.nodes && doc.nodes.find(n => n.node_type === "document");
+          targetId = docMetaNode ? docMetaNode.node_id : rel.source_node_id;
+        }
+      }
+      addEdge({
+        id: "rel:" + rel.relation_id,
+        edgeType: rel.relation_type,
+        edgeGroup: "relation",
+        source: rel.source_node_id,
+        target: targetId,
+        zoneId: zoneIdFromLabel(rel.domain_label),
+        label: rel.relation_type + (rel.target_ref ? ` → ${rel.target_ref}` : ""),
+        vbpl_id: rel.vbpl_id,
+        so_ky_hieu: rel.so_ky_hieu,
+        source_node_path: rel.source_node_path,
+        evidence_start: rel.evidence_start,
+        evidence_end: rel.evidence_end,
+        evidence_text: rel.evidence_text,
+        evidence_sha256: rel.evidence_sha256,
+        meta: rel
+      });
+    }
+
+    // 4. Add entity-to-entity triples
+    for (const tri of (data.triples || [])) {
+      if (!state.nodesById.has(tri.subject_entity_id) || !state.nodesById.has(tri.object_entity_id)) continue;
+      addEdge({
+        id: "tri:" + tri.triple_id,
+        edgeType: tri.predicate,
+        edgeGroup: "triple",
+        source: tri.subject_entity_id,
+        target: tri.object_entity_id,
+        zoneId: zoneIdFromLabel(tri.domain_label),
+        label: tri.predicate,
+        vbpl_id: tri.vbpl_id,
+        so_ky_hieu: tri.so_ky_hieu,
+        source_node_id: tri.source_node_id,
+        evidence_start: tri.evidence_start,
+        evidence_end: tri.evidence_end,
+        evidence_text: tri.evidence_text,
+        evidence_sha256: tri.evidence_sha256,
+        meta: tri
+      });
+    }
+
+    // 5. Add entity mentions (article/clause -> entity), deduplicated per (node_id, entity_id)
+    const seenMentionPairs = new Set();
+    for (const ent of (data.entities || [])) {
+      for (const m of (ent.mentions || [])) {
+        if (!state.nodesById.has(m.node_id)) continue;
+        const pairKey = m.node_id + "|" + ent.entity_id;
+        if (seenMentionPairs.has(pairKey)) continue;
+        seenMentionPairs.add(pairKey);
+        addEdge({
+          id: "men:" + m.mention_id,
+          edgeType: "mentions",
+          edgeGroup: "mentions",
+          source: m.node_id,
+          target: ent.entity_id,
+          zoneId: zoneIdFromLabel(m.domain_label),
+          label: "mentions",
+          vbpl_id: m.vbpl_id,
+          so_ky_hieu: m.so_ky_hieu,
+          source_node_path: m.node_path,
+          evidence_start: m.evidence_start,
+          evidence_end: m.evidence_end,
+          evidence_text: m.evidence_text,
+          evidence_sha256: m.evidence_sha256,
+          meta: m
+        });
+      }
+    }
+
+    applyFilters();
+    fitView();
+  }
+
+  function addNode(node) {
+    state.nodes.push(node);
+    state.nodesById.set(node.id, node);
+    state.edgesByNode.set(node.id, []);
+  }
+
+  function addEdge(edge) {
+    state.edges.push(edge);
+    if (state.edgesByNode.has(edge.source)) state.edgesByNode.get(edge.source).push(edge);
+    if (edge.target !== edge.source && state.edgesByNode.has(edge.target)) state.edgesByNode.get(edge.target).push(edge);
+  }
+
+  function applyFilters() {
+    const zVal = state.filters.zone;
+    const ntVal = state.filters.nodeType;
+    const rtVal = state.filters.relType;
+    const q = state.filters.search.trim().toLowerCase();
+
+    // Neighborhood set if focus mode is active
+    let neighborSet = null;
+    if (state.focusNeighborhood && state.selectedNodeId) {
+      neighborSet = new Set([state.selectedNodeId]);
+      const adj = state.edgesByNode.get(state.selectedNodeId) || [];
+      for (const e of adj) {
+        neighborSet.add(e.source);
+        neighborSet.add(e.target);
+      }
+    }
+
+    const nodeAllowed = new Set();
+    const visNodes = [];
+    for (const n of state.nodes) {
+      if (zVal !== "all" && String(n.zoneId) !== zVal) continue;
+      if (ntVal !== "all" && n.kind !== ntVal) continue;
+      if (neighborSet && !neighborSet.has(n.id)) continue;
+      if (q && !n.searchText.includes(q)) continue;
+      nodeAllowed.add(n.id);
+      visNodes.push(n);
+    }
+
+    const visEdges = [];
+    for (const e of state.edges) {
+      if (rtVal !== "all" && e.edgeType !== rtVal) continue;
+      if (!nodeAllowed.has(e.source) || !nodeAllowed.has(e.target)) continue;
+      visEdges.push(e);
+    }
+
+    state.visibleNodes = visNodes;
+    state.visibleEdges = visEdges;
+
+    canvasStats.textContent = `Hiển thị: ${visNodes.length.toLocaleString()} nút • ${visEdges.length.toLocaleString()} cạnh`;
+    render();
+  }
+
+  // Coordinate transforms
+  function worldToScreen(wx, wy) {
+    const w = canvas.width / (window.devicePixelRatio || 1);
+    const h = canvas.height / (window.devicePixelRatio || 1);
+    return {
+      x: (wx - state.camera.x) * state.camera.scale + w / 2,
+      y: (wy - state.camera.y) * state.camera.scale + h / 2
+    };
+  }
+
+  function screenToWorld(sx, sy) {
+    const w = canvas.width / (window.devicePixelRatio || 1);
+    const h = canvas.height / (window.devicePixelRatio || 1);
+    return {
+      x: (sx - w / 2) / state.camera.scale + state.camera.x,
+      y: (sy - h / 2) / state.camera.scale + state.camera.y
+    };
+  }
+
+  function fitView() {
+    const w = canvasPane.clientWidth || 1000;
+    const h = canvasPane.clientHeight || 700;
+    const targetW = 2600;
+    const targetH = 1900;
+    state.camera.x = 0;
+    state.camera.y = 40;
+    state.camera.scale = Math.max(0.18, Math.min(w / targetW, h / targetH) * 0.92);
+    render();
+  }
+
+  function resizeCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    const w = canvasPane.clientWidth;
+    const h = canvasPane.clientHeight;
+    canvas.width = Math.floor(w * dpr);
+    canvas.height = Math.floor(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    render();
+  }
+
+  // Drawing helpers
+  function drawPolygon(cx, cy, r, sides, rotation) {
+    ctx.beginPath();
+    for (let i = 0; i < sides; i++) {
+      const a = rotation + (i / sides) * Math.PI * 2;
+      const px = cx + Math.cos(a) * r;
+      const py = cy + Math.sin(a) * r;
+      if (i === 0) ctx.moveTo(px, py);
+      else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+  }
+
+  function render() {
+    const w = canvasPane.clientWidth;
+    const h = canvasPane.clientHeight;
+    ctx.clearRect(0, 0, w, h);
+
+    ctx.save();
+    ctx.translate(w / 2, h / 2);
+    ctx.scale(state.camera.scale, state.camera.scale);
+    ctx.translate(-state.camera.x, -state.camera.y);
+
+    // 1. Draw 3 Colored Domain Zones
+    for (const zId of [1, 2, 3]) {
+      const z = ZONES[zId];
+      if (state.filters.zone !== "all" && String(zId) !== state.filters.zone) continue;
+      ctx.save();
+      ctx.beginPath();
+      ctx.ellipse(z.cx, z.cy, z.rx, z.ry, 0, 0, Math.PI * 2);
+      ctx.fillStyle = z.bg;
+      ctx.fill();
+      ctx.lineWidth = 2.5 / state.camera.scale;
+      ctx.strokeStyle = z.border;
+      ctx.setLineDash([10 / state.camera.scale, 6 / state.camera.scale]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Zone header label
+      ctx.fillStyle = z.color;
+      ctx.font = `700 ${Math.round(18 / Math.max(0.35, Math.min(1, state.camera.scale)))}px ${getComputedStyle(document.body).fontFamily}`;
+      ctx.textAlign = "center";
+      ctx.fillText(`Vùng ${zId}: ${z.short}`, z.cx, z.cy - z.ry + 28);
+      ctx.restore();
+    }
+
+    const activeNodeId = state.selectedNodeId || state.hoveredNodeId;
+    const activeNeighbors = new Set();
+    if (activeNodeId) {
+      activeNeighbors.add(activeNodeId);
+      for (const e of (state.edgesByNode.get(activeNodeId) || [])) {
+        activeNeighbors.add(e.source);
+        activeNeighbors.add(e.target);
+      }
+    }
+
+    // 2. Draw Edges
+    const scale = state.camera.scale;
+    for (const e of state.visibleEdges) {
+      // Skip faint mention edges when zoomed way out unless highlighted or filtered
+      const isSelected = e.id === state.selectedEdgeId || e.id === state.hoveredEdgeId;
+      const touchesActive = activeNodeId && (e.source === activeNodeId || e.target === activeNodeId);
+      if (e.edgeGroup === "mentions" && scale < 0.55 && !touchesActive && !isSelected && state.filters.relType !== "mentions") {
+        continue;
+      }
+
+      const s = state.nodesById.get(e.source);
+      const t = state.nodesById.get(e.target);
+      if (!s || !t || s === t) continue;
+
+      ctx.beginPath();
+      ctx.moveTo(s.x, s.y);
+      ctx.lineTo(t.x, t.y);
+
+      const baseColor = e.edgeGroup === "triple" ? EDGE_COLORS.triple : (EDGE_COLORS[e.edgeType] || "#64748b");
+      ctx.strokeStyle = baseColor;
+      if (isSelected || touchesActive) {
+        ctx.globalAlpha = 0.95;
+        ctx.lineWidth = (isSelected ? 3.2 : 2.0) / scale;
+      } else if (activeNodeId) {
+        ctx.globalAlpha = 0.08;
+        ctx.lineWidth = 0.8 / scale;
+      } else {
+        ctx.globalAlpha = e.edgeGroup === "mentions" ? 0.22 : (e.edgeGroup === "contains" ? 0.35 : 0.62);
+        ctx.lineWidth = (e.edgeGroup === "relation" || e.edgeGroup === "triple" ? 1.4 : 0.9) / scale;
+      }
+
+      if (e.edgeGroup === "mentions") {
+        ctx.setLineDash([4 / scale, 4 / scale]);
+      } else {
+        ctx.setLineDash([]);
+      }
+      ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    ctx.globalAlpha = 1;
+
+    // 3. Draw Nodes
+    for (const n of state.visibleNodes) {
+      const z = ZONES[n.zoneId];
+      const isSel = n.id === state.selectedNodeId;
+      const isHov = n.id === state.hoveredNodeId;
+      const dimmed = activeNodeId && !activeNeighbors.has(n.id);
+
+      ctx.globalAlpha = dimmed ? 0.16 : 1;
+
+      if (n.kind === "document") {
+        drawPolygon(n.x, n.y, n.radius, 6, Math.PI / 6);
+        ctx.fillStyle = z.color;
+        ctx.fill();
+        ctx.lineWidth = (isSel || isHov ? 3.5 : 2) / scale;
+        ctx.strokeStyle = isSel ? "#0f172a" : "#ffffff";
+        ctx.stroke();
+      } else if (n.kind === "article_clause") {
+        const isClause = n.rawType === "clause" || n.rawType === "point";
+        if (isClause) {
+          drawPolygon(n.x, n.y, n.radius, 4, 0);
+          ctx.fillStyle = "#0ea5e9";
+        } else {
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.radius, 0, Math.PI * 2);
+          ctx.fillStyle = "#6366f1";
+        }
+        ctx.fill();
+        if (isSel || isHov) {
+          ctx.lineWidth = 2.5 / scale;
+          ctx.strokeStyle = "#0f172a";
+          ctx.stroke();
+        }
+      } else {
+        // Entity: Triangle
+        drawPolygon(n.x, n.y, n.radius, 3, -Math.PI / 2);
+        ctx.fillStyle = "#ec4899";
+        ctx.fill();
+        if (isSel || isHov) {
+          ctx.lineWidth = 2.5 / scale;
+          ctx.strokeStyle = "#0f172a";
+          ctx.stroke();
+        }
+      }
+
+      // Labels
+      const showLabel =
+        n.kind === "document" ||
+        isSel ||
+        isHov ||
+        (scale >= 1.15 && n.kind === "article_clause") ||
+        (scale >= 1.35 && n.kind === "entity");
+
+      if (showLabel && !dimmed) {
+        const fontSize = n.kind === "document" ? Math.max(11, 13 / scale) : Math.max(9, 11 / scale);
+        ctx.font = `${n.kind === "document" ? "700" : "500"} ${fontSize}px ${getComputedStyle(document.body).fontFamily}`;
+        ctx.textAlign = "center";
+        const text = n.label.length > 34 ? n.label.slice(0, 32) + "…" : n.label;
+        const ty = n.y + n.radius + fontSize + 2 / scale;
+        ctx.fillStyle = "rgba(255,255,255,0.85)";
+        const tw = ctx.measureText(text).width;
+        ctx.fillRect(n.x - tw / 2 - 3 / scale, ty - fontSize, tw + 6 / scale, fontSize + 3 / scale);
+        ctx.fillStyle = "#0f172a";
+        ctx.fillText(text, n.x, ty);
+      }
+    }
+
+    ctx.globalAlpha = 1;
+    ctx.restore();
+  }
+
+  // Hit testing
+  function findNodeAt(wx, wy) {
+    const tol = 6 / state.camera.scale;
+    for (let i = state.visibleNodes.length - 1; i >= 0; i--) {
+      const n = state.visibleNodes[i];
+      const dx = wx - n.x;
+      const dy = wy - n.y;
+      const r = n.radius + tol;
+      if (dx * dx + dy * dy <= r * r) return n;
+    }
+    return null;
+  }
+
+  function distToSegment(px, py, x1, y1, x2, y2) {
+    const l2 = (x2 - x1) ** 2 + (y2 - y1) ** 2;
+    if (l2 === 0) return Math.hypot(px - x1, py - y1);
+    let t = ((px - x1) * (x2 - x1) + (py - y1) * (y2 - y1)) / l2;
+    t = Math.max(0, Math.min(1, t));
+    return Math.hypot(px - (x1 + t * (x2 - x1)), py - (y1 + t * (y2 - y1)));
+  }
+
+  function findEdgeAt(wx, wy) {
+    const tol = 5 / state.camera.scale;
+    for (let i = state.visibleEdges.length - 1; i >= 0; i--) {
+      const e = state.visibleEdges[i];
+      const s = state.nodesById.get(e.source);
+      const t = state.nodesById.get(e.target);
+      if (!s || !t || s === t) continue;
+      if (distToSegment(wx, wy, s.x, s.y, t.x, t.y) <= tol) return e;
+    }
+    return null;
+  }
+
+  // Canvas interaction (pan, zoom, drag node, click)
+  canvas.addEventListener("mousedown", (ev) => {
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left;
+    const sy = ev.clientY - rect.top;
+    const w = screenToWorld(sx, sy);
+    const hitNode = findNodeAt(w.x, w.y);
+
+    state.drag.active = true;
+    state.drag.startX = sx;
+    state.drag.startY = sy;
+    state.drag.moved = false;
+    if (hitNode) {
+      state.drag.mode = "node";
+      state.drag.nodeId = hitNode.id;
+    } else {
+      state.drag.mode = "pan";
+      state.drag.nodeId = null;
+      canvas.classList.add("dragging");
+    }
+  });
+
+  window.addEventListener("mousemove", (ev) => {
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left;
+    const sy = ev.clientY - rect.top;
+
+    if (state.drag.active) {
+      const dx = sx - state.drag.startX;
+      const dy = sy - state.drag.startY;
+      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) state.drag.moved = true;
+
+      if (state.drag.mode === "pan") {
+        state.camera.x -= dx / state.camera.scale;
+        state.camera.y -= dy / state.camera.scale;
+      } else if (state.drag.mode === "node" && state.drag.nodeId) {
+        const n = state.nodesById.get(state.drag.nodeId);
+        if (n) {
+          n.x += dx / state.camera.scale;
+          n.y += dy / state.camera.scale;
+        }
+      }
+      state.drag.startX = sx;
+      state.drag.startY = sy;
+      render();
+      return;
+    }
+
+    if (ev.target !== canvas) {
+      tooltip.style.display = "none";
+      return;
+    }
+
+    const w = screenToWorld(sx, sy);
+    const hitNode = findNodeAt(w.x, w.y);
+    const hitEdge = hitNode ? null : findEdgeAt(w.x, w.y);
+
+    const prevHovN = state.hoveredNodeId;
+    const prevHovE = state.hoveredEdgeId;
+    state.hoveredNodeId = hitNode ? hitNode.id : null;
+    state.hoveredEdgeId = hitEdge ? hitEdge.id : null;
+
+    if (hitNode || hitEdge) {
+      canvas.classList.add("pointer");
+      tooltip.style.display = "block";
+      tooltip.style.left = Math.min(canvasPane.clientWidth - 290, sx + 14) + "px";
+      tooltip.style.top = Math.min(canvasPane.clientHeight - 70, sy + 14) + "px";
+      if (hitNode) {
+        tooltip.innerHTML = `<strong>${escapeHtml(hitNode.label)}</strong><div class="tooltip-sub">${escapeHtml(hitNode.rawType)} • ${escapeHtml(ZONES[hitNode.zoneId].short)}</div>`;
+      } else {
+        tooltip.innerHTML = `<strong>${escapeHtml(hitEdge.label)}</strong><div class="tooltip-sub">${escapeHtml(hitEdge.edgeGroup)} • ${escapeHtml(hitEdge.so_ky_hieu || "")}</div>`;
+      }
+    } else {
+      canvas.classList.remove("pointer");
+      tooltip.style.display = "none";
+    }
+
+    if (prevHovN !== state.hoveredNodeId || prevHovE !== state.hoveredEdgeId) {
+      render();
+    }
+  });
+
+  window.addEventListener("mouseup", (ev) => {
+    if (!state.drag.active) return;
+    const wasMoved = state.drag.moved;
+    state.drag.active = false;
+    canvas.classList.remove("dragging");
+
+    if (!wasMoved && ev.target === canvas) {
+      const rect = canvas.getBoundingClientRect();
+      const sx = ev.clientX - rect.left;
+      const sy = ev.clientY - rect.top;
+      const w = screenToWorld(sx, sy);
+      const hitNode = findNodeAt(w.x, w.y);
+      if (hitNode) {
+        selectNode(hitNode.id, false);
+        return;
+      }
+      const hitEdge = findEdgeAt(w.x, w.y);
+      if (hitEdge) {
+        selectEdge(hitEdge.id);
+        return;
+      }
+      // Clicked empty space
+      state.selectedNodeId = null;
+      state.selectedEdgeId = null;
+      renderDetailEmpty();
+      if (state.focusNeighborhood) applyFilters();
+      else render();
+    }
+  });
+
+  canvas.addEventListener("wheel", (ev) => {
+    ev.preventDefault();
+    const rect = canvas.getBoundingClientRect();
+    const sx = ev.clientX - rect.left;
+    const sy = ev.clientY - rect.top;
+    const before = screenToWorld(sx, sy);
+    const factor = ev.deltaY < 0 ? 1.14 : 1 / 1.14;
+    state.camera.scale = Math.max(0.12, Math.min(4.5, state.camera.scale * factor));
+    const after = screenToWorld(sx, sy);
+    state.camera.x += before.x - after.x;
+    state.camera.y += before.y - after.y;
+    render();
+  }, { passive: false });
+
+  // Selection & Detail Card
+  function selectNode(nodeId, panTo) {
+    const n = state.nodesById.get(nodeId);
+    if (!n) return;
+    state.selectedNodeId = nodeId;
+    state.selectedEdgeId = null;
+    if (panTo) {
+      state.camera.x = n.x;
+      state.camera.y = n.y;
+      if (state.camera.scale < 0.85) state.camera.scale = 0.95;
+    }
+    renderNodeDetail(n);
+    if (state.focusNeighborhood) applyFilters();
+    else render();
+  }
+
+  function selectEdge(edgeId) {
+    const e = state.edges.find(x => x.id === edgeId);
+    if (!e) return;
+    state.selectedEdgeId = edgeId;
+    state.selectedNodeId = null;
+    renderEdgeDetail(e);
+    render();
+  }
+
+  function renderDetailEmpty() {
+    detailPanel.className = "detail-panel empty";
+    detailPanel.innerHTML = `
+      <div>
+        <div style="font-size:28px; margin-bottom:8px;">&#128300;</div>
+        <div style="font-weight:700; font-size:14px; color:var(--text); margin-bottom:6px;">Chọn một nút hoặc cạnh trên đồ thị</div>
+        <div style="font-size:12px; line-height:1.5;">Nhấn vào <strong>Văn bản</strong>, <strong>Điều/Khoản</strong>, <strong>Thực thể</strong> hoặc <strong>Quan hệ</strong> để xem chi tiết và mở trình xem văn bản nội bộ.</div>
+      </div>`;
+  }
+
+  function renderNodeDetail(n) {
+    detailPanel.className = "detail-panel";
+    const z = ZONES[n.zoneId];
+    const typeBadgeClass = n.kind === "document" ? "badge-doc" : (n.kind === "entity" ? "badge-ent" : "badge-art");
+    const zoneBadgeClass = "badge-z" + n.zoneId;
+    const adjEdges = state.edgesByNode.get(n.id) || [];
+
+    let metaRows = "";
+    let primaryActionHtml = "";
+    let extraSectionHtml = "";
+
+    if (n.kind === "document") {
+      const doc = n.meta;
+      metaRows = `
+        <div class="kv-k">Số ký hiệu</div><div class="kv-v"><strong>${escapeHtml(doc.so_ky_hieu)}</strong></div>
+        <div class="kv-k">Loại văn bản</div><div class="kv-v">${escapeHtml(doc.doc_type)}</div>
+        <div class="kv-k">Cơ quan BH</div><div class="kv-v">${escapeHtml(doc.issuing_agency)}</div>
+        <div class="kv-k">VBPL ID</div><div class="kv-v"><code class="meta-code">${escapeHtml(doc.vbpl_id)}</code></div>
+        <div class="kv-k">source_url</div><div class="kv-v"><code class="meta-code">${escapeHtml(doc.source_url)}</code></div>
+      `;
+      primaryActionHtml = `<button class="ctrl primary" id="btnOpenDocPrimary">Mở văn bản nội bộ (normalized_text)</button>`;
+    } else if (n.kind === "article_clause") {
+      const sn = n.meta;
+      const doc = state.docsByVbplId.get(n.vbpl_id);
+      metaRows = `
+        <div class="kv-k">Văn bản</div><div class="kv-v"><strong>${escapeHtml(n.so_ky_hieu)}</strong></div>
+        <div class="kv-k">Đường dẫn</div><div class="kv-v"><code class="meta-code">${escapeHtml(sn.path)}</code></div>
+        <div class="kv-k">Vị trí ký tự</div><div class="kv-v">[${sn.span_start_char}, ${sn.span_end_char})</div>
+        <div class="kv-k">source_url</div><div class="kv-v"><code class="meta-code">${escapeHtml(doc ? doc.source_url : "")}</code></div>
+      `;
+      primaryActionHtml = `<button class="ctrl primary" id="btnOpenDocPrimary">Mở văn bản tại ${escapeHtml(n.label)} (&lt;mark&gt;)</button>`;
+    } else {
+      const ent = n.meta;
+      const firstM = ent.mentions && ent.mentions[0];
+      metaRows = `
+        <div class="kv-k">Loại thực thể</div><div class="kv-v"><strong>${escapeHtml(ent.entity_type)}</strong></div>
+        <div class="kv-k">Chuẩn hóa</div><div class="kv-v"><code class="meta-code">${escapeHtml(ent.normalized_name)}</code></div>
+        <div class="kv-k">Số lần xuất hiện</div><div class="kv-v">${ent.mention_count} (đã gộp ${Math.max(0, (ent.mention_count || 1) - 1)})</div>
+        <div class="kv-k">Biến thể</div><div class="kv-v">${escapeHtml((ent.aliases || []).join(", ") || "Không có")}</div>
+      `;
+      if (firstM) {
+        primaryActionHtml = `<button class="ctrl primary" id="btnOpenDocPrimary">Mở bằng chứng đầu tiên trong văn bản (&lt;mark&gt;)</button>`;
+      }
+      if (ent.mentions && ent.mentions.length) {
+        extraSectionHtml = `
+          <div>
+            <div class="section-title">Các vị trí xuất hiện (${ent.mentions.length})</div>
+            <div class="link-list">
+              ${ent.mentions.slice(0, 25).map((m, idx) => `
+                <div class="link-item" data-mention-idx="${idx}">
+                  <div class="link-item-top">
+                    <span>${escapeHtml(m.so_ky_hieu)} — ${escapeHtml(m.node_path)}</span>
+                    <button class="mini-btn" data-open-mention="${idx}">Xem &lt;mark&gt;</button>
+                  </div>
+                  <div class="link-item-sub">${escapeHtml(m.evidence_text)}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>`;
+      }
+    }
+
+    detailPanel.innerHTML = `
+      <div class="detail-header">
+        <div class="detail-badges">
+          <span class="badge ${typeBadgeClass}">${escapeHtml(n.rawType)}</span>
+          <span class="badge ${zoneBadgeClass}">Vùng ${n.zoneId}: ${escapeHtml(z.short)}</span>
+        </div>
+        <h3 class="detail-title">${escapeHtml(n.title || n.label)}</h3>
+      </div>
+      <div class="detail-body">
+        ${primaryActionHtml}
+        <div class="kv-grid">${metaRows}</div>
+        ${extraSectionHtml}
+        <div>
+          <div class="section-title">Liên kết kết nối (${adjEdges.length})</div>
+          <div class="link-list">
+            ${adjEdges.slice(0, 40).map(e => {
+              const otherId = e.source === n.id ? e.target : e.source;
+              const other = state.nodesById.get(otherId);
+              const dir = e.source === n.id ? "→" : "←";
+              return `
+                <div class="link-item" data-jump-node="${escapeHtml(otherId)}">
+                  <div class="link-item-top">
+                    <span>${dir} [${escapeHtml(e.edgeType)}] ${escapeHtml(other ? other.label : otherId)}</span>
+                    <button class="mini-btn" data-open-edge="${escapeHtml(e.id)}">Chi tiết</button>
+                  </div>
+                  <div class="link-item-sub">${escapeHtml(e.evidence_text || e.label)}</div>
+                </div>`;
+            }).join("") || '<div style="color:var(--text-muted);font-size:12px;">Không có liên kết hiển thị.</div>'}
+          </div>
+        </div>
+      </div>
+    `;
+
+    const primaryBtn = document.getElementById("btnOpenDocPrimary");
+    if (primaryBtn) {
+      primaryBtn.addEventListener("click", () => {
+        if (n.kind === "document") {
+          openDocViewer(n.vbpl_id, 0, Math.min(400, n.span_end_char || 400), n.label, "Toàn văn");
+        } else if (n.kind === "article_clause") {
+          openDocViewer(n.vbpl_id, n.span_start_char, n.span_end_char, n.meta.path, n.meta.title || n.label);
+        } else if (n.meta.mentions && n.meta.mentions[0]) {
+          const m = n.meta.mentions[0];
+          openDocViewer(m.vbpl_id, m.evidence_start, m.evidence_end, m.node_path, m.evidence_text, m.evidence_sha256);
+        }
+      });
+    }
+
+    detailPanel.querySelectorAll("[data-open-mention]").forEach(btn => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        const m = n.meta.mentions[Number(btn.dataset.openMention)];
+        if (m) openDocViewer(m.vbpl_id, m.evidence_start, m.evidence_end, m.node_path, m.evidence_text, m.evidence_sha256);
+      });
+    });
+
+    detailPanel.querySelectorAll("[data-open-edge]").forEach(btn => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        selectEdge(btn.dataset.openEdge);
+      });
+    });
+
+    detailPanel.querySelectorAll("[data-jump-node]").forEach(item => {
+      item.addEventListener("click", () => {
+        selectNode(item.dataset.jumpNode, true);
+      });
+    });
+  }
+
+  function renderEdgeDetail(e) {
+    detailPanel.className = "detail-panel";
+    const s = state.nodesById.get(e.source);
+    const t = state.nodesById.get(e.target);
+    const doc = state.docsByVbplId.get(e.vbpl_id);
+    const z = ZONES[e.zoneId];
+
+    detailPanel.innerHTML = `
+      <div class="detail-header">
+        <div class="detail-badges">
+          <span class="badge badge-edge">${escapeHtml(e.edgeGroup)}: ${escapeHtml(e.edgeType)}</span>
+          <span class="badge badge-z${e.zoneId}">Vùng ${e.zoneId}: ${escapeHtml(z.short)}</span>
+        </div>
+        <h3 class="detail-title">${escapeHtml(s ? s.label : e.source)} &rarr; ${escapeHtml(t ? t.label : e.target)}</h3>
+      </div>
+      <div class="detail-body">
+        <button class="ctrl primary" id="btnOpenEdgeEvidence">Mở bằng chứng trong văn bản (&lt;mark&gt;)</button>
+        <div class="evidence-box">
+          <div class="evidence-box-title">Bằng chứng nguyên văn (Verbatim Evidence)</div>
+          <div>${escapeHtml(e.evidence_text || "Không có")}</div>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-k">Số ký hiệu</div><div class="kv-v"><strong>${escapeHtml(e.so_ky_hieu || (doc && doc.so_ky_hieu) || "")}</strong></div>
+          <div class="kv-k">Điều / Đường dẫn</div><div class="kv-v"><code class="meta-code">${escapeHtml(e.source_node_path || (s && s.path) || "-")}</code></div>
+          <div class="kv-k">Span</div><div class="kv-v">[${e.evidence_start ?? "-"}, ${e.evidence_end ?? "-"})</div>
+          <div class="kv-k">SHA-256</div><div class="kv-v"><code class="meta-code">${escapeHtml(e.evidence_sha256 || "-")}</code></div>
+          <div class="kv-k">source_url</div><div class="kv-v"><code class="meta-code">${escapeHtml(doc ? doc.source_url : "-")}</code></div>
+        </div>
+        <div>
+          <div class="section-title">Nút đầu &amp; cuối</div>
+          <div class="link-list">
+            ${s ? `<div class="link-item" data-jump-node="${escapeHtml(s.id)}"><div class="link-item-top"><span>Nguồn: ${escapeHtml(s.label)}</span><span class="search-item-sub">${escapeHtml(s.rawType)}</span></div></div>` : ""}
+            ${t ? `<div class="link-item" data-jump-node="${escapeHtml(t.id)}"><div class="link-item-top"><span>Đích: ${escapeHtml(t.label)}</span><span class="search-item-sub">${escapeHtml(t.rawType)}</span></div></div>` : ""}
+          </div>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("btnOpenEdgeEvidence").addEventListener("click", () => {
+      openDocViewer(e.vbpl_id, e.evidence_start, e.evidence_end, e.source_node_path || (s && s.path) || e.edgeType, e.evidence_text, e.evidence_sha256);
+    });
+
+    detailPanel.querySelectorAll("[data-jump-node]").forEach(item => {
+      item.addEventListener("click", () => selectNode(item.dataset.jumpNode, true));
+    });
+  }
+
+  // Internal Document Viewer Modal with <mark> highlight
+  function openDocViewer(vbplId, startChar, endChar, nodePath, evidenceText, sha256) {
+    const doc = state.docsByVbplId.get(vbplId);
+    if (!doc) return;
+
+    document.getElementById("modalDocTitle").textContent = `${doc.so_ky_hieu} — ${doc.title}`;
+    document.getElementById("modalDocMeta").innerHTML = `
+      <span>Vị trí: <code class="meta-code">${escapeHtml(nodePath || "doc")}</code></span>
+      <span>Span: [${startChar ?? 0}, ${endChar ?? 0})</span>
+      <span>source_url: <code class="meta-code">${escapeHtml(doc.source_url)}</code></span>
+    `;
+
+    const evBar = document.getElementById("modalEvidenceBar");
+    evBar.innerHTML = `
+      <div><strong>Bằng chứng:</strong> ${escapeHtml(evidenceText || "")}</div>
+      ${sha256 ? `<code class="meta-code">SHA-256: ${escapeHtml(sha256.slice(0, 16))}…</code>` : ""}
+    `;
+
+    const text = doc.normalized_text || "";
+    const s = Math.max(0, Math.min(text.length, Number(startChar) || 0));
+    const e = Math.max(s, Math.min(text.length, Number(endChar) || s));
+
+    const container = document.getElementById("modalDocText");
+    container.innerHTML =
+      escapeHtml(text.slice(0, s)) +
+      `<mark class="evidence-mark" id="activeEvidenceMark">${escapeHtml(text.slice(s, e))}</mark>` +
+      escapeHtml(text.slice(e));
+
+    docModal.classList.add("open");
+    requestAnimationFrame(() => {
+      const markEl = document.getElementById("activeEvidenceMark");
+      if (markEl) markEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+
+  document.getElementById("btnCloseModal").addEventListener("click", () => docModal.classList.remove("open"));
+  document.getElementById("btnScrollToMark").addEventListener("click", () => {
+    const markEl = document.getElementById("activeEvidenceMark");
+    if (markEl) markEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+  docModal.addEventListener("click", (ev) => {
+    if (ev.target === docModal) docModal.classList.remove("open");
+  });
+
+  // Search box with live dropdown
+  searchInput.addEventListener("input", () => {
+    const q = searchInput.value.trim().toLowerCase();
+    state.filters.search = q;
+    applyFilters();
+
+    if (!q) {
+      searchDropdown.classList.remove("open");
+      return;
+    }
+    const matches = state.nodes.filter(n => n.searchText.includes(q)).slice(0, 18);
+    if (!matches.length) {
+      searchDropdown.innerHTML = `<div class="search-item"><span class="search-item-sub">Không tìm thấy kết quả phù hợp</span></div>`;
+    } else {
+      searchDropdown.innerHTML = matches.map(n => `
+        <div class="search-item" data-pick-node="${escapeHtml(n.id)}">
+          <span class="search-item-title">${escapeHtml(n.label)}</span>
+          <span class="search-item-sub">${escapeHtml(n.rawType)} • ${escapeHtml(n.so_ky_hieu || ZONES[n.zoneId].short)}</span>
+        </div>
+      `).join("");
+    }
+    searchDropdown.classList.add("open");
+    searchDropdown.querySelectorAll("[data-pick-node]").forEach(el => {
+      el.addEventListener("click", () => {
+        searchDropdown.classList.remove("open");
+        selectNode(el.dataset.pickNode, true);
+      });
+    });
+  });
+
+  document.addEventListener("click", (ev) => {
+    if (!ev.target.closest(".search-wrap")) searchDropdown.classList.remove("open");
+  });
+
+  // Filter controls
+  zoneFilter.addEventListener("change", () => { state.filters.zone = zoneFilter.value; applyFilters(); });
+  nodeTypeFilter.addEventListener("change", () => { state.filters.nodeType = nodeTypeFilter.value; applyFilters(); });
+  relTypeFilter.addEventListener("change", () => { state.filters.relType = relTypeFilter.value; applyFilters(); });
+
+  btnFocusToggle.addEventListener("click", () => {
+    state.focusNeighborhood = !state.focusNeighborhood;
+    btnFocusToggle.textContent = "Lân cận: " + (state.focusNeighborhood ? "Bật" : "Tắt");
+    btnFocusToggle.classList.toggle("primary", state.focusNeighborhood);
+    applyFilters();
+  });
+
+  btnResetFilters.addEventListener("click", () => {
+    state.filters = { zone: "all", nodeType: "all", relType: "all", search: "" };
+    state.focusNeighborhood = false;
+    zoneFilter.value = "all";
+    nodeTypeFilter.value = "all";
+    relTypeFilter.value = "all";
+    searchInput.value = "";
+    btnFocusToggle.textContent = "Lân cận: Tắt";
+    btnFocusToggle.classList.remove("primary");
+    applyFilters();
+    fitView();
+  });
+
+  // Zoom / Fit / Legend buttons
+  document.getElementById("btnZoomIn").addEventListener("click", () => {
+    state.camera.scale = Math.min(4.5, state.camera.scale * 1.25);
+    render();
+  });
+  document.getElementById("btnZoomOut").addEventListener("click", () => {
+    state.camera.scale = Math.max(0.12, state.camera.scale / 1.25);
+    render();
+  });
+  document.getElementById("btnFit").addEventListener("click", fitView);
+  document.getElementById("btnRelayout").addEventListener("click", () => {
+    if (state.raw) buildGraph(state.raw);
+  });
+  document.getElementById("legendToggle").addEventListener("click", () => {
+    const leg = document.getElementById("legendBox");
+    leg.classList.toggle("collapsed");
+    document.getElementById("legendArrow").innerHTML = leg.classList.contains("collapsed") ? "&#9656;" : "&#9662;";
+  });
+
+  // File loader (fetch + file:// fallback)
+  function handleFilePick(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        fallbackBanner.classList.remove("show");
+        buildGraph(parsed);
+      } catch (err) {
+        alert("Không thể đọc JSON: " + err.message);
+      }
+    };
+    reader.readAsText(file, "utf-8");
+  }
+
+  document.getElementById("fileInput").addEventListener("change", (ev) => handleFilePick(ev.target.files[0]));
+  document.getElementById("fileInputBanner").addEventListener("change", (ev) => handleFilePick(ev.target.files[0]));
+
+  async function init() {
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+    try {
+      const resp = await fetch("graph_snapshot.json");
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      buildGraph(data);
+    } catch (_err) {
+      fallbackBanner.classList.add("show");
+      canvasStats.textContent = "Chưa có dữ liệu — vui lòng chọn graph_snapshot.json";
+    }
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
