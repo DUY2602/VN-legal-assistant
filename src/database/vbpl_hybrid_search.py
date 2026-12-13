@@ -8,6 +8,8 @@ from __future__ import annotations
 import math
 from typing import Any, Sequence
 
+from src.database.vbpl_abstention import assess_hybrid_evidence
+
 
 def search_vbpl_chunks(
     client: Any,
@@ -49,3 +51,41 @@ def search_vbpl_chunks(
     }
     response = client.rpc("search_vbpl_chunks", params).execute()
     return response.data or []
+
+
+def search_vbpl_chunks_with_gate(
+    client: Any,
+    query_text: str,
+    query_embedding: Sequence[float],
+    *,
+    corpus_as_of: str,
+    top_k: int = 5,
+    label: str | None = None,
+    domain: str | None = None,
+    effective_status: str | None = None,
+    known_document_ids: set[str] | None = None,
+) -> dict[str, Any]:
+    """Search and suppress citations when the retrieved evidence is insufficient.
+
+    Explicit source references search up to the RPC's 100-result cap before the
+    exact source check. Other queries only inspect the rows intended for display.
+    The caller must pass the date of the corpus snapshot used for retrieval.
+    """
+    import re
+
+    explicit_source = re.search(
+        r"\bvbpl\s+(?:id|so|số)\s+[0-9a-f-]{4,}|\b\d{1,4}/\d{4}/[A-ZĐ0-9-]+\b",
+        query_text or "", re.I,
+    )
+    candidate_count = 100 if explicit_source else min(max(int(top_k), 5), 100)
+    rows = search_vbpl_chunks(
+        client, query_text, query_embedding, top_k=candidate_count,
+        label=label, domain=domain, effective_status=effective_status,
+    )
+    decision = assess_hybrid_evidence(
+        query_text or "", rows, corpus_as_of=corpus_as_of,
+        known_document_ids=known_document_ids,
+    )
+    if not decision["abstained"]:
+        decision["results"] = decision["results"][:min(max(int(top_k), 1), 100)]
+    return decision
