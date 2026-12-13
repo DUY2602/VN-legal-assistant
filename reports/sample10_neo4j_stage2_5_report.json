@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:11:59.612529+00:00",
+  "generated_at": "2026-12-13T04:26:24.611370+00:00",
   "neo4j_uri": "bolt://localhost:7687",
   "load_idempotency_2x": {
     "snapshot_path": "reports\\sample10_graph_viewer\\graph_snapshot.json",
@@ -33,7 +33,7 @@
     "runs": [
       {
         "run_index": 1,
-        "elapsed_ms": 1323.17,
+        "elapsed_ms": 1483.95,
         "total_nodes": 2766,
         "nodes_by_label": {
           "Document": 10,
@@ -60,7 +60,7 @@
       },
       {
         "run_index": 2,
-        "elapsed_ms": 945.52,
+        "elapsed_ms": 1111.35,
         "total_nodes": 2766,
         "nodes_by_label": {
           "Document": 10,
@@ -106,23 +106,23 @@
       "graphName": "sample10_gds",
       "nodeCount": 2453,
       "relationshipCount": 11598,
-      "projectMillis": 13
+      "projectMillis": 746
     },
     "louvain": {
       "status": "PASS",
       "community_count": 381,
       "modularity": 0.773393,
       "ran_levels": 3,
-      "compute_ms": 1510
+      "compute_ms": 985
     },
     "leiden": {
       "status": "PASS",
-      "community_count": 382,
-      "modularity": 0.774036,
-      "ran_levels": 3,
-      "compute_ms": 46
+      "community_count": 384,
+      "modularity": 0.77456,
+      "ran_levels": 4,
+      "compute_ms": 226
     },
-    "gds_total_elapsed_ms": 1651.59
+    "gds_total_elapsed_ms": 2199.09
   },
   "benchmark_2_methods": {
     "corpus": {
@@ -131,8 +131,8 @@
       "question_count": 8
     },
     "avg_latency_ms": {
-      "baseline_a_local_hybrid": 9.81,
-      "neo4j_b_cypher_graph": 5.71
+      "baseline_a_local_hybrid": 10.45,
+      "neo4j_b_cypher_graph": 131.82
     },
     "cases": [
       {
@@ -140,14 +140,14 @@
         "category": "single_hop_lookup",
         "question": "Luật Sở hữu trí tuệ 50/2005/QH11 Điều 4 định nghĩa Quyền tác giả",
         "baseline_a": {
-          "latency_ms": 11.7,
+          "latency_ms": 11.18,
           "result_count": 10,
           "target_hit": false,
           "top1_doc": "50/2005/QH11",
           "quality_note": "Missed expected Article 4 definition in top-10"
         },
         "neo4j_b": {
-          "latency_ms": 4.12,
+          "latency_ms": 156.19,
           "result_count": 2,
           "target_hit": true,
           "sample_targets": [
@@ -163,14 +163,14 @@
         "category": "single_hop_lookup",
         "question": "Thông tư 06/2024/TT-BKHCN sửa đổi văn bản nào",
         "baseline_a": {
-          "latency_ms": 8.01,
+          "latency_ms": 7.79,
           "result_count": 10,
           "expected_targets_found": 2,
           "target_hit": true,
           "quality_note": "Found 2/2 amended external docs inside raw chunk snippets"
         },
         "neo4j_b": {
-          "latency_ms": 5.08,
+          "latency_ms": 105.75,
           "result_count": 16,
           "distinct_targets": 14,
           "target_hit": true,
@@ -190,14 +190,14 @@
         "category": "multi_hop_chain",
         "question": "Chuỗi sửa đổi bổ sung bãi bỏ dẫn chiếu trong Thông tư 06/2024/TT-BKHCN",
         "baseline_a": {
-          "latency_ms": 9.62,
+          "latency_ms": 7.86,
           "result_count": 10,
           "chains_reconstructed": 0,
           "max_hops": 0,
           "quality_note": "Returns flat ranked chunks; cannot traverse or reconstruct directed multi-hop chains"
         },
         "neo4j_b": {
-          "latency_ms": 10.16,
+          "latency_ms": 221.91,
           "result_count": 50,
           "chains_reconstructed": 50,
           "multihop_paths_ge_2": 50,
@@ -223,13 +223,13 @@
         "category": "multi_hop_chain",
         "question": "Chuỗi liên kết 2 bước giữa các điều khoản sửa đổi bổ sung bãi bỏ và dẫn chiếu trong toàn bộ 10 văn bản",
         "baseline_a": {
-          "latency_ms": 15.41,
+          "latency_ms": 11.36,
           "result_count": 10,
           "chains_reconstructed": 0,
           "quality_note": "Flat chunk search cannot join Article A -> Article B -> Target C across hops"
         },
         "neo4j_b": {
-          "latency_ms": 7.22,
+          "latency_ms": 167.27,
           "result_count": 50,
           "chains_reconstructed": 50,
           "sample_chain": {
@@ -250,14 +250,14 @@
         "question": "Tất cả các điều khoản đề cập đến Bộ Khoa học và Công nghệ",
         "ground_truth_distinct_clauses": 30,
         "baseline_a": {
-          "latency_ms": 10.64,
+          "latency_ms": 10.4,
           "result_count": 10,
           "matching_chunks_in_top10": 7,
           "recall_at_10_upper_bound": 0.2333,
           "quality_note": "Top-10 capped at 7 chunks out of 30 ground-truth clauses"
         },
         "neo4j_b": {
-          "latency_ms": 5.79,
+          "latency_ms": 105.88,
           "result_count": 30,
           "exact_clause_recall": 1.0,
           "distinct_docs": 4,
@@ -271,14 +271,14 @@
         "question": "Tất cả các điều khoản đề cập đến sáng chế",
         "ground_truth_distinct_clauses": 61,
         "baseline_a": {
-          "latency_ms": 7.61,
+          "latency_ms": 11.31,
           "result_count": 10,
           "matching_chunks_in_top10": 10,
           "recall_at_10_upper_bound": 0.1639,
           "quality_note": "Top-10 capped at 10 chunks out of 61 ground-truth clauses"
         },
         "neo4j_b": {
-          "latency_ms": 5.84,
+          "latency_ms": 94.98,
           "result_count": 61,
           "exact_clause_recall": 1.0,
           "distinct_docs": 4,
@@ -291,14 +291,14 @@
         "category": "shortest_connecting_path",
         "question": "Đường kết nối ngắn nhất giữa Bộ Khoa học và Công nghệ và Văn bằng bảo hộ",
         "baseline_a": {
-          "latency_ms": 9.0,
+          "latency_ms": 14.03,
           "result_count": 10,
           "cooccurring_chunks": 0,
           "path_found": false,
           "quality_note": "No graph path computation; can only check single-chunk co-occurrence"
         },
         "neo4j_b": {
-          "latency_ms": 3.69,
+          "latency_ms": 130.05,
           "result_count": 1,
           "path_found": true,
           "shortest_hops": 2,
@@ -323,14 +323,14 @@
         "category": "shortest_connecting_path",
         "question": "Đường kết nối ngắn nhất giữa tác giả và bồi thường thiệt hại",
         "baseline_a": {
-          "latency_ms": 6.49,
+          "latency_ms": 9.7,
           "result_count": 10,
           "cooccurring_chunks": 0,
           "path_found": false,
           "quality_note": "No graph path computation; cannot link cross-article/cross-entity hops"
         },
         "neo4j_b": {
-          "latency_ms": 3.8,
+          "latency_ms": 72.57,
           "result_count": 1,
           "path_found": true,
           "shortest_hops": 2,
@@ -447,7 +447,7 @@
     "fallback_used": true,
     "fallback_engine": "LocalHybridBaseline (BM25 + lexical RRF on local chunks)",
     "fallback_result_count": 5,
-    "total_latency_ms": 2022.85,
+    "total_latency_ms": 2020.62,
     "passed": true
   },
   "scaling_recommendation_211_docs": {
