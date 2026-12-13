@@ -159,13 +159,15 @@ def prepare_snapshot_payload(snap: dict[str, Any]) -> dict[str, Any]:
             }
         )
         for m in ent.get("mentions", []):
-            nid = m.get("node_id")
+            evidence_node_id = m.get("node_id")
+            nid = m.get("theme_node_id") or evidence_node_id
             if nid not in valid_node_ids:
                 continue
             mention_rows.append(
                 {
                     "mention_id": str(m["mention_id"]),
                     "node_id": str(nid),
+                    "evidence_node_id": str(evidence_node_id) if evidence_node_id else None,
                     "entity_id": eid,
                     "vbpl_id": str(m["vbpl_id"]),
                     "so_ky_hieu": m.get("so_ky_hieu"),
@@ -387,6 +389,7 @@ def load_payload(driver, payload: dict[str, Any]) -> float:
                     r.so_ky_hieu = row.so_ky_hieu,
                     r.domain_label = row.domain_label,
                     r.node_path = row.node_path,
+                    r.evidence_node_id = row.evidence_node_id,
                     r.chunk_id = row.chunk_id,
                     r.evidence_start = row.evidence_start,
                     r.evidence_end = row.evidence_end,

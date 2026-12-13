@@ -359,3 +359,33 @@ Viewer: from the repo root run `python -m http.server 8000 --directory reports/s
 1. Have the group review the 12 rows in `reports/sample10_cluster_manual_review.csv` for legal accuracy of names and evidence.
 2. Resolve the Fine-level separation shortfall or approve a single level for the 10-document sample before any Stage 4/211-document expansion.
 3. Keep the 24 blocked documents, live warehouse, hosted graph, and answer model outside scope until separately authorized.
+
+
+## Latest handoff: GraphRAG Stage 4 expansion to official 211 (2026-12-13)
+
+### Scope and guardrails
+
+- Work is on `Test-and-changing-data-crawling`, starting from `a8227fce54791e28a559e84d3603e76a91ec521c`; do not merge `main`.
+- Stage 4 reads the frozen `official_manifest_index.csv` and verified staging records only: 211 documents, domain labels 58 / 55 / 98. The 24 backlog IDs are excluded from nodes, clusters, mapped targets, search, and citations.
+- The late group decision supersedes the two-global-level wording in the draft prompt: use one topic-shelf level and create child compartments only for source Leiden communities above 250 provisions. Two such parent shelves were split into 210 and 89 child compartments. Largest leaf shelf/compartment is 240; no leaf exceeds 250.
+- Live Supabase/Storage is untouched. Neo4j is local-only and rebuildable. No credentials or `.env` were committed.
+
+### Stage 4 result and verification
+
+- Input: 211 manifest hashes and 10,118 chunk hashes/ranges match; staging JSONL contained raw newlines inside quoted text, so the Stage 4 reader repairs those records and takes normalized text from the hash-verified manifest.
+- Graph: 38,623 structure nodes; 5,880 provisions; 9,646 relations; 6,350 retained entities / 49,533 mentions; 1,727 triples; 10,118 chunks.
+- Cluster leaf sizes: 709 total; mean 8.29, median 3, min 1, max 240; 44 singleton shelves (6.21%). Parent sizes 2,603 and 733 exactly equal the sum of their child compartments. Duplicate display names are 0 after disambiguation; generic one-concept labels from the reviewed set are 0.
+- Noise thresholds are scaled to 211 docs: remove non-authority generic entities at 148 docs (70%); downweight named authorities at 127 docs (60%); the 50% short-generic rule starts at 106 docs. 28 entities were removed and 1 downweighted; see `reports/stage4_entity_pruning.csv`.
+- 1 ExternalTarget mapped by unique exact symbol/issuer-code support; 2,520 remain documented exceptions: 548 outside official index, 1,082 internal references without a document number, 890 legal terms/definitions. See `reports/stage4_external_target_exceptions.csv`.
+- Provision links: 4,039 / 5,880 have retained entity links; 1,841 (31.3%) remain without entity links and are grouped by source chapter/document without synthetic entity edges.
+- Exact evidence checks: 9,646/9,646 relations; 49,533/49,533 entity mentions; 1,727/1,727 triples; 1,827/1,827 cluster excerpts; 211/211 normalized hashes. Independent membership audit: all 5,880 provisions appear exactly once in a leaf cluster; duplicate IDs/names 0; backlog overlap 0.
+- Neo4j local reloads matched twice, including edges; shelf MERGE reload was idempotent. Add/update/delete/obsolete-version simulation was run in a rollback transaction and left no fixture behind.
+- First full run took about 89.9 seconds; unchanged run skipped extraction, Neo4j writes, and GDS in about 3.5 seconds. Per-document tree checkpoints are keyed by ID and input hash; any changed source triggers graph-wide relationship/community recomputation because those stages have corpus-wide dependencies.
+
+### Artifacts and remaining human gate
+
+- Builder: `scripts/build_official211_graph_stage4.py`. Related scaling changes: `scripts/build_sample10_graph_stage2.py`, `scripts/build_sample10_clusters_stage3.py`, `scripts/load_sample10_neo4j.py`; per-document cache is ignored under `reports/stage4_work/`.
+- Viewer/snapshot: `reports/official211_graph_viewer/`; serve from repo root with `python -m http.server 8000` and open `http://localhost:8000/reports/official211_graph_viewer/`. Detail JSON loads on click; search index loads on search; citations fetch local normalized text and highlight source offsets.
+- Reports: `reports/stage4_official211_report.md`, `reports/stage4_official211_report.json`, `reports/stage4_manual_review.csv`, `reports/stage4_entity_pruning.csv`, `reports/stage4_external_target_exceptions.csv`.
+- Manual QA has 15 relations, 15 entities, and 12 clusters, stratified across three zones. All remain `pending_group_review`; no legal approval is claimed. This human review is the remaining acceptance gate before Stage 4 can be called fully approved and before proceeding to later phases.
+- Pre-existing untracked `data/chunk_samples/`, `data/warehouse_staging/`, and `reports/sample10_chunking_report.md` were not added to the Stage 4 commit.

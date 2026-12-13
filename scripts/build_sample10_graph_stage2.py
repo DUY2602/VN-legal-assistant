@@ -814,6 +814,7 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
         }
 
     counts_before = _compute_graph_metrics(raw_entities, triples)
+    corpus_doc_count = max(1, len(docs))
 
     # -----------------------------------------------------------------------
     # Stage 2.5 Deterministic Noise Pruning
@@ -837,7 +838,7 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
             action = "removed"
             reason = f"R1_generic_stop_entity: {STOP_ENTITIES[(etype, norm)]}"
             if df >= HIGH_DOC_FREQ_REMOVE_THRESHOLD:
-                reason += f" (also doc_freq={df}/10 >= {HIGH_DOC_FREQ_REMOVE_THRESHOLD}/10)"
+                reason += f" (also doc_freq={df}/{corpus_doc_count} >= {HIGH_DOC_FREQ_REMOVE_THRESHOLD}/{corpus_doc_count})"
         elif (etype == "condition" and RE_BOILERPLATE_CONDITION.match(norm)) or (
             etype in {"right", "obligation", "permitted_or_prohibited_act"}
             and RE_BOILERPLATE_LEADIN.match(norm)
@@ -849,15 +850,15 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
         elif etype != "authority" and df >= HIGH_DOC_FREQ_REMOVE_THRESHOLD:
             action = "removed"
             reason = (
-                f"R3_high_doc_freq_non_authority: doc_freq={df}/10 >= "
-                f"{HIGH_DOC_FREQ_REMOVE_THRESHOLD}/10 (low legal specificity)"
+                f"R3_high_doc_freq_non_authority: doc_freq={df}/{corpus_doc_count} >= "
+                f"{HIGH_DOC_FREQ_REMOVE_THRESHOLD}/{corpus_doc_count} (low legal specificity)"
             )
         elif etype == "authority" and df >= HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT:
             action = "downweighted"
             weight = 0.25
             reason = (
-                f"D1_high_doc_freq_authority: named authority with doc_freq={df}/10 >= "
-                f"{HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT}/10; retained at weight=0.25"
+                f"D1_high_doc_freq_authority: named authority with doc_freq={df}/{corpus_doc_count} >= "
+                f"{HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT}/{corpus_doc_count}; retained at weight=0.25"
             )
         elif (
             etype in {"right", "object"}
@@ -869,7 +870,7 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
             weight = 0.35
             reason = (
                 f"D2_high_freq_short_term: short {etype} ({token_count} tokens) with "
-                f"doc_freq={df}/10 and mention_count={mc}; retained at weight=0.35"
+                f"doc_freq={df}/{corpus_doc_count} and mention_count={mc}; retained at weight=0.35"
             )
 
         if action is not None:
@@ -944,12 +945,22 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
         token_sets = {
             e["entity_id"]: set(e["normalized_name"].split()) for e in group
         }
+        # Index token postings so corpus expansion does not turn this audit into
+        # an all-pairs O(n^2) scan. Any pair meeting the Jaccard/sub-string
+        # criteria must share at least one token, so this preserves candidates.
+        postings: dict[str, list[int]] = defaultdict(list)
+        for idx, entity in enumerate(group):
+            for token in token_sets[entity["entity_id"]]:
+                postings[token].append(idx)
         for i in range(len(group)):
             e1 = group[i]
             t1 = token_sets[e1["entity_id"]]
             if len(t1) < 2:
                 continue
-            for j in range(i + 1, len(group)):
+            candidate_js: set[int] = set()
+            for token in t1:
+                candidate_js.update(j for j in postings[token] if j > i)
+            for j in sorted(candidate_js):
                 e2 = group[j]
                 t2 = token_sets[e2["entity_id"]]
                 if len(t2) < 2:

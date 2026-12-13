@@ -346,6 +346,7 @@ def run_gds_multilevel_clustering(driver) -> dict[str, Any]:
 def build_clusters_and_summaries(
     snap: dict[str, Any],
     gds_res: dict[str, Any],
+    max_cluster_size: int | None = None,
 ) -> dict[str, Any]:
     """Build Coarse & Fine clusters with deterministic extractive verbatim summaries."""
     doc_by_id = {d["vbpl_id"]: d for d in snap["documents"]}
@@ -370,7 +371,7 @@ def build_clusters_and_summaries(
     entity_node_counts: dict[str, Counter] = defaultdict(Counter)
     for e in snap["entities"]:
         for m in e.get("mentions", []):
-            nid = m["node_id"]
+            nid = m.get("theme_node_id") or m["node_id"]
             art_entities[nid][e["entity_id"]] += 1
             entity_node_counts[e["entity_id"]][nid] += 1
             art_mentions[nid].append({**m, "entity_name": e["canonical_name"], "entity_type": e["entity_type"]})
@@ -378,7 +379,7 @@ def build_clusters_and_summaries(
     # Also index relations per article for extractive summary points
     art_rels: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in snap["relations"]:
-        art_rels[r["source_node_id"]].append(r)
+        art_rels[r.get("theme_node_id") or r["source_node_id"]].append(r)
 
     heading_stopwords = {"điều", "khoản", "điểm", "của", "và", "trong", "cho", "một", "các", "người", "được", "không", "theo", "tại", "đối", "với", "có", "là", "khi", "trường", "hợp", "thực", "hiện", "nếu", "để", "về"}
 
@@ -576,8 +577,9 @@ def build_clusters_and_summaries(
         assert set(member_ids) == expected_article_ids and len(member_ids) == len(expected_article_ids), (
             f"{level_name} must contain each of {len(expected_article_ids)} provision nodes exactly once"
         )
-        assert max(c["member_count"] for c in clusters) <= int(len(expected_article_ids) * 0.25), (
-            f"{level_name} has a cluster above the 25% size cap"
+        size_cap = max_cluster_size if max_cluster_size is not None else int(len(expected_article_ids) * 0.25)
+        assert max(c["member_count"] for c in clusters) <= size_cap, (
+            f"{level_name} has a cluster above the {size_cap} provision size cap"
         )
 
     def stats_for(clist: list[dict[str, Any]], mod: float) -> dict[str, Any]:
