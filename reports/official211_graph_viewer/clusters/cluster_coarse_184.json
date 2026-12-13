@@ -1,1 +1,145 @@
-{"cluster_id":"cluster_coarse_184","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bổ sung · TÁC GIẢ","naming_reason":"Cụm từ ‘bổ sung’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘TÁC GIẢ’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":6,"member_articles":[{"node_id":"5e05f1b0-28d3-5ae9-af88-68d004e1bf5e","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 5","span_start_char":11046,"span_end_char":13464},{"node_id":"31405805-f250-5517-a9d6-7f0f4c286002","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 13","span_start_char":20985,"span_end_char":22544},{"node_id":"032e13b7-d11b-5f9d-8add-05446654a076","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 14","span_start_char":22544,"span_end_char":23870},{"node_id":"9cb787b5-58bf-50ca-b7fc-dd05dd5f1c10","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 18","span_start_char":31016,"span_end_char":34973},{"node_id":"2fac0939-0b21-5bed-a2a3-3dd003802218","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 29","span_start_char":49482,"span_end_char":51666},{"node_id":"40402f77-b997-5642-b65f-3faaa15a96d8","vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","label":"Điều 36","span_start_char":59140,"span_end_char":59608}],"key_entities":[{"entity_id":"a4211ade-930b-5ee0-bd2b-8b0ee094d956","canonical_name":"TÁC GIẢ","entity_type":"subject","count_in_cluster":44},{"entity_id":"5ae9eae0-7601-5239-ad1b-c6455de23939","canonical_name":"QUYỀN LIÊN QUAN","entity_type":"object","count_in_cluster":33},{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":22},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":7},{"entity_id":"0f379ec2-4aae-5ae8-9f8d-ab9c719d1868","canonical_name":"Chủ sở hữu quyền liên quan","entity_type":"subject","count_in_cluster":6},{"entity_id":"eb90433f-ce39-59f3-9a60-7bd794a1ebd4","canonical_name":"Chủ sở hữu quyền tác giả","entity_type":"subject","count_in_cluster":6}],"summary_points":[{"vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","node_id":"9cb787b5-58bf-50ca-b7fc-dd05dd5f1c10","node_label":"Điều 18","chunk_id":"cb8f0fd8-f6cd-5a0e-be77-6c4b86a74331","evidence_start":31025,"evidence_end":31041,"evidence_text":"Bổ sung Điều 39a","evidence_sha256":"dfbf1247bbce152aeb1de9bb6335ab633afff98e56f15b345867dee6d91639cf"},{"vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","node_id":"5e05f1b0-28d3-5ae9-af88-68d004e1bf5e","node_label":"Điều 5","chunk_id":"f97d9321-7528-5e3a-a542-d110fdb2fa47","evidence_start":11054,"evidence_end":11069,"evidence_text":"Bổ sung Điều 5b","evidence_sha256":"eadb6a95db3941defe834d376fe809b630c2531912c5d0d0aca88f7aea84374d"},{"vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","so_ky_hieu":"134/2026/NĐ-CP","node_id":"31405805-f250-5517-a9d6-7f0f4c286002","node_label":"Điều 13","chunk_id":"76b6f299-92e6-52ab-98af-8670846ec66b","evidence_start":20994,"evidence_end":21010,"evidence_text":"Bổ sung Điều 37a","evidence_sha256":"fa343aabd522777c43da19752d4a1a7ade9abd73ddd9e3e0200a8a3b4f383e4b"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_184",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 184",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 134/2026/NĐ-CP; thành viên gồm Điều 5 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 134/2026/NĐ-CP, Điều 5, 13, 14, 18. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "5e05f1b0-28d3-5ae9-af88-68d004e1bf5e",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 11046,
+      "span_end_char": 13464
+    },
+    {
+      "node_id": "31405805-f250-5517-a9d6-7f0f4c286002",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 20985,
+      "span_end_char": 22544
+    },
+    {
+      "node_id": "032e13b7-d11b-5f9d-8add-05446654a076",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 22544,
+      "span_end_char": 23870
+    },
+    {
+      "node_id": "9cb787b5-58bf-50ca-b7fc-dd05dd5f1c10",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 31016,
+      "span_end_char": 34973
+    },
+    {
+      "node_id": "2fac0939-0b21-5bed-a2a3-3dd003802218",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 49482,
+      "span_end_char": 51666
+    },
+    {
+      "node_id": "40402f77-b997-5642-b65f-3faaa15a96d8",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 36",
+      "span_start_char": 59140,
+      "span_end_char": 59608
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 44
+    },
+    {
+      "entity_id": "5ae9eae0-7601-5239-ad1b-c6455de23939",
+      "canonical_name": "QUYỀN LIÊN QUAN",
+      "entity_type": "object",
+      "count_in_cluster": 33
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 22
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "0f379ec2-4aae-5ae8-9f8d-ab9c719d1868",
+      "canonical_name": "Chủ sở hữu quyền liên quan",
+      "entity_type": "subject",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "eb90433f-ce39-59f3-9a60-7bd794a1ebd4",
+      "canonical_name": "Chủ sở hữu quyền tác giả",
+      "entity_type": "subject",
+      "count_in_cluster": 6
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "node_id": "9cb787b5-58bf-50ca-b7fc-dd05dd5f1c10",
+      "node_label": "Điều 18",
+      "chunk_id": "cb8f0fd8-f6cd-5a0e-be77-6c4b86a74331",
+      "evidence_start": 31025,
+      "evidence_end": 31041,
+      "evidence_text": "Bổ sung Điều 39a",
+      "evidence_sha256": "dfbf1247bbce152aeb1de9bb6335ab633afff98e56f15b345867dee6d91639cf"
+    },
+    {
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "node_id": "5e05f1b0-28d3-5ae9-af88-68d004e1bf5e",
+      "node_label": "Điều 5",
+      "chunk_id": "f97d9321-7528-5e3a-a542-d110fdb2fa47",
+      "evidence_start": 11054,
+      "evidence_end": 11069,
+      "evidence_text": "Bổ sung Điều 5b",
+      "evidence_sha256": "eadb6a95db3941defe834d376fe809b630c2531912c5d0d0aca88f7aea84374d"
+    },
+    {
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "node_id": "31405805-f250-5517-a9d6-7f0f4c286002",
+      "node_label": "Điều 13",
+      "chunk_id": "76b6f299-92e6-52ab-98af-8670846ec66b",
+      "evidence_start": 20994,
+      "evidence_end": 21010,
+      "evidence_text": "Bổ sung Điều 37a",
+      "evidence_sha256": "fa343aabd522777c43da19752d4a1a7ade9abd73ddd9e3e0200a8a3b4f383e4b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bổ sung · TÁC GIẢ",
+  "topic_keywords": [
+    "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 184",
+    "bổ sung · TÁC GIẢ",
+    "TÁC GIẢ",
+    "QUYỀN LIÊN QUAN",
+    "dữ liệu",
+    "Giấy chứng nhận đăng ký",
+    "Chủ sở hữu quyền liên quan",
+    "Chủ sở hữu quyền tác giả"
+  ]
+}

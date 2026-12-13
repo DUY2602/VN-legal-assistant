@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_572","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"nghệ thông tin · Doanh nghiệp","naming_reason":"Cụm từ ‘nghệ thông tin’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"8b69b721-cfe2-512f-a18b-2fc282fb7ea3","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 14","span_start_char":13260,"span_end_char":14450},{"node_id":"43963043-0617-5542-9ebf-b45edc2b2435","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 15","span_start_char":14549,"span_end_char":15824}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":4},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":1},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"8b69b721-cfe2-512f-a18b-2fc282fb7ea3","node_label":"Điều 14","chunk_id":"a1d66ed7-429e-582e-9092-15d4dd3986a1","evidence_start":14196,"evidence_end":14211,"evidence_text":"Ủy ban nhân dân","evidence_sha256":"23e3c2fa85bbbb6187cc68ee97bcd33eee70e84b04503a4d794aa18e0d6a609c"},{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"43963043-0617-5542-9ebf-b45edc2b2435","node_label":"Điều 15","chunk_id":"73f06c72-89e4-5940-8dd9-909d02b7e1f2","evidence_start":15305,"evidence_end":15317,"evidence_text":"Doanh nghiệp","evidence_sha256":"d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_572",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nghệ thông tin và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nghệ thông tin; Doanh nghiệp. Văn bản nguồn: 71/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "8b69b721-cfe2-512f-a18b-2fc282fb7ea3",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 13260,
+      "span_end_char": 14450
+    },
+    {
+      "node_id": "43963043-0617-5542-9ebf-b45edc2b2435",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 14549,
+      "span_end_char": 15824
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "8b69b721-cfe2-512f-a18b-2fc282fb7ea3",
+      "node_label": "Điều 14",
+      "chunk_id": "a1d66ed7-429e-582e-9092-15d4dd3986a1",
+      "evidence_start": 14196,
+      "evidence_end": 14211,
+      "evidence_text": "Ủy ban nhân dân",
+      "evidence_sha256": "23e3c2fa85bbbb6187cc68ee97bcd33eee70e84b04503a4d794aa18e0d6a609c"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "43963043-0617-5542-9ebf-b45edc2b2435",
+      "node_label": "Điều 15",
+      "chunk_id": "73f06c72-89e4-5940-8dd9-909d02b7e1f2",
+      "evidence_start": 15305,
+      "evidence_end": 15317,
+      "evidence_text": "Doanh nghiệp",
+      "evidence_sha256": "d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nghệ thông tin · Doanh nghiệp",
+  "topic_keywords": [
+    "Nghệ thông tin và doanh nghiệp",
+    "nghệ thông tin · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Ủy ban nhân dân",
+    "Giấy chứng nhận đăng ký"
+  ]
+}

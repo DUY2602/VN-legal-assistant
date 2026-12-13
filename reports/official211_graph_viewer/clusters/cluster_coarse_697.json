@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_697","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 260/1999/TT-BKHCNMT Hướng dẫn thực hiện Chỉ thị số 43/1998/CT-TTg ngày 31/12/ 1998 của Thủ tướng Chính phủ về việc đề phòng, xử lý và khắc phục ảnh hưởng \"Sự cố năm 2000\" trong các lĩnh vực có sử dụng công nghệ thông tin — Nội dung cùng văn bản · Mục II","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Mục II.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"19886fe3-0030-5b7f-9f50-1d9713cf401d","vbpl_id":"6810","so_ky_hieu":"260/1999/TT-BKHCNMT","label":"Mục II","span_start_char":1780,"span_end_char":3132}],"key_entities":[],"summary_points":[{"vbpl_id":"6810","so_ky_hieu":"260/1999/TT-BKHCNMT","node_id":"19886fe3-0030-5b7f-9f50-1d9713cf401d","node_label":"Mục II","chunk_id":"19886fe3-0030-5b7f-9f50-1d9713cf401d","evidence_start":1780,"evidence_end":2000,"evidence_text":"II. TỔ CHỨC THỰC HIỆN\nĐến nay một số Đơn vị đã thành lập Ban chỉ đạo khắc phục sự cố năm 2000 hoặc Tổ công tác khắc phục sự cố năm 2000 của Đơn vị mình. Đối với các Đơn vị chưa có một  tổ chức tương tự như trên cần thành","evidence_sha256":"112dc616ca0f0a1f2e51bcfbb86bcb8fbb9b30ca0ed48fc9aeb8a7cc075f7500"}]}
+{
+  "cluster_id": "cluster_coarse_697",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ii. tổ chức thực hiện",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: II. TỔ CHỨC THỰC HIỆN; thuộc văn bản về Thực hiện chỉ thị số 43/1998/ct-ttg ngày 31/12/ 1998 của thủ tướng chính… (260/1999/TT-BKHCNMT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "19886fe3-0030-5b7f-9f50-1d9713cf401d",
+      "vbpl_id": "6810",
+      "so_ky_hieu": "260/1999/TT-BKHCNMT",
+      "label": "Mục II",
+      "span_start_char": 1780,
+      "span_end_char": 3132
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "6810",
+      "so_ky_hieu": "260/1999/TT-BKHCNMT",
+      "node_id": "19886fe3-0030-5b7f-9f50-1d9713cf401d",
+      "node_label": "Mục II",
+      "chunk_id": "19886fe3-0030-5b7f-9f50-1d9713cf401d",
+      "evidence_start": 1780,
+      "evidence_end": 2000,
+      "evidence_text": "II. TỔ CHỨC THỰC HIỆN\nĐến nay một số Đơn vị đã thành lập Ban chỉ đạo khắc phục sự cố năm 2000 hoặc Tổ công tác khắc phục sự cố năm 2000 của Đơn vị mình. Đối với các Đơn vị chưa có một  tổ chức tương tự như trên cần thành",
+      "evidence_sha256": "112dc616ca0f0a1f2e51bcfbb86bcb8fbb9b30ca0ed48fc9aeb8a7cc075f7500"
+    }
+  ],
+  "source_topic_name": "Thông tư số 260/1999/TT-BKHCNMT Hướng dẫn thực hiện Chỉ thị số 43/1998/CT-TTg ngày 31/12/ 1998 của Thủ tướng Chính phủ về việc đề phòng, xử lý và khắc phục ảnh hưởng \"Sự cố năm 2000\" trong các lĩnh vực có sử dụng công nghệ thông tin — Nội dung cùng văn bản · Mục II",
+  "topic_keywords": [
+    "Ii. tổ chức thực hiện",
+    "Thông tư số 260/1999/TT-BKHCNMT Hướng dẫn thực hiện Chỉ thị số 43/1998/CT-TTg ngày 31/12/ 1998 của Thủ tướng Chính phủ về việc đề phòng, xử lý và khắc phục ảnh hưởng \"Sự cố năm 2000\" trong các lĩnh vực có sử dụng công nghệ thông tin — Nội dung cùng văn bản · Mục II"
+  ]
+}

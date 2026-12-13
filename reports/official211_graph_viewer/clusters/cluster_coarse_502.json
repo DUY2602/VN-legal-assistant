@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_502","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 05/2010/TT-BNV Hướng dẫn về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"9ab875d0-f196-5113-9af8-1711567c45ae","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 1","span_start_char":709,"span_end_char":1015},{"node_id":"d958930a-ebe2-5804-bb85-1622bab095a6","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 3","span_start_char":1378,"span_end_char":2072}],"key_entities":[],"summary_points":[{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"9ab875d0-f196-5113-9af8-1711567c45ae","node_label":"Điều 1","chunk_id":"9ab875d0-f196-5113-9af8-1711567c45ae","evidence_start":709,"evidence_end":929,"evidence_text":"Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng\nThông tư này hướng dẫn việc cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng để xác thực thông tin, chứng thực chữ ký số, bảo mật và an toàn thông tin tr","evidence_sha256":"5e35b5dc5093552f160a42d3ccc1e174bda4a88eba4b2e728be907df33332914"},{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"d958930a-ebe2-5804-bb85-1622bab095a6","node_label":"Điều 3","chunk_id":"d958930a-ebe2-5804-bb85-1622bab095a6","evidence_start":1378,"evidence_end":1598,"evidence_text":"Điều 3. Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị\nTổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng do Ban Cơ yếu Chính phủ thành lập và duy trì hoạt đ","evidence_sha256":"883589a26dc66b7ce77b20f148f2e717f0569f2a3e1a86fac8f85ce8db0e8e07"}]}
+{
+  "cluster_id": "cluster_coarse_502",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ…",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị; thuộc văn bản về Về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng… (05/2010/TT-BNV).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9ab875d0-f196-5113-9af8-1711567c45ae",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 1",
+      "span_start_char": 709,
+      "span_end_char": 1015
+    },
+    {
+      "node_id": "d958930a-ebe2-5804-bb85-1622bab095a6",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 3",
+      "span_start_char": 1378,
+      "span_end_char": 2072
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "9ab875d0-f196-5113-9af8-1711567c45ae",
+      "node_label": "Điều 1",
+      "chunk_id": "9ab875d0-f196-5113-9af8-1711567c45ae",
+      "evidence_start": 709,
+      "evidence_end": 929,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng\nThông tư này hướng dẫn việc cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng để xác thực thông tin, chứng thực chữ ký số, bảo mật và an toàn thông tin tr",
+      "evidence_sha256": "5e35b5dc5093552f160a42d3ccc1e174bda4a88eba4b2e728be907df33332914"
+    },
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "d958930a-ebe2-5804-bb85-1622bab095a6",
+      "node_label": "Điều 3",
+      "chunk_id": "d958930a-ebe2-5804-bb85-1622bab095a6",
+      "evidence_start": 1378,
+      "evidence_end": 1598,
+      "evidence_text": "Điều 3. Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị\nTổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng do Ban Cơ yếu Chính phủ thành lập và duy trì hoạt đ",
+      "evidence_sha256": "883589a26dc66b7ce77b20f148f2e717f0569f2a3e1a86fac8f85ce8db0e8e07"
+    }
+  ],
+  "source_topic_name": "Thông tư số 05/2010/TT-BNV Hướng dẫn về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị — Chương I · Điều 1",
+  "topic_keywords": [
+    "Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ…",
+    "Thông tư số 05/2010/TT-BNV Hướng dẫn về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị — Chương I · Điều 1"
+  ]
+}

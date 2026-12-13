@@ -1,1 +1,114 @@
-{"cluster_id":"cluster_coarse_371","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"nghĩa vụ của · bồi thường thiệt hại","naming_reason":"Cụm từ ‘nghĩa vụ của’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘bồi thường thiệt hại’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"5bccb6d4-3cec-5de2-922d-c3d3b766a76c","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 500","span_start_char":482919,"span_end_char":484004},{"node_id":"d47ec274-0bcc-58b9-b45e-0266dd36d9a8","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 501","span_start_char":484004,"span_end_char":484787},{"node_id":"4abb56b7-30ac-5e77-ba42-370f169e1251","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 511","span_start_char":489756,"span_end_char":490581}],"key_entities":[{"entity_id":"3e8adb82-21be-5881-acd4-fdc94f598943","canonical_name":"bồi thường thiệt hại","entity_type":"penalty","count_in_cluster":4},{"entity_id":"a8cf211a-943a-58ad-8845-0ad76a1f22ec","canonical_name":"quyền yêu cầu","entity_type":"right","count_in_cluster":2},{"entity_id":"9f256580-cc3f-5237-bb98-d04a11de5bfc","canonical_name":"Không được lạm dụng quyền khiếu nại để cản trở hoạt động tố tụng của Tòa án","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"ccf0c31f-c262-5729-b41f-fcb4e583d40a","canonical_name":"quyền khiếu nại","entity_type":"right","count_in_cluster":1},{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"5bccb6d4-3cec-5de2-922d-c3d3b766a76c","node_label":"Điều 500","chunk_id":"98750292-0d47-53d9-99a9-4bf7ab042da7","evidence_start":483391,"evidence_end":483411,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"4abb56b7-30ac-5e77-ba42-370f169e1251","node_label":"Điều 511","chunk_id":"fee748ea-176a-52ec-af6a-9e3e59e6f632","evidence_start":490040,"evidence_end":490060,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"d47ec274-0bcc-58b9-b45e-0266dd36d9a8","node_label":"Điều 501","chunk_id":"2e0cb8b5-304e-5426-925d-dd322046ab52","evidence_start":484629,"evidence_end":484649,"evidence_text":"Bồi thường thiệt hại","evidence_sha256":"094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_371",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nghĩa vụ của và bồi thường thiệt hại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nghĩa vụ của; bồi thường thiệt hại. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "5bccb6d4-3cec-5de2-922d-c3d3b766a76c",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 500",
+      "span_start_char": 482919,
+      "span_end_char": 484004
+    },
+    {
+      "node_id": "d47ec274-0bcc-58b9-b45e-0266dd36d9a8",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 501",
+      "span_start_char": 484004,
+      "span_end_char": 484787
+    },
+    {
+      "node_id": "4abb56b7-30ac-5e77-ba42-370f169e1251",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 511",
+      "span_start_char": 489756,
+      "span_end_char": 490581
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "9f256580-cc3f-5237-bb98-d04a11de5bfc",
+      "canonical_name": "Không được lạm dụng quyền khiếu nại để cản trở hoạt động tố tụng của Tòa án",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ccf0c31f-c262-5729-b41f-fcb4e583d40a",
+      "canonical_name": "quyền khiếu nại",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "5bccb6d4-3cec-5de2-922d-c3d3b766a76c",
+      "node_label": "Điều 500",
+      "chunk_id": "98750292-0d47-53d9-99a9-4bf7ab042da7",
+      "evidence_start": 483391,
+      "evidence_end": 483411,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "4abb56b7-30ac-5e77-ba42-370f169e1251",
+      "node_label": "Điều 511",
+      "chunk_id": "fee748ea-176a-52ec-af6a-9e3e59e6f632",
+      "evidence_start": 490040,
+      "evidence_end": 490060,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "d47ec274-0bcc-58b9-b45e-0266dd36d9a8",
+      "node_label": "Điều 501",
+      "chunk_id": "2e0cb8b5-304e-5426-925d-dd322046ab52",
+      "evidence_start": 484629,
+      "evidence_end": 484649,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nghĩa vụ của · bồi thường thiệt hại",
+  "topic_keywords": [
+    "Nghĩa vụ của và bồi thường thiệt hại",
+    "nghĩa vụ của · bồi thường thiệt hại",
+    "bồi thường thiệt hại",
+    "quyền yêu cầu",
+    "Không được lạm dụng quyền khiếu nại để cản trở hoạt động tố tụng của Tòa án",
+    "quyền khiếu nại",
+    "người đại diện"
+  ]
+}

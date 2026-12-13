@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_698","level":"shelf","parent_cluster_id":null,"topic_name":"Quyết định số 60-CP Hướng dẫn thi hành các quy định của Bộ Luật dân sự về quan hệ dân sự có yếu tố nước ngoài — Chương 2 · Điều 6","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 6.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":1,"member_articles":[{"node_id":"cb9d8274-45c0-511f-9216-c0ef4228180a","vbpl_id":"88024","so_ky_hieu":"60-CP","label":"Điều 6","span_start_char":3582,"span_end_char":3927}],"key_entities":[],"summary_points":[{"vbpl_id":"88024","so_ky_hieu":"60-CP","node_id":"cb9d8274-45c0-511f-9216-c0ef4228180a","node_label":"Điều 6","chunk_id":"cb9d8274-45c0-511f-9216-c0ef4228180a","evidence_start":3582,"evidence_end":3802,"evidence_text":"Điều 6.- Năng lực pháp luật dân sự của người nước ngoài\nNgười nước ngoài có năng lực pháp luật dân sự tại Việt Nam như công dân Việt Nam, trừ trường hợp Bộ Luật dân sự Việt Nam, các văn bản pháp luật khác của Việt Nam qu","evidence_sha256":"4dfa57819e2a7762515de8e4afc600dd912d5c48d2f5f99d15a70420e5273a66"}]}
+{
+  "cluster_id": "cluster_coarse_698",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Năng lực pháp luật dân sự của người nước ngoài",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Năng lực pháp luật dân sự của người nước ngoài; thuộc văn bản về Các quy định của bộ luật dân sự về quan hệ dân sự có yếu tố nước ngoài (60-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "cb9d8274-45c0-511f-9216-c0ef4228180a",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 6",
+      "span_start_char": 3582,
+      "span_end_char": 3927
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "cb9d8274-45c0-511f-9216-c0ef4228180a",
+      "node_label": "Điều 6",
+      "chunk_id": "cb9d8274-45c0-511f-9216-c0ef4228180a",
+      "evidence_start": 3582,
+      "evidence_end": 3802,
+      "evidence_text": "Điều 6.- Năng lực pháp luật dân sự của người nước ngoài\nNgười nước ngoài có năng lực pháp luật dân sự tại Việt Nam như công dân Việt Nam, trừ trường hợp Bộ Luật dân sự Việt Nam, các văn bản pháp luật khác của Việt Nam qu",
+      "evidence_sha256": "4dfa57819e2a7762515de8e4afc600dd912d5c48d2f5f99d15a70420e5273a66"
+    }
+  ],
+  "source_topic_name": "Quyết định số 60-CP Hướng dẫn thi hành các quy định của Bộ Luật dân sự về quan hệ dân sự có yếu tố nước ngoài — Chương 2 · Điều 6",
+  "topic_keywords": [
+    "Năng lực pháp luật dân sự của người nước ngoài",
+    "Quyết định số 60-CP Hướng dẫn thi hành các quy định của Bộ Luật dân sự về quan hệ dân sự có yếu tố nước ngoài — Chương 2 · Điều 6"
+  ]
+}

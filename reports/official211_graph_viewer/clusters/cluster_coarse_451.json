@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_451","level":"shelf","parent_cluster_id":null,"topic_name":"trách nhiệm · Điều 44","naming_reason":"Cụm từ ‘trách nhiệm’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 44.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"0ebb3420-af65-5944-a86d-42e488b562dd","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 44","span_start_char":35017,"span_end_char":35604},{"node_id":"bbd6250f-5e21-562d-bdc0-be3f6723d616","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 47","span_start_char":37034,"span_end_char":38009},{"node_id":"836c10d4-50f9-5637-9f87-f70ab7cede35","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 52","span_start_char":40119,"span_end_char":40308}],"key_entities":[],"summary_points":[{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"0ebb3420-af65-5944-a86d-42e488b562dd","node_label":"Điều 44","chunk_id":"0ebb3420-af65-5944-a86d-42e488b562dd","evidence_start":35017,"evidence_end":35237,"evidence_text":"Điều 44. Trách nhiệm người đứng đầu cơ quan nhà nước\n1. Trực tiếp chỉ đạo và chịu trách nhiệm về hoạt động ứng dụng công nghệ thông tin trong lĩnh vực, địa phương và tổ chức, cơ quan của mình.\n2. Chỉ đạo xây dựng kế hoạc","evidence_sha256":"b7b7dbc575753f97e7d21ef085c6a6afe32fa8e3f8ea3b8184e9d0f3d1136c1b"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"bbd6250f-5e21-562d-bdc0-be3f6723d616","node_label":"Điều 47","chunk_id":"bbd6250f-5e21-562d-bdc0-be3f6723d616","evidence_start":37034,"evidence_end":37254,"evidence_text":"Điều 47. Giám đốc công nghệ thông tin\n1. Thủ trưởng đơn vị chuyên trách về công nghệ thông tin trong cơ quan nhà nước đảm nhận chức danh Giám đốc công nghệ thông tin, chịu trách nhiệm tổ chức và điều hành hoạt động ứng d","evidence_sha256":"e81b4f29a3db1316fec5e28dccafc425877ad5c3bdaf4f53f30657a86f8dc02d"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"836c10d4-50f9-5637-9f87-f70ab7cede35","node_label":"Điều 52","chunk_id":"836c10d4-50f9-5637-9f87-f70ab7cede35","evidence_start":40119,"evidence_end":40339,"evidence_text":"Điều 52. Trách nhiệm của Bộ Công an\nBộ Công an chịu trách nhiệm bảo đảm an ninh trong hoạt động ứng dụng công nghệ thông tin; điều tra và xử lý tội phạm trong lĩnh vực công nghệ thông tin.\nĐiều 53. Trách nhiệm của các Bộ","evidence_sha256":"237636482df05f23344d44077174c21674cd34d944cf20fc9c87f069b828a3ae"}]}
+{
+  "cluster_id": "cluster_coarse_451",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm người đứng đầu cơ quan nhà nước",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm người đứng đầu cơ quan nhà nước; văn bản nguồn: 64/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "0ebb3420-af65-5944-a86d-42e488b562dd",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 44",
+      "span_start_char": 35017,
+      "span_end_char": 35604
+    },
+    {
+      "node_id": "bbd6250f-5e21-562d-bdc0-be3f6723d616",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 47",
+      "span_start_char": 37034,
+      "span_end_char": 38009
+    },
+    {
+      "node_id": "836c10d4-50f9-5637-9f87-f70ab7cede35",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 52",
+      "span_start_char": 40119,
+      "span_end_char": 40308
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "0ebb3420-af65-5944-a86d-42e488b562dd",
+      "node_label": "Điều 44",
+      "chunk_id": "0ebb3420-af65-5944-a86d-42e488b562dd",
+      "evidence_start": 35017,
+      "evidence_end": 35237,
+      "evidence_text": "Điều 44. Trách nhiệm người đứng đầu cơ quan nhà nước\n1. Trực tiếp chỉ đạo và chịu trách nhiệm về hoạt động ứng dụng công nghệ thông tin trong lĩnh vực, địa phương và tổ chức, cơ quan của mình.\n2. Chỉ đạo xây dựng kế hoạc",
+      "evidence_sha256": "b7b7dbc575753f97e7d21ef085c6a6afe32fa8e3f8ea3b8184e9d0f3d1136c1b"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "bbd6250f-5e21-562d-bdc0-be3f6723d616",
+      "node_label": "Điều 47",
+      "chunk_id": "bbd6250f-5e21-562d-bdc0-be3f6723d616",
+      "evidence_start": 37034,
+      "evidence_end": 37254,
+      "evidence_text": "Điều 47. Giám đốc công nghệ thông tin\n1. Thủ trưởng đơn vị chuyên trách về công nghệ thông tin trong cơ quan nhà nước đảm nhận chức danh Giám đốc công nghệ thông tin, chịu trách nhiệm tổ chức và điều hành hoạt động ứng d",
+      "evidence_sha256": "e81b4f29a3db1316fec5e28dccafc425877ad5c3bdaf4f53f30657a86f8dc02d"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "836c10d4-50f9-5637-9f87-f70ab7cede35",
+      "node_label": "Điều 52",
+      "chunk_id": "836c10d4-50f9-5637-9f87-f70ab7cede35",
+      "evidence_start": 40119,
+      "evidence_end": 40339,
+      "evidence_text": "Điều 52. Trách nhiệm của Bộ Công an\nBộ Công an chịu trách nhiệm bảo đảm an ninh trong hoạt động ứng dụng công nghệ thông tin; điều tra và xử lý tội phạm trong lĩnh vực công nghệ thông tin.\nĐiều 53. Trách nhiệm của các Bộ",
+      "evidence_sha256": "237636482df05f23344d44077174c21674cd34d944cf20fc9c87f069b828a3ae"
+    }
+  ],
+  "source_topic_name": "trách nhiệm · Điều 44",
+  "topic_keywords": [
+    "Trách nhiệm người đứng đầu cơ quan nhà nước",
+    "trách nhiệm · Điều 44"
+  ]
+}

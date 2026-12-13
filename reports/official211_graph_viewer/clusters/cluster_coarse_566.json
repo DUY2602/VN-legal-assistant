@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_566","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"xác định thị · Doanh nghiệp","naming_reason":"Cụm từ ‘xác định thị’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"55fabe0c-0c40-5690-9bb3-3a3db5ea8b52","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 9","span_start_char":5666,"span_end_char":6227},{"node_id":"73462c35-88a8-52e1-87c1-7feb7428b45e","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 10","span_start_char":6227,"span_end_char":7760}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":12},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":2},{"entity_id":"4375f641-7d36-5f9e-a335-4a3b0af108d8","canonical_name":"Trong trường hợp doanh nghiệp hoạt động kinh doanh chưa đủ 01 năm tài chính thì doanh thu, d","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"73462c35-88a8-52e1-87c1-7feb7428b45e","node_label":"Điều 10","chunk_id":"495fbfda-9429-526d-99b5-9c032ace231d","evidence_start":7722,"evidence_end":7731,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"55fabe0c-0c40-5690-9bb3-3a3db5ea8b52","node_label":"Điều 9","chunk_id":"df923307-67bb-555f-8cd5-ad369d711b38","evidence_start":6181,"evidence_end":6190,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_566",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Xác định thị và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: xác định thị; Doanh nghiệp. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "55fabe0c-0c40-5690-9bb3-3a3db5ea8b52",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 9",
+      "span_start_char": 5666,
+      "span_end_char": 6227
+    },
+    {
+      "node_id": "73462c35-88a8-52e1-87c1-7feb7428b45e",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 10",
+      "span_start_char": 6227,
+      "span_end_char": 7760
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 12
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "4375f641-7d36-5f9e-a335-4a3b0af108d8",
+      "canonical_name": "Trong trường hợp doanh nghiệp hoạt động kinh doanh chưa đủ 01 năm tài chính thì doanh thu, d",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "73462c35-88a8-52e1-87c1-7feb7428b45e",
+      "node_label": "Điều 10",
+      "chunk_id": "495fbfda-9429-526d-99b5-9c032ace231d",
+      "evidence_start": 7722,
+      "evidence_end": 7731,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "55fabe0c-0c40-5690-9bb3-3a3db5ea8b52",
+      "node_label": "Điều 9",
+      "chunk_id": "df923307-67bb-555f-8cd5-ad369d711b38",
+      "evidence_start": 6181,
+      "evidence_end": 6190,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "xác định thị · Doanh nghiệp",
+  "topic_keywords": [
+    "Xác định thị và doanh nghiệp",
+    "xác định thị · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Trong trường hợp doanh nghiệp hoạt động kinh doanh chưa đủ 01 năm tài chính thì doanh thu, d"
+  ]
+}

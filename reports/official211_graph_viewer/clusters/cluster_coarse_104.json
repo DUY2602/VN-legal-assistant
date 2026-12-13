@@ -1,1 +1,125 @@
-{"cluster_id":"cluster_coarse_104","level":"shelf","parent_cluster_id":null,"topic_name":"liên quan · Điều 70","naming_reason":"Cụm từ ‘liên quan’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Điều 70.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":9,"member_articles":[{"node_id":"77ab6124-5eda-546a-9350-13d12959db1a","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 70","span_start_char":152437,"span_end_char":153037},{"node_id":"14358c1a-f117-549e-8169-7bc12dafbda5","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 74","span_start_char":157168,"span_end_char":157724},{"node_id":"ebccca7c-68cc-5760-8698-fdf27ce9eedd","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 79","span_start_char":162989,"span_end_char":163256},{"node_id":"87b13b5d-7bf1-56b7-bce2-017802c92181","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 84","span_start_char":169840,"span_end_char":170210},{"node_id":"91506449-28cf-5cbd-a2ad-e1d203b57868","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 85","span_start_char":170210,"span_end_char":170429},{"node_id":"00d96178-c601-5bc4-b631-e71c29402c50","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 86","span_start_char":170520,"span_end_char":171021},{"node_id":"921b74ee-267b-5519-b5b1-c9a40b347082","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 87","span_start_char":171021,"span_end_char":171235},{"node_id":"18b7e71f-5f05-5bcb-89fc-b2438f7914d3","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 91","span_start_char":176444,"span_end_char":176737},{"node_id":"af9df0b9-10cf-5526-a7a9-2169c53baa91","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 96","span_start_char":183239,"span_end_char":183554}],"key_entities":[],"summary_points":[{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"77ab6124-5eda-546a-9350-13d12959db1a","node_label":"Điều 70","chunk_id":"77ab6124-5eda-546a-9350-13d12959db1a","evidence_start":152437,"evidence_end":152657,"evidence_text":"Điều 70. Thiệt hại về tinh thần\nThiệt hại về tinh thần là các tổn hại về danh dự, nhân phẩm, uy tín, danh tiếng và những tổn hại khác về tinh thần gây ra cho tác giả, người biểu diễn, chủ sở hữu quyền tác giả, chủ sở hữu","evidence_sha256":"355ce85a157adadaff8d7f22b2072826d39713bb3f01b44b8f4e8089824d4e5d"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"14358c1a-f117-549e-8169-7bc12dafbda5","node_label":"Điều 74","chunk_id":"14358c1a-f117-549e-8169-7bc12dafbda5","evidence_start":157168,"evidence_end":157388,"evidence_text":"Điều 74. Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại\nChi phí hợp lý để ngăn chặn, khắc phục thiệt hại quy định tại điểm a khoản 1 Điều 204 của Luật Sở hữu trí tuệ gồm chi phí cho việc tạm giữ, bảo quản, lưu kho, lưu","evidence_sha256":"fa52905fa641dc82a3afd97d316b329d9c0b34f5cd58ad2e83f004f3d179d13c"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"ebccca7c-68cc-5760-8698-fdf27ce9eedd","node_label":"Điều 79","chunk_id":"ebccca7c-68cc-5760-8698-fdf27ce9eedd","evidence_start":162989,"evidence_end":163209,"evidence_text":"Điều 79. Trách nhiệm của người yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan\nNgười yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan phải bảo đảm và chịu trách nhiệm về sự trung thực của các t","evidence_sha256":"8055a9dd8f5e7a744b0e557abb288c4324bdbd47b8a4d5f6e94ccc4d1c8e52ef"}]}
+{
+  "cluster_id": "cluster_coarse_104",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của người yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của người yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan; văn bản nguồn: 17/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "77ab6124-5eda-546a-9350-13d12959db1a",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 70",
+      "span_start_char": 152437,
+      "span_end_char": 153037
+    },
+    {
+      "node_id": "14358c1a-f117-549e-8169-7bc12dafbda5",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 74",
+      "span_start_char": 157168,
+      "span_end_char": 157724
+    },
+    {
+      "node_id": "ebccca7c-68cc-5760-8698-fdf27ce9eedd",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 79",
+      "span_start_char": 162989,
+      "span_end_char": 163256
+    },
+    {
+      "node_id": "87b13b5d-7bf1-56b7-bce2-017802c92181",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 84",
+      "span_start_char": 169840,
+      "span_end_char": 170210
+    },
+    {
+      "node_id": "91506449-28cf-5cbd-a2ad-e1d203b57868",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 85",
+      "span_start_char": 170210,
+      "span_end_char": 170429
+    },
+    {
+      "node_id": "00d96178-c601-5bc4-b631-e71c29402c50",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 86",
+      "span_start_char": 170520,
+      "span_end_char": 171021
+    },
+    {
+      "node_id": "921b74ee-267b-5519-b5b1-c9a40b347082",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 87",
+      "span_start_char": 171021,
+      "span_end_char": 171235
+    },
+    {
+      "node_id": "18b7e71f-5f05-5bcb-89fc-b2438f7914d3",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 91",
+      "span_start_char": 176444,
+      "span_end_char": 176737
+    },
+    {
+      "node_id": "af9df0b9-10cf-5526-a7a9-2169c53baa91",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 96",
+      "span_start_char": 183239,
+      "span_end_char": 183554
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "77ab6124-5eda-546a-9350-13d12959db1a",
+      "node_label": "Điều 70",
+      "chunk_id": "77ab6124-5eda-546a-9350-13d12959db1a",
+      "evidence_start": 152437,
+      "evidence_end": 152657,
+      "evidence_text": "Điều 70. Thiệt hại về tinh thần\nThiệt hại về tinh thần là các tổn hại về danh dự, nhân phẩm, uy tín, danh tiếng và những tổn hại khác về tinh thần gây ra cho tác giả, người biểu diễn, chủ sở hữu quyền tác giả, chủ sở hữu",
+      "evidence_sha256": "355ce85a157adadaff8d7f22b2072826d39713bb3f01b44b8f4e8089824d4e5d"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "14358c1a-f117-549e-8169-7bc12dafbda5",
+      "node_label": "Điều 74",
+      "chunk_id": "14358c1a-f117-549e-8169-7bc12dafbda5",
+      "evidence_start": 157168,
+      "evidence_end": 157388,
+      "evidence_text": "Điều 74. Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại\nChi phí hợp lý để ngăn chặn, khắc phục thiệt hại quy định tại điểm a khoản 1 Điều 204 của Luật Sở hữu trí tuệ gồm chi phí cho việc tạm giữ, bảo quản, lưu kho, lưu",
+      "evidence_sha256": "fa52905fa641dc82a3afd97d316b329d9c0b34f5cd58ad2e83f004f3d179d13c"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "ebccca7c-68cc-5760-8698-fdf27ce9eedd",
+      "node_label": "Điều 79",
+      "chunk_id": "ebccca7c-68cc-5760-8698-fdf27ce9eedd",
+      "evidence_start": 162989,
+      "evidence_end": 163209,
+      "evidence_text": "Điều 79. Trách nhiệm của người yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan\nNgười yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan phải bảo đảm và chịu trách nhiệm về sự trung thực của các t",
+      "evidence_sha256": "8055a9dd8f5e7a744b0e557abb288c4324bdbd47b8a4d5f6e94ccc4d1c8e52ef"
+    }
+  ],
+  "source_topic_name": "liên quan · Điều 70",
+  "topic_keywords": [
+    "Trách nhiệm của người yêu cầu xử lý hành vi xâm phạm quyền tác giả, quyền liên quan",
+    "liên quan · Điều 70"
+  ]
+}

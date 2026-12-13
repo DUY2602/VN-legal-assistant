@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_298","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"mại điện tử · dữ liệu · Điều 45","naming_reason":"Cụm từ ‘mại điện tử’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 45.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":4,"member_articles":[{"node_id":"f00c6d77-f31c-5876-98ed-85fca031ddfe","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 45","span_start_char":74282,"span_end_char":76825},{"node_id":"fe709e94-b040-5101-8058-4d5d6bc47161","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 46","span_start_char":76867,"span_end_char":79212},{"node_id":"3f3a1652-e982-5724-ab69-e5faf2d704a5","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 47","span_start_char":79212,"span_end_char":80757},{"node_id":"732f6b5a-ecb7-5eaa-803b-136f2778ae22","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 48","span_start_char":80757,"span_end_char":81966}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":49},{"entity_id":"cde79046-20d4-511a-8260-9d414c659db2","canonical_name":"Bộ Công Thương","entity_type":"authority","count_in_cluster":6},{"entity_id":"8522c6d4-aaf8-57ef-9041-6d846c576cda","canonical_name":"Thông tin điện tử","entity_type":"object","count_in_cluster":2},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":1},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":1},{"entity_id":"32ddb390-f621-5673-8354-451473a1bffa","canonical_name":"người tiêu dùng","entity_type":"subject","count_in_cluster":1}],"summary_points":[{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"732f6b5a-ecb7-5eaa-803b-136f2778ae22","node_label":"Điều 48","chunk_id":"9bb6da55-6197-5210-9a3f-19f683495faa","evidence_start":80925,"evidence_end":80939,"evidence_text":"Bộ Công Thương","evidence_sha256":"4ced505782ede57eb2aff957e132c08559a362ebcb9b855a26c57d3c11231a24"},{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"fe709e94-b040-5101-8058-4d5d6bc47161","node_label":"Điều 46","chunk_id":"23bcccd4-3133-5717-9cf9-34a1bec35b0a","evidence_start":78044,"evidence_end":78064,"evidence_text":"quy định tại Điều 22","evidence_sha256":"5c044ecca78693eb206135ba55e3fbf0f04b7f5a0dfcc3ba8300cc063cc9359e"},{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"3f3a1652-e982-5724-ab69-e5faf2d704a5","node_label":"Điều 47","chunk_id":"51a66e15-3010-5e3d-bd1a-017a71a20357","evidence_start":79268,"evidence_end":79275,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_298",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Phạm vi dữ liệu của cơ sở dữ liệu về thương mại điện tử",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phạm vi dữ liệu của cơ sở dữ liệu về thương mại điện tử; văn bản nguồn: 248/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "f00c6d77-f31c-5876-98ed-85fca031ddfe",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 45",
+      "span_start_char": 74282,
+      "span_end_char": 76825
+    },
+    {
+      "node_id": "fe709e94-b040-5101-8058-4d5d6bc47161",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 46",
+      "span_start_char": 76867,
+      "span_end_char": 79212
+    },
+    {
+      "node_id": "3f3a1652-e982-5724-ab69-e5faf2d704a5",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 47",
+      "span_start_char": 79212,
+      "span_end_char": 80757
+    },
+    {
+      "node_id": "732f6b5a-ecb7-5eaa-803b-136f2778ae22",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 80757,
+      "span_end_char": 81966
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 49
+    },
+    {
+      "entity_id": "cde79046-20d4-511a-8260-9d414c659db2",
+      "canonical_name": "Bộ Công Thương",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "732f6b5a-ecb7-5eaa-803b-136f2778ae22",
+      "node_label": "Điều 48",
+      "chunk_id": "9bb6da55-6197-5210-9a3f-19f683495faa",
+      "evidence_start": 80925,
+      "evidence_end": 80939,
+      "evidence_text": "Bộ Công Thương",
+      "evidence_sha256": "4ced505782ede57eb2aff957e132c08559a362ebcb9b855a26c57d3c11231a24"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "fe709e94-b040-5101-8058-4d5d6bc47161",
+      "node_label": "Điều 46",
+      "chunk_id": "23bcccd4-3133-5717-9cf9-34a1bec35b0a",
+      "evidence_start": 78044,
+      "evidence_end": 78064,
+      "evidence_text": "quy định tại Điều 22",
+      "evidence_sha256": "5c044ecca78693eb206135ba55e3fbf0f04b7f5a0dfcc3ba8300cc063cc9359e"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "3f3a1652-e982-5724-ab69-e5faf2d704a5",
+      "node_label": "Điều 47",
+      "chunk_id": "51a66e15-3010-5e3d-bd1a-017a71a20357",
+      "evidence_start": 79268,
+      "evidence_end": 79275,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "mại điện tử · dữ liệu · Điều 45",
+  "topic_keywords": [
+    "Phạm vi dữ liệu của cơ sở dữ liệu về thương mại điện tử",
+    "mại điện tử · dữ liệu · Điều 45",
+    "dữ liệu",
+    "Bộ Công Thương",
+    "Thông tin điện tử",
+    "Giấy chứng nhận đăng ký",
+    "Doanh nghiệp",
+    "người tiêu dùng"
+  ]
+}

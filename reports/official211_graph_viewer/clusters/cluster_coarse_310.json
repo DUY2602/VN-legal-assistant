@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_310","level":"shelf","parent_cluster_id":null,"topic_name":"quyền tác giả · Điều 9","naming_reason":"Cụm từ ‘quyền tác giả’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 9.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"00571b0a-27c1-54b8-affe-fc67d09884e4","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 9","span_start_char":22471,"span_end_char":22879},{"node_id":"880992d3-0d1a-5a3d-91c4-0d2a07b8db0f","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 17","span_start_char":31086,"span_end_char":31264},{"node_id":"1185a3f1-6094-5042-a9c7-f14be3e9be02","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 21","span_start_char":34259,"span_end_char":34708}],"key_entities":[],"summary_points":[{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"00571b0a-27c1-54b8-affe-fc67d09884e4","node_label":"Điều 9","chunk_id":"00571b0a-27c1-54b8-affe-fc67d09884e4","evidence_start":22471,"evidence_end":22691,"evidence_text":"Điều 9. Quyền tác giả đối với bài giảng, bài phát biểu, bài nói khác\nTrong trường hợp tác giả tự thực hiện việc định hình bài giảng, bài phát biểu, bài nói khác dưới hình thức bản ghi âm, ghi hình, thì tác giả được hưởng","evidence_sha256":"75ec0bc8915369af546fc7890244178f11254e265bc6af5b07dc71375423f222"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"880992d3-0d1a-5a3d-91c4-0d2a07b8db0f","node_label":"Điều 17","chunk_id":"880992d3-0d1a-5a3d-91c4-0d2a07b8db0f","evidence_start":31086,"evidence_end":31306,"evidence_text":"Điều 17. Thời hạn bảo hộ quyền tác giả đối với tác phẩm di cảo\nThời hạn bảo hộ quyền tác giả đối với tác phẩm di cảo thực hiện theo quy định tại Điều 27 của Luật Sở hữu trí tuệ.\nĐiều 18. Chủ sở hữu quyền tác giả\nChủ sở h","evidence_sha256":"87ba6628cbb24084911f90ed8dcb3ec4340b9a3bf985db8d781f8152939c5147"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"1185a3f1-6094-5042-a9c7-f14be3e9be02","node_label":"Điều 21","chunk_id":"1185a3f1-6094-5042-a9c7-f14be3e9be02","evidence_start":34259,"evidence_end":34479,"evidence_text":"Điều 21. Chuyển quyền sử dụng quyền tác giả, quyền liên quan\nChuyển quyền sử dụng quyền tác giả, quyền liên quan quy định tại Điều 47 của Luật Sở hữu trí tuệ bao gồm cho phép tổ chức, cá nhân độc quyền hoặc cùng sử dụng ","evidence_sha256":"81de533c45a1f2af9f859ebda11e261c1b6d583de8c597db72efe31baf57ebd1"}]}
+{
+  "cluster_id": "cluster_coarse_310",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chuyển quyền sử dụng quyền tác giả, quyền liên quan",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chuyển quyền sử dụng quyền tác giả, quyền liên quan; văn bản nguồn: 17/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "00571b0a-27c1-54b8-affe-fc67d09884e4",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 22471,
+      "span_end_char": 22879
+    },
+    {
+      "node_id": "880992d3-0d1a-5a3d-91c4-0d2a07b8db0f",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 31086,
+      "span_end_char": 31264
+    },
+    {
+      "node_id": "1185a3f1-6094-5042-a9c7-f14be3e9be02",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 34259,
+      "span_end_char": 34708
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "00571b0a-27c1-54b8-affe-fc67d09884e4",
+      "node_label": "Điều 9",
+      "chunk_id": "00571b0a-27c1-54b8-affe-fc67d09884e4",
+      "evidence_start": 22471,
+      "evidence_end": 22691,
+      "evidence_text": "Điều 9. Quyền tác giả đối với bài giảng, bài phát biểu, bài nói khác\nTrong trường hợp tác giả tự thực hiện việc định hình bài giảng, bài phát biểu, bài nói khác dưới hình thức bản ghi âm, ghi hình, thì tác giả được hưởng",
+      "evidence_sha256": "75ec0bc8915369af546fc7890244178f11254e265bc6af5b07dc71375423f222"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "880992d3-0d1a-5a3d-91c4-0d2a07b8db0f",
+      "node_label": "Điều 17",
+      "chunk_id": "880992d3-0d1a-5a3d-91c4-0d2a07b8db0f",
+      "evidence_start": 31086,
+      "evidence_end": 31306,
+      "evidence_text": "Điều 17. Thời hạn bảo hộ quyền tác giả đối với tác phẩm di cảo\nThời hạn bảo hộ quyền tác giả đối với tác phẩm di cảo thực hiện theo quy định tại Điều 27 của Luật Sở hữu trí tuệ.\nĐiều 18. Chủ sở hữu quyền tác giả\nChủ sở h",
+      "evidence_sha256": "87ba6628cbb24084911f90ed8dcb3ec4340b9a3bf985db8d781f8152939c5147"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "1185a3f1-6094-5042-a9c7-f14be3e9be02",
+      "node_label": "Điều 21",
+      "chunk_id": "1185a3f1-6094-5042-a9c7-f14be3e9be02",
+      "evidence_start": 34259,
+      "evidence_end": 34479,
+      "evidence_text": "Điều 21. Chuyển quyền sử dụng quyền tác giả, quyền liên quan\nChuyển quyền sử dụng quyền tác giả, quyền liên quan quy định tại Điều 47 của Luật Sở hữu trí tuệ bao gồm cho phép tổ chức, cá nhân độc quyền hoặc cùng sử dụng ",
+      "evidence_sha256": "81de533c45a1f2af9f859ebda11e261c1b6d583de8c597db72efe31baf57ebd1"
+    }
+  ],
+  "source_topic_name": "quyền tác giả · Điều 9",
+  "topic_keywords": [
+    "Chuyển quyền sử dụng quyền tác giả, quyền liên quan",
+    "quyền tác giả · Điều 9"
+  ]
+}

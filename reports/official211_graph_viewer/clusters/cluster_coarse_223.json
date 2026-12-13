@@ -1,1 +1,137 @@
-{"cluster_id":"cluster_coarse_223","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"xử lý · quyền sở hữu công nghiệp","naming_reason":"Cụm từ ‘xử lý’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"e385fa61-09c3-5a5f-a49b-548f06a54db8","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 22","span_start_char":42757,"span_end_char":43503},{"node_id":"ce4394c8-22b8-5b24-993c-e5b34b60c108","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 25","span_start_char":51205,"span_end_char":52050},{"node_id":"6e0692ba-0b2f-5eb1-839e-252fd6b0c60e","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 27","span_start_char":52752,"span_end_char":54780},{"node_id":"ab336597-e12f-5a03-8541-9ae46af0ee17","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 28","span_start_char":54780,"span_end_char":57693},{"node_id":"030ee9f2-720c-5bb6-b3b8-d62ea2ea892c","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 30","span_start_char":58072,"span_end_char":58854}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":15},{"entity_id":"de0e1a1b-862e-5711-b360-2d1ef4765fda","canonical_name":"văn bằng bảo hộ","entity_type":"object","count_in_cluster":4},{"entity_id":"a8cf211a-943a-58ad-8845-0ad76a1f22ec","canonical_name":"quyền yêu cầu","entity_type":"right","count_in_cluster":3},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":2},{"entity_id":"0e9321da-e921-5566-a0f5-23551a2d280f","canonical_name":"Cục Sở hữu trí tuệ","entity_type":"authority","count_in_cluster":1},{"entity_id":"9ab7aebc-19e6-553d-a149-23b4ad62e0bc","canonical_name":"với điều kiện việc cung cấp thông tin, tài liệu đó không làm ảnh hưởng đến hiệu quả xử lý","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"ab336597-e12f-5a03-8541-9ae46af0ee17","node_label":"Điều 28","chunk_id":"58e2b962-1fb4-542d-bb8a-8c42e349b943","evidence_start":54862,"evidence_end":54919,"evidence_text":"theo quy định tại Khoản 1 Điều 27 Nghị định 99/2013/NĐ-CP","evidence_sha256":"7f3539c97818e231bd158ed1344a79761afe36145e05ff211058f79f0e946f94"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"6e0692ba-0b2f-5eb1-839e-252fd6b0c60e","node_label":"Điều 27","chunk_id":"282292fa-ee59-520e-85bb-41eba21c3306","evidence_start":53055,"evidence_end":53114,"evidence_text":"quy định tại Điểm b Khoản 3 Điều 22 Nghị định 99/2013/NĐ-CP","evidence_sha256":"592bb0f2823d276f94464633cc39ccbc62e93cb1aabb24839bce468707eb649a"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"e385fa61-09c3-5a5f-a49b-548f06a54db8","node_label":"Điều 22","chunk_id":"982b50b7-a594-5571-b616-d612d8f51eb5","evidence_start":42911,"evidence_end":42960,"evidence_text":"theo quy định tại Điều 23 Nghị định 99/2013/NĐ-CP","evidence_sha256":"e66653e3a34d4c565ea257e979faba27df8fc4cbac95dc7837d60e465d6c7a4f"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_223",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Xử lý và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: xử lý; quyền sở hữu công nghiệp. Văn bản nguồn: 11/2015/TT-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "e385fa61-09c3-5a5f-a49b-548f06a54db8",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 22",
+      "span_start_char": 42757,
+      "span_end_char": 43503
+    },
+    {
+      "node_id": "ce4394c8-22b8-5b24-993c-e5b34b60c108",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 25",
+      "span_start_char": 51205,
+      "span_end_char": 52050
+    },
+    {
+      "node_id": "6e0692ba-0b2f-5eb1-839e-252fd6b0c60e",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 27",
+      "span_start_char": 52752,
+      "span_end_char": 54780
+    },
+    {
+      "node_id": "ab336597-e12f-5a03-8541-9ae46af0ee17",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 28",
+      "span_start_char": 54780,
+      "span_end_char": 57693
+    },
+    {
+      "node_id": "030ee9f2-720c-5bb6-b3b8-d62ea2ea892c",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 30",
+      "span_start_char": 58072,
+      "span_end_char": 58854
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "0e9321da-e921-5566-a0f5-23551a2d280f",
+      "canonical_name": "Cục Sở hữu trí tuệ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9ab7aebc-19e6-553d-a149-23b4ad62e0bc",
+      "canonical_name": "với điều kiện việc cung cấp thông tin, tài liệu đó không làm ảnh hưởng đến hiệu quả xử lý",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "ab336597-e12f-5a03-8541-9ae46af0ee17",
+      "node_label": "Điều 28",
+      "chunk_id": "58e2b962-1fb4-542d-bb8a-8c42e349b943",
+      "evidence_start": 54862,
+      "evidence_end": 54919,
+      "evidence_text": "theo quy định tại Khoản 1 Điều 27 Nghị định 99/2013/NĐ-CP",
+      "evidence_sha256": "7f3539c97818e231bd158ed1344a79761afe36145e05ff211058f79f0e946f94"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "6e0692ba-0b2f-5eb1-839e-252fd6b0c60e",
+      "node_label": "Điều 27",
+      "chunk_id": "282292fa-ee59-520e-85bb-41eba21c3306",
+      "evidence_start": 53055,
+      "evidence_end": 53114,
+      "evidence_text": "quy định tại Điểm b Khoản 3 Điều 22 Nghị định 99/2013/NĐ-CP",
+      "evidence_sha256": "592bb0f2823d276f94464633cc39ccbc62e93cb1aabb24839bce468707eb649a"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "e385fa61-09c3-5a5f-a49b-548f06a54db8",
+      "node_label": "Điều 22",
+      "chunk_id": "982b50b7-a594-5571-b616-d612d8f51eb5",
+      "evidence_start": 42911,
+      "evidence_end": 42960,
+      "evidence_text": "theo quy định tại Điều 23 Nghị định 99/2013/NĐ-CP",
+      "evidence_sha256": "e66653e3a34d4c565ea257e979faba27df8fc4cbac95dc7837d60e465d6c7a4f"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "xử lý · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Xử lý và quyền sở hữu công nghiệp",
+    "xử lý · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "văn bằng bảo hộ",
+    "quyền yêu cầu",
+    "quyền sử dụng",
+    "Cục Sở hữu trí tuệ",
+    "với điều kiện việc cung cấp thông tin, tài liệu đó không làm ảnh hưởng đến hiệu quả xử lý"
+  ]
+}

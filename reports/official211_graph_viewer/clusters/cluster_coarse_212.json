@@ -1,1 +1,101 @@
-{"cluster_id":"cluster_coarse_212","level":"shelf","parent_cluster_id":null,"topic_name":"nơi cư trú · có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ","naming_reason":"Cụm từ ‘nơi cư trú’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":5,"member_articles":[{"node_id":"e3dbd6ab-278e-5374-9a0d-780898d958a4","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 381","span_start_char":368559,"span_end_char":369331},{"node_id":"eade62f9-e8fd-5db1-bb71-9d02b96c3b6f","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 382","span_start_char":369331,"span_end_char":369648},{"node_id":"1c88399b-d8bb-5543-8c76-720a761047c7","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 383","span_start_char":369648,"span_end_char":370074},{"node_id":"509b3f62-5739-56c0-a197-06d3968b6e37","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 384","span_start_char":370074,"span_end_char":370691},{"node_id":"ccafa225-8d21-57f0-a1f1-7e46e58e2f13","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 386","span_start_char":371241,"span_end_char":371491}],"key_entities":[{"entity_id":"977de741-bc1b-58a7-a694-95406566d829","canonical_name":"có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"e3dbd6ab-278e-5374-9a0d-780898d958a4","node_label":"Điều 381","chunk_id":"be413be4-e7b8-548b-af1b-a9fadb0f25e1","evidence_start":368667,"evidence_end":368751,"evidence_text":"có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ","evidence_sha256":"c8ddfa2083ff400d467642514ca26bb9ee66ab792482ac3f94019aefa616c18b"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"eade62f9-e8fd-5db1-bb71-9d02b96c3b6f","node_label":"Điều 382","chunk_id":"eade62f9-e8fd-5db1-bb71-9d02b96c3b6f","evidence_start":369331,"evidence_end":369551,"evidence_text":"Điều 382. Chuẩn bị xét đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú\nTrong thời hạn chuẩn bị xét đơn yêu cầu, Tòa án ra quyết định đình chỉ xét đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú,","evidence_sha256":"6f7907c4a3650c6a0bbe235245e490277be7a8e01dae0d4fb5fea7f3a84d7733"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"1c88399b-d8bb-5543-8c76-720a761047c7","node_label":"Điều 383","chunk_id":"1c88399b-d8bb-5543-8c76-720a761047c7","evidence_start":369648,"evidence_end":369868,"evidence_text":"Điều 383. Quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú\nTrường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú; trường hợp có yêu cầu Tòa án áp dụng biện ","evidence_sha256":"633202fb080f0811623a61b867e943300704fbc0fddf63c13279bcb5cdb5cce5"}]}
+{
+  "cluster_id": "cluster_coarse_212",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "e3dbd6ab-278e-5374-9a0d-780898d958a4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 381",
+      "span_start_char": 368559,
+      "span_end_char": 369331
+    },
+    {
+      "node_id": "eade62f9-e8fd-5db1-bb71-9d02b96c3b6f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 382",
+      "span_start_char": 369331,
+      "span_end_char": 369648
+    },
+    {
+      "node_id": "1c88399b-d8bb-5543-8c76-720a761047c7",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 383",
+      "span_start_char": 369648,
+      "span_end_char": 370074
+    },
+    {
+      "node_id": "509b3f62-5739-56c0-a197-06d3968b6e37",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 384",
+      "span_start_char": 370074,
+      "span_end_char": 370691
+    },
+    {
+      "node_id": "ccafa225-8d21-57f0-a1f1-7e46e58e2f13",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 386",
+      "span_start_char": 371241,
+      "span_end_char": 371491
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "977de741-bc1b-58a7-a694-95406566d829",
+      "canonical_name": "có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "e3dbd6ab-278e-5374-9a0d-780898d958a4",
+      "node_label": "Điều 381",
+      "chunk_id": "be413be4-e7b8-548b-af1b-a9fadb0f25e1",
+      "evidence_start": 368667,
+      "evidence_end": 368751,
+      "evidence_text": "có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ",
+      "evidence_sha256": "c8ddfa2083ff400d467642514ca26bb9ee66ab792482ac3f94019aefa616c18b"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "eade62f9-e8fd-5db1-bb71-9d02b96c3b6f",
+      "node_label": "Điều 382",
+      "chunk_id": "eade62f9-e8fd-5db1-bb71-9d02b96c3b6f",
+      "evidence_start": 369331,
+      "evidence_end": 369551,
+      "evidence_text": "Điều 382. Chuẩn bị xét đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú\nTrong thời hạn chuẩn bị xét đơn yêu cầu, Tòa án ra quyết định đình chỉ xét đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú,",
+      "evidence_sha256": "6f7907c4a3650c6a0bbe235245e490277be7a8e01dae0d4fb5fea7f3a84d7733"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "1c88399b-d8bb-5543-8c76-720a761047c7",
+      "node_label": "Điều 383",
+      "chunk_id": "1c88399b-d8bb-5543-8c76-720a761047c7",
+      "evidence_start": 369648,
+      "evidence_end": 369868,
+      "evidence_text": "Điều 383. Quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú\nTrường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định thông báo tìm kiếm người vắng mặt tại nơi cư trú; trường hợp có yêu cầu Tòa án áp dụng biện ",
+      "evidence_sha256": "633202fb080f0811623a61b867e943300704fbc0fddf63c13279bcb5cdb5cce5"
+    }
+  ],
+  "source_topic_name": "nơi cư trú · có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ",
+  "topic_keywords": [
+    "Đơn yêu cầu thông báo tìm kiếm người vắng mặt tại nơi cư trú",
+    "nơi cư trú · có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ",
+    "có quyền yêu cầu Tòa án thông báo tìm kiếm người vắng mặt tại nơi cư trú khi người đ"
+  ]
+}

@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_554","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 165/2018/NĐ-CP Về giao dịch điện tử trong hoạt động tài chính — Chương II · không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"42a97943-3413-5701-8c03-c636d4d4ee31","vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","label":"Điều 1","span_start_char":475,"span_end_char":573},{"node_id":"08192d81-8231-5743-b027-64358584f937","vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","label":"Điều 12","span_start_char":13416,"span_end_char":14435}],"key_entities":[{"entity_id":"632605b0-04ad-51d2-bb65-0a4cd1ea841e","canonical_name":"không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","node_id":"08192d81-8231-5743-b027-64358584f937","node_label":"Điều 12","chunk_id":"25531695-347d-590f-98d6-002de48d60be","evidence_start":14267,"evidence_end":14348,"evidence_text":"không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện","evidence_sha256":"5417ddc6425cf0fb435654956ce306730352ffa6c9c398bb0de11bf44982f735"},{"vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","node_id":"42a97943-3413-5701-8c03-c636d4d4ee31","node_label":"Điều 1","chunk_id":"42a97943-3413-5701-8c03-c636d4d4ee31","evidence_start":475,"evidence_end":695,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về giao dịch điện tử trong hoạt động tài chính.\nĐiều 2. Đối tượng áp dụng\n1. Cơ quan, tổ chức, cá nhân là chủ quản hệ thống thông tin phục vụ giao dịch điện tử trong hoạt","evidence_sha256":"05d49f82acbb449ad2d343342461b5598b5f162d5bcfb28e8d56072035773ba1"}]}
+{
+  "cluster_id": "cluster_coarse_554",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Về giao dịch điện tử trong hoạt động tài chính — 165/2018/NĐ-CP, điều 1, 12",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 165/2018/NĐ-CP; thành viên gồm Niêm phong chứng từ điện tử trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 165/2018/NĐ-CP, Điều 1, 12.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "42a97943-3413-5701-8c03-c636d4d4ee31",
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 475,
+      "span_end_char": 573
+    },
+    {
+      "node_id": "08192d81-8231-5743-b027-64358584f937",
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 13416,
+      "span_end_char": 14435
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "632605b0-04ad-51d2-bb65-0a4cd1ea841e",
+      "canonical_name": "không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "node_id": "08192d81-8231-5743-b027-64358584f937",
+      "node_label": "Điều 12",
+      "chunk_id": "25531695-347d-590f-98d6-002de48d60be",
+      "evidence_start": 14267,
+      "evidence_end": 14348,
+      "evidence_text": "không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện",
+      "evidence_sha256": "5417ddc6425cf0fb435654956ce306730352ffa6c9c398bb0de11bf44982f735"
+    },
+    {
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "node_id": "42a97943-3413-5701-8c03-c636d4d4ee31",
+      "node_label": "Điều 1",
+      "chunk_id": "42a97943-3413-5701-8c03-c636d4d4ee31",
+      "evidence_start": 475,
+      "evidence_end": 695,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về giao dịch điện tử trong hoạt động tài chính.\nĐiều 2. Đối tượng áp dụng\n1. Cơ quan, tổ chức, cá nhân là chủ quản hệ thống thông tin phục vụ giao dịch điện tử trong hoạt",
+      "evidence_sha256": "05d49f82acbb449ad2d343342461b5598b5f162d5bcfb28e8d56072035773ba1"
+    }
+  ],
+  "source_topic_name": "Nghị định số 165/2018/NĐ-CP Về giao dịch điện tử trong hoạt động tài chính — Chương II · không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện",
+  "topic_keywords": [
+    "Về giao dịch điện tử trong hoạt động tài chính — 165/2018/NĐ-CP, điều 1, 12",
+    "Nghị định số 165/2018/NĐ-CP Về giao dịch điện tử trong hoạt động tài chính — Chương II · không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện",
+    "không được phép truy cập, khai thác, sao chép, sửa đổi hoặc sử dụng chứng từ điện"
+  ]
+}

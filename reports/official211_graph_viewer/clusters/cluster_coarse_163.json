@@ -1,1 +1,101 @@
-{"cluster_id":"cluster_coarse_163","level":"shelf","parent_cluster_id":null,"topic_name":"an ninh mạng · Điều 3","naming_reason":"Cụm từ ‘an ninh mạng’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Điều 3.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":6,"member_articles":[{"node_id":"b3c7aaea-f105-5986-84b4-a7d1fb31e01d","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 3","span_start_char":6174,"span_end_char":7617},{"node_id":"a0471ad7-55f8-5f64-ab26-3a6cf39b8f85","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 21","span_start_char":50398,"span_end_char":51558},{"node_id":"8b009a56-f5bc-5101-8c12-1a39c5a0a19e","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 24","span_start_char":54388,"span_end_char":55313},{"node_id":"dea94e5e-dc88-58f2-bfda-1b9bc06254fb","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 32","span_start_char":64382,"span_end_char":65080},{"node_id":"7c6dde6f-0acf-5608-89fc-f7bfdf69b0dd","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 40","span_start_char":75352,"span_end_char":76201},{"node_id":"88a9b478-a64a-5e40-9ab6-37989bd0772d","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 44","span_start_char":84852,"span_end_char":85141}],"key_entities":[],"summary_points":[{"vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","node_id":"b3c7aaea-f105-5986-84b4-a7d1fb31e01d","node_label":"Điều 3","chunk_id":"b3c7aaea-f105-5986-84b4-a7d1fb31e01d","evidence_start":6174,"evidence_end":6394,"evidence_text":"Điều 3. Chính sách của Nhà nước về an ninh mạng\n1. Xây dựng không gian mạng lành mạnh, không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.\n2. Ưu ti","evidence_sha256":"69ab48ae291ded39b2f48746c0e2bc70a9f25b2b3f4a089bf5e61067e89bbb9b"},{"vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","node_id":"a0471ad7-55f8-5f64-ab26-3a6cf39b8f85","node_label":"Điều 21","chunk_id":"a0471ad7-55f8-5f64-ab26-3a6cf39b8f85","evidence_start":50398,"evidence_end":50618,"evidence_text":"Điều 21. Đấu tranh bảo vệ an ninh mạng\n1. Đấu tranh bảo vệ an ninh mạng là hoạt động có tổ chức do lực lượng chuyên trách bảo vệ an ninh mạng thực hiện trên không gian mạng nhằm bảo vệ an ninh quốc gia và bảo đảm trật tự","evidence_sha256":"a561dfc4e0a438eed03f684c5588d0954d61f5b301474161d42d3244d413b639"},{"vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","node_id":"8b009a56-f5bc-5101-8c12-1a39c5a0a19e","node_label":"Điều 24","chunk_id":"8b009a56-f5bc-5101-8c12-1a39c5a0a19e","evidence_start":54388,"evidence_end":54608,"evidence_text":"Điều 24. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế\n1. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế phải bảo đảm kết hợp","evidence_sha256":"af13bc24d0dc259e6a8b11476b61ed38b1dc1ab7a9c4bf8f817a92e7fdad70cb"}]}
+{
+  "cluster_id": "cluster_coarse_163",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chính sách của nhà nước về an ninh mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chính sách của Nhà nước về an ninh mạng; văn bản nguồn: 116/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "b3c7aaea-f105-5986-84b4-a7d1fb31e01d",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 3",
+      "span_start_char": 6174,
+      "span_end_char": 7617
+    },
+    {
+      "node_id": "a0471ad7-55f8-5f64-ab26-3a6cf39b8f85",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 21",
+      "span_start_char": 50398,
+      "span_end_char": 51558
+    },
+    {
+      "node_id": "8b009a56-f5bc-5101-8c12-1a39c5a0a19e",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 24",
+      "span_start_char": 54388,
+      "span_end_char": 55313
+    },
+    {
+      "node_id": "dea94e5e-dc88-58f2-bfda-1b9bc06254fb",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 32",
+      "span_start_char": 64382,
+      "span_end_char": 65080
+    },
+    {
+      "node_id": "7c6dde6f-0acf-5608-89fc-f7bfdf69b0dd",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 40",
+      "span_start_char": 75352,
+      "span_end_char": 76201
+    },
+    {
+      "node_id": "88a9b478-a64a-5e40-9ab6-37989bd0772d",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 44",
+      "span_start_char": 84852,
+      "span_end_char": 85141
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "b3c7aaea-f105-5986-84b4-a7d1fb31e01d",
+      "node_label": "Điều 3",
+      "chunk_id": "b3c7aaea-f105-5986-84b4-a7d1fb31e01d",
+      "evidence_start": 6174,
+      "evidence_end": 6394,
+      "evidence_text": "Điều 3. Chính sách của Nhà nước về an ninh mạng\n1. Xây dựng không gian mạng lành mạnh, không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.\n2. Ưu ti",
+      "evidence_sha256": "69ab48ae291ded39b2f48746c0e2bc70a9f25b2b3f4a089bf5e61067e89bbb9b"
+    },
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "a0471ad7-55f8-5f64-ab26-3a6cf39b8f85",
+      "node_label": "Điều 21",
+      "chunk_id": "a0471ad7-55f8-5f64-ab26-3a6cf39b8f85",
+      "evidence_start": 50398,
+      "evidence_end": 50618,
+      "evidence_text": "Điều 21. Đấu tranh bảo vệ an ninh mạng\n1. Đấu tranh bảo vệ an ninh mạng là hoạt động có tổ chức do lực lượng chuyên trách bảo vệ an ninh mạng thực hiện trên không gian mạng nhằm bảo vệ an ninh quốc gia và bảo đảm trật tự",
+      "evidence_sha256": "a561dfc4e0a438eed03f684c5588d0954d61f5b301474161d42d3244d413b639"
+    },
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "8b009a56-f5bc-5101-8c12-1a39c5a0a19e",
+      "node_label": "Điều 24",
+      "chunk_id": "8b009a56-f5bc-5101-8c12-1a39c5a0a19e",
+      "evidence_start": 54388,
+      "evidence_end": 54608,
+      "evidence_text": "Điều 24. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế\n1. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế phải bảo đảm kết hợp",
+      "evidence_sha256": "af13bc24d0dc259e6a8b11476b61ed38b1dc1ab7a9c4bf8f817a92e7fdad70cb"
+    }
+  ],
+  "source_topic_name": "an ninh mạng · Điều 3",
+  "topic_keywords": [
+    "Chính sách của nhà nước về an ninh mạng",
+    "an ninh mạng · Điều 3"
+  ]
+}

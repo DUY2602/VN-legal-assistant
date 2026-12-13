@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_672","level":"shelf","parent_cluster_id":null,"topic_name":"Văn bản hợp nhất số 39/VBHN-VPQH Công nghệ thông tin — Chương VI · Điều 78","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 78.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"efbcc081-5f0c-5864-a3cd-9b2c08786348","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 78","span_start_char":69103,"span_end_char":69190}],"key_entities":[],"summary_points":[{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"efbcc081-5f0c-5864-a3cd-9b2c08786348","node_label":"Điều 78","chunk_id":"efbcc081-5f0c-5864-a3cd-9b2c08786348","evidence_start":69103,"evidence_end":69323,"evidence_text":"Điều 78. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2007.\nĐiều 79. Hướng dẫn thi hành\nChính phủ quy định chi tiết và hướng dẫn thi hành Luật này.\nVĂN PHÒNG QUỐC HỘI\n\nSố: 39/VBHN-VPQH\n\nNơi nhậ","evidence_sha256":"b2ccebadc85dd5cc54c8019f92cd628c9b6bb35291c79c1e3363298a820e9c9a"}]}
+{
+  "cluster_id": "cluster_coarse_672",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Công nghệ thông tin",
+  "naming_reason": "Rút từ tên văn bản nguồn: Công nghệ thông tin (39/VBHN-VPQH).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "efbcc081-5f0c-5864-a3cd-9b2c08786348",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 78",
+      "span_start_char": 69103,
+      "span_end_char": 69190
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "efbcc081-5f0c-5864-a3cd-9b2c08786348",
+      "node_label": "Điều 78",
+      "chunk_id": "efbcc081-5f0c-5864-a3cd-9b2c08786348",
+      "evidence_start": 69103,
+      "evidence_end": 69323,
+      "evidence_text": "Điều 78. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2007.\nĐiều 79. Hướng dẫn thi hành\nChính phủ quy định chi tiết và hướng dẫn thi hành Luật này.\nVĂN PHÒNG QUỐC HỘI\n\nSố: 39/VBHN-VPQH\n\nNơi nhậ",
+      "evidence_sha256": "b2ccebadc85dd5cc54c8019f92cd628c9b6bb35291c79c1e3363298a820e9c9a"
+    }
+  ],
+  "source_topic_name": "Văn bản hợp nhất số 39/VBHN-VPQH Công nghệ thông tin — Chương VI · Điều 78",
+  "topic_keywords": [
+    "Công nghệ thông tin",
+    "Văn bản hợp nhất số 39/VBHN-VPQH Công nghệ thông tin — Chương VI · Điều 78"
+  ]
+}

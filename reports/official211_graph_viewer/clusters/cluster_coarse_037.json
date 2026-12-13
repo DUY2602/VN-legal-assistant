@@ -1,1 +1,272 @@
-{"cluster_id":"cluster_coarse_037","level":"shelf","parent_cluster_id":null,"topic_name":"di chúc · không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t","naming_reason":"Cụm từ ‘di chúc’ lặp trong tiêu đề Điều của 21 thành viên. Display label disambiguated with member evidence: không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":22,"member_articles":[{"node_id":"2d79f8d5-8e76-5136-9bca-bd491c7cd078","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 624","span_start_char":330860,"span_end_char":330977},{"node_id":"c9f8364d-a108-5b2b-a008-344ebd186ef7","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 626","span_start_char":331288,"span_end_char":331660},{"node_id":"6645fadc-d400-573f-957c-ae89e3f5786f","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 627","span_start_char":331660,"span_end_char":331799},{"node_id":"6cb7d269-bf00-5729-8c8b-3e9a00a1510e","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 628","span_start_char":331799,"span_end_char":332032},{"node_id":"d0d77e6c-65a2-58a9-98fa-64b13b6dd735","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 629","span_start_char":332032,"span_end_char":332314},{"node_id":"5b8bc8f0-30d2-5f44-8cbf-9c3d4cbdcaa5","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 631","span_start_char":333553,"span_end_char":334198},{"node_id":"d87fc7fb-0fe7-5fd4-945b-0a23f5c2f443","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 632","span_start_char":334198,"span_end_char":334577},{"node_id":"6a553946-d05f-5806-ba4a-f1dfd302c938","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 633","span_start_char":334577,"span_end_char":334796},{"node_id":"b493984f-399c-5074-92c7-0b152543384d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 634","span_start_char":334796,"span_end_char":335329},{"node_id":"16e2e50e-51d9-5c05-b7b4-662ebb69bef0","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 635","span_start_char":335329,"span_end_char":335450},{"node_id":"599fd332-c1fd-5a57-94b4-4c26dab00b82","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 636","span_start_char":335450,"span_end_char":336581},{"node_id":"9ca1724d-8284-5e81-a3e1-0841e44b7537","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 637","span_start_char":336581,"span_end_char":337032},{"node_id":"ec116e45-1302-576f-ad11-04891596bd3a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 638","span_start_char":337032,"span_end_char":337967},{"node_id":"9d04e5f5-3327-523d-a181-a12bcdef5490","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 639","span_start_char":337967,"span_end_char":338254},{"node_id":"42c7749e-54d0-5205-90d2-b2c905aec88e","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 640","span_start_char":338254,"span_end_char":338722},{"node_id":"f6e2e9d7-f14f-5404-b015-5e9a297b5220","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 642","span_start_char":339451,"span_end_char":340038},{"node_id":"5e376e5d-9730-5bea-ad7e-63a881fe4b5d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 643","span_start_char":340038,"span_end_char":341142},{"node_id":"067830fc-46ca-53bc-bc52-1e521c5dccc1","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 644","span_start_char":341142,"span_end_char":341782},{"node_id":"a7c1e6e9-dab1-545a-9b7d-6962b954cb21","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 645","span_start_char":341782,"span_end_char":342736},{"node_id":"63b4eecb-80d3-57b7-91b8-ca5ac1fbab88","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 646","span_start_char":342736,"span_end_char":343415},{"node_id":"35f01c85-c096-58fa-8a2e-30bfa06fbf9a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 647","span_start_char":343415,"span_end_char":344210},{"node_id":"e0cbc2cc-6740-5586-8980-fc99cb57de65","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 648","span_start_char":344210,"span_end_char":344808}],"key_entities":[{"entity_id":"b6ecfa0c-30fe-59c1-ade9-6296299ffebb","canonical_name":"không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"21a89fe8-e4cd-5191-9a51-714baf0f1966","canonical_name":"không được công chứng, chứng thực di chúc","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"5886e62d-a4f3-5915-aa07-711f20ac6301","canonical_name":"không được công chứng, chứng thực đối với di chúc nếu thuộc một trong các trường","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"dc15063c-547e-5e55-8250-ad6c6efa049a","canonical_name":"trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di","entity_type":"condition","count_in_cluster":1},{"entity_id":"cbebc461-051d-5bf6-b7df-4e921045a295","canonical_name":"không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít h","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"a93e867a-1825-581b-bc01-25e6642d6f81","canonical_name":"có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"067830fc-46ca-53bc-bc52-1e521c5dccc1","node_label":"Điều 644","chunk_id":"63573187-6c73-506e-900b-f2ae6096d866","evidence_start":341652,"evidence_end":341678,"evidence_text":"theo quy định tại Điều 620","evidence_sha256":"46b21ca614fc66f74e5fddd0c1cd690af24369be13eec6a30ad30c8a418363ae"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"63b4eecb-80d3-57b7-91b8-ca5ac1fbab88","node_label":"Điều 646","chunk_id":"fba489d5-830f-557a-bef4-8f2d9ba97d9a","evidence_start":342754,"evidence_end":342834,"evidence_text":"1. Di tặng là việc người lập di chúc dành một phần di sản để tặng cho người khác","evidence_sha256":"e217f1995c24c3852bb97144df21b90b8b8bdb0ad26ab2eb81ed22f6af10689c"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"a7c1e6e9-dab1-545a-9b7d-6962b954cb21","node_label":"Điều 645","chunk_id":"0cee2bf8-1130-547e-9aa7-f34c01492790","evidence_start":341919,"evidence_end":342000,"evidence_text":"không được chia thừa kế và được giao cho người đã được chỉ định trong di chúc quả","evidence_sha256":"1425ca62092af10971de74521ed6680e7026d523c200006aa5a838133cb83a1b"}]}
+{
+  "cluster_id": "cluster_coarse_037",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Di chúc bằng văn bản có giá trị như di chúc được công chứng hoặc chứng thực",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Di chúc bằng văn bản có giá trị như di chúc được công chứng hoặc chứng thực; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 22,
+  "member_articles": [
+    {
+      "node_id": "2d79f8d5-8e76-5136-9bca-bd491c7cd078",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 624",
+      "span_start_char": 330860,
+      "span_end_char": 330977
+    },
+    {
+      "node_id": "c9f8364d-a108-5b2b-a008-344ebd186ef7",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 626",
+      "span_start_char": 331288,
+      "span_end_char": 331660
+    },
+    {
+      "node_id": "6645fadc-d400-573f-957c-ae89e3f5786f",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 627",
+      "span_start_char": 331660,
+      "span_end_char": 331799
+    },
+    {
+      "node_id": "6cb7d269-bf00-5729-8c8b-3e9a00a1510e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 628",
+      "span_start_char": 331799,
+      "span_end_char": 332032
+    },
+    {
+      "node_id": "d0d77e6c-65a2-58a9-98fa-64b13b6dd735",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 629",
+      "span_start_char": 332032,
+      "span_end_char": 332314
+    },
+    {
+      "node_id": "5b8bc8f0-30d2-5f44-8cbf-9c3d4cbdcaa5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 631",
+      "span_start_char": 333553,
+      "span_end_char": 334198
+    },
+    {
+      "node_id": "d87fc7fb-0fe7-5fd4-945b-0a23f5c2f443",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 632",
+      "span_start_char": 334198,
+      "span_end_char": 334577
+    },
+    {
+      "node_id": "6a553946-d05f-5806-ba4a-f1dfd302c938",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 633",
+      "span_start_char": 334577,
+      "span_end_char": 334796
+    },
+    {
+      "node_id": "b493984f-399c-5074-92c7-0b152543384d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 634",
+      "span_start_char": 334796,
+      "span_end_char": 335329
+    },
+    {
+      "node_id": "16e2e50e-51d9-5c05-b7b4-662ebb69bef0",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 635",
+      "span_start_char": 335329,
+      "span_end_char": 335450
+    },
+    {
+      "node_id": "599fd332-c1fd-5a57-94b4-4c26dab00b82",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 636",
+      "span_start_char": 335450,
+      "span_end_char": 336581
+    },
+    {
+      "node_id": "9ca1724d-8284-5e81-a3e1-0841e44b7537",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 637",
+      "span_start_char": 336581,
+      "span_end_char": 337032
+    },
+    {
+      "node_id": "ec116e45-1302-576f-ad11-04891596bd3a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 638",
+      "span_start_char": 337032,
+      "span_end_char": 337967
+    },
+    {
+      "node_id": "9d04e5f5-3327-523d-a181-a12bcdef5490",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 639",
+      "span_start_char": 337967,
+      "span_end_char": 338254
+    },
+    {
+      "node_id": "42c7749e-54d0-5205-90d2-b2c905aec88e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 640",
+      "span_start_char": 338254,
+      "span_end_char": 338722
+    },
+    {
+      "node_id": "f6e2e9d7-f14f-5404-b015-5e9a297b5220",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 642",
+      "span_start_char": 339451,
+      "span_end_char": 340038
+    },
+    {
+      "node_id": "5e376e5d-9730-5bea-ad7e-63a881fe4b5d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 643",
+      "span_start_char": 340038,
+      "span_end_char": 341142
+    },
+    {
+      "node_id": "067830fc-46ca-53bc-bc52-1e521c5dccc1",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 644",
+      "span_start_char": 341142,
+      "span_end_char": 341782
+    },
+    {
+      "node_id": "a7c1e6e9-dab1-545a-9b7d-6962b954cb21",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 645",
+      "span_start_char": 341782,
+      "span_end_char": 342736
+    },
+    {
+      "node_id": "63b4eecb-80d3-57b7-91b8-ca5ac1fbab88",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 646",
+      "span_start_char": 342736,
+      "span_end_char": 343415
+    },
+    {
+      "node_id": "35f01c85-c096-58fa-8a2e-30bfa06fbf9a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 647",
+      "span_start_char": 343415,
+      "span_end_char": 344210
+    },
+    {
+      "node_id": "e0cbc2cc-6740-5586-8980-fc99cb57de65",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 648",
+      "span_start_char": 344210,
+      "span_end_char": 344808
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "b6ecfa0c-30fe-59c1-ade9-6296299ffebb",
+      "canonical_name": "không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "21a89fe8-e4cd-5191-9a51-714baf0f1966",
+      "canonical_name": "không được công chứng, chứng thực di chúc",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5886e62d-a4f3-5915-aa07-711f20ac6301",
+      "canonical_name": "không được công chứng, chứng thực đối với di chúc nếu thuộc một trong các trường",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dc15063c-547e-5e55-8250-ad6c6efa049a",
+      "canonical_name": "trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cbebc461-051d-5bf6-b7df-4e921045a295",
+      "canonical_name": "không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít h",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a93e867a-1825-581b-bc01-25e6642d6f81",
+      "canonical_name": "có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "067830fc-46ca-53bc-bc52-1e521c5dccc1",
+      "node_label": "Điều 644",
+      "chunk_id": "63573187-6c73-506e-900b-f2ae6096d866",
+      "evidence_start": 341652,
+      "evidence_end": 341678,
+      "evidence_text": "theo quy định tại Điều 620",
+      "evidence_sha256": "46b21ca614fc66f74e5fddd0c1cd690af24369be13eec6a30ad30c8a418363ae"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "63b4eecb-80d3-57b7-91b8-ca5ac1fbab88",
+      "node_label": "Điều 646",
+      "chunk_id": "fba489d5-830f-557a-bef4-8f2d9ba97d9a",
+      "evidence_start": 342754,
+      "evidence_end": 342834,
+      "evidence_text": "1. Di tặng là việc người lập di chúc dành một phần di sản để tặng cho người khác",
+      "evidence_sha256": "e217f1995c24c3852bb97144df21b90b8b8bdb0ad26ab2eb81ed22f6af10689c"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "a7c1e6e9-dab1-545a-9b7d-6962b954cb21",
+      "node_label": "Điều 645",
+      "chunk_id": "0cee2bf8-1130-547e-9aa7-f34c01492790",
+      "evidence_start": 341919,
+      "evidence_end": 342000,
+      "evidence_text": "không được chia thừa kế và được giao cho người đã được chỉ định trong di chúc quả",
+      "evidence_sha256": "1425ca62092af10971de74521ed6680e7026d523c200006aa5a838133cb83a1b"
+    }
+  ],
+  "source_topic_name": "di chúc · không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t",
+  "topic_keywords": [
+    "Di chúc bằng văn bản có giá trị như di chúc được công chứng hoặc chứng thực",
+    "di chúc · không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t",
+    "không được viết tắt hoặc viết bằng ký hiệu, nếu di chúc gồm nhiều trang thì mỗi t",
+    "không được công chứng, chứng thực di chúc",
+    "không được công chứng, chứng thực đối với di chúc nếu thuộc một trong các trường",
+    "trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di",
+    "không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít h",
+    "có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này"
+  ]
+}

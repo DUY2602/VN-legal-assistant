@@ -1,1 +1,95 @@
-{"cluster_id":"cluster_coarse_576","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"quy định · CHÍNH PHỦ","naming_reason":"Cụm từ ‘quy định’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘CHÍNH PHỦ’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"de33c74c-cd76-5306-81a4-9893ad244b0e","vbpl_id":"154199","so_ky_hieu":"126/2021/NĐ-CP","label":"Điều 5","span_start_char":122796,"span_end_char":123704},{"node_id":"98462b75-7fd9-5a98-9e31-ddd7316a27ec","vbpl_id":"154199","so_ky_hieu":"126/2021/NĐ-CP","label":"Điều 7","span_start_char":124053,"span_end_char":126259}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":9},{"entity_id":"5ac64031-2532-559d-8762-8389205d26ec","canonical_name":"Quốc hội","entity_type":"authority","count_in_cluster":2},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":1},{"entity_id":"4cc1e63f-ce54-524f-80c2-027d874a75dd","canonical_name":"Tòa án nhân dân tối cao","entity_type":"authority","count_in_cluster":1},{"entity_id":"f2a1f42f-acff-5639-9e97-edf62bb19a39","canonical_name":"Viện kiểm sát nhân dân","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"154199","so_ky_hieu":"126/2021/NĐ-CP","node_id":"98462b75-7fd9-5a98-9e31-ddd7316a27ec","node_label":"Điều 7","chunk_id":"2c829d64-8bdc-5c64-98e9-8ecfa238477d","evidence_start":124631,"evidence_end":124657,"evidence_text":"xử phạt vi phạm hành chính","evidence_sha256":"960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"},{"vbpl_id":"154199","so_ky_hieu":"126/2021/NĐ-CP","node_id":"de33c74c-cd76-5306-81a4-9893ad244b0e","node_label":"Điều 5","chunk_id":"3d2b8f37-23a1-586e-935d-e60643ee60ca","evidence_start":123286,"evidence_end":123307,"evidence_text":"Bãi bỏ khoản 3 Điều 5","evidence_sha256":"f5f3dcb9d3d5fbcd91070fbbad9a8b01ee57fe87f4a9436058be9b9ce6d6a8ee"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_576",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi… — cụm 576",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 126/2021/NĐ-CP; đối chiếu tiêu đề thành viên: Bãi bỏ một số quy định tại Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp, Nghị định số 119/2017/NĐ-CP ngày 01 tháng 11 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa và Nghị định số 107/2013/NĐ-CP ngày 20 tháng 9 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 126/2021/NĐ-CP, Điều 5, 7. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "de33c74c-cd76-5306-81a4-9893ad244b0e",
+      "vbpl_id": "154199",
+      "so_ky_hieu": "126/2021/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 122796,
+      "span_end_char": 123704
+    },
+    {
+      "node_id": "98462b75-7fd9-5a98-9e31-ddd7316a27ec",
+      "vbpl_id": "154199",
+      "so_ky_hieu": "126/2021/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 124053,
+      "span_end_char": 126259
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4cc1e63f-ce54-524f-80c2-027d874a75dd",
+      "canonical_name": "Tòa án nhân dân tối cao",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f2a1f42f-acff-5639-9e97-edf62bb19a39",
+      "canonical_name": "Viện kiểm sát nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "154199",
+      "so_ky_hieu": "126/2021/NĐ-CP",
+      "node_id": "98462b75-7fd9-5a98-9e31-ddd7316a27ec",
+      "node_label": "Điều 7",
+      "chunk_id": "2c829d64-8bdc-5c64-98e9-8ecfa238477d",
+      "evidence_start": 124631,
+      "evidence_end": 124657,
+      "evidence_text": "xử phạt vi phạm hành chính",
+      "evidence_sha256": "960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"
+    },
+    {
+      "vbpl_id": "154199",
+      "so_ky_hieu": "126/2021/NĐ-CP",
+      "node_id": "de33c74c-cd76-5306-81a4-9893ad244b0e",
+      "node_label": "Điều 5",
+      "chunk_id": "3d2b8f37-23a1-586e-935d-e60643ee60ca",
+      "evidence_start": 123286,
+      "evidence_end": 123307,
+      "evidence_text": "Bãi bỏ khoản 3 Điều 5",
+      "evidence_sha256": "f5f3dcb9d3d5fbcd91070fbbad9a8b01ee57fe87f4a9436058be9b9ce6d6a8ee"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "quy định · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi… — cụm 576",
+    "quy định · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "Quốc hội",
+    "Thủ tướng Chính phủ",
+    "Tòa án nhân dân tối cao",
+    "Viện kiểm sát nhân dân"
+  ]
+}

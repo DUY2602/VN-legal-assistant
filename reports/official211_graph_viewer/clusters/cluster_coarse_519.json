@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_519","level":"shelf","parent_cluster_id":null,"topic_name":"bố hợp quy · có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn","naming_reason":"Cụm từ ‘bố hợp quy’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"a26fcf92-c862-58e1-a89a-1c16b0286050","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 15","span_start_char":11831,"span_end_char":12414},{"node_id":"48e721d8-de4a-5f05-bb53-0943812c7343","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 16","span_start_char":12414,"span_end_char":13076}],"key_entities":[{"entity_id":"1ca9310f-2137-5efa-960f-538ab4871819","canonical_name":"có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"48e721d8-de4a-5f05-bb53-0943812c7343","node_label":"Điều 16","chunk_id":"da4de23a-422a-56ab-aaf1-a8aa5bf3be23","evidence_start":12524,"evidence_end":12557,"evidence_text":"theo quy định tại khoản 1 Điều 17","evidence_sha256":"69fbf8cf175cd82db530f963077de40b84c9ad831974234ee3cff0b81453bff3"},{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"a26fcf92-c862-58e1-a89a-1c16b0286050","node_label":"Điều 15","chunk_id":"95c7a86e-b91f-5e7d-a0ca-6685ea67866c","evidence_start":12368,"evidence_end":12395,"evidence_text":"quy định tại khoản 2 Điều 5","evidence_sha256":"3ae5f61252370140827979a14d3127c03d674aaf711b64e89d2863a30ca9c877"}]}
+{
+  "cluster_id": "cluster_coarse_519",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy trình, thủ tục đăng ký công bố hợp quy",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quy trình, thủ tục đăng ký công bố hợp quy; văn bản nguồn: 30/2011/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "a26fcf92-c862-58e1-a89a-1c16b0286050",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 15",
+      "span_start_char": 11831,
+      "span_end_char": 12414
+    },
+    {
+      "node_id": "48e721d8-de4a-5f05-bb53-0943812c7343",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 16",
+      "span_start_char": 12414,
+      "span_end_char": 13076
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1ca9310f-2137-5efa-960f-538ab4871819",
+      "canonical_name": "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "48e721d8-de4a-5f05-bb53-0943812c7343",
+      "node_label": "Điều 16",
+      "chunk_id": "da4de23a-422a-56ab-aaf1-a8aa5bf3be23",
+      "evidence_start": 12524,
+      "evidence_end": 12557,
+      "evidence_text": "theo quy định tại khoản 1 Điều 17",
+      "evidence_sha256": "69fbf8cf175cd82db530f963077de40b84c9ad831974234ee3cff0b81453bff3"
+    },
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "a26fcf92-c862-58e1-a89a-1c16b0286050",
+      "node_label": "Điều 15",
+      "chunk_id": "95c7a86e-b91f-5e7d-a0ca-6685ea67866c",
+      "evidence_start": 12368,
+      "evidence_end": 12395,
+      "evidence_text": "quy định tại khoản 2 Điều 5",
+      "evidence_sha256": "3ae5f61252370140827979a14d3127c03d674aaf711b64e89d2863a30ca9c877"
+    }
+  ],
+  "source_topic_name": "bố hợp quy · có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn",
+  "topic_keywords": [
+    "Quy trình, thủ tục đăng ký công bố hợp quy",
+    "bố hợp quy · có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn",
+    "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đăng ký công bố hợp quy về nhữn"
+  ]
+}

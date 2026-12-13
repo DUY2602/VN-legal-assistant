@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_520","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 38/2011/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho nghề thuộc nhóm nghề: Sản xuất và chế biến - Công nghệ kỹ thuật - Máy tính và công nghệ thông tin - Dịch vụ vận tải - Khách sạn, du lịch, thể thao và dịch vụ cá nhân — Nội dung cùng văn bản · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b","vbpl_id":"27144","so_ky_hieu":"38/2011/TT-BLĐTBXH","label":"Điều 1","span_start_char":1476,"span_end_char":2075},{"node_id":"b6523c8c-f854-500e-8ce4-e1f429034e27","vbpl_id":"27144","so_ky_hieu":"38/2011/TT-BLĐTBXH","label":"Điều 3","span_start_char":3576,"span_end_char":3931}],"key_entities":[],"summary_points":[{"vbpl_id":"27144","so_ky_hieu":"38/2011/TT-BLĐTBXH","node_id":"7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b","node_label":"Điều 1","chunk_id":"7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b","evidence_start":1476,"evidence_end":1696,"evidence_text":"Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\nThông tư này quy định chương trình khung trình độ trung cấp nghề và chương trình khung trình độ cao đẳng nghề áp dụng đối với các trường cao đẳng nghề, trường trung cấp ngh","evidence_sha256":"af6dd1559fddcb7c9a976b57f87e37e09db3b0be7b6516f67dc22a29fbbbf319"},{"vbpl_id":"27144","so_ky_hieu":"38/2011/TT-BLĐTBXH","node_id":"b6523c8c-f854-500e-8ce4-e1f429034e27","node_label":"Điều 3","chunk_id":"b6523c8c-f854-500e-8ce4-e1f429034e27","evidence_start":3576,"evidence_end":3796,"evidence_text":"Điều 3. Trách nhiệm xây dựng chương trình dạy nghề\nCăn cứ quy định tại Thông tư này, Hiệu trưởng các trường cao đẳng nghề, trường trung cấp nghề, trường đại học, trường cao đẳng và trường trung cấp chuyên nghiệp có đăng ","evidence_sha256":"e7ac50da7d4fda36f74eec63511bf9f9ac6f7e326b7da66bb4b5749cbe1af594"}]}
+{
+  "cluster_id": "cluster_coarse_520",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm xây dựng chương trình dạy nghề — 38/2011/tt-blđtbxh, điều 1, 3",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm xây dựng chương trình dạy nghề; thuộc văn bản về Chương trình khung trình độ trung cấp nghề, chương trình khung trình độ… (38/2011/TT-BLĐTBXH). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 38/2011/TT-BLĐTBXH, Điều 1, 3.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b",
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "label": "Điều 1",
+      "span_start_char": 1476,
+      "span_end_char": 2075
+    },
+    {
+      "node_id": "b6523c8c-f854-500e-8ce4-e1f429034e27",
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "label": "Điều 3",
+      "span_start_char": 3576,
+      "span_end_char": 3931
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "node_id": "7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b",
+      "node_label": "Điều 1",
+      "chunk_id": "7ac02d81-d6aa-5c5e-9b19-b872b1f8fb7b",
+      "evidence_start": 1476,
+      "evidence_end": 1696,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\nThông tư này quy định chương trình khung trình độ trung cấp nghề và chương trình khung trình độ cao đẳng nghề áp dụng đối với các trường cao đẳng nghề, trường trung cấp ngh",
+      "evidence_sha256": "af6dd1559fddcb7c9a976b57f87e37e09db3b0be7b6516f67dc22a29fbbbf319"
+    },
+    {
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "node_id": "b6523c8c-f854-500e-8ce4-e1f429034e27",
+      "node_label": "Điều 3",
+      "chunk_id": "b6523c8c-f854-500e-8ce4-e1f429034e27",
+      "evidence_start": 3576,
+      "evidence_end": 3796,
+      "evidence_text": "Điều 3. Trách nhiệm xây dựng chương trình dạy nghề\nCăn cứ quy định tại Thông tư này, Hiệu trưởng các trường cao đẳng nghề, trường trung cấp nghề, trường đại học, trường cao đẳng và trường trung cấp chuyên nghiệp có đăng ",
+      "evidence_sha256": "e7ac50da7d4fda36f74eec63511bf9f9ac6f7e326b7da66bb4b5749cbe1af594"
+    }
+  ],
+  "source_topic_name": "Thông tư số 38/2011/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho nghề thuộc nhóm nghề: Sản xuất và chế biến - Công nghệ kỹ thuật - Máy tính và công nghệ thông tin - Dịch vụ vận tải - Khách sạn, du lịch, thể thao và dịch vụ cá nhân — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Trách nhiệm xây dựng chương trình dạy nghề — 38/2011/tt-blđtbxh, điều 1, 3",
+    "Thông tư số 38/2011/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho nghề thuộc nhóm nghề: Sản xuất và chế biến - Công nghệ kỹ thuật - Máy tính và công nghệ thông tin - Dịch vụ vận tải - Khách sạn, du lịch, thể thao và dịch vụ cá nhân — Nội dung cùng văn bản · Điều 1"
+  ]
+}

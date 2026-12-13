@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_549","level":"shelf","parent_cluster_id":null,"topic_name":"giải quyết · Điều 414","naming_reason":"Cụm từ ‘giải quyết’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 414.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"37172eb8-d975-5c53-854a-5571f942bed9","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 414","span_start_char":389767,"span_end_char":390362},{"node_id":"812926a2-d117-59a6-b0cd-20a9e5e0da13","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 415","span_start_char":390362,"span_end_char":390561}],"key_entities":[],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"37172eb8-d975-5c53-854a-5571f942bed9","node_label":"Điều 414","chunk_id":"37172eb8-d975-5c53-854a-5571f942bed9","evidence_start":389767,"evidence_end":389987,"evidence_text":"Điều 414. Những việc dân sự liên quan đến hoạt động Trọng tài thương mại Việt Nam thuộc thẩm quyền giải quyết của Tòa án\n1. Chỉ định, thay đổi Trọng tài viên.\n2. Áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời.\n3. ","evidence_sha256":"64f12845192f117ded14f33ea063421b75ff5eab9a51b1ece9ec9128b518fbb1"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"812926a2-d117-59a6-b0cd-20a9e5e0da13","node_label":"Điều 415","chunk_id":"812926a2-d117-59a6-b0cd-20a9e5e0da13","evidence_start":390362,"evidence_end":390582,"evidence_text":"Điều 415. Thủ tục giải quyết\nThủ tục giải quyết các việc dân sự liên quan đến hoạt động của Trọng tài thương mại Việt Nam được thực hiện theo quy định của pháp luật về Trọng tài thương mại Việt Nam.\nChương XXXIII\nTHỦ TỤC","evidence_sha256":"2e3503b9c57ab36f590255278255b9b1314a02d0b9ddea076696a09efaaf6488"}]}
+{
+  "cluster_id": "cluster_coarse_549",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thủ tục giải quyết",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục giải quyết; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "37172eb8-d975-5c53-854a-5571f942bed9",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 414",
+      "span_start_char": 389767,
+      "span_end_char": 390362
+    },
+    {
+      "node_id": "812926a2-d117-59a6-b0cd-20a9e5e0da13",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 415",
+      "span_start_char": 390362,
+      "span_end_char": 390561
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "37172eb8-d975-5c53-854a-5571f942bed9",
+      "node_label": "Điều 414",
+      "chunk_id": "37172eb8-d975-5c53-854a-5571f942bed9",
+      "evidence_start": 389767,
+      "evidence_end": 389987,
+      "evidence_text": "Điều 414. Những việc dân sự liên quan đến hoạt động Trọng tài thương mại Việt Nam thuộc thẩm quyền giải quyết của Tòa án\n1. Chỉ định, thay đổi Trọng tài viên.\n2. Áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời.\n3. ",
+      "evidence_sha256": "64f12845192f117ded14f33ea063421b75ff5eab9a51b1ece9ec9128b518fbb1"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "812926a2-d117-59a6-b0cd-20a9e5e0da13",
+      "node_label": "Điều 415",
+      "chunk_id": "812926a2-d117-59a6-b0cd-20a9e5e0da13",
+      "evidence_start": 390362,
+      "evidence_end": 390582,
+      "evidence_text": "Điều 415. Thủ tục giải quyết\nThủ tục giải quyết các việc dân sự liên quan đến hoạt động của Trọng tài thương mại Việt Nam được thực hiện theo quy định của pháp luật về Trọng tài thương mại Việt Nam.\nChương XXXIII\nTHỦ TỤC",
+      "evidence_sha256": "2e3503b9c57ab36f590255278255b9b1314a02d0b9ddea076696a09efaaf6488"
+    }
+  ],
+  "source_topic_name": "giải quyết · Điều 414",
+  "topic_keywords": [
+    "Thủ tục giải quyết",
+    "giải quyết · Điều 414"
+  ]
+}

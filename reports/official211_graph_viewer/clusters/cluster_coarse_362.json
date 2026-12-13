@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_362","level":"shelf","parent_cluster_id":null,"topic_name":"đăng ký ứng · Điều 13","naming_reason":"Cụm từ ‘đăng ký ứng’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 13.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"9a263093-80a9-56b8-bc84-ceb33854815e","vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","label":"Điều 13","span_start_char":13422,"span_end_char":13710},{"node_id":"65a89611-6a1c-558d-83cf-5942b458dd6c","vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","label":"Điều 15","span_start_char":14893,"span_end_char":15171},{"node_id":"414c0f2f-80a6-55cd-bfa8-f3df716e8db5","vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","label":"Điều 19","span_start_char":18204,"span_end_char":18475}],"key_entities":[],"summary_points":[{"vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","node_id":"9a263093-80a9-56b8-bc84-ceb33854815e","node_label":"Điều 13","chunk_id":"9a263093-80a9-56b8-bc84-ceb33854815e","evidence_start":13422,"evidence_end":13642,"evidence_text":"Điều 13. Đối tượng đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nĐối tượng đăng ký là thương nhân hoặc tổ chức hoạt động trong lĩnh vực xúc tiến thương mại hoặc hỗ trợ doanh nghiệp, sở hữu ứng dụng cung cấp dịch v","evidence_sha256":"5311e9c89b6a447d608288eeb42e56a2a133c6954cee95e86f5e4e529a77870d"},{"vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","node_id":"65a89611-6a1c-558d-83cf-5942b458dd6c","node_label":"Điều 15","chunk_id":"65a89611-6a1c-558d-83cf-5942b458dd6c","evidence_start":14893,"evidence_end":15113,"evidence_text":"Điều 15. Quy trình đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nQuy trình đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử được thực hiện theo quy trình đăng ký website cung cấp dịch vụ thương mại điện tử quy","evidence_sha256":"958f2b1c06afa30aa03ea1ff11b1b8ee73f48563a9b7908b4d7add09f8a1313d"},{"vbpl_id":"105747","so_ky_hieu":"59/2015/TT-BCT","node_id":"414c0f2f-80a6-55cd-bfa8-f3df716e8db5","node_label":"Điều 19","chunk_id":"414c0f2f-80a6-55cd-bfa8-f3df716e8db5","evidence_start":18204,"evidence_end":18424,"evidence_text":"Điều 19. Nghĩa vụ báo cáo định kỳ của thương nhân, tổ chức đã đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nThương nhân, tổ chức sở hữu ứng dụng cung cấp dịch vụ thương mại điện tử có nghĩa vụ báo cáo định kỳ theo","evidence_sha256":"451718ad0bc3da373c81422c9ccdf49890c6d512459b06028d342303e04fefb5"}]}
+{
+  "cluster_id": "cluster_coarse_362",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đối tượng đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đối tượng đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử; văn bản nguồn: 59/2015/TT-BCT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "9a263093-80a9-56b8-bc84-ceb33854815e",
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "label": "Điều 13",
+      "span_start_char": 13422,
+      "span_end_char": 13710
+    },
+    {
+      "node_id": "65a89611-6a1c-558d-83cf-5942b458dd6c",
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "label": "Điều 15",
+      "span_start_char": 14893,
+      "span_end_char": 15171
+    },
+    {
+      "node_id": "414c0f2f-80a6-55cd-bfa8-f3df716e8db5",
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "label": "Điều 19",
+      "span_start_char": 18204,
+      "span_end_char": 18475
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "node_id": "9a263093-80a9-56b8-bc84-ceb33854815e",
+      "node_label": "Điều 13",
+      "chunk_id": "9a263093-80a9-56b8-bc84-ceb33854815e",
+      "evidence_start": 13422,
+      "evidence_end": 13642,
+      "evidence_text": "Điều 13. Đối tượng đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nĐối tượng đăng ký là thương nhân hoặc tổ chức hoạt động trong lĩnh vực xúc tiến thương mại hoặc hỗ trợ doanh nghiệp, sở hữu ứng dụng cung cấp dịch v",
+      "evidence_sha256": "5311e9c89b6a447d608288eeb42e56a2a133c6954cee95e86f5e4e529a77870d"
+    },
+    {
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "node_id": "65a89611-6a1c-558d-83cf-5942b458dd6c",
+      "node_label": "Điều 15",
+      "chunk_id": "65a89611-6a1c-558d-83cf-5942b458dd6c",
+      "evidence_start": 14893,
+      "evidence_end": 15113,
+      "evidence_text": "Điều 15. Quy trình đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nQuy trình đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử được thực hiện theo quy trình đăng ký website cung cấp dịch vụ thương mại điện tử quy",
+      "evidence_sha256": "958f2b1c06afa30aa03ea1ff11b1b8ee73f48563a9b7908b4d7add09f8a1313d"
+    },
+    {
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "node_id": "414c0f2f-80a6-55cd-bfa8-f3df716e8db5",
+      "node_label": "Điều 19",
+      "chunk_id": "414c0f2f-80a6-55cd-bfa8-f3df716e8db5",
+      "evidence_start": 18204,
+      "evidence_end": 18424,
+      "evidence_text": "Điều 19. Nghĩa vụ báo cáo định kỳ của thương nhân, tổ chức đã đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử\nThương nhân, tổ chức sở hữu ứng dụng cung cấp dịch vụ thương mại điện tử có nghĩa vụ báo cáo định kỳ theo",
+      "evidence_sha256": "451718ad0bc3da373c81422c9ccdf49890c6d512459b06028d342303e04fefb5"
+    }
+  ],
+  "source_topic_name": "đăng ký ứng · Điều 13",
+  "topic_keywords": [
+    "Đối tượng đăng ký ứng dụng cung cấp dịch vụ thương mại điện tử",
+    "đăng ký ứng · Điều 13"
+  ]
+}

@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_678","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 194/2025/NĐ-CP Quy định chi tiết một số điều của Luật Giao dịch điện tử về cơ sở dữ liệu quốc gia, kết nối và chia sẻ dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước — Chương V · Điều 35","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 35.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"a9821bee-6ed2-596a-b168-f15571da6c73","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 35","span_start_char":48199,"span_end_char":48461}],"key_entities":[],"summary_points":[{"vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","node_id":"a9821bee-6ed2-596a-b168-f15571da6c73","node_label":"Điều 35","chunk_id":"a9821bee-6ed2-596a-b168-f15571da6c73","evidence_start":48199,"evidence_end":48419,"evidence_text":"Điều 35. Trách nhiệm của Bộ Tài chính\nChủ trì, phối hợp với các cơ quan liên quan quy định chi tiết chi phí thực tế để phục vụ mục đích in, sao, chụp, gửi thông tin bằng phương tiện điện tử cho tổ chức, cá nhân theo quy ","evidence_sha256":"6289c571ae4cf41d9cb68806d5360717d2ff1d39c5288bed5e75ac1d67981483"}]}
+{
+  "cluster_id": "cluster_coarse_678",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của bộ tài chính — 194/2025/NĐ-CP, điều 35",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm của Bộ Tài chính; thuộc văn bản về Một số điều của luật giao dịch điện tử về cơ sở dữ liệu quốc gia, kết… (194/2025/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 194/2025/NĐ-CP, Điều 35.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "a9821bee-6ed2-596a-b168-f15571da6c73",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 48199,
+      "span_end_char": 48461
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "node_id": "a9821bee-6ed2-596a-b168-f15571da6c73",
+      "node_label": "Điều 35",
+      "chunk_id": "a9821bee-6ed2-596a-b168-f15571da6c73",
+      "evidence_start": 48199,
+      "evidence_end": 48419,
+      "evidence_text": "Điều 35. Trách nhiệm của Bộ Tài chính\nChủ trì, phối hợp với các cơ quan liên quan quy định chi tiết chi phí thực tế để phục vụ mục đích in, sao, chụp, gửi thông tin bằng phương tiện điện tử cho tổ chức, cá nhân theo quy ",
+      "evidence_sha256": "6289c571ae4cf41d9cb68806d5360717d2ff1d39c5288bed5e75ac1d67981483"
+    }
+  ],
+  "source_topic_name": "Nghị định số 194/2025/NĐ-CP Quy định chi tiết một số điều của Luật Giao dịch điện tử về cơ sở dữ liệu quốc gia, kết nối và chia sẻ dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước — Chương V · Điều 35",
+  "topic_keywords": [
+    "Trách nhiệm của bộ tài chính — 194/2025/NĐ-CP, điều 35",
+    "Nghị định số 194/2025/NĐ-CP Quy định chi tiết một số điều của Luật Giao dịch điện tử về cơ sở dữ liệu quốc gia, kết nối và chia sẻ dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước — Chương V · Điều 35"
+  ]
+}

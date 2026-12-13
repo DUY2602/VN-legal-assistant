@@ -1,1 +1,120 @@
-{"cluster_id":"cluster_coarse_423","level":"shelf","parent_cluster_id":null,"topic_name":"xử lý vụ · 30 ngày kể từ ngày ra quyết định","naming_reason":"Cụm từ ‘xử lý vụ’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘30 ngày kể từ ngày ra quyết định’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"b9d93a0b-d199-5667-be55-17c9d2df5455","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 89","span_start_char":79631,"span_end_char":80431},{"node_id":"f0857996-2060-51f2-83f3-bff4431a1dcd","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 90","span_start_char":80431,"span_end_char":81187},{"node_id":"04645182-3612-5cc4-82e1-2b5b151cfdce","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 91","span_start_char":81187,"span_end_char":82489}],"key_entities":[{"entity_id":"c4d4dcfe-f732-5312-b080-4315821f2a78","canonical_name":"trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn","entity_type":"condition","count_in_cluster":3},{"entity_id":"24faf0a5-cbf4-556e-a8ac-7e283864c9e0","canonical_name":"30 ngày kể từ ngày ra quyết định","entity_type":"deadline","count_in_cluster":2},{"entity_id":"1e0eb10f-8943-59b3-9cfc-8ef4d38c4d23","canonical_name":"Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ vụ việc, báo","entity_type":"deadline","count_in_cluster":2},{"entity_id":"4525c1fe-543a-532a-913c-05e7cb36e0f8","canonical_name":"trong trường hợp điều tra bổ sung là 20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và","entity_type":"condition","count_in_cluster":1},{"entity_id":"9a1f4b22-37f5-5ce5-9689-72abc6947eee","canonical_name":"20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và kế","entity_type":"deadline","count_in_cluster":1},{"entity_id":"ceb840a8-c6cd-5412-ab4f-6aee3d7a59ca","canonical_name":"Trong thời hạn 30 ngày kể từ ngày nhận được hồ sơ vụ việc, báo","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"04645182-3612-5cc4-82e1-2b5b151cfdce","node_label":"Điều 91","chunk_id":"fa688254-1a52-50ed-acb2-53460f2e4ecc","evidence_start":82046,"evidence_end":82071,"evidence_text":"theo quy định tại Điều 92","evidence_sha256":"a9aea8b7c9a955a8aa565dfbbafcf2dc4aee60102021c5a3ace19b322dd480ab"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"b9d93a0b-d199-5667-be55-17c9d2df5455","node_label":"Điều 89","chunk_id":"54aa7ff2-cfce-5dbe-83bf-c06e16d223d7","evidence_start":79991,"evidence_end":80083,"evidence_text":"trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn","evidence_sha256":"0adad289d2908fc60b5c267fbf10b4329a49c3443b539c90444a916bcd647f52"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"f0857996-2060-51f2-83f3-bff4431a1dcd","node_label":"Điều 90","chunk_id":"1d25950e-491a-5265-8ff8-4910e6b8683e","evidence_start":80769,"evidence_end":80861,"evidence_text":"trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn","evidence_sha256":"0adad289d2908fc60b5c267fbf10b4329a49c3443b539c90444a916bcd647f52"}]}
+{
+  "cluster_id": "cluster_coarse_423",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xử lý vụ và 30 ngày kể từ ngày ra quyết định",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: xử lý vụ; 30 ngày kể từ ngày ra quyết định. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b9d93a0b-d199-5667-be55-17c9d2df5455",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 89",
+      "span_start_char": 79631,
+      "span_end_char": 80431
+    },
+    {
+      "node_id": "f0857996-2060-51f2-83f3-bff4431a1dcd",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 90",
+      "span_start_char": 80431,
+      "span_end_char": 81187
+    },
+    {
+      "node_id": "04645182-3612-5cc4-82e1-2b5b151cfdce",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 91",
+      "span_start_char": 81187,
+      "span_end_char": 82489
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "c4d4dcfe-f732-5312-b080-4315821f2a78",
+      "canonical_name": "trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn",
+      "entity_type": "condition",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "24faf0a5-cbf4-556e-a8ac-7e283864c9e0",
+      "canonical_name": "30 ngày kể từ ngày ra quyết định",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1e0eb10f-8943-59b3-9cfc-8ef4d38c4d23",
+      "canonical_name": "Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ vụ việc, báo",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "4525c1fe-543a-532a-913c-05e7cb36e0f8",
+      "canonical_name": "trong trường hợp điều tra bổ sung là 20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9a1f4b22-37f5-5ce5-9689-72abc6947eee",
+      "canonical_name": "20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và kế",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ceb840a8-c6cd-5412-ab4f-6aee3d7a59ca",
+      "canonical_name": "Trong thời hạn 30 ngày kể từ ngày nhận được hồ sơ vụ việc, báo",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "04645182-3612-5cc4-82e1-2b5b151cfdce",
+      "node_label": "Điều 91",
+      "chunk_id": "fa688254-1a52-50ed-acb2-53460f2e4ecc",
+      "evidence_start": 82046,
+      "evidence_end": 82071,
+      "evidence_text": "theo quy định tại Điều 92",
+      "evidence_sha256": "a9aea8b7c9a955a8aa565dfbbafcf2dc4aee60102021c5a3ace19b322dd480ab"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "b9d93a0b-d199-5667-be55-17c9d2df5455",
+      "node_label": "Điều 89",
+      "chunk_id": "54aa7ff2-cfce-5dbe-83bf-c06e16d223d7",
+      "evidence_start": 79991,
+      "evidence_end": 80083,
+      "evidence_text": "trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn",
+      "evidence_sha256": "0adad289d2908fc60b5c267fbf10b4329a49c3443b539c90444a916bcd647f52"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "f0857996-2060-51f2-83f3-bff4431a1dcd",
+      "node_label": "Điều 90",
+      "chunk_id": "1d25950e-491a-5265-8ff8-4910e6b8683e",
+      "evidence_start": 80769,
+      "evidence_end": 80861,
+      "evidence_text": "trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn",
+      "evidence_sha256": "0adad289d2908fc60b5c267fbf10b4329a49c3443b539c90444a916bcd647f52"
+    }
+  ],
+  "source_topic_name": "xử lý vụ · 30 ngày kể từ ngày ra quyết định",
+  "topic_keywords": [
+    "Xử lý vụ và 30 ngày kể từ ngày ra quyết định",
+    "xử lý vụ · 30 ngày kể từ ngày ra quyết định",
+    "trong trường hợp nhận thấy các chứng cứ thu thập chưa đủ để xác định hành vi vi phạm quy địn",
+    "30 ngày kể từ ngày ra quyết định",
+    "Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ vụ việc, báo",
+    "trong trường hợp điều tra bổ sung là 20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và",
+    "20 ngày kể từ ngày nhận được hồ sơ, báo cáo điều tra và kế",
+    "Trong thời hạn 30 ngày kể từ ngày nhận được hồ sơ vụ việc, báo"
+  ]
+}

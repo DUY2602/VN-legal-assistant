@@ -1,1 +1,133 @@
-{"cluster_id":"cluster_coarse_085","level":"shelf","parent_cluster_id":null,"topic_name":"mẫu số · Mẫu số 1","naming_reason":"Cụm từ ‘mẫu số’ lặp trong tiêu đề Điều của 9 thành viên. Display label disambiguated with member evidence: Mẫu số 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":10,"member_articles":[{"node_id":"ea2ff6dd-7074-554f-8e9f-75265d207f4d","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"PHỤ LỤC","span_start_char":16109,"span_end_char":16249},{"node_id":"160a2fa3-a51f-5d4f-81f5-7f39908c180e","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 1","span_start_char":16249,"span_end_char":16280},{"node_id":"2663f8ab-bfeb-524e-ac7e-96122b4b1d41","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 2","span_start_char":16280,"span_end_char":16339},{"node_id":"a566adb0-db0b-51ca-9bd1-9c6922933f12","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 3","span_start_char":16339,"span_end_char":16396},{"node_id":"d6108135-985e-5820-ad81-9ded7bae6bb1","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 4","span_start_char":16396,"span_end_char":16472},{"node_id":"34f86320-f809-564a-aeed-bb994d198e20","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 5","span_start_char":16472,"span_end_char":16536},{"node_id":"8c06c409-d340-536b-92ab-88c951e05d53","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 6","span_start_char":16536,"span_end_char":16595},{"node_id":"39270970-006b-554f-b27f-d3ae022dedb8","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 1","span_start_char":16595,"span_end_char":17367},{"node_id":"a88a0534-ca58-5ac7-b0f0-d12f749dfe6a","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 2","span_start_char":17367,"span_end_char":17858},{"node_id":"682ce727-1be7-51cf-8f16-9104e3011616","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 6","span_start_char":25768,"span_end_char":27988}],"key_entities":[],"summary_points":[{"vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","node_id":"ea2ff6dd-7074-554f-8e9f-75265d207f4d","node_label":"PHỤ LỤC","chunk_id":"ea2ff6dd-7074-554f-8e9f-75265d207f4d","evidence_start":16109,"evidence_end":16329,"evidence_text":"PHỤ LỤC\nDANH MỤC CÁC BIỂU MẪU\n(Kèm theo Thông tư số 03/2020/TT-BTTTT ngày 24 tháng 02 năm 2020\ncủa Bộ trưởng Bộ Thông tin và Truyền thông )\nMẫu số 1\nBảng dự toán chi tiết\nMẫu số 2\nThuyết minh, diễn giải chi tiết định mức","evidence_sha256":"9fe8c0bf5f7f7af7cf95e4caf706ded2854e091ce6bc0908e9b23be38d373a55"},{"vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","node_id":"160a2fa3-a51f-5d4f-81f5-7f39908c180e","node_label":"Mẫu số 1","chunk_id":"160a2fa3-a51f-5d4f-81f5-7f39908c180e","evidence_start":16249,"evidence_end":16469,"evidence_text":"Mẫu số 1\nBảng dự toán chi tiết\nMẫu số 2\nThuyết minh, diễn giải chi tiết định mức, đơn giá\nMẫu số 3\nTờ trình phê duyệt đề cương và dự toán chi tiết\nMẫu số 4\nBáo cáo kết quả thẩm định phương án, giải pháp kỹ thuật, công ng","evidence_sha256":"2781b00f37461697e0aaaa5d850c73cb2e49c87b63eaeeedfee7461725dc220c"},{"vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","node_id":"2663f8ab-bfeb-524e-ac7e-96122b4b1d41","node_label":"Mẫu số 2","chunk_id":"2663f8ab-bfeb-524e-ac7e-96122b4b1d41","evidence_start":16280,"evidence_end":16500,"evidence_text":"Mẫu số 2\nThuyết minh, diễn giải chi tiết định mức, đơn giá\nMẫu số 3\nTờ trình phê duyệt đề cương và dự toán chi tiết\nMẫu số 4\nBáo cáo kết quả thẩm định phương án, giải pháp kỹ thuật, công nghệ\nMẫu số 5\nBáo cáo kết quả thẩ","evidence_sha256":"ef49e0ee8c69b8ad9ffec4f08d63c4d637f68076919c906465164e79a201dd14"}]}
+{
+  "cluster_id": "cluster_coarse_085",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu lập đề cương và dự toán ứng dụng công nghệ thông tin",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "ea2ff6dd-7074-554f-8e9f-75265d207f4d",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "PHỤ LỤC",
+      "span_start_char": 16109,
+      "span_end_char": 16249
+    },
+    {
+      "node_id": "160a2fa3-a51f-5d4f-81f5-7f39908c180e",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 1",
+      "span_start_char": 16249,
+      "span_end_char": 16280
+    },
+    {
+      "node_id": "2663f8ab-bfeb-524e-ac7e-96122b4b1d41",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 2",
+      "span_start_char": 16280,
+      "span_end_char": 16339
+    },
+    {
+      "node_id": "a566adb0-db0b-51ca-9bd1-9c6922933f12",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 3",
+      "span_start_char": 16339,
+      "span_end_char": 16396
+    },
+    {
+      "node_id": "d6108135-985e-5820-ad81-9ded7bae6bb1",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 4",
+      "span_start_char": 16396,
+      "span_end_char": 16472
+    },
+    {
+      "node_id": "34f86320-f809-564a-aeed-bb994d198e20",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 5",
+      "span_start_char": 16472,
+      "span_end_char": 16536
+    },
+    {
+      "node_id": "8c06c409-d340-536b-92ab-88c951e05d53",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 6",
+      "span_start_char": 16536,
+      "span_end_char": 16595
+    },
+    {
+      "node_id": "39270970-006b-554f-b27f-d3ae022dedb8",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 1",
+      "span_start_char": 16595,
+      "span_end_char": 17367
+    },
+    {
+      "node_id": "a88a0534-ca58-5ac7-b0f0-d12f749dfe6a",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 2",
+      "span_start_char": 17367,
+      "span_end_char": 17858
+    },
+    {
+      "node_id": "682ce727-1be7-51cf-8f16-9104e3011616",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 6",
+      "span_start_char": 25768,
+      "span_end_char": 27988
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "ea2ff6dd-7074-554f-8e9f-75265d207f4d",
+      "node_label": "PHỤ LỤC",
+      "chunk_id": "ea2ff6dd-7074-554f-8e9f-75265d207f4d",
+      "evidence_start": 16109,
+      "evidence_end": 16329,
+      "evidence_text": "PHỤ LỤC\nDANH MỤC CÁC BIỂU MẪU\n(Kèm theo Thông tư số 03/2020/TT-BTTTT ngày 24 tháng 02 năm 2020\ncủa Bộ trưởng Bộ Thông tin và Truyền thông )\nMẫu số 1\nBảng dự toán chi tiết\nMẫu số 2\nThuyết minh, diễn giải chi tiết định mức",
+      "evidence_sha256": "9fe8c0bf5f7f7af7cf95e4caf706ded2854e091ce6bc0908e9b23be38d373a55"
+    },
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "160a2fa3-a51f-5d4f-81f5-7f39908c180e",
+      "node_label": "Mẫu số 1",
+      "chunk_id": "160a2fa3-a51f-5d4f-81f5-7f39908c180e",
+      "evidence_start": 16249,
+      "evidence_end": 16469,
+      "evidence_text": "Mẫu số 1\nBảng dự toán chi tiết\nMẫu số 2\nThuyết minh, diễn giải chi tiết định mức, đơn giá\nMẫu số 3\nTờ trình phê duyệt đề cương và dự toán chi tiết\nMẫu số 4\nBáo cáo kết quả thẩm định phương án, giải pháp kỹ thuật, công ng",
+      "evidence_sha256": "2781b00f37461697e0aaaa5d850c73cb2e49c87b63eaeeedfee7461725dc220c"
+    },
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "2663f8ab-bfeb-524e-ac7e-96122b4b1d41",
+      "node_label": "Mẫu số 2",
+      "chunk_id": "2663f8ab-bfeb-524e-ac7e-96122b4b1d41",
+      "evidence_start": 16280,
+      "evidence_end": 16500,
+      "evidence_text": "Mẫu số 2\nThuyết minh, diễn giải chi tiết định mức, đơn giá\nMẫu số 3\nTờ trình phê duyệt đề cương và dự toán chi tiết\nMẫu số 4\nBáo cáo kết quả thẩm định phương án, giải pháp kỹ thuật, công nghệ\nMẫu số 5\nBáo cáo kết quả thẩ",
+      "evidence_sha256": "ef49e0ee8c69b8ad9ffec4f08d63c4d637f68076919c906465164e79a201dd14"
+    }
+  ],
+  "source_topic_name": "mẫu số · Mẫu số 1",
+  "topic_keywords": [
+    "Biểu mẫu lập đề cương và dự toán ứng dụng công nghệ thông tin",
+    "mẫu số · Mẫu số 1"
+  ]
+}

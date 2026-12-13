@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_543","level":"shelf","parent_cluster_id":null,"topic_name":"Bộ luật Dân sự số 91/2015/QH13 — Chương IX · Điều 135","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 135.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"07d00987-afcf-5fc1-838e-b2fade0b312a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 135","span_start_char":81934,"span_end_char":82260},{"node_id":"51505b47-101f-5d22-b59c-e2e230afbcc8","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 574","span_start_char":301922,"span_end_char":302209}],"key_entities":[],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"07d00987-afcf-5fc1-838e-b2fade0b312a","node_label":"Điều 135","chunk_id":"07d00987-afcf-5fc1-838e-b2fade0b312a","evidence_start":81934,"evidence_end":82154,"evidence_text":"Điều 135. Căn cứ xác lập quyền đại diện\nQuyền đại diện được xác lập theo ủy quyền giữa người được đại diện và người đại diện (sau đây gọi là đại diện theo ủy quyền); theo quyết định của cơ quan nhà nước có thẩm quyền, th","evidence_sha256":"547bb66a0210d708654416f657fc87ecbfffba09680ddbfeee9d8090f95ced34"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"51505b47-101f-5d22-b59c-e2e230afbcc8","node_label":"Điều 574","chunk_id":"51505b47-101f-5d22-b59c-e2e230afbcc8","evidence_start":301922,"evidence_end":302142,"evidence_text":"Điều 574. Thực hiện công việc không có ủy quyền\nThực hiện công việc không có ủy quyền là việc một người không có nghĩa vụ thực hiện công việc nhưng đã tự nguyện thực hiện công việc đó vì lợi ích của người có công việc đư","evidence_sha256":"0d76e7d97027c9c0816ec7a2d8d222ac2dff9e273a857649cedee8c93825d96a"}]}
+{
+  "cluster_id": "cluster_coarse_543",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thực hiện công việc không có ủy quyền",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thực hiện công việc không có ủy quyền; thuộc văn bản về Dân sự số 91/2015/qh13 (91/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "07d00987-afcf-5fc1-838e-b2fade0b312a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 135",
+      "span_start_char": 81934,
+      "span_end_char": 82260
+    },
+    {
+      "node_id": "51505b47-101f-5d22-b59c-e2e230afbcc8",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 574",
+      "span_start_char": 301922,
+      "span_end_char": 302209
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "07d00987-afcf-5fc1-838e-b2fade0b312a",
+      "node_label": "Điều 135",
+      "chunk_id": "07d00987-afcf-5fc1-838e-b2fade0b312a",
+      "evidence_start": 81934,
+      "evidence_end": 82154,
+      "evidence_text": "Điều 135. Căn cứ xác lập quyền đại diện\nQuyền đại diện được xác lập theo ủy quyền giữa người được đại diện và người đại diện (sau đây gọi là đại diện theo ủy quyền); theo quyết định của cơ quan nhà nước có thẩm quyền, th",
+      "evidence_sha256": "547bb66a0210d708654416f657fc87ecbfffba09680ddbfeee9d8090f95ced34"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "51505b47-101f-5d22-b59c-e2e230afbcc8",
+      "node_label": "Điều 574",
+      "chunk_id": "51505b47-101f-5d22-b59c-e2e230afbcc8",
+      "evidence_start": 301922,
+      "evidence_end": 302142,
+      "evidence_text": "Điều 574. Thực hiện công việc không có ủy quyền\nThực hiện công việc không có ủy quyền là việc một người không có nghĩa vụ thực hiện công việc nhưng đã tự nguyện thực hiện công việc đó vì lợi ích của người có công việc đư",
+      "evidence_sha256": "0d76e7d97027c9c0816ec7a2d8d222ac2dff9e273a857649cedee8c93825d96a"
+    }
+  ],
+  "source_topic_name": "Bộ luật Dân sự số 91/2015/QH13 — Chương IX · Điều 135",
+  "topic_keywords": [
+    "Thực hiện công việc không có ủy quyền",
+    "Bộ luật Dân sự số 91/2015/QH13 — Chương IX · Điều 135"
+  ]
+}

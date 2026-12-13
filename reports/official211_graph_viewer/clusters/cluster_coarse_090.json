@@ -1,1 +1,176 @@
-{"cluster_id":"cluster_coarse_090","level":"shelf","parent_cluster_id":null,"topic_name":"thời hạn · không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó","naming_reason":"Cụm từ ‘thời hạn’ lặp trong tiêu đề Điều của 6 thành viên. Display label disambiguated with member evidence: không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":10,"member_articles":[{"node_id":"e8f538ac-b344-525b-a920-2c70e270224c","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 144","span_start_char":89947,"span_end_char":90165},{"node_id":"a362e6be-172e-5b39-bfe2-f185aae9427d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 145","span_start_char":90165,"span_end_char":90409},{"node_id":"757ef94f-93a7-5563-86b4-6ff50c43b734","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 146","span_start_char":90409,"span_end_char":91418},{"node_id":"e1ff725c-90af-501e-8a99-888964532f5a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 147","span_start_char":91418,"span_end_char":91854},{"node_id":"6742564c-9a53-52ec-ae3e-6dfde77e771e","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 148","span_start_char":91854,"span_end_char":92719},{"node_id":"064f5549-dbdf-57a9-8d1e-4a2b9db07d67","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 149","span_start_char":92735,"span_end_char":93356},{"node_id":"01c212fa-1888-596c-acbc-ca3ece564f7a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 151","span_start_char":94111,"span_end_char":94275},{"node_id":"4d7152ad-9d52-5d2a-b747-3819e572b2a1","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 152","span_start_char":94275,"span_end_char":94583},{"node_id":"4ec50b75-0d5d-5a5c-8a3c-af294a3f398d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 153","span_start_char":94583,"span_end_char":95490},{"node_id":"aeb9711b-e774-5cd4-a469-7ca2d523098c","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 157","span_start_char":97704,"span_end_char":98191}],"key_entities":[{"entity_id":"771975c2-e353-5942-bc35-5279d4d1b375","canonical_name":"không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"1bd44d6f-e3c2-5292-9a45-6bed3e65b89c","canonical_name":"không được tính mà tính từ ngày tiếp theo liền kề ngày được xác định","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"61d8b214-e8af-59ce-bed2-91761abd09c0","canonical_name":"trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ","entity_type":"condition","count_in_cluster":1},{"entity_id":"2729cd06-5ae4-5b63-b457-f334f0f30811","canonical_name":"với điều kiện yêu cầu này phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án, quyết","entity_type":"condition","count_in_cluster":1},{"entity_id":"26b30bd5-22d4-5a2f-9408-b6c624995d14","canonical_name":"có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối đó nhằm mục đích trố","entity_type":"right","count_in_cluster":1},{"entity_id":"7ea0fd76-f0a2-547d-b9fa-f5995cc4411c","canonical_name":"trong trường hợp việc hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự được chuyển giao hợp pháp","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"064f5549-dbdf-57a9-8d1e-4a2b9db07d67","node_label":"Điều 149","chunk_id":"ba50fb35-c8fb-5410-9778-771d874e4a5b","evidence_start":93280,"evidence_end":93354,"evidence_text":"trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ","evidence_sha256":"5bd0513de695f9b7192d2dac8f814bc7095406a008537a04702729be9ad431e8"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"e1ff725c-90af-501e-8a99-888964532f5a","node_label":"Điều 147","chunk_id":"9fab6501-b120-518d-be90-cb5fee5dfe38","evidence_start":91776,"evidence_end":91852,"evidence_text":"không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó","evidence_sha256":"488a191566ef22f9ea3d970cfc4df48277937af6ddc68f9194d5d207a2e5b5b0"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"4ec50b75-0d5d-5a5c-8a3c-af294a3f398d","node_label":"Điều 153","chunk_id":"da1294f4-152a-59d4-b77e-a771d0029c9d","evidence_start":95381,"evidence_end":95473,"evidence_text":"trong trường hợp việc hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự được chuyển giao hợp pháp","evidence_sha256":"ed3e0d46ef58eb42b9a31ccec6e6030d09c3a8d18437aa71237cb167c3181437"}]}
+{
+  "cluster_id": "cluster_coarse_090",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tính liên tục của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Tính liên tục của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự; thuộc văn bản về Dân sự số 91/2015/qh13 (91/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "e8f538ac-b344-525b-a920-2c70e270224c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 144",
+      "span_start_char": 89947,
+      "span_end_char": 90165
+    },
+    {
+      "node_id": "a362e6be-172e-5b39-bfe2-f185aae9427d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 145",
+      "span_start_char": 90165,
+      "span_end_char": 90409
+    },
+    {
+      "node_id": "757ef94f-93a7-5563-86b4-6ff50c43b734",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 146",
+      "span_start_char": 90409,
+      "span_end_char": 91418
+    },
+    {
+      "node_id": "e1ff725c-90af-501e-8a99-888964532f5a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 147",
+      "span_start_char": 91418,
+      "span_end_char": 91854
+    },
+    {
+      "node_id": "6742564c-9a53-52ec-ae3e-6dfde77e771e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 148",
+      "span_start_char": 91854,
+      "span_end_char": 92719
+    },
+    {
+      "node_id": "064f5549-dbdf-57a9-8d1e-4a2b9db07d67",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 149",
+      "span_start_char": 92735,
+      "span_end_char": 93356
+    },
+    {
+      "node_id": "01c212fa-1888-596c-acbc-ca3ece564f7a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 151",
+      "span_start_char": 94111,
+      "span_end_char": 94275
+    },
+    {
+      "node_id": "4d7152ad-9d52-5d2a-b747-3819e572b2a1",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 152",
+      "span_start_char": 94275,
+      "span_end_char": 94583
+    },
+    {
+      "node_id": "4ec50b75-0d5d-5a5c-8a3c-af294a3f398d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 153",
+      "span_start_char": 94583,
+      "span_end_char": 95490
+    },
+    {
+      "node_id": "aeb9711b-e774-5cd4-a469-7ca2d523098c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 157",
+      "span_start_char": 97704,
+      "span_end_char": 98191
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "771975c2-e353-5942-bc35-5279d4d1b375",
+      "canonical_name": "không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1bd44d6f-e3c2-5292-9a45-6bed3e65b89c",
+      "canonical_name": "không được tính mà tính từ ngày tiếp theo liền kề ngày được xác định",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "61d8b214-e8af-59ce-bed2-91761abd09c0",
+      "canonical_name": "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2729cd06-5ae4-5b63-b457-f334f0f30811",
+      "canonical_name": "với điều kiện yêu cầu này phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án, quyết",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "26b30bd5-22d4-5a2f-9408-b6c624995d14",
+      "canonical_name": "có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối đó nhằm mục đích trố",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7ea0fd76-f0a2-547d-b9fa-f5995cc4411c",
+      "canonical_name": "trong trường hợp việc hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự được chuyển giao hợp pháp",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "064f5549-dbdf-57a9-8d1e-4a2b9db07d67",
+      "node_label": "Điều 149",
+      "chunk_id": "ba50fb35-c8fb-5410-9778-771d874e4a5b",
+      "evidence_start": 93280,
+      "evidence_end": 93354,
+      "evidence_text": "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+      "evidence_sha256": "5bd0513de695f9b7192d2dac8f814bc7095406a008537a04702729be9ad431e8"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "e1ff725c-90af-501e-8a99-888964532f5a",
+      "node_label": "Điều 147",
+      "chunk_id": "9fab6501-b120-518d-be90-cb5fee5dfe38",
+      "evidence_start": 91776,
+      "evidence_end": 91852,
+      "evidence_text": "không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó",
+      "evidence_sha256": "488a191566ef22f9ea3d970cfc4df48277937af6ddc68f9194d5d207a2e5b5b0"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "4ec50b75-0d5d-5a5c-8a3c-af294a3f398d",
+      "node_label": "Điều 153",
+      "chunk_id": "da1294f4-152a-59d4-b77e-a771d0029c9d",
+      "evidence_start": 95381,
+      "evidence_end": 95473,
+      "evidence_text": "trong trường hợp việc hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự được chuyển giao hợp pháp",
+      "evidence_sha256": "ed3e0d46ef58eb42b9a31ccec6e6030d09c3a8d18437aa71237cb167c3181437"
+    }
+  ],
+  "source_topic_name": "thời hạn · không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó",
+  "topic_keywords": [
+    "Tính liên tục của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự",
+    "thời hạn · không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó",
+    "không được tính mà tính từ ngày tiếp theo liền kề của ngày xảy ra sự kiện đó",
+    "không được tính mà tính từ ngày tiếp theo liền kề ngày được xác định",
+    "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+    "với điều kiện yêu cầu này phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án, quyết",
+    "có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối đó nhằm mục đích trố",
+    "trong trường hợp việc hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự được chuyển giao hợp pháp"
+  ]
+}

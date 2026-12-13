@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_610","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · Bộ Tư pháp","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ, Bộ Tư pháp.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"eca0a2d4-7898-588e-8be8-33765727dfb2","vbpl_id":"9048b740-541f-11f1-b175-1fe27ccb5c48","so_ky_hieu":"48/2026/TT-BCA","label":"Điều 3","span_start_char":1938,"span_end_char":3483},{"node_id":"b0762a6c-24b7-5c66-bb46-7aa88daf85f6","vbpl_id":"9048b740-541f-11f1-b175-1fe27ccb5c48","so_ky_hieu":"48/2026/TT-BCA","label":"Phần mở đầu","span_start_char":0,"span_end_char":3483}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":6},{"entity_id":"e5ecf5df-5902-513e-9696-15c43bdd951d","canonical_name":"Bộ Tư pháp","entity_type":"authority","count_in_cluster":1},{"entity_id":"01fd9a1c-62ea-545f-ac74-6079014ec07c","canonical_name":"có trách nhiệm theo dõi, kiểm tra, đôn đốc việc thực hiện Thông tư này","entity_type":"obligation","count_in_cluster":1},{"entity_id":"cdfa4852-382a-5762-9c6a-6d5dbbd80f93","canonical_name":"có trách nhiệm định kỳ cập nhật, chia sẻ danh sách các tổ chức, cá nhân và thiết bị camera","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"9048b740-541f-11f1-b175-1fe27ccb5c48","so_ky_hieu":"48/2026/TT-BCA","node_id":"b0762a6c-24b7-5c66-bb46-7aa88daf85f6","node_label":"Phần mở đầu","chunk_id":"898b6e2f-bb77-5c03-adb4-8614cfb5227d","evidence_start":261,"evidence_end":352,"evidence_text":"Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006/QH11 được sửa đổi, bổ sung bởi Luật","evidence_sha256":"a805a6e18a70bab1b9c62613f61771d94d7c55df6ffcf58cf850ea983fb91983"},{"vbpl_id":"9048b740-541f-11f1-b175-1fe27ccb5c48","so_ky_hieu":"48/2026/TT-BCA","node_id":"eca0a2d4-7898-588e-8be8-33765727dfb2","node_label":"Điều 3","chunk_id":"d5889ebf-a871-5536-9201-92a087eb9905","evidence_start":3252,"evidence_end":3288,"evidence_text":"xử lý vi phạm hành chính, Bộ Tư pháp","evidence_sha256":"e41ee944762f73a4e651eeaa02c38da4edbaf560577f18fdfeb7964c2a2fe902"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_610",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Chính phủ và 48/2026/tt-bca ban hành quy chuẩn kỹ thuật quốc gia về thiết bị camera…",
+  "naming_reason": "Chủ đề chính phủ; tiêu đề thành viên: 48/2026/tt-bca ban hành quy chuẩn kỹ thuật quốc gia về thiết bị camera…; văn bản nguồn 48/2026/TT-BCA.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "eca0a2d4-7898-588e-8be8-33765727dfb2",
+      "vbpl_id": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "label": "Điều 3",
+      "span_start_char": 1938,
+      "span_end_char": 3483
+    },
+    {
+      "node_id": "b0762a6c-24b7-5c66-bb46-7aa88daf85f6",
+      "vbpl_id": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 3483
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "e5ecf5df-5902-513e-9696-15c43bdd951d",
+      "canonical_name": "Bộ Tư pháp",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "01fd9a1c-62ea-545f-ac74-6079014ec07c",
+      "canonical_name": "có trách nhiệm theo dõi, kiểm tra, đôn đốc việc thực hiện Thông tư này",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cdfa4852-382a-5762-9c6a-6d5dbbd80f93",
+      "canonical_name": "có trách nhiệm định kỳ cập nhật, chia sẻ danh sách các tổ chức, cá nhân và thiết bị camera",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "node_id": "b0762a6c-24b7-5c66-bb46-7aa88daf85f6",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "898b6e2f-bb77-5c03-adb4-8614cfb5227d",
+      "evidence_start": 261,
+      "evidence_end": 352,
+      "evidence_text": "Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006/QH11 được sửa đổi, bổ sung bởi Luật",
+      "evidence_sha256": "a805a6e18a70bab1b9c62613f61771d94d7c55df6ffcf58cf850ea983fb91983"
+    },
+    {
+      "vbpl_id": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "node_id": "eca0a2d4-7898-588e-8be8-33765727dfb2",
+      "node_label": "Điều 3",
+      "chunk_id": "d5889ebf-a871-5536-9201-92a087eb9905",
+      "evidence_start": 3252,
+      "evidence_end": 3288,
+      "evidence_text": "xử lý vi phạm hành chính, Bộ Tư pháp",
+      "evidence_sha256": "e41ee944762f73a4e651eeaa02c38da4edbaf560577f18fdfeb7964c2a2fe902"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · Bộ Tư pháp",
+  "topic_keywords": [
+    "Chính phủ và 48/2026/tt-bca ban hành quy chuẩn kỹ thuật quốc gia về thiết bị camera…",
+    "CHÍNH PHỦ · Bộ Tư pháp",
+    "CHÍNH PHỦ",
+    "Bộ Tư pháp",
+    "có trách nhiệm theo dõi, kiểm tra, đôn đốc việc thực hiện Thông tư này",
+    "có trách nhiệm định kỳ cập nhật, chia sẻ danh sách các tổ chức, cá nhân và thiết bị camera"
+  ]
+}

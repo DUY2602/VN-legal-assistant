@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_584","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"kinh phí · Doanh nghiệp · Điều 3","naming_reason":"Cụm từ ‘kinh phí’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 3.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"64a9bae3-9377-52ec-b006-5fda8866f0db","vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","label":"Điều 3","span_start_char":3167,"span_end_char":3699},{"node_id":"436a6513-c736-5002-bb12-1a86bd0e4cb9","vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","label":"Điều 4","span_start_char":3699,"span_end_char":4528}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2},{"entity_id":"1f7f59cc-e826-5187-bc39-1e697540c539","canonical_name":"được phép để lại sử dụng theo quy định của pháp luật","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"148b1650-f2c7-5238-a651-25757d4de572","canonical_name":"được phép để lại sử dụng","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","node_id":"64a9bae3-9377-52ec-b006-5fda8866f0db","node_label":"Điều 3","chunk_id":"659e9606-cfcf-571d-a301-6a1d6df4a30d","evidence_start":3546,"evidence_end":3598,"evidence_text":"được phép để lại sử dụng theo quy định của pháp luật","evidence_sha256":"ecdfa5e068bb89a957f3ded3104449c6087079bef673121785408f87bc77ccc2"},{"vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","node_id":"436a6513-c736-5002-bb12-1a86bd0e4cb9","node_label":"Điều 4","chunk_id":"b3c7f211-752f-5f4e-8362-39023e4b9c6c","evidence_start":4359,"evidence_end":4383,"evidence_text":"được phép để lại sử dụng","evidence_sha256":"1a2f1edb4e81170e313a8d9946a0e7ad61d53d1ca5e37bcc41d4fe8240ca9ce1"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_584",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nguyên tắc quản lý, sử dụng kinh phí — 19/2012/ttlt-btc-bkhđt-btttt, điều 3–4",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc quản lý, sử dụng kinh phí; văn bản nguồn: 19/2012/TTLT-BTC-BKHĐT-BTTTT. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 19/2012/TTLT-BTC-BKHĐT-BTTTT, Điều 3–4.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "64a9bae3-9377-52ec-b006-5fda8866f0db",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 3167,
+      "span_end_char": 3699
+    },
+    {
+      "node_id": "436a6513-c736-5002-bb12-1a86bd0e4cb9",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 3699,
+      "span_end_char": 4528
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1f7f59cc-e826-5187-bc39-1e697540c539",
+      "canonical_name": "được phép để lại sử dụng theo quy định của pháp luật",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "148b1650-f2c7-5238-a651-25757d4de572",
+      "canonical_name": "được phép để lại sử dụng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "node_id": "64a9bae3-9377-52ec-b006-5fda8866f0db",
+      "node_label": "Điều 3",
+      "chunk_id": "659e9606-cfcf-571d-a301-6a1d6df4a30d",
+      "evidence_start": 3546,
+      "evidence_end": 3598,
+      "evidence_text": "được phép để lại sử dụng theo quy định của pháp luật",
+      "evidence_sha256": "ecdfa5e068bb89a957f3ded3104449c6087079bef673121785408f87bc77ccc2"
+    },
+    {
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "node_id": "436a6513-c736-5002-bb12-1a86bd0e4cb9",
+      "node_label": "Điều 4",
+      "chunk_id": "b3c7f211-752f-5f4e-8362-39023e4b9c6c",
+      "evidence_start": 4359,
+      "evidence_end": 4383,
+      "evidence_text": "được phép để lại sử dụng",
+      "evidence_sha256": "1a2f1edb4e81170e313a8d9946a0e7ad61d53d1ca5e37bcc41d4fe8240ca9ce1"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "kinh phí · Doanh nghiệp · Điều 3",
+  "topic_keywords": [
+    "Nguyên tắc quản lý, sử dụng kinh phí — 19/2012/ttlt-btc-bkhđt-btttt, điều 3–4",
+    "kinh phí · Doanh nghiệp · Điều 3",
+    "Doanh nghiệp",
+    "được phép để lại sử dụng theo quy định của pháp luật",
+    "được phép để lại sử dụng"
+  ]
+}

@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_681","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 21/2010/TT-BTTTT Quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"7597bb43-9b7f-5a8a-9614-e1831d14e63b","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 1","span_start_char":1168,"span_end_char":1366}],"key_entities":[],"summary_points":[{"vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","node_id":"7597bb43-9b7f-5a8a-9614-e1831d14e63b","node_label":"Điều 1","chunk_id":"7597bb43-9b7f-5a8a-9614-e1831d14e63b","evidence_start":1168,"evidence_end":1388,"evidence_text":"Điều 1. Đối tượng áp dụng\nThông tư này áp dụng đối với tổ chức, cá nhân liên quan đến hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án.\nĐiều 2. Phạm vi áp dụn","evidence_sha256":"9f348c1ab7cb12882756aee7def8134da448bd42c646ee9dc0f697ef8719f6f3"}]}
+{
+  "cluster_id": "cluster_coarse_681",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ…",
+  "naming_reason": "Rút từ tên văn bản nguồn: Lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ… (21/2010/TT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "7597bb43-9b7f-5a8a-9614-e1831d14e63b",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1168,
+      "span_end_char": 1366
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "node_id": "7597bb43-9b7f-5a8a-9614-e1831d14e63b",
+      "node_label": "Điều 1",
+      "chunk_id": "7597bb43-9b7f-5a8a-9614-e1831d14e63b",
+      "evidence_start": 1168,
+      "evidence_end": 1388,
+      "evidence_text": "Điều 1. Đối tượng áp dụng\nThông tư này áp dụng đối với tổ chức, cá nhân liên quan đến hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án.\nĐiều 2. Phạm vi áp dụn",
+      "evidence_sha256": "9f348c1ab7cb12882756aee7def8134da448bd42c646ee9dc0f697ef8719f6f3"
+    }
+  ],
+  "source_topic_name": "Thông tư số 21/2010/TT-BTTTT Quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án — Chương I · Điều 1",
+  "topic_keywords": [
+    "Lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ…",
+    "Thông tư số 21/2010/TT-BTTTT Quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án — Chương I · Điều 1"
+  ]
+}

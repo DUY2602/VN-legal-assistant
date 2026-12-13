@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_273","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"doanh nghiệp · Doanh nghiệp","naming_reason":"Cụm từ ‘doanh nghiệp’ lặp trong tiêu đề Điều của 8 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":4,"member_articles":[{"node_id":"c5e83ea3-3ddc-5094-85e7-a41eca65412e","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 8","span_start_char":5716,"span_end_char":7018},{"node_id":"3fc4513b-2cc8-528d-be9e-df20cb27d0d2","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 9","span_start_char":7018,"span_end_char":9580},{"node_id":"1342e970-6692-5a7b-85f6-2a83879b479f","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 10","span_start_char":9580,"span_end_char":11612},{"node_id":"eda9c02c-efdf-5fcd-bed4-985f101908c8","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 11","span_start_char":11612,"span_end_char":12800}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":47},{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":14},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":4},{"entity_id":"baafcddc-2f0b-5472-9b0c-f745750ad3c2","canonical_name":"chỉ dẫn địa lý","entity_type":"object","count_in_cluster":1},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":1},{"entity_id":"f94fa4c2-19d2-5265-934f-706f7a24ddfb","canonical_name":"tên thương mại","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"3fc4513b-2cc8-528d-be9e-df20cb27d0d2","node_label":"Điều 9","chunk_id":"95db51db-5601-5ad4-b191-ec7fb2036557","evidence_start":7342,"evidence_end":7381,"evidence_text":"theo quy định tại Điểm a Khoản 1 Điều 8","evidence_sha256":"e74535f3922c111a2eef4e8191c5982d880255c56b9aa72369be2b1811fdedaf"},{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"1342e970-6692-5a7b-85f6-2a83879b479f","node_label":"Điều 10","chunk_id":"badcec41-f05c-51ad-89ea-96dbaa7572e5","evidence_start":9883,"evidence_end":9922,"evidence_text":"theo quy định tại Điểm b Khoản 1 Điều 8","evidence_sha256":"61919c8cf1a63200342bb73c0f5a07061ef5ca857ea7558946f0873d52bdb705"},{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"c5e83ea3-3ddc-5094-85e7-a41eca65412e","node_label":"Điều 8","chunk_id":"f9116136-9ddb-5b01-bdfa-1c3e91af7424","evidence_start":5984,"evidence_end":6048,"evidence_text":"theo quy định tại Điểm c Khoản 2 Điều 25 Nghị định 99/2013/NĐ-CP","evidence_sha256":"53626e9a4c83435ca8e59e381b7c0af965ad2a871288eb2654b109f013c90441"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_273",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và trình tự, thủ tục xử lý vi phạm liên quan đến tên doanh nghiệp",
+  "naming_reason": "Chủ đề doanh nghiệp; căn cứ tiêu đề thành viên: Trình tự, thủ tục xử lý vi phạm liên quan đến tên doanh nghiệp; văn bản 05/2016/TTLT-BKHCN-BKHĐT.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "c5e83ea3-3ddc-5094-85e7-a41eca65412e",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 8",
+      "span_start_char": 5716,
+      "span_end_char": 7018
+    },
+    {
+      "node_id": "3fc4513b-2cc8-528d-be9e-df20cb27d0d2",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 9",
+      "span_start_char": 7018,
+      "span_end_char": 9580
+    },
+    {
+      "node_id": "1342e970-6692-5a7b-85f6-2a83879b479f",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 10",
+      "span_start_char": 9580,
+      "span_end_char": 11612
+    },
+    {
+      "node_id": "eda9c02c-efdf-5fcd-bed4-985f101908c8",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 11",
+      "span_start_char": 11612,
+      "span_end_char": 12800
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 47
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 14
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "baafcddc-2f0b-5472-9b0c-f745750ad3c2",
+      "canonical_name": "chỉ dẫn địa lý",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f94fa4c2-19d2-5265-934f-706f7a24ddfb",
+      "canonical_name": "tên thương mại",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "3fc4513b-2cc8-528d-be9e-df20cb27d0d2",
+      "node_label": "Điều 9",
+      "chunk_id": "95db51db-5601-5ad4-b191-ec7fb2036557",
+      "evidence_start": 7342,
+      "evidence_end": 7381,
+      "evidence_text": "theo quy định tại Điểm a Khoản 1 Điều 8",
+      "evidence_sha256": "e74535f3922c111a2eef4e8191c5982d880255c56b9aa72369be2b1811fdedaf"
+    },
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "1342e970-6692-5a7b-85f6-2a83879b479f",
+      "node_label": "Điều 10",
+      "chunk_id": "badcec41-f05c-51ad-89ea-96dbaa7572e5",
+      "evidence_start": 9883,
+      "evidence_end": 9922,
+      "evidence_text": "theo quy định tại Điểm b Khoản 1 Điều 8",
+      "evidence_sha256": "61919c8cf1a63200342bb73c0f5a07061ef5ca857ea7558946f0873d52bdb705"
+    },
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "c5e83ea3-3ddc-5094-85e7-a41eca65412e",
+      "node_label": "Điều 8",
+      "chunk_id": "f9116136-9ddb-5b01-bdfa-1c3e91af7424",
+      "evidence_start": 5984,
+      "evidence_end": 6048,
+      "evidence_text": "theo quy định tại Điểm c Khoản 2 Điều 25 Nghị định 99/2013/NĐ-CP",
+      "evidence_sha256": "53626e9a4c83435ca8e59e381b7c0af965ad2a871288eb2654b109f013c90441"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "doanh nghiệp · Doanh nghiệp",
+  "topic_keywords": [
+    "Doanh nghiệp và trình tự, thủ tục xử lý vi phạm liên quan đến tên doanh nghiệp",
+    "doanh nghiệp · Doanh nghiệp",
+    "Doanh nghiệp",
+    "quyền sở hữu công nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "chỉ dẫn địa lý",
+    "nhãn hiệu",
+    "tên thương mại"
+  ]
+}

@@ -1,1 +1,145 @@
-{"cluster_id":"cluster_coarse_179","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"vi phạm · quyền sở hữu công nghiệp","naming_reason":"Cụm từ ‘vi phạm’ lặp trong tiêu đề Điều của 7 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":6,"member_articles":[{"node_id":"d8c76137-6e4e-54dd-892f-a07109312e19","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 22","span_start_char":49674,"span_end_char":51956},{"node_id":"de6b8c45-c84b-5d92-8e7e-5c44bc9b7df7","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 23","span_start_char":51956,"span_end_char":53960},{"node_id":"096e5430-6547-5f53-aa20-649f89ae04a1","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 26","span_start_char":58188,"span_end_char":61591},{"node_id":"daa4e2bb-06cd-57d0-9752-ae649d9f01d6","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 27","span_start_char":61591,"span_end_char":63040},{"node_id":"eafc28c4-d181-52af-a98c-57faedbc60db","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 28","span_start_char":63040,"span_end_char":64998},{"node_id":"5a1ef173-1003-5991-863e-6a34abbd7aa1","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 29","span_start_char":64998,"span_end_char":66477}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":22},{"entity_id":"baafcddc-2f0b-5472-9b0c-f745750ad3c2","canonical_name":"chỉ dẫn địa lý","entity_type":"object","count_in_cluster":6},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":5},{"entity_id":"a8cf211a-943a-58ad-8845-0ad76a1f22ec","canonical_name":"quyền yêu cầu","entity_type":"right","count_in_cluster":4},{"entity_id":"32ddb390-f621-5673-8354-451473a1bffa","canonical_name":"người tiêu dùng","entity_type":"subject","count_in_cluster":2},{"entity_id":"25b6785b-0061-59a1-ab8e-0747af15cc78","canonical_name":"người nộp đơn","entity_type":"subject","count_in_cluster":2}],"summary_points":[{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"d8c76137-6e4e-54dd-892f-a07109312e19","node_label":"Điều 22","chunk_id":"4fbac363-d77c-5e87-aa9c-3d47e3565905","evidence_start":50257,"evidence_end":50293,"evidence_text":"quy định tại Điểm a Khoản 1 Điều 211","evidence_sha256":"34d5cf0733fcda4433daca8a157362cf0a684563308ddb65a6a505e07100f6b5"},{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"eafc28c4-d181-52af-a98c-57faedbc60db","node_label":"Điều 28","chunk_id":"87580bcf-3397-51d8-8516-cf55c7877a9e","evidence_start":63436,"evidence_end":63476,"evidence_text":"theo quy định tại Điểm b Khoản 2 Điều 25","evidence_sha256":"1f7818f13ae7228b301e0b5be7b833e417ba6719f20b63a4e251177e07e3255b"},{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"096e5430-6547-5f53-aa20-649f89ae04a1","node_label":"Điều 26","chunk_id":"7e07f013-68d4-5693-b55f-ce07b07c4cca","evidence_start":58260,"evidence_end":58313,"evidence_text":"xử lý vi phạm có thể thực hiện dịch vụ yêu cầu giám đ","evidence_sha256":"82adca36988faf5489ba0959d52fb88856b110aa285a422fc04c97f64f35749c"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_179",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Vi phạm và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: vi phạm; quyền sở hữu công nghiệp. Văn bản nguồn: 99/2013/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "d8c76137-6e4e-54dd-892f-a07109312e19",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 49674,
+      "span_end_char": 51956
+    },
+    {
+      "node_id": "de6b8c45-c84b-5d92-8e7e-5c44bc9b7df7",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 51956,
+      "span_end_char": 53960
+    },
+    {
+      "node_id": "096e5430-6547-5f53-aa20-649f89ae04a1",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 58188,
+      "span_end_char": 61591
+    },
+    {
+      "node_id": "daa4e2bb-06cd-57d0-9752-ae649d9f01d6",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 61591,
+      "span_end_char": 63040
+    },
+    {
+      "node_id": "eafc28c4-d181-52af-a98c-57faedbc60db",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 63040,
+      "span_end_char": 64998
+    },
+    {
+      "node_id": "5a1ef173-1003-5991-863e-6a34abbd7aa1",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 64998,
+      "span_end_char": 66477
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 22
+    },
+    {
+      "entity_id": "baafcddc-2f0b-5472-9b0c-f745750ad3c2",
+      "canonical_name": "chỉ dẫn địa lý",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "25b6785b-0061-59a1-ab8e-0747af15cc78",
+      "canonical_name": "người nộp đơn",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "d8c76137-6e4e-54dd-892f-a07109312e19",
+      "node_label": "Điều 22",
+      "chunk_id": "4fbac363-d77c-5e87-aa9c-3d47e3565905",
+      "evidence_start": 50257,
+      "evidence_end": 50293,
+      "evidence_text": "quy định tại Điểm a Khoản 1 Điều 211",
+      "evidence_sha256": "34d5cf0733fcda4433daca8a157362cf0a684563308ddb65a6a505e07100f6b5"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "eafc28c4-d181-52af-a98c-57faedbc60db",
+      "node_label": "Điều 28",
+      "chunk_id": "87580bcf-3397-51d8-8516-cf55c7877a9e",
+      "evidence_start": 63436,
+      "evidence_end": 63476,
+      "evidence_text": "theo quy định tại Điểm b Khoản 2 Điều 25",
+      "evidence_sha256": "1f7818f13ae7228b301e0b5be7b833e417ba6719f20b63a4e251177e07e3255b"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "096e5430-6547-5f53-aa20-649f89ae04a1",
+      "node_label": "Điều 26",
+      "chunk_id": "7e07f013-68d4-5693-b55f-ce07b07c4cca",
+      "evidence_start": 58260,
+      "evidence_end": 58313,
+      "evidence_text": "xử lý vi phạm có thể thực hiện dịch vụ yêu cầu giám đ",
+      "evidence_sha256": "82adca36988faf5489ba0959d52fb88856b110aa285a422fc04c97f64f35749c"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "vi phạm · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Vi phạm và quyền sở hữu công nghiệp",
+    "vi phạm · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "chỉ dẫn địa lý",
+    "nhãn hiệu",
+    "quyền yêu cầu",
+    "người tiêu dùng",
+    "người nộp đơn"
+  ]
+}

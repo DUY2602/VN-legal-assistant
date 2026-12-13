@@ -1,1 +1,115 @@
-{"cluster_id":"cluster_coarse_268","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"cá nhân · pháp nhân","naming_reason":"Cụm từ ‘cá nhân’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘pháp nhân’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"68bc1d8c-4761-587f-bcfe-055241f62049","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 672","span_start_char":357061,"span_end_char":358389},{"node_id":"b7b7d2c8-3980-5abe-af1a-2800c8438840","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 674","span_start_char":358679,"span_end_char":359226},{"node_id":"7e731bd9-ba29-5659-a747-8824d3afd1af","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 675","span_start_char":359226,"span_end_char":359564},{"node_id":"70dfc079-bbc3-532e-bdfa-6150e6c10fea","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 676","span_start_char":359564,"span_end_char":360261}],"key_entities":[{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":16},{"entity_id":"e814ee31-4086-5d69-b8b4-ffd991b684a6","canonical_name":"trừ trường hợp quy định tại khoản 2 Điều này","entity_type":"condition","count_in_cluster":2},{"entity_id":"85551312-d6e4-5535-a19d-0b5ce596a300","canonical_name":"giao dịch dân sự","entity_type":"object","count_in_cluster":2},{"entity_id":"6c894178-06c0-5baa-a453-6788bb80e700","canonical_name":"trừ trường hợp quy định tại khoản 3 Điều này","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"70dfc079-bbc3-532e-bdfa-6150e6c10fea","node_label":"Điều 676","chunk_id":"a59d9647-93da-5e19-a1b1-0a4ec80be33e","evidence_start":360034,"evidence_end":360078,"evidence_text":"trừ trường hợp quy định tại khoản 3 Điều này","evidence_sha256":"df8f6a8ca3f8a3360504b052dc208f2ac8a8259f375c05d5a70575f522698836"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"b7b7d2c8-3980-5abe-af1a-2800c8438840","node_label":"Điều 674","chunk_id":"230214c3-7f08-5fec-aafd-66381f2bf0b4","evidence_start":358828,"evidence_end":358872,"evidence_text":"trừ trường hợp quy định tại khoản 2 Điều này","evidence_sha256":"63a6ec5981d2be96c34b5c969816ba433017efc3d8412cca812fb6beb03b8c50"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"68bc1d8c-4761-587f-bcfe-055241f62049","node_label":"Điều 672","chunk_id":"87c677a9-5cc4-522c-aa80-57f2b07639e7","evidence_start":357051,"evidence_end":357060,"evidence_text":"PHÁP NHÂN","evidence_sha256":"e1d2a78302752fdefaf8b72225ef3fc01bdd804b57f1d147887902e4761b522c"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_268",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Cá nhân và pháp nhân",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cá nhân; pháp nhân. Văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "68bc1d8c-4761-587f-bcfe-055241f62049",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 672",
+      "span_start_char": 357061,
+      "span_end_char": 358389
+    },
+    {
+      "node_id": "b7b7d2c8-3980-5abe-af1a-2800c8438840",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 674",
+      "span_start_char": 358679,
+      "span_end_char": 359226
+    },
+    {
+      "node_id": "7e731bd9-ba29-5659-a747-8824d3afd1af",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 675",
+      "span_start_char": 359226,
+      "span_end_char": 359564
+    },
+    {
+      "node_id": "70dfc079-bbc3-532e-bdfa-6150e6c10fea",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 676",
+      "span_start_char": 359564,
+      "span_end_char": 360261
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 16
+    },
+    {
+      "entity_id": "e814ee31-4086-5d69-b8b4-ffd991b684a6",
+      "canonical_name": "trừ trường hợp quy định tại khoản 2 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "85551312-d6e4-5535-a19d-0b5ce596a300",
+      "canonical_name": "giao dịch dân sự",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "6c894178-06c0-5baa-a453-6788bb80e700",
+      "canonical_name": "trừ trường hợp quy định tại khoản 3 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "70dfc079-bbc3-532e-bdfa-6150e6c10fea",
+      "node_label": "Điều 676",
+      "chunk_id": "a59d9647-93da-5e19-a1b1-0a4ec80be33e",
+      "evidence_start": 360034,
+      "evidence_end": 360078,
+      "evidence_text": "trừ trường hợp quy định tại khoản 3 Điều này",
+      "evidence_sha256": "df8f6a8ca3f8a3360504b052dc208f2ac8a8259f375c05d5a70575f522698836"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "b7b7d2c8-3980-5abe-af1a-2800c8438840",
+      "node_label": "Điều 674",
+      "chunk_id": "230214c3-7f08-5fec-aafd-66381f2bf0b4",
+      "evidence_start": 358828,
+      "evidence_end": 358872,
+      "evidence_text": "trừ trường hợp quy định tại khoản 2 Điều này",
+      "evidence_sha256": "63a6ec5981d2be96c34b5c969816ba433017efc3d8412cca812fb6beb03b8c50"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "68bc1d8c-4761-587f-bcfe-055241f62049",
+      "node_label": "Điều 672",
+      "chunk_id": "87c677a9-5cc4-522c-aa80-57f2b07639e7",
+      "evidence_start": 357051,
+      "evidence_end": 357060,
+      "evidence_text": "PHÁP NHÂN",
+      "evidence_sha256": "e1d2a78302752fdefaf8b72225ef3fc01bdd804b57f1d147887902e4761b522c"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "cá nhân · pháp nhân",
+  "topic_keywords": [
+    "Cá nhân và pháp nhân",
+    "cá nhân · pháp nhân",
+    "pháp nhân",
+    "trừ trường hợp quy định tại khoản 2 Điều này",
+    "giao dịch dân sự",
+    "trừ trường hợp quy định tại khoản 3 Điều này"
+  ]
+}

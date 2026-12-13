@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_607","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"số lợi bất · quyền sở hữu công nghiệp","naming_reason":"Cụm từ ‘số lợi bất’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"4e73f55a-4847-574f-b0ac-120f3589aff9","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Phần mở đầu","span_start_char":0,"span_end_char":1964},{"node_id":"506420f4-b1d5-551a-9954-9ca6e8c70754","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Phần mở đầu","span_start_char":11326,"span_end_char":59596}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":6},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":5},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":3},{"entity_id":"c469768b-a8cf-5cfb-bbd0-b7da8ec4bbda","canonical_name":"thanh tra chuyên ngành","entity_type":"authority","count_in_cluster":3},{"entity_id":"32ddb390-f621-5673-8354-451473a1bffa","canonical_name":"người tiêu dùng","entity_type":"subject","count_in_cluster":3},{"entity_id":"f085fbe5-8455-5709-b7d2-64fdb563a0bf","canonical_name":"hành vi xâm phạm quyền sở hữu công nghiệp và hành vi cạnh tra","entity_type":"permitted_or_prohibited_act","count_in_cluster":2}],"summary_points":[{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"506420f4-b1d5-551a-9954-9ca6e8c70754","node_label":"Phần mở đầu","chunk_id":"c4529f67-26f0-5c12-abc3-69df4f8dbd28","evidence_start":11751,"evidence_end":11761,"evidence_text":"BỊ XỬ PHẠT","evidence_sha256":"a9efc966f70a043de2f32acf156fa6bf7425f0896caf9c103110edae0a5409a6"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"4e73f55a-4847-574f-b0ac-120f3589aff9","node_label":"Phần mở đầu","chunk_id":"04d3742e-e541-53d3-9ff4-35ef47863c72","evidence_start":1013,"evidence_end":1073,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 103/2006/NĐ-CP","evidence_sha256":"48d0e52c25bf3eba4a1c08b28ccf43a703080372a0b55d065741b854ad5bc5a0"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_607",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Số lợi bất và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: số lợi bất; quyền sở hữu công nghiệp. Văn bản nguồn: 11/2015/TT-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4e73f55a-4847-574f-b0ac-120f3589aff9",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 1964
+    },
+    {
+      "node_id": "506420f4-b1d5-551a-9954-9ca6e8c70754",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Phần mở đầu",
+      "span_start_char": 11326,
+      "span_end_char": 59596
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "c469768b-a8cf-5cfb-bbd0-b7da8ec4bbda",
+      "canonical_name": "thanh tra chuyên ngành",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "f085fbe5-8455-5709-b7d2-64fdb563a0bf",
+      "canonical_name": "hành vi xâm phạm quyền sở hữu công nghiệp và hành vi cạnh tra",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "506420f4-b1d5-551a-9954-9ca6e8c70754",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "c4529f67-26f0-5c12-abc3-69df4f8dbd28",
+      "evidence_start": 11751,
+      "evidence_end": 11761,
+      "evidence_text": "BỊ XỬ PHẠT",
+      "evidence_sha256": "a9efc966f70a043de2f32acf156fa6bf7425f0896caf9c103110edae0a5409a6"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "4e73f55a-4847-574f-b0ac-120f3589aff9",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "04d3742e-e541-53d3-9ff4-35ef47863c72",
+      "evidence_start": 1013,
+      "evidence_end": 1073,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 103/2006/NĐ-CP",
+      "evidence_sha256": "48d0e52c25bf3eba4a1c08b28ccf43a703080372a0b55d065741b854ad5bc5a0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "số lợi bất · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Số lợi bất và quyền sở hữu công nghiệp",
+    "số lợi bất · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "CHÍNH PHỦ",
+    "Bộ Khoa học và Công nghệ",
+    "thanh tra chuyên ngành",
+    "người tiêu dùng",
+    "hành vi xâm phạm quyền sở hữu công nghiệp và hành vi cạnh tra"
+  ]
+}

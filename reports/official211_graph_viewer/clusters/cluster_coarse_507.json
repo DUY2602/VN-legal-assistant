@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_507","level":"shelf","parent_cluster_id":null,"topic_name":"trọng tài · trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ","naming_reason":"Cụm từ ‘trọng tài’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"fca88bf4-b7ef-5511-a424-7b52c9b4cb97","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 21","span_start_char":15960,"span_end_char":16448},{"node_id":"2ae8cd5b-9115-5822-9878-aa574cd6be6c","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 22","span_start_char":16448,"span_end_char":16706}],"key_entities":[{"entity_id":"c08f6ad2-6865-55d3-a3be-6cdc44523473","canonical_name":"trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"fca88bf4-b7ef-5511-a424-7b52c9b4cb97","node_label":"Điều 21","chunk_id":"88d5a85a-d294-5678-becf-86fc77ea226b","evidence_start":16241,"evidence_end":16331,"evidence_text":"trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ","evidence_sha256":"fcecb2ebda694416646beb9f0cf0f77fa40153837fe055d6baf6376fe1cb6b83"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"2ae8cd5b-9115-5822-9878-aa574cd6be6c","node_label":"Điều 22","chunk_id":"2ae8cd5b-9115-5822-9878-aa574cd6be6c","evidence_start":16448,"evidence_end":16668,"evidence_text":"Điều 22. Hiệp hội trọng tài\nHiệp hội trọng tài là tổ chức xã hội - nghề nghiệp của Trọng tài viên và Trung tâm trọng tài trong phạm vi cả nước. Việc thành lập và hoạt động của Hiệp hội trọng tài được thực hiện theo quy đ","evidence_sha256":"de0cf29706058fcf8b3de9a517387a820bb3818c95df10f66dfb14eeee44a934"}]}
+{
+  "cluster_id": "cluster_coarse_507",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền, nghĩa vụ của trọng tài viên",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền, nghĩa vụ của Trọng tài viên; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "fca88bf4-b7ef-5511-a424-7b52c9b4cb97",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 21",
+      "span_start_char": 15960,
+      "span_end_char": 16448
+    },
+    {
+      "node_id": "2ae8cd5b-9115-5822-9878-aa574cd6be6c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 22",
+      "span_start_char": 16448,
+      "span_end_char": 16706
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "c08f6ad2-6865-55d3-a3be-6cdc44523473",
+      "canonical_name": "trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "fca88bf4-b7ef-5511-a424-7b52c9b4cb97",
+      "node_label": "Điều 21",
+      "chunk_id": "88d5a85a-d294-5678-becf-86fc77ea226b",
+      "evidence_start": 16241,
+      "evidence_end": 16331,
+      "evidence_text": "trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ",
+      "evidence_sha256": "fcecb2ebda694416646beb9f0cf0f77fa40153837fe055d6baf6376fe1cb6b83"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "2ae8cd5b-9115-5822-9878-aa574cd6be6c",
+      "node_label": "Điều 22",
+      "chunk_id": "2ae8cd5b-9115-5822-9878-aa574cd6be6c",
+      "evidence_start": 16448,
+      "evidence_end": 16668,
+      "evidence_text": "Điều 22. Hiệp hội trọng tài\nHiệp hội trọng tài là tổ chức xã hội - nghề nghiệp của Trọng tài viên và Trung tâm trọng tài trong phạm vi cả nước. Việc thành lập và hoạt động của Hiệp hội trọng tài được thực hiện theo quy đ",
+      "evidence_sha256": "de0cf29706058fcf8b3de9a517387a820bb3818c95df10f66dfb14eeee44a934"
+    }
+  ],
+  "source_topic_name": "trọng tài · trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ",
+  "topic_keywords": [
+    "Quyền, nghĩa vụ của trọng tài viên",
+    "trọng tài · trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ",
+    "trừ trường hợp phải cung cấp thông tin cho cơ quan nhà nước có thẩm quyền theo quy định củ"
+  ]
+}

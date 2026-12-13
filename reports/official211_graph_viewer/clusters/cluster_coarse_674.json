@@ -1,1 +1,47 @@
-{"cluster_id":"cluster_coarse_674","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 68/2024/NĐ-CP quy định về chữ ký số chuyên dùng công vụ — Chương V · trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"cc03bf7b-87ee-5d16-b70d-b166c4dea7d3","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 39","span_start_char":47670,"span_end_char":48787}],"key_entities":[{"entity_id":"a8b0fb13-8536-5021-ac31-a1214293e879","canonical_name":"trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"cc03bf7b-87ee-5d16-b70d-b166c4dea7d3","node_label":"Điều 39","chunk_id":"caf81ddd-82e4-587d-91c5-7f8aaa497d36","evidence_start":48140,"evidence_end":48165,"evidence_text":"theo quy định tại Điều 17","evidence_sha256":"790f3049cf0b9aee55bc077633b952937612d552ee1359699e5bcc3c1b1a4d5e"}]}
+{
+  "cluster_id": "cluster_coarse_674",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của thuê bao",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm của Thuê bao; thuộc văn bản về Chữ ký số chuyên dùng công vụ (68/2024/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "cc03bf7b-87ee-5d16-b70d-b166c4dea7d3",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 47670,
+      "span_end_char": 48787
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a8b0fb13-8536-5021-ac31-a1214293e879",
+      "canonical_name": "trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "cc03bf7b-87ee-5d16-b70d-b166c4dea7d3",
+      "node_label": "Điều 39",
+      "chunk_id": "caf81ddd-82e4-587d-91c5-7f8aaa497d36",
+      "evidence_start": 48140,
+      "evidence_end": 48165,
+      "evidence_text": "theo quy định tại Điều 17",
+      "evidence_sha256": "790f3049cf0b9aee55bc077633b952937612d552ee1359699e5bcc3c1b1a4d5e"
+    }
+  ],
+  "source_topic_name": "Nghị định số 68/2024/NĐ-CP quy định về chữ ký số chuyên dùng công vụ — Chương V · trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này",
+  "topic_keywords": [
+    "Trách nhiệm của thuê bao",
+    "Nghị định số 68/2024/NĐ-CP quy định về chữ ký số chuyên dùng công vụ — Chương V · trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này",
+    "trong trường hợp thiết bị lưu khóa bí mật bị khóa theo quy định tại Điều 22 Nghị định này"
+  ]
+}

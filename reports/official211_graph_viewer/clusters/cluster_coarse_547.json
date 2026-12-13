@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_547","level":"shelf","parent_cluster_id":null,"topic_name":"bố văn bản · có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò","naming_reason":"Cụm từ ‘bố văn bản’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"595f9140-d58c-519e-ac65-0111ca748a76","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 398","span_start_char":378694,"span_end_char":379359},{"node_id":"81200cc5-6980-551d-90e8-432c9c56eca3","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 400","span_start_char":380183,"span_end_char":380573}],"key_entities":[{"entity_id":"f9f755ed-9b05-5c7a-8dc3-774927fdd005","canonical_name":"có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"595f9140-d58c-519e-ac65-0111ca748a76","node_label":"Điều 398","chunk_id":"8c6a64fd-cb15-5f67-91af-e86d170f28fe","evidence_start":379157,"evidence_end":379186,"evidence_text":"quy định tại khoản 2 Điều 362","evidence_sha256":"bad4aea5198f1e30a5323e62163cb4a2e9bf303aece200c1a46d6d9a1492218e"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"81200cc5-6980-551d-90e8-432c9c56eca3","node_label":"Điều 400","chunk_id":"81200cc5-6980-551d-90e8-432c9c56eca3","evidence_start":380183,"evidence_end":380403,"evidence_text":"Điều 400. Quyết định tuyên bố văn bản công chứng vô hiệu\n1. Tòa án có thể chấp nhận hoặc không chấp nhận đơn yêu cầu tuyên bố văn bản công chứng vô hiệu.\n2. Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định tuyên","evidence_sha256":"f75b11703410a6592ebe89c2695b97c4ebfc42b3c7bbe24b94aa6801d645cbd0"}]}
+{
+  "cluster_id": "cluster_coarse_547",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn yêu cầu tuyên bố văn bản công chứng vô hiệu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu tuyên bố văn bản công chứng vô hiệu; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "595f9140-d58c-519e-ac65-0111ca748a76",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 398",
+      "span_start_char": 378694,
+      "span_end_char": 379359
+    },
+    {
+      "node_id": "81200cc5-6980-551d-90e8-432c9c56eca3",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 400",
+      "span_start_char": 380183,
+      "span_end_char": 380573
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f9f755ed-9b05-5c7a-8dc3-774927fdd005",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "595f9140-d58c-519e-ac65-0111ca748a76",
+      "node_label": "Điều 398",
+      "chunk_id": "8c6a64fd-cb15-5f67-91af-e86d170f28fe",
+      "evidence_start": 379157,
+      "evidence_end": 379186,
+      "evidence_text": "quy định tại khoản 2 Điều 362",
+      "evidence_sha256": "bad4aea5198f1e30a5323e62163cb4a2e9bf303aece200c1a46d6d9a1492218e"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "81200cc5-6980-551d-90e8-432c9c56eca3",
+      "node_label": "Điều 400",
+      "chunk_id": "81200cc5-6980-551d-90e8-432c9c56eca3",
+      "evidence_start": 380183,
+      "evidence_end": 380403,
+      "evidence_text": "Điều 400. Quyết định tuyên bố văn bản công chứng vô hiệu\n1. Tòa án có thể chấp nhận hoặc không chấp nhận đơn yêu cầu tuyên bố văn bản công chứng vô hiệu.\n2. Trường hợp chấp nhận đơn yêu cầu thì Tòa án ra quyết định tuyên",
+      "evidence_sha256": "f75b11703410a6592ebe89c2695b97c4ebfc42b3c7bbe24b94aa6801d645cbd0"
+    }
+  ],
+  "source_topic_name": "bố văn bản · có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò",
+  "topic_keywords": [
+    "Đơn yêu cầu tuyên bố văn bản công chứng vô hiệu",
+    "bố văn bản · có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò",
+    "có quyền lợi, nghĩa vụ liên quan, cơ quan nhà nước có thẩm quyền có quyền yêu cầu Tò"
+  ]
+}

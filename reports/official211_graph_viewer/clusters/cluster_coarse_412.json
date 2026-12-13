@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_412","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bằng trọng tài · trừ trường hợp các bên có thoả thuận khác","naming_reason":"Cụm từ ‘bằng trọng tài’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘trừ trường hợp các bên có thoả thuận khác’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"6c5e0a3a-c0c6-55d0-9ae2-f437a13b8250","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 4","span_start_char":3190,"span_end_char":3762},{"node_id":"479eea75-8e4f-5e1e-9cf4-465fd6d02d55","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 5","span_start_char":3762,"span_end_char":4536},{"node_id":"27476dbc-f214-5e86-9f8a-986360723b30","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 10","span_start_char":7556,"span_end_char":8167}],"key_entities":[{"entity_id":"1a5d9ca8-b054-50a7-b1e8-5ca5edd8920a","canonical_name":"trừ trường hợp các bên có thoả thuận khác","entity_type":"condition","count_in_cluster":2},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2},{"entity_id":"11292eb9-a0f4-5c37-a22c-f79462cbefc1","canonical_name":"trừ trường hợp các bên có thỏa thuận khác","entity_type":"condition","count_in_cluster":1},{"entity_id":"c63c354b-8ef8-596a-9d6c-a9f5208cac8d","canonical_name":"có trách nhiệm tạo điều kiện để họ thực hiện các quyền và nghĩa vụ của mình","entity_type":"obligation","count_in_cluster":1},{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":1},{"entity_id":"a5315c6a-3393-562a-98fe-53cdf60b35ea","canonical_name":"trừ trường hợp tranh chấp mà ít nhất một bên là doanh nghiệp có vốn đầu tư nước ngoài","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"479eea75-8e4f-5e1e-9cf4-465fd6d02d55","node_label":"Điều 5","chunk_id":"fb91e71c-6178-55d9-a23c-c4c9ad49c070","evidence_start":3972,"evidence_end":4156,"evidence_text":".\n2. Trường hợp một bên tham gia thoả thuận trọng tài là cá nhân chết hoặc mất năng lực hành vi, thoả thuận trọng tài vẫn có hiệu lực đối với người thừa kế hoặc người đại diện theo phá","evidence_sha256":"f0ff6ef22bc9fb793b1ea39b477a1d71c127305cec3ee56e5946280ccd3d3695"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"27476dbc-f214-5e86-9f8a-986360723b30","node_label":"Điều 10","chunk_id":"7902fa76-3865-59ba-8bd7-427cbe113d64","evidence_start":7680,"evidence_end":7765,"evidence_text":"trừ trường hợp tranh chấp mà ít nhất một bên là doanh nghiệp có vốn đầu tư nước ngoài","evidence_sha256":"b0eaa0ef3304891416973b7713caf316af1328efaa3bf64757e06b191fae059b"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"6c5e0a3a-c0c6-55d0-9ae2-f437a13b8250","node_label":"Điều 4","chunk_id":"6a79ac57-14d6-583c-b9e4-877e27f3136b","evidence_start":3680,"evidence_end":3721,"evidence_text":"trừ trường hợp các bên có thỏa thuận khác","evidence_sha256":"5a406a7308da791cbb5d2dace2ab3bc110831954a47833f579eac9e194aa6e1a"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_412",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nguyên tắc giải quyết tranh chấp bằng trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc giải quyết tranh chấp bằng Trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "6c5e0a3a-c0c6-55d0-9ae2-f437a13b8250",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 4",
+      "span_start_char": 3190,
+      "span_end_char": 3762
+    },
+    {
+      "node_id": "479eea75-8e4f-5e1e-9cf4-465fd6d02d55",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 5",
+      "span_start_char": 3762,
+      "span_end_char": 4536
+    },
+    {
+      "node_id": "27476dbc-f214-5e86-9f8a-986360723b30",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 10",
+      "span_start_char": 7556,
+      "span_end_char": 8167
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1a5d9ca8-b054-50a7-b1e8-5ca5edd8920a",
+      "canonical_name": "trừ trường hợp các bên có thoả thuận khác",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "11292eb9-a0f4-5c37-a22c-f79462cbefc1",
+      "canonical_name": "trừ trường hợp các bên có thỏa thuận khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c63c354b-8ef8-596a-9d6c-a9f5208cac8d",
+      "canonical_name": "có trách nhiệm tạo điều kiện để họ thực hiện các quyền và nghĩa vụ của mình",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a5315c6a-3393-562a-98fe-53cdf60b35ea",
+      "canonical_name": "trừ trường hợp tranh chấp mà ít nhất một bên là doanh nghiệp có vốn đầu tư nước ngoài",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "479eea75-8e4f-5e1e-9cf4-465fd6d02d55",
+      "node_label": "Điều 5",
+      "chunk_id": "fb91e71c-6178-55d9-a23c-c4c9ad49c070",
+      "evidence_start": 3972,
+      "evidence_end": 4156,
+      "evidence_text": ".\n2. Trường hợp một bên tham gia thoả thuận trọng tài là cá nhân chết hoặc mất năng lực hành vi, thoả thuận trọng tài vẫn có hiệu lực đối với người thừa kế hoặc người đại diện theo phá",
+      "evidence_sha256": "f0ff6ef22bc9fb793b1ea39b477a1d71c127305cec3ee56e5946280ccd3d3695"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "27476dbc-f214-5e86-9f8a-986360723b30",
+      "node_label": "Điều 10",
+      "chunk_id": "7902fa76-3865-59ba-8bd7-427cbe113d64",
+      "evidence_start": 7680,
+      "evidence_end": 7765,
+      "evidence_text": "trừ trường hợp tranh chấp mà ít nhất một bên là doanh nghiệp có vốn đầu tư nước ngoài",
+      "evidence_sha256": "b0eaa0ef3304891416973b7713caf316af1328efaa3bf64757e06b191fae059b"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "6c5e0a3a-c0c6-55d0-9ae2-f437a13b8250",
+      "node_label": "Điều 4",
+      "chunk_id": "6a79ac57-14d6-583c-b9e4-877e27f3136b",
+      "evidence_start": 3680,
+      "evidence_end": 3721,
+      "evidence_text": "trừ trường hợp các bên có thỏa thuận khác",
+      "evidence_sha256": "5a406a7308da791cbb5d2dace2ab3bc110831954a47833f579eac9e194aa6e1a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bằng trọng tài · trừ trường hợp các bên có thoả thuận khác",
+  "topic_keywords": [
+    "Nguyên tắc giải quyết tranh chấp bằng trọng tài",
+    "bằng trọng tài · trừ trường hợp các bên có thoả thuận khác",
+    "trừ trường hợp các bên có thoả thuận khác",
+    "Doanh nghiệp",
+    "trừ trường hợp các bên có thỏa thuận khác",
+    "có trách nhiệm tạo điều kiện để họ thực hiện các quyền và nghĩa vụ của mình",
+    "người đại diện",
+    "trừ trường hợp tranh chấp mà ít nhất một bên là doanh nghiệp có vốn đầu tư nước ngoài"
+  ]
+}

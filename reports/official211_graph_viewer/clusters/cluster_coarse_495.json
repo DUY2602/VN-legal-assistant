@@ -1,1 +1,73 @@
-{"cluster_id":"cluster_coarse_495","level":"shelf","parent_cluster_id":null,"topic_name":"THÔNG TƯ SỐ 15/2025/TT-BKHCN QUY ĐỊNH YÊU CẦU KỸ THUẬT ĐỐI VỚI PHẦN MỀM KÝ SỐ, PHẦN MỀM KIỂM TRA CHỮ KÝ SỐ VÀ CỔNG KẾT NỐI DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG — Chương IV · có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"54fbacd6-ebbc-5f01-9a32-2f34d7131c60","vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","label":"Điều 4","span_start_char":3796,"span_end_char":4000},{"node_id":"5e607a8b-2ec8-59c3-ae0d-098ef76f8c64","vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","label":"Điều 9","span_start_char":12530,"span_end_char":13088}],"key_entities":[{"entity_id":"ddb79aab-ffe5-5aed-9a89-51c1326fef65","canonical_name":"có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th","entity_type":"obligation","count_in_cluster":1},{"entity_id":"9daf6d57-6359-5041-b5e4-f1714fa8495b","canonical_name":"có trách nhiệm hướng dẫn thực hiện các nội dung của Thông tư này và công bố thông tin theo","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","node_id":"5e607a8b-2ec8-59c3-ae0d-098ef76f8c64","node_label":"Điều 9","chunk_id":"d8352795-cbc2-5d6e-830a-96edd82784cc","evidence_start":12683,"evidence_end":12715,"evidence_text":"theo quy định tại khoản 3 Điều 8","evidence_sha256":"deb2428cde34b05beb147e8522aa112a98a7635e33925d38cf433c22ee9137e6"},{"vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","node_id":"54fbacd6-ebbc-5f01-9a32-2f34d7131c60","node_label":"Điều 4","chunk_id":"54fbacd6-ebbc-5f01-9a32-2f34d7131c60","evidence_start":3796,"evidence_end":4016,"evidence_text":"Điều 4. Yêu cầu chung\nTuân thủ các yêu cầu và tiêu chuẩn kỹ thuật về chữ ký số trên thông điệp dữ liệu dùng cho phần mềm ký số và phần mềm kiểm tra chữ ký số tại Phụ lục I ban hành kèm theo Thông tư này.\nĐiều 5. Yêu cầu ","evidence_sha256":"dffa8d083a0f6317442e99eb93e1affe049d5dd485fc169362628165a7fe19ee"}]}
+{
+  "cluster_id": "cluster_coarse_495",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Yêu cầu chung — 15/2025/tt-bkhcn, điều 4, 9",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Yêu cầu chung; thuộc văn bản về Yêu cầu kỹ thuật đối với phần mềm ký số, phần mềm kiểm tra chữ ký số và… (15/2025/TT-BKHCN). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 15/2025/TT-BKHCN, Điều 4, 9.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "54fbacd6-ebbc-5f01-9a32-2f34d7131c60",
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 3796,
+      "span_end_char": 4000
+    },
+    {
+      "node_id": "5e607a8b-2ec8-59c3-ae0d-098ef76f8c64",
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "label": "Điều 9",
+      "span_start_char": 12530,
+      "span_end_char": 13088
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ddb79aab-ffe5-5aed-9a89-51c1326fef65",
+      "canonical_name": "có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9daf6d57-6359-5041-b5e4-f1714fa8495b",
+      "canonical_name": "có trách nhiệm hướng dẫn thực hiện các nội dung của Thông tư này và công bố thông tin theo",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "node_id": "5e607a8b-2ec8-59c3-ae0d-098ef76f8c64",
+      "node_label": "Điều 9",
+      "chunk_id": "d8352795-cbc2-5d6e-830a-96edd82784cc",
+      "evidence_start": 12683,
+      "evidence_end": 12715,
+      "evidence_text": "theo quy định tại khoản 3 Điều 8",
+      "evidence_sha256": "deb2428cde34b05beb147e8522aa112a98a7635e33925d38cf433c22ee9137e6"
+    },
+    {
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "node_id": "54fbacd6-ebbc-5f01-9a32-2f34d7131c60",
+      "node_label": "Điều 4",
+      "chunk_id": "54fbacd6-ebbc-5f01-9a32-2f34d7131c60",
+      "evidence_start": 3796,
+      "evidence_end": 4016,
+      "evidence_text": "Điều 4. Yêu cầu chung\nTuân thủ các yêu cầu và tiêu chuẩn kỹ thuật về chữ ký số trên thông điệp dữ liệu dùng cho phần mềm ký số và phần mềm kiểm tra chữ ký số tại Phụ lục I ban hành kèm theo Thông tư này.\nĐiều 5. Yêu cầu ",
+      "evidence_sha256": "dffa8d083a0f6317442e99eb93e1affe049d5dd485fc169362628165a7fe19ee"
+    }
+  ],
+  "source_topic_name": "THÔNG TƯ SỐ 15/2025/TT-BKHCN QUY ĐỊNH YÊU CẦU KỸ THUẬT ĐỐI VỚI PHẦN MỀM KÝ SỐ, PHẦN MỀM KIỂM TRA CHỮ KÝ SỐ VÀ CỔNG KẾT NỐI DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG — Chương IV · có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th",
+  "topic_keywords": [
+    "Yêu cầu chung — 15/2025/tt-bkhcn, điều 4, 9",
+    "THÔNG TƯ SỐ 15/2025/TT-BKHCN QUY ĐỊNH YÊU CẦU KỸ THUẬT ĐỐI VỚI PHẦN MỀM KÝ SỐ, PHẦN MỀM KIỂM TRA CHỮ KÝ SỐ VÀ CỔNG KẾT NỐI DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ CÔNG CỘNG — Chương IV · có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th",
+    "có trách nhiệm công bố chứng thư chữ ký số liên quan đến Tổ chức cung cấp dịch vụ chứng th",
+    "có trách nhiệm hướng dẫn thực hiện các nội dung của Thông tư này và công bố thông tin theo"
+  ]
+}

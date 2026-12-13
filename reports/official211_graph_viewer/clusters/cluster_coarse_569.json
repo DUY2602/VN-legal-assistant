@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_569","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · Bộ Khoa học và Công nghệ","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ, Bộ Khoa học và Công nghệ.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"c58b8fad-b16c-5af6-8295-202243609a2c","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 1","span_start_char":702,"span_end_char":1212},{"node_id":"7e7a8b18-80dc-5b96-a4b8-71fda6e10f5a","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 2","span_start_char":1212,"span_end_char":2130}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":3},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":1},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":1}],"summary_points":[{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"c58b8fad-b16c-5af6-8295-202243609a2c","node_label":"Điều 1","chunk_id":"6d8a0eb6-6426-5670-a21f-f03fcdda8345","evidence_start":253,"evidence_end":307,"evidence_text":"Căn cứ Luật tổ chức Chính phủ ngày 19 tháng 6 năm 2015","evidence_sha256":"c400f8cfc471376fb515f229475a283209c5575f986cebbf529eafc6ef7bb60e"},{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"7e7a8b18-80dc-5b96-a4b8-71fda6e10f5a","node_label":"Điều 2","chunk_id":"d4a518f1-1381-5478-9ec9-f2e3b62bb45a","evidence_start":1415,"evidence_end":1441,"evidence_text":"xử phạt vi phạm hành chính","evidence_sha256":"960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_569",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Chính phủ và xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển…",
+  "naming_reason": "Chủ đề chính phủ; tiêu đề thành viên: Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển…; văn bản nguồn 51/2019/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c58b8fad-b16c-5af6-8295-202243609a2c",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 702,
+      "span_end_char": 1212
+    },
+    {
+      "node_id": "7e7a8b18-80dc-5b96-a4b8-71fda6e10f5a",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1212,
+      "span_end_char": 2130
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "c58b8fad-b16c-5af6-8295-202243609a2c",
+      "node_label": "Điều 1",
+      "chunk_id": "6d8a0eb6-6426-5670-a21f-f03fcdda8345",
+      "evidence_start": 253,
+      "evidence_end": 307,
+      "evidence_text": "Căn cứ Luật tổ chức Chính phủ ngày 19 tháng 6 năm 2015",
+      "evidence_sha256": "c400f8cfc471376fb515f229475a283209c5575f986cebbf529eafc6ef7bb60e"
+    },
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "7e7a8b18-80dc-5b96-a4b8-71fda6e10f5a",
+      "node_label": "Điều 2",
+      "chunk_id": "d4a518f1-1381-5478-9ec9-f2e3b62bb45a",
+      "evidence_start": 1415,
+      "evidence_end": 1441,
+      "evidence_text": "xử phạt vi phạm hành chính",
+      "evidence_sha256": "960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · Bộ Khoa học và Công nghệ",
+  "topic_keywords": [
+    "Chính phủ và xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển…",
+    "CHÍNH PHỦ · Bộ Khoa học và Công nghệ",
+    "CHÍNH PHỦ",
+    "Bộ Khoa học và Công nghệ",
+    "Doanh nghiệp"
+  ]
+}

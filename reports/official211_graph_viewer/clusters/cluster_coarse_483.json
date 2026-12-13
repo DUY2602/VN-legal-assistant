@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_483","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 1","span_start_char":751,"span_end_char":1234},{"node_id":"c0fa579a-bdb0-5a6c-9952-07eb79faff33","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 2","span_start_char":1234,"span_end_char":1445}],"key_entities":[],"summary_points":[{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b","node_label":"Điều 1","chunk_id":"38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b","evidence_start":751,"evidence_end":971,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử bao gồm chuyển đổi hình thức giữa văn bản giấy và thông điệp dữ liệu; hoạt động ","evidence_sha256":"ab83fa9e4a4e4ed28f9ce2c04ad0d62a966af2ed9b04aa8119ef8e3dc0cf1448"},{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"c0fa579a-bdb0-5a6c-9952-07eb79faff33","node_label":"Điều 2","chunk_id":"c0fa579a-bdb0-5a6c-9952-07eb79faff33","evidence_start":1234,"evidence_end":1454,"evidence_text":"Điều 2. Đối tượng áp dụng\nNghị định này áp dụng đối với cơ quan, tổ chức, cá nhân tham gia trực tiếp hoặc có liên quan đến giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử.\nĐiều 3. G","evidence_sha256":"7be01314b8d625deeb68bc6095cfc662a9f46d60514d884e86f6ff45c5b5a956"}]}
+{
+  "cluster_id": "cluster_coarse_483",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 483",
+  "naming_reason": "Rút từ tên văn bản nguồn: Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ… (137/2024/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 137/2024/NĐ-CP, Điều 1–2. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 751,
+      "span_end_char": 1234
+    },
+    {
+      "node_id": "c0fa579a-bdb0-5a6c-9952-07eb79faff33",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1234,
+      "span_end_char": 1445
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b",
+      "node_label": "Điều 1",
+      "chunk_id": "38f02cda-0dc8-5bf4-b08d-b57f8c6eb90b",
+      "evidence_start": 751,
+      "evidence_end": 971,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử bao gồm chuyển đổi hình thức giữa văn bản giấy và thông điệp dữ liệu; hoạt động ",
+      "evidence_sha256": "ab83fa9e4a4e4ed28f9ce2c04ad0d62a966af2ed9b04aa8119ef8e3dc0cf1448"
+    },
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "c0fa579a-bdb0-5a6c-9952-07eb79faff33",
+      "node_label": "Điều 2",
+      "chunk_id": "c0fa579a-bdb0-5a6c-9952-07eb79faff33",
+      "evidence_start": 1234,
+      "evidence_end": 1454,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nNghị định này áp dụng đối với cơ quan, tổ chức, cá nhân tham gia trực tiếp hoặc có liên quan đến giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử.\nĐiều 3. G",
+      "evidence_sha256": "7be01314b8d625deeb68bc6095cfc662a9f46d60514d884e86f6ff45c5b5a956"
+    }
+  ],
+  "source_topic_name": "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương I · Điều 1",
+  "topic_keywords": [
+    "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 483",
+    "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương I · Điều 1"
+  ]
+}

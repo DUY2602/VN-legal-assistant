@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_306","level":"shelf","parent_cluster_id":null,"topic_name":"nghề nghiệp · Điều 2","naming_reason":"Cụm từ ‘nghề nghiệp’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 2.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"f344169a-2a23-5dbf-8ce0-4f8c1460e123","vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","label":"Điều 2","span_start_char":2176,"span_end_char":3144},{"node_id":"9db25a11-f8c9-5e63-9abc-042d8297f0db","vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","label":"Điều 3","span_start_char":3144,"span_end_char":3730},{"node_id":"8202f419-7d4d-596a-a764-5dbdbe77eb80","vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","label":"Điều 4","span_start_char":3730,"span_end_char":4634}],"key_entities":[],"summary_points":[{"vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","node_id":"f344169a-2a23-5dbf-8ce0-4f8c1460e123","node_label":"Điều 2","chunk_id":"f344169a-2a23-5dbf-8ce0-4f8c1460e123","evidence_start":2176,"evidence_end":2396,"evidence_text":"Điều 2. Giải thích từ ngữ\nCác từ ngữ trong Thông tư này được hiểu như sau:\n1. Các ngành đào tạo về công nghệ thông tin, bao gồm: Sư phạm tin học, toán ứng dụng, toán tin, đảm bảo toán học cho máy tính và hệ thống tính to","evidence_sha256":"4b1df3eb1f119ce56f08e02239472a3399133e7b7519024935cf8ba76f2b0b15"},{"vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","node_id":"9db25a11-f8c9-5e63-9abc-042d8297f0db","node_label":"Điều 3","chunk_id":"9db25a11-f8c9-5e63-9abc-042d8297f0db","evidence_start":3144,"evidence_end":3364,"evidence_text":"Điều 3. Mã số các chức danh nghề nghiệp\n1. Chức danh nghề nghiệp viên chức chuyên ngành an toàn thông tin, bao gồm:\na) An toàn thông tin hạng I - Mã số V.11.05.09\nb) An toàn thông tin hạng II - Mã số V.11.05.10\nc) An toà","evidence_sha256":"f13b42334006c6a4801dc78f5c06881989ac269f96dafe8207f1a1f8995869a5"},{"vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","node_id":"8202f419-7d4d-596a-a764-5dbdbe77eb80","node_label":"Điều 4","chunk_id":"8202f419-7d4d-596a-a764-5dbdbe77eb80","evidence_start":3730,"evidence_end":3950,"evidence_text":"Điều 4. Tiêu chuẩn chung về đạo đức nghề nghiệp\n1. Chấp hành các chủ trương, đường lối, chính sách của Đảng, pháp luật của Nhà nước, các quy định của ngành và địa phương về thông tin và truyền thông.\n2. Trung thực, khách","evidence_sha256":"3c6a84b5487611c74b1d6086221ff16606ae2180b9aa3cdd220bc3594c4bb50e"}]}
+{
+  "cluster_id": "cluster_coarse_306",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tiêu chuẩn chung về đạo đức nghề nghiệp",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tiêu chuẩn chung về đạo đức nghề nghiệp; văn bản nguồn: 08/2022/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "f344169a-2a23-5dbf-8ce0-4f8c1460e123",
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 2176,
+      "span_end_char": 3144
+    },
+    {
+      "node_id": "9db25a11-f8c9-5e63-9abc-042d8297f0db",
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 3144,
+      "span_end_char": 3730
+    },
+    {
+      "node_id": "8202f419-7d4d-596a-a764-5dbdbe77eb80",
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 3730,
+      "span_end_char": 4634
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "node_id": "f344169a-2a23-5dbf-8ce0-4f8c1460e123",
+      "node_label": "Điều 2",
+      "chunk_id": "f344169a-2a23-5dbf-8ce0-4f8c1460e123",
+      "evidence_start": 2176,
+      "evidence_end": 2396,
+      "evidence_text": "Điều 2. Giải thích từ ngữ\nCác từ ngữ trong Thông tư này được hiểu như sau:\n1. Các ngành đào tạo về công nghệ thông tin, bao gồm: Sư phạm tin học, toán ứng dụng, toán tin, đảm bảo toán học cho máy tính và hệ thống tính to",
+      "evidence_sha256": "4b1df3eb1f119ce56f08e02239472a3399133e7b7519024935cf8ba76f2b0b15"
+    },
+    {
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "node_id": "9db25a11-f8c9-5e63-9abc-042d8297f0db",
+      "node_label": "Điều 3",
+      "chunk_id": "9db25a11-f8c9-5e63-9abc-042d8297f0db",
+      "evidence_start": 3144,
+      "evidence_end": 3364,
+      "evidence_text": "Điều 3. Mã số các chức danh nghề nghiệp\n1. Chức danh nghề nghiệp viên chức chuyên ngành an toàn thông tin, bao gồm:\na) An toàn thông tin hạng I - Mã số V.11.05.09\nb) An toàn thông tin hạng II - Mã số V.11.05.10\nc) An toà",
+      "evidence_sha256": "f13b42334006c6a4801dc78f5c06881989ac269f96dafe8207f1a1f8995869a5"
+    },
+    {
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "node_id": "8202f419-7d4d-596a-a764-5dbdbe77eb80",
+      "node_label": "Điều 4",
+      "chunk_id": "8202f419-7d4d-596a-a764-5dbdbe77eb80",
+      "evidence_start": 3730,
+      "evidence_end": 3950,
+      "evidence_text": "Điều 4. Tiêu chuẩn chung về đạo đức nghề nghiệp\n1. Chấp hành các chủ trương, đường lối, chính sách của Đảng, pháp luật của Nhà nước, các quy định của ngành và địa phương về thông tin và truyền thông.\n2. Trung thực, khách",
+      "evidence_sha256": "3c6a84b5487611c74b1d6086221ff16606ae2180b9aa3cdd220bc3594c4bb50e"
+    }
+  ],
+  "source_topic_name": "nghề nghiệp · Điều 2",
+  "topic_keywords": [
+    "Tiêu chuẩn chung về đạo đức nghề nghiệp",
+    "nghề nghiệp · Điều 2"
+  ]
+}

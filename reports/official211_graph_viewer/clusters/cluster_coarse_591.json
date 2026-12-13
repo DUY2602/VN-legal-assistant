@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_591","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"trọng tài · người đại diện","naming_reason":"Cụm từ ‘trọng tài’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘người đại diện’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"27cc348e-bcbd-51ac-9cc8-8c561cb5e3f0","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 42","span_start_char":31450,"span_end_char":33971},{"node_id":"1425240a-654a-5204-96fc-6f211970487e","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 46","span_start_char":38419,"span_end_char":40959}],"key_entities":[{"entity_id":"668354f8-7419-5b01-a26d-30f1b86f311e","canonical_name":"Trong trường hợp các thành viên còn lại của Hội đồng trọng tài không quyết định được hoặc nế","entity_type":"condition","count_in_cluster":2},{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":2},{"entity_id":"6a9f44ea-7ff7-50ac-ac12-74f4c50e9740","canonical_name":"trong trường hợp quy định tại khoản 3 và khoản 4 Điều này là quyết định cuối cùng","entity_type":"condition","count_in_cluster":1},{"entity_id":"1a94dfd2-ea9a-5386-a84a-21e7d5cb1a4b","canonical_name":"Trong trường hợp Trọng tài viên vì sự kiện bất khả kháng hoặc trở ngại khách quan mà không t","entity_type":"condition","count_in_cluster":1},{"entity_id":"1b283cde-7a61-56d4-ac39-c4663c434a15","canonical_name":"trừ trường hợp được các bên chấp thuận bằng văn bản","entity_type":"condition","count_in_cluster":1},{"entity_id":"241c5de9-6364-50af-a9e4-0ab377bdf1b0","canonical_name":"trong thời hạn 15 ngày, kể từ ngày nhận được yêu cầu của một h","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"1425240a-654a-5204-96fc-6f211970487e","node_label":"Điều 46","chunk_id":"2e521b5d-cbfe-5cc5-a8c7-1cb35f02187b","evidence_start":39280,"evidence_end":39371,"evidence_text":"Trong trường hợp Hội đồng trọng tài, một hoặc các bên đã áp dụng các biện pháp cần thiết để","evidence_sha256":"1fb0df763c196122450e24e2b3ffc0f7483ea8b7e26fd153159506d5107a1426"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"27cc348e-bcbd-51ac-9cc8-8c561cb5e3f0","node_label":"Điều 42","chunk_id":"f44d0ba6-b2be-597c-b4b2-8ed1e69c2be6","evidence_start":32555,"evidence_end":32647,"evidence_text":"Trong trường hợp các thành viên còn lại của Hội đồng trọng tài không quyết định được hoặc nế","evidence_sha256":"9265c14545a3d74905abc4f2a07f0e8b4bf2ee09bb585e1f0671f2a468d6e3e6"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_591",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Trọng tài và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: trọng tài; người đại diện. Văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "27cc348e-bcbd-51ac-9cc8-8c561cb5e3f0",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 42",
+      "span_start_char": 31450,
+      "span_end_char": 33971
+    },
+    {
+      "node_id": "1425240a-654a-5204-96fc-6f211970487e",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 46",
+      "span_start_char": 38419,
+      "span_end_char": 40959
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "668354f8-7419-5b01-a26d-30f1b86f311e",
+      "canonical_name": "Trong trường hợp các thành viên còn lại của Hội đồng trọng tài không quyết định được hoặc nế",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "6a9f44ea-7ff7-50ac-ac12-74f4c50e9740",
+      "canonical_name": "trong trường hợp quy định tại khoản 3 và khoản 4 Điều này là quyết định cuối cùng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1a94dfd2-ea9a-5386-a84a-21e7d5cb1a4b",
+      "canonical_name": "Trong trường hợp Trọng tài viên vì sự kiện bất khả kháng hoặc trở ngại khách quan mà không t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1b283cde-7a61-56d4-ac39-c4663c434a15",
+      "canonical_name": "trừ trường hợp được các bên chấp thuận bằng văn bản",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "241c5de9-6364-50af-a9e4-0ab377bdf1b0",
+      "canonical_name": "trong thời hạn 15 ngày, kể từ ngày nhận được yêu cầu của một h",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "1425240a-654a-5204-96fc-6f211970487e",
+      "node_label": "Điều 46",
+      "chunk_id": "2e521b5d-cbfe-5cc5-a8c7-1cb35f02187b",
+      "evidence_start": 39280,
+      "evidence_end": 39371,
+      "evidence_text": "Trong trường hợp Hội đồng trọng tài, một hoặc các bên đã áp dụng các biện pháp cần thiết để",
+      "evidence_sha256": "1fb0df763c196122450e24e2b3ffc0f7483ea8b7e26fd153159506d5107a1426"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "27cc348e-bcbd-51ac-9cc8-8c561cb5e3f0",
+      "node_label": "Điều 42",
+      "chunk_id": "f44d0ba6-b2be-597c-b4b2-8ed1e69c2be6",
+      "evidence_start": 32555,
+      "evidence_end": 32647,
+      "evidence_text": "Trong trường hợp các thành viên còn lại của Hội đồng trọng tài không quyết định được hoặc nế",
+      "evidence_sha256": "9265c14545a3d74905abc4f2a07f0e8b4bf2ee09bb585e1f0671f2a468d6e3e6"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "trọng tài · người đại diện",
+  "topic_keywords": [
+    "Trọng tài và người đại diện",
+    "trọng tài · người đại diện",
+    "Trong trường hợp các thành viên còn lại của Hội đồng trọng tài không quyết định được hoặc nế",
+    "người đại diện",
+    "trong trường hợp quy định tại khoản 3 và khoản 4 Điều này là quyết định cuối cùng",
+    "Trong trường hợp Trọng tài viên vì sự kiện bất khả kháng hoặc trở ngại khách quan mà không t",
+    "trừ trường hợp được các bên chấp thuận bằng văn bản",
+    "trong thời hạn 15 ngày, kể từ ngày nhận được yêu cầu của một h"
+  ]
+}

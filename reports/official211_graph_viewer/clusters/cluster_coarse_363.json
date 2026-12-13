@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_363","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"quy định · trừ trường hợp hướng dẫn tại khoản 3 Điều này","naming_reason":"Cụm từ ‘quy định’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘trừ trường hợp hướng dẫn tại khoản 3 Điều này’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"c106d150-7724-5724-9df0-60b3731a287d","vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","label":"Điều 2","span_start_char":828,"span_end_char":5887},{"node_id":"eeb85b16-0924-55b1-933c-27fdc7cc977d","vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","label":"Điều 3","span_start_char":5887,"span_end_char":8459},{"node_id":"7d492272-79aa-52b5-94da-e5c218adb671","vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","label":"Điều 12","span_start_char":30595,"span_end_char":33119}],"key_entities":[{"entity_id":"61d0d164-d2e9-5521-bf1b-82e02b643e96","canonical_name":"Trong trường hợp này, khi nhận được đơn khởi kiện Tòa án phải trả lại đơn khởi kiện, nếu đã","entity_type":"condition","count_in_cluster":1},{"entity_id":"480d3c30-f5a5-5c5c-9ab5-c46c245cb3cf","canonical_name":"trừ trường hợp các bên có thoả thuận khác hoặc pháp luật có quy định khác","entity_type":"condition","count_in_cluster":1},{"entity_id":"545f896f-d2a8-5656-b03e-7e1b369317c4","canonical_name":"trừ trường hợp hướng dẫn tại khoản 3 Điều này","entity_type":"condition","count_in_cluster":1},{"entity_id":"86b4fe48-c74c-5f10-8987-86148d5824a7","canonical_name":"trừ trường hợp Tòa án thụ lý vụ tranh chấp trước khi có yêu cầu Trọng tài giải quyết tranh","entity_type":"condition","count_in_cluster":1},{"entity_id":"3d046dff-582b-571f-86f2-ff0a0df84084","canonical_name":"Trong thời hạn 05 ngày làm việc kể từ ngày nhận được đơn khởi kiện mà T","entity_type":"deadline","count_in_cluster":1},{"entity_id":"b4646a13-7932-5ebb-ac4d-050c6f089f27","canonical_name":"Trong trường hợp này thì Tòa án cần thu thập chứng cứ để chứng minh người xác lập thoả thuận","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","node_id":"eeb85b16-0924-55b1-933c-27fdc7cc977d","node_label":"Điều 3","chunk_id":"76b3ae86-e68e-538a-89f2-33ed855adf11","evidence_start":5924,"evidence_end":5943,"evidence_text":"quy định tại Điều 6","evidence_sha256":"24e4f7fe8095981f2b561d60025d8d713d55bcae996d29f527ce99b5bd1eea3d"},{"vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","node_id":"c106d150-7724-5724-9df0-60b3731a287d","node_label":"Điều 2","chunk_id":"5b503583-0afc-53df-b68a-e8adcc3e3dca","evidence_start":978,"evidence_end":997,"evidence_text":"quy định tại Điều 2","evidence_sha256":"59ce381a54d73a71f6478c73dd2d870807fa7e772b5aae0a75e418c88a7876b2"},{"vbpl_id":"126384","so_ky_hieu":"01/2014/NQ-HĐTP","node_id":"7d492272-79aa-52b5-94da-e5c218adb671","node_label":"Điều 12","chunk_id":"dbdaeaf1-86f0-5d2e-b116-b5eefbdec135","evidence_start":30699,"evidence_end":30719,"evidence_text":"quy định tại Điều 53","evidence_sha256":"760c91b6033d0826e736e28155d8df508f9f08c7ff5d668e59705967bac59ca2"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_363",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thoả thuận trọng tài vô hiệu quy định tại điều 6 và điều 18 luật tttm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thoả thuận trọng tài vô hiệu quy định tại Điều 6 và Điều 18 Luật TTTM; văn bản nguồn: 01/2014/NQ-HĐTP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c106d150-7724-5724-9df0-60b3731a287d",
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "label": "Điều 2",
+      "span_start_char": 828,
+      "span_end_char": 5887
+    },
+    {
+      "node_id": "eeb85b16-0924-55b1-933c-27fdc7cc977d",
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "label": "Điều 3",
+      "span_start_char": 5887,
+      "span_end_char": 8459
+    },
+    {
+      "node_id": "7d492272-79aa-52b5-94da-e5c218adb671",
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "label": "Điều 12",
+      "span_start_char": 30595,
+      "span_end_char": 33119
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "61d0d164-d2e9-5521-bf1b-82e02b643e96",
+      "canonical_name": "Trong trường hợp này, khi nhận được đơn khởi kiện Tòa án phải trả lại đơn khởi kiện, nếu đã",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "480d3c30-f5a5-5c5c-9ab5-c46c245cb3cf",
+      "canonical_name": "trừ trường hợp các bên có thoả thuận khác hoặc pháp luật có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "545f896f-d2a8-5656-b03e-7e1b369317c4",
+      "canonical_name": "trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "86b4fe48-c74c-5f10-8987-86148d5824a7",
+      "canonical_name": "trừ trường hợp Tòa án thụ lý vụ tranh chấp trước khi có yêu cầu Trọng tài giải quyết tranh",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3d046dff-582b-571f-86f2-ff0a0df84084",
+      "canonical_name": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được đơn khởi kiện mà T",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b4646a13-7932-5ebb-ac4d-050c6f089f27",
+      "canonical_name": "Trong trường hợp này thì Tòa án cần thu thập chứng cứ để chứng minh người xác lập thoả thuận",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "node_id": "eeb85b16-0924-55b1-933c-27fdc7cc977d",
+      "node_label": "Điều 3",
+      "chunk_id": "76b3ae86-e68e-538a-89f2-33ed855adf11",
+      "evidence_start": 5924,
+      "evidence_end": 5943,
+      "evidence_text": "quy định tại Điều 6",
+      "evidence_sha256": "24e4f7fe8095981f2b561d60025d8d713d55bcae996d29f527ce99b5bd1eea3d"
+    },
+    {
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "node_id": "c106d150-7724-5724-9df0-60b3731a287d",
+      "node_label": "Điều 2",
+      "chunk_id": "5b503583-0afc-53df-b68a-e8adcc3e3dca",
+      "evidence_start": 978,
+      "evidence_end": 997,
+      "evidence_text": "quy định tại Điều 2",
+      "evidence_sha256": "59ce381a54d73a71f6478c73dd2d870807fa7e772b5aae0a75e418c88a7876b2"
+    },
+    {
+      "vbpl_id": "126384",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "node_id": "7d492272-79aa-52b5-94da-e5c218adb671",
+      "node_label": "Điều 12",
+      "chunk_id": "dbdaeaf1-86f0-5d2e-b116-b5eefbdec135",
+      "evidence_start": 30699,
+      "evidence_end": 30719,
+      "evidence_text": "quy định tại Điều 53",
+      "evidence_sha256": "760c91b6033d0826e736e28155d8df508f9f08c7ff5d668e59705967bac59ca2"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "quy định · trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+  "topic_keywords": [
+    "Thoả thuận trọng tài vô hiệu quy định tại điều 6 và điều 18 luật tttm",
+    "quy định · trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+    "Trong trường hợp này, khi nhận được đơn khởi kiện Tòa án phải trả lại đơn khởi kiện, nếu đã",
+    "trừ trường hợp các bên có thoả thuận khác hoặc pháp luật có quy định khác",
+    "trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+    "trừ trường hợp Tòa án thụ lý vụ tranh chấp trước khi có yêu cầu Trọng tài giải quyết tranh",
+    "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được đơn khởi kiện mà T",
+    "Trong trường hợp này thì Tòa án cần thu thập chứng cứ để chứng minh người xác lập thoả thuận"
+  ]
+}

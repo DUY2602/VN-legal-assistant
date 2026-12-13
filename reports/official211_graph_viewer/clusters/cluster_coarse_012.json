@@ -1,1 +1,931 @@
-{"cluster_id":"cluster_coarse_012","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"tổ chức · Bộ Thông tin và Truyền thông","naming_reason":"Cụm từ ‘tổ chức’ lặp trong tiêu đề Điều của 20 thành viên; nhãn phụ ‘Bộ Thông tin và Truyền thông’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":["1. Bản quyền / SHTT / phần mềm"],"member_count":104,"member_articles":[{"node_id":"6837bb5c-8fec-58c8-a7e7-d9be634f6ccb","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 2","span_start_char":1466,"span_end_char":2144},{"node_id":"4d24d7a6-1a0c-5f85-a87a-d443e3345620","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 3","span_start_char":2144,"span_end_char":2831},{"node_id":"d35fa207-190b-593b-9498-16937ad22505","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 9","span_start_char":7249,"span_end_char":8415},{"node_id":"903fb8d4-48f8-5941-803a-2fe43ab9d4ed","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 12","span_start_char":10089,"span_end_char":10863},{"node_id":"42abbf44-94fc-5c16-a4d1-e948849a7d57","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 13","span_start_char":10863,"span_end_char":11288},{"node_id":"dc223ce4-0f2e-5063-a70a-5568e6c30203","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Phần mở đầu","span_start_char":0,"span_end_char":13412},{"node_id":"584e1679-72ae-5a13-a3c4-94ed4ff1b2f6","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 25","span_start_char":24341,"span_end_char":25041},{"node_id":"44f27a16-5c8a-5d56-8eef-54cac07a2287","vbpl_id":"170010","so_ky_hieu":"11/2024/TT-BTTTT","label":"Điều 1","span_start_char":3755,"span_end_char":4497},{"node_id":"6d51fb12-b816-576b-a6e4-8a64af69c098","vbpl_id":"170010","so_ky_hieu":"11/2024/TT-BTTTT","label":"Điều 3","span_start_char":11932,"span_end_char":14568},{"node_id":"bf171358-757c-5f5f-a56e-ce333c8aeb9b","vbpl_id":"170010","so_ky_hieu":"11/2024/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":3755},{"node_id":"8d505d44-c14f-53da-a9e9-605c01ddfa17","vbpl_id":"146205","so_ky_hieu":"22/2020/TT-BTTTT","label":"Điều 10","span_start_char":9624,"span_end_char":10803},{"node_id":"74553b47-ecba-518b-a7c4-b0ab352fc844","vbpl_id":"9048b740-541f-11f1-b175-1fe27ccb5c48","so_ky_hieu":"48/2026/TT-BCA","label":"Điều 2","span_start_char":1307,"span_end_char":1938},{"node_id":"167777fb-345b-5801-80eb-a073f5aacd22","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Điều 13","span_start_char":15980,"span_end_char":16877},{"node_id":"6e27601b-b684-5f39-917e-ee3e852e1c54","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Điều 14","span_start_char":16877,"span_end_char":18022},{"node_id":"b4334abf-58a8-59fe-ab83-1e7182b2528e","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"PHỤ LỤC SỐ","span_start_char":55384,"span_end_char":58850},{"node_id":"2edf9e73-57c8-524d-a4f0-ad1584459f6c","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":1222},{"node_id":"371fe799-3dba-564c-bc31-af5f5dc6a5e3","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 50","span_start_char":42352,"span_end_char":44051},{"node_id":"afdc02eb-2018-5c11-98fd-09c0fdd1c476","vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","label":"Điều 1","span_start_char":1657,"span_end_char":2176},{"node_id":"43e27981-ee81-5015-9b86-1a0bdbf14457","vbpl_id":"155189","so_ky_hieu":"08/2022/TT-BTTTT","label":"Điều 16","span_start_char":38218,"span_end_char":38920},{"node_id":"21c6e1f2-0b2d-50e1-9dab-c2edbe38f485","vbpl_id":"146204","so_ky_hieu":"10/2020/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":2158},{"node_id":"9104b9bb-0281-5036-b7eb-2569558b70e5","vbpl_id":"146204","so_ky_hieu":"10/2020/TT-BTTTT","label":"Phần mở đầu","span_start_char":13652,"span_end_char":18993},{"node_id":"b637abfa-c52c-5145-9a93-79689bb06959","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Điều 9","span_start_char":14755,"span_end_char":15377},{"node_id":"d91bd403-4038-5913-8be8-517f90733bcd","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Điều 10","span_start_char":15377,"span_end_char":16109},{"node_id":"c048d574-6555-5ea7-8739-64a817ad76b0","vbpl_id":"147157","so_ky_hieu":"16/2019/TT-BTTTT","label":"Điều 3","span_start_char":1834,"span_end_char":2701},{"node_id":"bd992aef-52c3-5e96-9ee1-ae1becc0eadc","vbpl_id":"147157","so_ky_hieu":"16/2019/TT-BTTTT","label":"Điều 4","span_start_char":2701,"span_end_char":4025},{"node_id":"d2a7f9b4-90c8-5fae-922f-29bf7779762d","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Điều 20","span_start_char":28390,"span_end_char":30415},{"node_id":"bf0097b7-fac9-5bed-a5ac-d751b29683ed","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Điều 49","span_start_char":70050,"span_end_char":70422},{"node_id":"017200a9-3964-51bb-bafc-b27e03c91668","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Điều 55","span_start_char":78326,"span_end_char":79399},{"node_id":"fc399764-970c-50ce-a7a2-018e85ca8b6e","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Điều 59","span_start_char":84005,"span_end_char":85512},{"node_id":"e9084c31-5f08-546e-b5b7-133a9d9f2f72","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Điều 64","span_start_char":89501,"span_end_char":90192},{"node_id":"837bdc6b-1c84-5f4d-8e31-1473e26accca","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Phần mở đầu","span_start_char":18039,"span_end_char":22327},{"node_id":"58fdfe51-daa6-5e69-9f6e-534b3d3171cb","vbpl_id":"137479","so_ky_hieu":"11/2018/TT-BTTTT","label":"Điều 3","span_start_char":3237,"span_end_char":3648},{"node_id":"d6f4b034-84f6-5375-9a73-e1e1c12fae7f","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 5","span_start_char":6663,"span_end_char":7504},{"node_id":"ae550e8f-3c4e-5c20-9cc4-00175b4b2ba8","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 11","span_start_char":11195,"span_end_char":11516},{"node_id":"772f39ef-f88c-5443-9f03-a6f9abd501d9","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 17","span_start_char":18997,"span_end_char":20137},{"node_id":"0eb67a93-7d9b-59ff-b080-8d71a3c8ef48","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 20","span_start_char":22609,"span_end_char":23065},{"node_id":"bfdb9bb8-ed09-57d9-a828-3e1bb4635f35","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 39","span_start_char":43709,"span_end_char":44670},{"node_id":"f2862f1c-76fd-5274-bc91-cf63067e79aa","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 42","span_start_char":45879,"span_end_char":51707},{"node_id":"ed0a4991-261c-599b-b011-93d9576f826b","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 48","span_start_char":54847,"span_end_char":55517},{"node_id":"3193a6a3-28f0-5044-95c6-c1ae8651c493","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 49","span_start_char":55517,"span_end_char":56687},{"node_id":"d8586bcf-7468-575e-b0b8-75dc6912d7a6","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 50","span_start_char":56687,"span_end_char":57045},{"node_id":"3323b63d-1a79-57bb-8edd-66f7e0487e88","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 52","span_start_char":57552,"span_end_char":59351},{"node_id":"9b0bec94-f143-5215-b4f5-c734a4fda34f","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 54","span_start_char":60934,"span_end_char":61956},{"node_id":"1ae74e0c-2f9c-535d-b285-b04713e6e6a9","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 77","span_start_char":85723,"span_end_char":86275},{"node_id":"481fcce1-4ed4-5daf-a4c0-37c36122c03a","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 07","span_start_char":104723,"span_end_char":106410},{"node_id":"2a6f0deb-8fe2-5ee9-8374-dff89fd1d750","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 08","span_start_char":106410,"span_end_char":108137},{"node_id":"8a646464-d8f5-581e-b96f-61aa51c550c0","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 10","span_start_char":110164,"span_end_char":112161},{"node_id":"1c44b7ef-3426-5c68-8aee-b4f4e03c2082","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 11","span_start_char":112161,"span_end_char":113924},{"node_id":"06be7b01-2b33-563c-b6fe-97bc6dc2aa9d","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 12","span_start_char":113924,"span_end_char":115634},{"node_id":"498eb188-b0a3-5ce4-ae07-4ff68f65e397","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 10","span_start_char":12863,"span_end_char":14483},{"node_id":"dabb33ee-642e-5195-8d36-7600a9420a08","vbpl_id":"126906","so_ky_hieu":"41/2017/TT-BTTTT","label":"Điều 17","span_start_char":14116,"span_end_char":14743},{"node_id":"04413269-b6a1-5664-a13f-1b5bd96a5f51","vbpl_id":"113460","so_ky_hieu":"17/2016/TTLT-BGDĐT-BTTTT","label":"Điều 1","span_start_char":1689,"span_end_char":1996},{"node_id":"c2e70a46-aaf9-5ed8-a613-33f31eeeadcb","vbpl_id":"113460","so_ky_hieu":"17/2016/TTLT-BGDĐT-BTTTT","label":"Điều 18","span_start_char":21762,"span_end_char":22346},{"node_id":"fcb5c7f5-10b0-5725-9c25-2d9875f623d4","vbpl_id":"113460","so_ky_hieu":"17/2016/TTLT-BGDĐT-BTTTT","label":"Điều 20","span_start_char":22944,"span_end_char":23489},{"node_id":"5f6982e3-8512-5593-9324-0a7566b3d810","vbpl_id":"113460","so_ky_hieu":"17/2016/TTLT-BGDĐT-BTTTT","label":"Điều 24","span_start_char":28864,"span_end_char":29722},{"node_id":"4ea1b2f1-8808-5bdd-9a14-a13749b453aa","vbpl_id":"113460","so_ky_hieu":"17/2016/TTLT-BGDĐT-BTTTT","label":"Phần mở đầu","span_start_char":29722,"span_end_char":31484},{"node_id":"e0a1a6a9-2734-52bb-986a-7cb2b4f725ae","vbpl_id":"150226","so_ky_hieu":"58/2015/TT-BTNMT","label":"Điều 6","span_start_char":11622,"span_end_char":13618},{"node_id":"8e324306-3b33-5bfa-8d46-7bd0452b2b31","vbpl_id":"92668","so_ky_hieu":"31/2015/TT-BTTTT","label":"Điều 4","span_start_char":4005,"span_end_char":5598},{"node_id":"dc96806d-7387-530b-be9c-b6a4e94fa23d","vbpl_id":"92668","so_ky_hieu":"31/2015/TT-BTTTT","label":"Điều 6","span_start_char":6721,"span_end_char":8318},{"node_id":"bb53103d-6067-5951-b767-39ac6d7870a2","vbpl_id":"92668","so_ky_hieu":"31/2015/TT-BTTTT","label":"Điều 8","span_start_char":9023,"span_end_char":9309},{"node_id":"b7916bbf-8171-56c1-9d46-fb23bef2bbe7","vbpl_id":"92668","so_ky_hieu":"31/2015/TT-BTTTT","label":"Điều 9","span_start_char":9309,"span_end_char":9677},{"node_id":"a560d578-9673-5c5b-aeae-3b6859a80f70","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 4","span_start_char":1812,"span_end_char":2034},{"node_id":"59551a0e-00c9-5cb0-a1e6-35fd9fce4ea5","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 8","span_start_char":4210,"span_end_char":4999},{"node_id":"0782d5c3-746e-577c-b5fb-45eca93fe524","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 9","span_start_char":4999,"span_end_char":5749},{"node_id":"37dc58bd-78ae-5d5b-965d-80b669ad1505","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":5749},{"node_id":"0df795f3-075e-57b8-b888-7f9097f1b815","vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","label":"Điều 1","span_start_char":1636,"span_end_char":2397},{"node_id":"eea4519e-61fa-52c5-a6b1-65ff1922b5e4","vbpl_id":"168852","so_ky_hieu":"19/2012/TTLT-BTC-BKHĐT-BTTTT","label":"Điều 11","span_start_char":43476,"span_end_char":44318},{"node_id":"d18f8401-1c7f-5e91-a212-324d3bc9bc52","vbpl_id":"27487","so_ky_hieu":"19/2012/TTLT-BTC-BKH&ĐT-BTTTT","label":"Điều 1","span_start_char":1638,"span_end_char":2399},{"node_id":"d25adf03-ae3c-53b6-b659-d8c76d56813f","vbpl_id":"27487","so_ky_hieu":"19/2012/TTLT-BTC-BKH&ĐT-BTTTT","label":"Điều 11","span_start_char":43491,"span_end_char":44333},{"node_id":"f392e3fe-3e35-53eb-839e-9e3852596b1a","vbpl_id":"27487","so_ky_hieu":"19/2012/TTLT-BTC-BKH&ĐT-BTTTT","label":"Điều 12","span_start_char":44362,"span_end_char":45037},{"node_id":"7382ffa6-4e4b-5f1e-8466-8ec1b35c42a9","vbpl_id":"110240","so_ky_hieu":"19/2012/TTLT-BTC - BKH&ĐT-BTTTT","label":"Điều 11","span_start_char":43006,"span_end_char":43848},{"node_id":"4edd74f2-a0ed-59bc-bb09-39bd4efc0afb","vbpl_id":"110240","so_ky_hieu":"19/2012/TTLT-BTC - BKH&ĐT-BTTTT","label":"Điều 12","span_start_char":43877,"span_end_char":44525},{"node_id":"77fce156-6b67-59ff-a0e3-49f778946724","vbpl_id":"110240","so_ky_hieu":"19/2012/TTLT-BTC - BKH&ĐT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":44525},{"node_id":"020f8ba9-f1f9-570a-87ad-2e8c62f66c90","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 1","span_start_char":1375,"span_end_char":2341},{"node_id":"f011cb58-ee3c-5902-86e8-eedf3a9c9300","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 2","span_start_char":2341,"span_end_char":4068},{"node_id":"9cb100cd-ab46-5f0e-9142-3c48bb7f6738","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 6","span_start_char":5613,"span_end_char":6828},{"node_id":"38a0b613-be6b-5c49-b516-8c51149c4129","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 27","span_start_char":22138,"span_end_char":24399},{"node_id":"85a3289b-821c-5887-817d-798a6cd09062","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 28","span_start_char":24399,"span_end_char":25171},{"node_id":"59937e06-a05a-55a9-8fcd-c32c0c149318","vbpl_id":"26527","so_ky_hieu":"08/2011/TT-BTTTT","label":"Điều 3","span_start_char":11295,"span_end_char":11590},{"node_id":"f29935f8-ec12-5436-b61c-94941576e4ae","vbpl_id":"26527","so_ky_hieu":"08/2011/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":10903},{"node_id":"8688febf-a026-5bfa-ba52-6bb78965071e","vbpl_id":"26527","so_ky_hieu":"08/2011/TT-BTTTT","label":"Phần mở đầu","span_start_char":10903,"span_end_char":11590},{"node_id":"e1d79486-b8d9-5432-9685-3c698c1006d2","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 1","span_start_char":880,"span_end_char":1408},{"node_id":"c3beefac-7639-5d40-b444-72ebeb453c54","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 9","span_start_char":8433,"span_end_char":9055},{"node_id":"c57ef200-4496-527e-bbde-c6667266a83b","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 11","span_start_char":9491,"span_end_char":10484},{"node_id":"7de1507a-9477-5292-9101-b3111e203823","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 13","span_start_char":11749,"span_end_char":12303},{"node_id":"42d90809-102b-5efb-9526-cdbcf8b3019d","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 15","span_start_char":13196,"span_end_char":14236},{"node_id":"2fef4281-b25c-597e-bc4f-da3a8ba7ad7a","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Điều 18","span_start_char":15004,"span_end_char":15274},{"node_id":"3e6082ec-d623-571d-893f-06bcafb63cbf","vbpl_id":"26150","so_ky_hieu":"06/2011/TT-BTTTT","label":"Phần mở đầu","span_start_char":1408,"span_end_char":15274},{"node_id":"996dec97-f70f-529c-a9dc-19f7e9d97cbc","vbpl_id":"25768","so_ky_hieu":"142/2010/TTLT-BTC-BTTTT","label":"Điều 1","span_start_char":1529,"span_end_char":2201},{"node_id":"f3bd624f-8284-51e1-a11b-7c810f36e7ff","vbpl_id":"25768","so_ky_hieu":"142/2010/TTLT-BTC-BTTTT","label":"Điều 5","span_start_char":21151,"span_end_char":22935},{"node_id":"8f16445d-786c-50cd-8468-c4209d3a0a8e","vbpl_id":"25768","so_ky_hieu":"142/2010/TTLT-BTC-BTTTT","label":"Điều 6","span_start_char":22935,"span_end_char":23560},{"node_id":"45cedbf1-3ca2-585b-aaca-920ba297521a","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 8","span_start_char":12087,"span_end_char":15028},{"node_id":"a6e4f483-4445-51f8-87d8-6456993b8936","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 9","span_start_char":15057,"span_end_char":15531},{"node_id":"a243eb95-5f94-5cea-98b8-07119b575b20","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":15531},{"node_id":"0adc0f08-81e8-5d3a-af66-c112562a1de8","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 1","span_start_char":830,"span_end_char":1432},{"node_id":"9e9b6225-2b02-593f-82e0-3e3cd44c2c4a","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 4","span_start_char":3716,"span_end_char":4494},{"node_id":"054a02ad-f659-50c6-9f78-696f8876af70","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 6","span_start_char":5207,"span_end_char":5976},{"node_id":"8a4cb571-3dbc-53d3-9275-bdd4e2dcd43e","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 7","span_start_char":5976,"span_end_char":7452},{"node_id":"7e554b1c-fb27-5a62-9762-0d6a98a9c50e","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 8","span_start_char":7477,"span_end_char":8841},{"node_id":"3e6f2963-d5c5-5199-82c0-f30be0049a8f","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 9","span_start_char":8841,"span_end_char":10167},{"node_id":"4e142e35-7a11-5dc2-a631-00326d91f251","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 11","span_start_char":12092,"span_end_char":13075},{"node_id":"1c08f733-3fc1-51f0-9c66-519a3b1dae77","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 12","span_start_char":13075,"span_end_char":14523},{"node_id":"109f5b64-b17f-5990-802c-89650f4c1b66","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 13","span_start_char":14523,"span_end_char":15897},{"node_id":"70e380f2-46c0-5699-ae75-1a9d861ea41e","vbpl_id":"26001","so_ky_hieu":"37/2009/TT-BTTTT","label":"Điều 16","span_start_char":17019,"span_end_char":17342}],"key_entities":[{"entity_id":"1cff9e1b-4766-525b-9ab6-ef7400aba88b","canonical_name":"Bộ Thông tin và Truyền thông","entity_type":"authority","count_in_cluster":273},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":100},{"entity_id":"93fd6f2b-1e18-5aa0-8209-4e20f557225f","canonical_name":"Bộ Tài chính","entity_type":"authority","count_in_cluster":25},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":17},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":16},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":14}],"summary_points":[{"vbpl_id":"26527","so_ky_hieu":"08/2011/TT-BTTTT","node_id":"f29935f8-ec12-5436-b61c-94941576e4ae","node_label":"Phần mở đầu","chunk_id":"cd5c6e6f-45ef-55aa-b014-f2e7605d9c5f","evidence_start":155,"evidence_end":213,"evidence_text":"Sửa đổi, bổ sung một số điều của thông tư 37/2009/TT-BTTTT","evidence_sha256":"71048c0a1a5f6369a3acc618d3d9944a64df0e067323304d14d5a06a286988a6"},{"vbpl_id":"170010","so_ky_hieu":"11/2024/TT-BTTTT","node_id":"bf171358-757c-5f5f-a56e-ce333c8aeb9b","node_label":"Phần mở đầu","chunk_id":"7c70ec1b-9935-527d-a002-0bad6d3b243d","evidence_start":155,"evidence_end":216,"evidence_text":"Sửa đổi, bổ sung một số điều của Thông tư số 03/2015/TT-BTTTT","evidence_sha256":"918453ce880f592043542135912b33cb96feb8ba8e9e3d59a68a0696de14fc7a"},{"vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","node_id":"dc223ce4-0f2e-5063-a70a-5568e6c30203","node_label":"Phần mở đầu","chunk_id":"e7425d7e-94ff-5008-b368-aa6471799f7b","evidence_start":285,"evidence_end":385,"evidence_text":"Căn cứ Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hà","evidence_sha256":"e8a95443aac8b8214faf7f0aa43b79a20fa292c78b5b1a6af3e0eab3972e9a61"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_012",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký",
+  "naming_reason": "Tên khái quát từ tiêu đề điều khoản, chủ đề thành viên và văn bản nguồn chiếm ưu thế.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "1. Bản quyền / SHTT / phần mềm"
+  ],
+  "member_count": 104,
+  "member_articles": [
+    {
+      "node_id": "6837bb5c-8fec-58c8-a7e7-d9be634f6ccb",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1466,
+      "span_end_char": 2144
+    },
+    {
+      "node_id": "4d24d7a6-1a0c-5f85-a87a-d443e3345620",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 3",
+      "span_start_char": 2144,
+      "span_end_char": 2831
+    },
+    {
+      "node_id": "d35fa207-190b-593b-9498-16937ad22505",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 9",
+      "span_start_char": 7249,
+      "span_end_char": 8415
+    },
+    {
+      "node_id": "903fb8d4-48f8-5941-803a-2fe43ab9d4ed",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 12",
+      "span_start_char": 10089,
+      "span_end_char": 10863
+    },
+    {
+      "node_id": "42abbf44-94fc-5c16-a4d1-e948849a7d57",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 13",
+      "span_start_char": 10863,
+      "span_end_char": 11288
+    },
+    {
+      "node_id": "dc223ce4-0f2e-5063-a70a-5568e6c30203",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 13412
+    },
+    {
+      "node_id": "584e1679-72ae-5a13-a3c4-94ed4ff1b2f6",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 25",
+      "span_start_char": 24341,
+      "span_end_char": 25041
+    },
+    {
+      "node_id": "44f27a16-5c8a-5d56-8eef-54cac07a2287",
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 3755,
+      "span_end_char": 4497
+    },
+    {
+      "node_id": "6d51fb12-b816-576b-a6e4-8a64af69c098",
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 11932,
+      "span_end_char": 14568
+    },
+    {
+      "node_id": "bf171358-757c-5f5f-a56e-ce333c8aeb9b",
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 3755
+    },
+    {
+      "node_id": "8d505d44-c14f-53da-a9e9-605c01ddfa17",
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "label": "Điều 10",
+      "span_start_char": 9624,
+      "span_end_char": 10803
+    },
+    {
+      "node_id": "74553b47-ecba-518b-a7c4-b0ab352fc844",
+      "vbpl_id": "9048b740-541f-11f1-b175-1fe27ccb5c48",
+      "so_ky_hieu": "48/2026/TT-BCA",
+      "label": "Điều 2",
+      "span_start_char": 1307,
+      "span_end_char": 1938
+    },
+    {
+      "node_id": "167777fb-345b-5801-80eb-a073f5aacd22",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 13",
+      "span_start_char": 15980,
+      "span_end_char": 16877
+    },
+    {
+      "node_id": "6e27601b-b684-5f39-917e-ee3e852e1c54",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 14",
+      "span_start_char": 16877,
+      "span_end_char": 18022
+    },
+    {
+      "node_id": "b4334abf-58a8-59fe-ab83-1e7182b2528e",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "PHỤ LỤC SỐ",
+      "span_start_char": 55384,
+      "span_end_char": 58850
+    },
+    {
+      "node_id": "2edf9e73-57c8-524d-a4f0-ad1584459f6c",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 1222
+    },
+    {
+      "node_id": "371fe799-3dba-564c-bc31-af5f5dc6a5e3",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 50",
+      "span_start_char": 42352,
+      "span_end_char": 44051
+    },
+    {
+      "node_id": "afdc02eb-2018-5c11-98fd-09c0fdd1c476",
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1657,
+      "span_end_char": 2176
+    },
+    {
+      "node_id": "43e27981-ee81-5015-9b86-1a0bdbf14457",
+      "vbpl_id": "155189",
+      "so_ky_hieu": "08/2022/TT-BTTTT",
+      "label": "Điều 16",
+      "span_start_char": 38218,
+      "span_end_char": 38920
+    },
+    {
+      "node_id": "21c6e1f2-0b2d-50e1-9dab-c2edbe38f485",
+      "vbpl_id": "146204",
+      "so_ky_hieu": "10/2020/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 2158
+    },
+    {
+      "node_id": "9104b9bb-0281-5036-b7eb-2569558b70e5",
+      "vbpl_id": "146204",
+      "so_ky_hieu": "10/2020/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 13652,
+      "span_end_char": 18993
+    },
+    {
+      "node_id": "b637abfa-c52c-5145-9a93-79689bb06959",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 14755,
+      "span_end_char": 15377
+    },
+    {
+      "node_id": "d91bd403-4038-5913-8be8-517f90733bcd",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Điều 10",
+      "span_start_char": 15377,
+      "span_end_char": 16109
+    },
+    {
+      "node_id": "c048d574-6555-5ea7-8739-64a817ad76b0",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 1834,
+      "span_end_char": 2701
+    },
+    {
+      "node_id": "bd992aef-52c3-5e96-9ee1-ae1becc0eadc",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 2701,
+      "span_end_char": 4025
+    },
+    {
+      "node_id": "d2a7f9b4-90c8-5fae-922f-29bf7779762d",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 28390,
+      "span_end_char": 30415
+    },
+    {
+      "node_id": "bf0097b7-fac9-5bed-a5ac-d751b29683ed",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 49",
+      "span_start_char": 70050,
+      "span_end_char": 70422
+    },
+    {
+      "node_id": "017200a9-3964-51bb-bafc-b27e03c91668",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 55",
+      "span_start_char": 78326,
+      "span_end_char": 79399
+    },
+    {
+      "node_id": "fc399764-970c-50ce-a7a2-018e85ca8b6e",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 59",
+      "span_start_char": 84005,
+      "span_end_char": 85512
+    },
+    {
+      "node_id": "e9084c31-5f08-546e-b5b7-133a9d9f2f72",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 64",
+      "span_start_char": 89501,
+      "span_end_char": 90192
+    },
+    {
+      "node_id": "837bdc6b-1c84-5f4d-8e31-1473e26accca",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 18039,
+      "span_end_char": 22327
+    },
+    {
+      "node_id": "58fdfe51-daa6-5e69-9f6e-534b3d3171cb",
+      "vbpl_id": "137479",
+      "so_ky_hieu": "11/2018/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 3237,
+      "span_end_char": 3648
+    },
+    {
+      "node_id": "d6f4b034-84f6-5375-9a73-e1e1c12fae7f",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 6663,
+      "span_end_char": 7504
+    },
+    {
+      "node_id": "ae550e8f-3c4e-5c20-9cc4-00175b4b2ba8",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 11195,
+      "span_end_char": 11516
+    },
+    {
+      "node_id": "772f39ef-f88c-5443-9f03-a6f9abd501d9",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 18997,
+      "span_end_char": 20137
+    },
+    {
+      "node_id": "0eb67a93-7d9b-59ff-b080-8d71a3c8ef48",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 22609,
+      "span_end_char": 23065
+    },
+    {
+      "node_id": "bfdb9bb8-ed09-57d9-a828-3e1bb4635f35",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 43709,
+      "span_end_char": 44670
+    },
+    {
+      "node_id": "f2862f1c-76fd-5274-bc91-cf63067e79aa",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 42",
+      "span_start_char": 45879,
+      "span_end_char": 51707
+    },
+    {
+      "node_id": "ed0a4991-261c-599b-b011-93d9576f826b",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 54847,
+      "span_end_char": 55517
+    },
+    {
+      "node_id": "3193a6a3-28f0-5044-95c6-c1ae8651c493",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 49",
+      "span_start_char": 55517,
+      "span_end_char": 56687
+    },
+    {
+      "node_id": "d8586bcf-7468-575e-b0b8-75dc6912d7a6",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 50",
+      "span_start_char": 56687,
+      "span_end_char": 57045
+    },
+    {
+      "node_id": "3323b63d-1a79-57bb-8edd-66f7e0487e88",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 52",
+      "span_start_char": 57552,
+      "span_end_char": 59351
+    },
+    {
+      "node_id": "9b0bec94-f143-5215-b4f5-c734a4fda34f",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 54",
+      "span_start_char": 60934,
+      "span_end_char": 61956
+    },
+    {
+      "node_id": "1ae74e0c-2f9c-535d-b285-b04713e6e6a9",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 77",
+      "span_start_char": 85723,
+      "span_end_char": 86275
+    },
+    {
+      "node_id": "481fcce1-4ed4-5daf-a4c0-37c36122c03a",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 07",
+      "span_start_char": 104723,
+      "span_end_char": 106410
+    },
+    {
+      "node_id": "2a6f0deb-8fe2-5ee9-8374-dff89fd1d750",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 08",
+      "span_start_char": 106410,
+      "span_end_char": 108137
+    },
+    {
+      "node_id": "8a646464-d8f5-581e-b96f-61aa51c550c0",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 10",
+      "span_start_char": 110164,
+      "span_end_char": 112161
+    },
+    {
+      "node_id": "1c44b7ef-3426-5c68-8aee-b4f4e03c2082",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 11",
+      "span_start_char": 112161,
+      "span_end_char": 113924
+    },
+    {
+      "node_id": "06be7b01-2b33-563c-b6fe-97bc6dc2aa9d",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 12",
+      "span_start_char": 113924,
+      "span_end_char": 115634
+    },
+    {
+      "node_id": "498eb188-b0a3-5ce4-ae07-4ff68f65e397",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 10",
+      "span_start_char": 12863,
+      "span_end_char": 14483
+    },
+    {
+      "node_id": "dabb33ee-642e-5195-8d36-7600a9420a08",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 17",
+      "span_start_char": 14116,
+      "span_end_char": 14743
+    },
+    {
+      "node_id": "04413269-b6a1-5664-a13f-1b5bd96a5f51",
+      "vbpl_id": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1689,
+      "span_end_char": 1996
+    },
+    {
+      "node_id": "c2e70a46-aaf9-5ed8-a613-33f31eeeadcb",
+      "vbpl_id": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "label": "Điều 18",
+      "span_start_char": 21762,
+      "span_end_char": 22346
+    },
+    {
+      "node_id": "fcb5c7f5-10b0-5725-9c25-2d9875f623d4",
+      "vbpl_id": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "label": "Điều 20",
+      "span_start_char": 22944,
+      "span_end_char": 23489
+    },
+    {
+      "node_id": "5f6982e3-8512-5593-9324-0a7566b3d810",
+      "vbpl_id": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "label": "Điều 24",
+      "span_start_char": 28864,
+      "span_end_char": 29722
+    },
+    {
+      "node_id": "4ea1b2f1-8808-5bdd-9a14-a13749b453aa",
+      "vbpl_id": "113460",
+      "so_ky_hieu": "17/2016/TTLT-BGDĐT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 29722,
+      "span_end_char": 31484
+    },
+    {
+      "node_id": "e0a1a6a9-2734-52bb-986a-7cb2b4f725ae",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 6",
+      "span_start_char": 11622,
+      "span_end_char": 13618
+    },
+    {
+      "node_id": "8e324306-3b33-5bfa-8d46-7bd0452b2b31",
+      "vbpl_id": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 4005,
+      "span_end_char": 5598
+    },
+    {
+      "node_id": "dc96806d-7387-530b-be9c-b6a4e94fa23d",
+      "vbpl_id": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 6721,
+      "span_end_char": 8318
+    },
+    {
+      "node_id": "bb53103d-6067-5951-b767-39ac6d7870a2",
+      "vbpl_id": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 9023,
+      "span_end_char": 9309
+    },
+    {
+      "node_id": "b7916bbf-8171-56c1-9d46-fb23bef2bbe7",
+      "vbpl_id": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 9309,
+      "span_end_char": 9677
+    },
+    {
+      "node_id": "a560d578-9673-5c5b-aeae-3b6859a80f70",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 1812,
+      "span_end_char": 2034
+    },
+    {
+      "node_id": "59551a0e-00c9-5cb0-a1e6-35fd9fce4ea5",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 4210,
+      "span_end_char": 4999
+    },
+    {
+      "node_id": "0782d5c3-746e-577c-b5fb-45eca93fe524",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 4999,
+      "span_end_char": 5749
+    },
+    {
+      "node_id": "37dc58bd-78ae-5d5b-965d-80b669ad1505",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 5749
+    },
+    {
+      "node_id": "0df795f3-075e-57b8-b888-7f9097f1b815",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1636,
+      "span_end_char": 2397
+    },
+    {
+      "node_id": "eea4519e-61fa-52c5-a6b1-65ff1922b5e4",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 43476,
+      "span_end_char": 44318
+    },
+    {
+      "node_id": "d18f8401-1c7f-5e91-a212-324d3bc9bc52",
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1638,
+      "span_end_char": 2399
+    },
+    {
+      "node_id": "d25adf03-ae3c-53b6-b659-d8c76d56813f",
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 43491,
+      "span_end_char": 44333
+    },
+    {
+      "node_id": "f392e3fe-3e35-53eb-839e-9e3852596b1a",
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "label": "Điều 12",
+      "span_start_char": 44362,
+      "span_end_char": 45037
+    },
+    {
+      "node_id": "7382ffa6-4e4b-5f1e-8466-8ec1b35c42a9",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 43006,
+      "span_end_char": 43848
+    },
+    {
+      "node_id": "4edd74f2-a0ed-59bc-bb09-39bd4efc0afb",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Điều 12",
+      "span_start_char": 43877,
+      "span_end_char": 44525
+    },
+    {
+      "node_id": "77fce156-6b67-59ff-a0e3-49f778946724",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 44525
+    },
+    {
+      "node_id": "020f8ba9-f1f9-570a-87ad-2e8c62f66c90",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1375,
+      "span_end_char": 2341
+    },
+    {
+      "node_id": "f011cb58-ee3c-5902-86e8-eedf3a9c9300",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 2341,
+      "span_end_char": 4068
+    },
+    {
+      "node_id": "9cb100cd-ab46-5f0e-9142-3c48bb7f6738",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 5613,
+      "span_end_char": 6828
+    },
+    {
+      "node_id": "38a0b613-be6b-5c49-b516-8c51149c4129",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 27",
+      "span_start_char": 22138,
+      "span_end_char": 24399
+    },
+    {
+      "node_id": "85a3289b-821c-5887-817d-798a6cd09062",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 28",
+      "span_start_char": 24399,
+      "span_end_char": 25171
+    },
+    {
+      "node_id": "59937e06-a05a-55a9-8fcd-c32c0c149318",
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 11295,
+      "span_end_char": 11590
+    },
+    {
+      "node_id": "f29935f8-ec12-5436-b61c-94941576e4ae",
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 10903
+    },
+    {
+      "node_id": "8688febf-a026-5bfa-ba52-6bb78965071e",
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 10903,
+      "span_end_char": 11590
+    },
+    {
+      "node_id": "e1d79486-b8d9-5432-9685-3c698c1006d2",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 880,
+      "span_end_char": 1408
+    },
+    {
+      "node_id": "c3beefac-7639-5d40-b444-72ebeb453c54",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 8433,
+      "span_end_char": 9055
+    },
+    {
+      "node_id": "c57ef200-4496-527e-bbde-c6667266a83b",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 9491,
+      "span_end_char": 10484
+    },
+    {
+      "node_id": "7de1507a-9477-5292-9101-b3111e203823",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 13",
+      "span_start_char": 11749,
+      "span_end_char": 12303
+    },
+    {
+      "node_id": "42d90809-102b-5efb-9526-cdbcf8b3019d",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 15",
+      "span_start_char": 13196,
+      "span_end_char": 14236
+    },
+    {
+      "node_id": "2fef4281-b25c-597e-bc4f-da3a8ba7ad7a",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Điều 18",
+      "span_start_char": 15004,
+      "span_end_char": 15274
+    },
+    {
+      "node_id": "3e6082ec-d623-571d-893f-06bcafb63cbf",
+      "vbpl_id": "26150",
+      "so_ky_hieu": "06/2011/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 1408,
+      "span_end_char": 15274
+    },
+    {
+      "node_id": "996dec97-f70f-529c-a9dc-19f7e9d97cbc",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1529,
+      "span_end_char": 2201
+    },
+    {
+      "node_id": "f3bd624f-8284-51e1-a11b-7c810f36e7ff",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 21151,
+      "span_end_char": 22935
+    },
+    {
+      "node_id": "8f16445d-786c-50cd-8468-c4209d3a0a8e",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 22935,
+      "span_end_char": 23560
+    },
+    {
+      "node_id": "45cedbf1-3ca2-585b-aaca-920ba297521a",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 12087,
+      "span_end_char": 15028
+    },
+    {
+      "node_id": "a6e4f483-4445-51f8-87d8-6456993b8936",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 15057,
+      "span_end_char": 15531
+    },
+    {
+      "node_id": "a243eb95-5f94-5cea-98b8-07119b575b20",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 15531
+    },
+    {
+      "node_id": "0adc0f08-81e8-5d3a-af66-c112562a1de8",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 830,
+      "span_end_char": 1432
+    },
+    {
+      "node_id": "9e9b6225-2b02-593f-82e0-3e3cd44c2c4a",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 3716,
+      "span_end_char": 4494
+    },
+    {
+      "node_id": "054a02ad-f659-50c6-9f78-696f8876af70",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 5207,
+      "span_end_char": 5976
+    },
+    {
+      "node_id": "8a4cb571-3dbc-53d3-9275-bdd4e2dcd43e",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 7",
+      "span_start_char": 5976,
+      "span_end_char": 7452
+    },
+    {
+      "node_id": "7e554b1c-fb27-5a62-9762-0d6a98a9c50e",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 7477,
+      "span_end_char": 8841
+    },
+    {
+      "node_id": "3e6f2963-d5c5-5199-82c0-f30be0049a8f",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 8841,
+      "span_end_char": 10167
+    },
+    {
+      "node_id": "4e142e35-7a11-5dc2-a631-00326d91f251",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 12092,
+      "span_end_char": 13075
+    },
+    {
+      "node_id": "1c08f733-3fc1-51f0-9c66-519a3b1dae77",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 12",
+      "span_start_char": 13075,
+      "span_end_char": 14523
+    },
+    {
+      "node_id": "109f5b64-b17f-5990-802c-89650f4c1b66",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 13",
+      "span_start_char": 14523,
+      "span_end_char": 15897
+    },
+    {
+      "node_id": "70e380f2-46c0-5699-ae75-1a9d861ea41e",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 16",
+      "span_start_char": 17019,
+      "span_end_char": 17342
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 273
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 100
+    },
+    {
+      "entity_id": "93fd6f2b-1e18-5aa0-8209-4e20f557225f",
+      "canonical_name": "Bộ Tài chính",
+      "entity_type": "authority",
+      "count_in_cluster": 25
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 17
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 16
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 14
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "node_id": "f29935f8-ec12-5436-b61c-94941576e4ae",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "cd5c6e6f-45ef-55aa-b014-f2e7605d9c5f",
+      "evidence_start": 155,
+      "evidence_end": 213,
+      "evidence_text": "Sửa đổi, bổ sung một số điều của thông tư 37/2009/TT-BTTTT",
+      "evidence_sha256": "71048c0a1a5f6369a3acc618d3d9944a64df0e067323304d14d5a06a286988a6"
+    },
+    {
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "node_id": "bf171358-757c-5f5f-a56e-ce333c8aeb9b",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "7c70ec1b-9935-527d-a002-0bad6d3b243d",
+      "evidence_start": 155,
+      "evidence_end": 216,
+      "evidence_text": "Sửa đổi, bổ sung một số điều của Thông tư số 03/2015/TT-BTTTT",
+      "evidence_sha256": "918453ce880f592043542135912b33cb96feb8ba8e9e3d59a68a0696de14fc7a"
+    },
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "dc223ce4-0f2e-5063-a70a-5568e6c30203",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "e7425d7e-94ff-5008-b368-aa6471799f7b",
+      "evidence_start": 285,
+      "evidence_end": 385,
+      "evidence_text": "Căn cứ Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hà",
+      "evidence_sha256": "e8a95443aac8b8214faf7f0aa43b79a20fa292c78b5b1a6af3e0eab3972e9a61"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "tổ chức · Bộ Thông tin và Truyền thông",
+  "topic_keywords": [
+    "Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký",
+    "tổ chức · Bộ Thông tin và Truyền thông",
+    "Bộ Thông tin và Truyền thông",
+    "CHÍNH PHỦ",
+    "Bộ Tài chính",
+    "Giấy chứng nhận đăng ký",
+    "Giao dịch điện tử",
+    "Thủ tướng Chính phủ"
+  ]
+}

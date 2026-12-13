@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_675","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 06/2024/TT-BKHCN Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. — Nội dung cùng văn bản · Điều 4","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 4.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":1,"member_articles":[{"node_id":"ccd12712-2fe4-55f5-96b7-cbe8eab65d66","vbpl_id":"170641","so_ky_hieu":"06/2024/TT-BKHCN","label":"Điều 4","span_start_char":34451,"span_end_char":34771}],"key_entities":[],"summary_points":[{"vbpl_id":"170641","so_ky_hieu":"06/2024/TT-BKHCN","node_id":"ccd12712-2fe4-55f5-96b7-cbe8eab65d66","node_label":"Điều 4","chunk_id":"ccd12712-2fe4-55f5-96b7-cbe8eab65d66","evidence_start":34451,"evidence_end":34671,"evidence_text":"Điều 4. Điều khoản thi hành\n1. Thông tư này có hiệu lực kể từ ngày 15 tháng 11 năm 2024.\n2. Trường hợp các văn bản quy phạm pháp luật được dẫn chiếu thực hiện tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì việc","evidence_sha256":"a6dbd923092153c21d97c19e5831e3991ccef1e98c7fb5de9d495c3d220d76a4"}]}
+{
+  "cluster_id": "cluster_coarse_675",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi quy định về nghiệp",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 06/2024/TT-BKHCN; thành viên gồm Điều 4 trong cụm.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "ccd12712-2fe4-55f5-96b7-cbe8eab65d66",
+      "vbpl_id": "170641",
+      "so_ky_hieu": "06/2024/TT-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 34451,
+      "span_end_char": 34771
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "170641",
+      "so_ky_hieu": "06/2024/TT-BKHCN",
+      "node_id": "ccd12712-2fe4-55f5-96b7-cbe8eab65d66",
+      "node_label": "Điều 4",
+      "chunk_id": "ccd12712-2fe4-55f5-96b7-cbe8eab65d66",
+      "evidence_start": 34451,
+      "evidence_end": 34671,
+      "evidence_text": "Điều 4. Điều khoản thi hành\n1. Thông tư này có hiệu lực kể từ ngày 15 tháng 11 năm 2024.\n2. Trường hợp các văn bản quy phạm pháp luật được dẫn chiếu thực hiện tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì việc",
+      "evidence_sha256": "a6dbd923092153c21d97c19e5831e3991ccef1e98c7fb5de9d495c3d220d76a4"
+    }
+  ],
+  "source_topic_name": "Thông tư số 06/2024/TT-BKHCN Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. — Nội dung cùng văn bản · Điều 4",
+  "topic_keywords": [
+    "Sửa đổi quy định về nghiệp",
+    "Thông tư số 06/2024/TT-BKHCN Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. — Nội dung cùng văn bản · Điều 4"
+  ]
+}

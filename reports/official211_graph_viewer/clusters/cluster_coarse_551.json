@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_551","level":"shelf","parent_cluster_id":null,"topic_name":"tập huấn qua · Điều 9","naming_reason":"Cụm từ ‘tập huấn qua’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 9.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"cb19f5ec-6c4e-533a-8ba2-e9c10edbe559","vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","label":"Điều 9","span_start_char":8909,"span_end_char":9959},{"node_id":"5e53a2ac-4c1f-595b-a70c-97bcc71af87a","vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","label":"Điều 10","span_start_char":9959,"span_end_char":12081}],"key_entities":[],"summary_points":[{"vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","node_id":"cb19f5ec-6c4e-533a-8ba2-e9c10edbe559","node_label":"Điều 9","chunk_id":"cb19f5ec-6c4e-533a-8ba2-e9c10edbe559","evidence_start":8909,"evidence_end":9129,"evidence_text":"Điều 9. Công tác chuẩn bị trước khi tập huấn qua mạng\nTrước khi tổ chức lớp tập huấn qua mạng, đơn vị chủ trì tập huấn phải chuẩn bị các nội dung sau đây:\n1. Xây dựng kế hoạch tổ chức tập huấn qua mạng. Ngoài các yêu cầu","evidence_sha256":"8a79565702428a134e7e6567cf519e26fba919223906f4c98b8d4bfa0a9305d7"},{"vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","node_id":"5e53a2ac-4c1f-595b-a70c-97bcc71af87a","node_label":"Điều 10","chunk_id":"5e53a2ac-4c1f-595b-a70c-97bcc71af87a","evidence_start":9959,"evidence_end":10179,"evidence_text":"Điều 10. Triển khai các hoạt động tập huấn qua mạng\nĐơn vị chủ trì tập huấn tổ chức và hướng dẫn triển khai các hoạt động tập huấn qua mạng với các nội dung sau:\n1. Hướng dẫn người học đăng nhập hệ thống quản lý học tập ","evidence_sha256":"85313c352b029f6dbbae2969f367d06d68d84506c75127358499d72cc1a68195"}]}
+{
+  "cluster_id": "cluster_coarse_551",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Triển khai các hoạt động tập huấn qua mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Triển khai các hoạt động tập huấn qua mạng; văn bản nguồn: 21/2017/TT-BGDĐT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "cb19f5ec-6c4e-533a-8ba2-e9c10edbe559",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 9",
+      "span_start_char": 8909,
+      "span_end_char": 9959
+    },
+    {
+      "node_id": "5e53a2ac-4c1f-595b-a70c-97bcc71af87a",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 10",
+      "span_start_char": 9959,
+      "span_end_char": 12081
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "cb19f5ec-6c4e-533a-8ba2-e9c10edbe559",
+      "node_label": "Điều 9",
+      "chunk_id": "cb19f5ec-6c4e-533a-8ba2-e9c10edbe559",
+      "evidence_start": 8909,
+      "evidence_end": 9129,
+      "evidence_text": "Điều 9. Công tác chuẩn bị trước khi tập huấn qua mạng\nTrước khi tổ chức lớp tập huấn qua mạng, đơn vị chủ trì tập huấn phải chuẩn bị các nội dung sau đây:\n1. Xây dựng kế hoạch tổ chức tập huấn qua mạng. Ngoài các yêu cầu",
+      "evidence_sha256": "8a79565702428a134e7e6567cf519e26fba919223906f4c98b8d4bfa0a9305d7"
+    },
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "5e53a2ac-4c1f-595b-a70c-97bcc71af87a",
+      "node_label": "Điều 10",
+      "chunk_id": "5e53a2ac-4c1f-595b-a70c-97bcc71af87a",
+      "evidence_start": 9959,
+      "evidence_end": 10179,
+      "evidence_text": "Điều 10. Triển khai các hoạt động tập huấn qua mạng\nĐơn vị chủ trì tập huấn tổ chức và hướng dẫn triển khai các hoạt động tập huấn qua mạng với các nội dung sau:\n1. Hướng dẫn người học đăng nhập hệ thống quản lý học tập ",
+      "evidence_sha256": "85313c352b029f6dbbae2969f367d06d68d84506c75127358499d72cc1a68195"
+    }
+  ],
+  "source_topic_name": "tập huấn qua · Điều 9",
+  "topic_keywords": [
+    "Triển khai các hoạt động tập huấn qua mạng",
+    "tập huấn qua · Điều 9"
+  ]
+}

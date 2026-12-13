@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_498","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 57/2025/TT-BKHCN Hướng dẫn nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin — Nội dung cùng văn bản · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"2acd888b-dcea-564a-b9b2-12edd0b820e0","vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","label":"Điều 1","span_start_char":996,"span_end_char":1762},{"node_id":"37e5b707-557a-5fed-8d80-58d5e3b364c3","vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","label":"Điều 2","span_start_char":1762,"span_end_char":1879}],"key_entities":[],"summary_points":[{"vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","node_id":"2acd888b-dcea-564a-b9b2-12edd0b820e0","node_label":"Điều 1","chunk_id":"2acd888b-dcea-564a-b9b2-12edd0b820e0","evidence_start":996,"evidence_end":1216,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nThông tư này hướng dẫn nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin sử dụng ngân sách nhà nước quy định tại điểm c khoản 37 Điều 1 Nghị định số 82/2024/NĐ-CP ngày 10 tháng 7 n","evidence_sha256":"2ebfa8a414915eb4721baa0b54609b8810db6b2037adc8c961e9d1d3dcc85ed0"},{"vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","node_id":"37e5b707-557a-5fed-8d80-58d5e3b364c3","node_label":"Điều 2","chunk_id":"37e5b707-557a-5fed-8d80-58d5e3b364c3","evidence_start":1762,"evidence_end":1982,"evidence_text":"Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các đối tượng quy định tại Điều 2 Nghị định số 73/2019/NĐ-CP.\nĐiều 3. Nội dung chi của dự án đầu tư ứng dụng công nghệ thông tin sử dụng kinh phí chi đầu tư phát tri","evidence_sha256":"b1549b4aba382e8545b7bd516cb2ca062fb747e3941d48dde9ec92642e52031b"}]}
+{
+  "cluster_id": "cluster_coarse_498",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin",
+  "naming_reason": "Rút từ tên văn bản nguồn: Nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin (57/2025/TT-BKHCN).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "2acd888b-dcea-564a-b9b2-12edd0b820e0",
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 996,
+      "span_end_char": 1762
+    },
+    {
+      "node_id": "37e5b707-557a-5fed-8d80-58d5e3b364c3",
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1762,
+      "span_end_char": 1879
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "node_id": "2acd888b-dcea-564a-b9b2-12edd0b820e0",
+      "node_label": "Điều 1",
+      "chunk_id": "2acd888b-dcea-564a-b9b2-12edd0b820e0",
+      "evidence_start": 996,
+      "evidence_end": 1216,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này hướng dẫn nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin sử dụng ngân sách nhà nước quy định tại điểm c khoản 37 Điều 1 Nghị định số 82/2024/NĐ-CP ngày 10 tháng 7 n",
+      "evidence_sha256": "2ebfa8a414915eb4721baa0b54609b8810db6b2037adc8c961e9d1d3dcc85ed0"
+    },
+    {
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "node_id": "37e5b707-557a-5fed-8d80-58d5e3b364c3",
+      "node_label": "Điều 2",
+      "chunk_id": "37e5b707-557a-5fed-8d80-58d5e3b364c3",
+      "evidence_start": 1762,
+      "evidence_end": 1982,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các đối tượng quy định tại Điều 2 Nghị định số 73/2019/NĐ-CP.\nĐiều 3. Nội dung chi của dự án đầu tư ứng dụng công nghệ thông tin sử dụng kinh phí chi đầu tư phát tri",
+      "evidence_sha256": "b1549b4aba382e8545b7bd516cb2ca062fb747e3941d48dde9ec92642e52031b"
+    }
+  ],
+  "source_topic_name": "Thông tư số 57/2025/TT-BKHCN Hướng dẫn nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin",
+    "Thông tư số 57/2025/TT-BKHCN Hướng dẫn nội dung chi cho hoạt động đầu tư ứng dụng công nghệ thông tin — Nội dung cùng văn bản · Điều 1"
+  ]
+}

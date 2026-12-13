@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_361","level":"shelf","parent_cluster_id":null,"topic_name":"kết quả hòa · trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận","naming_reason":"Cụm từ ‘kết quả hòa’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"95ffde77-f3ae-549c-adf9-fc9ae58722dd","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 416","span_start_char":390629,"span_end_char":390960},{"node_id":"774e6f9d-acbc-521e-8b78-1c86263cabbb","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 417","span_start_char":390960,"span_end_char":391588},{"node_id":"b5b9ce45-54f4-5f95-abb7-43aa625d33b2","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 418","span_start_char":391588,"span_end_char":392213}],"key_entities":[{"entity_id":"30150c1b-b486-58eb-8eb3-8363585f241c","canonical_name":"trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"b5b9ce45-54f4-5f95-abb7-43aa625d33b2","node_label":"Điều 418","chunk_id":"6235d3fd-18b1-57d6-bedf-6d65e7b214ab","evidence_start":391743,"evidence_end":391806,"evidence_text":"trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận","evidence_sha256":"b721c61145284e9e08af70c791e3a6ae63227058f08068de2523c75c7ed4d357"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"95ffde77-f3ae-549c-adf9-fc9ae58722dd","node_label":"Điều 416","chunk_id":"95ffde77-f3ae-549c-adf9-fc9ae58722dd","evidence_start":390629,"evidence_end":390849,"evidence_text":"Điều 416. Công nhận kết quả hòa giải thành ngoài Tòa án\nKết quả hòa giải vụ việc ngoài Tòa án được Tòa án xem xét ra quyết định công nhận là kết quả hòa giải thành vụ việc xảy ra giữa cơ quan, tổ chức, cá nhân do cơ quan","evidence_sha256":"e98dbabe52f6899d1db530f8228c8d2b916911a1db1559681b83c74ddf29bdb5"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"774e6f9d-acbc-521e-8b78-1c86263cabbb","node_label":"Điều 417","chunk_id":"774e6f9d-acbc-521e-8b78-1c86263cabbb","evidence_start":390960,"evidence_end":391180,"evidence_text":"Điều 417. Điều kiện công nhận kết quả hòa giải thành ngoài Tòa án\n1. Các bên tham gia thỏa thuận hòa giải có đầy đủ năng lực hành vi dân sự.\n2. Các bên tham gia thỏa thuận hòa giải là người có quyền, nghĩa vụ đối với nội","evidence_sha256":"2c2b5520056b71dda979bca3771d42ccb83d631a9fe6f91721bdddf67d916a99"}]}
+{
+  "cluster_id": "cluster_coarse_361",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Công nhận kết quả hòa giải thành ngoài tòa án",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Công nhận kết quả hòa giải thành ngoài Tòa án; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "95ffde77-f3ae-549c-adf9-fc9ae58722dd",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 416",
+      "span_start_char": 390629,
+      "span_end_char": 390960
+    },
+    {
+      "node_id": "774e6f9d-acbc-521e-8b78-1c86263cabbb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 417",
+      "span_start_char": 390960,
+      "span_end_char": 391588
+    },
+    {
+      "node_id": "b5b9ce45-54f4-5f95-abb7-43aa625d33b2",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 418",
+      "span_start_char": 391588,
+      "span_end_char": 392213
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "30150c1b-b486-58eb-8eb3-8363585f241c",
+      "canonical_name": "trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "b5b9ce45-54f4-5f95-abb7-43aa625d33b2",
+      "node_label": "Điều 418",
+      "chunk_id": "6235d3fd-18b1-57d6-bedf-6d65e7b214ab",
+      "evidence_start": 391743,
+      "evidence_end": 391806,
+      "evidence_text": "trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận",
+      "evidence_sha256": "b721c61145284e9e08af70c791e3a6ae63227058f08068de2523c75c7ed4d357"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "95ffde77-f3ae-549c-adf9-fc9ae58722dd",
+      "node_label": "Điều 416",
+      "chunk_id": "95ffde77-f3ae-549c-adf9-fc9ae58722dd",
+      "evidence_start": 390629,
+      "evidence_end": 390849,
+      "evidence_text": "Điều 416. Công nhận kết quả hòa giải thành ngoài Tòa án\nKết quả hòa giải vụ việc ngoài Tòa án được Tòa án xem xét ra quyết định công nhận là kết quả hòa giải thành vụ việc xảy ra giữa cơ quan, tổ chức, cá nhân do cơ quan",
+      "evidence_sha256": "e98dbabe52f6899d1db530f8228c8d2b916911a1db1559681b83c74ddf29bdb5"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "774e6f9d-acbc-521e-8b78-1c86263cabbb",
+      "node_label": "Điều 417",
+      "chunk_id": "774e6f9d-acbc-521e-8b78-1c86263cabbb",
+      "evidence_start": 390960,
+      "evidence_end": 391180,
+      "evidence_text": "Điều 417. Điều kiện công nhận kết quả hòa giải thành ngoài Tòa án\n1. Các bên tham gia thỏa thuận hòa giải có đầy đủ năng lực hành vi dân sự.\n2. Các bên tham gia thỏa thuận hòa giải là người có quyền, nghĩa vụ đối với nội",
+      "evidence_sha256": "2c2b5520056b71dda979bca3771d42ccb83d631a9fe6f91721bdddf67d916a99"
+    }
+  ],
+  "source_topic_name": "kết quả hòa · trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận",
+  "topic_keywords": [
+    "Công nhận kết quả hòa giải thành ngoài tòa án",
+    "kết quả hòa · trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận",
+    "trong thời hạn 06 tháng, kể từ ngày các bên đạt được thỏa thuận"
+  ]
+}

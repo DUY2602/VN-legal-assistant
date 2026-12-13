@@ -1,1 +1,128 @@
-{"cluster_id":"cluster_coarse_281","level":"shelf","parent_cluster_id":null,"topic_name":"hạn chế cạnh · trong thời hạn 30 ngày kể từ ngày ra thông báo","naming_reason":"Cụm từ ‘hạn chế cạnh’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘trong thời hạn 30 ngày kể từ ngày ra thông báo’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"28321a95-f556-5e8a-a38b-40f34cad0ca0","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 16","span_start_char":13199,"span_end_char":14274},{"node_id":"72a55979-577f-5fb9-8e55-4d8c65bc3d6a","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 17","span_start_char":14274,"span_end_char":14837},{"node_id":"23ff677a-6b6a-52a6-801e-68542dac4eac","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 18","span_start_char":14837,"span_end_char":15397},{"node_id":"b59118fb-3d85-5b64-ae73-ba96cf801e42","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 22","span_start_char":17778,"span_end_char":18272}],"key_entities":[{"entity_id":"2e0635b9-43f3-58a5-9002-fb9b258cbacd","canonical_name":"Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị hưởn","entity_type":"deadline","count_in_cluster":1},{"entity_id":"88c78462-6070-50c2-bbb3-f4dc06e7f4f0","canonical_name":"trong thời hạn 30 ngày kể từ ngày ra thông báo","entity_type":"deadline","count_in_cluster":1},{"entity_id":"1f409c40-c6c5-5417-9fab-197b90e5e21a","canonical_name":"có trách nhiệm thông báo bằng văn bản cho bên nộp hồ sơ về tính đầy đủ, hợp lệ của hồ sơ","entity_type":"obligation","count_in_cluster":1},{"entity_id":"e2600ad8-4273-5b19-a912-57039303041d","canonical_name":"có trách nhiệm thông báo bằng văn bản các nội dung cụ thể cần sửa đổi, bổ sung để các bên","entity_type":"obligation","count_in_cluster":1},{"entity_id":"3f816c22-011b-557d-bbdc-004f9985cf42","canonical_name":"có trách nhiệm thụ lý hồ sơ đề nghị hưởng miễn trừ đối với thỏa thuận hạn chế cạnh tranh b","entity_type":"obligation","count_in_cluster":1},{"entity_id":"587a5ff3-a016-5767-80a2-fb67c5e9a4b6","canonical_name":"có quyền yêu cầu bên nộp hồ sơ bổ sung thông tin, tài liệu cần thiết khác có liên qu","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"28321a95-f556-5e8a-a38b-40f34cad0ca0","node_label":"Điều 16","chunk_id":"e3033013-088a-5cad-a749-636cdefdd280","evidence_start":13419,"evidence_end":13490,"evidence_text":"Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị hưởn","evidence_sha256":"70ca5c452f5008d4ec36793b0d25f6a437e24f937cca547406c7973353323355"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"23ff677a-6b6a-52a6-801e-68542dac4eac","node_label":"Điều 18","chunk_id":"ec0705b5-8776-57e3-b245-3ff81fee44fc","evidence_start":15141,"evidence_end":15203,"evidence_text":"Trong thời hạn 15 ngày kể từ ngày nhận được yêu cầu của Ủy ban","evidence_sha256":"34194d681a23b774dd94962022f1edaf72cbd615bad3c2423a2cd8247fc8db4b"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"b59118fb-3d85-5b64-ae73-ba96cf801e42","node_label":"Điều 22","chunk_id":"d811dcf4-16ef-5e9c-96d1-78dbf99e702a","evidence_start":17958,"evidence_end":17986,"evidence_text":"quy định tại khoản 1 Điều 14","evidence_sha256":"be40e96c9b183dbb5b308ed1bb69d36563c13574ba324fdde1e94da08bb91597"}]}
+{
+  "cluster_id": "cluster_coarse_281",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hạn chế cạnh và trong thời hạn 30 ngày kể từ ngày ra thông báo",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hạn chế cạnh; trong thời hạn 30 ngày kể từ ngày ra thông báo. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "28321a95-f556-5e8a-a38b-40f34cad0ca0",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 16",
+      "span_start_char": 13199,
+      "span_end_char": 14274
+    },
+    {
+      "node_id": "72a55979-577f-5fb9-8e55-4d8c65bc3d6a",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 17",
+      "span_start_char": 14274,
+      "span_end_char": 14837
+    },
+    {
+      "node_id": "23ff677a-6b6a-52a6-801e-68542dac4eac",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 18",
+      "span_start_char": 14837,
+      "span_end_char": 15397
+    },
+    {
+      "node_id": "b59118fb-3d85-5b64-ae73-ba96cf801e42",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 22",
+      "span_start_char": 17778,
+      "span_end_char": 18272
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2e0635b9-43f3-58a5-9002-fb9b258cbacd",
+      "canonical_name": "Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị hưởn",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "88c78462-6070-50c2-bbb3-f4dc06e7f4f0",
+      "canonical_name": "trong thời hạn 30 ngày kể từ ngày ra thông báo",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1f409c40-c6c5-5417-9fab-197b90e5e21a",
+      "canonical_name": "có trách nhiệm thông báo bằng văn bản cho bên nộp hồ sơ về tính đầy đủ, hợp lệ của hồ sơ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e2600ad8-4273-5b19-a912-57039303041d",
+      "canonical_name": "có trách nhiệm thông báo bằng văn bản các nội dung cụ thể cần sửa đổi, bổ sung để các bên",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3f816c22-011b-557d-bbdc-004f9985cf42",
+      "canonical_name": "có trách nhiệm thụ lý hồ sơ đề nghị hưởng miễn trừ đối với thỏa thuận hạn chế cạnh tranh b",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "587a5ff3-a016-5767-80a2-fb67c5e9a4b6",
+      "canonical_name": "có quyền yêu cầu bên nộp hồ sơ bổ sung thông tin, tài liệu cần thiết khác có liên qu",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "28321a95-f556-5e8a-a38b-40f34cad0ca0",
+      "node_label": "Điều 16",
+      "chunk_id": "e3033013-088a-5cad-a749-636cdefdd280",
+      "evidence_start": 13419,
+      "evidence_end": 13490,
+      "evidence_text": "Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị hưởn",
+      "evidence_sha256": "70ca5c452f5008d4ec36793b0d25f6a437e24f937cca547406c7973353323355"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "23ff677a-6b6a-52a6-801e-68542dac4eac",
+      "node_label": "Điều 18",
+      "chunk_id": "ec0705b5-8776-57e3-b245-3ff81fee44fc",
+      "evidence_start": 15141,
+      "evidence_end": 15203,
+      "evidence_text": "Trong thời hạn 15 ngày kể từ ngày nhận được yêu cầu của Ủy ban",
+      "evidence_sha256": "34194d681a23b774dd94962022f1edaf72cbd615bad3c2423a2cd8247fc8db4b"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "b59118fb-3d85-5b64-ae73-ba96cf801e42",
+      "node_label": "Điều 22",
+      "chunk_id": "d811dcf4-16ef-5e9c-96d1-78dbf99e702a",
+      "evidence_start": 17958,
+      "evidence_end": 17986,
+      "evidence_text": "quy định tại khoản 1 Điều 14",
+      "evidence_sha256": "be40e96c9b183dbb5b308ed1bb69d36563c13574ba324fdde1e94da08bb91597"
+    }
+  ],
+  "source_topic_name": "hạn chế cạnh · trong thời hạn 30 ngày kể từ ngày ra thông báo",
+  "topic_keywords": [
+    "Hạn chế cạnh và trong thời hạn 30 ngày kể từ ngày ra thông báo",
+    "hạn chế cạnh · trong thời hạn 30 ngày kể từ ngày ra thông báo",
+    "Trong thời hạn 07 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị hưởn",
+    "trong thời hạn 30 ngày kể từ ngày ra thông báo",
+    "có trách nhiệm thông báo bằng văn bản cho bên nộp hồ sơ về tính đầy đủ, hợp lệ của hồ sơ",
+    "có trách nhiệm thông báo bằng văn bản các nội dung cụ thể cần sửa đổi, bổ sung để các bên",
+    "có trách nhiệm thụ lý hồ sơ đề nghị hưởng miễn trừ đối với thỏa thuận hạn chế cạnh tranh b",
+    "có quyền yêu cầu bên nộp hồ sơ bổ sung thông tin, tài liệu cần thiết khác có liên qu"
+  ]
+}

@@ -1,1 +1,160 @@
-{"cluster_id":"cluster_coarse_121","level":"shelf","parent_cluster_id":null,"topic_name":"khởi kiện · trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ","naming_reason":"Cụm từ ‘khởi kiện’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":8,"member_articles":[{"node_id":"d023022e-7193-51d3-ab1d-25581339bc99","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 30","span_start_char":21280,"span_end_char":22071},{"node_id":"35418784-0a3e-58e2-94c5-5267ed5d4d5f","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 31","span_start_char":22071,"span_end_char":22544},{"node_id":"e76ae2fd-2185-5c62-99b0-aba051a04c6f","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 32","span_start_char":22544,"span_end_char":22947},{"node_id":"18fe075b-0847-5e24-a44e-a7dae4c777a6","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 33","span_start_char":22947,"span_end_char":23173},{"node_id":"370a6c32-b1cc-5108-aba0-42c28e27cfed","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 34","span_start_char":23173,"span_end_char":24005},{"node_id":"1e0a435e-8a53-56e7-87b6-2ee5a2ac5427","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 36","span_start_char":25474,"span_end_char":26299},{"node_id":"2154e506-c396-5415-953d-2b31cb1623dd","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 37","span_start_char":26299,"span_end_char":26868},{"node_id":"85f64e81-f9c5-5464-9af6-63b204e853a6","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 38","span_start_char":26868,"span_end_char":27233}],"key_entities":[{"entity_id":"b29395dc-d0bc-5b2f-8ed8-45caf87c70da","canonical_name":"trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ","entity_type":"condition","count_in_cluster":1},{"entity_id":"ba1a3e70-921e-5b37-b5b4-318083cf807e","canonical_name":"Trong trường hợp vụ tranh chấp được giải quyết bằng Trọng tài vụ việc, đơn kiện lại phải gửi","entity_type":"condition","count_in_cluster":1},{"entity_id":"ea051ad0-9619-5654-83da-e39885bfb021","canonical_name":"Trong thời hạn 30 ngày, kể từ ngày nhận được đơn kiện lại, ngu","entity_type":"deadline","count_in_cluster":1},{"entity_id":"b909822a-155b-5b95-9345-5beb9c732528","canonical_name":"có quyền kiện lại nguyên đơn về những vấn đề có liên quan đến vụ tranh chấp","entity_type":"right","count_in_cluster":1},{"entity_id":"c58ac804-a863-5d71-90c9-86ba7dd400d8","canonical_name":"có quyền không chấp nhận các sửa đổi, bổ sung này nếu thấy rằng việc đó có thể bị lạ","entity_type":"right","count_in_cluster":1},{"entity_id":"dd074cef-18fc-5586-9305-d70095684895","canonical_name":"có quyền rút đơn khởi kiện, đơn kiện lại","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"1e0a435e-8a53-56e7-87b6-2ee5a2ac5427","node_label":"Điều 36","chunk_id":"347161cc-561e-5466-bc33-db4fd0bd4e2d","evidence_start":25660,"evidence_end":25752,"evidence_text":"Trong trường hợp vụ tranh chấp được giải quyết bằng Trọng tài vụ việc, đơn kiện lại phải gửi","evidence_sha256":"43ba179a557870b6eb1fdf1cb8999d2a32c4d6205a99c31d5eae73351b236d37"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"2154e506-c396-5415-953d-2b31cb1623dd","node_label":"Điều 37","chunk_id":"5a95f333-8a15-570b-925c-3689edebcbad","evidence_start":26646,"evidence_end":26730,"evidence_text":"có quyền không chấp nhận các sửa đổi, bổ sung này nếu thấy rằng việc đó có thể bị lạ","evidence_sha256":"54b32df79f671abeaf378f58433099ad0b4436ed6511a6e2056af32fc38d31ef"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"370a6c32-b1cc-5108-aba0-42c28e27cfed","node_label":"Điều 34","chunk_id":"c486ef58-f73b-5993-ae0c-056dca35e103","evidence_start":23874,"evidence_end":23964,"evidence_text":"trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ","evidence_sha256":"adeb14c166ed8e348146efcf3625f82aae512c0bcdd21078959c4e7ccd726663"}]}
+{
+  "cluster_id": "cluster_coarse_121",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn khởi kiện và các tài liệu kèm theo",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn khởi kiện và các tài liệu kèm theo; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "d023022e-7193-51d3-ab1d-25581339bc99",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 30",
+      "span_start_char": 21280,
+      "span_end_char": 22071
+    },
+    {
+      "node_id": "35418784-0a3e-58e2-94c5-5267ed5d4d5f",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 31",
+      "span_start_char": 22071,
+      "span_end_char": 22544
+    },
+    {
+      "node_id": "e76ae2fd-2185-5c62-99b0-aba051a04c6f",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 32",
+      "span_start_char": 22544,
+      "span_end_char": 22947
+    },
+    {
+      "node_id": "18fe075b-0847-5e24-a44e-a7dae4c777a6",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 33",
+      "span_start_char": 22947,
+      "span_end_char": 23173
+    },
+    {
+      "node_id": "370a6c32-b1cc-5108-aba0-42c28e27cfed",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 34",
+      "span_start_char": 23173,
+      "span_end_char": 24005
+    },
+    {
+      "node_id": "1e0a435e-8a53-56e7-87b6-2ee5a2ac5427",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 36",
+      "span_start_char": 25474,
+      "span_end_char": 26299
+    },
+    {
+      "node_id": "2154e506-c396-5415-953d-2b31cb1623dd",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 37",
+      "span_start_char": 26299,
+      "span_end_char": 26868
+    },
+    {
+      "node_id": "85f64e81-f9c5-5464-9af6-63b204e853a6",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 38",
+      "span_start_char": 26868,
+      "span_end_char": 27233
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "b29395dc-d0bc-5b2f-8ed8-45caf87c70da",
+      "canonical_name": "trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ba1a3e70-921e-5b37-b5b4-318083cf807e",
+      "canonical_name": "Trong trường hợp vụ tranh chấp được giải quyết bằng Trọng tài vụ việc, đơn kiện lại phải gửi",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ea051ad0-9619-5654-83da-e39885bfb021",
+      "canonical_name": "Trong thời hạn 30 ngày, kể từ ngày nhận được đơn kiện lại, ngu",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b909822a-155b-5b95-9345-5beb9c732528",
+      "canonical_name": "có quyền kiện lại nguyên đơn về những vấn đề có liên quan đến vụ tranh chấp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c58ac804-a863-5d71-90c9-86ba7dd400d8",
+      "canonical_name": "có quyền không chấp nhận các sửa đổi, bổ sung này nếu thấy rằng việc đó có thể bị lạ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd074cef-18fc-5586-9305-d70095684895",
+      "canonical_name": "có quyền rút đơn khởi kiện, đơn kiện lại",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "1e0a435e-8a53-56e7-87b6-2ee5a2ac5427",
+      "node_label": "Điều 36",
+      "chunk_id": "347161cc-561e-5466-bc33-db4fd0bd4e2d",
+      "evidence_start": 25660,
+      "evidence_end": 25752,
+      "evidence_text": "Trong trường hợp vụ tranh chấp được giải quyết bằng Trọng tài vụ việc, đơn kiện lại phải gửi",
+      "evidence_sha256": "43ba179a557870b6eb1fdf1cb8999d2a32c4d6205a99c31d5eae73351b236d37"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "2154e506-c396-5415-953d-2b31cb1623dd",
+      "node_label": "Điều 37",
+      "chunk_id": "5a95f333-8a15-570b-925c-3689edebcbad",
+      "evidence_start": 26646,
+      "evidence_end": 26730,
+      "evidence_text": "có quyền không chấp nhận các sửa đổi, bổ sung này nếu thấy rằng việc đó có thể bị lạ",
+      "evidence_sha256": "54b32df79f671abeaf378f58433099ad0b4436ed6511a6e2056af32fc38d31ef"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "370a6c32-b1cc-5108-aba0-42c28e27cfed",
+      "node_label": "Điều 34",
+      "chunk_id": "c486ef58-f73b-5993-ae0c-056dca35e103",
+      "evidence_start": 23874,
+      "evidence_end": 23964,
+      "evidence_text": "trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ",
+      "evidence_sha256": "adeb14c166ed8e348146efcf3625f82aae512c0bcdd21078959c4e7ccd726663"
+    }
+  ],
+  "source_topic_name": "khởi kiện · trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ",
+  "topic_keywords": [
+    "Đơn khởi kiện và các tài liệu kèm theo",
+    "khởi kiện · trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ",
+    "trừ trường hợp các bên có thoả thuận khác hoặc quy tắc tố tụng trọng tài quy định khác hoặ",
+    "Trong trường hợp vụ tranh chấp được giải quyết bằng Trọng tài vụ việc, đơn kiện lại phải gửi",
+    "Trong thời hạn 30 ngày, kể từ ngày nhận được đơn kiện lại, ngu",
+    "có quyền kiện lại nguyên đơn về những vấn đề có liên quan đến vụ tranh chấp",
+    "có quyền không chấp nhận các sửa đổi, bổ sung này nếu thấy rằng việc đó có thể bị lạ",
+    "có quyền rút đơn khởi kiện, đơn kiện lại"
+  ]
+}

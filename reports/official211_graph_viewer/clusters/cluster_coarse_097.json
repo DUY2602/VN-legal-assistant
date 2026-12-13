@@ -1,1 +1,177 @@
-{"cluster_id":"cluster_coarse_097","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"doanh nghiệp · Doanh nghiệp","naming_reason":"Cụm từ ‘doanh nghiệp’ lặp trong tiêu đề Điều của 8 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":10,"member_articles":[{"node_id":"9c251424-ed75-516e-b6f7-70acc66357da","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 18","span_start_char":14224,"span_end_char":14611},{"node_id":"dbbace38-fc4d-5e77-9403-9c4d32864e2c","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 19","span_start_char":14611,"span_end_char":16355},{"node_id":"9a426d83-64f6-58b9-8d27-699475814de3","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 20","span_start_char":16355,"span_end_char":19296},{"node_id":"7269fc78-fce6-5469-9491-60ce122bc216","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 21","span_start_char":19296,"span_end_char":22328},{"node_id":"ef479c2f-15be-555b-ac00-42c788136f1b","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 22","span_start_char":22328,"span_end_char":23095},{"node_id":"b67fd664-c294-5834-8b42-fa027dc6e303","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 23","span_start_char":23095,"span_end_char":25885},{"node_id":"a41f8021-eef4-513b-be2d-96469907d679","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 24","span_start_char":25885,"span_end_char":26985},{"node_id":"f056896d-1df3-5749-815f-0e21e43aba60","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 25","span_start_char":26985,"span_end_char":28841},{"node_id":"5db629ad-d3fb-5571-89e4-e60746d56bfa","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 26","span_start_char":28841,"span_end_char":29548},{"node_id":"b4e4aa18-10bf-5a77-8cda-0aaeada2b8f8","vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","label":"Điều 27","span_start_char":29635,"span_end_char":32802}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":95},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":20},{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":17},{"entity_id":"95715c8c-9104-50b5-88fa-c4214ad46575","canonical_name":"trong trường hợp vốn chủ sở hữu thấp hơn vốn đầu tư của chủ sở hữu nhưng không quá mức cụ th","entity_type":"condition","count_in_cluster":2},{"entity_id":"1fcbf58a-bb95-5247-bf99-cd49df08fa7e","canonical_name":"Trừ trường hợp quy định tại khoản 2 Điều này, thẩm quyền quyết định đầu tư được quy định n","entity_type":"condition","count_in_cluster":1},{"entity_id":"647eb383-e364-5aea-82df-ab2ff41029a2","canonical_name":"không được đầu tư để góp vốn, mua cổ phần, phần vốn góp của doanh nghiệp khác mà","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","node_id":"b4e4aa18-10bf-5a77-8cda-0aaeada2b8f8","node_label":"Điều 27","chunk_id":"c7d79dfa-3aa5-5984-aa99-7b541e0f5a38","evidence_start":30234,"evidence_end":30248,"evidence_text":"bổ sung điều l","evidence_sha256":"215b1b3809df82df4692df74edcf276c03dac470109a2c3331bf3f65ea5428ec"},{"vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","node_id":"b67fd664-c294-5834-8b42-fa027dc6e303","node_label":"Điều 23","chunk_id":"0dc40d04-134c-5b5a-a5da-7e88b56a6a53","evidence_start":24337,"evidence_end":24357,"evidence_text":"quy định tại Điều 19","evidence_sha256":"d013a261b57b039adec293328680dc013e2b77cd3df5c541fa6ea8d9b657ba4a"},{"vbpl_id":"579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6","so_ky_hieu":"60/VBHN-VPQH","node_id":"7269fc78-fce6-5469-9491-60ce122bc216","node_label":"Điều 21","chunk_id":"beb98070-24df-5370-9d74-bad1cfb28b3a","evidence_start":20216,"evidence_end":20225,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_097",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và hoạt động đầu tư của doanh nghiệp",
+  "naming_reason": "Chủ đề doanh nghiệp; căn cứ tiêu đề thành viên: Hoạt động đầu tư của doanh nghiệp; văn bản 60/VBHN-VPQH.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "9c251424-ed75-516e-b6f7-70acc66357da",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 18",
+      "span_start_char": 14224,
+      "span_end_char": 14611
+    },
+    {
+      "node_id": "dbbace38-fc4d-5e77-9403-9c4d32864e2c",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 19",
+      "span_start_char": 14611,
+      "span_end_char": 16355
+    },
+    {
+      "node_id": "9a426d83-64f6-58b9-8d27-699475814de3",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 20",
+      "span_start_char": 16355,
+      "span_end_char": 19296
+    },
+    {
+      "node_id": "7269fc78-fce6-5469-9491-60ce122bc216",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 21",
+      "span_start_char": 19296,
+      "span_end_char": 22328
+    },
+    {
+      "node_id": "ef479c2f-15be-555b-ac00-42c788136f1b",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 22",
+      "span_start_char": 22328,
+      "span_end_char": 23095
+    },
+    {
+      "node_id": "b67fd664-c294-5834-8b42-fa027dc6e303",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 23",
+      "span_start_char": 23095,
+      "span_end_char": 25885
+    },
+    {
+      "node_id": "a41f8021-eef4-513b-be2d-96469907d679",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 24",
+      "span_start_char": 25885,
+      "span_end_char": 26985
+    },
+    {
+      "node_id": "f056896d-1df3-5749-815f-0e21e43aba60",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 25",
+      "span_start_char": 26985,
+      "span_end_char": 28841
+    },
+    {
+      "node_id": "5db629ad-d3fb-5571-89e4-e60746d56bfa",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 26",
+      "span_start_char": 28841,
+      "span_end_char": 29548
+    },
+    {
+      "node_id": "b4e4aa18-10bf-5a77-8cda-0aaeada2b8f8",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 27",
+      "span_start_char": 29635,
+      "span_end_char": 32802
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 95
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 20
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 17
+    },
+    {
+      "entity_id": "95715c8c-9104-50b5-88fa-c4214ad46575",
+      "canonical_name": "trong trường hợp vốn chủ sở hữu thấp hơn vốn đầu tư của chủ sở hữu nhưng không quá mức cụ th",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1fcbf58a-bb95-5247-bf99-cd49df08fa7e",
+      "canonical_name": "Trừ trường hợp quy định tại khoản 2 Điều này, thẩm quyền quyết định đầu tư được quy định n",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "647eb383-e364-5aea-82df-ab2ff41029a2",
+      "canonical_name": "không được đầu tư để góp vốn, mua cổ phần, phần vốn góp của doanh nghiệp khác mà",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "b4e4aa18-10bf-5a77-8cda-0aaeada2b8f8",
+      "node_label": "Điều 27",
+      "chunk_id": "c7d79dfa-3aa5-5984-aa99-7b541e0f5a38",
+      "evidence_start": 30234,
+      "evidence_end": 30248,
+      "evidence_text": "bổ sung điều l",
+      "evidence_sha256": "215b1b3809df82df4692df74edcf276c03dac470109a2c3331bf3f65ea5428ec"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "b67fd664-c294-5834-8b42-fa027dc6e303",
+      "node_label": "Điều 23",
+      "chunk_id": "0dc40d04-134c-5b5a-a5da-7e88b56a6a53",
+      "evidence_start": 24337,
+      "evidence_end": 24357,
+      "evidence_text": "quy định tại Điều 19",
+      "evidence_sha256": "d013a261b57b039adec293328680dc013e2b77cd3df5c541fa6ea8d9b657ba4a"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "7269fc78-fce6-5469-9491-60ce122bc216",
+      "node_label": "Điều 21",
+      "chunk_id": "beb98070-24df-5370-9d74-bad1cfb28b3a",
+      "evidence_start": 20216,
+      "evidence_end": 20225,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "doanh nghiệp · Doanh nghiệp",
+  "topic_keywords": [
+    "Doanh nghiệp và hoạt động đầu tư của doanh nghiệp",
+    "doanh nghiệp · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "người đại diện",
+    "trong trường hợp vốn chủ sở hữu thấp hơn vốn đầu tư của chủ sở hữu nhưng không quá mức cụ th",
+    "Trừ trường hợp quy định tại khoản 2 Điều này, thẩm quyền quyết định đầu tư được quy định n",
+    "không được đầu tư để góp vốn, mua cổ phần, phần vốn góp của doanh nghiệp khác mà"
+  ]
+}

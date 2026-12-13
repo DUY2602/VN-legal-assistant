@@ -1,1 +1,67 @@
-{"cluster_id":"cluster_coarse_589","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · Điều 15","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ. Display label disambiguated with member evidence: Điều 15.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"f75d52cf-d41b-559c-9785-d516b5faf486","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 15","span_start_char":14840,"span_end_char":15515},{"node_id":"32aec02b-685a-5dba-8f72-b1bb3725a6c3","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 16","span_start_char":15515,"span_end_char":15831}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":2}],"summary_points":[{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"f75d52cf-d41b-559c-9785-d516b5faf486","node_label":"Điều 15","chunk_id":"3721036f-18b4-5962-aa07-1203cb6a67a5","evidence_start":14876,"evidence_end":14885,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"32aec02b-685a-5dba-8f72-b1bb3725a6c3","node_label":"Điều 16","chunk_id":"86d744f8-82f0-5de8-8852-2c3a18b80cef","evidence_start":15770,"evidence_end":15779,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_589",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Trách nhiệm của ban cơ yếu chính phủ — 05/2010/tt-bnv, điều 15–16",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm của Ban Cơ yếu Chính phủ; thuộc văn bản về Về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng… (05/2010/TT-BNV). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 05/2010/TT-BNV, Điều 15–16.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f75d52cf-d41b-559c-9785-d516b5faf486",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 15",
+      "span_start_char": 14840,
+      "span_end_char": 15515
+    },
+    {
+      "node_id": "32aec02b-685a-5dba-8f72-b1bb3725a6c3",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 16",
+      "span_start_char": 15515,
+      "span_end_char": 15831
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "f75d52cf-d41b-559c-9785-d516b5faf486",
+      "node_label": "Điều 15",
+      "chunk_id": "3721036f-18b4-5962-aa07-1203cb6a67a5",
+      "evidence_start": 14876,
+      "evidence_end": 14885,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "32aec02b-685a-5dba-8f72-b1bb3725a6c3",
+      "node_label": "Điều 16",
+      "chunk_id": "86d744f8-82f0-5de8-8852-2c3a18b80cef",
+      "evidence_start": 15770,
+      "evidence_end": 15779,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · Điều 15",
+  "topic_keywords": [
+    "Trách nhiệm của ban cơ yếu chính phủ — 05/2010/tt-bnv, điều 15–16",
+    "CHÍNH PHỦ · Điều 15",
+    "CHÍNH PHỦ"
+  ]
+}

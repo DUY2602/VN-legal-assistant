@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_253","level":"shelf","parent_cluster_id":null,"topic_name":"pháp nhân · Điều 80","naming_reason":"Cụm từ ‘pháp nhân’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: Điều 80.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"a0f85880-946b-5eb1-be90-e1da464885f6","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 80","span_start_char":53973,"span_end_char":54078},{"node_id":"8adc5169-7fbf-5b23-baf8-e0429285b056","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 81","span_start_char":54078,"span_end_char":54313},{"node_id":"95787078-fba5-5ae4-a6c8-eac1484c57b5","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 85","span_start_char":55694,"span_end_char":55901},{"node_id":"5ba661dc-f049-5c62-8f5b-9baf7d3f25b9","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 95","span_start_char":60103,"span_end_char":60208}],"key_entities":[],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"a0f85880-946b-5eb1-be90-e1da464885f6","node_label":"Điều 80","chunk_id":"a0f85880-946b-5eb1-be90-e1da464885f6","evidence_start":53973,"evidence_end":54193,"evidence_text":"Điều 80. Quốc tịch của pháp nhân\nPháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam.\nĐiều 81. Tài sản của pháp nhân\nTài sản của pháp nhân bao gồm vốn góp của chủ sở hữu, sáng lập viên, thành viên của ","evidence_sha256":"566bc6f1822c80df67ba1fe717de97db1571424efa090d888a959541606e484a"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"8adc5169-7fbf-5b23-baf8-e0429285b056","node_label":"Điều 81","chunk_id":"8adc5169-7fbf-5b23-baf8-e0429285b056","evidence_start":54078,"evidence_end":54298,"evidence_text":"Điều 81. Tài sản của pháp nhân\nTài sản của pháp nhân bao gồm vốn góp của chủ sở hữu, sáng lập viên, thành viên của pháp nhân và tài sản khác mà pháp nhân được xác lập quyền sở hữu theo quy định của Bộ luật này, luật khác","evidence_sha256":"8447e5f946bacc55aa9df0cca6ebc4b308ad4663b7d568a8d586743097179f54"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"95787078-fba5-5ae4-a6c8-eac1484c57b5","node_label":"Điều 85","chunk_id":"95787078-fba5-5ae4-a6c8-eac1484c57b5","evidence_start":55694,"evidence_end":55914,"evidence_text":"Điều 85. Đại diện của pháp nhân\nĐại diện của pháp nhân có thể là đại diện theo pháp luật hoặc đại diện theo ủy quyền. Người đại diện của pháp nhân phải tuân theo quy định về đại diện tại Chương IX Phần này.\nĐiều 86. Năng","evidence_sha256":"64f23e5b5fa780281b4cd4a54d919ca353600da9f581cab78aac8b787d14d668"}]}
+{
+  "cluster_id": "cluster_coarse_253",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quốc tịch của pháp nhân",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quốc tịch của pháp nhân; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "a0f85880-946b-5eb1-be90-e1da464885f6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 80",
+      "span_start_char": 53973,
+      "span_end_char": 54078
+    },
+    {
+      "node_id": "8adc5169-7fbf-5b23-baf8-e0429285b056",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 81",
+      "span_start_char": 54078,
+      "span_end_char": 54313
+    },
+    {
+      "node_id": "95787078-fba5-5ae4-a6c8-eac1484c57b5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 85",
+      "span_start_char": 55694,
+      "span_end_char": 55901
+    },
+    {
+      "node_id": "5ba661dc-f049-5c62-8f5b-9baf7d3f25b9",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 95",
+      "span_start_char": 60103,
+      "span_end_char": 60208
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "a0f85880-946b-5eb1-be90-e1da464885f6",
+      "node_label": "Điều 80",
+      "chunk_id": "a0f85880-946b-5eb1-be90-e1da464885f6",
+      "evidence_start": 53973,
+      "evidence_end": 54193,
+      "evidence_text": "Điều 80. Quốc tịch của pháp nhân\nPháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam.\nĐiều 81. Tài sản của pháp nhân\nTài sản của pháp nhân bao gồm vốn góp của chủ sở hữu, sáng lập viên, thành viên của ",
+      "evidence_sha256": "566bc6f1822c80df67ba1fe717de97db1571424efa090d888a959541606e484a"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "8adc5169-7fbf-5b23-baf8-e0429285b056",
+      "node_label": "Điều 81",
+      "chunk_id": "8adc5169-7fbf-5b23-baf8-e0429285b056",
+      "evidence_start": 54078,
+      "evidence_end": 54298,
+      "evidence_text": "Điều 81. Tài sản của pháp nhân\nTài sản của pháp nhân bao gồm vốn góp của chủ sở hữu, sáng lập viên, thành viên của pháp nhân và tài sản khác mà pháp nhân được xác lập quyền sở hữu theo quy định của Bộ luật này, luật khác",
+      "evidence_sha256": "8447e5f946bacc55aa9df0cca6ebc4b308ad4663b7d568a8d586743097179f54"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "95787078-fba5-5ae4-a6c8-eac1484c57b5",
+      "node_label": "Điều 85",
+      "chunk_id": "95787078-fba5-5ae4-a6c8-eac1484c57b5",
+      "evidence_start": 55694,
+      "evidence_end": 55914,
+      "evidence_text": "Điều 85. Đại diện của pháp nhân\nĐại diện của pháp nhân có thể là đại diện theo pháp luật hoặc đại diện theo ủy quyền. Người đại diện của pháp nhân phải tuân theo quy định về đại diện tại Chương IX Phần này.\nĐiều 86. Năng",
+      "evidence_sha256": "64f23e5b5fa780281b4cd4a54d919ca353600da9f581cab78aac8b787d14d668"
+    }
+  ],
+  "source_topic_name": "pháp nhân · Điều 80",
+  "topic_keywords": [
+    "Quốc tịch của pháp nhân",
+    "pháp nhân · Điều 80"
+  ]
+}

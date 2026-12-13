@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_582","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"Doanh nghiệp · Quốc hội","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: Doanh nghiệp, Quốc hội.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"b1854cca-0f8b-53bb-bf7d-ffc2eb8aed16","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 73","span_start_char":68478,"span_end_char":69103},{"node_id":"94914631-6ee3-53fd-9c96-b0d0eb61df21","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 79","span_start_char":69190,"span_end_char":70423}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":3},{"entity_id":"5ac64031-2532-559d-8762-8389205d26ec","canonical_name":"Quốc hội","entity_type":"authority","count_in_cluster":3},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":2},{"entity_id":"6c894178-06c0-5baa-a453-6788bb80e700","canonical_name":"trừ trường hợp quy định tại khoản 3 Điều này","entity_type":"condition","count_in_cluster":1},{"entity_id":"e5ecf5df-5902-513e-9696-15c43bdd951d","canonical_name":"Bộ Tư pháp","entity_type":"authority","count_in_cluster":1},{"entity_id":"8522c6d4-aaf8-57ef-9041-6d846c576cda","canonical_name":"Thông tin điện tử","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"94914631-6ee3-53fd-9c96-b0d0eb61df21","node_label":"Điều 79","chunk_id":"ab05db67-c445-524e-b182-ca5d6b8c2e7a","evidence_start":69249,"evidence_end":69276,"evidence_text":"hướng dẫn thi hành Luật này","evidence_sha256":"390b43ad7967cc9d878217d7151683f09d41cab2db7648ffc9c399b958a02218"},{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"b1854cca-0f8b-53bb-bf7d-ffc2eb8aed16","node_label":"Điều 73","chunk_id":"3f490a19-76e8-5d97-9692-1c1216ec8d25","evidence_start":69052,"evidence_end":69096,"evidence_text":"trừ trường hợp quy định tại khoản 3 Điều này","evidence_sha256":"df8f6a8ca3f8a3360504b052dc208f2ac8a8259f375c05d5a70575f522698836"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_582",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và quy định chuyển tiếp",
+  "naming_reason": "Chủ đề Doanh nghiệp; tiêu đề thành viên: Quy định chuyển tiếp; văn bản nguồn 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "b1854cca-0f8b-53bb-bf7d-ffc2eb8aed16",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 73",
+      "span_start_char": 68478,
+      "span_end_char": 69103
+    },
+    {
+      "node_id": "94914631-6ee3-53fd-9c96-b0d0eb61df21",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 79",
+      "span_start_char": 69190,
+      "span_end_char": 70423
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "6c894178-06c0-5baa-a453-6788bb80e700",
+      "canonical_name": "trừ trường hợp quy định tại khoản 3 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e5ecf5df-5902-513e-9696-15c43bdd951d",
+      "canonical_name": "Bộ Tư pháp",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "94914631-6ee3-53fd-9c96-b0d0eb61df21",
+      "node_label": "Điều 79",
+      "chunk_id": "ab05db67-c445-524e-b182-ca5d6b8c2e7a",
+      "evidence_start": 69249,
+      "evidence_end": 69276,
+      "evidence_text": "hướng dẫn thi hành Luật này",
+      "evidence_sha256": "390b43ad7967cc9d878217d7151683f09d41cab2db7648ffc9c399b958a02218"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "b1854cca-0f8b-53bb-bf7d-ffc2eb8aed16",
+      "node_label": "Điều 73",
+      "chunk_id": "3f490a19-76e8-5d97-9692-1c1216ec8d25",
+      "evidence_start": 69052,
+      "evidence_end": 69096,
+      "evidence_text": "trừ trường hợp quy định tại khoản 3 Điều này",
+      "evidence_sha256": "df8f6a8ca3f8a3360504b052dc208f2ac8a8259f375c05d5a70575f522698836"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "Doanh nghiệp · Quốc hội",
+  "topic_keywords": [
+    "Doanh nghiệp và quy định chuyển tiếp",
+    "Doanh nghiệp · Quốc hội",
+    "Doanh nghiệp",
+    "Quốc hội",
+    "CHÍNH PHỦ",
+    "trừ trường hợp quy định tại khoản 3 Điều này",
+    "Bộ Tư pháp",
+    "Thông tin điện tử"
+  ]
+}

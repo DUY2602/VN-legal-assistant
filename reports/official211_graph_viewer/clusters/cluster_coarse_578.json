@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_578","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"hồ sơ đăng · quyền sở hữu công nghiệp","naming_reason":"Cụm từ ‘hồ sơ đăng’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"457aca6e-fe57-51fb-956e-8d553f80451d","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 58","span_start_char":139397,"span_end_char":142474},{"node_id":"9cd0b9f7-9d9c-565f-87bb-c0badec385bb","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 59","span_start_char":142474,"span_end_char":147403}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":36},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":9},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":9},{"entity_id":"de0e1a1b-862e-5711-b360-2d1ef4765fda","canonical_name":"văn bằng bảo hộ","entity_type":"object","count_in_cluster":6},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":4},{"entity_id":"d79b6726-5986-5665-af70-f5f59f883a91","canonical_name":"bên chuyển giao","entity_type":"subject","count_in_cluster":2}],"summary_points":[{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"9cd0b9f7-9d9c-565f-87bb-c0badec385bb","node_label":"Điều 59","chunk_id":"20768d04-832d-5a23-a5c9-3c74ae8d7c22","evidence_start":146058,"evidence_end":146087,"evidence_text":"quy định tại khoản 2 Điều 144","evidence_sha256":"241cfe7d8dd2b7a6dece081503d78c5c4452fd2827888c209331ef6e5571379d"},{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"457aca6e-fe57-51fb-956e-8d553f80451d","node_label":"Điều 58","chunk_id":"2583ad3b-4a50-5271-a942-6ae199ef423a","evidence_start":140687,"evidence_end":140713,"evidence_text":"theo quy định tại Điều 105","evidence_sha256":"c7b6eba680e5ff9e8abd838d742407e1a8067f8fa4c4d96c913fbc6ae6ba4f4e"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_578",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Hồ sơ đăng và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hồ sơ đăng; quyền sở hữu công nghiệp. Văn bản nguồn: 65/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "457aca6e-fe57-51fb-956e-8d553f80451d",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 58",
+      "span_start_char": 139397,
+      "span_end_char": 142474
+    },
+    {
+      "node_id": "9cd0b9f7-9d9c-565f-87bb-c0badec385bb",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 59",
+      "span_start_char": 142474,
+      "span_end_char": 147403
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 36
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d79b6726-5986-5665-af70-f5f59f883a91",
+      "canonical_name": "bên chuyển giao",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "9cd0b9f7-9d9c-565f-87bb-c0badec385bb",
+      "node_label": "Điều 59",
+      "chunk_id": "20768d04-832d-5a23-a5c9-3c74ae8d7c22",
+      "evidence_start": 146058,
+      "evidence_end": 146087,
+      "evidence_text": "quy định tại khoản 2 Điều 144",
+      "evidence_sha256": "241cfe7d8dd2b7a6dece081503d78c5c4452fd2827888c209331ef6e5571379d"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "457aca6e-fe57-51fb-956e-8d553f80451d",
+      "node_label": "Điều 58",
+      "chunk_id": "2583ad3b-4a50-5271-a942-6ae199ef423a",
+      "evidence_start": 140687,
+      "evidence_end": 140713,
+      "evidence_text": "theo quy định tại Điều 105",
+      "evidence_sha256": "c7b6eba680e5ff9e8abd838d742407e1a8067f8fa4c4d96c913fbc6ae6ba4f4e"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "hồ sơ đăng · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Hồ sơ đăng và quyền sở hữu công nghiệp",
+    "hồ sơ đăng · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "nhãn hiệu",
+    "quyền sử dụng",
+    "văn bằng bảo hộ",
+    "Giấy chứng nhận đăng ký",
+    "bên chuyển giao"
+  ]
+}

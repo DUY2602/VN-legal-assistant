@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_322","level":"shelf","parent_cluster_id":null,"topic_name":"giao công nghệ · Mục III","naming_reason":"Cụm từ ‘giao công nghệ’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Mục III.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"f2adb2ad-49c3-512c-8e8e-e4ef57b1283e","vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","label":"Mục III","span_start_char":4943,"span_end_char":5235},{"node_id":"8574b277-65ad-5d73-91f4-8793f4b23720","vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","label":"Mục V","span_start_char":17356,"span_end_char":17784},{"node_id":"fe8eaadc-003e-5162-9ea3-a7e962c9a916","vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","label":"Mục VI","span_start_char":17784,"span_end_char":18087}],"key_entities":[],"summary_points":[{"vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","node_id":"f2adb2ad-49c3-512c-8e8e-e4ef57b1283e","node_label":"Mục III","chunk_id":"f2adb2ad-49c3-512c-8e8e-e4ef57b1283e","evidence_start":4943,"evidence_end":5163,"evidence_text":"III. KẾT QUẢ CHUYỂN GIAO CÔNG NGHỆ\nCác Bên tham gia Hợp đồng chuyển giao công nghệ cần xác định kết quả của việc chuyển giao công nghệ; kết quả này được xác định bằng các chỉ tiêu chất lượng của công nghệ và chỉ tiêu chấ","evidence_sha256":"693a38978019e61ad4cb0d669e9c2d3f5e84cf471e501f25ed65fcb814e96ecc"},{"vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","node_id":"8574b277-65ad-5d73-91f4-8793f4b23720","node_label":"Mục V","chunk_id":"8574b277-65ad-5d73-91f4-8793f4b23720","evidence_start":17356,"evidence_end":17576,"evidence_text":"V. BÁO CÁO THỰC HIỆN HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ\nBên nhận công nghệ (trường hợp chuyển giao công nghệ từ nước ngoài vào Việt Nam và chuyển giao công nghệ trong nước), Bên giao (trường hợp chuyển giao công nghệ từ Việt","evidence_sha256":"309224fc020e3c59838b883ecd0589b2e4b7d13d957fb8d4b54ac38312fad16a"},{"vbpl_id":"16732","so_ky_hieu":"30/2005/TT-BKHCN","node_id":"fe8eaadc-003e-5162-9ea3-a7e962c9a916","node_label":"Mục VI","chunk_id":"fe8eaadc-003e-5162-9ea3-a7e962c9a916","evidence_start":17784,"evidence_end":18004,"evidence_text":"VI. BIÊN BẢN NGHIỆM THU KẾT QUẢ THỰC HIỆN HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ\nKết quả thực hiện Hợp đồng phải được các Bên tham gia Hợp đồng đánh giá, xác nhận bằng Biên bản nghiệm thu và gửi cho Cơ quan đã cấp Văn bản xác nh","evidence_sha256":"671005d29790fad8e9aaff2aade80d0211bfc64878a39fa89fc7d34f171fbd7c"}]}
+{
+  "cluster_id": "cluster_coarse_322",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giao công nghệ và mục iii",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: giao công nghệ; Mục III. Văn bản nguồn: 30/2005/TT-BKHCN.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "f2adb2ad-49c3-512c-8e8e-e4ef57b1283e",
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "label": "Mục III",
+      "span_start_char": 4943,
+      "span_end_char": 5235
+    },
+    {
+      "node_id": "8574b277-65ad-5d73-91f4-8793f4b23720",
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "label": "Mục V",
+      "span_start_char": 17356,
+      "span_end_char": 17784
+    },
+    {
+      "node_id": "fe8eaadc-003e-5162-9ea3-a7e962c9a916",
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "label": "Mục VI",
+      "span_start_char": 17784,
+      "span_end_char": 18087
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "node_id": "f2adb2ad-49c3-512c-8e8e-e4ef57b1283e",
+      "node_label": "Mục III",
+      "chunk_id": "f2adb2ad-49c3-512c-8e8e-e4ef57b1283e",
+      "evidence_start": 4943,
+      "evidence_end": 5163,
+      "evidence_text": "III. KẾT QUẢ CHUYỂN GIAO CÔNG NGHỆ\nCác Bên tham gia Hợp đồng chuyển giao công nghệ cần xác định kết quả của việc chuyển giao công nghệ; kết quả này được xác định bằng các chỉ tiêu chất lượng của công nghệ và chỉ tiêu chấ",
+      "evidence_sha256": "693a38978019e61ad4cb0d669e9c2d3f5e84cf471e501f25ed65fcb814e96ecc"
+    },
+    {
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "node_id": "8574b277-65ad-5d73-91f4-8793f4b23720",
+      "node_label": "Mục V",
+      "chunk_id": "8574b277-65ad-5d73-91f4-8793f4b23720",
+      "evidence_start": 17356,
+      "evidence_end": 17576,
+      "evidence_text": "V. BÁO CÁO THỰC HIỆN HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ\nBên nhận công nghệ (trường hợp chuyển giao công nghệ từ nước ngoài vào Việt Nam và chuyển giao công nghệ trong nước), Bên giao (trường hợp chuyển giao công nghệ từ Việt",
+      "evidence_sha256": "309224fc020e3c59838b883ecd0589b2e4b7d13d957fb8d4b54ac38312fad16a"
+    },
+    {
+      "vbpl_id": "16732",
+      "so_ky_hieu": "30/2005/TT-BKHCN",
+      "node_id": "fe8eaadc-003e-5162-9ea3-a7e962c9a916",
+      "node_label": "Mục VI",
+      "chunk_id": "fe8eaadc-003e-5162-9ea3-a7e962c9a916",
+      "evidence_start": 17784,
+      "evidence_end": 18004,
+      "evidence_text": "VI. BIÊN BẢN NGHIỆM THU KẾT QUẢ THỰC HIỆN HỢP ĐỒNG CHUYỂN GIAO CÔNG NGHỆ\nKết quả thực hiện Hợp đồng phải được các Bên tham gia Hợp đồng đánh giá, xác nhận bằng Biên bản nghiệm thu và gửi cho Cơ quan đã cấp Văn bản xác nh",
+      "evidence_sha256": "671005d29790fad8e9aaff2aade80d0211bfc64878a39fa89fc7d34f171fbd7c"
+    }
+  ],
+  "source_topic_name": "giao công nghệ · Mục III",
+  "topic_keywords": [
+    "Giao công nghệ và mục iii",
+    "giao công nghệ · Mục III"
+  ]
+}

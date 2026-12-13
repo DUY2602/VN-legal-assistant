@@ -1,1 +1,217 @@
-{"cluster_id":"cluster_coarse_058","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"dữ liệu · dữ liệu · Điều 1","naming_reason":"Cụm từ ‘dữ liệu’ lặp trong tiêu đề Điều của 13 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":15,"member_articles":[{"node_id":"b304eb89-95da-5569-bb37-bfb04022b13f","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 1","span_start_char":790,"span_end_char":1677},{"node_id":"b204e632-ac16-5823-87ca-c0bd1bc7e5c0","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 2","span_start_char":1677,"span_end_char":6787},{"node_id":"b366be54-70b3-5edd-bac2-a78060730111","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 3","span_start_char":6787,"span_end_char":7881},{"node_id":"77aa631e-ac15-560e-ac86-0975673b9a2c","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 4","span_start_char":7881,"span_end_char":8257},{"node_id":"3068e0a9-7b17-5615-80e5-f6f2d0ee2a81","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 5","span_start_char":8257,"span_end_char":10520},{"node_id":"6682d109-95a2-5179-80e3-4468d8003f10","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 6","span_start_char":10520,"span_end_char":11320},{"node_id":"aa19c8af-8156-59a4-848b-bbe8353587e9","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 7","span_start_char":11320,"span_end_char":14171},{"node_id":"c2b8a067-52ab-5c6e-bd48-53bb33f01223","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 8","span_start_char":14171,"span_end_char":16299},{"node_id":"a0b86512-f144-5e7d-90ed-320edc8c10f4","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 9","span_start_char":16299,"span_end_char":16733},{"node_id":"a2d308de-f370-52aa-b5f1-f45289391b23","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 10","span_start_char":16733,"span_end_char":20045},{"node_id":"fa979102-6868-5850-abeb-a1630215b94d","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 11","span_start_char":20045,"span_end_char":21151},{"node_id":"6eec09a8-ccd2-5ada-b18e-47e9cec2f056","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 12","span_start_char":21151,"span_end_char":22738},{"node_id":"fe97f471-ef29-5a7c-b861-e81db56ef1b0","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 13","span_start_char":22738,"span_end_char":23340},{"node_id":"cae13ae9-5308-5a12-a4fd-74d639042d99","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 14","span_start_char":23340,"span_end_char":24891},{"node_id":"1dd69b6f-1137-534d-8da9-20d56e901498","vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","label":"Điều 15","span_start_char":24891,"span_end_char":25469}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":355},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":8},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":7},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":5},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":3},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":2}],"summary_points":[{"vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","node_id":"b204e632-ac16-5823-87ca-c0bd1bc7e5c0","node_label":"Điều 2","chunk_id":"47e1c191-4b45-5aed-be8d-ae4bf2f09e46","evidence_start":3360,"evidence_end":3507,"evidence_text":".\n7. Dữ liệu chủ là dữ liệu gốc chứa thông tin cơ bản nhất để mô tả một đối tượng cụ thể làm cơ sở để tham chiếu, đồng bộ giữa các cơ sở dữ liệu ho","evidence_sha256":"404e11587717b4d198efa15a336d1c5ceb4e655a3052d1cf48f90e37cff1c463"},{"vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","node_id":"aa19c8af-8156-59a4-848b-bbe8353587e9","node_label":"Điều 7","chunk_id":"5b1a4497-a2c6-5599-b25f-98a364ebe839","evidence_start":12994,"evidence_end":13084,"evidence_text":"trừ trường hợp yêu cầu cung cấp dữ liệu phục vụ cập nhật hoặc sử dụng cho mục đích xác min","evidence_sha256":"a3b1acd361283a92d83b0909ce1acb091f3337404345a0ce1e82b962e10157ff"},{"vbpl_id":"179830","so_ky_hieu":"194/2025/NĐ-CP","node_id":"a2d308de-f370-52aa-b5f1-f45289391b23","node_label":"Điều 10","chunk_id":"6f8758b2-a6b2-580d-86da-683eb250faaf","evidence_start":17707,"evidence_end":17716,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_058",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Dữ liệu chủ của cơ sở dữ liệu quốc gia",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Dữ liệu chủ của cơ sở dữ liệu quốc gia; văn bản nguồn: 194/2025/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 15,
+  "member_articles": [
+    {
+      "node_id": "b304eb89-95da-5569-bb37-bfb04022b13f",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 790,
+      "span_end_char": 1677
+    },
+    {
+      "node_id": "b204e632-ac16-5823-87ca-c0bd1bc7e5c0",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1677,
+      "span_end_char": 6787
+    },
+    {
+      "node_id": "b366be54-70b3-5edd-bac2-a78060730111",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 6787,
+      "span_end_char": 7881
+    },
+    {
+      "node_id": "77aa631e-ac15-560e-ac86-0975673b9a2c",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 7881,
+      "span_end_char": 8257
+    },
+    {
+      "node_id": "3068e0a9-7b17-5615-80e5-f6f2d0ee2a81",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 8257,
+      "span_end_char": 10520
+    },
+    {
+      "node_id": "6682d109-95a2-5179-80e3-4468d8003f10",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 10520,
+      "span_end_char": 11320
+    },
+    {
+      "node_id": "aa19c8af-8156-59a4-848b-bbe8353587e9",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 11320,
+      "span_end_char": 14171
+    },
+    {
+      "node_id": "c2b8a067-52ab-5c6e-bd48-53bb33f01223",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 14171,
+      "span_end_char": 16299
+    },
+    {
+      "node_id": "a0b86512-f144-5e7d-90ed-320edc8c10f4",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 16299,
+      "span_end_char": 16733
+    },
+    {
+      "node_id": "a2d308de-f370-52aa-b5f1-f45289391b23",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 16733,
+      "span_end_char": 20045
+    },
+    {
+      "node_id": "fa979102-6868-5850-abeb-a1630215b94d",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 20045,
+      "span_end_char": 21151
+    },
+    {
+      "node_id": "6eec09a8-ccd2-5ada-b18e-47e9cec2f056",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 21151,
+      "span_end_char": 22738
+    },
+    {
+      "node_id": "fe97f471-ef29-5a7c-b861-e81db56ef1b0",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 22738,
+      "span_end_char": 23340
+    },
+    {
+      "node_id": "cae13ae9-5308-5a12-a4fd-74d639042d99",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 23340,
+      "span_end_char": 24891
+    },
+    {
+      "node_id": "1dd69b6f-1137-534d-8da9-20d56e901498",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 24891,
+      "span_end_char": 25469
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 355
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "node_id": "b204e632-ac16-5823-87ca-c0bd1bc7e5c0",
+      "node_label": "Điều 2",
+      "chunk_id": "47e1c191-4b45-5aed-be8d-ae4bf2f09e46",
+      "evidence_start": 3360,
+      "evidence_end": 3507,
+      "evidence_text": ".\n7. Dữ liệu chủ là dữ liệu gốc chứa thông tin cơ bản nhất để mô tả một đối tượng cụ thể làm cơ sở để tham chiếu, đồng bộ giữa các cơ sở dữ liệu ho",
+      "evidence_sha256": "404e11587717b4d198efa15a336d1c5ceb4e655a3052d1cf48f90e37cff1c463"
+    },
+    {
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "node_id": "aa19c8af-8156-59a4-848b-bbe8353587e9",
+      "node_label": "Điều 7",
+      "chunk_id": "5b1a4497-a2c6-5599-b25f-98a364ebe839",
+      "evidence_start": 12994,
+      "evidence_end": 13084,
+      "evidence_text": "trừ trường hợp yêu cầu cung cấp dữ liệu phục vụ cập nhật hoặc sử dụng cho mục đích xác min",
+      "evidence_sha256": "a3b1acd361283a92d83b0909ce1acb091f3337404345a0ce1e82b962e10157ff"
+    },
+    {
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "node_id": "a2d308de-f370-52aa-b5f1-f45289391b23",
+      "node_label": "Điều 10",
+      "chunk_id": "6f8758b2-a6b2-580d-86da-683eb250faaf",
+      "evidence_start": 17707,
+      "evidence_end": 17716,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · dữ liệu · Điều 1",
+  "topic_keywords": [
+    "Dữ liệu chủ của cơ sở dữ liệu quốc gia",
+    "dữ liệu · dữ liệu · Điều 1",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "Giao dịch điện tử",
+    "Doanh nghiệp",
+    "phần mềm",
+    "Thủ tướng Chính phủ"
+  ]
+}

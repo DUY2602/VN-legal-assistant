@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_271","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"việc dân sự · người đại diện","naming_reason":"Cụm từ ‘việc dân sự’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘người đại diện’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"a8102821-4261-5f62-a5b1-e108b69a0b4a","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 367","span_start_char":352337,"span_end_char":353487},{"node_id":"61ee264e-bbc0-5d58-ba33-84b9212c36a8","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 369","span_start_char":355060,"span_end_char":356848},{"node_id":"068de14c-098f-50cb-859c-acea5eb17808","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 374","span_start_char":361104,"span_end_char":362408},{"node_id":"ec9d96f1-e9af-5fcc-b3e4-afb309554e3d","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 375","span_start_char":362408,"span_end_char":365387}],"key_entities":[{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":8},{"entity_id":"cc3a868e-64c1-5f59-868e-8fff947d648b","canonical_name":"Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người","entity_type":"condition","count_in_cluster":2},{"entity_id":"e0923f23-e7c8-5f1d-91dd-6f350928772a","canonical_name":"có quyền lợi, nghĩa vụ liên quan, người có quyền lợi, nghĩa vụ liên quan hoặc người","entity_type":"right","count_in_cluster":2},{"entity_id":"92d59b7d-51da-548e-8b00-35211431b503","canonical_name":"trong trường hợp này, quyền yêu cầu Tòa án giải quyết việc dân sự đó theo thủ tục do Bộ luật","entity_type":"condition","count_in_cluster":1},{"entity_id":"1d0bf544-1d3c-53cf-8040-b8351802c698","canonical_name":"trừ trường hợp người yêu cầu đề nghị Tòa án giải quyết việc dân sự vắng mặt họ","entity_type":"condition","count_in_cluster":1},{"entity_id":"fb9eeaea-a486-5ad8-87ef-eaa691c9887c","canonical_name":"có quyền lợi, nghĩa vụ liên quan hoặc người đại diện hợp pháp, người bảo vệ quyền và","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"a8102821-4261-5f62-a5b1-e108b69a0b4a","node_label":"Điều 367","chunk_id":"3e2c2559-ddcc-5a19-9ee2-2504842f665b","evidence_start":353275,"evidence_end":353366,"evidence_text":"Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người","evidence_sha256":"5c9790294a8c6dc3101afc598aa00f5a1032acf2ae3ea4679ddaec69e42fb8dc"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"068de14c-098f-50cb-859c-acea5eb17808","node_label":"Điều 374","chunk_id":"b3134d01-d082-51ce-ba67-68c87bd3fbd0","evidence_start":362196,"evidence_end":362287,"evidence_text":"Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người","evidence_sha256":"5c9790294a8c6dc3101afc598aa00f5a1032acf2ae3ea4679ddaec69e42fb8dc"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"ec9d96f1-e9af-5fcc-b3e4-afb309554e3d","node_label":"Điều 375","chunk_id":"338d6980-091c-56da-a569-9630f4f4ebcc","evidence_start":365340,"evidence_end":365369,"evidence_text":"quy định tại khoản 2 Điều 109","evidence_sha256":"2142d2542f338672dc9133a9c5123a96bd1775313cd01fc3105d55cfca03f9f0"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_271",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Việc dân sự và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: việc dân sự; người đại diện. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "a8102821-4261-5f62-a5b1-e108b69a0b4a",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 367",
+      "span_start_char": 352337,
+      "span_end_char": 353487
+    },
+    {
+      "node_id": "61ee264e-bbc0-5d58-ba33-84b9212c36a8",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 369",
+      "span_start_char": 355060,
+      "span_end_char": 356848
+    },
+    {
+      "node_id": "068de14c-098f-50cb-859c-acea5eb17808",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 374",
+      "span_start_char": 361104,
+      "span_end_char": 362408
+    },
+    {
+      "node_id": "ec9d96f1-e9af-5fcc-b3e4-afb309554e3d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 375",
+      "span_start_char": 362408,
+      "span_end_char": 365387
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "cc3a868e-64c1-5f59-868e-8fff947d648b",
+      "canonical_name": "Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e0923f23-e7c8-5f1d-91dd-6f350928772a",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan, người có quyền lợi, nghĩa vụ liên quan hoặc người",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "92d59b7d-51da-548e-8b00-35211431b503",
+      "canonical_name": "trong trường hợp này, quyền yêu cầu Tòa án giải quyết việc dân sự đó theo thủ tục do Bộ luật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1d0bf544-1d3c-53cf-8040-b8351802c698",
+      "canonical_name": "trừ trường hợp người yêu cầu đề nghị Tòa án giải quyết việc dân sự vắng mặt họ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "fb9eeaea-a486-5ad8-87ef-eaa691c9887c",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan hoặc người đại diện hợp pháp, người bảo vệ quyền và",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "a8102821-4261-5f62-a5b1-e108b69a0b4a",
+      "node_label": "Điều 367",
+      "chunk_id": "3e2c2559-ddcc-5a19-9ee2-2504842f665b",
+      "evidence_start": 353275,
+      "evidence_end": 353366,
+      "evidence_text": "Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người",
+      "evidence_sha256": "5c9790294a8c6dc3101afc598aa00f5a1032acf2ae3ea4679ddaec69e42fb8dc"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "068de14c-098f-50cb-859c-acea5eb17808",
+      "node_label": "Điều 374",
+      "chunk_id": "b3134d01-d082-51ce-ba67-68c87bd3fbd0",
+      "evidence_start": 362196,
+      "evidence_end": 362287,
+      "evidence_text": "Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người",
+      "evidence_sha256": "5c9790294a8c6dc3101afc598aa00f5a1032acf2ae3ea4679ddaec69e42fb8dc"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "ec9d96f1-e9af-5fcc-b3e4-afb309554e3d",
+      "node_label": "Điều 375",
+      "chunk_id": "338d6980-091c-56da-a569-9630f4f4ebcc",
+      "evidence_start": 365340,
+      "evidence_end": 365369,
+      "evidence_text": "quy định tại khoản 2 Điều 109",
+      "evidence_sha256": "2142d2542f338672dc9133a9c5123a96bd1775313cd01fc3105d55cfca03f9f0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "việc dân sự · người đại diện",
+  "topic_keywords": [
+    "Việc dân sự và người đại diện",
+    "việc dân sự · người đại diện",
+    "người đại diện",
+    "Trong trường hợp cần thiết, Tòa án có thể triệu tập người làm chứng, người giám định, người",
+    "có quyền lợi, nghĩa vụ liên quan, người có quyền lợi, nghĩa vụ liên quan hoặc người",
+    "trong trường hợp này, quyền yêu cầu Tòa án giải quyết việc dân sự đó theo thủ tục do Bộ luật",
+    "trừ trường hợp người yêu cầu đề nghị Tòa án giải quyết việc dân sự vắng mặt họ",
+    "có quyền lợi, nghĩa vụ liên quan hoặc người đại diện hợp pháp, người bảo vệ quyền và"
+  ]
+}

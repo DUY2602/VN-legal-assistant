@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_705","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư liên tịch số 19/2012/TTLT-BTC - BKH&ĐT-BTTTT Hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"51aa83ed-e751-5097-bb8e-c804a91d7c69","vbpl_id":"110240","so_ky_hieu":"19/2012/TTLT-BTC - BKH&ĐT-BTTTT","label":"Điều 1","span_start_char":1693,"span_end_char":1834}],"key_entities":[],"summary_points":[{"vbpl_id":"110240","so_ky_hieu":"19/2012/TTLT-BTC - BKH&ĐT-BTTTT","node_id":"51aa83ed-e751-5097-bb8e-c804a91d7c69","node_label":"Điều 1","chunk_id":"51aa83ed-e751-5097-bb8e-c804a91d7c69","evidence_start":1693,"evidence_end":1913,"evidence_text":"Điều 1. Phạm vi áp dụng\nThông tư này hướng dẫn việc quản lý và sử dụng kinh phí chi ứng dụng công nghệ thông tin thực hiện các nhiệm vụ sau:\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng cho các cơ quan nhà nước, các cơ","evidence_sha256":"e3a33fa1214a4f0133794f2a7b6677a3ef81f1de12ee374135f578446525a061"}]}
+{
+  "cluster_id": "cluster_coarse_705",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phạm vi áp dụng",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Phạm vi áp dụng; thuộc văn bản về Bkh&đt-btttt hướng dẫn quản lý và sử dụng kinh phí thực hiện chương… (19/2012/TTLT-BTC - BKH&ĐT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "51aa83ed-e751-5097-bb8e-c804a91d7c69",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1693,
+      "span_end_char": 1834
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "node_id": "51aa83ed-e751-5097-bb8e-c804a91d7c69",
+      "node_label": "Điều 1",
+      "chunk_id": "51aa83ed-e751-5097-bb8e-c804a91d7c69",
+      "evidence_start": 1693,
+      "evidence_end": 1913,
+      "evidence_text": "Điều 1. Phạm vi áp dụng\nThông tư này hướng dẫn việc quản lý và sử dụng kinh phí chi ứng dụng công nghệ thông tin thực hiện các nhiệm vụ sau:\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng cho các cơ quan nhà nước, các cơ",
+      "evidence_sha256": "e3a33fa1214a4f0133794f2a7b6677a3ef81f1de12ee374135f578446525a061"
+    }
+  ],
+  "source_topic_name": "Thông tư liên tịch số 19/2012/TTLT-BTC - BKH&ĐT-BTTTT Hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước — Chương I · Điều 1",
+  "topic_keywords": [
+    "Phạm vi áp dụng",
+    "Thông tư liên tịch số 19/2012/TTLT-BTC - BKH&ĐT-BTTTT Hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước — Chương I · Điều 1"
+  ]
+}

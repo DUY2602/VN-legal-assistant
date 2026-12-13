@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_247","level":"shelf","parent_cluster_id":null,"topic_name":"khoa học và · Điều 1","naming_reason":"Cụm từ ‘khoa học và’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Điều 1.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"e73cce93-2ab1-5832-8041-b3e6db2eeac3","vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","label":"Điều 1","span_start_char":1474,"span_end_char":1722},{"node_id":"9047175e-bb89-59f3-876a-28bc04024a17","vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","label":"Điều 2","span_start_char":1722,"span_end_char":1772},{"node_id":"b20e5e87-aaa1-5f51-9b63-1c0329b88700","vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","label":"Điều 3","span_start_char":1772,"span_end_char":2086},{"node_id":"d0c256dd-bc48-5f3a-816f-78534e6fec30","vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","label":"Điều 4","span_start_char":2086,"span_end_char":2383}],"key_entities":[],"summary_points":[{"vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","node_id":"e73cce93-2ab1-5832-8041-b3e6db2eeac3","node_label":"Điều 1","chunk_id":"e73cce93-2ab1-5832-8041-b3e6db2eeac3","evidence_start":1474,"evidence_end":1694,"evidence_text":"Điều 1. Ban hành kèm theo Quyết định này \"Mẫu hợp đồng nghiên cứu khoa học và phát triển công nghệ\" và \"Mẫu báo cáo định kỳ\" để thực hiện các đề tài, dự án khoa học và công nghệ thuộc các Chương trình khoa học và công ng","evidence_sha256":"fadb4daa2e83e8b5be0d366fd94488dcd1961b0653aab23fb25b8ca129a77bcd"},{"vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","node_id":"9047175e-bb89-59f3-876a-28bc04024a17","node_label":"Điều 2","chunk_id":"9047175e-bb89-59f3-876a-28bc04024a17","evidence_start":1722,"evidence_end":1942,"evidence_text":"Điều 2. Quyết định này có hiệu lực kể từ ngày ký.\nĐiều 3. Cơ quan quản lý nhà nước về khoa học và công nghệ thuộc các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các tỉnh, thành phố trực thuộc Trung ương vận dụng Mẫu ","evidence_sha256":"a2359f261997339c686ae023eb6263fdbf1c20f30d4d64a1b3ab67831b63e3c3"},{"vbpl_id":"46197","so_ky_hieu":"293/QĐ-BKHCN","node_id":"b20e5e87-aaa1-5f51-9b63-1c0329b88700","node_label":"Điều 3","chunk_id":"b20e5e87-aaa1-5f51-9b63-1c0329b88700","evidence_start":1772,"evidence_end":1992,"evidence_text":"Điều 3. Cơ quan quản lý nhà nước về khoa học và công nghệ thuộc các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các tỉnh, thành phố trực thuộc Trung ương vận dụng Mẫu hợp đồng và Mẫu báo cáo này để xây dựng Mẫu hợp đồ","evidence_sha256":"20e70af57f6184643fd89f2b8ee0da46927e189dc45f3f21400a5e19f45b8234"}]}
+{
+  "cluster_id": "cluster_coarse_247",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ban hành kèm theo quyết định này \"mẫu hợp đồng nghiên cứu khoa học và phát triển công…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Quyết định này \"Mẫu hợp đồng nghiên cứu khoa học và phát triển công nghệ\" và \"Mẫu báo cáo định kỳ\" để thực hiện các đề tài, dự án khoa học và công nghệ thuộc các Chương trình khoa học và công nghệ trọng điểm cấp nhà nước; văn bản nguồn: 293/QĐ-BKHCN.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "e73cce93-2ab1-5832-8041-b3e6db2eeac3",
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1474,
+      "span_end_char": 1722
+    },
+    {
+      "node_id": "9047175e-bb89-59f3-876a-28bc04024a17",
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1722,
+      "span_end_char": 1772
+    },
+    {
+      "node_id": "b20e5e87-aaa1-5f51-9b63-1c0329b88700",
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "label": "Điều 3",
+      "span_start_char": 1772,
+      "span_end_char": 2086
+    },
+    {
+      "node_id": "d0c256dd-bc48-5f3a-816f-78534e6fec30",
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 2086,
+      "span_end_char": 2383
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "node_id": "e73cce93-2ab1-5832-8041-b3e6db2eeac3",
+      "node_label": "Điều 1",
+      "chunk_id": "e73cce93-2ab1-5832-8041-b3e6db2eeac3",
+      "evidence_start": 1474,
+      "evidence_end": 1694,
+      "evidence_text": "Điều 1. Ban hành kèm theo Quyết định này \"Mẫu hợp đồng nghiên cứu khoa học và phát triển công nghệ\" và \"Mẫu báo cáo định kỳ\" để thực hiện các đề tài, dự án khoa học và công nghệ thuộc các Chương trình khoa học và công ng",
+      "evidence_sha256": "fadb4daa2e83e8b5be0d366fd94488dcd1961b0653aab23fb25b8ca129a77bcd"
+    },
+    {
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "node_id": "9047175e-bb89-59f3-876a-28bc04024a17",
+      "node_label": "Điều 2",
+      "chunk_id": "9047175e-bb89-59f3-876a-28bc04024a17",
+      "evidence_start": 1722,
+      "evidence_end": 1942,
+      "evidence_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký.\nĐiều 3. Cơ quan quản lý nhà nước về khoa học và công nghệ thuộc các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các tỉnh, thành phố trực thuộc Trung ương vận dụng Mẫu ",
+      "evidence_sha256": "a2359f261997339c686ae023eb6263fdbf1c20f30d4d64a1b3ab67831b63e3c3"
+    },
+    {
+      "vbpl_id": "46197",
+      "so_ky_hieu": "293/QĐ-BKHCN",
+      "node_id": "b20e5e87-aaa1-5f51-9b63-1c0329b88700",
+      "node_label": "Điều 3",
+      "chunk_id": "b20e5e87-aaa1-5f51-9b63-1c0329b88700",
+      "evidence_start": 1772,
+      "evidence_end": 1992,
+      "evidence_text": "Điều 3. Cơ quan quản lý nhà nước về khoa học và công nghệ thuộc các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các tỉnh, thành phố trực thuộc Trung ương vận dụng Mẫu hợp đồng và Mẫu báo cáo này để xây dựng Mẫu hợp đồ",
+      "evidence_sha256": "20e70af57f6184643fd89f2b8ee0da46927e189dc45f3f21400a5e19f45b8234"
+    }
+  ],
+  "source_topic_name": "khoa học và · Điều 1",
+  "topic_keywords": [
+    "Ban hành kèm theo quyết định này \"mẫu hợp đồng nghiên cứu khoa học và phát triển công…",
+    "khoa học và · Điều 1"
+  ]
+}

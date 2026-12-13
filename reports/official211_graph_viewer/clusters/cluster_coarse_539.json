@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_539","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử — Chương IX · Điều 53","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 53.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"a82214ea-ef97-5938-99a1-9f2522efcd51","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 53","span_start_char":86396,"span_end_char":86764},{"node_id":"b20ae6f6-c384-562b-8430-3cfd9c6c6883","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 54","span_start_char":86764,"span_end_char":87610}],"key_entities":[],"summary_points":[{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"a82214ea-ef97-5938-99a1-9f2522efcd51","node_label":"Điều 53","chunk_id":"a82214ea-ef97-5938-99a1-9f2522efcd51","evidence_start":86396,"evidence_end":86616,"evidence_text":"Điều 53. Quy định chuyển tiếp\nNền tảng thương mại điện tử (website, ứng dụng) đã được xác nhận thông báo hoặc đăng ký hoạt động trước ngày 01 tháng 7 năm 2026 được tiếp tục hoạt động theo nội dung đã xác nhận đến hết ngà","evidence_sha256":"5d920396afd657cb3fadf92b62df99ceb6da5f3bd22313cc32b95f7fff11d4aa"},{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"b20ae6f6-c384-562b-8430-3cfd9c6c6883","node_label":"Điều 54","chunk_id":"b20ae6f6-c384-562b-8430-3cfd9c6c6883","evidence_start":86764,"evidence_end":86984,"evidence_text":"Điều 54. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.\nNơi nhận:\n- Ban Bí thư Trun","evidence_sha256":"a6b93fa87bf59a915650213010fa01aca14f04e6b531a29d9a4f16bbcae32d0c"}]}
+{
+  "cluster_id": "cluster_coarse_539",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chuyển tiếp — 248/2026/NĐ-CP, điều 53–54",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quy định chuyển tiếp; thuộc văn bản về Một số điều của luật thương mại điện tử (248/2026/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 248/2026/NĐ-CP, Điều 53–54.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "a82214ea-ef97-5938-99a1-9f2522efcd51",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 53",
+      "span_start_char": 86396,
+      "span_end_char": 86764
+    },
+    {
+      "node_id": "b20ae6f6-c384-562b-8430-3cfd9c6c6883",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 54",
+      "span_start_char": 86764,
+      "span_end_char": 87610
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "a82214ea-ef97-5938-99a1-9f2522efcd51",
+      "node_label": "Điều 53",
+      "chunk_id": "a82214ea-ef97-5938-99a1-9f2522efcd51",
+      "evidence_start": 86396,
+      "evidence_end": 86616,
+      "evidence_text": "Điều 53. Quy định chuyển tiếp\nNền tảng thương mại điện tử (website, ứng dụng) đã được xác nhận thông báo hoặc đăng ký hoạt động trước ngày 01 tháng 7 năm 2026 được tiếp tục hoạt động theo nội dung đã xác nhận đến hết ngà",
+      "evidence_sha256": "5d920396afd657cb3fadf92b62df99ceb6da5f3bd22313cc32b95f7fff11d4aa"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "b20ae6f6-c384-562b-8430-3cfd9c6c6883",
+      "node_label": "Điều 54",
+      "chunk_id": "b20ae6f6-c384-562b-8430-3cfd9c6c6883",
+      "evidence_start": 86764,
+      "evidence_end": 86984,
+      "evidence_text": "Điều 54. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.\nNơi nhận:\n- Ban Bí thư Trun",
+      "evidence_sha256": "a6b93fa87bf59a915650213010fa01aca14f04e6b531a29d9a4f16bbcae32d0c"
+    }
+  ],
+  "source_topic_name": "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử — Chương IX · Điều 53",
+  "topic_keywords": [
+    "Quy định chuyển tiếp — 248/2026/NĐ-CP, điều 53–54",
+    "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử — Chương IX · Điều 53"
+  ]
+}

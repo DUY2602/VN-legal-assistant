@@ -1,1 +1,124 @@
-{"cluster_id":"cluster_coarse_147","level":"shelf","parent_cluster_id":null,"topic_name":"yêu cầu · không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này","naming_reason":"Cụm từ ‘yêu cầu’ lặp trong tiêu đề Điều của 7 thành viên. Display label disambiguated with member evidence: không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":7,"member_articles":[{"node_id":"a46c2a73-4ee2-565d-8ef4-6edf44e88f8e","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 435","span_start_char":407363,"span_end_char":407675},{"node_id":"dfad70a6-38d4-563a-8d1b-b67266981284","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 436","span_start_char":407675,"span_end_char":408111},{"node_id":"8c504e9a-33ff-5da3-a18f-124d05c15cbc","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 440","span_start_char":415879,"span_end_char":416671},{"node_id":"cc533684-bd60-5c5a-88ca-51e034c5a5e0","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 446","span_start_char":422318,"span_end_char":423279},{"node_id":"d52944fb-1c3f-5ad7-9945-1161e5749d90","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 448","span_start_char":424451,"span_end_char":425293},{"node_id":"6b4f3261-59bc-538d-943a-0f95125ef0ea","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 449","span_start_char":425293,"span_end_char":426046},{"node_id":"401ee443-654d-5b8c-bf15-660cb45de114","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 450","span_start_char":426046,"span_end_char":426275}],"key_entities":[{"entity_id":"331dd876-4708-5cf7-8378-60b389b48e79","canonical_name":"không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"a8ef3138-dd3f-5273-ad9e-1e33f1337e69","canonical_name":"có quyền ra một trong các quyết định sau đây","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"6b4f3261-59bc-538d-943a-0f95125ef0ea","node_label":"Điều 449","chunk_id":"286dfa86-9c0e-5613-abe0-4aec2a27e4c4","evidence_start":426007,"evidence_end":426028,"evidence_text":"quy định tại Điều 439","evidence_sha256":"640db5f6c0d70a7ac53dc8029908dbe64b546213557ee1cb8397fa6d0cb303b9"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"8c504e9a-33ff-5da3-a18f-124d05c15cbc","node_label":"Điều 440","chunk_id":"0ac553be-9d09-58c5-8d08-5ed1e66bb292","evidence_start":416227,"evidence_end":416248,"evidence_text":"quy định tại Điều 470","evidence_sha256":"f5b8150a67ae43b7ace4c5f1ffb4bdf5364fba0b320550bab978c2908d1f47c7"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"a46c2a73-4ee2-565d-8ef4-6edf44e88f8e","node_label":"Điều 435","chunk_id":"a46c2a73-4ee2-565d-8ef4-6edf44e88f8e","evidence_start":407363,"evidence_end":407583,"evidence_text":"Điều 435. Chuyển hồ sơ cho Tòa án\nTrường hợp Bộ Tư pháp nhận được đơn yêu cầu và giấy tờ, tài liệu quy định tại khoản 1 Điều 434 của Bộ luật này thì trong thời hạn 05 ngày làm việc, kể từ ngày nhận được hồ sơ, Bộ Tư pháp","evidence_sha256":"307930a02a17eac28b3edcf5787c025e186fa845dd1e3f2d2ed8739361c3f306"}]}
+{
+  "cluster_id": "cluster_coarse_147",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn yêu cầu không công nhận bản án, quyết định dân sự của tòa án nước ngoài không có yêu…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu không công nhận bản án, quyết định dân sự của Tòa án nước ngoài không có yêu cầu thi hành tại Việt Nam; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "a46c2a73-4ee2-565d-8ef4-6edf44e88f8e",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 435",
+      "span_start_char": 407363,
+      "span_end_char": 407675
+    },
+    {
+      "node_id": "dfad70a6-38d4-563a-8d1b-b67266981284",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 436",
+      "span_start_char": 407675,
+      "span_end_char": 408111
+    },
+    {
+      "node_id": "8c504e9a-33ff-5da3-a18f-124d05c15cbc",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 440",
+      "span_start_char": 415879,
+      "span_end_char": 416671
+    },
+    {
+      "node_id": "cc533684-bd60-5c5a-88ca-51e034c5a5e0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 446",
+      "span_start_char": 422318,
+      "span_end_char": 423279
+    },
+    {
+      "node_id": "d52944fb-1c3f-5ad7-9945-1161e5749d90",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 448",
+      "span_start_char": 424451,
+      "span_end_char": 425293
+    },
+    {
+      "node_id": "6b4f3261-59bc-538d-943a-0f95125ef0ea",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 449",
+      "span_start_char": 425293,
+      "span_end_char": 426046
+    },
+    {
+      "node_id": "401ee443-654d-5b8c-bf15-660cb45de114",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 450",
+      "span_start_char": 426046,
+      "span_end_char": 426275
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "331dd876-4708-5cf7-8378-60b389b48e79",
+      "canonical_name": "không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a8ef3138-dd3f-5273-ad9e-1e33f1337e69",
+      "canonical_name": "có quyền ra một trong các quyết định sau đây",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "6b4f3261-59bc-538d-943a-0f95125ef0ea",
+      "node_label": "Điều 449",
+      "chunk_id": "286dfa86-9c0e-5613-abe0-4aec2a27e4c4",
+      "evidence_start": 426007,
+      "evidence_end": 426028,
+      "evidence_text": "quy định tại Điều 439",
+      "evidence_sha256": "640db5f6c0d70a7ac53dc8029908dbe64b546213557ee1cb8397fa6d0cb303b9"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "8c504e9a-33ff-5da3-a18f-124d05c15cbc",
+      "node_label": "Điều 440",
+      "chunk_id": "0ac553be-9d09-58c5-8d08-5ed1e66bb292",
+      "evidence_start": 416227,
+      "evidence_end": 416248,
+      "evidence_text": "quy định tại Điều 470",
+      "evidence_sha256": "f5b8150a67ae43b7ace4c5f1ffb4bdf5364fba0b320550bab978c2908d1f47c7"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "a46c2a73-4ee2-565d-8ef4-6edf44e88f8e",
+      "node_label": "Điều 435",
+      "chunk_id": "a46c2a73-4ee2-565d-8ef4-6edf44e88f8e",
+      "evidence_start": 407363,
+      "evidence_end": 407583,
+      "evidence_text": "Điều 435. Chuyển hồ sơ cho Tòa án\nTrường hợp Bộ Tư pháp nhận được đơn yêu cầu và giấy tờ, tài liệu quy định tại khoản 1 Điều 434 của Bộ luật này thì trong thời hạn 05 ngày làm việc, kể từ ngày nhận được hồ sơ, Bộ Tư pháp",
+      "evidence_sha256": "307930a02a17eac28b3edcf5787c025e186fa845dd1e3f2d2ed8739361c3f306"
+    }
+  ],
+  "source_topic_name": "yêu cầu · không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
+  "topic_keywords": [
+    "Đơn yêu cầu không công nhận bản án, quyết định dân sự của tòa án nước ngoài không có yêu…",
+    "yêu cầu · không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
+    "không được công nhận trong các trường hợp quy định tại Điều 439 của Bộ luật này",
+    "có quyền ra một trong các quyết định sau đây"
+  ]
+}

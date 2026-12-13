@@ -1,1 +1,208 @@
-{"cluster_id":"cluster_coarse_061","level":"shelf","parent_cluster_id":null,"topic_name":"giám đốc thẩm · không được bảo vệ theo đúng quy định của pháp luật","naming_reason":"Cụm từ ‘giám đốc thẩm’ lặp trong tiêu đề Điều của 10 thành viên. Display label disambiguated with member evidence: không được bảo vệ theo đúng quy định của pháp luật.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":14,"member_articles":[{"node_id":"da1f86a6-30a7-5126-8192-27805faa7ffa","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 325","span_start_char":308548,"span_end_char":308753},{"node_id":"34914d61-fa51-5f11-87db-78f7e66fd3e5","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 326","span_start_char":308753,"span_end_char":310046},{"node_id":"30092ab5-a5a8-5565-bffc-ab8c4df8c3be","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 330","span_start_char":314191,"span_end_char":314963},{"node_id":"6dc4e0e0-f341-5664-9360-0b9bb37d6294","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 333","span_start_char":316237,"span_end_char":316966},{"node_id":"5fbc845b-f2ac-57fe-8430-6afc412bdc64","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 335","span_start_char":317974,"span_end_char":318643},{"node_id":"1efae4a7-f12f-5a0b-89dd-7b5806a46500","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 339","span_start_char":322719,"span_end_char":322941},{"node_id":"4561b088-a70e-5697-afc3-9323fe990301","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 340","span_start_char":322941,"span_end_char":323320},{"node_id":"03ba1773-e5da-5a5a-95a5-e993e47a3cc7","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 342","span_start_char":325707,"span_end_char":326253},{"node_id":"95a3d2eb-6dd9-56bd-8605-9a3340134b65","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 343","span_start_char":326253,"span_end_char":326939},{"node_id":"4d601497-1c38-5887-95f3-e1de3c8ea5bf","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 344","span_start_char":326939,"span_end_char":327489},{"node_id":"c8c22885-ac39-5057-8cb5-a4eb1ee13327","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 345","span_start_char":327489,"span_end_char":328373},{"node_id":"97cbbf2e-51e2-5549-b6ef-aa64bd50a18f","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 346","span_start_char":328373,"span_end_char":328836},{"node_id":"aecd4045-ae5b-56e8-ac9f-9a55111930fb","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 347","span_start_char":328836,"span_end_char":329482},{"node_id":"c9b263c4-44eb-525c-bc30-ecd016d83df9","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 349","span_start_char":330989,"span_end_char":331133}],"key_entities":[{"entity_id":"d019424a-d1c9-5ab7-aaf3-92183f5c55a3","canonical_name":"không được bảo vệ theo đúng quy định của pháp luật","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"84a9fe39-f5a4-5409-a4ea-35a7511e4567","canonical_name":"có quyền cung cấp tài liệu, chứng cứ cho người có thẩm quyền kháng nghị theo thủ tục","entity_type":"right","count_in_cluster":1},{"entity_id":"eae86300-be33-5a16-aa91-771551001f2e","canonical_name":"có quyền yêu cầu người có đơn bổ sung tài liệu, chứng cứ hoặc tự mình kiểm tra, xác","entity_type":"right","count_in_cluster":1},{"entity_id":"9a1e2781-d967-579d-90d9-5fec84116c0b","canonical_name":"có quyền rút một phần hoặc toàn bộ kháng nghị trước khi mở phiên tòa hoặc tại phiên","entity_type":"right","count_in_cluster":1},{"entity_id":"1e086eff-3030-5f62-a245-d804720bb016","canonical_name":"có quyền thay đổi, bổ sung kháng nghị nếu chưa hết thời hạn kháng nghị quy định tại","entity_type":"right","count_in_cluster":1},{"entity_id":"3070c42d-85d6-51d0-994b-4382e4407ff6","canonical_name":"có quyền xem xét phần quyết định của bản án, quyết định đã có hiệu lực pháp luật khô","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"5fbc845b-f2ac-57fe-8430-6afc412bdc64","node_label":"Điều 335","chunk_id":"30c6b2f1-c542-5866-8583-10a253caf374","evidence_start":318140,"evidence_end":318161,"evidence_text":"quy định tại Điều 334","evidence_sha256":"79aa880478654086491d05782c9d83d34450a0b2a509000030f4e807dbd2ec72"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"34914d61-fa51-5f11-87db-78f7e66fd3e5","node_label":"Điều 326","chunk_id":"3e9b2cda-3ea0-5005-9047-5e7270f711a4","evidence_start":309590,"evidence_end":309611,"evidence_text":"quy định tại Điều 331","evidence_sha256":"738e1cb2c3501c700587ecd857ee4cf788b59542579258daeaf8c7f538999f6e"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"30092ab5-a5a8-5565-bffc-ab8c4df8c3be","node_label":"Điều 330","chunk_id":"77b56b21-3d9d-5196-868c-11f8d14b4390","evidence_start":314278,"evidence_end":314362,"evidence_text":"có quyền cung cấp tài liệu, chứng cứ cho người có thẩm quyền kháng nghị theo thủ tục","evidence_sha256":"d114ddc7c0cbf687211f41fd6041a875c394da773e337d7e35fb58707e576690"}]}
+{
+  "cluster_id": "cluster_coarse_061",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hủy một phần hoặc toàn bộ bản án, quyết định của tòa án đã có hiệu lực pháp luật để xét…",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Hủy một phần hoặc toàn bộ bản án, quyết định của Tòa án đã có hiệu lực pháp luật để xét xử lại theo thủ tục sơ thẩm hoặc xét xử lại theo thủ tục phúc thẩm; thuộc văn bản về Tố tụng dân sự số 92/2015/qh13 (92/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 14,
+  "member_articles": [
+    {
+      "node_id": "da1f86a6-30a7-5126-8192-27805faa7ffa",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 325",
+      "span_start_char": 308548,
+      "span_end_char": 308753
+    },
+    {
+      "node_id": "34914d61-fa51-5f11-87db-78f7e66fd3e5",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 326",
+      "span_start_char": 308753,
+      "span_end_char": 310046
+    },
+    {
+      "node_id": "30092ab5-a5a8-5565-bffc-ab8c4df8c3be",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 330",
+      "span_start_char": 314191,
+      "span_end_char": 314963
+    },
+    {
+      "node_id": "6dc4e0e0-f341-5664-9360-0b9bb37d6294",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 333",
+      "span_start_char": 316237,
+      "span_end_char": 316966
+    },
+    {
+      "node_id": "5fbc845b-f2ac-57fe-8430-6afc412bdc64",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 335",
+      "span_start_char": 317974,
+      "span_end_char": 318643
+    },
+    {
+      "node_id": "1efae4a7-f12f-5a0b-89dd-7b5806a46500",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 339",
+      "span_start_char": 322719,
+      "span_end_char": 322941
+    },
+    {
+      "node_id": "4561b088-a70e-5697-afc3-9323fe990301",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 340",
+      "span_start_char": 322941,
+      "span_end_char": 323320
+    },
+    {
+      "node_id": "03ba1773-e5da-5a5a-95a5-e993e47a3cc7",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 342",
+      "span_start_char": 325707,
+      "span_end_char": 326253
+    },
+    {
+      "node_id": "95a3d2eb-6dd9-56bd-8605-9a3340134b65",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 343",
+      "span_start_char": 326253,
+      "span_end_char": 326939
+    },
+    {
+      "node_id": "4d601497-1c38-5887-95f3-e1de3c8ea5bf",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 344",
+      "span_start_char": 326939,
+      "span_end_char": 327489
+    },
+    {
+      "node_id": "c8c22885-ac39-5057-8cb5-a4eb1ee13327",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 345",
+      "span_start_char": 327489,
+      "span_end_char": 328373
+    },
+    {
+      "node_id": "97cbbf2e-51e2-5549-b6ef-aa64bd50a18f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 346",
+      "span_start_char": 328373,
+      "span_end_char": 328836
+    },
+    {
+      "node_id": "aecd4045-ae5b-56e8-ac9f-9a55111930fb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 347",
+      "span_start_char": 328836,
+      "span_end_char": 329482
+    },
+    {
+      "node_id": "c9b263c4-44eb-525c-bc30-ecd016d83df9",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 349",
+      "span_start_char": 330989,
+      "span_end_char": 331133
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d019424a-d1c9-5ab7-aaf3-92183f5c55a3",
+      "canonical_name": "không được bảo vệ theo đúng quy định của pháp luật",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "84a9fe39-f5a4-5409-a4ea-35a7511e4567",
+      "canonical_name": "có quyền cung cấp tài liệu, chứng cứ cho người có thẩm quyền kháng nghị theo thủ tục",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "eae86300-be33-5a16-aa91-771551001f2e",
+      "canonical_name": "có quyền yêu cầu người có đơn bổ sung tài liệu, chứng cứ hoặc tự mình kiểm tra, xác",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9a1e2781-d967-579d-90d9-5fec84116c0b",
+      "canonical_name": "có quyền rút một phần hoặc toàn bộ kháng nghị trước khi mở phiên tòa hoặc tại phiên",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1e086eff-3030-5f62-a245-d804720bb016",
+      "canonical_name": "có quyền thay đổi, bổ sung kháng nghị nếu chưa hết thời hạn kháng nghị quy định tại",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3070c42d-85d6-51d0-994b-4382e4407ff6",
+      "canonical_name": "có quyền xem xét phần quyết định của bản án, quyết định đã có hiệu lực pháp luật khô",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "5fbc845b-f2ac-57fe-8430-6afc412bdc64",
+      "node_label": "Điều 335",
+      "chunk_id": "30c6b2f1-c542-5866-8583-10a253caf374",
+      "evidence_start": 318140,
+      "evidence_end": 318161,
+      "evidence_text": "quy định tại Điều 334",
+      "evidence_sha256": "79aa880478654086491d05782c9d83d34450a0b2a509000030f4e807dbd2ec72"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "34914d61-fa51-5f11-87db-78f7e66fd3e5",
+      "node_label": "Điều 326",
+      "chunk_id": "3e9b2cda-3ea0-5005-9047-5e7270f711a4",
+      "evidence_start": 309590,
+      "evidence_end": 309611,
+      "evidence_text": "quy định tại Điều 331",
+      "evidence_sha256": "738e1cb2c3501c700587ecd857ee4cf788b59542579258daeaf8c7f538999f6e"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "30092ab5-a5a8-5565-bffc-ab8c4df8c3be",
+      "node_label": "Điều 330",
+      "chunk_id": "77b56b21-3d9d-5196-868c-11f8d14b4390",
+      "evidence_start": 314278,
+      "evidence_end": 314362,
+      "evidence_text": "có quyền cung cấp tài liệu, chứng cứ cho người có thẩm quyền kháng nghị theo thủ tục",
+      "evidence_sha256": "d114ddc7c0cbf687211f41fd6041a875c394da773e337d7e35fb58707e576690"
+    }
+  ],
+  "source_topic_name": "giám đốc thẩm · không được bảo vệ theo đúng quy định của pháp luật",
+  "topic_keywords": [
+    "Hủy một phần hoặc toàn bộ bản án, quyết định của tòa án đã có hiệu lực pháp luật để xét…",
+    "giám đốc thẩm · không được bảo vệ theo đúng quy định của pháp luật",
+    "không được bảo vệ theo đúng quy định của pháp luật",
+    "có quyền cung cấp tài liệu, chứng cứ cho người có thẩm quyền kháng nghị theo thủ tục",
+    "có quyền yêu cầu người có đơn bổ sung tài liệu, chứng cứ hoặc tự mình kiểm tra, xác",
+    "có quyền rút một phần hoặc toàn bộ kháng nghị trước khi mở phiên tòa hoặc tại phiên",
+    "có quyền thay đổi, bổ sung kháng nghị nếu chưa hết thời hạn kháng nghị quy định tại",
+    "có quyền xem xét phần quyết định của bản án, quyết định đã có hiệu lực pháp luật khô"
+  ]
+}

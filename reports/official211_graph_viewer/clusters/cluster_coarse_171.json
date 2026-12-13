@@ -1,1 +1,109 @@
-{"cluster_id":"cluster_coarse_171","level":"shelf","parent_cluster_id":null,"topic_name":"tái thẩm · có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th","naming_reason":"Cụm từ ‘tái thẩm’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":6,"member_articles":[{"node_id":"c167412e-1d3e-5571-ba81-0d8dd056788d","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 351","span_start_char":331799,"span_end_char":332087},{"node_id":"afa50935-551c-536e-8b78-87e18d56615f","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 352","span_start_char":332087,"span_end_char":332844},{"node_id":"76cf6c0d-3954-59bd-a658-6b046655b0af","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 353","span_start_char":332844,"span_end_char":333269},{"node_id":"1128afcc-2c21-508f-b8a1-b3633e090fdd","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 355","span_start_char":334124,"span_end_char":334363},{"node_id":"2b2f82b1-f26a-536c-891f-f216674dd2ad","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 356","span_start_char":334363,"span_end_char":334742},{"node_id":"40bad45b-ef90-57cf-99e3-88561be723ab","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 357","span_start_char":334742,"span_end_char":334910}],"key_entities":[{"entity_id":"bc578398-aefd-5800-8115-d413ae749566","canonical_name":"có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"76cf6c0d-3954-59bd-a658-6b046655b0af","node_label":"Điều 353","chunk_id":"4f61206f-0635-5816-a23c-aff6062c4ba7","evidence_start":333057,"evidence_end":333078,"evidence_text":"quy định tại Điều 354","evidence_sha256":"58674464375dfa5781a466fb0130f235dfb7eb929c1942c1a379bdab088d98cc"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"c167412e-1d3e-5571-ba81-0d8dd056788d","node_label":"Điều 351","chunk_id":"c167412e-1d3e-5571-ba81-0d8dd056788d","evidence_start":331799,"evidence_end":332019,"evidence_text":"Điều 351. Tính chất của tái thẩm\nTái thẩm là xét lại bản án, quyết định đã có hiệu lực pháp luật nhưng bị kháng nghị vì có tình tiết mới được phát hiện có thể làm thay đổi cơ bản nội dung của bản án, quyết định mà Tòa án","evidence_sha256":"bf0f79812fd8db4f104dc6231464a48236b37d051dad8a27505965687c0d9696"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"afa50935-551c-536e-8b78-87e18d56615f","node_label":"Điều 352","chunk_id":"afa50935-551c-536e-8b78-87e18d56615f","evidence_start":332087,"evidence_end":332307,"evidence_text":"Điều 352. Căn cứ để kháng nghị theo thủ tục tái thẩm\nBản án, quyết định của Tòa án đã có hiệu lực pháp luật bị kháng nghị theo thủ tục tái thẩm khi có một trong những căn cứ sau đây:\n1. Mới phát hiện được tình tiết quan ","evidence_sha256":"afe73f9cd4eff167a3d9f92f1d1cdc9eac4321a9480369e92814a630543b653f"}]}
+{
+  "cluster_id": "cluster_coarse_171",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thông báo và xác minh tình tiết mới được phát hiện",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thông báo và xác minh tình tiết mới được phát hiện; thuộc văn bản về Tố tụng dân sự số 92/2015/qh13 (92/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "c167412e-1d3e-5571-ba81-0d8dd056788d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 351",
+      "span_start_char": 331799,
+      "span_end_char": 332087
+    },
+    {
+      "node_id": "afa50935-551c-536e-8b78-87e18d56615f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 352",
+      "span_start_char": 332087,
+      "span_end_char": 332844
+    },
+    {
+      "node_id": "76cf6c0d-3954-59bd-a658-6b046655b0af",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 353",
+      "span_start_char": 332844,
+      "span_end_char": 333269
+    },
+    {
+      "node_id": "1128afcc-2c21-508f-b8a1-b3633e090fdd",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 355",
+      "span_start_char": 334124,
+      "span_end_char": 334363
+    },
+    {
+      "node_id": "2b2f82b1-f26a-536c-891f-f216674dd2ad",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 356",
+      "span_start_char": 334363,
+      "span_end_char": 334742
+    },
+    {
+      "node_id": "40bad45b-ef90-57cf-99e3-88561be723ab",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 357",
+      "span_start_char": 334742,
+      "span_end_char": 334910
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "bc578398-aefd-5800-8115-d413ae749566",
+      "canonical_name": "có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "76cf6c0d-3954-59bd-a658-6b046655b0af",
+      "node_label": "Điều 353",
+      "chunk_id": "4f61206f-0635-5816-a23c-aff6062c4ba7",
+      "evidence_start": 333057,
+      "evidence_end": 333078,
+      "evidence_text": "quy định tại Điều 354",
+      "evidence_sha256": "58674464375dfa5781a466fb0130f235dfb7eb929c1942c1a379bdab088d98cc"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "c167412e-1d3e-5571-ba81-0d8dd056788d",
+      "node_label": "Điều 351",
+      "chunk_id": "c167412e-1d3e-5571-ba81-0d8dd056788d",
+      "evidence_start": 331799,
+      "evidence_end": 332019,
+      "evidence_text": "Điều 351. Tính chất của tái thẩm\nTái thẩm là xét lại bản án, quyết định đã có hiệu lực pháp luật nhưng bị kháng nghị vì có tình tiết mới được phát hiện có thể làm thay đổi cơ bản nội dung của bản án, quyết định mà Tòa án",
+      "evidence_sha256": "bf0f79812fd8db4f104dc6231464a48236b37d051dad8a27505965687c0d9696"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "afa50935-551c-536e-8b78-87e18d56615f",
+      "node_label": "Điều 352",
+      "chunk_id": "afa50935-551c-536e-8b78-87e18d56615f",
+      "evidence_start": 332087,
+      "evidence_end": 332307,
+      "evidence_text": "Điều 352. Căn cứ để kháng nghị theo thủ tục tái thẩm\nBản án, quyết định của Tòa án đã có hiệu lực pháp luật bị kháng nghị theo thủ tục tái thẩm khi có một trong những căn cứ sau đây:\n1. Mới phát hiện được tình tiết quan ",
+      "evidence_sha256": "afe73f9cd4eff167a3d9f92f1d1cdc9eac4321a9480369e92814a630543b653f"
+    }
+  ],
+  "source_topic_name": "tái thẩm · có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th",
+  "topic_keywords": [
+    "Thông báo và xác minh tình tiết mới được phát hiện",
+    "tái thẩm · có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th",
+    "có quyền phát hiện tình tiết mới của vụ án và thông báo bằng văn bản cho người có th"
+  ]
+}

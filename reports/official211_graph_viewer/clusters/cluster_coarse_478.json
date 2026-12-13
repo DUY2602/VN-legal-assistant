@@ -1,1 +1,79 @@
-{"cluster_id":"cluster_coarse_478","level":"shelf","parent_cluster_id":null,"topic_name":"Hành vi xâm phạm quyền đối với giống cây trồng · trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: Hành vi xâm phạm quyền đối với giống cây trồng. Display label disambiguated with member evidence: trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"fb6614b9-18ff-5603-9a4f-b7c9559afab8","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 187","span_start_char":168049,"span_end_char":168787},{"node_id":"0f473986-a40e-532b-9412-d24ced6f88c9","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 188","span_start_char":168787,"span_end_char":169304}],"key_entities":[{"entity_id":"a4b28ab4-6577-5cdc-9afe-75389fbf1dcc","canonical_name":"trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo","entity_type":"condition","count_in_cluster":1},{"entity_id":"fce3345e-6ac5-5efc-960d-465058dcb57d","canonical_name":"Hành vi xâm phạm quyền đối với giống cây trồng","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"f76f54c9-0424-5a3c-bdb0-9b1a06f50565","canonical_name":"không được phép của chủ Bằng bảo hộ","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"0f473986-a40e-532b-9412-d24ced6f88c9","node_label":"Điều 188","chunk_id":"d67b9990-3d40-5c98-8483-38bca4582b9f","evidence_start":169263,"evidence_end":169289,"evidence_text":"theo quy định tại Điều 189","evidence_sha256":"0b334289b5273e1e369f5f81dca69903646cba7b0e7601355fc73783c4b55c61"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"fb6614b9-18ff-5603-9a4f-b7c9559afab8","node_label":"Điều 187","chunk_id":"53e3b156-00fa-5347-be07-cf6d4d5366f1","evidence_start":168233,"evidence_end":168323,"evidence_text":"trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo","evidence_sha256":"2953a5b48b4008c2b160556c4913b9128a28e2d3f28b94a0e9ab693742fe6732"}]}
+{
+  "cluster_id": "cluster_coarse_478",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hành vi xâm phạm quyền đối với giống cây trồng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hành vi xâm phạm quyền đối với giống cây trồng; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "fb6614b9-18ff-5603-9a4f-b7c9559afab8",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 187",
+      "span_start_char": 168049,
+      "span_end_char": 168787
+    },
+    {
+      "node_id": "0f473986-a40e-532b-9412-d24ced6f88c9",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 188",
+      "span_start_char": 168787,
+      "span_end_char": 169304
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a4b28ab4-6577-5cdc-9afe-75389fbf1dcc",
+      "canonical_name": "trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "fce3345e-6ac5-5efc-960d-465058dcb57d",
+      "canonical_name": "Hành vi xâm phạm quyền đối với giống cây trồng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f76f54c9-0424-5a3c-bdb0-9b1a06f50565",
+      "canonical_name": "không được phép của chủ Bằng bảo hộ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "0f473986-a40e-532b-9412-d24ced6f88c9",
+      "node_label": "Điều 188",
+      "chunk_id": "d67b9990-3d40-5c98-8483-38bca4582b9f",
+      "evidence_start": 169263,
+      "evidence_end": 169289,
+      "evidence_text": "theo quy định tại Điều 189",
+      "evidence_sha256": "0b334289b5273e1e369f5f81dca69903646cba7b0e7601355fc73783c4b55c61"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "fb6614b9-18ff-5603-9a4f-b7c9559afab8",
+      "node_label": "Điều 187",
+      "chunk_id": "53e3b156-00fa-5347-be07-cf6d4d5366f1",
+      "evidence_start": 168233,
+      "evidence_end": 168323,
+      "evidence_text": "trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo",
+      "evidence_sha256": "2953a5b48b4008c2b160556c4913b9128a28e2d3f28b94a0e9ab693742fe6732"
+    }
+  ],
+  "source_topic_name": "Hành vi xâm phạm quyền đối với giống cây trồng · trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo",
+  "topic_keywords": [
+    "Hành vi xâm phạm quyền đối với giống cây trồng",
+    "Hành vi xâm phạm quyền đối với giống cây trồng · trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo",
+    "trừ trường hợp giống cây trồng được bảo hộ có nguồn gốc từ một giống cây trồng đã được bảo",
+    "không được phép của chủ Bằng bảo hộ"
+  ]
+}

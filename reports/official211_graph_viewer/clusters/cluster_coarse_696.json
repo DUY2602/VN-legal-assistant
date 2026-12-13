@@ -1,1 +1,68 @@
-{"cluster_id":"cluster_coarse_696","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 825/2000/TT-BKHCNMT Hướng dẫn thi hành Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Nội dung cùng văn bản · Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":1,"member_articles":[{"node_id":"721b2865-c0ed-5d8c-ac80-6e7fe86a04d6","vbpl_id":"6260","so_ky_hieu":"825/2000/TT-BKHCNMT","label":"Mục I","span_start_char":554,"span_end_char":4740}],"key_entities":[{"entity_id":"6f12c6dd-0b13-587e-8058-fb24f9719d10","canonical_name":"Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói","entity_type":"condition","count_in_cluster":1},{"entity_id":"c141c679-f9dd-5347-8f81-fc3bfd17d72a","canonical_name":"trừ trường hợp Điều ước quốc tế mà cả Việt Nam và nước mà tổ chức, cá nhân đó mang quốc tị","entity_type":"condition","count_in_cluster":1},{"entity_id":"d596847c-175f-54b0-a7f7-e1081d5772fb","canonical_name":"Không được phép tách một vi phạm thành nhiều vi phạm nhỏ hoặc gộp nhiều vi phạm n","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"35dce860-fbb0-5259-8e4f-68147bea3e19","canonical_name":"có quyền và nghĩa vụ phát hiện kịp thời các hành vi vi phạm hành chính trong lĩnh vự","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"6260","so_ky_hieu":"825/2000/TT-BKHCNMT","node_id":"721b2865-c0ed-5d8c-ac80-6e7fe86a04d6","node_label":"Mục I","chunk_id":"764c8b10-07c3-5528-8ab4-fcde620eca17","evidence_start":184,"evidence_end":295,"evidence_text":"Hướng dẫn thi hành Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính trong lĩnh vực sở hữu","evidence_sha256":"74efddd29cd69f1838826984af2f839fe6e566b68aa8de7d99a99c9db7c286eb"}]}
+{
+  "cluster_id": "cluster_coarse_696",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "I. đối tượng, nguyên tắc xử phạt; áp dụng các quy định liên quan",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: I. ĐỐI TƯỢNG, NGUYÊN TẮC XỬ PHẠT; ÁP DỤNG CÁC QUY ĐỊNH LIÊN QUAN; thuộc văn bản về Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính… (825/2000/TT-BKHCNMT).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "721b2865-c0ed-5d8c-ac80-6e7fe86a04d6",
+      "vbpl_id": "6260",
+      "so_ky_hieu": "825/2000/TT-BKHCNMT",
+      "label": "Mục I",
+      "span_start_char": 554,
+      "span_end_char": 4740
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "6f12c6dd-0b13-587e-8058-fb24f9719d10",
+      "canonical_name": "Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c141c679-f9dd-5347-8f81-fc3bfd17d72a",
+      "canonical_name": "trừ trường hợp Điều ước quốc tế mà cả Việt Nam và nước mà tổ chức, cá nhân đó mang quốc tị",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d596847c-175f-54b0-a7f7-e1081d5772fb",
+      "canonical_name": "Không được phép tách một vi phạm thành nhiều vi phạm nhỏ hoặc gộp nhiều vi phạm n",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "35dce860-fbb0-5259-8e4f-68147bea3e19",
+      "canonical_name": "có quyền và nghĩa vụ phát hiện kịp thời các hành vi vi phạm hành chính trong lĩnh vự",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "6260",
+      "so_ky_hieu": "825/2000/TT-BKHCNMT",
+      "node_id": "721b2865-c0ed-5d8c-ac80-6e7fe86a04d6",
+      "node_label": "Mục I",
+      "chunk_id": "764c8b10-07c3-5528-8ab4-fcde620eca17",
+      "evidence_start": 184,
+      "evidence_end": 295,
+      "evidence_text": "Hướng dẫn thi hành Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính trong lĩnh vực sở hữu",
+      "evidence_sha256": "74efddd29cd69f1838826984af2f839fe6e566b68aa8de7d99a99c9db7c286eb"
+    }
+  ],
+  "source_topic_name": "Thông tư số 825/2000/TT-BKHCNMT Hướng dẫn thi hành Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Nội dung cùng văn bản · Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói",
+  "topic_keywords": [
+    "I. đối tượng, nguyên tắc xử phạt; áp dụng các quy định liên quan",
+    "Thông tư số 825/2000/TT-BKHCNMT Hướng dẫn thi hành Nghị định số 12/1999/NĐ-CP ngày 6/3/1999 về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Nội dung cùng văn bản · Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói",
+    "Trong trường hợp này, việc xử lý vi phạm hành chính được thực hiện theo Điều ước quốc tế nói",
+    "trừ trường hợp Điều ước quốc tế mà cả Việt Nam và nước mà tổ chức, cá nhân đó mang quốc tị",
+    "Không được phép tách một vi phạm thành nhiều vi phạm nhỏ hoặc gộp nhiều vi phạm n",
+    "có quyền và nghĩa vụ phát hiện kịp thời các hành vi vi phạm hành chính trong lĩnh vự"
+  ]
+}

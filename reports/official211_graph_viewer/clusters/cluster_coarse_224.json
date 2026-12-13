@@ -1,1 +1,137 @@
-{"cluster_id":"cluster_coarse_224","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"sở hữu công · quyền sở hữu công nghiệp · Điều 10","naming_reason":"Cụm từ ‘sở hữu công’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 10.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"b599dae8-52e0-5375-90e9-062688f7e543","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 10","span_start_char":33246,"span_end_char":35867},{"node_id":"e11dcf7d-fd01-5416-be26-103285ef7c25","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 11","span_start_char":37977,"span_end_char":38727},{"node_id":"80d6f733-66bc-506a-8bd9-50f437213a10","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 13","span_start_char":40713,"span_end_char":41212},{"node_id":"bc2c5278-ff58-5dab-84f0-6a080c9cd471","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 15","span_start_char":47916,"span_end_char":49572},{"node_id":"c8a44564-33dd-53be-b1d2-c140b4fbb96e","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 15a","span_start_char":49572,"span_end_char":50848}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":21},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":6},{"entity_id":"0c756d13-108e-502d-9006-840e34571a40","canonical_name":"bí mật kinh doanh","entity_type":"object","count_in_cluster":4},{"entity_id":"f94fa4c2-19d2-5265-934f-706f7a24ddfb","canonical_name":"tên thương mại","entity_type":"object","count_in_cluster":4},{"entity_id":"cbdadadc-4153-5d32-9205-388f70444093","canonical_name":"kiểu dáng công nghiệp","entity_type":"object","count_in_cluster":2},{"entity_id":"de0e1a1b-862e-5711-b360-2d1ef4765fda","canonical_name":"văn bằng bảo hộ","entity_type":"object","count_in_cluster":2}],"summary_points":[{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"b599dae8-52e0-5375-90e9-062688f7e543","node_label":"Điều 10","chunk_id":"732e897c-5a73-5f46-a280-f48a59aec17b","evidence_start":34252,"evidence_end":34277,"evidence_text":"theo quy định tại Điều 75","evidence_sha256":"15d00e1c2e1b5aff7efbf4bff26ad192082a1520c5b1fadee07599fb61be7eb6"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"e11dcf7d-fd01-5416-be26-103285ef7c25","node_label":"Điều 11","chunk_id":"8d6ec311-dc96-5a35-b749-44756e088833","evidence_start":38227,"evidence_end":38251,"evidence_text":"theo quy định tại Điều 6","evidence_sha256":"5030973f04d931628c7c8368a38dcaeccf8a6b98ce00804ed6e6b56e8528662c"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"bc2c5278-ff58-5dab-84f0-6a080c9cd471","node_label":"Điều 15","chunk_id":"98a25d3c-d643-5bf7-aa69-d9b721591fba","evidence_start":48312,"evidence_end":48400,"evidence_text":"với điều kiện người yêu cầu gia hạn phải nộp văn bản yêu cầu gia hạn trước ngày kết thúc","evidence_sha256":"44a7b7c0429140b460df403e5350307d17892a6a5bf2329f5bd750379bdafe80"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_224",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Quyền sở hữu công nghiệp theo điều ước quốc tế",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền sở hữu công nghiệp theo điều ước quốc tế; văn bản nguồn: 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "b599dae8-52e0-5375-90e9-062688f7e543",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 10",
+      "span_start_char": 33246,
+      "span_end_char": 35867
+    },
+    {
+      "node_id": "e11dcf7d-fd01-5416-be26-103285ef7c25",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 11",
+      "span_start_char": 37977,
+      "span_end_char": 38727
+    },
+    {
+      "node_id": "80d6f733-66bc-506a-8bd9-50f437213a10",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 13",
+      "span_start_char": 40713,
+      "span_end_char": 41212
+    },
+    {
+      "node_id": "bc2c5278-ff58-5dab-84f0-6a080c9cd471",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 15",
+      "span_start_char": 47916,
+      "span_end_char": 49572
+    },
+    {
+      "node_id": "c8a44564-33dd-53be-b1d2-c140b4fbb96e",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 15a",
+      "span_start_char": 49572,
+      "span_end_char": 50848
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 21
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "0c756d13-108e-502d-9006-840e34571a40",
+      "canonical_name": "bí mật kinh doanh",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "f94fa4c2-19d2-5265-934f-706f7a24ddfb",
+      "canonical_name": "tên thương mại",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "cbdadadc-4153-5d32-9205-388f70444093",
+      "canonical_name": "kiểu dáng công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "b599dae8-52e0-5375-90e9-062688f7e543",
+      "node_label": "Điều 10",
+      "chunk_id": "732e897c-5a73-5f46-a280-f48a59aec17b",
+      "evidence_start": 34252,
+      "evidence_end": 34277,
+      "evidence_text": "theo quy định tại Điều 75",
+      "evidence_sha256": "15d00e1c2e1b5aff7efbf4bff26ad192082a1520c5b1fadee07599fb61be7eb6"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "e11dcf7d-fd01-5416-be26-103285ef7c25",
+      "node_label": "Điều 11",
+      "chunk_id": "8d6ec311-dc96-5a35-b749-44756e088833",
+      "evidence_start": 38227,
+      "evidence_end": 38251,
+      "evidence_text": "theo quy định tại Điều 6",
+      "evidence_sha256": "5030973f04d931628c7c8368a38dcaeccf8a6b98ce00804ed6e6b56e8528662c"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "bc2c5278-ff58-5dab-84f0-6a080c9cd471",
+      "node_label": "Điều 15",
+      "chunk_id": "98a25d3c-d643-5bf7-aa69-d9b721591fba",
+      "evidence_start": 48312,
+      "evidence_end": 48400,
+      "evidence_text": "với điều kiện người yêu cầu gia hạn phải nộp văn bản yêu cầu gia hạn trước ngày kết thúc",
+      "evidence_sha256": "44a7b7c0429140b460df403e5350307d17892a6a5bf2329f5bd750379bdafe80"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "sở hữu công · quyền sở hữu công nghiệp · Điều 10",
+  "topic_keywords": [
+    "Quyền sở hữu công nghiệp theo điều ước quốc tế",
+    "sở hữu công · quyền sở hữu công nghiệp · Điều 10",
+    "quyền sở hữu công nghiệp",
+    "nhãn hiệu",
+    "bí mật kinh doanh",
+    "tên thương mại",
+    "kiểu dáng công nghiệp",
+    "văn bằng bảo hộ"
+  ]
+}

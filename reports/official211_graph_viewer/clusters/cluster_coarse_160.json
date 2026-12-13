@@ -1,1 +1,144 @@
-{"cluster_id":"cluster_coarse_160","level":"shelf","parent_cluster_id":null,"topic_name":"chữ ký số · có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c","naming_reason":"Cụm từ ‘chữ ký số’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":6,"member_articles":[{"node_id":"578f1959-98ed-5b7e-8a92-172b133c4264","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 23","span_start_char":21999,"span_end_char":23186},{"node_id":"deab2b2c-8e86-58b8-b06f-20132d031fca","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 24","span_start_char":23186,"span_end_char":24013},{"node_id":"dd30b69c-52d3-5647-9189-d373be342140","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 25","span_start_char":24013,"span_end_char":27711},{"node_id":"83e999a4-9da6-5026-909e-0a9f63e6e911","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 26","span_start_char":27837,"span_end_char":29045},{"node_id":"610fabc6-b5e6-5366-8329-0d871e319d52","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 27","span_start_char":29045,"span_end_char":29416},{"node_id":"62c946c3-349c-5750-83cf-00d1c0c1739a","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 28","span_start_char":29416,"span_end_char":31502}],"key_entities":[{"entity_id":"ab858632-1095-560c-8d05-129b57c1f3ae","canonical_name":"có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c","entity_type":"obligation","count_in_cluster":5},{"entity_id":"02688bdd-c5bb-5819-97af-52789277c9d6","canonical_name":"có trách nhiệm sử dụng chứng thư chữ ký số của tổ chức ký số lên yêu cầu chứng thực và gửi","entity_type":"obligation","count_in_cluster":1},{"entity_id":"1cd4afc9-a944-5c9a-9867-a7abf0325fed","canonical_name":"có trách nhiệm tạo chứng thư chữ ký số cho IS và gửi kết quả về Cơ quan chuyên trách","entity_type":"obligation","count_in_cluster":1},{"entity_id":"5c3c8902-cc02-5e00-ac6d-22422d89049a","canonical_name":"có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DS và gửi kết quả về Cơ quan ch","entity_type":"obligation","count_in_cluster":1},{"entity_id":"969ada61-85bb-53e7-8d77-1ff9b8b070c4","canonical_name":"có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DVCA và gửi kết quả về Cơ quan","entity_type":"obligation","count_in_cluster":1},{"entity_id":"6535055d-d08c-58d7-a400-7d72039019c4","canonical_name":"có trách nhiệm và gửi Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ để","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"dd30b69c-52d3-5647-9189-d373be342140","node_label":"Điều 25","chunk_id":"1811ecfd-7bad-54ed-90e4-5812f02075b4","evidence_start":27670,"evidence_end":27695,"evidence_text":"theo quy định tại Điều 19","evidence_sha256":"397b0906bbef3d587de1ecf164987fb4e178aa38d8269f92227bec01d16c2aa0"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"62c946c3-349c-5750-83cf-00d1c0c1739a","node_label":"Điều 28","chunk_id":"aad9ff76-5878-568a-9743-9b1f40c959c6","evidence_start":31461,"evidence_end":31486,"evidence_text":"theo quy định tại Điều 19","evidence_sha256":"397b0906bbef3d587de1ecf164987fb4e178aa38d8269f92227bec01d16c2aa0"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"578f1959-98ed-5b7e-8a92-172b133c4264","node_label":"Điều 23","chunk_id":"578f1959-98ed-5b7e-8a92-172b133c4264","evidence_start":21999,"evidence_end":22219,"evidence_text":"Điều 23. Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm tra hộ chiếu có gắn chíp điện tử\n1. Thời hạn có hiệu lực của chứng thư số chuyên dùng công vụ phục vụ ký phát hành hộ chiế","evidence_sha256":"da5eda904315c991c113e4a68e198722bc12882a068c60ff2ced2387540991f1"}]}
+{
+  "cluster_id": "cluster_coarse_160",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm tra hộ chiếu có gắn chíp điện tử; văn bản nguồn: 68/2024/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "578f1959-98ed-5b7e-8a92-172b133c4264",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 21999,
+      "span_end_char": 23186
+    },
+    {
+      "node_id": "deab2b2c-8e86-58b8-b06f-20132d031fca",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 23186,
+      "span_end_char": 24013
+    },
+    {
+      "node_id": "dd30b69c-52d3-5647-9189-d373be342140",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 24013,
+      "span_end_char": 27711
+    },
+    {
+      "node_id": "83e999a4-9da6-5026-909e-0a9f63e6e911",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 27837,
+      "span_end_char": 29045
+    },
+    {
+      "node_id": "610fabc6-b5e6-5366-8329-0d871e319d52",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 29045,
+      "span_end_char": 29416
+    },
+    {
+      "node_id": "62c946c3-349c-5750-83cf-00d1c0c1739a",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 29416,
+      "span_end_char": 31502
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ab858632-1095-560c-8d05-129b57c1f3ae",
+      "canonical_name": "có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c",
+      "entity_type": "obligation",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "02688bdd-c5bb-5819-97af-52789277c9d6",
+      "canonical_name": "có trách nhiệm sử dụng chứng thư chữ ký số của tổ chức ký số lên yêu cầu chứng thực và gửi",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1cd4afc9-a944-5c9a-9867-a7abf0325fed",
+      "canonical_name": "có trách nhiệm tạo chứng thư chữ ký số cho IS và gửi kết quả về Cơ quan chuyên trách",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5c3c8902-cc02-5e00-ac6d-22422d89049a",
+      "canonical_name": "có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DS và gửi kết quả về Cơ quan ch",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "969ada61-85bb-53e7-8d77-1ff9b8b070c4",
+      "canonical_name": "có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DVCA và gửi kết quả về Cơ quan",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6535055d-d08c-58d7-a400-7d72039019c4",
+      "canonical_name": "có trách nhiệm và gửi Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ để",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "dd30b69c-52d3-5647-9189-d373be342140",
+      "node_label": "Điều 25",
+      "chunk_id": "1811ecfd-7bad-54ed-90e4-5812f02075b4",
+      "evidence_start": 27670,
+      "evidence_end": 27695,
+      "evidence_text": "theo quy định tại Điều 19",
+      "evidence_sha256": "397b0906bbef3d587de1ecf164987fb4e178aa38d8269f92227bec01d16c2aa0"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "62c946c3-349c-5750-83cf-00d1c0c1739a",
+      "node_label": "Điều 28",
+      "chunk_id": "aad9ff76-5878-568a-9743-9b1f40c959c6",
+      "evidence_start": 31461,
+      "evidence_end": 31486,
+      "evidence_text": "theo quy định tại Điều 19",
+      "evidence_sha256": "397b0906bbef3d587de1ecf164987fb4e178aa38d8269f92227bec01d16c2aa0"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "578f1959-98ed-5b7e-8a92-172b133c4264",
+      "node_label": "Điều 23",
+      "chunk_id": "578f1959-98ed-5b7e-8a92-172b133c4264",
+      "evidence_start": 21999,
+      "evidence_end": 22219,
+      "evidence_text": "Điều 23. Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm tra hộ chiếu có gắn chíp điện tử\n1. Thời hạn có hiệu lực của chứng thư số chuyên dùng công vụ phục vụ ký phát hành hộ chiế",
+      "evidence_sha256": "da5eda904315c991c113e4a68e198722bc12882a068c60ff2ced2387540991f1"
+    }
+  ],
+  "source_topic_name": "chữ ký số · có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c",
+  "topic_keywords": [
+    "Thời hạn có hiệu lực của chứng thư chữ ký số chuyên dùng công vụ phục vụ phát hành, kiểm…",
+    "chữ ký số · có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c",
+    "có trách nhiệm sử dụng chứng thư chữ ký số chuyên dùng công vụ của tổ chức ký số lên yêu c",
+    "có trách nhiệm sử dụng chứng thư chữ ký số của tổ chức ký số lên yêu cầu chứng thực và gửi",
+    "có trách nhiệm tạo chứng thư chữ ký số cho IS và gửi kết quả về Cơ quan chuyên trách",
+    "có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DS và gửi kết quả về Cơ quan ch",
+    "có trách nhiệm tạo chứng thư chữ ký số chuyên dùng công vụ DVCA và gửi kết quả về Cơ quan",
+    "có trách nhiệm và gửi Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ để"
+  ]
+}

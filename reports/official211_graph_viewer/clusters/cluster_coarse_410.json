@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_410","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bảo đảm · pháp nhân","naming_reason":"Cụm từ ‘bảo đảm’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘pháp nhân’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"c9f46b3a-d8ee-51fe-b2f4-36cc6de8eca9","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 4","span_start_char":3189,"span_end_char":4736},{"node_id":"65fb4ae5-bc8c-51ac-91d1-2802be7f1e3d","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 6","span_start_char":5460,"span_end_char":6529},{"node_id":"8801c11e-1174-512c-8079-3bf8e4f1e8a2","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 7","span_start_char":6529,"span_end_char":8055}],"key_entities":[{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":3},{"entity_id":"85551312-d6e4-5535-a19d-0b5ce596a300","canonical_name":"giao dịch dân sự","entity_type":"object","count_in_cluster":2},{"entity_id":"43a1d8de-acc3-50df-a651-92ee7023efde","canonical_name":"có nghĩa vụ được bảo đảm bị tuyên bố phá sản thì việc thực hiện nghĩa vụ về tài sản, xử","entity_type":"obligation","count_in_cluster":1},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":1},{"entity_id":"65bc09d2-cbfa-5b3a-b0fb-926c5521a513","canonical_name":"trong trường hợp bên bảo đảm là cá nhân chết hoặc thực hiện theo quy định của pháp luật về g","entity_type":"condition","count_in_cluster":1},{"entity_id":"22906551-0cd8-5a20-af2c-8e93c7fad2bd","canonical_name":"trong trường hợp bên bảo đảm là pháp nhân bị giải thể, bị tuyên bố phá sản","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"8801c11e-1174-512c-8079-3bf8e4f1e8a2","node_label":"Điều 7","chunk_id":"58d365c9-de8a-5ac8-b2dc-7b234ac06107","evidence_start":7381,"evidence_end":7415,"evidence_text":"theo quy định tại khoản 4 Điều 321","evidence_sha256":"cb3abde5c704819494245b991996cad21e7e377cc8644b26ef945031a730d0b5"},{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"c9f46b3a-d8ee-51fe-b2f4-36cc6de8eca9","node_label":"Điều 4","chunk_id":"4e1b79e8-66b0-5319-a8b6-d65f3e0941f5","evidence_start":4077,"evidence_end":4093,"evidence_text":"giao dịch dân sự","evidence_sha256":"503eef80bbac1b1468c59ce6f8d082d495cfd752472d8c8a637dc111b52c2ece"},{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"65fb4ae5-bc8c-51ac-91d1-2802be7f1e3d","node_label":"Điều 6","chunk_id":"a2f0b5e6-dc25-5b79-abe2-8134d960ee07","evidence_start":5602,"evidence_end":5618,"evidence_text":"giao dịch dân sự","evidence_sha256":"503eef80bbac1b1468c59ce6f8d082d495cfd752472d8c8a637dc111b52c2ece"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_410",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Bảo đảm và pháp nhân",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: bảo đảm; pháp nhân. Văn bản nguồn: 21/2021/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c9f46b3a-d8ee-51fe-b2f4-36cc6de8eca9",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 3189,
+      "span_end_char": 4736
+    },
+    {
+      "node_id": "65fb4ae5-bc8c-51ac-91d1-2802be7f1e3d",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 5460,
+      "span_end_char": 6529
+    },
+    {
+      "node_id": "8801c11e-1174-512c-8079-3bf8e4f1e8a2",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 6529,
+      "span_end_char": 8055
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "85551312-d6e4-5535-a19d-0b5ce596a300",
+      "canonical_name": "giao dịch dân sự",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "43a1d8de-acc3-50df-a651-92ee7023efde",
+      "canonical_name": "có nghĩa vụ được bảo đảm bị tuyên bố phá sản thì việc thực hiện nghĩa vụ về tài sản, xử",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "65bc09d2-cbfa-5b3a-b0fb-926c5521a513",
+      "canonical_name": "trong trường hợp bên bảo đảm là cá nhân chết hoặc thực hiện theo quy định của pháp luật về g",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "22906551-0cd8-5a20-af2c-8e93c7fad2bd",
+      "canonical_name": "trong trường hợp bên bảo đảm là pháp nhân bị giải thể, bị tuyên bố phá sản",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "8801c11e-1174-512c-8079-3bf8e4f1e8a2",
+      "node_label": "Điều 7",
+      "chunk_id": "58d365c9-de8a-5ac8-b2dc-7b234ac06107",
+      "evidence_start": 7381,
+      "evidence_end": 7415,
+      "evidence_text": "theo quy định tại khoản 4 Điều 321",
+      "evidence_sha256": "cb3abde5c704819494245b991996cad21e7e377cc8644b26ef945031a730d0b5"
+    },
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "c9f46b3a-d8ee-51fe-b2f4-36cc6de8eca9",
+      "node_label": "Điều 4",
+      "chunk_id": "4e1b79e8-66b0-5319-a8b6-d65f3e0941f5",
+      "evidence_start": 4077,
+      "evidence_end": 4093,
+      "evidence_text": "giao dịch dân sự",
+      "evidence_sha256": "503eef80bbac1b1468c59ce6f8d082d495cfd752472d8c8a637dc111b52c2ece"
+    },
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "65fb4ae5-bc8c-51ac-91d1-2802be7f1e3d",
+      "node_label": "Điều 6",
+      "chunk_id": "a2f0b5e6-dc25-5b79-abe2-8134d960ee07",
+      "evidence_start": 5602,
+      "evidence_end": 5618,
+      "evidence_text": "giao dịch dân sự",
+      "evidence_sha256": "503eef80bbac1b1468c59ce6f8d082d495cfd752472d8c8a637dc111b52c2ece"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bảo đảm · pháp nhân",
+  "topic_keywords": [
+    "Bảo đảm và pháp nhân",
+    "bảo đảm · pháp nhân",
+    "pháp nhân",
+    "giao dịch dân sự",
+    "có nghĩa vụ được bảo đảm bị tuyên bố phá sản thì việc thực hiện nghĩa vụ về tài sản, xử",
+    "Doanh nghiệp",
+    "trong trường hợp bên bảo đảm là cá nhân chết hoặc thực hiện theo quy định của pháp luật về g",
+    "trong trường hợp bên bảo đảm là pháp nhân bị giải thể, bị tuyên bố phá sản"
+  ]
+}

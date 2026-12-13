@@ -1,1 +1,47 @@
-{"cluster_id":"cluster_coarse_670","level":"shelf","parent_cluster_id":null,"topic_name":"nghị định số · trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô","naming_reason":"Cụm từ ‘nghị định số’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":1,"member_articles":[{"node_id":"5c542954-5ef5-5d81-a268-1f27e68d70b3","vbpl_id":"155691","so_ky_hieu":"129/2021/NĐ-CP","label":"Điều 5","span_start_char":70212,"span_end_char":71482}],"key_entities":[{"entity_id":"265f0529-3ccd-5809-ae0e-99f336cafb8f","canonical_name":"trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"155691","so_ky_hieu":"129/2021/NĐ-CP","node_id":"5c542954-5ef5-5d81-a268-1f27e68d70b3","node_label":"Điều 5","chunk_id":"71dcfcc0-9633-521a-96bb-13ba0467df55","evidence_start":70366,"evidence_end":70395,"evidence_text":"Bãi bỏ điểm b khoản 3 Điều 13","evidence_sha256":"7ffef0cf0ba663235f65ddbfb5fabe97f3e12f234f95fc5022420d830c042435"}]}
+{
+  "cluster_id": "cluster_coarse_670",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi… — cụm 670",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 129/2021/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi phạm…. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 129/2021/NĐ-CP, Điều 5. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "5c542954-5ef5-5d81-a268-1f27e68d70b3",
+      "vbpl_id": "155691",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 70212,
+      "span_end_char": 71482
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "265f0529-3ccd-5809-ae0e-99f336cafb8f",
+      "canonical_name": "trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "155691",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "node_id": "5c542954-5ef5-5d81-a268-1f27e68d70b3",
+      "node_label": "Điều 5",
+      "chunk_id": "71dcfcc0-9633-521a-96bb-13ba0467df55",
+      "evidence_start": 70366,
+      "evidence_end": 70395,
+      "evidence_text": "Bãi bỏ điểm b khoản 3 Điều 13",
+      "evidence_sha256": "7ffef0cf0ba663235f65ddbfb5fabe97f3e12f234f95fc5022420d830c042435"
+    }
+  ],
+  "source_topic_name": "nghị định số · trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô",
+  "topic_keywords": [
+    "Sửa đổi, bổ sung một số điều của các nghị định quy định xử phạt vi… — cụm 670",
+    "nghị định số · trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô",
+    "trừ trường hợp vi phạm các quy định về di sản thiên nhiên được quy định tại Luật bảo vệ mô"
+  ]
+}

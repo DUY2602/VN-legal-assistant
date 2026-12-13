@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_314","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 65/2023/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ — Phần thứ hai · Điều 4","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 4.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"68e5cbd2-926d-507f-90aa-98acd19b5903","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 4","span_start_char":6200,"span_end_char":6631},{"node_id":"ab15e00c-2702-50ff-a2af-c5c7364432da","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 54","span_start_char":129239,"span_end_char":129738},{"node_id":"28dd2766-802b-55ea-bccf-959914a16c65","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 98","span_start_char":216093,"span_end_char":216553}],"key_entities":[],"summary_points":[{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"68e5cbd2-926d-507f-90aa-98acd19b5903","node_label":"Điều 4","chunk_id":"68e5cbd2-926d-507f-90aa-98acd19b5903","evidence_start":6200,"evidence_end":6420,"evidence_text":"Điều 4. Nguyên tắc thống nhất quản lý nhà nước về sở hữu trí tuệ\nViệc tổ chức thực hiện hoạt động quản lý nhà nước về sở hữu trí tuệ quy định tại Điều 10, Điều 11 của Luật Sở hữu trí tuệ dựa trên nguyên tắc thống nhất về","evidence_sha256":"f58a7b8c69661c50b51f897863dd4da48f1f8c9e177299aa5d30081d5da274e4"},{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"ab15e00c-2702-50ff-a2af-c5c7364432da","node_label":"Điều 54","chunk_id":"ab15e00c-2702-50ff-a2af-c5c7364432da","evidence_start":129239,"evidence_end":129459,"evidence_text":"Điều 54. Quyền yêu cầu ra quyết định bắt buộc chuyển giao quyền sử dụng sáng chế\nTổ chức, cá nhân có khả năng, có nhiệm vụ hoặc có nhu cầu sử dụng sáng chế quy định tại các điểm a, b, c và đ hoặc bị cản trở cạnh tranh qu","evidence_sha256":"2c0c3c9693bf7d455a164d7332a22eb7f92fd5dd5fb120544714d97d63daf7f1"},{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"28dd2766-802b-55ea-bccf-959914a16c65","node_label":"Điều 98","chunk_id":"28dd2766-802b-55ea-bccf-959914a16c65","evidence_start":216093,"evidence_end":216313,"evidence_text":"Điều 98. Buộc tiêu hủy\nBiện pháp buộc tiêu hủy hàng hóa giả mạo nhãn hiệu, hàng hóa giả mạo chỉ dẫn địa lý, hàng hóa xâm phạm quyền sở hữu công nghiệp, quyền đối với giống cây trồng, nguyên liệu, vật liệu, phương tiện đư","evidence_sha256":"62c0743159948589c5fe74120e06e3f6727965e7a90bfff7e7b70e7e0dd1fd69"}]}
+{
+  "cluster_id": "cluster_coarse_314",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nguyên tắc thống nhất quản lý nhà nước về sở hữu trí tuệ",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Nguyên tắc thống nhất quản lý nhà nước về sở hữu trí tuệ; thuộc văn bản về Một số điều và biện pháp thi hành luật sở hữu trí tuệ về sở hữu công… (65/2023/NĐ-CP).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "68e5cbd2-926d-507f-90aa-98acd19b5903",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 6200,
+      "span_end_char": 6631
+    },
+    {
+      "node_id": "ab15e00c-2702-50ff-a2af-c5c7364432da",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 54",
+      "span_start_char": 129239,
+      "span_end_char": 129738
+    },
+    {
+      "node_id": "28dd2766-802b-55ea-bccf-959914a16c65",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 98",
+      "span_start_char": 216093,
+      "span_end_char": 216553
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "68e5cbd2-926d-507f-90aa-98acd19b5903",
+      "node_label": "Điều 4",
+      "chunk_id": "68e5cbd2-926d-507f-90aa-98acd19b5903",
+      "evidence_start": 6200,
+      "evidence_end": 6420,
+      "evidence_text": "Điều 4. Nguyên tắc thống nhất quản lý nhà nước về sở hữu trí tuệ\nViệc tổ chức thực hiện hoạt động quản lý nhà nước về sở hữu trí tuệ quy định tại Điều 10, Điều 11 của Luật Sở hữu trí tuệ dựa trên nguyên tắc thống nhất về",
+      "evidence_sha256": "f58a7b8c69661c50b51f897863dd4da48f1f8c9e177299aa5d30081d5da274e4"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "ab15e00c-2702-50ff-a2af-c5c7364432da",
+      "node_label": "Điều 54",
+      "chunk_id": "ab15e00c-2702-50ff-a2af-c5c7364432da",
+      "evidence_start": 129239,
+      "evidence_end": 129459,
+      "evidence_text": "Điều 54. Quyền yêu cầu ra quyết định bắt buộc chuyển giao quyền sử dụng sáng chế\nTổ chức, cá nhân có khả năng, có nhiệm vụ hoặc có nhu cầu sử dụng sáng chế quy định tại các điểm a, b, c và đ hoặc bị cản trở cạnh tranh qu",
+      "evidence_sha256": "2c0c3c9693bf7d455a164d7332a22eb7f92fd5dd5fb120544714d97d63daf7f1"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "28dd2766-802b-55ea-bccf-959914a16c65",
+      "node_label": "Điều 98",
+      "chunk_id": "28dd2766-802b-55ea-bccf-959914a16c65",
+      "evidence_start": 216093,
+      "evidence_end": 216313,
+      "evidence_text": "Điều 98. Buộc tiêu hủy\nBiện pháp buộc tiêu hủy hàng hóa giả mạo nhãn hiệu, hàng hóa giả mạo chỉ dẫn địa lý, hàng hóa xâm phạm quyền sở hữu công nghiệp, quyền đối với giống cây trồng, nguyên liệu, vật liệu, phương tiện đư",
+      "evidence_sha256": "62c0743159948589c5fe74120e06e3f6727965e7a90bfff7e7b70e7e0dd1fd69"
+    }
+  ],
+  "source_topic_name": "Nghị định số 65/2023/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ — Phần thứ hai · Điều 4",
+  "topic_keywords": [
+    "Nguyên tắc thống nhất quản lý nhà nước về sở hữu trí tuệ",
+    "Nghị định số 65/2023/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ — Phần thứ hai · Điều 4"
+  ]
+}

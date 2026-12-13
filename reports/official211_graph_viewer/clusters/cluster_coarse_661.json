@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_661","level":"shelf","parent_cluster_id":null,"topic_name":"doanh nghiệp · Điều 4","naming_reason":"Cụm từ ‘doanh nghiệp’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 4.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"59ea4c33-586f-51b8-ab0b-14337f27558d","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 4","span_start_char":2940,"span_end_char":3298},{"node_id":"492bf714-4a2b-5004-af48-86d836d4f57a","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 7","span_start_char":5022,"span_end_char":5611}],"key_entities":[],"summary_points":[{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"59ea4c33-586f-51b8-ab0b-14337f27558d","node_label":"Điều 4","chunk_id":"59ea4c33-586f-51b8-ab0b-14337f27558d","evidence_start":2940,"evidence_end":3160,"evidence_text":"Điều 4. Căn cứ xác định tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp\nCăn cứ để xác định tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp được thực hiện theo quy định của pháp luật về sở hữu trí tuệ, do cơ quan có","evidence_sha256":"0c6057f73a206eb41022bd5ea305f3fb88f7b826af11dab02330250fc2ebfb26"},{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"492bf714-4a2b-5004-af48-86d836d4f57a","node_label":"Điều 7","chunk_id":"492bf714-4a2b-5004-af48-86d836d4f57a","evidence_start":5022,"evidence_end":5242,"evidence_text":"Điều 7. Biện pháp thu hồi Giấy chứng nhận đăng ký doanh nghiệp\nBiện pháp thu hồi Giấy chứng nhận đăng ký doanh nghiệp được áp dụng đối với doanh nghiệp vi phạm không thực hiện biện pháp khắc phục hậu quả là buộc thay đổi","evidence_sha256":"f31d5c51a6863fc11ff90e3c963ae6ee6592df928ff9a92cffb10a4b9f7e4c80"}]}
+{
+  "cluster_id": "cluster_coarse_661",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biện pháp thu hồi giấy chứng nhận đăng ký doanh nghiệp",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Biện pháp thu hồi Giấy chứng nhận đăng ký doanh nghiệp; văn bản nguồn: 05/2016/TTLT-BKHCN-BKHĐT.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "59ea4c33-586f-51b8-ab0b-14337f27558d",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 4",
+      "span_start_char": 2940,
+      "span_end_char": 3298
+    },
+    {
+      "node_id": "492bf714-4a2b-5004-af48-86d836d4f57a",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 7",
+      "span_start_char": 5022,
+      "span_end_char": 5611
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "59ea4c33-586f-51b8-ab0b-14337f27558d",
+      "node_label": "Điều 4",
+      "chunk_id": "59ea4c33-586f-51b8-ab0b-14337f27558d",
+      "evidence_start": 2940,
+      "evidence_end": 3160,
+      "evidence_text": "Điều 4. Căn cứ xác định tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp\nCăn cứ để xác định tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp được thực hiện theo quy định của pháp luật về sở hữu trí tuệ, do cơ quan có",
+      "evidence_sha256": "0c6057f73a206eb41022bd5ea305f3fb88f7b826af11dab02330250fc2ebfb26"
+    },
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "492bf714-4a2b-5004-af48-86d836d4f57a",
+      "node_label": "Điều 7",
+      "chunk_id": "492bf714-4a2b-5004-af48-86d836d4f57a",
+      "evidence_start": 5022,
+      "evidence_end": 5242,
+      "evidence_text": "Điều 7. Biện pháp thu hồi Giấy chứng nhận đăng ký doanh nghiệp\nBiện pháp thu hồi Giấy chứng nhận đăng ký doanh nghiệp được áp dụng đối với doanh nghiệp vi phạm không thực hiện biện pháp khắc phục hậu quả là buộc thay đổi",
+      "evidence_sha256": "f31d5c51a6863fc11ff90e3c963ae6ee6592df928ff9a92cffb10a4b9f7e4c80"
+    }
+  ],
+  "source_topic_name": "doanh nghiệp · Điều 4",
+  "topic_keywords": [
+    "Biện pháp thu hồi giấy chứng nhận đăng ký doanh nghiệp",
+    "doanh nghiệp · Điều 4"
+  ]
+}

@@ -1,1 +1,137 @@
-{"cluster_id":"cluster_coarse_225","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · quyền sở hữu công nghiệp","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ, quyền sở hữu công nghiệp.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"62579eb1-6b16-5551-9939-3124411fc260","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 1","span_start_char":2610,"span_end_char":3448},{"node_id":"4cf81473-67f0-5ce7-b012-5be50b3b9700","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 2","span_start_char":3448,"span_end_char":3915},{"node_id":"1bb52772-b487-5d8f-8ae1-707228312a5f","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 3","span_start_char":3915,"span_end_char":6802},{"node_id":"bc9fb306-d5a8-5125-ae28-eabfb0eae333","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Phần mở đầu","span_start_char":0,"span_end_char":2610},{"node_id":"b471ffa4-30f1-5aa2-b014-f3ea1ef0e2e5","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Phần mở đầu","span_start_char":6802,"span_end_char":370773}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":448},{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":174},{"entity_id":"b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22","canonical_name":"sáng chế","entity_type":"object","count_in_cluster":11},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":7},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":5},{"entity_id":"0cbc9bd2-fcb3-5b9d-97fa-a8de62a0243e","canonical_name":"hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn","entity_type":"permitted_or_prohibited_act","count_in_cluster":4}],"summary_points":[{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"b471ffa4-30f1-5aa2-b014-f3ea1ef0e2e5","node_label":"Phần mở đầu","chunk_id":"c6de0194-b17e-58f8-a1bd-0e63a6f3a119","evidence_start":6983,"evidence_end":7003,"evidence_text":"quy định tại Điều 10","evidence_sha256":"16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"1bb52772-b487-5d8f-8ae1-707228312a5f","node_label":"Điều 3","chunk_id":"96e46c8e-939e-51ff-9b53-18e1b4a6d85d","evidence_start":6433,"evidence_end":6459,"evidence_text":"theo quy định tại Điều 200","evidence_sha256":"91f25522b33d1a792f142a30579ff7d36623f2adcccf21d4cdfef50b933e1e00"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"62579eb1-6b16-5551-9939-3124411fc260","node_label":"Điều 1","chunk_id":"dea7f60b-ee88-55f7-9459-e09eb51d8a27","evidence_start":1286,"evidence_end":1345,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP","evidence_sha256":"816dc19e1a77fa57db3841d276f9149b51dbdf3c2f9b8fa77ab459c2f92fcd3d"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_225",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Quyền sở hữu công nghiệp và định số 65/2023/NĐ-CP quy định chi tiết một số điều và biện…",
+  "naming_reason": "Chủ đề quyền sở hữu công nghiệp; tiêu đề thành viên: Định số 65/2023/NĐ-CP quy định chi tiết một số điều và biện pháp thi…; văn bản nguồn 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "62579eb1-6b16-5551-9939-3124411fc260",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 2610,
+      "span_end_char": 3448
+    },
+    {
+      "node_id": "4cf81473-67f0-5ce7-b012-5be50b3b9700",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 3448,
+      "span_end_char": 3915
+    },
+    {
+      "node_id": "1bb52772-b487-5d8f-8ae1-707228312a5f",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 3",
+      "span_start_char": 3915,
+      "span_end_char": 6802
+    },
+    {
+      "node_id": "bc9fb306-d5a8-5125-ae28-eabfb0eae333",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 2610
+    },
+    {
+      "node_id": "b471ffa4-30f1-5aa2-b014-f3ea1ef0e2e5",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Phần mở đầu",
+      "span_start_char": 6802,
+      "span_end_char": 370773
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 448
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 174
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "0cbc9bd2-fcb3-5b9d-97fa-a8de62a0243e",
+      "canonical_name": "hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 4
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "b471ffa4-30f1-5aa2-b014-f3ea1ef0e2e5",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "c6de0194-b17e-58f8-a1bd-0e63a6f3a119",
+      "evidence_start": 6983,
+      "evidence_end": 7003,
+      "evidence_text": "quy định tại Điều 10",
+      "evidence_sha256": "16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "1bb52772-b487-5d8f-8ae1-707228312a5f",
+      "node_label": "Điều 3",
+      "chunk_id": "96e46c8e-939e-51ff-9b53-18e1b4a6d85d",
+      "evidence_start": 6433,
+      "evidence_end": 6459,
+      "evidence_text": "theo quy định tại Điều 200",
+      "evidence_sha256": "91f25522b33d1a792f142a30579ff7d36623f2adcccf21d4cdfef50b933e1e00"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "62579eb1-6b16-5551-9939-3124411fc260",
+      "node_label": "Điều 1",
+      "chunk_id": "dea7f60b-ee88-55f7-9459-e09eb51d8a27",
+      "evidence_start": 1286,
+      "evidence_end": 1345,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP",
+      "evidence_sha256": "816dc19e1a77fa57db3841d276f9149b51dbdf3c2f9b8fa77ab459c2f92fcd3d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Quyền sở hữu công nghiệp và định số 65/2023/NĐ-CP quy định chi tiết một số điều và biện…",
+    "CHÍNH PHỦ · quyền sở hữu công nghiệp",
+    "CHÍNH PHỦ",
+    "quyền sở hữu công nghiệp",
+    "sáng chế",
+    "Bộ Khoa học và Công nghệ",
+    "quyền sử dụng",
+    "hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn"
+  ]
+}

@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_516","level":"shelf","parent_cluster_id":null,"topic_name":"trọng tài · Điều 20","naming_reason":"Cụm từ ‘trọng tài’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 20.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"c33f3d44-f47b-55b2-9c71-1b21eb3f1f84","vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","label":"Điều 20","span_start_char":22841,"span_end_char":23352},{"node_id":"b777b70c-d65a-5af4-99dd-f78b4c725fc0","vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","label":"Điều 26","span_start_char":34753,"span_end_char":35136}],"key_entities":[],"summary_points":[{"vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","node_id":"c33f3d44-f47b-55b2-9c71-1b21eb3f1f84","node_label":"Điều 20","chunk_id":"c33f3d44-f47b-55b2-9c71-1b21eb3f1f84","evidence_start":22841,"evidence_end":23061,"evidence_text":"Điều 20. Tên Chi nhánh, Văn phòng đại diện của Tổ chức trọng tài nước ngoài\n1. Tên Chi nhánh của Tổ chức trọng tài nước ngoài phải bao gồm cụm từ \"Chi nhánh\" và tên của Tổ chức trọng tài nước ngoài.\n2. Tên của Văn phòng ","evidence_sha256":"3d960ab00b9d0b3d020b3a4dd332562f16df25b2ac3d8f5e198ec475fba2a693"},{"vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","node_id":"b777b70c-d65a-5af4-99dd-f78b4c725fc0","node_label":"Điều 26","chunk_id":"b777b70c-d65a-5af4-99dd-f78b4c725fc0","evidence_start":34753,"evidence_end":34973,"evidence_text":"Điều 26. Thi hành các quyết định áp dụng biện pháp khẩn cấp tạm thời của Hội đồng trọng tài\nViệc thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời, quyết định thay đổi, áp dụng bổ sung, hủy bỏ biện pháp khẩn cấp tạ","evidence_sha256":"0e608c66c72d3b5b3b7c0e721f1bdf3b6d65aa3adc0e6d9d6d3c1923ce030c99"}]}
+{
+  "cluster_id": "cluster_coarse_516",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tên chi nhánh, văn phòng đại diện của tổ chức trọng tài nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tên Chi nhánh, Văn phòng đại diện của Tổ chức trọng tài nước ngoài; văn bản nguồn: 63/2011/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c33f3d44-f47b-55b2-9c71-1b21eb3f1f84",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 22841,
+      "span_end_char": 23352
+    },
+    {
+      "node_id": "b777b70c-d65a-5af4-99dd-f78b4c725fc0",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 34753,
+      "span_end_char": 35136
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "c33f3d44-f47b-55b2-9c71-1b21eb3f1f84",
+      "node_label": "Điều 20",
+      "chunk_id": "c33f3d44-f47b-55b2-9c71-1b21eb3f1f84",
+      "evidence_start": 22841,
+      "evidence_end": 23061,
+      "evidence_text": "Điều 20. Tên Chi nhánh, Văn phòng đại diện của Tổ chức trọng tài nước ngoài\n1. Tên Chi nhánh của Tổ chức trọng tài nước ngoài phải bao gồm cụm từ \"Chi nhánh\" và tên của Tổ chức trọng tài nước ngoài.\n2. Tên của Văn phòng ",
+      "evidence_sha256": "3d960ab00b9d0b3d020b3a4dd332562f16df25b2ac3d8f5e198ec475fba2a693"
+    },
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "b777b70c-d65a-5af4-99dd-f78b4c725fc0",
+      "node_label": "Điều 26",
+      "chunk_id": "b777b70c-d65a-5af4-99dd-f78b4c725fc0",
+      "evidence_start": 34753,
+      "evidence_end": 34973,
+      "evidence_text": "Điều 26. Thi hành các quyết định áp dụng biện pháp khẩn cấp tạm thời của Hội đồng trọng tài\nViệc thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời, quyết định thay đổi, áp dụng bổ sung, hủy bỏ biện pháp khẩn cấp tạ",
+      "evidence_sha256": "0e608c66c72d3b5b3b7c0e721f1bdf3b6d65aa3adc0e6d9d6d3c1923ce030c99"
+    }
+  ],
+  "source_topic_name": "trọng tài · Điều 20",
+  "topic_keywords": [
+    "Tên chi nhánh, văn phòng đại diện của tổ chức trọng tài nước ngoài",
+    "trọng tài · Điều 20"
+  ]
+}

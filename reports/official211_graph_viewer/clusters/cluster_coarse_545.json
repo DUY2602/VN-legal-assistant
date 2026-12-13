@@ -1,1 +1,73 @@
-{"cluster_id":"cluster_coarse_545","level":"shelf","parent_cluster_id":null,"topic_name":"khóa bí mật · có trách nhiệm bảo quản an toàn khóa bí mật cá nhân","naming_reason":"Cụm từ ‘khóa bí mật’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: có trách nhiệm bảo quản an toàn khóa bí mật cá nhân.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"15864710-9cce-57ef-b69c-c041796244a3","vbpl_id":"126906","so_ky_hieu":"41/2017/TT-BTTTT","label":"Điều 4","span_start_char":3835,"span_end_char":4097},{"node_id":"061b863d-97d0-5717-9bb3-f83243ad755a","vbpl_id":"126906","so_ky_hieu":"41/2017/TT-BTTTT","label":"Điều 5","span_start_char":4097,"span_end_char":4458}],"key_entities":[{"entity_id":"b44f5b1e-bbc4-51e2-8ddc-325a93728bb9","canonical_name":"có trách nhiệm bảo quản an toàn khóa bí mật cá nhân","entity_type":"obligation","count_in_cluster":1},{"entity_id":"0a00b496-2500-5efb-8762-6771f1be4759","canonical_name":"có trách nhiệm giao cho nhân viên văn thư quản lý, sử dụng khóa bí mật con dấu theo quy đị","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"126906","so_ky_hieu":"41/2017/TT-BTTTT","node_id":"061b863d-97d0-5717-9bb3-f83243ad755a","node_label":"Điều 5","chunk_id":"3da53ee6-2366-5e5d-b742-f9003f08b11c","evidence_start":4185,"evidence_end":4236,"evidence_text":"có trách nhiệm bảo quản an toàn khóa bí mật cá nhân","evidence_sha256":"b04090275d5c14d987d68c33682be229148349577b118f129621cc811cb513cb"},{"vbpl_id":"126906","so_ky_hieu":"41/2017/TT-BTTTT","node_id":"15864710-9cce-57ef-b69c-c041796244a3","node_label":"Điều 4","chunk_id":"15864710-9cce-57ef-b69c-c041796244a3","evidence_start":3835,"evidence_end":4055,"evidence_text":"Điều 4. Nguyên tắc sử dụng chữ ký số cho văn bản điện tử\n1. Chữ ký số phải gắn kèm văn bản điện tử sau khi ký số.\n2. Văn bản điện tử được ký số phải đảm bảo tính xác thực, tính toàn vẹn xuyên suốt quá trình trao đổi, xử ","evidence_sha256":"e5237f1ac3668402f5f61f5a74b88aaee3babd6e97614141f95f9d4fd7321b6c"}]}
+{
+  "cluster_id": "cluster_coarse_545",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quản lý khóa bí mật cá nhân và khóa bí mật con dấu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quản lý khóa bí mật cá nhân và khóa bí mật con dấu; văn bản nguồn: 41/2017/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "15864710-9cce-57ef-b69c-c041796244a3",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 3835,
+      "span_end_char": 4097
+    },
+    {
+      "node_id": "061b863d-97d0-5717-9bb3-f83243ad755a",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 4097,
+      "span_end_char": 4458
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "b44f5b1e-bbc4-51e2-8ddc-325a93728bb9",
+      "canonical_name": "có trách nhiệm bảo quản an toàn khóa bí mật cá nhân",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0a00b496-2500-5efb-8762-6771f1be4759",
+      "canonical_name": "có trách nhiệm giao cho nhân viên văn thư quản lý, sử dụng khóa bí mật con dấu theo quy đị",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "node_id": "061b863d-97d0-5717-9bb3-f83243ad755a",
+      "node_label": "Điều 5",
+      "chunk_id": "3da53ee6-2366-5e5d-b742-f9003f08b11c",
+      "evidence_start": 4185,
+      "evidence_end": 4236,
+      "evidence_text": "có trách nhiệm bảo quản an toàn khóa bí mật cá nhân",
+      "evidence_sha256": "b04090275d5c14d987d68c33682be229148349577b118f129621cc811cb513cb"
+    },
+    {
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "node_id": "15864710-9cce-57ef-b69c-c041796244a3",
+      "node_label": "Điều 4",
+      "chunk_id": "15864710-9cce-57ef-b69c-c041796244a3",
+      "evidence_start": 3835,
+      "evidence_end": 4055,
+      "evidence_text": "Điều 4. Nguyên tắc sử dụng chữ ký số cho văn bản điện tử\n1. Chữ ký số phải gắn kèm văn bản điện tử sau khi ký số.\n2. Văn bản điện tử được ký số phải đảm bảo tính xác thực, tính toàn vẹn xuyên suốt quá trình trao đổi, xử ",
+      "evidence_sha256": "e5237f1ac3668402f5f61f5a74b88aaee3babd6e97614141f95f9d4fd7321b6c"
+    }
+  ],
+  "source_topic_name": "khóa bí mật · có trách nhiệm bảo quản an toàn khóa bí mật cá nhân",
+  "topic_keywords": [
+    "Quản lý khóa bí mật cá nhân và khóa bí mật con dấu",
+    "khóa bí mật · có trách nhiệm bảo quản an toàn khóa bí mật cá nhân",
+    "có trách nhiệm bảo quản an toàn khóa bí mật cá nhân",
+    "có trách nhiệm giao cho nhân viên văn thư quản lý, sử dụng khóa bí mật con dấu theo quy đị"
+  ]
+}

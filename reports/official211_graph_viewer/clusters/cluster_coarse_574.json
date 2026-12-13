@@ -1,1 +1,67 @@
-{"cluster_id":"cluster_coarse_574","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · Điều 60","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ. Display label disambiguated with member evidence: Điều 60.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"d317108d-8108-58ac-a2c4-7f17b3502597","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 60","span_start_char":60285,"span_end_char":60715},{"node_id":"132a16da-e0b2-567a-8700-4f8952419641","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 61","span_start_char":60715,"span_end_char":61458}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":6}],"summary_points":[{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"d317108d-8108-58ac-a2c4-7f17b3502597","node_label":"Điều 60","chunk_id":"0caf6c80-aea3-5f94-931a-8b4b26e7c619","evidence_start":60533,"evidence_end":60593,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 163/2006/NĐ-CP","evidence_sha256":"38911dd83cb6da4255113aeec06aa13a175916c5b03bdd0b1a3b37b2b871fdd5"},{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"132a16da-e0b2-567a-8700-4f8952419641","node_label":"Điều 61","chunk_id":"f12dec3e-36e1-5e27-b60c-d9f5fffec5b8","evidence_start":61019,"evidence_end":61079,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 163/2006/NĐ-CP","evidence_sha256":"38911dd83cb6da4255113aeec06aa13a175916c5b03bdd0b1a3b37b2b871fdd5"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_574",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thi hành bộ luật dân sự về bảo đảm thực hiện nghĩa vụ",
+  "naming_reason": "Rút từ tên văn bản nguồn: Thi hành bộ luật dân sự về bảo đảm thực hiện nghĩa vụ (21/2021/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "d317108d-8108-58ac-a2c4-7f17b3502597",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 60",
+      "span_start_char": 60285,
+      "span_end_char": 60715
+    },
+    {
+      "node_id": "132a16da-e0b2-567a-8700-4f8952419641",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 61",
+      "span_start_char": 60715,
+      "span_end_char": 61458
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "d317108d-8108-58ac-a2c4-7f17b3502597",
+      "node_label": "Điều 60",
+      "chunk_id": "0caf6c80-aea3-5f94-931a-8b4b26e7c619",
+      "evidence_start": 60533,
+      "evidence_end": 60593,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 163/2006/NĐ-CP",
+      "evidence_sha256": "38911dd83cb6da4255113aeec06aa13a175916c5b03bdd0b1a3b37b2b871fdd5"
+    },
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "132a16da-e0b2-567a-8700-4f8952419641",
+      "node_label": "Điều 61",
+      "chunk_id": "f12dec3e-36e1-5e27-b60c-d9f5fffec5b8",
+      "evidence_start": 61019,
+      "evidence_end": 61079,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 163/2006/NĐ-CP",
+      "evidence_sha256": "38911dd83cb6da4255113aeec06aa13a175916c5b03bdd0b1a3b37b2b871fdd5"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · Điều 60",
+  "topic_keywords": [
+    "Thi hành bộ luật dân sự về bảo đảm thực hiện nghĩa vụ",
+    "CHÍNH PHỦ · Điều 60",
+    "CHÍNH PHỦ"
+  ]
+}

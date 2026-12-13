@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_374","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bảo hiểm · Doanh nghiệp","naming_reason":"Cụm từ ‘bảo hiểm’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"5ab4ec9f-8397-5b0e-9b67-36ac331899cb","vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","label":"Điều 1","span_start_char":498,"span_end_char":2646},{"node_id":"1e181cf7-9ee7-515b-868f-8a3c68d0fd91","vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","label":"Điều 93a","span_start_char":2646,"span_end_char":4454},{"node_id":"6cac3f0a-8518-536b-b84a-7e0d66d06b29","vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","label":"Điều 93b","span_start_char":4454,"span_end_char":7997}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":20},{"entity_id":"66ed0269-8584-5341-a9a8-2679abf13a3b","canonical_name":"bên mua","entity_type":"subject","count_in_cluster":3},{"entity_id":"5ac64031-2532-559d-8762-8389205d26ec","canonical_name":"Quốc hội","entity_type":"authority","count_in_cluster":2},{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":2},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":2},{"entity_id":"41c452e5-4a54-5919-87bf-39587d69e884","canonical_name":"trừ trường hợp cung cấp theo quy định của pháp luật","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","node_id":"6cac3f0a-8518-536b-b84a-7e0d66d06b29","node_label":"Điều 93b","chunk_id":"4e7173f2-4af0-5da1-96f7-1148905579e4","evidence_start":6328,"evidence_end":6361,"evidence_text":"Sửa đổi, bổ sung khoản 2 Điều 105","evidence_sha256":"1d0540c4c473d0abbc542191c0cdcf808ef924549a9d563fac59220ce73c6ed0"},{"vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","node_id":"5ab4ec9f-8397-5b0e-9b67-36ac331899cb","node_label":"Điều 1","chunk_id":"b18d3b04-1f31-5e77-9349-3445cdf712ae","evidence_start":2004,"evidence_end":2028,"evidence_text":"Sửa đổi, bổ sung Điều 11","evidence_sha256":"d86f4a72748ba5f4f918d5f6c33f162ef9258830bdba73bca1aac03829df8f0c"},{"vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","node_id":"1e181cf7-9ee7-515b-868f-8a3c68d0fd91","node_label":"Điều 93a","chunk_id":"5228d2c6-d4c2-5f75-88f1-10697a7364c4","evidence_start":3042,"evidence_end":3063,"evidence_text":"quy định tại Điều 93b","evidence_sha256":"c7d3af89c39c0edbbb068e21baba684001e6c8146d48be8e8a62fa6377872a52"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_374",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về doanh bảo hiểm, luật sở hữu trí tuệ số 42/2019/qh14",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 42/2019/QH14; đối chiếu tiêu đề thành viên: Cung cấp dịch vụ phụ trợ bảo hiểm.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "5ab4ec9f-8397-5b0e-9b67-36ac331899cb",
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "label": "Điều 1",
+      "span_start_char": 498,
+      "span_end_char": 2646
+    },
+    {
+      "node_id": "1e181cf7-9ee7-515b-868f-8a3c68d0fd91",
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "label": "Điều 93a",
+      "span_start_char": 2646,
+      "span_end_char": 4454
+    },
+    {
+      "node_id": "6cac3f0a-8518-536b-b84a-7e0d66d06b29",
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "label": "Điều 93b",
+      "span_start_char": 4454,
+      "span_end_char": 7997
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 20
+    },
+    {
+      "entity_id": "66ed0269-8584-5341-a9a8-2679abf13a3b",
+      "canonical_name": "bên mua",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "41c452e5-4a54-5919-87bf-39587d69e884",
+      "canonical_name": "trừ trường hợp cung cấp theo quy định của pháp luật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "node_id": "6cac3f0a-8518-536b-b84a-7e0d66d06b29",
+      "node_label": "Điều 93b",
+      "chunk_id": "4e7173f2-4af0-5da1-96f7-1148905579e4",
+      "evidence_start": 6328,
+      "evidence_end": 6361,
+      "evidence_text": "Sửa đổi, bổ sung khoản 2 Điều 105",
+      "evidence_sha256": "1d0540c4c473d0abbc542191c0cdcf808ef924549a9d563fac59220ce73c6ed0"
+    },
+    {
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "node_id": "5ab4ec9f-8397-5b0e-9b67-36ac331899cb",
+      "node_label": "Điều 1",
+      "chunk_id": "b18d3b04-1f31-5e77-9349-3445cdf712ae",
+      "evidence_start": 2004,
+      "evidence_end": 2028,
+      "evidence_text": "Sửa đổi, bổ sung Điều 11",
+      "evidence_sha256": "d86f4a72748ba5f4f918d5f6c33f162ef9258830bdba73bca1aac03829df8f0c"
+    },
+    {
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "node_id": "1e181cf7-9ee7-515b-868f-8a3c68d0fd91",
+      "node_label": "Điều 93a",
+      "chunk_id": "5228d2c6-d4c2-5f75-88f1-10697a7364c4",
+      "evidence_start": 3042,
+      "evidence_end": 3063,
+      "evidence_text": "quy định tại Điều 93b",
+      "evidence_sha256": "c7d3af89c39c0edbbb068e21baba684001e6c8146d48be8e8a62fa6377872a52"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bảo hiểm · Doanh nghiệp",
+  "topic_keywords": [
+    "Sửa đổi quy định về doanh bảo hiểm, luật sở hữu trí tuệ số 42/2019/qh14",
+    "bảo hiểm · Doanh nghiệp",
+    "Doanh nghiệp",
+    "bên mua",
+    "Quốc hội",
+    "pháp nhân",
+    "CHÍNH PHỦ",
+    "trừ trường hợp cung cấp theo quy định của pháp luật"
+  ]
+}

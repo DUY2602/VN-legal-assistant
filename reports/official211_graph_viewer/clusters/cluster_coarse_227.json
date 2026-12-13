@@ -1,1 +1,139 @@
-{"cluster_id":"cluster_coarse_227","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"nhập khẩu · thương nhân","naming_reason":"Cụm từ ‘nhập khẩu’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘thương nhân’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":["2. Hợp đồng / dân sự / thương mại / tranh chấp"],"member_count":5,"member_articles":[{"node_id":"b34ee87b-da77-587d-9da5-89e72a1fdb99","vbpl_id":"165576","so_ky_hieu":"03/2024/TT-BCT","label":"Điều 3","span_start_char":6055,"span_end_char":7408},{"node_id":"e0659a7e-ab84-53ac-b1af-f06088d1cad5","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 3","span_start_char":1441,"span_end_char":4722},{"node_id":"33b7de69-9e48-5dc8-b521-c3baab768fa7","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 50","span_start_char":83100,"span_end_char":84610},{"node_id":"71665a37-7424-5876-8f5b-b8278da4a9dd","vbpl_id":"186084","so_ky_hieu":"26/2025/TT-BKHCN","label":"Điều 3","span_start_char":4102,"span_end_char":5122},{"node_id":"3b2b8554-859e-5f98-9565-74820bb095c5","vbpl_id":"186084","so_ky_hieu":"26/2025/TT-BKHCN","label":"Điều 4","span_start_char":5122,"span_end_char":8426}],"key_entities":[{"entity_id":"471f1da6-ce9a-5ef5-9ce5-b8754a665cb6","canonical_name":"thương nhân","entity_type":"subject","count_in_cluster":12},{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":7},{"entity_id":"cde79046-20d4-511a-8260-9d414c659db2","canonical_name":"Bộ Công Thương","entity_type":"authority","count_in_cluster":6},{"entity_id":"5ac64031-2532-559d-8762-8389205d26ec","canonical_name":"Quốc hội","entity_type":"authority","count_in_cluster":2},{"entity_id":"5e86ee00-8672-5aba-86ba-733d525e8143","canonical_name":"bên bán","entity_type":"subject","count_in_cluster":2},{"entity_id":"66ed0269-8584-5341-a9a8-2679abf13a3b","canonical_name":"bên mua","entity_type":"subject","count_in_cluster":2}],"summary_points":[{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"e0659a7e-ab84-53ac-b1af-f06088d1cad5","node_label":"Điều 3","chunk_id":"2d0840b8-a248-5055-b94b-b11a2114d8f6","evidence_start":2331,"evidence_end":2429,"evidence_text":".\n5. Thông điệp dữ liệu là thông tin được tạo ra, gửi đi, nhận và lưu giữ bằng phương tiện điện tử","evidence_sha256":"6adcd54b5adae43c95afae286941d6797cc71b661be4ca077e68fffe1972a3ac"},{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"33b7de69-9e48-5dc8-b521-c3baab768fa7","node_label":"Điều 50","chunk_id":"afc7d7c9-d666-51f8-9d7c-05ef592b91cd","evidence_start":84171,"evidence_end":84211,"evidence_text":"theo quy định tại điểm b khoản 1 Điều 31","evidence_sha256":"26ecfec67ac4d4d72e9ecfd2273e44bfe5f42c27bb420e6309aa5662062bd932"},{"vbpl_id":"165576","so_ky_hieu":"03/2024/TT-BCT","node_id":"b34ee87b-da77-587d-9da5-89e72a1fdb99","node_label":"Điều 3","chunk_id":"bf4518ed-592e-5dab-93a6-da4433878c83","evidence_start":6501,"evidence_end":6515,"evidence_text":"Bộ Công Thương","evidence_sha256":"4ced505782ede57eb2aff957e132c08559a362ebcb9b855a26c57d3c11231a24"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_227",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Nhập khẩu và thương nhân",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nhập khẩu; thương nhân. Văn bản nguồn: 26/2025/TT-BKHCN; 03/2024/TT-BCT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp"
+  ],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "b34ee87b-da77-587d-9da5-89e72a1fdb99",
+      "vbpl_id": "165576",
+      "so_ky_hieu": "03/2024/TT-BCT",
+      "label": "Điều 3",
+      "span_start_char": 6055,
+      "span_end_char": 7408
+    },
+    {
+      "node_id": "e0659a7e-ab84-53ac-b1af-f06088d1cad5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 3",
+      "span_start_char": 1441,
+      "span_end_char": 4722
+    },
+    {
+      "node_id": "33b7de69-9e48-5dc8-b521-c3baab768fa7",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 50",
+      "span_start_char": 83100,
+      "span_end_char": 84610
+    },
+    {
+      "node_id": "71665a37-7424-5876-8f5b-b8278da4a9dd",
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "label": "Điều 3",
+      "span_start_char": 4102,
+      "span_end_char": 5122
+    },
+    {
+      "node_id": "3b2b8554-859e-5f98-9565-74820bb095c5",
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 5122,
+      "span_end_char": 8426
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "471f1da6-ce9a-5ef5-9ce5-b8754a665cb6",
+      "canonical_name": "thương nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 12
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "cde79046-20d4-511a-8260-9d414c659db2",
+      "canonical_name": "Bộ Công Thương",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5e86ee00-8672-5aba-86ba-733d525e8143",
+      "canonical_name": "bên bán",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "66ed0269-8584-5341-a9a8-2679abf13a3b",
+      "canonical_name": "bên mua",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "e0659a7e-ab84-53ac-b1af-f06088d1cad5",
+      "node_label": "Điều 3",
+      "chunk_id": "2d0840b8-a248-5055-b94b-b11a2114d8f6",
+      "evidence_start": 2331,
+      "evidence_end": 2429,
+      "evidence_text": ".\n5. Thông điệp dữ liệu là thông tin được tạo ra, gửi đi, nhận và lưu giữ bằng phương tiện điện tử",
+      "evidence_sha256": "6adcd54b5adae43c95afae286941d6797cc71b661be4ca077e68fffe1972a3ac"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "33b7de69-9e48-5dc8-b521-c3baab768fa7",
+      "node_label": "Điều 50",
+      "chunk_id": "afc7d7c9-d666-51f8-9d7c-05ef592b91cd",
+      "evidence_start": 84171,
+      "evidence_end": 84211,
+      "evidence_text": "theo quy định tại điểm b khoản 1 Điều 31",
+      "evidence_sha256": "26ecfec67ac4d4d72e9ecfd2273e44bfe5f42c27bb420e6309aa5662062bd932"
+    },
+    {
+      "vbpl_id": "165576",
+      "so_ky_hieu": "03/2024/TT-BCT",
+      "node_id": "b34ee87b-da77-587d-9da5-89e72a1fdb99",
+      "node_label": "Điều 3",
+      "chunk_id": "bf4518ed-592e-5dab-93a6-da4433878c83",
+      "evidence_start": 6501,
+      "evidence_end": 6515,
+      "evidence_text": "Bộ Công Thương",
+      "evidence_sha256": "4ced505782ede57eb2aff957e132c08559a362ebcb9b855a26c57d3c11231a24"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "nhập khẩu · thương nhân",
+  "topic_keywords": [
+    "Nhập khẩu và thương nhân",
+    "nhập khẩu · thương nhân",
+    "thương nhân",
+    "dữ liệu",
+    "Bộ Công Thương",
+    "Quốc hội",
+    "bên bán",
+    "bên mua"
+  ]
+}

@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_493","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 53/2022/NĐ-CP Quy định chi tiết một số điều của Luật An ninh mạng — Chương IV · có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"d8148260-48e7-5b5c-8d02-76fc4aaf83c0","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 24","span_start_char":50166,"span_end_char":51070},{"node_id":"adca0fbc-d472-5473-82df-271a7bbd7938","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 29","span_start_char":58832,"span_end_char":58915}],"key_entities":[{"entity_id":"fc0687c0-8b65-5a09-9210-61008d614bf8","canonical_name":"có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"d8148260-48e7-5b5c-8d02-76fc4aaf83c0","node_label":"Điều 24","chunk_id":"153e5286-8592-544b-b2e1-6f6a86892977","evidence_start":50402,"evidence_end":50491,"evidence_text":"có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình","evidence_sha256":"b754e29277682d84a9e61c9cfea754044b75815cb0996c26ae936b1fcbc8b681"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"adca0fbc-d472-5473-82df-271a7bbd7938","node_label":"Điều 29","chunk_id":"adca0fbc-d472-5473-82df-271a7bbd7938","evidence_start":58832,"evidence_end":59052,"evidence_text":"Điều 29. Hiệu lực thi hành\nNghị định này có hiệu lực từ ngày 01 tháng 10 năm 2022.\nĐiều 30. Trách nhiệm thi hành\n1. Bộ trưởng Bộ Công an đôn đốc, kiểm tra, hướng dẫn việc thực hiện Nghị định này. Trong quá trình thực hiệ","evidence_sha256":"a7487eeff7bb8240039201ccb9dc12406886de6dbd9b54678ce4ab255a329251"}]}
+{
+  "cluster_id": "cluster_coarse_493",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xây dựng, hoàn thiện phương án bảo đảm an ninh mạng đối với hệ thống thông tin của cơ…",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Xây dựng, hoàn thiện phương án bảo đảm an ninh mạng đối với hệ thống thông tin của cơ quan nhà nước, tổ chức chính trị ở trung ương và địa phương; thuộc văn bản về Một số điều của luật an ninh mạng (53/2022/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "d8148260-48e7-5b5c-8d02-76fc4aaf83c0",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 50166,
+      "span_end_char": 51070
+    },
+    {
+      "node_id": "adca0fbc-d472-5473-82df-271a7bbd7938",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 58832,
+      "span_end_char": 58915
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "fc0687c0-8b65-5a09-9210-61008d614bf8",
+      "canonical_name": "có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "d8148260-48e7-5b5c-8d02-76fc4aaf83c0",
+      "node_label": "Điều 24",
+      "chunk_id": "153e5286-8592-544b-b2e1-6f6a86892977",
+      "evidence_start": 50402,
+      "evidence_end": 50491,
+      "evidence_text": "có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình",
+      "evidence_sha256": "b754e29277682d84a9e61c9cfea754044b75815cb0996c26ae936b1fcbc8b681"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "adca0fbc-d472-5473-82df-271a7bbd7938",
+      "node_label": "Điều 29",
+      "chunk_id": "adca0fbc-d472-5473-82df-271a7bbd7938",
+      "evidence_start": 58832,
+      "evidence_end": 59052,
+      "evidence_text": "Điều 29. Hiệu lực thi hành\nNghị định này có hiệu lực từ ngày 01 tháng 10 năm 2022.\nĐiều 30. Trách nhiệm thi hành\n1. Bộ trưởng Bộ Công an đôn đốc, kiểm tra, hướng dẫn việc thực hiện Nghị định này. Trong quá trình thực hiệ",
+      "evidence_sha256": "a7487eeff7bb8240039201ccb9dc12406886de6dbd9b54678ce4ab255a329251"
+    }
+  ],
+  "source_topic_name": "Nghị định số 53/2022/NĐ-CP Quy định chi tiết một số điều của Luật An ninh mạng — Chương IV · có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình",
+  "topic_keywords": [
+    "Xây dựng, hoàn thiện phương án bảo đảm an ninh mạng đối với hệ thống thông tin của cơ…",
+    "Nghị định số 53/2022/NĐ-CP Quy định chi tiết một số điều của Luật An ninh mạng — Chương IV · có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình",
+    "có trách nhiệm ban hành phương án bảo đảm an ninh mạng đối với hệ thống thông tin do mình"
+  ]
+}

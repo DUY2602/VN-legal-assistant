@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_237","level":"shelf","parent_cluster_id":null,"topic_name":"thuận trọng tài · Điều 16","naming_reason":"Cụm từ ‘thuận trọng tài’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 16.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"b1385757-0522-5f7a-a290-f3daee8ed0cc","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 16","span_start_char":12544,"span_end_char":13503},{"node_id":"439a97f2-50b6-531b-90ac-ecd9d06bbcfb","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 17","span_start_char":13503,"span_end_char":14006},{"node_id":"f46f44d4-dbd6-5860-b63d-783933eda7cc","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 18","span_start_char":14006,"span_end_char":14651},{"node_id":"313ae063-399f-543e-90b1-cad54f087e34","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 19","span_start_char":14651,"span_end_char":14888}],"key_entities":[],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"f46f44d4-dbd6-5860-b63d-783933eda7cc","node_label":"Điều 18","chunk_id":"e9149f11-e91b-58fe-b621-cbf28b3e1720","evidence_start":14124,"evidence_end":14143,"evidence_text":"quy định tại Điều 2","evidence_sha256":"59ce381a54d73a71f6478c73dd2d870807fa7e772b5aae0a75e418c88a7876b2"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"b1385757-0522-5f7a-a290-f3daee8ed0cc","node_label":"Điều 16","chunk_id":"b1385757-0522-5f7a-a290-f3daee8ed0cc","evidence_start":12544,"evidence_end":12764,"evidence_text":"Điều 16. Hình thức thoả thuận trọng tài\n1. Thỏa thuận trọng tài có thể được xác lập dưới hình thức điều khoản trọng tài trong hợp đồng hoặc dưới hình thức thỏa thuận riêng.\n2. Thoả thuận trọng tài phải được xác lập dưới ","evidence_sha256":"55c914c6c41f465714b8f6539010e84a0150f4d5bcb66767eced6e031090a61a"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"439a97f2-50b6-531b-90ac-ecd9d06bbcfb","node_label":"Điều 17","chunk_id":"439a97f2-50b6-531b-90ac-ecd9d06bbcfb","evidence_start":13503,"evidence_end":13723,"evidence_text":"Điều 17. Quyền lựa chọn phương thức giải quyết tranh chấp của người tiêu dùng\nĐối với các tranh chấp giữa nhà cung cấp hàng hóa, dịch vụ và người tiêu dùng, mặc dù điều khoản trọng tài đã được ghi nhận trong các điều kiệ","evidence_sha256":"61313ed3807252b078ee470263bdd88462100fc495c5e66bdcef29f8f2452797"}]}
+{
+  "cluster_id": "cluster_coarse_237",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tính độc lập của thoả thuận trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tính độc lập của thoả thuận trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "b1385757-0522-5f7a-a290-f3daee8ed0cc",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 16",
+      "span_start_char": 12544,
+      "span_end_char": 13503
+    },
+    {
+      "node_id": "439a97f2-50b6-531b-90ac-ecd9d06bbcfb",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 17",
+      "span_start_char": 13503,
+      "span_end_char": 14006
+    },
+    {
+      "node_id": "f46f44d4-dbd6-5860-b63d-783933eda7cc",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 18",
+      "span_start_char": 14006,
+      "span_end_char": 14651
+    },
+    {
+      "node_id": "313ae063-399f-543e-90b1-cad54f087e34",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 19",
+      "span_start_char": 14651,
+      "span_end_char": 14888
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "f46f44d4-dbd6-5860-b63d-783933eda7cc",
+      "node_label": "Điều 18",
+      "chunk_id": "e9149f11-e91b-58fe-b621-cbf28b3e1720",
+      "evidence_start": 14124,
+      "evidence_end": 14143,
+      "evidence_text": "quy định tại Điều 2",
+      "evidence_sha256": "59ce381a54d73a71f6478c73dd2d870807fa7e772b5aae0a75e418c88a7876b2"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "b1385757-0522-5f7a-a290-f3daee8ed0cc",
+      "node_label": "Điều 16",
+      "chunk_id": "b1385757-0522-5f7a-a290-f3daee8ed0cc",
+      "evidence_start": 12544,
+      "evidence_end": 12764,
+      "evidence_text": "Điều 16. Hình thức thoả thuận trọng tài\n1. Thỏa thuận trọng tài có thể được xác lập dưới hình thức điều khoản trọng tài trong hợp đồng hoặc dưới hình thức thỏa thuận riêng.\n2. Thoả thuận trọng tài phải được xác lập dưới ",
+      "evidence_sha256": "55c914c6c41f465714b8f6539010e84a0150f4d5bcb66767eced6e031090a61a"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "439a97f2-50b6-531b-90ac-ecd9d06bbcfb",
+      "node_label": "Điều 17",
+      "chunk_id": "439a97f2-50b6-531b-90ac-ecd9d06bbcfb",
+      "evidence_start": 13503,
+      "evidence_end": 13723,
+      "evidence_text": "Điều 17. Quyền lựa chọn phương thức giải quyết tranh chấp của người tiêu dùng\nĐối với các tranh chấp giữa nhà cung cấp hàng hóa, dịch vụ và người tiêu dùng, mặc dù điều khoản trọng tài đã được ghi nhận trong các điều kiệ",
+      "evidence_sha256": "61313ed3807252b078ee470263bdd88462100fc495c5e66bdcef29f8f2452797"
+    }
+  ],
+  "source_topic_name": "thuận trọng tài · Điều 16",
+  "topic_keywords": [
+    "Tính độc lập của thoả thuận trọng tài",
+    "thuận trọng tài · Điều 16"
+  ]
+}

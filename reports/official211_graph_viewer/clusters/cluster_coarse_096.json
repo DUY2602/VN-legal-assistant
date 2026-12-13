@@ -1,1 +1,177 @@
-{"cluster_id":"cluster_coarse_096","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"công nghệ số · Doanh nghiệp","naming_reason":"Cụm từ ‘công nghệ số’ lặp trong tiêu đề Điều của 10 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":10,"member_articles":[{"node_id":"31959630-b7e4-56a8-ad2b-e2d14344802d","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 16","span_start_char":15175,"span_end_char":16202},{"node_id":"fa40e9a8-53db-5d74-bcc4-b668269180b5","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 17","span_start_char":16202,"span_end_char":16946},{"node_id":"e9d70aef-94cc-577b-affe-ee75d2cb60ad","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 18","span_start_char":16986,"span_end_char":19738},{"node_id":"6ede0754-499f-558f-83fc-a5cc32092d09","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 19","span_start_char":19738,"span_end_char":22709},{"node_id":"b5650e4e-18f7-5b34-bb94-03f128bc4b1b","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 22","span_start_char":25082,"span_end_char":27909},{"node_id":"bcf95a57-0bba-5caa-86c2-5a9466607e52","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 29","span_start_char":34743,"span_end_char":35759},{"node_id":"a2cdf1f8-11b4-5270-8493-5efde34a7015","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 30","span_start_char":35816,"span_end_char":37290},{"node_id":"125ac795-a766-5578-830c-9d8dae9293ba","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 31","span_start_char":37290,"span_end_char":38354},{"node_id":"5adce03a-3b6b-5547-a845-4f0299636c2c","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 32","span_start_char":38405,"span_end_char":39111},{"node_id":"727b6821-0bb1-599e-8436-30508f122862","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 33","span_start_char":39111,"span_end_char":39760}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":27},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":4},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":2},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":2},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":1},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"125ac795-a766-5578-830c-9d8dae9293ba","node_label":"Điều 31","chunk_id":"06695548-e569-5d97-b2e2-5af4f8eb90af","evidence_start":37451,"evidence_end":37475,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"a2cdf1f8-11b4-5270-8493-5efde34a7015","node_label":"Điều 30","chunk_id":"b6973c81-fd68-5f5e-9b16-2c99c8cf0355","evidence_start":37255,"evidence_end":37275,"evidence_text":"quy định tại Điều 11","evidence_sha256":"6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"e9d70aef-94cc-577b-affe-ee75d2cb60ad","node_label":"Điều 18","chunk_id":"72e41a6e-9bb0-5cd5-89a3-07d2c5557278","evidence_start":19541,"evidence_end":19561,"evidence_text":"quy định tại Điều 11","evidence_sha256":"6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_096",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Công nghệ số và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: công nghệ số; Doanh nghiệp. Văn bản nguồn: 71/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "31959630-b7e4-56a8-ad2b-e2d14344802d",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 16",
+      "span_start_char": 15175,
+      "span_end_char": 16202
+    },
+    {
+      "node_id": "fa40e9a8-53db-5d74-bcc4-b668269180b5",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 17",
+      "span_start_char": 16202,
+      "span_end_char": 16946
+    },
+    {
+      "node_id": "e9d70aef-94cc-577b-affe-ee75d2cb60ad",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 18",
+      "span_start_char": 16986,
+      "span_end_char": 19738
+    },
+    {
+      "node_id": "6ede0754-499f-558f-83fc-a5cc32092d09",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 19",
+      "span_start_char": 19738,
+      "span_end_char": 22709
+    },
+    {
+      "node_id": "b5650e4e-18f7-5b34-bb94-03f128bc4b1b",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 22",
+      "span_start_char": 25082,
+      "span_end_char": 27909
+    },
+    {
+      "node_id": "bcf95a57-0bba-5caa-86c2-5a9466607e52",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 29",
+      "span_start_char": 34743,
+      "span_end_char": 35759
+    },
+    {
+      "node_id": "a2cdf1f8-11b4-5270-8493-5efde34a7015",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 30",
+      "span_start_char": 35816,
+      "span_end_char": 37290
+    },
+    {
+      "node_id": "125ac795-a766-5578-830c-9d8dae9293ba",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 31",
+      "span_start_char": 37290,
+      "span_end_char": 38354
+    },
+    {
+      "node_id": "5adce03a-3b6b-5547-a845-4f0299636c2c",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 32",
+      "span_start_char": 38405,
+      "span_end_char": 39111
+    },
+    {
+      "node_id": "727b6821-0bb1-599e-8436-30508f122862",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 33",
+      "span_start_char": 39111,
+      "span_end_char": 39760
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 27
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "125ac795-a766-5578-830c-9d8dae9293ba",
+      "node_label": "Điều 31",
+      "chunk_id": "06695548-e569-5d97-b2e2-5af4f8eb90af",
+      "evidence_start": 37451,
+      "evidence_end": 37475,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "a2cdf1f8-11b4-5270-8493-5efde34a7015",
+      "node_label": "Điều 30",
+      "chunk_id": "b6973c81-fd68-5f5e-9b16-2c99c8cf0355",
+      "evidence_start": 37255,
+      "evidence_end": 37275,
+      "evidence_text": "quy định tại Điều 11",
+      "evidence_sha256": "6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "e9d70aef-94cc-577b-affe-ee75d2cb60ad",
+      "node_label": "Điều 18",
+      "chunk_id": "72e41a6e-9bb0-5cd5-89a3-07d2c5557278",
+      "evidence_start": 19541,
+      "evidence_end": 19561,
+      "evidence_text": "quy định tại Điều 11",
+      "evidence_sha256": "6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "công nghệ số · Doanh nghiệp",
+  "topic_keywords": [
+    "Công nghệ số và doanh nghiệp",
+    "công nghệ số · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Bộ Khoa học và Công nghệ",
+    "Thủ tướng Chính phủ",
+    "phần mềm",
+    "Ủy ban nhân dân"
+  ]
+}

@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_346","level":"shelf","parent_cluster_id":null,"topic_name":"báo cáo · Điều 5","naming_reason":"Cụm từ ‘báo cáo’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 5.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"9510a046-fcdc-5cda-b8ac-b1c4dbdef006","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 5","span_start_char":2059,"span_end_char":2645},{"node_id":"918ef497-3fdb-5e69-994d-5d3b36748769","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 6","span_start_char":2645,"span_end_char":3941},{"node_id":"0ca33dfe-07c8-54da-9e1f-39eecc81972f","vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","label":"Điều 7","span_start_char":3941,"span_end_char":4181}],"key_entities":[],"summary_points":[{"vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","node_id":"9510a046-fcdc-5cda-b8ac-b1c4dbdef006","node_label":"Điều 5","chunk_id":"9510a046-fcdc-5cda-b8ac-b1c4dbdef006","evidence_start":2059,"evidence_end":2279,"evidence_text":"Điều 5. Báo cáo định kỳ\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng, tổ chức cung cấp dịch vụ chứng thực chữ ký số nước ngoài thực hiện báo cáo định ","evidence_sha256":"c30dbf8dcadcd298abcb94af3dd1232cb94d00cf7e3922a8e46772792afe12ab"},{"vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","node_id":"918ef497-3fdb-5e69-994d-5d3b36748769","node_label":"Điều 6","chunk_id":"918ef497-3fdb-5e69-994d-5d3b36748769","evidence_start":2645,"evidence_end":2865,"evidence_text":"Điều 6. Báo cáo đột xuất\n1. Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng, tổ chức cung cấp dịch vụ chứng thực chữ ký số nước ngoài thực hiện báo cáo đ","evidence_sha256":"c488e2a5e198e52b57e0ca20e465740bc176aea79b4f941d5bb0f9f6c3ad20a0"},{"vbpl_id":"38037","so_ky_hieu":"17/2014/TT-BTTTT","node_id":"0ca33dfe-07c8-54da-9e1f-39eecc81972f","node_label":"Điều 7","chunk_id":"0ca33dfe-07c8-54da-9e1f-39eecc81972f","evidence_start":3941,"evidence_end":4161,"evidence_text":"Điều 7. Trách nhiệm của tổ chức báo cáo\nTổ chức báo cáo có trách nhiệm tuân thủ chế độ báo cáo về thời hạn, nội dung, hình thức báo cáo theo quy định và hoàn toàn chịu trách nhiệm về tính chính xác, đầy đủ, trung thực củ","evidence_sha256":"c81520aee42a9d1bc482b99d66527c2a7d74dff18b59bb26c02ff90059d68fd4"}]}
+{
+  "cluster_id": "cluster_coarse_346",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của tổ chức báo cáo",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của tổ chức báo cáo; văn bản nguồn: 17/2014/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "9510a046-fcdc-5cda-b8ac-b1c4dbdef006",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 2059,
+      "span_end_char": 2645
+    },
+    {
+      "node_id": "918ef497-3fdb-5e69-994d-5d3b36748769",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 2645,
+      "span_end_char": 3941
+    },
+    {
+      "node_id": "0ca33dfe-07c8-54da-9e1f-39eecc81972f",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 7",
+      "span_start_char": 3941,
+      "span_end_char": 4181
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "9510a046-fcdc-5cda-b8ac-b1c4dbdef006",
+      "node_label": "Điều 5",
+      "chunk_id": "9510a046-fcdc-5cda-b8ac-b1c4dbdef006",
+      "evidence_start": 2059,
+      "evidence_end": 2279,
+      "evidence_text": "Điều 5. Báo cáo định kỳ\nTổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng, tổ chức cung cấp dịch vụ chứng thực chữ ký số nước ngoài thực hiện báo cáo định ",
+      "evidence_sha256": "c30dbf8dcadcd298abcb94af3dd1232cb94d00cf7e3922a8e46772792afe12ab"
+    },
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "918ef497-3fdb-5e69-994d-5d3b36748769",
+      "node_label": "Điều 6",
+      "chunk_id": "918ef497-3fdb-5e69-994d-5d3b36748769",
+      "evidence_start": 2645,
+      "evidence_end": 2865,
+      "evidence_text": "Điều 6. Báo cáo đột xuất\n1. Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng, tổ chức cung cấp dịch vụ chứng thực chữ ký số nước ngoài thực hiện báo cáo đ",
+      "evidence_sha256": "c488e2a5e198e52b57e0ca20e465740bc176aea79b4f941d5bb0f9f6c3ad20a0"
+    },
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "0ca33dfe-07c8-54da-9e1f-39eecc81972f",
+      "node_label": "Điều 7",
+      "chunk_id": "0ca33dfe-07c8-54da-9e1f-39eecc81972f",
+      "evidence_start": 3941,
+      "evidence_end": 4161,
+      "evidence_text": "Điều 7. Trách nhiệm của tổ chức báo cáo\nTổ chức báo cáo có trách nhiệm tuân thủ chế độ báo cáo về thời hạn, nội dung, hình thức báo cáo theo quy định và hoàn toàn chịu trách nhiệm về tính chính xác, đầy đủ, trung thực củ",
+      "evidence_sha256": "c81520aee42a9d1bc482b99d66527c2a7d74dff18b59bb26c02ff90059d68fd4"
+    }
+  ],
+  "source_topic_name": "báo cáo · Điều 5",
+  "topic_keywords": [
+    "Trách nhiệm của tổ chức báo cáo",
+    "báo cáo · Điều 5"
+  ]
+}

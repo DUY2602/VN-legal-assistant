@@ -1,1 +1,409 @@
-{"cluster_id":"cluster_coarse_023","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"địa lý · chỉ dẫn địa lý","naming_reason":"Cụm từ ‘địa lý’ lặp trong tiêu đề Điều của 20 thành viên; nhãn phụ ‘chỉ dẫn địa lý’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":39,"member_articles":[{"node_id":"517633ec-2b8d-5ef3-8d3c-bdc5084687a7","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 10","span_start_char":13795,"span_end_char":15260},{"node_id":"dea8015d-c1e2-551e-9a69-2d03457765c4","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 20","span_start_char":42239,"span_end_char":43032},{"node_id":"cbbe24ef-b2a8-5c90-81d0-80d13c540d3e","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 21","span_start_char":43032,"span_end_char":45693},{"node_id":"247c583a-8213-5bc6-b714-f1d807308085","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Phần mở đầu","span_start_char":5346,"span_end_char":154473},{"node_id":"2f1c805a-c4f4-5e08-bbfd-f87137ff849b","vbpl_id":"170812","so_ky_hieu":"46/2024/NĐ-CP","label":"Điều 1","span_start_char":1685,"span_end_char":35544},{"node_id":"98af1495-aec4-50c3-b6f7-97b8b76a7b5f","vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","label":"Điều 30","span_start_char":115807,"span_end_char":121188},{"node_id":"bb76a879-ed6e-5892-bbea-62e4e733dc22","vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","label":"Điều 32","span_start_char":121646,"span_end_char":125958},{"node_id":"4c2b6b09-4245-5e38-9816-6b34f0a12f87","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 37","span_start_char":97993,"span_end_char":99711},{"node_id":"d322b585-973b-5c0a-965b-db73393209cd","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 38","span_start_char":99711,"span_end_char":103076},{"node_id":"255d8146-f791-517f-873a-cc667a27baf4","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 78","span_start_char":188422,"span_end_char":190710},{"node_id":"b84beee6-a6bc-5700-a3cc-a9c9dd686a01","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 91","span_start_char":203212,"span_end_char":207587},{"node_id":"60de7dab-0135-5136-a4bb-74cf79c563ac","vbpl_id":"157722","so_ky_hieu":"07/2022/QH15","label":"Điều 213","span_start_char":133331,"span_end_char":138353},{"node_id":"9146bd86-69ad-54f1-9186-1c56b89186a2","vbpl_id":"136041","so_ky_hieu":"42/2019/QH14","label":"Điều 4","span_start_char":17329,"span_end_char":18716},{"node_id":"92f02fe0-cebe-5a83-ba77-a89f8c52dc1f","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 6","span_start_char":4319,"span_end_char":5396},{"node_id":"02571a64-4842-58ec-8678-fc000cef2701","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 15","span_start_char":30544,"span_end_char":32081},{"node_id":"4cd9e683-7455-5798-8a2a-03cb6801fbb0","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 19","span_start_char":34022,"span_end_char":41212},{"node_id":"3fb1d9a8-15c4-5b7e-becd-7f9c32f597bb","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 3","span_start_char":1889,"span_end_char":5044},{"node_id":"6e7ff78f-5af8-59d0-9ae5-fca71702d617","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 13","span_start_char":29165,"span_end_char":31620},{"node_id":"95165404-23bc-5f71-a950-1d9dc725a62a","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 12","span_start_char":15014,"span_end_char":17329},{"node_id":"c6d1d380-4a96-5ca1-b7c8-adadcb59a5eb","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 61","span_start_char":65943,"span_end_char":66791},{"node_id":"781ba24f-0ad9-535a-8a46-dbd464a1dfda","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 78","span_start_char":64380,"span_end_char":64898},{"node_id":"41d06b71-4285-592f-9284-edcc5deb564a","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 79","span_start_char":64944,"span_end_char":65389},{"node_id":"7aac47c5-e270-54f5-b354-83ebaeda2b79","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 80","span_start_char":65389,"span_end_char":66021},{"node_id":"8b2e8014-7586-5479-a9dd-84752aecf479","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 81","span_start_char":66021,"span_end_char":66586},{"node_id":"645da21d-dcbb-5681-9de7-12210915f763","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 82","span_start_char":66586,"span_end_char":67057},{"node_id":"e83abe49-0e92-5656-8341-a2192f2dbc19","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 92","span_start_char":74672,"span_end_char":75477},{"node_id":"22433b77-63a3-57d3-80b7-b9c7fa23538a","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 106","span_start_char":89696,"span_end_char":91047},{"node_id":"864b35e4-ff23-51dc-add7-9a40b39a621f","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 121","span_start_char":103860,"span_end_char":105198},{"node_id":"3d3ace3b-b32d-5821-ba54-1944039b5263","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 123","span_start_char":106088,"span_end_char":107022},{"node_id":"e4728763-ebad-5168-be42-67a69e945b42","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 125","span_start_char":109599,"span_end_char":112354},{"node_id":"05d61d0e-c81a-5308-89bd-b15616e84099","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 163","span_start_char":147967,"span_end_char":149404},{"node_id":"934e1bbd-302a-5669-8757-4d565b976c7d","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 211","span_start_char":190763,"span_end_char":191854},{"node_id":"6b5f8d18-3636-5e8f-8da0-5ccaed568d58","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 220","span_start_char":200513,"span_end_char":202163},{"node_id":"79dba84b-88b4-501a-8db3-d0fd8aab7a1c","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 9c","span_start_char":22218,"span_end_char":23644},{"node_id":"49e9ccdf-a0a8-5138-9034-50658b757f8d","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 36","span_start_char":61309,"span_end_char":62257},{"node_id":"33d9d580-202a-5c48-b8d1-ae538ede3abc","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 37","span_start_char":62257,"span_end_char":65048},{"node_id":"c643d300-937d-5fb5-9214-e8ab7c44bb9b","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 38","span_start_char":65048,"span_end_char":68759},{"node_id":"b502a30f-ce50-56d8-962b-913327d59bbe","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 78","span_start_char":158979,"span_end_char":161267},{"node_id":"355fb504-96d9-5cad-981b-54fc5ebaacc9","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 91","span_start_char":173770,"span_end_char":178145}],"key_entities":[{"entity_id":"baafcddc-2f0b-5472-9b0c-f745750ad3c2","canonical_name":"chỉ dẫn địa lý","entity_type":"object","count_in_cluster":462},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":117},{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":60},{"entity_id":"f94fa4c2-19d2-5265-934f-706f7a24ddfb","canonical_name":"tên thương mại","entity_type":"object","count_in_cluster":41},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":37},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":35}],"summary_points":[{"vbpl_id":"170812","so_ky_hieu":"46/2024/NĐ-CP","node_id":"2f1c805a-c4f4-5e08-bbfd-f87137ff849b","node_label":"Điều 1","chunk_id":"0510c1b2-da6a-5acb-a435-f0374f5cdc89","evidence_start":1406,"evidence_end":1465,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP","evidence_sha256":"912666efa675654088e2a3027f38dcf5f91f94d27f034a38e674db44ba647e18"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"4cd9e683-7455-5798-8a2a-03cb6801fbb0","node_label":"Điều 19","chunk_id":"05fb99bb-828e-5803-8d71-b1336c94273a","evidence_start":34296,"evidence_end":34325,"evidence_text":"quy định tại Khoản 2 Điều 130","evidence_sha256":"3e599947854a0a4f0362707c0d65437ff1eb02c50c84dabd58ef2ee47798c0ad"},{"vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","node_id":"98af1495-aec4-50c3-b6f7-97b8b76a7b5f","node_label":"Điều 30","chunk_id":"27d23b4d-b67e-5a61-a5bc-16a774037604","evidence_start":115951,"evidence_end":115971,"evidence_text":"quy định tại Điều 12","evidence_sha256":"f9906f3c4c63ed2ae6441b5fbfad2eef899e3de630c3a211375dabcf0fcf572d"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_023",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Địa lý và chỉ dẫn địa lý",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: địa lý; chỉ dẫn địa lý. Văn bản nguồn: 50/2005/QH11; 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 39,
+  "member_articles": [
+    {
+      "node_id": "517633ec-2b8d-5ef3-8d3c-bdc5084687a7",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 13795,
+      "span_end_char": 15260
+    },
+    {
+      "node_id": "dea8015d-c1e2-551e-9a69-2d03457765c4",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 42239,
+      "span_end_char": 43032
+    },
+    {
+      "node_id": "cbbe24ef-b2a8-5c90-81d0-80d13c540d3e",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 43032,
+      "span_end_char": 45693
+    },
+    {
+      "node_id": "247c583a-8213-5bc6-b714-f1d807308085",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 5346,
+      "span_end_char": 154473
+    },
+    {
+      "node_id": "2f1c805a-c4f4-5e08-bbfd-f87137ff849b",
+      "vbpl_id": "170812",
+      "so_ky_hieu": "46/2024/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 1685,
+      "span_end_char": 35544
+    },
+    {
+      "node_id": "98af1495-aec4-50c3-b6f7-97b8b76a7b5f",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 30",
+      "span_start_char": 115807,
+      "span_end_char": 121188
+    },
+    {
+      "node_id": "bb76a879-ed6e-5892-bbea-62e4e733dc22",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 32",
+      "span_start_char": 121646,
+      "span_end_char": 125958
+    },
+    {
+      "node_id": "4c2b6b09-4245-5e38-9816-6b34f0a12f87",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 97993,
+      "span_end_char": 99711
+    },
+    {
+      "node_id": "d322b585-973b-5c0a-965b-db73393209cd",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 38",
+      "span_start_char": 99711,
+      "span_end_char": 103076
+    },
+    {
+      "node_id": "255d8146-f791-517f-873a-cc667a27baf4",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 78",
+      "span_start_char": 188422,
+      "span_end_char": 190710
+    },
+    {
+      "node_id": "b84beee6-a6bc-5700-a3cc-a9c9dd686a01",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 91",
+      "span_start_char": 203212,
+      "span_end_char": 207587
+    },
+    {
+      "node_id": "60de7dab-0135-5136-a4bb-74cf79c563ac",
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "label": "Điều 213",
+      "span_start_char": 133331,
+      "span_end_char": 138353
+    },
+    {
+      "node_id": "9146bd86-69ad-54f1-9186-1c56b89186a2",
+      "vbpl_id": "136041",
+      "so_ky_hieu": "42/2019/QH14",
+      "label": "Điều 4",
+      "span_start_char": 17329,
+      "span_end_char": 18716
+    },
+    {
+      "node_id": "92f02fe0-cebe-5a83-ba77-a89f8c52dc1f",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 6",
+      "span_start_char": 4319,
+      "span_end_char": 5396
+    },
+    {
+      "node_id": "02571a64-4842-58ec-8678-fc000cef2701",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 15",
+      "span_start_char": 30544,
+      "span_end_char": 32081
+    },
+    {
+      "node_id": "4cd9e683-7455-5798-8a2a-03cb6801fbb0",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 19",
+      "span_start_char": 34022,
+      "span_end_char": 41212
+    },
+    {
+      "node_id": "3fb1d9a8-15c4-5b7e-becd-7f9c32f597bb",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1889,
+      "span_end_char": 5044
+    },
+    {
+      "node_id": "6e7ff78f-5af8-59d0-9ae5-fca71702d617",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 29165,
+      "span_end_char": 31620
+    },
+    {
+      "node_id": "95165404-23bc-5f71-a950-1d9dc725a62a",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 15014,
+      "span_end_char": 17329
+    },
+    {
+      "node_id": "c6d1d380-4a96-5ca1-b7c8-adadcb59a5eb",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 61",
+      "span_start_char": 65943,
+      "span_end_char": 66791
+    },
+    {
+      "node_id": "781ba24f-0ad9-535a-8a46-dbd464a1dfda",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 78",
+      "span_start_char": 64380,
+      "span_end_char": 64898
+    },
+    {
+      "node_id": "41d06b71-4285-592f-9284-edcc5deb564a",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 79",
+      "span_start_char": 64944,
+      "span_end_char": 65389
+    },
+    {
+      "node_id": "7aac47c5-e270-54f5-b354-83ebaeda2b79",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 80",
+      "span_start_char": 65389,
+      "span_end_char": 66021
+    },
+    {
+      "node_id": "8b2e8014-7586-5479-a9dd-84752aecf479",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 81",
+      "span_start_char": 66021,
+      "span_end_char": 66586
+    },
+    {
+      "node_id": "645da21d-dcbb-5681-9de7-12210915f763",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 82",
+      "span_start_char": 66586,
+      "span_end_char": 67057
+    },
+    {
+      "node_id": "e83abe49-0e92-5656-8341-a2192f2dbc19",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 92",
+      "span_start_char": 74672,
+      "span_end_char": 75477
+    },
+    {
+      "node_id": "22433b77-63a3-57d3-80b7-b9c7fa23538a",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 106",
+      "span_start_char": 89696,
+      "span_end_char": 91047
+    },
+    {
+      "node_id": "864b35e4-ff23-51dc-add7-9a40b39a621f",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 121",
+      "span_start_char": 103860,
+      "span_end_char": 105198
+    },
+    {
+      "node_id": "3d3ace3b-b32d-5821-ba54-1944039b5263",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 123",
+      "span_start_char": 106088,
+      "span_end_char": 107022
+    },
+    {
+      "node_id": "e4728763-ebad-5168-be42-67a69e945b42",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 125",
+      "span_start_char": 109599,
+      "span_end_char": 112354
+    },
+    {
+      "node_id": "05d61d0e-c81a-5308-89bd-b15616e84099",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 163",
+      "span_start_char": 147967,
+      "span_end_char": 149404
+    },
+    {
+      "node_id": "934e1bbd-302a-5669-8757-4d565b976c7d",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 211",
+      "span_start_char": 190763,
+      "span_end_char": 191854
+    },
+    {
+      "node_id": "6b5f8d18-3636-5e8f-8da0-5ccaed568d58",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 220",
+      "span_start_char": 200513,
+      "span_end_char": 202163
+    },
+    {
+      "node_id": "79dba84b-88b4-501a-8db3-d0fd8aab7a1c",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 9c",
+      "span_start_char": 22218,
+      "span_end_char": 23644
+    },
+    {
+      "node_id": "49e9ccdf-a0a8-5138-9034-50658b757f8d",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 36",
+      "span_start_char": 61309,
+      "span_end_char": 62257
+    },
+    {
+      "node_id": "33d9d580-202a-5c48-b8d1-ae538ede3abc",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 37",
+      "span_start_char": 62257,
+      "span_end_char": 65048
+    },
+    {
+      "node_id": "c643d300-937d-5fb5-9214-e8ab7c44bb9b",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 38",
+      "span_start_char": 65048,
+      "span_end_char": 68759
+    },
+    {
+      "node_id": "b502a30f-ce50-56d8-962b-913327d59bbe",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 78",
+      "span_start_char": 158979,
+      "span_end_char": 161267
+    },
+    {
+      "node_id": "355fb504-96d9-5cad-981b-54fc5ebaacc9",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 91",
+      "span_start_char": 173770,
+      "span_end_char": 178145
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "baafcddc-2f0b-5472-9b0c-f745750ad3c2",
+      "canonical_name": "chỉ dẫn địa lý",
+      "entity_type": "object",
+      "count_in_cluster": 462
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 117
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 60
+    },
+    {
+      "entity_id": "f94fa4c2-19d2-5265-934f-706f7a24ddfb",
+      "canonical_name": "tên thương mại",
+      "entity_type": "object",
+      "count_in_cluster": 41
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 37
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 35
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "170812",
+      "so_ky_hieu": "46/2024/NĐ-CP",
+      "node_id": "2f1c805a-c4f4-5e08-bbfd-f87137ff849b",
+      "node_label": "Điều 1",
+      "chunk_id": "0510c1b2-da6a-5acb-a435-f0374f5cdc89",
+      "evidence_start": 1406,
+      "evidence_end": 1465,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP",
+      "evidence_sha256": "912666efa675654088e2a3027f38dcf5f91f94d27f034a38e674db44ba647e18"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "4cd9e683-7455-5798-8a2a-03cb6801fbb0",
+      "node_label": "Điều 19",
+      "chunk_id": "05fb99bb-828e-5803-8d71-b1336c94273a",
+      "evidence_start": 34296,
+      "evidence_end": 34325,
+      "evidence_text": "quy định tại Khoản 2 Điều 130",
+      "evidence_sha256": "3e599947854a0a4f0362707c0d65437ff1eb02c50c84dabd58ef2ee47798c0ad"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "98af1495-aec4-50c3-b6f7-97b8b76a7b5f",
+      "node_label": "Điều 30",
+      "chunk_id": "27d23b4d-b67e-5a61-a5bc-16a774037604",
+      "evidence_start": 115951,
+      "evidence_end": 115971,
+      "evidence_text": "quy định tại Điều 12",
+      "evidence_sha256": "f9906f3c4c63ed2ae6441b5fbfad2eef899e3de630c3a211375dabcf0fcf572d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "địa lý · chỉ dẫn địa lý",
+  "topic_keywords": [
+    "Địa lý và chỉ dẫn địa lý",
+    "địa lý · chỉ dẫn địa lý",
+    "chỉ dẫn địa lý",
+    "nhãn hiệu",
+    "quyền sở hữu công nghiệp",
+    "tên thương mại",
+    "Ủy ban nhân dân",
+    "quyền sử dụng"
+  ]
+}

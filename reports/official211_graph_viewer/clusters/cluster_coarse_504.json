@@ -1,1 +1,73 @@
-{"cluster_id":"cluster_coarse_504","level":"shelf","parent_cluster_id":null,"topic_name":"thuê bao · trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này","naming_reason":"Cụm từ ‘thuê bao’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"998381a0-1b8d-53f3-a6fd-1940b0478189","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 11","span_start_char":12494,"span_end_char":13306},{"node_id":"6b965d8e-8039-5538-93a0-dcc0e71affb9","vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","label":"Điều 13","span_start_char":13942,"span_end_char":14489}],"key_entities":[{"entity_id":"bdd58dfb-8bd1-513b-9d64-5a9932ddf2f4","canonical_name":"trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này","entity_type":"condition","count_in_cluster":1},{"entity_id":"25f16739-5656-5324-aff2-88b93f93787f","canonical_name":"Có trách nhiệm thực hiện đầy đủ các quy định, quy trình quản lý, sử dụng chứng thư số và t","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"6b965d8e-8039-5538-93a0-dcc0e71affb9","node_label":"Điều 13","chunk_id":"c8d7edb1-6e4d-595a-8d3b-7e9cf6593369","evidence_start":14130,"evidence_end":14212,"evidence_text":"trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này","evidence_sha256":"7458d18f201cb36f82cbd268d14a317f288fe3234579bb5ccf8da4754365583a"},{"vbpl_id":"25436","so_ky_hieu":"05/2010/TT-BNV","node_id":"998381a0-1b8d-53f3-a6fd-1940b0478189","node_label":"Điều 11","chunk_id":"6b3e3895-67f5-5bcc-a058-8c01f2c79e2c","evidence_start":13100,"evidence_end":13119,"evidence_text":"quy định tại Điều 9","evidence_sha256":"aa146556166718c0d036ece0c756a832b7b090f5e41656dc7fdd5007b4f329d1"}]}
+{
+  "cluster_id": "cluster_coarse_504",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đối với người quản lý thuê bao",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đối với người quản lý thuê bao; văn bản nguồn: 05/2010/TT-BNV.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "998381a0-1b8d-53f3-a6fd-1940b0478189",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 11",
+      "span_start_char": 12494,
+      "span_end_char": 13306
+    },
+    {
+      "node_id": "6b965d8e-8039-5538-93a0-dcc0e71affb9",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 13",
+      "span_start_char": 13942,
+      "span_end_char": 14489
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "bdd58dfb-8bd1-513b-9d64-5a9932ddf2f4",
+      "canonical_name": "trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "25f16739-5656-5324-aff2-88b93f93787f",
+      "canonical_name": "Có trách nhiệm thực hiện đầy đủ các quy định, quy trình quản lý, sử dụng chứng thư số và t",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "6b965d8e-8039-5538-93a0-dcc0e71affb9",
+      "node_label": "Điều 13",
+      "chunk_id": "c8d7edb1-6e4d-595a-8d3b-7e9cf6593369",
+      "evidence_start": 14130,
+      "evidence_end": 14212,
+      "evidence_text": "trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này",
+      "evidence_sha256": "7458d18f201cb36f82cbd268d14a317f288fe3234579bb5ccf8da4754365583a"
+    },
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "998381a0-1b8d-53f3-a6fd-1940b0478189",
+      "node_label": "Điều 11",
+      "chunk_id": "6b3e3895-67f5-5bcc-a058-8c01f2c79e2c",
+      "evidence_start": 13100,
+      "evidence_end": 13119,
+      "evidence_text": "quy định tại Điều 9",
+      "evidence_sha256": "aa146556166718c0d036ece0c756a832b7b090f5e41656dc7fdd5007b4f329d1"
+    }
+  ],
+  "source_topic_name": "thuê bao · trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này",
+  "topic_keywords": [
+    "Đối với người quản lý thuê bao",
+    "thuê bao · trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này",
+    "trong trường hợp được quy định tại điểm b, đ, e, g khoản 1 Điều 9 của Thông tư này",
+    "Có trách nhiệm thực hiện đầy đủ các quy định, quy trình quản lý, sử dụng chứng thư số và t"
+  ]
+}

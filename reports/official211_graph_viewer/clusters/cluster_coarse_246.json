@@ -1,1 +1,93 @@
-{"cluster_id":"cluster_coarse_246","level":"shelf","parent_cluster_id":null,"topic_name":"hàng hoá · Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở","naming_reason":"Cụm từ ‘hàng hoá’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":4,"member_articles":[{"node_id":"88ecf22b-a64e-5542-a6fb-454933231603","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 34","span_start_char":43521,"span_end_char":43939},{"node_id":"8277f399-6a7c-51af-90e4-6a4bd72dc9f6","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 35","span_start_char":43939,"span_end_char":44819},{"node_id":"3f578d6f-d921-5e73-abfb-9f6b02b09639","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 37","span_start_char":45925,"span_end_char":46787},{"node_id":"632113fc-477c-57b1-bbbb-d1016136c6c8","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 38","span_start_char":46787,"span_end_char":47043}],"key_entities":[{"entity_id":"0cd56908-ee5e-554f-b528-9a6a5e1d63b3","canonical_name":"Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"3f578d6f-d921-5e73-abfb-9f6b02b09639","node_label":"Điều 37","chunk_id":"598ab2c9-f502-52d0-8a71-9048c413ea07","evidence_start":46516,"evidence_end":46550,"evidence_text":"theo quy định tại khoản 3 Điều 218","evidence_sha256":"87b1af1f5336c08c58af61e3c6945b9f3e142c546ddc6a6c18e40b9f1f2ce687"},{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"88ecf22b-a64e-5542-a6fb-454933231603","node_label":"Điều 34","chunk_id":"88ecf22b-a64e-5542-a6fb-454933231603","evidence_start":43521,"evidence_end":43741,"evidence_text":"Điều 34. Quyền yêu cầu kiểm soát hàng hoá xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ\nChủ thể quyền sở hữu trí tuệ có quyền trực tiếp hoặc thông qua người đại diện nộp đơn yêu cầu kiểm tra, giám sát để phát hiện hà","evidence_sha256":"25e4252c918061d0c7fafa26c3cdfcbcc5866bbf06c016a1ac90a22700bdc5f2"},{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"8277f399-6a7c-51af-90e4-6a4bd72dc9f6","node_label":"Điều 35","chunk_id":"8277f399-6a7c-51af-90e4-6a4bd72dc9f6","evidence_start":43939,"evidence_end":44159,"evidence_text":"Điều 35. Cơ quan hải quan có thẩm quyền tiếp nhận đơn\n1. Chi cục Hải quan có thẩm quyền tiếp nhận đơn yêu cầu áp dụng biện pháp kiểm tra, giám sát hoặc tạm dừng làm thủ tục hải quan tại cửa khẩu thuộc thẩm quyền quản lý ","evidence_sha256":"e057d7465780d3b1112c0c1feffb0f0044e18af94b455661ed8c4ebeb78a6213"}]}
+{
+  "cluster_id": "cluster_coarse_246",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xử lý hàng hoá bị nghi ngờ xâm phạm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xử lý hàng hoá bị nghi ngờ xâm phạm; văn bản nguồn: 105/2006/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "88ecf22b-a64e-5542-a6fb-454933231603",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 43521,
+      "span_end_char": 43939
+    },
+    {
+      "node_id": "8277f399-6a7c-51af-90e4-6a4bd72dc9f6",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 43939,
+      "span_end_char": 44819
+    },
+    {
+      "node_id": "3f578d6f-d921-5e73-abfb-9f6b02b09639",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 45925,
+      "span_end_char": 46787
+    },
+    {
+      "node_id": "632113fc-477c-57b1-bbbb-d1016136c6c8",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 38",
+      "span_start_char": 46787,
+      "span_end_char": 47043
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "0cd56908-ee5e-554f-b528-9a6a5e1d63b3",
+      "canonical_name": "Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "3f578d6f-d921-5e73-abfb-9f6b02b09639",
+      "node_label": "Điều 37",
+      "chunk_id": "598ab2c9-f502-52d0-8a71-9048c413ea07",
+      "evidence_start": 46516,
+      "evidence_end": 46550,
+      "evidence_text": "theo quy định tại khoản 3 Điều 218",
+      "evidence_sha256": "87b1af1f5336c08c58af61e3c6945b9f3e142c546ddc6a6c18e40b9f1f2ce687"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "88ecf22b-a64e-5542-a6fb-454933231603",
+      "node_label": "Điều 34",
+      "chunk_id": "88ecf22b-a64e-5542-a6fb-454933231603",
+      "evidence_start": 43521,
+      "evidence_end": 43741,
+      "evidence_text": "Điều 34. Quyền yêu cầu kiểm soát hàng hoá xuất khẩu, nhập khẩu liên quan đến sở hữu trí tuệ\nChủ thể quyền sở hữu trí tuệ có quyền trực tiếp hoặc thông qua người đại diện nộp đơn yêu cầu kiểm tra, giám sát để phát hiện hà",
+      "evidence_sha256": "25e4252c918061d0c7fafa26c3cdfcbcc5866bbf06c016a1ac90a22700bdc5f2"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "8277f399-6a7c-51af-90e4-6a4bd72dc9f6",
+      "node_label": "Điều 35",
+      "chunk_id": "8277f399-6a7c-51af-90e4-6a4bd72dc9f6",
+      "evidence_start": 43939,
+      "evidence_end": 44159,
+      "evidence_text": "Điều 35. Cơ quan hải quan có thẩm quyền tiếp nhận đơn\n1. Chi cục Hải quan có thẩm quyền tiếp nhận đơn yêu cầu áp dụng biện pháp kiểm tra, giám sát hoặc tạm dừng làm thủ tục hải quan tại cửa khẩu thuộc thẩm quyền quản lý ",
+      "evidence_sha256": "e057d7465780d3b1112c0c1feffb0f0044e18af94b455661ed8c4ebeb78a6213"
+    }
+  ],
+  "source_topic_name": "hàng hoá · Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở",
+  "topic_keywords": [
+    "Xử lý hàng hoá bị nghi ngờ xâm phạm",
+    "hàng hoá · Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở",
+    "Trong trường hợp phát hiện hàng hoá bị nghi ngờ xâm phạm, theo yêu cầu của chủ thể quyền sở"
+  ]
+}

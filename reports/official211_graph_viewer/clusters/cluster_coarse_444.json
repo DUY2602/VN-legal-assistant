@@ -1,1 +1,114 @@
-{"cluster_id":"cluster_coarse_444","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"cơ sở dữ · dữ liệu · Điều 1","naming_reason":"Cụm từ ‘cơ sở dữ’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"4e4d545d-bfb2-5792-b0bb-143b48d6c0d6","vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","label":"Điều 1","span_start_char":2258,"span_end_char":3122},{"node_id":"6cd755d4-caca-56b2-a8bf-ab7d6a880eb8","vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","label":"Điều 2","span_start_char":3122,"span_end_char":3494},{"node_id":"e5f3617e-39ec-5611-9e39-d32fb743ae67","vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","label":"Điều 3","span_start_char":3494,"span_end_char":8243}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":50},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":9},{"entity_id":"59b9b5a6-3335-51db-942e-3d3c174c0f11","canonical_name":"không được giao quyền cho người khác và chịu trách nhiệm về việc giải quyết, phê","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"61d19770-775f-5dfb-a97f-56296d4187aa","canonical_name":"không được làm thay đổi, làm sai lệch hoặc làm mất dữ liệu gốc khi chưa có căn cứ","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"856980e5-954e-588d-bc6a-33a8ad4ec887","canonical_name":"không được sử dụng vào mục đích trái pháp luật hoặc ngoài phạm vi được phép","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","node_id":"e5f3617e-39ec-5611-9e39-d32fb743ae67","node_label":"Điều 3","chunk_id":"66fc373d-02ba-5ee9-92c1-31d138de4cec","evidence_start":5192,"evidence_end":5201,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","node_id":"4e4d545d-bfb2-5792-b0bb-143b48d6c0d6","node_label":"Điều 1","chunk_id":"acebed1a-28b0-5f29-8d3f-541fea6113d5","evidence_start":992,"evidence_end":1026,"evidence_text":"Căn cứ Luật Cơ yếu số 05/2011/QH13","evidence_sha256":"283abe9f4ec7057ec25422b3bf72b2998fd84fb9aa1eeda46540a880d65dfd61"},{"vbpl_id":"6538c270-83f9-11f1-bdde-91b39b676347","so_ky_hieu":"117/2026/TT-BCA","node_id":"6cd755d4-caca-56b2-a8bf-ab7d6a880eb8","node_label":"Điều 2","chunk_id":"24d6d308-f64d-555a-af79-21250dfb7fb2","evidence_start":3212,"evidence_end":3219,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_444",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Nguyên tắc chung trong thu thập, cập nhật, điều chỉnh, tra cứu, khai thác, sử dụng, kết…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc chung trong thu thập, cập nhật, điều chỉnh, tra cứu, khai thác, sử dụng, kết nối, chia sẻ, đồng bộ thông tin trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước; văn bản nguồn: 117/2026/TT-BCA.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "4e4d545d-bfb2-5792-b0bb-143b48d6c0d6",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 1",
+      "span_start_char": 2258,
+      "span_end_char": 3122
+    },
+    {
+      "node_id": "6cd755d4-caca-56b2-a8bf-ab7d6a880eb8",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 2",
+      "span_start_char": 3122,
+      "span_end_char": 3494
+    },
+    {
+      "node_id": "e5f3617e-39ec-5611-9e39-d32fb743ae67",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 3",
+      "span_start_char": 3494,
+      "span_end_char": 8243
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 50
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "59b9b5a6-3335-51db-942e-3d3c174c0f11",
+      "canonical_name": "không được giao quyền cho người khác và chịu trách nhiệm về việc giải quyết, phê",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "61d19770-775f-5dfb-a97f-56296d4187aa",
+      "canonical_name": "không được làm thay đổi, làm sai lệch hoặc làm mất dữ liệu gốc khi chưa có căn cứ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "856980e5-954e-588d-bc6a-33a8ad4ec887",
+      "canonical_name": "không được sử dụng vào mục đích trái pháp luật hoặc ngoài phạm vi được phép",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "e5f3617e-39ec-5611-9e39-d32fb743ae67",
+      "node_label": "Điều 3",
+      "chunk_id": "66fc373d-02ba-5ee9-92c1-31d138de4cec",
+      "evidence_start": 5192,
+      "evidence_end": 5201,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "4e4d545d-bfb2-5792-b0bb-143b48d6c0d6",
+      "node_label": "Điều 1",
+      "chunk_id": "acebed1a-28b0-5f29-8d3f-541fea6113d5",
+      "evidence_start": 992,
+      "evidence_end": 1026,
+      "evidence_text": "Căn cứ Luật Cơ yếu số 05/2011/QH13",
+      "evidence_sha256": "283abe9f4ec7057ec25422b3bf72b2998fd84fb9aa1eeda46540a880d65dfd61"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "6cd755d4-caca-56b2-a8bf-ab7d6a880eb8",
+      "node_label": "Điều 2",
+      "chunk_id": "24d6d308-f64d-555a-af79-21250dfb7fb2",
+      "evidence_start": 3212,
+      "evidence_end": 3219,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ sở dữ · dữ liệu · Điều 1",
+  "topic_keywords": [
+    "Nguyên tắc chung trong thu thập, cập nhật, điều chỉnh, tra cứu, khai thác, sử dụng, kết…",
+    "cơ sở dữ · dữ liệu · Điều 1",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "không được giao quyền cho người khác và chịu trách nhiệm về việc giải quyết, phê",
+    "không được làm thay đổi, làm sai lệch hoặc làm mất dữ liệu gốc khi chưa có căn cứ",
+    "không được sử dụng vào mục đích trái pháp luật hoặc ngoài phạm vi được phép"
+  ]
+}

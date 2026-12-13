@@ -1,1 +1,113 @@
-{"cluster_id":"cluster_coarse_343","level":"shelf","parent_cluster_id":null,"topic_name":"bộ luật tố · có quyền nộp đơn khởi kiện lại vụ án đó","naming_reason":"Cụm từ ‘bộ luật tố’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: có quyền nộp đơn khởi kiện lại vụ án đó.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"91cdb362-f1c3-5fbe-8020-54bac73c108e","vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","label":"Điều 1","span_start_char":703,"span_end_char":982},{"node_id":"bbf28005-c4dd-5fd2-9a04-91c55db8a624","vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","label":"Điều 4","span_start_char":5080,"span_end_char":6244},{"node_id":"39f6532b-f156-50ba-be68-248c5215f04f","vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","label":"Điều 7","span_start_char":13787,"span_end_char":17140}],"key_entities":[{"entity_id":"2496d333-2aed-5a48-8068-546b0aca9215","canonical_name":"có quyền nộp đơn khởi kiện lại vụ án đó","entity_type":"right","count_in_cluster":2},{"entity_id":"ced96536-90f0-5d68-a14e-af62146f4ca8","canonical_name":"không được lấy lý do thời hiệu khởi kiện đã hết để trả lại đơn khởi kiện","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"c4369ac4-001f-5c92-a607-cdfb386b118a","canonical_name":"có quyền nộp đơn khởi kiện lại vụ án khi thuộc một trong các trường hợp quy định tại","entity_type":"right","count_in_cluster":1},{"entity_id":"134e70be-f571-539f-ad3b-d7231ec71634","canonical_name":"có quyền nộp đơn khởi kiện lại vụ án theo quy định tại điểm d khoản 1 Điều 688 Bộ lu","entity_type":"right","count_in_cluster":1},{"entity_id":"a55b1bc8-2991-59b2-b65e-f31c44c4f274","canonical_name":"có quyền nộp đơn khởi kiện yêu cầu chia di sản thừa kế theo quy định tại điểm d khoả","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","node_id":"39f6532b-f156-50ba-be68-248c5215f04f","node_label":"Điều 7","chunk_id":"401ceead-8a1b-569e-8dda-bf79debaad7f","evidence_start":13829,"evidence_end":13858,"evidence_text":"quy định tại khoản 3 Điều 192","evidence_sha256":"aeff3549d7c543694a637164133c61c436a4201d927e5cce4f744b3fc5d1c37c"},{"vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","node_id":"91cdb362-f1c3-5fbe-8020-54bac73c108e","node_label":"Điều 1","chunk_id":"91cdb362-f1c3-5fbe-8020-54bac73c108e","evidence_start":703,"evidence_end":923,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị quyết này hướng dẫn một số quy định về trả lại đơn khởi kiện, quyền nộp đơn khởi kiện lại vụ án tại khoản 1 và khoản 3 Điều 192 Bộ luật tố tụng dân sự số 92/2015/QH13 ngày 25 tháng 11 năm ","evidence_sha256":"926ab40f08aa7b3d1ee53b8bdf612266632eed87e75fe36587b0b856462930b0"},{"vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","node_id":"bbf28005-c4dd-5fd2-9a04-91c55db8a624","node_label":"Điều 4","chunk_id":"bbf28005-c4dd-5fd2-9a04-91c55db8a624","evidence_start":5080,"evidence_end":5300,"evidence_text":"Điều 4. Về vụ án không thuộc thẩm quyền giải quyết của Tòa án quy định tại điểm đ khoản 1 Điều 192 Bộ luật tố tụng dân sự năm 2015\nVụ án không thuộc thẩm quyền giải quyết của Tòa án là trường hợp mà theo quy định của phá","evidence_sha256":"ac9fcd10c656d858704d1c79106d51f230c902a1002866f06c3d558778d02cf2"}]}
+{
+  "cluster_id": "cluster_coarse_343",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền nộp đơn khởi kiện lại vụ án quy định tại khoản 3 điều 192 bộ luật tố tụng dân sự…",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quyền nộp đơn khởi kiện lại vụ án quy định tại khoản 3 Điều 192 Bộ luật tố tụng dân sự năm 2015; thuộc văn bản về Một số quy định tại khoản 1 và khoản 3 điều 192 bộ luật tố tụng dân sự… (04/2017/NQ-HĐTP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "91cdb362-f1c3-5fbe-8020-54bac73c108e",
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "label": "Điều 1",
+      "span_start_char": 703,
+      "span_end_char": 982
+    },
+    {
+      "node_id": "bbf28005-c4dd-5fd2-9a04-91c55db8a624",
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "label": "Điều 4",
+      "span_start_char": 5080,
+      "span_end_char": 6244
+    },
+    {
+      "node_id": "39f6532b-f156-50ba-be68-248c5215f04f",
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "label": "Điều 7",
+      "span_start_char": 13787,
+      "span_end_char": 17140
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2496d333-2aed-5a48-8068-546b0aca9215",
+      "canonical_name": "có quyền nộp đơn khởi kiện lại vụ án đó",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "ced96536-90f0-5d68-a14e-af62146f4ca8",
+      "canonical_name": "không được lấy lý do thời hiệu khởi kiện đã hết để trả lại đơn khởi kiện",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c4369ac4-001f-5c92-a607-cdfb386b118a",
+      "canonical_name": "có quyền nộp đơn khởi kiện lại vụ án khi thuộc một trong các trường hợp quy định tại",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "134e70be-f571-539f-ad3b-d7231ec71634",
+      "canonical_name": "có quyền nộp đơn khởi kiện lại vụ án theo quy định tại điểm d khoản 1 Điều 688 Bộ lu",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a55b1bc8-2991-59b2-b65e-f31c44c4f274",
+      "canonical_name": "có quyền nộp đơn khởi kiện yêu cầu chia di sản thừa kế theo quy định tại điểm d khoả",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "node_id": "39f6532b-f156-50ba-be68-248c5215f04f",
+      "node_label": "Điều 7",
+      "chunk_id": "401ceead-8a1b-569e-8dda-bf79debaad7f",
+      "evidence_start": 13829,
+      "evidence_end": 13858,
+      "evidence_text": "quy định tại khoản 3 Điều 192",
+      "evidence_sha256": "aeff3549d7c543694a637164133c61c436a4201d927e5cce4f744b3fc5d1c37c"
+    },
+    {
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "node_id": "91cdb362-f1c3-5fbe-8020-54bac73c108e",
+      "node_label": "Điều 1",
+      "chunk_id": "91cdb362-f1c3-5fbe-8020-54bac73c108e",
+      "evidence_start": 703,
+      "evidence_end": 923,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị quyết này hướng dẫn một số quy định về trả lại đơn khởi kiện, quyền nộp đơn khởi kiện lại vụ án tại khoản 1 và khoản 3 Điều 192 Bộ luật tố tụng dân sự số 92/2015/QH13 ngày 25 tháng 11 năm ",
+      "evidence_sha256": "926ab40f08aa7b3d1ee53b8bdf612266632eed87e75fe36587b0b856462930b0"
+    },
+    {
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "node_id": "bbf28005-c4dd-5fd2-9a04-91c55db8a624",
+      "node_label": "Điều 4",
+      "chunk_id": "bbf28005-c4dd-5fd2-9a04-91c55db8a624",
+      "evidence_start": 5080,
+      "evidence_end": 5300,
+      "evidence_text": "Điều 4. Về vụ án không thuộc thẩm quyền giải quyết của Tòa án quy định tại điểm đ khoản 1 Điều 192 Bộ luật tố tụng dân sự năm 2015\nVụ án không thuộc thẩm quyền giải quyết của Tòa án là trường hợp mà theo quy định của phá",
+      "evidence_sha256": "ac9fcd10c656d858704d1c79106d51f230c902a1002866f06c3d558778d02cf2"
+    }
+  ],
+  "source_topic_name": "bộ luật tố · có quyền nộp đơn khởi kiện lại vụ án đó",
+  "topic_keywords": [
+    "Quyền nộp đơn khởi kiện lại vụ án quy định tại khoản 3 điều 192 bộ luật tố tụng dân sự…",
+    "bộ luật tố · có quyền nộp đơn khởi kiện lại vụ án đó",
+    "có quyền nộp đơn khởi kiện lại vụ án đó",
+    "không được lấy lý do thời hiệu khởi kiện đã hết để trả lại đơn khởi kiện",
+    "có quyền nộp đơn khởi kiện lại vụ án khi thuộc một trong các trường hợp quy định tại",
+    "có quyền nộp đơn khởi kiện lại vụ án theo quy định tại điểm d khoản 1 Điều 688 Bộ lu",
+    "có quyền nộp đơn khởi kiện yêu cầu chia di sản thừa kế theo quy định tại điểm d khoả"
+  ]
+}

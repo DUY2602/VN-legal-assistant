@@ -1,1 +1,169 @@
-{"cluster_id":"cluster_coarse_091","level":"shelf","parent_cluster_id":null,"topic_name":"giám định · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p","naming_reason":"Cụm từ ‘giám định’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":10,"member_articles":[{"node_id":"353df58f-29e9-519c-8310-6ec03f2c4e88","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 75","span_start_char":77365,"span_end_char":79971},{"node_id":"b36d532a-e4fe-59a0-a59e-1e121178b7ec","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 76","span_start_char":79971,"span_end_char":81120},{"node_id":"fdad31c0-7816-5512-8cc5-1f445d889031","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 77","span_start_char":81120,"span_end_char":81357},{"node_id":"bbee78fa-b1c9-5b41-a315-8783a45fecb6","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 79","span_start_char":83066,"span_end_char":83330},{"node_id":"d7ea77ce-3e71-5cba-8a9e-496e2a00d932","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 80","span_start_char":83330,"span_end_char":85196},{"node_id":"40955f80-d1fe-5f12-9ce8-32e5854c0bf4","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 82","span_start_char":85981,"span_end_char":87040},{"node_id":"777d323f-351e-5d61-8f89-cc89ce7b2cec","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 83","span_start_char":87040,"span_end_char":87520},{"node_id":"3c85608e-ff1c-5204-bd7e-b1e71c0499f8","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 84","span_start_char":87520,"span_end_char":88311},{"node_id":"342c8e97-5cf7-5d80-a6c5-67dfe8692be6","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 89","span_start_char":91891,"span_end_char":92077},{"node_id":"ecd88af3-3412-5a0c-8d74-c1bbba6ce4b3","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 90","span_start_char":92077,"span_end_char":92615}],"key_entities":[{"entity_id":"ebf11970-7440-5c22-b354-ac8b14ea94cd","canonical_name":"trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p","entity_type":"deadline","count_in_cluster":1},{"entity_id":"9fe2f7b5-f2fa-5786-816a-066bba9936fb","canonical_name":"có trách nhiệm chuyển cho đương sự","entity_type":"obligation","count_in_cluster":1},{"entity_id":"b0d0c7d8-e1ca-5aad-bf9b-76fd2077956a","canonical_name":"không được tiết lộ bí mật thông tin mà mình biết khi tiến hành giám định hoặc thô","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"9a23006a-fa35-53a9-8618-f45d54ac8824","canonical_name":"Không được tự mình thu thập tài liệu để tiến hành giám định, tiếp xúc với người t","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"78353828-d444-5eac-b65a-57f510c82cdc","canonical_name":"Không được tiếp xúc với người tham gia tố tụng khác nếu việc tiếp xúc đó làm ảnh","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"b36d532a-e4fe-59a0-a59e-1e121178b7ec","node_label":"Điều 76","chunk_id":"edff410a-7518-5495-926a-966714b03bcb","evidence_start":80386,"evidence_end":80415,"evidence_text":"quy định tại khoản 2 Điều 109","evidence_sha256":"2142d2542f338672dc9133a9c5123a96bd1775313cd01fc3105d55cfca03f9f0"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"d7ea77ce-3e71-5cba-8a9e-496e2a00d932","node_label":"Điều 80","chunk_id":"9d3bdf49-0661-5d7c-800d-ab50e25f9b38","evidence_start":84359,"evidence_end":84440,"evidence_text":"không được tiết lộ bí mật thông tin mà mình biết khi tiến hành giám định hoặc thô","evidence_sha256":"378f4dbab0df03c60de15f2287dbaa4f93d265d578f70881d45204d8706b63ca"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"353df58f-29e9-519c-8310-6ec03f2c4e88","node_label":"Điều 75","chunk_id":"a6d03945-6b73-5f39-9b29-7e0aac977897","evidence_start":79646,"evidence_end":79717,"evidence_text":"trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p","evidence_sha256":"2afbcf13b357f8373fe7147c215fdd37d54e95ac6b0e7432c29817f500efb6d0"}]}
+{
+  "cluster_id": "cluster_coarse_091",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thủ tục từ chối giám định, phiên dịch hoặc đề nghị thay đổi người giám định, người phiên…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục từ chối giám định, phiên dịch hoặc đề nghị thay đổi người giám định, người phiên dịch; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "353df58f-29e9-519c-8310-6ec03f2c4e88",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 75",
+      "span_start_char": 77365,
+      "span_end_char": 79971
+    },
+    {
+      "node_id": "b36d532a-e4fe-59a0-a59e-1e121178b7ec",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 76",
+      "span_start_char": 79971,
+      "span_end_char": 81120
+    },
+    {
+      "node_id": "fdad31c0-7816-5512-8cc5-1f445d889031",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 77",
+      "span_start_char": 81120,
+      "span_end_char": 81357
+    },
+    {
+      "node_id": "bbee78fa-b1c9-5b41-a315-8783a45fecb6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 79",
+      "span_start_char": 83066,
+      "span_end_char": 83330
+    },
+    {
+      "node_id": "d7ea77ce-3e71-5cba-8a9e-496e2a00d932",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 80",
+      "span_start_char": 83330,
+      "span_end_char": 85196
+    },
+    {
+      "node_id": "40955f80-d1fe-5f12-9ce8-32e5854c0bf4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 82",
+      "span_start_char": 85981,
+      "span_end_char": 87040
+    },
+    {
+      "node_id": "777d323f-351e-5d61-8f89-cc89ce7b2cec",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 83",
+      "span_start_char": 87040,
+      "span_end_char": 87520
+    },
+    {
+      "node_id": "3c85608e-ff1c-5204-bd7e-b1e71c0499f8",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 84",
+      "span_start_char": 87520,
+      "span_end_char": 88311
+    },
+    {
+      "node_id": "342c8e97-5cf7-5d80-a6c5-67dfe8692be6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 89",
+      "span_start_char": 91891,
+      "span_end_char": 92077
+    },
+    {
+      "node_id": "ecd88af3-3412-5a0c-8d74-c1bbba6ce4b3",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 90",
+      "span_start_char": 92077,
+      "span_end_char": 92615
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ebf11970-7440-5c22-b354-ac8b14ea94cd",
+      "canonical_name": "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9fe2f7b5-f2fa-5786-816a-066bba9936fb",
+      "canonical_name": "có trách nhiệm chuyển cho đương sự",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b0d0c7d8-e1ca-5aad-bf9b-76fd2077956a",
+      "canonical_name": "không được tiết lộ bí mật thông tin mà mình biết khi tiến hành giám định hoặc thô",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9a23006a-fa35-53a9-8618-f45d54ac8824",
+      "canonical_name": "Không được tự mình thu thập tài liệu để tiến hành giám định, tiếp xúc với người t",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "78353828-d444-5eac-b65a-57f510c82cdc",
+      "canonical_name": "Không được tiếp xúc với người tham gia tố tụng khác nếu việc tiếp xúc đó làm ảnh",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "b36d532a-e4fe-59a0-a59e-1e121178b7ec",
+      "node_label": "Điều 76",
+      "chunk_id": "edff410a-7518-5495-926a-966714b03bcb",
+      "evidence_start": 80386,
+      "evidence_end": 80415,
+      "evidence_text": "quy định tại khoản 2 Điều 109",
+      "evidence_sha256": "2142d2542f338672dc9133a9c5123a96bd1775313cd01fc3105d55cfca03f9f0"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "d7ea77ce-3e71-5cba-8a9e-496e2a00d932",
+      "node_label": "Điều 80",
+      "chunk_id": "9d3bdf49-0661-5d7c-800d-ab50e25f9b38",
+      "evidence_start": 84359,
+      "evidence_end": 84440,
+      "evidence_text": "không được tiết lộ bí mật thông tin mà mình biết khi tiến hành giám định hoặc thô",
+      "evidence_sha256": "378f4dbab0df03c60de15f2287dbaa4f93d265d578f70881d45204d8706b63ca"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "353df58f-29e9-519c-8310-6ec03f2c4e88",
+      "node_label": "Điều 75",
+      "chunk_id": "a6d03945-6b73-5f39-9b29-7e0aac977897",
+      "evidence_start": 79646,
+      "evidence_end": 79717,
+      "evidence_text": "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p",
+      "evidence_sha256": "2afbcf13b357f8373fe7147c215fdd37d54e95ac6b0e7432c29817f500efb6d0"
+    }
+  ],
+  "source_topic_name": "giám định · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p",
+  "topic_keywords": [
+    "Thủ tục từ chối giám định, phiên dịch hoặc đề nghị thay đổi người giám định, người phiên…",
+    "giám định · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p",
+    "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được đề nghị, Tòa án p",
+    "có trách nhiệm chuyển cho đương sự",
+    "không được tiết lộ bí mật thông tin mà mình biết khi tiến hành giám định hoặc thô",
+    "Không được tự mình thu thập tài liệu để tiến hành giám định, tiếp xúc với người t",
+    "Không được tiếp xúc với người tham gia tố tụng khác nếu việc tiếp xúc đó làm ảnh"
+  ]
+}

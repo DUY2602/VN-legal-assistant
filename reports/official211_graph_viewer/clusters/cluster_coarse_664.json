@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_664","level":"shelf","parent_cluster_id":null,"topic_name":"dẫn cơ chế · Điều 1","naming_reason":"Cụm từ ‘dẫn cơ chế’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"b096ebd0-db11-5074-a8d5-84d1434753c8","vbpl_id":"146441","so_ky_hieu":"04/2020/TT-BTC","label":"Điều 1","span_start_char":925,"span_end_char":1426},{"node_id":"cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e","vbpl_id":"146441","so_ky_hieu":"04/2020/TT-BTC","label":"Điều 2","span_start_char":1426,"span_end_char":1567}],"key_entities":[],"summary_points":[{"vbpl_id":"146441","so_ky_hieu":"04/2020/TT-BTC","node_id":"b096ebd0-db11-5074-a8d5-84d1434753c8","node_label":"Điều 1","chunk_id":"b096ebd0-db11-5074-a8d5-84d1434753c8","evidence_start":925,"evidence_end":1145,"evidence_text":"Điều 1. Bãi bỏ Thông tư số 132/2008/TT-BTC ngày 29 tháng 12 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho chương trình tín dụng chuyên ngành của Cơ quan Hợp tác Quốc tế Nhật Bản (JICA) và Thông tư số 05/","evidence_sha256":"af1f8d2399ff556c1a15ee3dbf7b7407f0ce981cf76e7f0fb4f7ded11f3db1f9"},{"vbpl_id":"146441","so_ky_hieu":"04/2020/TT-BTC","node_id":"cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e","node_label":"Điều 2","chunk_id":"cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e","evidence_start":1426,"evidence_end":1567,"evidence_text":"Điều 2. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 20 tháng 02 năm 2002./.\nKT. BỘ TRƯỞNG\nTHỨ TRƯỞNG\n(Đã ký)\nTrần Xuân Hà\n","evidence_sha256":"71155debb433b10b0ccbf9a064c27b301b5a4da292bd83a0d302746eaa6b0c96"}]}
+{
+  "cluster_id": "cluster_coarse_664",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bãi bỏ thông tư số 132/2008/tt-btc ngày 29 tháng 12 năm 2008 của bộ tài chính hướng dẫn…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bãi bỏ Thông tư số 132/2008/TT-BTC ngày 29 tháng 12 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho chương trình tín dụng chuyên ngành của Cơ quan Hợp tác Quốc tế Nhật Bản (JICA) và Thông tư số 05/2008/TT-BTC ngày 14 tháng 01 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho Dự án Hỗ trợ và phát triển đào tạo đại học và sau đại học về công nghệ thông tin do JICA tài trợ, do các Dự án nêu trên đã kết thúc và các Hiệp định vay với JICA đã hết thời hạn giải ngân; văn bản nguồn: 04/2020/TT-BTC.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "b096ebd0-db11-5074-a8d5-84d1434753c8",
+      "vbpl_id": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "label": "Điều 1",
+      "span_start_char": 925,
+      "span_end_char": 1426
+    },
+    {
+      "node_id": "cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e",
+      "vbpl_id": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "label": "Điều 2",
+      "span_start_char": 1426,
+      "span_end_char": 1567
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "node_id": "b096ebd0-db11-5074-a8d5-84d1434753c8",
+      "node_label": "Điều 1",
+      "chunk_id": "b096ebd0-db11-5074-a8d5-84d1434753c8",
+      "evidence_start": 925,
+      "evidence_end": 1145,
+      "evidence_text": "Điều 1. Bãi bỏ Thông tư số 132/2008/TT-BTC ngày 29 tháng 12 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho chương trình tín dụng chuyên ngành của Cơ quan Hợp tác Quốc tế Nhật Bản (JICA) và Thông tư số 05/",
+      "evidence_sha256": "af1f8d2399ff556c1a15ee3dbf7b7407f0ce981cf76e7f0fb4f7ded11f3db1f9"
+    },
+    {
+      "vbpl_id": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "node_id": "cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e",
+      "node_label": "Điều 2",
+      "chunk_id": "cf6eeae9-e4ba-5008-9828-5b0f9baa3d1e",
+      "evidence_start": 1426,
+      "evidence_end": 1567,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 20 tháng 02 năm 2002./.\nKT. BỘ TRƯỞNG\nTHỨ TRƯỞNG\n(Đã ký)\nTrần Xuân Hà\n",
+      "evidence_sha256": "71155debb433b10b0ccbf9a064c27b301b5a4da292bd83a0d302746eaa6b0c96"
+    }
+  ],
+  "source_topic_name": "dẫn cơ chế · Điều 1",
+  "topic_keywords": [
+    "Bãi bỏ thông tư số 132/2008/tt-btc ngày 29 tháng 12 năm 2008 của bộ tài chính hướng dẫn…",
+    "dẫn cơ chế · Điều 1"
+  ]
+}

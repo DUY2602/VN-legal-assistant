@@ -1,1 +1,168 @@
-{"cluster_id":"cluster_coarse_105","level":"shelf","parent_cluster_id":null,"topic_name":"thông tin · có trách\nnhiệm nêu rõ nguồn của thông tin đó","naming_reason":"Cụm từ ‘thông tin’ lặp trong tiêu đề Điều của 8 thành viên; nhãn phụ ‘có trách\nnhiệm nêu rõ nguồn của thông tin đó’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":9,"member_articles":[{"node_id":"6096c40f-2e76-58c7-b23b-251019e4840a","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 13","span_start_char":14124,"span_end_char":14801},{"node_id":"af733ddb-1385-5374-9cff-3ad4bb0a68ba","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 15","span_start_char":15414,"span_end_char":16218},{"node_id":"0d1503a4-2193-5585-a432-b7ce61b4b768","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 16","span_start_char":16218,"span_end_char":17282},{"node_id":"395669f1-ac45-558b-8b41-31cd21585932","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 21","span_start_char":19978,"span_end_char":21496},{"node_id":"32ea9b23-b675-5b31-94d8-9d6e47de2d55","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 24","span_start_char":23572,"span_end_char":24562},{"node_id":"43adf649-0777-5bb9-ba55-85f199bf7f28","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 33","span_start_char":31130,"span_end_char":31393},{"node_id":"4e74d058-c709-5a00-9a8b-538793c0ed3e","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 34","span_start_char":31450,"span_end_char":32315},{"node_id":"655cc7e7-1ae0-5d67-8a40-168889b32993","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 35","span_start_char":32315,"span_end_char":32709},{"node_id":"795498b4-5be9-5641-a66f-1778dfe3a50f","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 37","span_start_char":33901,"span_end_char":34124}],"key_entities":[{"entity_id":"2c82df67-5d31-575c-bc6e-dd52a791010d","canonical_name":"có quyền tiến hành các hoạt động ứng dụng công nghệ","entity_type":"right","count_in_cluster":1},{"entity_id":"5190aa52-4acc-540c-b85d-b99919b6f57e","canonical_name":"trong trường hợp chủ sở hữu thông tin số đã có cảnh báo hoặc pháp","entity_type":"condition","count_in_cluster":1},{"entity_id":"707aeb13-457a-5bd8-8378-5c968bd285a7","canonical_name":"có trách\nnhiệm nêu rõ nguồn của thông tin đó","entity_type":"obligation","count_in_cluster":1},{"entity_id":"56285d60-a9ba-5826-b4f3-35bb2975a575","canonical_name":"không được phép","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"94e48c90-b441-5908-92d0-97acae12be4d","canonical_name":"không được trích dẫn nội dung thông tin số của tổ chức,","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"fcaabc30-340b-5131-8f81-022a51b2a304","canonical_name":"được phép trích dẫn thông tin số, tổ chức, cá nhân có trách","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"af733ddb-1385-5374-9cff-3ad4bb0a68ba","node_label":"Điều 15","chunk_id":"032217c4-23a3-55f8-8de8-d8ebfdd1293a","evidence_start":15802,"evidence_end":15830,"evidence_text":"quy định tại khoản 2 Điều 12","evidence_sha256":"3b57a9f3f45e182cccc127972f6316026ded150a9c4b82d9d2eed60fe4711cc1"},{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"395669f1-ac45-558b-8b41-31cd21585932","node_label":"Điều 21","chunk_id":"ad781bf9-6002-5f9f-b038-c54831cad150","evidence_start":20903,"evidence_end":20936,"evidence_text":"theo quy định tại khoản 1 Điều 22","evidence_sha256":"0cf68e2e1f94c758b68877862f49d2b9d7604357a0e6d4da5a3d145ec09f9d6a"},{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"0d1503a4-2193-5585-a432-b7ce61b4b768","node_label":"Điều 16","chunk_id":"d24f2951-7170-5de2-a8bf-a964dc2f45d0","evidence_start":17068,"evidence_end":17096,"evidence_text":"trừ trường hợp thực hiện một","evidence_sha256":"493c0eb6e295e08e507885951ae9979b044a07cae7bfd9b269b9a434ed0ea810"}]}
+{
+  "cluster_id": "cluster_coarse_105",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của; văn bản nguồn: 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "6096c40f-2e76-58c7-b23b-251019e4840a",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 13",
+      "span_start_char": 14124,
+      "span_end_char": 14801
+    },
+    {
+      "node_id": "af733ddb-1385-5374-9cff-3ad4bb0a68ba",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 15",
+      "span_start_char": 15414,
+      "span_end_char": 16218
+    },
+    {
+      "node_id": "0d1503a4-2193-5585-a432-b7ce61b4b768",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 16",
+      "span_start_char": 16218,
+      "span_end_char": 17282
+    },
+    {
+      "node_id": "395669f1-ac45-558b-8b41-31cd21585932",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 21",
+      "span_start_char": 19978,
+      "span_end_char": 21496
+    },
+    {
+      "node_id": "32ea9b23-b675-5b31-94d8-9d6e47de2d55",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 24",
+      "span_start_char": 23572,
+      "span_end_char": 24562
+    },
+    {
+      "node_id": "43adf649-0777-5bb9-ba55-85f199bf7f28",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 33",
+      "span_start_char": 31130,
+      "span_end_char": 31393
+    },
+    {
+      "node_id": "4e74d058-c709-5a00-9a8b-538793c0ed3e",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 34",
+      "span_start_char": 31450,
+      "span_end_char": 32315
+    },
+    {
+      "node_id": "655cc7e7-1ae0-5d67-8a40-168889b32993",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 35",
+      "span_start_char": 32315,
+      "span_end_char": 32709
+    },
+    {
+      "node_id": "795498b4-5be9-5641-a66f-1778dfe3a50f",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 37",
+      "span_start_char": 33901,
+      "span_end_char": 34124
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2c82df67-5d31-575c-bc6e-dd52a791010d",
+      "canonical_name": "có quyền tiến hành các hoạt động ứng dụng công nghệ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5190aa52-4acc-540c-b85d-b99919b6f57e",
+      "canonical_name": "trong trường hợp chủ sở hữu thông tin số đã có cảnh báo hoặc pháp",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "707aeb13-457a-5bd8-8378-5c968bd285a7",
+      "canonical_name": "có trách\nnhiệm nêu rõ nguồn của thông tin đó",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "56285d60-a9ba-5826-b4f3-35bb2975a575",
+      "canonical_name": "không được phép",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "94e48c90-b441-5908-92d0-97acae12be4d",
+      "canonical_name": "không được trích dẫn nội dung thông tin số của tổ chức,",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "fcaabc30-340b-5131-8f81-022a51b2a304",
+      "canonical_name": "được phép trích dẫn thông tin số, tổ chức, cá nhân có trách",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "af733ddb-1385-5374-9cff-3ad4bb0a68ba",
+      "node_label": "Điều 15",
+      "chunk_id": "032217c4-23a3-55f8-8de8-d8ebfdd1293a",
+      "evidence_start": 15802,
+      "evidence_end": 15830,
+      "evidence_text": "quy định tại khoản 2 Điều 12",
+      "evidence_sha256": "3b57a9f3f45e182cccc127972f6316026ded150a9c4b82d9d2eed60fe4711cc1"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "395669f1-ac45-558b-8b41-31cd21585932",
+      "node_label": "Điều 21",
+      "chunk_id": "ad781bf9-6002-5f9f-b038-c54831cad150",
+      "evidence_start": 20903,
+      "evidence_end": 20936,
+      "evidence_text": "theo quy định tại khoản 1 Điều 22",
+      "evidence_sha256": "0cf68e2e1f94c758b68877862f49d2b9d7604357a0e6d4da5a3d145ec09f9d6a"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "0d1503a4-2193-5585-a432-b7ce61b4b768",
+      "node_label": "Điều 16",
+      "chunk_id": "d24f2951-7170-5de2-a8bf-a964dc2f45d0",
+      "evidence_start": 17068,
+      "evidence_end": 17096,
+      "evidence_text": "trừ trường hợp thực hiện một",
+      "evidence_sha256": "493c0eb6e295e08e507885951ae9979b044a07cae7bfd9b269b9a434ed0ea810"
+    }
+  ],
+  "source_topic_name": "thông tin · có trách\nnhiệm nêu rõ nguồn của thông tin đó",
+  "topic_keywords": [
+    "Nguyên tắc ứng dụng công nghệ thông tin trong hoạt động của",
+    "thông tin · có trách\nnhiệm nêu rõ nguồn của thông tin đó",
+    "có quyền tiến hành các hoạt động ứng dụng công nghệ",
+    "trong trường hợp chủ sở hữu thông tin số đã có cảnh báo hoặc pháp",
+    "có trách\nnhiệm nêu rõ nguồn của thông tin đó",
+    "không được phép",
+    "không được trích dẫn nội dung thông tin số của tổ chức,",
+    "được phép trích dẫn thông tin số, tổ chức, cá nhân có trách"
+  ]
+}

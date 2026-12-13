@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_660","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 35/2020/NĐ-CP Quy định chi tiết một số điều của Luật Cạnh tranh — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"52ce1ee2-da10-5edb-bb8e-9487ef7e6960","vbpl_id":"141690","so_ky_hieu":"35/2020/NĐ-CP","label":"Điều 1","span_start_char":442,"span_end_char":571},{"node_id":"1d0a626f-b62a-5523-ae65-45491591d62f","vbpl_id":"141690","so_ky_hieu":"35/2020/NĐ-CP","label":"Điều 29","span_start_char":39445,"span_end_char":39536}],"key_entities":[],"summary_points":[{"vbpl_id":"141690","so_ky_hieu":"35/2020/NĐ-CP","node_id":"52ce1ee2-da10-5edb-bb8e-9487ef7e6960","node_label":"Điều 1","chunk_id":"52ce1ee2-da10-5edb-bb8e-9487ef7e6960","evidence_start":442,"evidence_end":662,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết các Điều 9, 10, 13, 26, 31, 32, 33, 36, 56 và 82 của Luật Cạnh tranh.\nĐiều 2. Giải thích từ ngữ\n1. Kiểm soát, chi phối doanh nghiệp hoặc một ngành, nghề của doan","evidence_sha256":"46ecb365b2a98b28d1ad9861a4204faa9e2c0db90bc9e1dac85a6c75a94a0ecd"},{"vbpl_id":"141690","so_ky_hieu":"35/2020/NĐ-CP","node_id":"1d0a626f-b62a-5523-ae65-45491591d62f","node_label":"Điều 29","chunk_id":"1d0a626f-b62a-5523-ae65-45491591d62f","evidence_start":39445,"evidence_end":39665,"evidence_text":"Điều 29. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 15 tháng 5 năm 2020.\nĐiều 30. Tổ chức thực hiện\n1. Bộ Tài chính hướng dẫn lập, quản lý, sử dụng kinh phí để đảm bảo các chi phí phát sinh trong quá tr","evidence_sha256":"63e0a0623a993d08bc5726c4fab3153270783668bfa7e1c7bb785d69e45c4548"}]}
+{
+  "cluster_id": "cluster_coarse_660",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Một số điều của luật cạnh tranh",
+  "naming_reason": "Rút từ tên văn bản nguồn: Một số điều của luật cạnh tranh (35/2020/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "52ce1ee2-da10-5edb-bb8e-9487ef7e6960",
+      "vbpl_id": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 442,
+      "span_end_char": 571
+    },
+    {
+      "node_id": "1d0a626f-b62a-5523-ae65-45491591d62f",
+      "vbpl_id": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 39445,
+      "span_end_char": 39536
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "node_id": "52ce1ee2-da10-5edb-bb8e-9487ef7e6960",
+      "node_label": "Điều 1",
+      "chunk_id": "52ce1ee2-da10-5edb-bb8e-9487ef7e6960",
+      "evidence_start": 442,
+      "evidence_end": 662,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết các Điều 9, 10, 13, 26, 31, 32, 33, 36, 56 và 82 của Luật Cạnh tranh.\nĐiều 2. Giải thích từ ngữ\n1. Kiểm soát, chi phối doanh nghiệp hoặc một ngành, nghề của doan",
+      "evidence_sha256": "46ecb365b2a98b28d1ad9861a4204faa9e2c0db90bc9e1dac85a6c75a94a0ecd"
+    },
+    {
+      "vbpl_id": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "node_id": "1d0a626f-b62a-5523-ae65-45491591d62f",
+      "node_label": "Điều 29",
+      "chunk_id": "1d0a626f-b62a-5523-ae65-45491591d62f",
+      "evidence_start": 39445,
+      "evidence_end": 39665,
+      "evidence_text": "Điều 29. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 15 tháng 5 năm 2020.\nĐiều 30. Tổ chức thực hiện\n1. Bộ Tài chính hướng dẫn lập, quản lý, sử dụng kinh phí để đảm bảo các chi phí phát sinh trong quá tr",
+      "evidence_sha256": "63e0a0623a993d08bc5726c4fab3153270783668bfa7e1c7bb785d69e45c4548"
+    }
+  ],
+  "source_topic_name": "Nghị định số 35/2020/NĐ-CP Quy định chi tiết một số điều của Luật Cạnh tranh — Chương I · Điều 1",
+  "topic_keywords": [
+    "Một số điều của luật cạnh tranh",
+    "Nghị định số 35/2020/NĐ-CP Quy định chi tiết một số điều của Luật Cạnh tranh — Chương I · Điều 1"
+  ]
+}

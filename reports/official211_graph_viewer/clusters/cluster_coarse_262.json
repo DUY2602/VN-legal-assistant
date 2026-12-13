@@ -1,1 +1,100 @@
-{"cluster_id":"cluster_coarse_262","level":"shelf","parent_cluster_id":null,"topic_name":"ứng dụng công · Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu","naming_reason":"Cụm từ ‘ứng dụng công’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":4,"member_articles":[{"node_id":"944dc0a8-33c2-5f66-868d-ac95419b7a1c","vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","label":"Điều 3","span_start_char":2813,"span_end_char":3151},{"node_id":"a96d8bfe-1bbb-5222-892d-a30d630a86aa","vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","label":"Điều 4","span_start_char":3151,"span_end_char":3607},{"node_id":"30c92573-fb78-5f48-90e8-146303044165","vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","label":"Điều 5","span_start_char":3607,"span_end_char":4671},{"node_id":"6a7c5a35-0f2c-5a1c-9509-6ae846713498","vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","label":"Điều 6","span_start_char":4671,"span_end_char":4755}],"key_entities":[{"entity_id":"70fec353-9070-57d1-bc72-12d7be48aa81","canonical_name":"Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu","entity_type":"condition","count_in_cluster":1},{"entity_id":"60a95675-b168-51ff-9a40-4b3c091577ea","canonical_name":"có trách nhiệm xác định lại mức ứng dụng công nghệ thông tin nếu cơ quan quản lý y tế cấp","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","node_id":"30c92573-fb78-5f48-90e8-146303044165","node_label":"Điều 5","chunk_id":"3d52f4d4-a634-5192-ac91-b0d75828736a","evidence_start":3686,"evidence_end":3705,"evidence_text":"quy định tại Điều 3","evidence_sha256":"dc10a6cbc0e63b6885c100e40ed1657badf26756883aba46cc31b95d864dc728"},{"vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","node_id":"944dc0a8-33c2-5f66-868d-ac95419b7a1c","node_label":"Điều 3","chunk_id":"944dc0a8-33c2-5f66-868d-ac95419b7a1c","evidence_start":2813,"evidence_end":3033,"evidence_text":"Điều 3. Ban hành Bộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh\nBộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh bao gồm 08 nhóm tiêu chí về: Hạ tầng, phần mềm quản lý điều","evidence_sha256":"84d1ef18207acb8e8d23ff679b61ec83259c00e7f5579596d1318128ae8486a4"},{"vbpl_id":"128249","so_ky_hieu":"54/2017/TT-BYT","node_id":"a96d8bfe-1bbb-5222-892d-a30d630a86aa","node_label":"Điều 4","chunk_id":"a96d8bfe-1bbb-5222-892d-a30d630a86aa","evidence_start":3151,"evidence_end":3371,"evidence_text":"Điều 4. Nguyên tắc xác định mức ứng dụng công nghệ thông tin\n1. Mức ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh được xác định theo bảng tổng hợp tiêu chí để đánh giá mức ứng dụng công nghệ thông tin tại c","evidence_sha256":"30427641609420c25efaaebf8e10264813ab392290dfd9289051ebe87f933a7b"}]}
+{
+  "cluster_id": "cluster_coarse_262",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ban hành bộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành Bộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh; văn bản nguồn: 54/2017/TT-BYT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "944dc0a8-33c2-5f66-868d-ac95419b7a1c",
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "label": "Điều 3",
+      "span_start_char": 2813,
+      "span_end_char": 3151
+    },
+    {
+      "node_id": "a96d8bfe-1bbb-5222-892d-a30d630a86aa",
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "label": "Điều 4",
+      "span_start_char": 3151,
+      "span_end_char": 3607
+    },
+    {
+      "node_id": "30c92573-fb78-5f48-90e8-146303044165",
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "label": "Điều 5",
+      "span_start_char": 3607,
+      "span_end_char": 4671
+    },
+    {
+      "node_id": "6a7c5a35-0f2c-5a1c-9509-6ae846713498",
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "label": "Điều 6",
+      "span_start_char": 4671,
+      "span_end_char": 4755
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "70fec353-9070-57d1-bc72-12d7be48aa81",
+      "canonical_name": "Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "60a95675-b168-51ff-9a40-4b3c091577ea",
+      "canonical_name": "có trách nhiệm xác định lại mức ứng dụng công nghệ thông tin nếu cơ quan quản lý y tế cấp",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "node_id": "30c92573-fb78-5f48-90e8-146303044165",
+      "node_label": "Điều 5",
+      "chunk_id": "3d52f4d4-a634-5192-ac91-b0d75828736a",
+      "evidence_start": 3686,
+      "evidence_end": 3705,
+      "evidence_text": "quy định tại Điều 3",
+      "evidence_sha256": "dc10a6cbc0e63b6885c100e40ed1657badf26756883aba46cc31b95d864dc728"
+    },
+    {
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "node_id": "944dc0a8-33c2-5f66-868d-ac95419b7a1c",
+      "node_label": "Điều 3",
+      "chunk_id": "944dc0a8-33c2-5f66-868d-ac95419b7a1c",
+      "evidence_start": 2813,
+      "evidence_end": 3033,
+      "evidence_text": "Điều 3. Ban hành Bộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh\nBộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh bao gồm 08 nhóm tiêu chí về: Hạ tầng, phần mềm quản lý điều",
+      "evidence_sha256": "84d1ef18207acb8e8d23ff679b61ec83259c00e7f5579596d1318128ae8486a4"
+    },
+    {
+      "vbpl_id": "128249",
+      "so_ky_hieu": "54/2017/TT-BYT",
+      "node_id": "a96d8bfe-1bbb-5222-892d-a30d630a86aa",
+      "node_label": "Điều 4",
+      "chunk_id": "a96d8bfe-1bbb-5222-892d-a30d630a86aa",
+      "evidence_start": 3151,
+      "evidence_end": 3371,
+      "evidence_text": "Điều 4. Nguyên tắc xác định mức ứng dụng công nghệ thông tin\n1. Mức ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh được xác định theo bảng tổng hợp tiêu chí để đánh giá mức ứng dụng công nghệ thông tin tại c",
+      "evidence_sha256": "30427641609420c25efaaebf8e10264813ab392290dfd9289051ebe87f933a7b"
+    }
+  ],
+  "source_topic_name": "ứng dụng công · Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu",
+  "topic_keywords": [
+    "Ban hành bộ tiêu chí ứng dụng công nghệ thông tin tại cơ sở khám bệnh, chữa bệnh",
+    "ứng dụng công · Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu",
+    "Trong trường hợp cần thiết, người đứng đầu cơ sở khám bệnh, chữa bệnh thành lập Hội đồng chu",
+    "có trách nhiệm xác định lại mức ứng dụng công nghệ thông tin nếu cơ quan quản lý y tế cấp"
+  ]
+}

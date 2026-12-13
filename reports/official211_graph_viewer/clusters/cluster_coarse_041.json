@@ -1,1 +1,268 @@
-{"cluster_id":"cluster_coarse_041","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bí mật · tên thương mại","naming_reason":"Cụm từ ‘bí mật’ lặp trong tiêu đề Điều của 12 thành viên; nhãn phụ ‘tên thương mại’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":["2. Hợp đồng / dân sự / thương mại / tranh chấp","3. Công nghệ / giao dịch điện tử / dữ liệu"],"member_count":21,"member_articles":[{"node_id":"9812cff4-721d-58ec-89b2-08922fcda130","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 79","span_start_char":190710,"span_end_char":192711},{"node_id":"ed8c6c07-2025-51ee-95b4-679d5e885072","vbpl_id":"141690","so_ky_hieu":"35/2020/NĐ-CP","label":"Điều 25","span_start_char":36155,"span_end_char":37187},{"node_id":"9057e3f6-44b4-5dc7-beaa-c561f6c72e4f","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 93","span_start_char":83641,"span_end_char":85204},{"node_id":"8de28f45-178e-5649-a250-ac351832b2c5","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 14","span_start_char":26197,"span_end_char":30544},{"node_id":"ad97c004-e91c-5046-a064-7f18d9a130bf","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 6","span_start_char":4707,"span_end_char":6596},{"node_id":"bf7ac1c6-ff91-505b-9b70-5f1e23e81e97","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 13","span_start_char":17329,"span_end_char":19041},{"node_id":"718154cb-b974-5791-8944-70fcafc6192d","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 24","span_start_char":30450,"span_end_char":34097},{"node_id":"e456b0a0-45c8-5ca3-b4ab-79ef5c9aa3f5","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 3","span_start_char":949,"span_end_char":1493},{"node_id":"a60d3f3f-141b-5960-b8a6-a2f554372958","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 4","span_start_char":1493,"span_end_char":6709},{"node_id":"a2ec2a12-9dc1-5f1b-aa90-91106936a0a5","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 6","span_start_char":7204,"span_end_char":8817},{"node_id":"0529bcd6-e656-533b-a77e-3ad92711f3e0","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 84","span_start_char":67254,"span_end_char":67732},{"node_id":"fad7459f-7cea-542c-9e09-57a14c58038c","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 127","span_start_char":113013,"span_end_char":114283},{"node_id":"0a100781-c71e-5c20-a9f1-dd3f73a8dda7","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 79","span_start_char":161267,"span_end_char":163268},{"node_id":"719ca28b-1163-5470-9385-5fc300fdc248","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 13","span_start_char":7650,"span_end_char":9259},{"node_id":"fc7c77c4-1693-55b9-b126-c98932200b73","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 15","span_start_char":9395,"span_end_char":9830},{"node_id":"01ff0213-dda0-5bdf-a846-bc527903acff","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 109","span_start_char":117545,"span_end_char":118175},{"node_id":"4543ce8e-7868-53fc-92d0-f9dc9a2eeb00","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 254","span_start_char":245338,"span_end_char":246148},{"node_id":"ee347295-36f6-5edf-9cf2-27f6b343a857","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 15","span_start_char":35076,"span_end_char":39599},{"node_id":"6a40efc9-c7ff-5c13-b792-0abe23720817","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 25","span_start_char":51070,"span_end_char":52545},{"node_id":"a3035d00-c96e-56bd-821c-5123b50c96b5","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 17","span_start_char":27906,"span_end_char":32234},{"node_id":"6be5961b-3573-5838-b45a-e044d6fefc49","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 4","span_start_char":3391,"span_end_char":3963}],"key_entities":[{"entity_id":"f94fa4c2-19d2-5265-934f-706f7a24ddfb","canonical_name":"tên thương mại","entity_type":"object","count_in_cluster":75},{"entity_id":"0c756d13-108e-502d-9006-840e34571a40","canonical_name":"bí mật kinh doanh","entity_type":"object","count_in_cluster":56},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":31},{"entity_id":"a4211ade-930b-5ee0-bd2b-8b0ee094d956","canonical_name":"TÁC GIẢ","entity_type":"subject","count_in_cluster":16},{"entity_id":"e8cd1f5e-32d4-5b24-aae0-5ab4af3130a3","canonical_name":"tác phẩm","entity_type":"object","count_in_cluster":15},{"entity_id":"19671e80-435f-57db-8dab-a2279fb472e3","canonical_name":"chủ thể kinh doanh","entity_type":"subject","count_in_cluster":12}],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"a60d3f3f-141b-5960-b8a6-a2f554372958","node_label":"Điều 4","chunk_id":"d20d5237-4853-57b6-b7c8-683ad0ecee80","evidence_start":1574,"evidence_end":1725,"evidence_text":"1. Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với tài sản trí tuệ, bao gồm quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu","evidence_sha256":"acf85ebbfb828af5ebf5842950be46a1a8822b93e5221f4d25bc9b7920e0c74b"},{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"718154cb-b974-5791-8944-70fcafc6192d","node_label":"Điều 24","chunk_id":"f7dd6d29-a85f-56b6-8538-14cd87d8bfe5","evidence_start":30506,"evidence_end":30536,"evidence_text":"quy định tại khoản 2 Điều 7853","evidence_sha256":"9a8101318070b638f263ef82ad800486b1b535524995e2005fd68fff7a8fcaff"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"8de28f45-178e-5649-a250-ac351832b2c5","node_label":"Điều 14","chunk_id":"23ed581e-cae6-5e1b-8886-079ebf68ab8a","evidence_start":28443,"evidence_end":28467,"evidence_text":"theo quy định tại Điều 6","evidence_sha256":"5030973f04d931628c7c8368a38dcaeccf8a6b98ce00804ed6e6b56e8528662c"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_041",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Bí mật và tên thương mại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: bí mật; tên thương mại. Văn bản nguồn: 50/2005/QH11; 92/2015/QH13.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+    "3. Công nghệ / giao dịch điện tử / dữ liệu"
+  ],
+  "member_count": 21,
+  "member_articles": [
+    {
+      "node_id": "9812cff4-721d-58ec-89b2-08922fcda130",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 79",
+      "span_start_char": 190710,
+      "span_end_char": 192711
+    },
+    {
+      "node_id": "ed8c6c07-2025-51ee-95b4-679d5e885072",
+      "vbpl_id": "141690",
+      "so_ky_hieu": "35/2020/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 36155,
+      "span_end_char": 37187
+    },
+    {
+      "node_id": "9057e3f6-44b4-5dc7-beaa-c561f6c72e4f",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 93",
+      "span_start_char": 83641,
+      "span_end_char": 85204
+    },
+    {
+      "node_id": "8de28f45-178e-5649-a250-ac351832b2c5",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 14",
+      "span_start_char": 26197,
+      "span_end_char": 30544
+    },
+    {
+      "node_id": "ad97c004-e91c-5046-a064-7f18d9a130bf",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 4707,
+      "span_end_char": 6596
+    },
+    {
+      "node_id": "bf7ac1c6-ff91-505b-9b70-5f1e23e81e97",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 17329,
+      "span_end_char": 19041
+    },
+    {
+      "node_id": "718154cb-b974-5791-8944-70fcafc6192d",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 30450,
+      "span_end_char": 34097
+    },
+    {
+      "node_id": "e456b0a0-45c8-5ca3-b4ab-79ef5c9aa3f5",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 3",
+      "span_start_char": 949,
+      "span_end_char": 1493
+    },
+    {
+      "node_id": "a60d3f3f-141b-5960-b8a6-a2f554372958",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 4",
+      "span_start_char": 1493,
+      "span_end_char": 6709
+    },
+    {
+      "node_id": "a2ec2a12-9dc1-5f1b-aa90-91106936a0a5",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 6",
+      "span_start_char": 7204,
+      "span_end_char": 8817
+    },
+    {
+      "node_id": "0529bcd6-e656-533b-a77e-3ad92711f3e0",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 84",
+      "span_start_char": 67254,
+      "span_end_char": 67732
+    },
+    {
+      "node_id": "fad7459f-7cea-542c-9e09-57a14c58038c",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 127",
+      "span_start_char": 113013,
+      "span_end_char": 114283
+    },
+    {
+      "node_id": "0a100781-c71e-5c20-a9f1-dd3f73a8dda7",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 79",
+      "span_start_char": 161267,
+      "span_end_char": 163268
+    },
+    {
+      "node_id": "719ca28b-1163-5470-9385-5fc300fdc248",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 13",
+      "span_start_char": 7650,
+      "span_end_char": 9259
+    },
+    {
+      "node_id": "fc7c77c4-1693-55b9-b126-c98932200b73",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 15",
+      "span_start_char": 9395,
+      "span_end_char": 9830
+    },
+    {
+      "node_id": "01ff0213-dda0-5bdf-a846-bc527903acff",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 109",
+      "span_start_char": 117545,
+      "span_end_char": 118175
+    },
+    {
+      "node_id": "4543ce8e-7868-53fc-92d0-f9dc9a2eeb00",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 254",
+      "span_start_char": 245338,
+      "span_end_char": 246148
+    },
+    {
+      "node_id": "ee347295-36f6-5edf-9cf2-27f6b343a857",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 15",
+      "span_start_char": 35076,
+      "span_end_char": 39599
+    },
+    {
+      "node_id": "6a40efc9-c7ff-5c13-b792-0abe23720817",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 51070,
+      "span_end_char": 52545
+    },
+    {
+      "node_id": "a3035d00-c96e-56bd-821c-5123b50c96b5",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 17",
+      "span_start_char": 27906,
+      "span_end_char": 32234
+    },
+    {
+      "node_id": "6be5961b-3573-5838-b45a-e044d6fefc49",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 3391,
+      "span_end_char": 3963
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f94fa4c2-19d2-5265-934f-706f7a24ddfb",
+      "canonical_name": "tên thương mại",
+      "entity_type": "object",
+      "count_in_cluster": 75
+    },
+    {
+      "entity_id": "0c756d13-108e-502d-9006-840e34571a40",
+      "canonical_name": "bí mật kinh doanh",
+      "entity_type": "object",
+      "count_in_cluster": 56
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 31
+    },
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 16
+    },
+    {
+      "entity_id": "e8cd1f5e-32d4-5b24-aae0-5ab4af3130a3",
+      "canonical_name": "tác phẩm",
+      "entity_type": "object",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "19671e80-435f-57db-8dab-a2279fb472e3",
+      "canonical_name": "chủ thể kinh doanh",
+      "entity_type": "subject",
+      "count_in_cluster": 12
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "a60d3f3f-141b-5960-b8a6-a2f554372958",
+      "node_label": "Điều 4",
+      "chunk_id": "d20d5237-4853-57b6-b7c8-683ad0ecee80",
+      "evidence_start": 1574,
+      "evidence_end": 1725,
+      "evidence_text": "1. Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với tài sản trí tuệ, bao gồm quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu",
+      "evidence_sha256": "acf85ebbfb828af5ebf5842950be46a1a8822b93e5221f4d25bc9b7920e0c74b"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "718154cb-b974-5791-8944-70fcafc6192d",
+      "node_label": "Điều 24",
+      "chunk_id": "f7dd6d29-a85f-56b6-8538-14cd87d8bfe5",
+      "evidence_start": 30506,
+      "evidence_end": 30536,
+      "evidence_text": "quy định tại khoản 2 Điều 7853",
+      "evidence_sha256": "9a8101318070b638f263ef82ad800486b1b535524995e2005fd68fff7a8fcaff"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "8de28f45-178e-5649-a250-ac351832b2c5",
+      "node_label": "Điều 14",
+      "chunk_id": "23ed581e-cae6-5e1b-8886-079ebf68ab8a",
+      "evidence_start": 28443,
+      "evidence_end": 28467,
+      "evidence_text": "theo quy định tại Điều 6",
+      "evidence_sha256": "5030973f04d931628c7c8368a38dcaeccf8a6b98ce00804ed6e6b56e8528662c"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bí mật · tên thương mại",
+  "topic_keywords": [
+    "Bí mật và tên thương mại",
+    "bí mật · tên thương mại",
+    "tên thương mại",
+    "bí mật kinh doanh",
+    "nhãn hiệu",
+    "TÁC GIẢ",
+    "tác phẩm",
+    "chủ thể kinh doanh"
+  ]
+}

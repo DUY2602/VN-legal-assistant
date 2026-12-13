@@ -1,1 +1,67 @@
-{"cluster_id":"cluster_coarse_605","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"nhận đủ điều · Doanh nghiệp","naming_reason":"Cụm từ ‘nhận đủ điều’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"75a02a37-d747-508b-8852-82a8e2d3b3dd","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 56","span_start_char":134892,"span_end_char":135667},{"node_id":"68e2c392-544c-5249-b5b6-afe94fdd6d0e","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 59","span_start_char":140843,"span_end_char":142158}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2}],"summary_points":[{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","node_id":"75a02a37-d747-508b-8852-82a8e2d3b3dd","node_label":"Điều 56","chunk_id":"fa32d697-4a82-58d6-a7dd-20cad03aece7","evidence_start":134981,"evidence_end":134993,"evidence_text":"Doanh nghiệp","evidence_sha256":"d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"},{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","node_id":"68e2c392-544c-5249-b5b6-afe94fdd6d0e","node_label":"Điều 59","chunk_id":"ed75aaf8-d91a-538a-b430-5239b5a9f00b","evidence_start":140933,"evidence_end":140945,"evidence_text":"Doanh nghiệp","evidence_sha256":"d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_605",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nhận đủ điều và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nhận đủ điều; Doanh nghiệp. Văn bản nguồn: 101/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "75a02a37-d747-508b-8852-82a8e2d3b3dd",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 56",
+      "span_start_char": 134892,
+      "span_end_char": 135667
+    },
+    {
+      "node_id": "68e2c392-544c-5249-b5b6-afe94fdd6d0e",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 59",
+      "span_start_char": 140843,
+      "span_end_char": 142158
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "node_id": "75a02a37-d747-508b-8852-82a8e2d3b3dd",
+      "node_label": "Điều 56",
+      "chunk_id": "fa32d697-4a82-58d6-a7dd-20cad03aece7",
+      "evidence_start": 134981,
+      "evidence_end": 134993,
+      "evidence_text": "Doanh nghiệp",
+      "evidence_sha256": "d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"
+    },
+    {
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "node_id": "68e2c392-544c-5249-b5b6-afe94fdd6d0e",
+      "node_label": "Điều 59",
+      "chunk_id": "ed75aaf8-d91a-538a-b430-5239b5a9f00b",
+      "evidence_start": 140933,
+      "evidence_end": 140945,
+      "evidence_text": "Doanh nghiệp",
+      "evidence_sha256": "d4a964cc94aa91299b588df22892b83a8e66429abd58a37b83b0aab64e76f546"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhận đủ điều · Doanh nghiệp",
+  "topic_keywords": [
+    "Nhận đủ điều và doanh nghiệp",
+    "nhận đủ điều · Doanh nghiệp",
+    "Doanh nghiệp"
+  ]
+}

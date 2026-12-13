@@ -1,1 +1,137 @@
-{"cluster_id":"cluster_coarse_222","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"đại diện sở · quyền sở hữu công nghiệp","naming_reason":"Cụm từ ‘đại diện sở’ lặp trong tiêu đề Điều của 6 thành viên; nhãn phụ ‘quyền sở hữu công nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"276269a3-266c-5e8d-a182-6c796eaced25","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 151","span_start_char":138590,"span_end_char":139256},{"node_id":"f3181f11-7d71-5152-980b-9c6c16c795d4","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 152","span_start_char":139256,"span_end_char":140218},{"node_id":"c5a442c0-4cf3-5735-9698-baf3150b1e2f","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 153","span_start_char":140218,"span_end_char":141475},{"node_id":"81322c72-60ce-5cbc-a6a8-ee32ba3a1a83","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 155","span_start_char":142217,"span_end_char":143547},{"node_id":"d80408f2-fb82-54cf-93ae-19c46c33370f","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 156","span_start_char":143547,"span_end_char":144860}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":13},{"entity_id":"23a25a16-9bcd-580f-bab3-8ded6af1d3ad","canonical_name":"người đại diện","entity_type":"subject","count_in_cluster":2},{"entity_id":"de0e1a1b-862e-5711-b360-2d1ef4765fda","canonical_name":"văn bằng bảo hộ","entity_type":"object","count_in_cluster":2},{"entity_id":"3978494f-80f4-5692-91d2-e79927597477","canonical_name":"không được bên uỷ quyền đại diện cho phép","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"484e816d-d492-55e7-86d6-7cfeb12d868e","canonical_name":"không được thực hiện các hoạt động sau đây","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"dc84c96e-5d38-52e5-b8eb-8385ba9ee94a","canonical_name":"được phép uỷ quyền lại cho tổ chức dịch vụ đại diện sở hữu công nghiệp khác, nếu","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"f3181f11-7d71-5152-980b-9c6c16c795d4","node_label":"Điều 152","chunk_id":"a9ba5613-0778-5412-9344-809429f01880","evidence_start":139906,"evidence_end":139930,"evidence_text":"quyền sở hữu công nghiệp","evidence_sha256":"2b9f192a58ccc03082e6d16f028a5cb6b54f791f53a4b903e36da84329b5ab36"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"c5a442c0-4cf3-5735-9698-baf3150b1e2f","node_label":"Điều 153","chunk_id":"e8738482-7f04-5b7c-8bf1-a63371e68169","evidence_start":140426,"evidence_end":140450,"evidence_text":"quyền sở hữu công nghiệp","evidence_sha256":"2b9f192a58ccc03082e6d16f028a5cb6b54f791f53a4b903e36da84329b5ab36"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"d80408f2-fb82-54cf-93ae-19c46c33370f","node_label":"Điều 156","chunk_id":"f63e5a64-6247-5fea-8dc0-0d26423b99fc","evidence_start":143784,"evidence_end":143805,"evidence_text":"quy định tại Điều 154","evidence_sha256":"fbf830ea8bbbc0d31fb3ee96b1faf64344808dda57fb0c93d372319949bac89a"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_222",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Đại diện sở và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: đại diện sở; quyền sở hữu công nghiệp. Văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "276269a3-266c-5e8d-a182-6c796eaced25",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 151",
+      "span_start_char": 138590,
+      "span_end_char": 139256
+    },
+    {
+      "node_id": "f3181f11-7d71-5152-980b-9c6c16c795d4",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 152",
+      "span_start_char": 139256,
+      "span_end_char": 140218
+    },
+    {
+      "node_id": "c5a442c0-4cf3-5735-9698-baf3150b1e2f",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 153",
+      "span_start_char": 140218,
+      "span_end_char": 141475
+    },
+    {
+      "node_id": "81322c72-60ce-5cbc-a6a8-ee32ba3a1a83",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 155",
+      "span_start_char": 142217,
+      "span_end_char": 143547
+    },
+    {
+      "node_id": "d80408f2-fb82-54cf-93ae-19c46c33370f",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 156",
+      "span_start_char": 143547,
+      "span_end_char": 144860
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 13
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "3978494f-80f4-5692-91d2-e79927597477",
+      "canonical_name": "không được bên uỷ quyền đại diện cho phép",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "484e816d-d492-55e7-86d6-7cfeb12d868e",
+      "canonical_name": "không được thực hiện các hoạt động sau đây",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dc84c96e-5d38-52e5-b8eb-8385ba9ee94a",
+      "canonical_name": "được phép uỷ quyền lại cho tổ chức dịch vụ đại diện sở hữu công nghiệp khác, nếu",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "f3181f11-7d71-5152-980b-9c6c16c795d4",
+      "node_label": "Điều 152",
+      "chunk_id": "a9ba5613-0778-5412-9344-809429f01880",
+      "evidence_start": 139906,
+      "evidence_end": 139930,
+      "evidence_text": "quyền sở hữu công nghiệp",
+      "evidence_sha256": "2b9f192a58ccc03082e6d16f028a5cb6b54f791f53a4b903e36da84329b5ab36"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "c5a442c0-4cf3-5735-9698-baf3150b1e2f",
+      "node_label": "Điều 153",
+      "chunk_id": "e8738482-7f04-5b7c-8bf1-a63371e68169",
+      "evidence_start": 140426,
+      "evidence_end": 140450,
+      "evidence_text": "quyền sở hữu công nghiệp",
+      "evidence_sha256": "2b9f192a58ccc03082e6d16f028a5cb6b54f791f53a4b903e36da84329b5ab36"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "d80408f2-fb82-54cf-93ae-19c46c33370f",
+      "node_label": "Điều 156",
+      "chunk_id": "f63e5a64-6247-5fea-8dc0-0d26423b99fc",
+      "evidence_start": 143784,
+      "evidence_end": 143805,
+      "evidence_text": "quy định tại Điều 154",
+      "evidence_sha256": "fbf830ea8bbbc0d31fb3ee96b1faf64344808dda57fb0c93d372319949bac89a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "đại diện sở · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Đại diện sở và quyền sở hữu công nghiệp",
+    "đại diện sở · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "người đại diện",
+    "văn bằng bảo hộ",
+    "không được bên uỷ quyền đại diện cho phép",
+    "không được thực hiện các hoạt động sau đây",
+    "được phép uỷ quyền lại cho tổ chức dịch vụ đại diện sở hữu công nghiệp khác, nếu"
+  ]
+}

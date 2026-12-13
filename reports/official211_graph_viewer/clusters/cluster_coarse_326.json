@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_326","level":"shelf","parent_cluster_id":null,"topic_name":"hệ thống · Điều 3","naming_reason":"Cụm từ ‘hệ thống’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: Điều 3.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"0361f0ba-f66d-50fe-ae4f-d9e4fe8d8489","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 3","span_start_char":5297,"span_end_char":6918},{"node_id":"12a6ceb0-0255-5d7e-b83c-4348a188be48","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 6","span_start_char":13512,"span_end_char":14996},{"node_id":"b6c5659c-0fb9-5fee-baaa-2c591bba3f1d","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 9","span_start_char":19049,"span_end_char":19672}],"key_entities":[],"summary_points":[{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"12a6ceb0-0255-5d7e-b83c-4348a188be48","node_label":"Điều 6","chunk_id":"7b6bbd92-705f-5183-912b-016a4fc64617","evidence_start":13717,"evidence_end":13736,"evidence_text":"quy định tại Điều 3","evidence_sha256":"dc10a6cbc0e63b6885c100e40ed1657badf26756883aba46cc31b95d864dc728"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"0361f0ba-f66d-50fe-ae4f-d9e4fe8d8489","node_label":"Điều 3","chunk_id":"26c07154-24bf-502b-b2da-691efa37cbac","evidence_start":5980,"evidence_end":6008,"evidence_text":"quy định tại khoản 2 Điều 10","evidence_sha256":"6e5268fa66fabe7d19f8d7e0d432d9b9a924e538e75b4cc6626dc767bbd8fabd"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"b6c5659c-0fb9-5fee-baaa-2c591bba3f1d","node_label":"Điều 9","chunk_id":"b6c5659c-0fb9-5fee-baaa-2c591bba3f1d","evidence_start":19049,"evidence_end":19269,"evidence_text":"Điều 9. Điều kiện về nhân sự vận hành, quản trị hệ thống, bảo vệ an ninh mạng\n1. Có bộ phận phụ trách về vận hành, quản trị hệ thống và bảo vệ an ninh mạng.\n2. Nhân sự phụ trách về vận hành, quản trị hệ thống và bảo vệ a","evidence_sha256":"62181d4bd4b867d26b5498cdacaf8c6d3e28f6f2b2574e8d64d18eb33d4de0b9"}]}
+{
+  "cluster_id": "cluster_coarse_326",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Căn cứ xác lập hệ thống thông tin quan trọng về an ninh quốc gia",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Căn cứ xác lập hệ thống thông tin quan trọng về an ninh quốc gia; văn bản nguồn: 53/2022/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "0361f0ba-f66d-50fe-ae4f-d9e4fe8d8489",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 5297,
+      "span_end_char": 6918
+    },
+    {
+      "node_id": "12a6ceb0-0255-5d7e-b83c-4348a188be48",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 13512,
+      "span_end_char": 14996
+    },
+    {
+      "node_id": "b6c5659c-0fb9-5fee-baaa-2c591bba3f1d",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 19049,
+      "span_end_char": 19672
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "12a6ceb0-0255-5d7e-b83c-4348a188be48",
+      "node_label": "Điều 6",
+      "chunk_id": "7b6bbd92-705f-5183-912b-016a4fc64617",
+      "evidence_start": 13717,
+      "evidence_end": 13736,
+      "evidence_text": "quy định tại Điều 3",
+      "evidence_sha256": "dc10a6cbc0e63b6885c100e40ed1657badf26756883aba46cc31b95d864dc728"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "0361f0ba-f66d-50fe-ae4f-d9e4fe8d8489",
+      "node_label": "Điều 3",
+      "chunk_id": "26c07154-24bf-502b-b2da-691efa37cbac",
+      "evidence_start": 5980,
+      "evidence_end": 6008,
+      "evidence_text": "quy định tại khoản 2 Điều 10",
+      "evidence_sha256": "6e5268fa66fabe7d19f8d7e0d432d9b9a924e538e75b4cc6626dc767bbd8fabd"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "b6c5659c-0fb9-5fee-baaa-2c591bba3f1d",
+      "node_label": "Điều 9",
+      "chunk_id": "b6c5659c-0fb9-5fee-baaa-2c591bba3f1d",
+      "evidence_start": 19049,
+      "evidence_end": 19269,
+      "evidence_text": "Điều 9. Điều kiện về nhân sự vận hành, quản trị hệ thống, bảo vệ an ninh mạng\n1. Có bộ phận phụ trách về vận hành, quản trị hệ thống và bảo vệ an ninh mạng.\n2. Nhân sự phụ trách về vận hành, quản trị hệ thống và bảo vệ a",
+      "evidence_sha256": "62181d4bd4b867d26b5498cdacaf8c6d3e28f6f2b2574e8d64d18eb33d4de0b9"
+    }
+  ],
+  "source_topic_name": "hệ thống · Điều 3",
+  "topic_keywords": [
+    "Căn cứ xác lập hệ thống thông tin quan trọng về an ninh quốc gia",
+    "hệ thống · Điều 3"
+  ]
+}

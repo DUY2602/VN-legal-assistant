@@ -1,0 +1,35 @@
+﻿cluster_id,display_name,query,variant,matched
+cluster_coarse_001,Thương mại điện tử và đăng ký hoạt động thương nhân,Thương mại điện tử và đăng ký hoạt động thương nhân,1,True
+cluster_coarse_001,Thương mại điện tử và đăng ký hoạt động thương nhân,Thương mại điện tử / đăng ký hoạt động thương nhân,2,True
+cluster_coarse_001,Thương mại điện tử và đăng ký hoạt động thương nhân,Thuong mai dien tu va dang ky hoat dong thuong nhan,3,True
+cluster_coarse_002,"Xử phạt trong khoa học, công nghệ và quyền tác giả","Xử phạt trong khoa học, công nghệ và quyền tác giả",1,True
+cluster_coarse_002,"Xử phạt trong khoa học, công nghệ và quyền tác giả","Xử phạt trong khoa học, công nghệ / quyền tác giả",2,True
+cluster_coarse_002,"Xử phạt trong khoa học, công nghệ và quyền tác giả","Xu phat trong khoa hoc, cong nghe va quyen tac gia",3,True
+cluster_coarse_003,"Tố tụng dân sự, trọng tài và giải quyết tranh chấp","Tố tụng dân sự, trọng tài và giải quyết tranh chấp",1,True
+cluster_coarse_003,"Tố tụng dân sự, trọng tài và giải quyết tranh chấp","Tố tụng dân sự, trọng tài / giải quyết tranh chấp",2,True
+cluster_coarse_003,"Tố tụng dân sự, trọng tài và giải quyết tranh chấp","To tung dan su, trong tai va giai quyet tranh chap",3,True
+cluster_coarse_004,"Quyền, nghĩa vụ và trách nhiệm trong quan hệ dân sự","Quyền, nghĩa vụ và trách nhiệm trong quan hệ dân sự",1,True
+cluster_coarse_004,"Quyền, nghĩa vụ và trách nhiệm trong quan hệ dân sự","Quyền, nghĩa vụ / trách nhiệm trong quan hệ dân sự",2,True
+cluster_coarse_004,"Quyền, nghĩa vụ và trách nhiệm trong quan hệ dân sự","Quyen, nghia vu va trach nhiem trong quan he dan su",3,True
+cluster_coarse_005,"Quyền tác giả, quyền liên quan và biểu mẫu đăng ký","Quyền tác giả, quyền liên quan và biểu mẫu đăng ký",1,True
+cluster_coarse_005,"Quyền tác giả, quyền liên quan và biểu mẫu đăng ký","Quyền tác giả, quyền liên quan / biểu mẫu đăng ký",2,True
+cluster_coarse_005,"Quyền tác giả, quyền liên quan và biểu mẫu đăng ký","Quyen tac gia, quyen lien quan va bieu mau dang ky",3,True
+cluster_coarse_006,"Ứng dụng công nghệ thông tin, phần mềm và dữ liệu","Ứng dụng công nghệ thông tin, phần mềm và dữ liệu",1,True
+cluster_coarse_006,"Ứng dụng công nghệ thông tin, phần mềm và dữ liệu","Ứng dụng công nghệ thông tin, phần mềm / dữ liệu",2,True
+cluster_coarse_006,"Ứng dụng công nghệ thông tin, phần mềm và dữ liệu","Ung dung cong nghe thong tin, phan mem va du lieu",3,True
+cluster_coarse_007,Đăng ký và bảo hộ nhãn hiệu,Đăng ký và bảo hộ nhãn hiệu,1,True
+cluster_coarse_007,Đăng ký và bảo hộ nhãn hiệu,Đăng ký / bảo hộ nhãn hiệu,2,True
+cluster_coarse_007,Đăng ký và bảo hộ nhãn hiệu,Dang ky va bao ho nhan hieu,3,True
+cluster_coarse_008,Quản lý nhà nước về sở hữu trí tuệ tại địa phương,Quản lý nhà nước về sở hữu trí tuệ tại địa phương,1,True
+cluster_coarse_008,Quản lý nhà nước về sở hữu trí tuệ tại địa phương,Quan ly nha nuoc ve so huu tri tue tai dia phuong,2,True
+cluster_coarse_009,Chuyển giao công nghệ và phát triển tài sản trí tuệ,Chuyển giao công nghệ và phát triển tài sản trí tuệ,1,True
+cluster_coarse_009,Chuyển giao công nghệ và phát triển tài sản trí tuệ,Chuyển giao công nghệ / phát triển tài sản trí tuệ,2,True
+cluster_coarse_009,Chuyển giao công nghệ và phát triển tài sản trí tuệ,Chuyen giao cong nghe va phat trien tai san tri tue,3,True
+cluster_coarse_010,Giao dịch điện tử và chứng từ điện tử,Giao dịch điện tử và chứng từ điện tử,1,True
+cluster_coarse_010,Giao dịch điện tử và chứng từ điện tử,Giao dịch điện tử / chứng từ điện tử,2,True
+cluster_coarse_010,Giao dịch điện tử và chứng từ điện tử,Giao dich dien tu va chung tu dien tu,3,True
+cluster_coarse_011,Thực hiện nghĩa vụ dân sự,Thực hiện nghĩa vụ dân sự,1,True
+cluster_coarse_011,Thực hiện nghĩa vụ dân sự,Thuc hien nghia vu dan su,2,True
+cluster_coarse_012,"Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký","Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký",1,True
+cluster_coarse_012,"Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký","Chữ ký số, dịch vụ chứng thực / thủ tục đăng ký",2,True
+cluster_coarse_012,"Chữ ký số, dịch vụ chứng thực và thủ tục đăng ký","Chu ky so, dich vu chung thuc va thu tuc dang ky",3,True

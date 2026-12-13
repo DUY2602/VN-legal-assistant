@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_552","level":"shelf","parent_cluster_id":null,"topic_name":"dục và đào · Điều 11","naming_reason":"Cụm từ ‘dục và đào’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 11.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"f83e68f1-6581-5b49-8808-d72765494adf","vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","label":"Điều 11","span_start_char":12109,"span_end_char":12675},{"node_id":"add850ed-a261-53f8-aa1f-b25c24b9cc78","vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","label":"Điều 12","span_start_char":12675,"span_end_char":12973}],"key_entities":[],"summary_points":[{"vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","node_id":"f83e68f1-6581-5b49-8808-d72765494adf","node_label":"Điều 11","chunk_id":"f83e68f1-6581-5b49-8808-d72765494adf","evidence_start":12109,"evidence_end":12329,"evidence_text":"Điều 11. Trách nhiệm của thủ trưởng đơn vị chủ trì tổ chức tập huấn qua mạng\n1. Chịu trách nhiệm đảm bảo các điều kiện ứng dụng công nghệ thông tin và tính hiệu quả việc ứng dụng công nghệ thông tin theo các quy định của","evidence_sha256":"6a0022fe917b507a5ab023a4f56f59ddf0c242a74fcf7ec540c182ef0438c5d1"},{"vbpl_id":"128331","so_ky_hieu":"21/2017/TT-BGDĐT","node_id":"add850ed-a261-53f8-aa1f-b25c24b9cc78","node_label":"Điều 12","chunk_id":"add850ed-a261-53f8-aa1f-b25c24b9cc78","evidence_start":12675,"evidence_end":12895,"evidence_text":"Điều 12. Trách nhiệm của các sở giáo dục và đào tạo và các phòng giáo dục và đào tạo\n1. Chỉ đạo công tác tập huấn qua mạng của các nhà trường và các đơn vị trực thuộc theo các quy định tại Thông tư này.\n2. Báo cáo công t","evidence_sha256":"f6aabbb0e2f66b0e5d1d68437751f60c73d7bd494aae4570aff83001c88c1bf1"}]}
+{
+  "cluster_id": "cluster_coarse_552",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của các sở giáo dục và đào tạo và các phòng giáo dục và đào tạo",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của các sở giáo dục và đào tạo và các phòng giáo dục và đào tạo; văn bản nguồn: 21/2017/TT-BGDĐT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f83e68f1-6581-5b49-8808-d72765494adf",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 11",
+      "span_start_char": 12109,
+      "span_end_char": 12675
+    },
+    {
+      "node_id": "add850ed-a261-53f8-aa1f-b25c24b9cc78",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 12",
+      "span_start_char": 12675,
+      "span_end_char": 12973
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "f83e68f1-6581-5b49-8808-d72765494adf",
+      "node_label": "Điều 11",
+      "chunk_id": "f83e68f1-6581-5b49-8808-d72765494adf",
+      "evidence_start": 12109,
+      "evidence_end": 12329,
+      "evidence_text": "Điều 11. Trách nhiệm của thủ trưởng đơn vị chủ trì tổ chức tập huấn qua mạng\n1. Chịu trách nhiệm đảm bảo các điều kiện ứng dụng công nghệ thông tin và tính hiệu quả việc ứng dụng công nghệ thông tin theo các quy định của",
+      "evidence_sha256": "6a0022fe917b507a5ab023a4f56f59ddf0c242a74fcf7ec540c182ef0438c5d1"
+    },
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "add850ed-a261-53f8-aa1f-b25c24b9cc78",
+      "node_label": "Điều 12",
+      "chunk_id": "add850ed-a261-53f8-aa1f-b25c24b9cc78",
+      "evidence_start": 12675,
+      "evidence_end": 12895,
+      "evidence_text": "Điều 12. Trách nhiệm của các sở giáo dục và đào tạo và các phòng giáo dục và đào tạo\n1. Chỉ đạo công tác tập huấn qua mạng của các nhà trường và các đơn vị trực thuộc theo các quy định tại Thông tư này.\n2. Báo cáo công t",
+      "evidence_sha256": "f6aabbb0e2f66b0e5d1d68437751f60c73d7bd494aae4570aff83001c88c1bf1"
+    }
+  ],
+  "source_topic_name": "dục và đào · Điều 11",
+  "topic_keywords": [
+    "Trách nhiệm của các sở giáo dục và đào tạo và các phòng giáo dục và đào tạo",
+    "dục và đào · Điều 11"
+  ]
+}

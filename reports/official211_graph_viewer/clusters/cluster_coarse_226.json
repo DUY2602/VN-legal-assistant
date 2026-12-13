@@ -1,1 +1,123 @@
-{"cluster_id":"cluster_coarse_226","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"chứng từ · dữ liệu","naming_reason":"Cụm từ ‘chứng từ’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":5,"member_articles":[{"node_id":"92c1ef9c-3604-598e-bcb8-1a219d6f3f6f","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 4","span_start_char":7617,"span_end_char":8768},{"node_id":"0a036f8b-903e-5a57-bc84-da5f8e51cf8e","vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","label":"Điều 6","span_start_char":7566,"span_end_char":8467},{"node_id":"e0d5c752-389e-5ea7-8d85-064ef7d65a9f","vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","label":"Điều 10","span_start_char":11300,"span_end_char":12772},{"node_id":"6b6caf93-9f07-5251-836c-74dfd62f7da0","vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","label":"Điều 11","span_start_char":12772,"span_end_char":13416},{"node_id":"a083975d-19a6-5ea1-ba73-cacfb75991d0","vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","label":"Điều 8","span_start_char":4433,"span_end_char":5140}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":3},{"entity_id":"97192044-f538-529c-be3c-a33bec02eb41","canonical_name":"trừ trường hợp pháp luật chuyên ngành có quy định khác","entity_type":"condition","count_in_cluster":2},{"entity_id":"753ba12e-bdad-51c7-866c-6f60141c89a1","canonical_name":"không được làm ảnh hưởng đến tính toàn vẹn của các chứng từ điện tử chưa tiêu hủy","entity_type":"permitted_or_prohibited_act","count_in_cluster":2},{"entity_id":"43d4b1ad-b565-510d-bbc7-1fe15c2cca36","canonical_name":"được phép tiêu hủy","entity_type":"permitted_or_prohibited_act","count_in_cluster":2}],"summary_points":[{"vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","node_id":"a083975d-19a6-5ea1-ba73-cacfb75991d0","node_label":"Điều 8","chunk_id":"56aa25b3-3602-57db-8595-d70fb847bea9","evidence_start":4568,"evidence_end":4622,"evidence_text":"trừ trường hợp pháp luật chuyên ngành có quy định khác","evidence_sha256":"dd25be5c028add30892cd37587fe16a94f753df59554c586eb3958ace0db18e8"},{"vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","node_id":"0a036f8b-903e-5a57-bc84-da5f8e51cf8e","node_label":"Điều 6","chunk_id":"17d152a7-b206-58ee-ae05-fbac59a3b644","evidence_start":8275,"evidence_end":8309,"evidence_text":"quy định tại điểm b khoản 2 Điều 5","evidence_sha256":"b5107242bba53012b61d54d85d83c935c4719914961b83229137104c66fc13ce"},{"vbpl_id":"132713","so_ky_hieu":"165/2018/NĐ-CP","node_id":"e0d5c752-389e-5ea7-8d85-064ef7d65a9f","node_label":"Điều 10","chunk_id":"bf15eadf-693c-58ae-ab7a-c70e2e026c49","evidence_start":12227,"evidence_end":12246,"evidence_text":"quy định tại Điều 5","evidence_sha256":"20a8907b13f2623101ae391c7d1ded1cf72257be5e6e3714ba1cb871c4847c16"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_226",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Chứng từ và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: chứng từ; dữ liệu. Văn bản nguồn: 165/2018/NĐ-CP; 116/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "92c1ef9c-3604-598e-bcb8-1a219d6f3f6f",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 4",
+      "span_start_char": 7617,
+      "span_end_char": 8768
+    },
+    {
+      "node_id": "0a036f8b-903e-5a57-bc84-da5f8e51cf8e",
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 7566,
+      "span_end_char": 8467
+    },
+    {
+      "node_id": "e0d5c752-389e-5ea7-8d85-064ef7d65a9f",
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 11300,
+      "span_end_char": 12772
+    },
+    {
+      "node_id": "6b6caf93-9f07-5251-836c-74dfd62f7da0",
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 12772,
+      "span_end_char": 13416
+    },
+    {
+      "node_id": "a083975d-19a6-5ea1-ba73-cacfb75991d0",
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 4433,
+      "span_end_char": 5140
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "97192044-f538-529c-be3c-a33bec02eb41",
+      "canonical_name": "trừ trường hợp pháp luật chuyên ngành có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "753ba12e-bdad-51c7-866c-6f60141c89a1",
+      "canonical_name": "không được làm ảnh hưởng đến tính toàn vẹn của các chứng từ điện tử chưa tiêu hủy",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "43d4b1ad-b565-510d-bbc7-1fe15c2cca36",
+      "canonical_name": "được phép tiêu hủy",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "node_id": "a083975d-19a6-5ea1-ba73-cacfb75991d0",
+      "node_label": "Điều 8",
+      "chunk_id": "56aa25b3-3602-57db-8595-d70fb847bea9",
+      "evidence_start": 4568,
+      "evidence_end": 4622,
+      "evidence_text": "trừ trường hợp pháp luật chuyên ngành có quy định khác",
+      "evidence_sha256": "dd25be5c028add30892cd37587fe16a94f753df59554c586eb3958ace0db18e8"
+    },
+    {
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "node_id": "0a036f8b-903e-5a57-bc84-da5f8e51cf8e",
+      "node_label": "Điều 6",
+      "chunk_id": "17d152a7-b206-58ee-ae05-fbac59a3b644",
+      "evidence_start": 8275,
+      "evidence_end": 8309,
+      "evidence_text": "quy định tại điểm b khoản 2 Điều 5",
+      "evidence_sha256": "b5107242bba53012b61d54d85d83c935c4719914961b83229137104c66fc13ce"
+    },
+    {
+      "vbpl_id": "132713",
+      "so_ky_hieu": "165/2018/NĐ-CP",
+      "node_id": "e0d5c752-389e-5ea7-8d85-064ef7d65a9f",
+      "node_label": "Điều 10",
+      "chunk_id": "bf15eadf-693c-58ae-ab7a-c70e2e026c49",
+      "evidence_start": 12227,
+      "evidence_end": 12246,
+      "evidence_text": "quy định tại Điều 5",
+      "evidence_sha256": "20a8907b13f2623101ae391c7d1ded1cf72257be5e6e3714ba1cb871c4847c16"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "chứng từ · dữ liệu",
+  "topic_keywords": [
+    "Chứng từ và dữ liệu",
+    "chứng từ · dữ liệu",
+    "dữ liệu",
+    "trừ trường hợp pháp luật chuyên ngành có quy định khác",
+    "không được làm ảnh hưởng đến tính toàn vẹn của các chứng từ điện tử chưa tiêu hủy",
+    "được phép tiêu hủy"
+  ]
+}

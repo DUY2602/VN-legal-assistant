@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_473","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp — Chương IV · Điều 39","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 39.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"08071a64-5219-5f0c-9f38-c03092ba0124","vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","label":"Điều 39","span_start_char":146774,"span_end_char":147038},{"node_id":"da8e08e9-7f82-5641-a63a-c05b486783e8","vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","label":"Điều 44","span_start_char":150790,"span_end_char":151003}],"key_entities":[],"summary_points":[{"vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","node_id":"08071a64-5219-5f0c-9f38-c03092ba0124","node_label":"Điều 39","chunk_id":"08071a64-5219-5f0c-9f38-c03092ba0124","evidence_start":146774,"evidence_end":146994,"evidence_text":"Điều 39. Công bố quyết định giải quyết khiếu nại\nQuyết định giải quyết khiếu nại được công bố trên Cổng thông tin điện tử của cơ quan giải quyết khiếu nại trong thời hạn 15 ngày và trên Công báo sở hữu công nghiệp trong ","evidence_sha256":"43d8b6f326a5baac5e9bf60dafcd84ea0f7f512d30dd6127775b1fa4456796c1"},{"vbpl_id":"164373","so_ky_hieu":"23/2023/TT-BKHCN","node_id":"da8e08e9-7f82-5641-a63a-c05b486783e8","node_label":"Điều 44","chunk_id":"da8e08e9-7f82-5641-a63a-c05b486783e8","evidence_start":150790,"evidence_end":151010,"evidence_text":"Điều 44. Dịch vụ tra cứu thông tin, cung cấp tư liệu\nCục Sở hữu trí tuệ tổ chức thực hiện dịch vụ tra cứu thông tin, cung cấp tư liệu cho tổ chức, cá nhân có nhu cầu quy định tại khoản 2 Điều 43 của Thông tư này.\nĐiều 45","evidence_sha256":"faa79df242c0014ad7c37402e2ae42718c5355084da813a8034d699d16acefcb"}]}
+{
+  "cluster_id": "cluster_coarse_473",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Dịch vụ tra cứu thông tin, cung cấp tư liệu",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Dịch vụ tra cứu thông tin, cung cấp tư liệu; thuộc văn bản về Một số điều của luật sở hữu trí tuệ và biện pháp thi hành nghị định số… (23/2023/TT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "08071a64-5219-5f0c-9f38-c03092ba0124",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 39",
+      "span_start_char": 146774,
+      "span_end_char": 147038
+    },
+    {
+      "node_id": "da8e08e9-7f82-5641-a63a-c05b486783e8",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 44",
+      "span_start_char": 150790,
+      "span_end_char": 151003
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "08071a64-5219-5f0c-9f38-c03092ba0124",
+      "node_label": "Điều 39",
+      "chunk_id": "08071a64-5219-5f0c-9f38-c03092ba0124",
+      "evidence_start": 146774,
+      "evidence_end": 146994,
+      "evidence_text": "Điều 39. Công bố quyết định giải quyết khiếu nại\nQuyết định giải quyết khiếu nại được công bố trên Cổng thông tin điện tử của cơ quan giải quyết khiếu nại trong thời hạn 15 ngày và trên Công báo sở hữu công nghiệp trong ",
+      "evidence_sha256": "43d8b6f326a5baac5e9bf60dafcd84ea0f7f512d30dd6127775b1fa4456796c1"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "da8e08e9-7f82-5641-a63a-c05b486783e8",
+      "node_label": "Điều 44",
+      "chunk_id": "da8e08e9-7f82-5641-a63a-c05b486783e8",
+      "evidence_start": 150790,
+      "evidence_end": 151010,
+      "evidence_text": "Điều 44. Dịch vụ tra cứu thông tin, cung cấp tư liệu\nCục Sở hữu trí tuệ tổ chức thực hiện dịch vụ tra cứu thông tin, cung cấp tư liệu cho tổ chức, cá nhân có nhu cầu quy định tại khoản 2 Điều 43 của Thông tư này.\nĐiều 45",
+      "evidence_sha256": "faa79df242c0014ad7c37402e2ae42718c5355084da813a8034d699d16acefcb"
+    }
+  ],
+  "source_topic_name": "Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp — Chương IV · Điều 39",
+  "topic_keywords": [
+    "Dịch vụ tra cứu thông tin, cung cấp tư liệu",
+    "Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp — Chương IV · Điều 39"
+  ]
+}

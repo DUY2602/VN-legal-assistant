@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_318","level":"shelf","parent_cluster_id":null,"topic_name":"giống cây trồng · trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ","naming_reason":"Cụm từ ‘giống cây trồng’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"79f7e633-2e03-5755-985a-ae5da5698930","vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","label":"Điều 22","span_start_char":40849,"span_end_char":41541},{"node_id":"90f41dbd-4947-5d05-a072-ef3f62c1c25f","vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","label":"Điều 26","span_start_char":48139,"span_end_char":49476},{"node_id":"38b154a0-2e35-5972-b600-496d30ce643b","vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","label":"Điều 37","span_start_char":63645,"span_end_char":64571}],"key_entities":[{"entity_id":"d31584bd-75db-5be1-b4e2-e296fdc45feb","canonical_name":"trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","node_id":"90f41dbd-4947-5d05-a072-ef3f62c1c25f","node_label":"Điều 26","chunk_id":"8e82e2d0-1adb-5472-8e34-b2406f6817e3","evidence_start":49427,"evidence_end":49474,"evidence_text":"trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ","evidence_sha256":"d46e03dc3ebdd7071613ef103276e37205961b08ff9556b75acd845fcf2128dd"},{"vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","node_id":"79f7e633-2e03-5755-985a-ae5da5698930","node_label":"Điều 22","chunk_id":"79f7e633-2e03-5755-985a-ae5da5698930","evidence_start":40849,"evidence_end":41069,"evidence_text":"Điều 22. Khung giá đền bù đối với việc bắt buộc chuyển giao quyền sử dụng giống cây trồng\nBộ Nông nghiệp và Phát triển nông thôn thực hiện thuê doanh nghiệp thẩm định giá thực hiện thẩm định giá đối với giống cây trồng b","evidence_sha256":"3e2a9a54d09c0aef034301071448d9b3b83b3f030168bf5653b7933fa0418fee"},{"vbpl_id":"164800","so_ky_hieu":"79/2023/NĐ-CP","node_id":"38b154a0-2e35-5972-b600-496d30ce643b","node_label":"Điều 37","chunk_id":"38b154a0-2e35-5972-b600-496d30ce643b","evidence_start":63645,"evidence_end":63865,"evidence_text":"Điều 37. Điều khoản chuyển tiếp\nĐơn đăng ký giống cây trồng đã được nộp cho cơ quan có thẩm quyền trước ngày Nghị định này có hiệu lực thi hành tiếp tục thực hiện theo quy định của văn bản pháp luật có hiệu lực tại thời ","evidence_sha256":"d41190fc278afbd50efa596a2c6c9b075b304ceb4b11edc530e7ad562ad0070e"}]}
+{
+  "cluster_id": "cluster_coarse_318",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đào tạo pháp luật về quyền đối với giống cây trồng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đào tạo pháp luật về quyền đối với giống cây trồng; văn bản nguồn: 79/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "79f7e633-2e03-5755-985a-ae5da5698930",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 40849,
+      "span_end_char": 41541
+    },
+    {
+      "node_id": "90f41dbd-4947-5d05-a072-ef3f62c1c25f",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 48139,
+      "span_end_char": 49476
+    },
+    {
+      "node_id": "38b154a0-2e35-5972-b600-496d30ce643b",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 63645,
+      "span_end_char": 64571
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d31584bd-75db-5be1-b4e2-e296fdc45feb",
+      "canonical_name": "trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "90f41dbd-4947-5d05-a072-ef3f62c1c25f",
+      "node_label": "Điều 26",
+      "chunk_id": "8e82e2d0-1adb-5472-8e34-b2406f6817e3",
+      "evidence_start": 49427,
+      "evidence_end": 49474,
+      "evidence_text": "trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ",
+      "evidence_sha256": "d46e03dc3ebdd7071613ef103276e37205961b08ff9556b75acd845fcf2128dd"
+    },
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "79f7e633-2e03-5755-985a-ae5da5698930",
+      "node_label": "Điều 22",
+      "chunk_id": "79f7e633-2e03-5755-985a-ae5da5698930",
+      "evidence_start": 40849,
+      "evidence_end": 41069,
+      "evidence_text": "Điều 22. Khung giá đền bù đối với việc bắt buộc chuyển giao quyền sử dụng giống cây trồng\nBộ Nông nghiệp và Phát triển nông thôn thực hiện thuê doanh nghiệp thẩm định giá thực hiện thẩm định giá đối với giống cây trồng b",
+      "evidence_sha256": "3e2a9a54d09c0aef034301071448d9b3b83b3f030168bf5653b7933fa0418fee"
+    },
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "38b154a0-2e35-5972-b600-496d30ce643b",
+      "node_label": "Điều 37",
+      "chunk_id": "38b154a0-2e35-5972-b600-496d30ce643b",
+      "evidence_start": 63645,
+      "evidence_end": 63865,
+      "evidence_text": "Điều 37. Điều khoản chuyển tiếp\nĐơn đăng ký giống cây trồng đã được nộp cho cơ quan có thẩm quyền trước ngày Nghị định này có hiệu lực thi hành tiếp tục thực hiện theo quy định của văn bản pháp luật có hiệu lực tại thời ",
+      "evidence_sha256": "d41190fc278afbd50efa596a2c6c9b075b304ceb4b11edc530e7ad562ad0070e"
+    }
+  ],
+  "source_topic_name": "giống cây trồng · trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ",
+  "topic_keywords": [
+    "Đào tạo pháp luật về quyền đối với giống cây trồng",
+    "giống cây trồng · trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ",
+    "trong thời hạn 30 ngày kể từ ngày cấp chứng chỉ"
+  ]
+}

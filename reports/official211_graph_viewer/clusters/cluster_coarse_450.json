@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_450","level":"shelf","parent_cluster_id":null,"topic_name":"thi hành · Điều 31","naming_reason":"Cụm từ ‘thi hành’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 31.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"c1aa314d-3e58-5fab-a315-6af0c5269600","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 31","span_start_char":31113,"span_end_char":31280},{"node_id":"0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 32","span_start_char":31280,"span_end_char":31441},{"node_id":"1814433c-d040-5dd9-9229-ee541f23335d","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 33","span_start_char":31441,"span_end_char":31708}],"key_entities":[],"summary_points":[{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"c1aa314d-3e58-5fab-a315-6af0c5269600","node_label":"Điều 31","chunk_id":"c1aa314d-3e58-5fab-a315-6af0c5269600","evidence_start":31113,"evidence_end":31333,"evidence_text":"Điều 31. Tổ chức thực hiện\nBộ Bưu chính, Viễn thông chủ trì, phối hợp với các cơ quan liên quan   ban hành các quy định chi tiết và hướng dẫn thực hiện Nghị định này.\nĐiều 32. Hiệu lực thi hành\nNghị định này có hiệu lực ","evidence_sha256":"45db82b59320d5e2ecd1e0bd8585591f9d57a49924e9621f31fe125bc9226234"},{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec","node_label":"Điều 32","chunk_id":"0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec","evidence_start":31280,"evidence_end":31500,"evidence_text":"Điều 32. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây trái với Nghị định này đều bãi bỏ.\nĐiều 33. Điều khoản thi hành\nCác Bộ trưởng, Thủ trưởng cơ q","evidence_sha256":"399275a7065407288d067cdbf91b9de0892c7085527eb2d1593b9af2047d613d"},{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"1814433c-d040-5dd9-9229-ee541f23335d","node_label":"Điều 33","chunk_id":"1814433c-d040-5dd9-9229-ee541f23335d","evidence_start":31441,"evidence_end":31661,"evidence_text":"Điều 33. Điều khoản thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.\nT","evidence_sha256":"b2cc725664c66488628b53ce35704f0a056282b036768b5af5856674ffdcfa4d"}]}
+{
+  "cluster_id": "cluster_coarse_450",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thực hiện một số điều của luật công nghệ thông tin về công nghiệp công…",
+  "naming_reason": "Rút từ tên văn bản nguồn: Thực hiện một số điều của luật công nghệ thông tin về công nghiệp công… (71/2007/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c1aa314d-3e58-5fab-a315-6af0c5269600",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 31",
+      "span_start_char": 31113,
+      "span_end_char": 31280
+    },
+    {
+      "node_id": "0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 32",
+      "span_start_char": 31280,
+      "span_end_char": 31441
+    },
+    {
+      "node_id": "1814433c-d040-5dd9-9229-ee541f23335d",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 31441,
+      "span_end_char": 31708
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "c1aa314d-3e58-5fab-a315-6af0c5269600",
+      "node_label": "Điều 31",
+      "chunk_id": "c1aa314d-3e58-5fab-a315-6af0c5269600",
+      "evidence_start": 31113,
+      "evidence_end": 31333,
+      "evidence_text": "Điều 31. Tổ chức thực hiện\nBộ Bưu chính, Viễn thông chủ trì, phối hợp với các cơ quan liên quan   ban hành các quy định chi tiết và hướng dẫn thực hiện Nghị định này.\nĐiều 32. Hiệu lực thi hành\nNghị định này có hiệu lực ",
+      "evidence_sha256": "45db82b59320d5e2ecd1e0bd8585591f9d57a49924e9621f31fe125bc9226234"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec",
+      "node_label": "Điều 32",
+      "chunk_id": "0bb77e6c-2c0b-5c84-a6f4-a52d913c6dec",
+      "evidence_start": 31280,
+      "evidence_end": 31500,
+      "evidence_text": "Điều 32. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây trái với Nghị định này đều bãi bỏ.\nĐiều 33. Điều khoản thi hành\nCác Bộ trưởng, Thủ trưởng cơ q",
+      "evidence_sha256": "399275a7065407288d067cdbf91b9de0892c7085527eb2d1593b9af2047d613d"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "1814433c-d040-5dd9-9229-ee541f23335d",
+      "node_label": "Điều 33",
+      "chunk_id": "1814433c-d040-5dd9-9229-ee541f23335d",
+      "evidence_start": 31441,
+      "evidence_end": 31661,
+      "evidence_text": "Điều 33. Điều khoản thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.\nT",
+      "evidence_sha256": "b2cc725664c66488628b53ce35704f0a056282b036768b5af5856674ffdcfa4d"
+    }
+  ],
+  "source_topic_name": "thi hành · Điều 31",
+  "topic_keywords": [
+    "Thực hiện một số điều của luật công nghệ thông tin về công nghiệp công…",
+    "thi hành · Điều 31"
+  ]
+}

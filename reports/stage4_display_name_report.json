@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-13T08:54:59.507953+00:00",
+  "units": 711,
+  "ordinary_shelves": 410,
+  "child_compartments": 299,
+  "overflow_parents": 2,
+  "renamed": 711,
+  "duplicate_names_after": 0,
+  "generic_one_word_after": 0,
+  "largest_leaf": 240,
+  "backlog_overlap": 0,
+  "structural_fingerprint_before_after": "e6f79eaa92365b865d8cb52a971d94a882df213116bdbe43e56b14255d018876",
+  "search_smoke_queries": 34,
+  "search_smoke_passed": 34,
+  "snapshot_gzip_bytes": 9423704,
+  "snapshot_gzip_sha256": "f5babf25918cd6800a61682681d4332031e7f13c3687eef920a7c0677664b77d",
+  "snapshot_payload_sha256": "871e0f00480ebb6ad42748dba93eddd505722f26dff396577ae31947858dc588",
+  "name_changes_csv": "reports/stage4_cluster_name_changes.csv",
+  "search_smoke_csv": "reports/stage4_name_search_smoke.csv",
+  "manual_review_status": "pending_group_review"
+}

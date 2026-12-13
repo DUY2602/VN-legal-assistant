@@ -1,1 +1,117 @@
-{"cluster_id":"cluster_coarse_118","level":"shelf","parent_cluster_id":null,"topic_name":"giám định · Mục II","naming_reason":"Cụm từ ‘giám định’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Mục II.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":8,"member_articles":[{"node_id":"5a113a77-2798-5208-af4a-a0f0b61fc379","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục I","span_start_char":1046,"span_end_char":1361},{"node_id":"0897baa0-69b3-557a-bee7-15fe8d96c7ad","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục II","span_start_char":1361,"span_end_char":1617},{"node_id":"e7672f49-94ac-55dc-a378-248a4cb47edc","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục III","span_start_char":8066,"span_end_char":8427},{"node_id":"38d872e3-0789-5be9-8fa7-61b955cb6f86","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục II","span_start_char":9668,"span_end_char":10570},{"node_id":"51f067f6-1f3a-54c4-bfa2-edf2216e05b6","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục I","span_start_char":12807,"span_end_char":13413},{"node_id":"514d609c-1aaa-5af0-aa1d-34b1d0e18142","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục III","span_start_char":14018,"span_end_char":14845},{"node_id":"a5537679-40f6-56f5-a1b8-2abde524a6d6","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục II","span_start_char":15892,"span_end_char":16316},{"node_id":"090e23de-d5f8-5336-b0e8-56fa0bc81c64","vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","label":"Mục III","span_start_char":16316,"span_end_char":16585}],"key_entities":[],"summary_points":[{"vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","node_id":"5a113a77-2798-5208-af4a-a0f0b61fc379","node_label":"Mục I","chunk_id":"5a113a77-2798-5208-af4a-a0f0b61fc379","evidence_start":1046,"evidence_end":1266,"evidence_text":"I. PHẠM VI ĐIỀU CHỈNH\nThông tư này hướng dẫn cụ thể về công tác Giám định công nghệ trong các Dự án đầu tưu tại Việt Nam (bao gồm cả đầu tư trực tiếp nước ngoài và đầu tư trong nước); công nghệ được chuyển giao theo các ","evidence_sha256":"2bdfd3df87028b2be3b8cb01ff8dfb835681f4ba735483814ffc8da808a64966"},{"vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","node_id":"0897baa0-69b3-557a-bee7-15fe8d96c7ad","node_label":"Mục II","chunk_id":"0897baa0-69b3-557a-bee7-15fe8d96c7ad","evidence_start":1361,"evidence_end":1581,"evidence_text":"II. ĐỐI TƯỢNG ÁP DỤNG\nThông tư này áp dụng đối với các tổ chức, cá nhân là Chủ đầu tư các Dự án đầu tư hoặc là các Bên tham gia Hợp đồng chuyển giao công nghệ, các tổ chức, cá nhân thực hiện dịch vụ Giám định công nghệ t","evidence_sha256":"2de4e4ff4054de8129d5d2fb8b1547c26f411b490d663f50b4855bc8ddf3078e"},{"vbpl_id":"15526","so_ky_hieu":"14/2006/TT-BKHCN","node_id":"e7672f49-94ac-55dc-a378-248a4cb47edc","node_label":"Mục III","chunk_id":"e7672f49-94ac-55dc-a378-248a4cb47edc","evidence_start":8066,"evidence_end":8286,"evidence_text":"III. Kết quả giám định\n1. Giám định định tính: đưa ra kết luận đạt hay không đạt so với yêu cầu dựa vào việc xử? lý thông tin qua Hồ sơ tài liệu.\n2. Giám định định lượng: kết quả thường là các chỉ tiêu cụ thể như công su","evidence_sha256":"3ce63b42e9716b8240a3054e17d1519c6a8ad8e3f7fb6e9c6549d4516898789a"}]}
+{
+  "cluster_id": "cluster_coarse_118",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giám định và mục ii",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: giám định; Mục II. Văn bản nguồn: 14/2006/TT-BKHCN.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "5a113a77-2798-5208-af4a-a0f0b61fc379",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục I",
+      "span_start_char": 1046,
+      "span_end_char": 1361
+    },
+    {
+      "node_id": "0897baa0-69b3-557a-bee7-15fe8d96c7ad",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục II",
+      "span_start_char": 1361,
+      "span_end_char": 1617
+    },
+    {
+      "node_id": "e7672f49-94ac-55dc-a378-248a4cb47edc",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục III",
+      "span_start_char": 8066,
+      "span_end_char": 8427
+    },
+    {
+      "node_id": "38d872e3-0789-5be9-8fa7-61b955cb6f86",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục II",
+      "span_start_char": 9668,
+      "span_end_char": 10570
+    },
+    {
+      "node_id": "51f067f6-1f3a-54c4-bfa2-edf2216e05b6",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục I",
+      "span_start_char": 12807,
+      "span_end_char": 13413
+    },
+    {
+      "node_id": "514d609c-1aaa-5af0-aa1d-34b1d0e18142",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục III",
+      "span_start_char": 14018,
+      "span_end_char": 14845
+    },
+    {
+      "node_id": "a5537679-40f6-56f5-a1b8-2abde524a6d6",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục II",
+      "span_start_char": 15892,
+      "span_end_char": 16316
+    },
+    {
+      "node_id": "090e23de-d5f8-5336-b0e8-56fa0bc81c64",
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "label": "Mục III",
+      "span_start_char": 16316,
+      "span_end_char": 16585
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "node_id": "5a113a77-2798-5208-af4a-a0f0b61fc379",
+      "node_label": "Mục I",
+      "chunk_id": "5a113a77-2798-5208-af4a-a0f0b61fc379",
+      "evidence_start": 1046,
+      "evidence_end": 1266,
+      "evidence_text": "I. PHẠM VI ĐIỀU CHỈNH\nThông tư này hướng dẫn cụ thể về công tác Giám định công nghệ trong các Dự án đầu tưu tại Việt Nam (bao gồm cả đầu tư trực tiếp nước ngoài và đầu tư trong nước); công nghệ được chuyển giao theo các ",
+      "evidence_sha256": "2bdfd3df87028b2be3b8cb01ff8dfb835681f4ba735483814ffc8da808a64966"
+    },
+    {
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "node_id": "0897baa0-69b3-557a-bee7-15fe8d96c7ad",
+      "node_label": "Mục II",
+      "chunk_id": "0897baa0-69b3-557a-bee7-15fe8d96c7ad",
+      "evidence_start": 1361,
+      "evidence_end": 1581,
+      "evidence_text": "II. ĐỐI TƯỢNG ÁP DỤNG\nThông tư này áp dụng đối với các tổ chức, cá nhân là Chủ đầu tư các Dự án đầu tư hoặc là các Bên tham gia Hợp đồng chuyển giao công nghệ, các tổ chức, cá nhân thực hiện dịch vụ Giám định công nghệ t",
+      "evidence_sha256": "2de4e4ff4054de8129d5d2fb8b1547c26f411b490d663f50b4855bc8ddf3078e"
+    },
+    {
+      "vbpl_id": "15526",
+      "so_ky_hieu": "14/2006/TT-BKHCN",
+      "node_id": "e7672f49-94ac-55dc-a378-248a4cb47edc",
+      "node_label": "Mục III",
+      "chunk_id": "e7672f49-94ac-55dc-a378-248a4cb47edc",
+      "evidence_start": 8066,
+      "evidence_end": 8286,
+      "evidence_text": "III. Kết quả giám định\n1. Giám định định tính: đưa ra kết luận đạt hay không đạt so với yêu cầu dựa vào việc xử? lý thông tin qua Hồ sơ tài liệu.\n2. Giám định định lượng: kết quả thường là các chỉ tiêu cụ thể như công su",
+      "evidence_sha256": "3ce63b42e9716b8240a3054e17d1519c6a8ad8e3f7fb6e9c6549d4516898789a"
+    }
+  ],
+  "source_topic_name": "giám định · Mục II",
+  "topic_keywords": [
+    "Giám định và mục ii",
+    "giám định · Mục II"
+  ]
+}

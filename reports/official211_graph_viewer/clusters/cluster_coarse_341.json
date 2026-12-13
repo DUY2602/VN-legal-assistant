@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_341","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương I · Điều 2","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 2.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"584a5f6d-d5df-5186-aa92-609bfadd0ac7","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 2","span_start_char":1309,"span_end_char":1754},{"node_id":"d66f38fa-c981-52fa-a031-c1100f72fddc","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 3","span_start_char":1754,"span_end_char":1889},{"node_id":"483b29ee-8796-5584-bd23-7d4041370dcf","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 4","span_start_char":1889,"span_end_char":2217}],"key_entities":[],"summary_points":[{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"584a5f6d-d5df-5186-aa92-609bfadd0ac7","node_label":"Điều 2","chunk_id":"b5f786a2-3338-5035-87cc-d680e37ed375","evidence_start":1383,"evidence_end":1411,"evidence_text":"quy định tại Khoản 1 Điều 28","evidence_sha256":"4fd16464b5fad2030bbff07740fe4e0820f3e700a108daae3309d928e9ad04f9"},{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"d66f38fa-c981-52fa-a031-c1100f72fddc","node_label":"Điều 3","chunk_id":"d66f38fa-c981-52fa-a031-c1100f72fddc","evidence_start":1754,"evidence_end":1974,"evidence_text":"Điều 3. Thời hiệu xử phạt\nThời hiệu xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ là 01 năm.\nĐiều 4. Mức phạt tiền\n1. Mức phạt tiền tối đa trong hoạt động khoa học và công nghệ, ","evidence_sha256":"2f8303017f7d4343ca5399c6fd3175e662267ff2e35489cce2c63ebc60cf49e7"},{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"483b29ee-8796-5584-bd23-7d4041370dcf","node_label":"Điều 4","chunk_id":"483b29ee-8796-5584-bd23-7d4041370dcf","evidence_start":1889,"evidence_end":2109,"evidence_text":"Điều 4. Mức phạt tiền\n1. Mức phạt tiền tối đa trong hoạt động khoa học và công nghệ, chuyển giao công nghệ đối với cá nhân vi phạm là 50.000.000 đồng, đối với tổ chức vi phạm là 100.000.000 đồng.\n2. Đối với cùng một hành","evidence_sha256":"3f1de5d80222f0ae3174ea4a2c0b611a1623636cf387fa02b4ab85bd12a8eedd"}]}
+{
+  "cluster_id": "cluster_coarse_341",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thời hiệu xử phạt",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thời hiệu xử phạt; thuộc văn bản về Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển… (64/2013/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "584a5f6d-d5df-5186-aa92-609bfadd0ac7",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1309,
+      "span_end_char": 1754
+    },
+    {
+      "node_id": "d66f38fa-c981-52fa-a031-c1100f72fddc",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1754,
+      "span_end_char": 1889
+    },
+    {
+      "node_id": "483b29ee-8796-5584-bd23-7d4041370dcf",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 1889,
+      "span_end_char": 2217
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "584a5f6d-d5df-5186-aa92-609bfadd0ac7",
+      "node_label": "Điều 2",
+      "chunk_id": "b5f786a2-3338-5035-87cc-d680e37ed375",
+      "evidence_start": 1383,
+      "evidence_end": 1411,
+      "evidence_text": "quy định tại Khoản 1 Điều 28",
+      "evidence_sha256": "4fd16464b5fad2030bbff07740fe4e0820f3e700a108daae3309d928e9ad04f9"
+    },
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "d66f38fa-c981-52fa-a031-c1100f72fddc",
+      "node_label": "Điều 3",
+      "chunk_id": "d66f38fa-c981-52fa-a031-c1100f72fddc",
+      "evidence_start": 1754,
+      "evidence_end": 1974,
+      "evidence_text": "Điều 3. Thời hiệu xử phạt\nThời hiệu xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ là 01 năm.\nĐiều 4. Mức phạt tiền\n1. Mức phạt tiền tối đa trong hoạt động khoa học và công nghệ, ",
+      "evidence_sha256": "2f8303017f7d4343ca5399c6fd3175e662267ff2e35489cce2c63ebc60cf49e7"
+    },
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "483b29ee-8796-5584-bd23-7d4041370dcf",
+      "node_label": "Điều 4",
+      "chunk_id": "483b29ee-8796-5584-bd23-7d4041370dcf",
+      "evidence_start": 1889,
+      "evidence_end": 2109,
+      "evidence_text": "Điều 4. Mức phạt tiền\n1. Mức phạt tiền tối đa trong hoạt động khoa học và công nghệ, chuyển giao công nghệ đối với cá nhân vi phạm là 50.000.000 đồng, đối với tổ chức vi phạm là 100.000.000 đồng.\n2. Đối với cùng một hành",
+      "evidence_sha256": "3f1de5d80222f0ae3174ea4a2c0b611a1623636cf387fa02b4ab85bd12a8eedd"
+    }
+  ],
+  "source_topic_name": "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương I · Điều 2",
+  "topic_keywords": [
+    "Thời hiệu xử phạt",
+    "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương I · Điều 2"
+  ]
+}

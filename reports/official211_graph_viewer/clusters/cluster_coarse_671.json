@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_671","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 169/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng chuyển giao công nghệ — Nội dung cùng văn bản · Điều 3","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 3.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"21175eb8-b7ab-5c75-98da-1eb28d038b28","vbpl_id":"118373","so_ky_hieu":"169/2016/TT-BTC","label":"Điều 3","span_start_char":2454,"span_end_char":2862}],"key_entities":[],"summary_points":[{"vbpl_id":"118373","so_ky_hieu":"169/2016/TT-BTC","node_id":"21175eb8-b7ab-5c75-98da-1eb28d038b28","node_label":"Điều 3","chunk_id":"21175eb8-b7ab-5c75-98da-1eb28d038b28","evidence_start":2454,"evidence_end":2674,"evidence_text":"Điều 3. Tổ chức thu phí\nCơ quan quản lý nhà nước có thẩm quyền thẩm định hợp đồng chuyển giao công nghệ theo quy định tại Nghị định số 133/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn","evidence_sha256":"d005b21cf885f91b77a057a9e3fabce5fd35b746c75b39e05a633283e5c4cb9a"}]}
+{
+  "cluster_id": "cluster_coarse_671",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tổ chức thu phí — 169/2016/tt-btc, điều 3",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Tổ chức thu phí; thuộc văn bản về Mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng… (169/2016/TT-BTC). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 169/2016/TT-BTC, Điều 3.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "21175eb8-b7ab-5c75-98da-1eb28d038b28",
+      "vbpl_id": "118373",
+      "so_ky_hieu": "169/2016/TT-BTC",
+      "label": "Điều 3",
+      "span_start_char": 2454,
+      "span_end_char": 2862
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "118373",
+      "so_ky_hieu": "169/2016/TT-BTC",
+      "node_id": "21175eb8-b7ab-5c75-98da-1eb28d038b28",
+      "node_label": "Điều 3",
+      "chunk_id": "21175eb8-b7ab-5c75-98da-1eb28d038b28",
+      "evidence_start": 2454,
+      "evidence_end": 2674,
+      "evidence_text": "Điều 3. Tổ chức thu phí\nCơ quan quản lý nhà nước có thẩm quyền thẩm định hợp đồng chuyển giao công nghệ theo quy định tại Nghị định số 133/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn",
+      "evidence_sha256": "d005b21cf885f91b77a057a9e3fabce5fd35b746c75b39e05a633283e5c4cb9a"
+    }
+  ],
+  "source_topic_name": "Thông tư số 169/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng chuyển giao công nghệ — Nội dung cùng văn bản · Điều 3",
+  "topic_keywords": [
+    "Tổ chức thu phí — 169/2016/tt-btc, điều 3",
+    "Thông tư số 169/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng chuyển giao công nghệ — Nội dung cùng văn bản · Điều 3"
+  ]
+}

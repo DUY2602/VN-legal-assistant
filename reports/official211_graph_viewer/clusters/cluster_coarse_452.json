@@ -1,1 +1,92 @@
-{"cluster_id":"cluster_coarse_452","level":"shelf","parent_cluster_id":null,"topic_name":"từ điện tử · không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t","naming_reason":"Cụm từ ‘từ điện tử’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf","vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","label":"Điều 6","span_start_char":3313,"span_end_char":3501},{"node_id":"72f3a630-601d-5248-a279-ed608d043ff8","vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","label":"Điều 9","span_start_char":5140,"span_end_char":6246},{"node_id":"c70085d2-bf67-5345-a9f6-208895c02e06","vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","label":"Điều 10","span_start_char":6246,"span_end_char":6594}],"key_entities":[{"entity_id":"0a6725e1-37ed-521c-8ce9-a86b7eb72e5a","canonical_name":"không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"a04f7ef7-7937-5602-ba0c-e8bac463ea0b","canonical_name":"Nghiêm cấm mọi hình thức thâm nhập, khai thác, sao chép, sửa chữa hoặc sử dụng ch","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","node_id":"72f3a630-601d-5248-a279-ed608d043ff8","node_label":"Điều 9","chunk_id":"a558505f-b40c-5dec-a790-3d6c5dd681c6","evidence_start":5962,"evidence_end":6043,"evidence_text":"không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t","evidence_sha256":"94e2b50edbd42099b1f527668e2e8f4397029d734613e87d6e96cafea36e723d"},{"vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","node_id":"6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf","node_label":"Điều 6","chunk_id":"6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf","evidence_start":3313,"evidence_end":3533,"evidence_text":"Điều 6. Mã hóa chứng từ điện tử\nTổ chức, cá nhân được lựa chọn áp dụng hình thức, công cụ mã hóa chứng từ điện tử. Việc mã hóa chứng từ điện tử được thực hiện theo quy định của pháp luật.\nĐiều 7. Chuyển từ chứng từ điện ","evidence_sha256":"0ee4cda369d1521e7ec7aaea39778461478121687fd10cb03fda55f4025a5e60"},{"vbpl_id":"14644","so_ky_hieu":"27/2007/NĐ-CP","node_id":"c70085d2-bf67-5345-a9f6-208895c02e06","node_label":"Điều 10","chunk_id":"c70085d2-bf67-5345-a9f6-208895c02e06","evidence_start":6246,"evidence_end":6466,"evidence_text":"Điều 10. Sử dụng hệ thống thông tin tự động\n1. Chứng từ điện tử được gửi, nhận và xử lý giữa cá nhân với hệ thống thông tin tự động hoặc giữa các hệ thống thông tin tự động với nhau không bị phủ nhận giá trị pháp lý.\n2. ","evidence_sha256":"e65e464968c67c9df115fed9f926ac2978e453f465b111386e83f62d9df00ac2"}]}
+{
+  "cluster_id": "cluster_coarse_452",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Về giao dịch điện tử trong hoạt động tài chính — 27/2007/NĐ-CP, điều 6, 9, 10",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 27/2007/NĐ-CP; thành viên gồm Sử dụng hệ thống thông tin tự động trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 27/2007/NĐ-CP, Điều 6, 9, 10.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf",
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 3313,
+      "span_end_char": 3501
+    },
+    {
+      "node_id": "72f3a630-601d-5248-a279-ed608d043ff8",
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 5140,
+      "span_end_char": 6246
+    },
+    {
+      "node_id": "c70085d2-bf67-5345-a9f6-208895c02e06",
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 6246,
+      "span_end_char": 6594
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "0a6725e1-37ed-521c-8ce9-a86b7eb72e5a",
+      "canonical_name": "không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a04f7ef7-7937-5602-ba0c-e8bac463ea0b",
+      "canonical_name": "Nghiêm cấm mọi hình thức thâm nhập, khai thác, sao chép, sửa chữa hoặc sử dụng ch",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "node_id": "72f3a630-601d-5248-a279-ed608d043ff8",
+      "node_label": "Điều 9",
+      "chunk_id": "a558505f-b40c-5dec-a790-3d6c5dd681c6",
+      "evidence_start": 5962,
+      "evidence_end": 6043,
+      "evidence_text": "không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t",
+      "evidence_sha256": "94e2b50edbd42099b1f527668e2e8f4397029d734613e87d6e96cafea36e723d"
+    },
+    {
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "node_id": "6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf",
+      "node_label": "Điều 6",
+      "chunk_id": "6c9df42f-5e3a-554c-a04c-f6bbc66a3bcf",
+      "evidence_start": 3313,
+      "evidence_end": 3533,
+      "evidence_text": "Điều 6. Mã hóa chứng từ điện tử\nTổ chức, cá nhân được lựa chọn áp dụng hình thức, công cụ mã hóa chứng từ điện tử. Việc mã hóa chứng từ điện tử được thực hiện theo quy định của pháp luật.\nĐiều 7. Chuyển từ chứng từ điện ",
+      "evidence_sha256": "0ee4cda369d1521e7ec7aaea39778461478121687fd10cb03fda55f4025a5e60"
+    },
+    {
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "node_id": "c70085d2-bf67-5345-a9f6-208895c02e06",
+      "node_label": "Điều 10",
+      "chunk_id": "c70085d2-bf67-5345-a9f6-208895c02e06",
+      "evidence_start": 6246,
+      "evidence_end": 6466,
+      "evidence_text": "Điều 10. Sử dụng hệ thống thông tin tự động\n1. Chứng từ điện tử được gửi, nhận và xử lý giữa cá nhân với hệ thống thông tin tự động hoặc giữa các hệ thống thông tin tự động với nhau không bị phủ nhận giá trị pháp lý.\n2. ",
+      "evidence_sha256": "e65e464968c67c9df115fed9f926ac2978e453f465b111386e83f62d9df00ac2"
+    }
+  ],
+  "source_topic_name": "từ điện tử · không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t",
+  "topic_keywords": [
+    "Về giao dịch điện tử trong hoạt động tài chính — 27/2007/NĐ-CP, điều 6, 9, 10",
+    "từ điện tử · không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t",
+    "không được phép khai thác, sử dụng, sửa đổi chứng từ điện tử này trong hệ thống t",
+    "Nghiêm cấm mọi hình thức thâm nhập, khai thác, sao chép, sửa chữa hoặc sử dụng ch"
+  ]
+}

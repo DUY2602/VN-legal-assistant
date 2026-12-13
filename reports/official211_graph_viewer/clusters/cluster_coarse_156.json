@@ -1,1 +1,153 @@
-{"cluster_id":"cluster_coarse_156","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"công nghệ số · dữ liệu","naming_reason":"Cụm từ ‘công nghệ số’ lặp trong tiêu đề Điều của 7 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":7,"member_articles":[{"node_id":"c87d0055-5c12-554e-8a01-8827682484c5","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 21","span_start_char":23807,"span_end_char":25082},{"node_id":"f889c614-a724-57ef-967c-e1bd903d7249","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 25","span_start_char":30095,"span_end_char":31357},{"node_id":"841a8a9e-3365-5102-96f6-0f6bafa89fcd","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 26","span_start_char":31415,"span_end_char":31969},{"node_id":"882e8acb-e816-5695-a8b3-31eb116683e4","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 27","span_start_char":31969,"span_end_char":32616},{"node_id":"a2ad648a-49cd-5af5-8714-eac189a9da54","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 28","span_start_char":32683,"span_end_char":34743},{"node_id":"0343d146-2a95-53f6-aa4c-f22a0a00c6b6","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 34","span_start_char":39804,"span_end_char":42248},{"node_id":"cb8c8790-047e-589b-b56c-52e1476097c8","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 35","span_start_char":42248,"span_end_char":43903}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":35},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":9},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":4},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":3},{"entity_id":"1b238caf-7d8d-5a11-8e24-eda542dfdf8f","canonical_name":"không được áp đặt, gây trở ngại thương mại, kỹ thuật và biện pháp khác nhằm ngăn","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"3e51d8ad-5cf1-5c8b-ac66-cf4313953135","canonical_name":"có trách nhiệm hướng dẫn việc áp dụng tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về bảo đảm c","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"cb8c8790-047e-589b-b56c-52e1476097c8","node_label":"Điều 35","chunk_id":"2af8953a-c9e8-5a3e-9d39-50fc0eef286b","evidence_start":43683,"evidence_end":43707,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"0343d146-2a95-53f6-aa4c-f22a0a00c6b6","node_label":"Điều 34","chunk_id":"defe8f3a-fa4a-54fc-8935-77b3cc10ddbb","evidence_start":42213,"evidence_end":42233,"evidence_text":"quy định tại Điều 11","evidence_sha256":"6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"882e8acb-e816-5695-a8b3-31eb116683e4","node_label":"Điều 27","chunk_id":"e46f25a0-487e-5a45-bf39-eea814f116c2","evidence_start":32409,"evidence_end":32433,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_156",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Công nghệ số và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: công nghệ số; dữ liệu. Văn bản nguồn: 71/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "c87d0055-5c12-554e-8a01-8827682484c5",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 21",
+      "span_start_char": 23807,
+      "span_end_char": 25082
+    },
+    {
+      "node_id": "f889c614-a724-57ef-967c-e1bd903d7249",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 25",
+      "span_start_char": 30095,
+      "span_end_char": 31357
+    },
+    {
+      "node_id": "841a8a9e-3365-5102-96f6-0f6bafa89fcd",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 26",
+      "span_start_char": 31415,
+      "span_end_char": 31969
+    },
+    {
+      "node_id": "882e8acb-e816-5695-a8b3-31eb116683e4",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 27",
+      "span_start_char": 31969,
+      "span_end_char": 32616
+    },
+    {
+      "node_id": "a2ad648a-49cd-5af5-8714-eac189a9da54",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 28",
+      "span_start_char": 32683,
+      "span_end_char": 34743
+    },
+    {
+      "node_id": "0343d146-2a95-53f6-aa4c-f22a0a00c6b6",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 34",
+      "span_start_char": 39804,
+      "span_end_char": 42248
+    },
+    {
+      "node_id": "cb8c8790-047e-589b-b56c-52e1476097c8",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 35",
+      "span_start_char": 42248,
+      "span_end_char": 43903
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 35
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1b238caf-7d8d-5a11-8e24-eda542dfdf8f",
+      "canonical_name": "không được áp đặt, gây trở ngại thương mại, kỹ thuật và biện pháp khác nhằm ngăn",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3e51d8ad-5cf1-5c8b-ac66-cf4313953135",
+      "canonical_name": "có trách nhiệm hướng dẫn việc áp dụng tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về bảo đảm c",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "cb8c8790-047e-589b-b56c-52e1476097c8",
+      "node_label": "Điều 35",
+      "chunk_id": "2af8953a-c9e8-5a3e-9d39-50fc0eef286b",
+      "evidence_start": 43683,
+      "evidence_end": 43707,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "0343d146-2a95-53f6-aa4c-f22a0a00c6b6",
+      "node_label": "Điều 34",
+      "chunk_id": "defe8f3a-fa4a-54fc-8935-77b3cc10ddbb",
+      "evidence_start": 42213,
+      "evidence_end": 42233,
+      "evidence_text": "quy định tại Điều 11",
+      "evidence_sha256": "6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "882e8acb-e816-5695-a8b3-31eb116683e4",
+      "node_label": "Điều 27",
+      "chunk_id": "e46f25a0-487e-5a45-bf39-eea814f116c2",
+      "evidence_start": 32409,
+      "evidence_end": 32433,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "công nghệ số · dữ liệu",
+  "topic_keywords": [
+    "Công nghệ số và dữ liệu",
+    "công nghệ số · dữ liệu",
+    "dữ liệu",
+    "Doanh nghiệp",
+    "Bộ Khoa học và Công nghệ",
+    "CHÍNH PHỦ",
+    "không được áp đặt, gây trở ngại thương mại, kỹ thuật và biện pháp khác nhằm ngăn",
+    "có trách nhiệm hướng dẫn việc áp dụng tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về bảo đảm c"
+  ]
+}

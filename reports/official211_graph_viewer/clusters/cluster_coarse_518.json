@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_518","level":"shelf","parent_cluster_id":null,"topic_name":"nhận hợp quy · được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng","naming_reason":"Cụm từ ‘nhận hợp quy’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"55e88a63-0382-5bc3-ab86-ba9a3039a031","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 11","span_start_char":9006,"span_end_char":9353},{"node_id":"d99f3b9b-0c9a-584e-812d-2e65983e0887","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 12","span_start_char":9353,"span_end_char":9787}],"key_entities":[{"entity_id":"3d4b52c1-4b45-50f4-a8c5-77674275f44c","canonical_name":"được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"d99f3b9b-0c9a-584e-812d-2e65983e0887","node_label":"Điều 12","chunk_id":"63fe5f8f-6677-57f8-aedf-7170c6e511bf","evidence_start":9650,"evidence_end":9717,"evidence_text":"được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng","evidence_sha256":"ba7b4d5e3762914e8b81dace4f27574069903438cc006e57713651335c891270"},{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"55e88a63-0382-5bc3-ab86-ba9a3039a031","node_label":"Điều 11","chunk_id":"55e88a63-0382-5bc3-ab86-ba9a3039a031","evidence_start":9006,"evidence_end":9226,"evidence_text":"Điều 11. Phương thức chứng nhận hợp quy\n1. Phương thức chứng nhận hợp quy cho các sản phẩm phù hợp với quy định quản lý tại quy chuẩn kỹ thuật tương ứng.\n2. Cục Viễn thông hướng dẫn chi tiết việc áp dụng phương thức chứn","evidence_sha256":"3b12f263783fd253e93327af2851b4a5fed19ac69eb3bffee988b1d7153993c4"}]}
+{
+  "cluster_id": "cluster_coarse_518",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phương thức chứng nhận hợp quy",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phương thức chứng nhận hợp quy; văn bản nguồn: 30/2011/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "55e88a63-0382-5bc3-ab86-ba9a3039a031",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 11",
+      "span_start_char": 9006,
+      "span_end_char": 9353
+    },
+    {
+      "node_id": "d99f3b9b-0c9a-584e-812d-2e65983e0887",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 12",
+      "span_start_char": 9353,
+      "span_end_char": 9787
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3d4b52c1-4b45-50f4-a8c5-77674275f44c",
+      "canonical_name": "được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "d99f3b9b-0c9a-584e-812d-2e65983e0887",
+      "node_label": "Điều 12",
+      "chunk_id": "63fe5f8f-6677-57f8-aedf-7170c6e511bf",
+      "evidence_start": 9650,
+      "evidence_end": 9717,
+      "evidence_text": "được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng",
+      "evidence_sha256": "ba7b4d5e3762914e8b81dace4f27574069903438cc006e57713651335c891270"
+    },
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "55e88a63-0382-5bc3-ab86-ba9a3039a031",
+      "node_label": "Điều 11",
+      "chunk_id": "55e88a63-0382-5bc3-ab86-ba9a3039a031",
+      "evidence_start": 9006,
+      "evidence_end": 9226,
+      "evidence_text": "Điều 11. Phương thức chứng nhận hợp quy\n1. Phương thức chứng nhận hợp quy cho các sản phẩm phù hợp với quy định quản lý tại quy chuẩn kỹ thuật tương ứng.\n2. Cục Viễn thông hướng dẫn chi tiết việc áp dụng phương thức chứn",
+      "evidence_sha256": "3b12f263783fd253e93327af2851b4a5fed19ac69eb3bffee988b1d7153993c4"
+    }
+  ],
+  "source_topic_name": "nhận hợp quy · được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng",
+  "topic_keywords": [
+    "Phương thức chứng nhận hợp quy",
+    "nhận hợp quy · được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng",
+    "được phép cung cấp sản phẩm ra thị trường không hạn chế về số lượng"
+  ]
+}

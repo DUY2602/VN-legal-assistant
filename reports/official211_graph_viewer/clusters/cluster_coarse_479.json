@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_479","level":"shelf","parent_cluster_id":null,"topic_name":"khẩn cấp tạm · Điều 207","naming_reason":"Cụm từ ‘khẩn cấp tạm’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 207.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"4ccf8e06-0e8c-569f-9087-f8c55a37218c","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 207","span_start_char":188269,"span_end_char":188703},{"node_id":"b24e71c7-329f-53c9-a199-4af5e8957e34","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 210","span_start_char":190323,"span_end_char":190528}],"key_entities":[],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"4ccf8e06-0e8c-569f-9087-f8c55a37218c","node_label":"Điều 207","chunk_id":"4ccf8e06-0e8c-569f-9087-f8c55a37218c","evidence_start":188269,"evidence_end":188489,"evidence_text":"Điều 207. Các biện pháp khẩn cấp tạm thời\n1. Các biện pháp khẩn cấp tạm thời sau đây được áp dụng đối với hàng hoá bị nghi ngờ xâm phạm quyền sở hữu trí tuệ, nguyên liệu, vật liệu, phương tiện sản xuất, kinh doanh hàng h","evidence_sha256":"37af992ceda375864304e8bed8869214c78ce3cd48d656040b080da25a14f54b"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"b24e71c7-329f-53c9-a199-4af5e8957e34","node_label":"Điều 210","chunk_id":"b24e71c7-329f-53c9-a199-4af5e8957e34","evidence_start":190323,"evidence_end":190543,"evidence_text":"Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời\nThẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định tại Chương VIII, Phần thứ nhất của Bộ luật tố tụng dân sự.\nChương XVIII\nXỬ","evidence_sha256":"0305b1abde8cbca21366d8615ac946893bca20a3a9f51294e205f89a37084327"}]}
+{
+  "cluster_id": "cluster_coarse_479",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Các biện pháp khẩn cấp tạm thời",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Các biện pháp khẩn cấp tạm thời; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4ccf8e06-0e8c-569f-9087-f8c55a37218c",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 207",
+      "span_start_char": 188269,
+      "span_end_char": 188703
+    },
+    {
+      "node_id": "b24e71c7-329f-53c9-a199-4af5e8957e34",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 210",
+      "span_start_char": 190323,
+      "span_end_char": 190528
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "4ccf8e06-0e8c-569f-9087-f8c55a37218c",
+      "node_label": "Điều 207",
+      "chunk_id": "4ccf8e06-0e8c-569f-9087-f8c55a37218c",
+      "evidence_start": 188269,
+      "evidence_end": 188489,
+      "evidence_text": "Điều 207. Các biện pháp khẩn cấp tạm thời\n1. Các biện pháp khẩn cấp tạm thời sau đây được áp dụng đối với hàng hoá bị nghi ngờ xâm phạm quyền sở hữu trí tuệ, nguyên liệu, vật liệu, phương tiện sản xuất, kinh doanh hàng h",
+      "evidence_sha256": "37af992ceda375864304e8bed8869214c78ce3cd48d656040b080da25a14f54b"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "b24e71c7-329f-53c9-a199-4af5e8957e34",
+      "node_label": "Điều 210",
+      "chunk_id": "b24e71c7-329f-53c9-a199-4af5e8957e34",
+      "evidence_start": 190323,
+      "evidence_end": 190543,
+      "evidence_text": "Điều 210. Thẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời\nThẩm quyền, thủ tục áp dụng biện pháp khẩn cấp tạm thời thực hiện theo quy định tại Chương VIII, Phần thứ nhất của Bộ luật tố tụng dân sự.\nChương XVIII\nXỬ",
+      "evidence_sha256": "0305b1abde8cbca21366d8615ac946893bca20a3a9f51294e205f89a37084327"
+    }
+  ],
+  "source_topic_name": "khẩn cấp tạm · Điều 207",
+  "topic_keywords": [
+    "Các biện pháp khẩn cấp tạm thời",
+    "khẩn cấp tạm · Điều 207"
+  ]
+}

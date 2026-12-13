@@ -1,1 +1,107 @@
-{"cluster_id":"cluster_coarse_409","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"công nghiệp · Doanh nghiệp","naming_reason":"Cụm từ ‘công nghiệp’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"9c966cd9-2d7d-5da4-8a37-686f0c294e49","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 25","span_start_char":26105,"span_end_char":26918},{"node_id":"720996c2-c809-5a47-84c7-9f99d9c201da","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 28","span_start_char":29113,"span_end_char":29962},{"node_id":"8ba39b0d-092c-5a83-a2b3-bc65233d00de","vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","label":"Điều 30","span_start_char":30502,"span_end_char":31084}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":5},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":4},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":4},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"720996c2-c809-5a47-84c7-9f99d9c201da","node_label":"Điều 28","chunk_id":"e8db8cad-e046-5e36-b5da-10d28f851558","evidence_start":29213,"evidence_end":29222,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"9c966cd9-2d7d-5da4-8a37-686f0c294e49","node_label":"Điều 25","chunk_id":"6bf2ccd8-ce9f-5f20-a826-fd5b1fab191b","evidence_start":26336,"evidence_end":26382,"evidence_text":"hướng dẫn thi hành một số điều của Luật Đầu tư","evidence_sha256":"fa169b7c95f6bcc6c8bacb14db145c37dc8f8f25789a8223533e3452491e4f46"},{"vbpl_id":"14363","so_ky_hieu":"71/2007/NĐ-CP","node_id":"8ba39b0d-092c-5a83-a2b3-bc65233d00de","node_label":"Điều 30","chunk_id":"c97e16b9-b923-50cd-9451-cb1198aeb21a","evidence_start":31038,"evidence_end":31050,"evidence_text":"doanh nghiệp","evidence_sha256":"fd30e861c3ebe41a097c9a9976a01deef6c14030a0563aa330715ce94f0a996b"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_409",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Công nghiệp và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: công nghiệp; Doanh nghiệp. Văn bản nguồn: 71/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "9c966cd9-2d7d-5da4-8a37-686f0c294e49",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 26105,
+      "span_end_char": 26918
+    },
+    {
+      "node_id": "720996c2-c809-5a47-84c7-9f99d9c201da",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 29113,
+      "span_end_char": 29962
+    },
+    {
+      "node_id": "8ba39b0d-092c-5a83-a2b3-bc65233d00de",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 30502,
+      "span_end_char": 31084
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "720996c2-c809-5a47-84c7-9f99d9c201da",
+      "node_label": "Điều 28",
+      "chunk_id": "e8db8cad-e046-5e36-b5da-10d28f851558",
+      "evidence_start": 29213,
+      "evidence_end": 29222,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "9c966cd9-2d7d-5da4-8a37-686f0c294e49",
+      "node_label": "Điều 25",
+      "chunk_id": "6bf2ccd8-ce9f-5f20-a826-fd5b1fab191b",
+      "evidence_start": 26336,
+      "evidence_end": 26382,
+      "evidence_text": "hướng dẫn thi hành một số điều của Luật Đầu tư",
+      "evidence_sha256": "fa169b7c95f6bcc6c8bacb14db145c37dc8f8f25789a8223533e3452491e4f46"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "8ba39b0d-092c-5a83-a2b3-bc65233d00de",
+      "node_label": "Điều 30",
+      "chunk_id": "c97e16b9-b923-50cd-9451-cb1198aeb21a",
+      "evidence_start": 31038,
+      "evidence_end": 31050,
+      "evidence_text": "doanh nghiệp",
+      "evidence_sha256": "fd30e861c3ebe41a097c9a9976a01deef6c14030a0563aa330715ce94f0a996b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "công nghiệp · Doanh nghiệp",
+  "topic_keywords": [
+    "Công nghiệp và doanh nghiệp",
+    "công nghiệp · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "phần mềm",
+    "Thủ tướng Chính phủ"
+  ]
+}

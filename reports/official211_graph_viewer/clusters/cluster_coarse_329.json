@@ -1,1 +1,92 @@
-{"cluster_id":"cluster_coarse_329","level":"shelf","parent_cluster_id":null,"topic_name":"đề cương và · Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn","naming_reason":"Cụm từ ‘đề cương và’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"016be489-4427-5ab4-a82b-a6a489ea9146","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 3","span_start_char":3564,"span_end_char":4609},{"node_id":"9076aa06-7bdb-5abf-b8b0-2d40fa2e39fe","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 4","span_start_char":4609,"span_end_char":5732},{"node_id":"05a02621-a9dd-522f-ad2d-6a724219610d","vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","label":"Điều 7","span_start_char":10695,"span_end_char":12087}],"key_entities":[{"entity_id":"95582c83-7756-513b-a493-d2ccfb047ef2","canonical_name":"Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn","entity_type":"condition","count_in_cluster":1},{"entity_id":"a288c576-d1f4-58c9-81bf-7db07d3ec331","canonical_name":"có quyền thuê tư vấn lập","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","node_id":"9076aa06-7bdb-5abf-b8b0-2d40fa2e39fe","node_label":"Điều 4","chunk_id":"083bda24-ea4c-5d29-9a0e-15d118e9aa7b","evidence_start":5300,"evidence_end":5392,"evidence_text":"Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn","evidence_sha256":"a13a52c65619661715dc96ba3fd6e6946bbb77f5983d4ac93f1ad81bd63ab47e"},{"vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","node_id":"05a02621-a9dd-522f-ad2d-6a724219610d","node_label":"Điều 7","chunk_id":"d0bcb51b-eb3d-5ac4-b7d2-c0dc5374c821","evidence_start":11395,"evidence_end":11419,"evidence_text":"theo quy định tại Điều 5","evidence_sha256":"59b198d5e95a5971e886a8864f8af9e491803716fc931c60f1f0398764634442"},{"vbpl_id":"25599","so_ky_hieu":"21/2010/TT-BTTTT","node_id":"016be489-4427-5ab4-a82b-a6a489ea9146","node_label":"Điều 3","chunk_id":"016be489-4427-5ab4-a82b-a6a489ea9146","evidence_start":3564,"evidence_end":3784,"evidence_text":"Điều 3. Nguyên tắc lập đề cương và dự toán chi tiết\n1. Phải phù hợp với yêu cầu của đơn vị thụ hưởng.\n2. Phải tuân thủ các quy chuẩn, tiêu chuẩn kỹ thuật công nghệ thông tin áp dụng đối với từng nội dung chi ứng dụng côn","evidence_sha256":"5124fc53761c8e47a2098479906e006b996bb1acabc930a88563c2cce5af3fa4"}]}
+{
+  "cluster_id": "cluster_coarse_329",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Vai trò, chức năng, thẩm quyền và trách nhiệm của các cơ quan, đơn vị có liên quan",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Vai trò, chức năng, thẩm quyền và trách nhiệm của các cơ quan, đơn vị có liên quan; thuộc văn bản về Lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ… (21/2010/TT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "016be489-4427-5ab4-a82b-a6a489ea9146",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 3564,
+      "span_end_char": 4609
+    },
+    {
+      "node_id": "9076aa06-7bdb-5abf-b8b0-2d40fa2e39fe",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 4609,
+      "span_end_char": 5732
+    },
+    {
+      "node_id": "05a02621-a9dd-522f-ad2d-6a724219610d",
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "label": "Điều 7",
+      "span_start_char": 10695,
+      "span_end_char": 12087
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "95582c83-7756-513b-a493-d2ccfb047ef2",
+      "canonical_name": "Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a288c576-d1f4-58c9-81bf-7db07d3ec331",
+      "canonical_name": "có quyền thuê tư vấn lập",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "node_id": "9076aa06-7bdb-5abf-b8b0-2d40fa2e39fe",
+      "node_label": "Điều 4",
+      "chunk_id": "083bda24-ea4c-5d29-9a0e-15d118e9aa7b",
+      "evidence_start": 5300,
+      "evidence_end": 5392,
+      "evidence_text": "Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn",
+      "evidence_sha256": "a13a52c65619661715dc96ba3fd6e6946bbb77f5983d4ac93f1ad81bd63ab47e"
+    },
+    {
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "node_id": "05a02621-a9dd-522f-ad2d-6a724219610d",
+      "node_label": "Điều 7",
+      "chunk_id": "d0bcb51b-eb3d-5ac4-b7d2-c0dc5374c821",
+      "evidence_start": 11395,
+      "evidence_end": 11419,
+      "evidence_text": "theo quy định tại Điều 5",
+      "evidence_sha256": "59b198d5e95a5971e886a8864f8af9e491803716fc931c60f1f0398764634442"
+    },
+    {
+      "vbpl_id": "25599",
+      "so_ky_hieu": "21/2010/TT-BTTTT",
+      "node_id": "016be489-4427-5ab4-a82b-a6a489ea9146",
+      "node_label": "Điều 3",
+      "chunk_id": "016be489-4427-5ab4-a82b-a6a489ea9146",
+      "evidence_start": 3564,
+      "evidence_end": 3784,
+      "evidence_text": "Điều 3. Nguyên tắc lập đề cương và dự toán chi tiết\n1. Phải phù hợp với yêu cầu của đơn vị thụ hưởng.\n2. Phải tuân thủ các quy chuẩn, tiêu chuẩn kỹ thuật công nghệ thông tin áp dụng đối với từng nội dung chi ứng dụng côn",
+      "evidence_sha256": "5124fc53761c8e47a2098479906e006b996bb1acabc930a88563c2cce5af3fa4"
+    }
+  ],
+  "source_topic_name": "đề cương và · Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn",
+  "topic_keywords": [
+    "Vai trò, chức năng, thẩm quyền và trách nhiệm của các cơ quan, đơn vị có liên quan",
+    "đề cương và · Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn",
+    "Trong trường hợp cần thiết, cơ quan trực tiếp giao dự toán ngân sách có thể ủy quyền cho đơn",
+    "có quyền thuê tư vấn lập"
+  ]
+}

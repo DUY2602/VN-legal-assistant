@@ -1,1 +1,107 @@
-{"cluster_id":"cluster_coarse_231","level":"shelf","parent_cluster_id":null,"topic_name":"áp dụng · Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị","naming_reason":"Cụm từ ‘áp dụng’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"304b3da5-4931-536f-84b1-d8138b0a0f98","vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","label":"Điều 1","span_start_char":578,"span_end_char":822},{"node_id":"193aab0f-3ac8-5ae8-9fd2-7c386634363b","vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","label":"Điều 2","span_start_char":822,"span_end_char":1009},{"node_id":"1bb6de8e-867c-5be9-9849-1e48a698b185","vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","label":"Điều 4","span_start_char":2391,"span_end_char":3132},{"node_id":"be0dcbf9-167e-5629-9be1-9786a2b6d4bd","vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","label":"Điều 5","span_start_char":3132,"span_end_char":3879}],"key_entities":[{"entity_id":"3cca6f7f-ed7a-57d9-af08-d43300eb3fff","canonical_name":"Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị","entity_type":"condition","count_in_cluster":1},{"entity_id":"de41c79f-60e3-53dd-b9d9-b62f13f3747a","canonical_name":"Trong trường hợp việc lựa chọn hoặc viện dẫn áp dụng pháp luật của nước có nhiều hệ thống ph","entity_type":"condition","count_in_cluster":1},{"entity_id":"475d4099-2b96-5e4a-82f2-610abd8df68c","canonical_name":"có quyền yêu cầu áp dụng hệ thống pháp luật có mối quan hệ gắn bó nhất với đương sự","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","node_id":"1bb6de8e-867c-5be9-9849-1e48a698b185","node_label":"Điều 4","chunk_id":"f4176ecc-fb2b-5374-84c0-d13f11b163ca","evidence_start":2652,"evidence_end":2678,"evidence_text":"theo quy định tại Điều 759","evidence_sha256":"e827593bce82a1ebe680c2be0b10b10a597718097b9c12877c262965c8d3d102"},{"vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","node_id":"304b3da5-4931-536f-84b1-d8138b0a0f98","node_label":"Điều 1","chunk_id":"304b3da5-4931-536f-84b1-d8138b0a0f98","evidence_start":578,"evidence_end":798,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết thi hành các quy định của Bộ luật dân sự về việc áp dụng pháp luật Việt Nam, pháp luật nước ngoài, điều ước quốc tế và tập quán quốc tế đối với các quan hệ dân s","evidence_sha256":"978df19f2a76254c9949a851341c3350098d50ae9ac39e367adfd5a9a1eff1c9"},{"vbpl_id":"14957","so_ky_hieu":"138/2006/NĐ-CP","node_id":"193aab0f-3ac8-5ae8-9fd2-7c386634363b","node_label":"Điều 2","chunk_id":"193aab0f-3ac8-5ae8-9fd2-7c386634363b","evidence_start":822,"evidence_end":1042,"evidence_text":"Điều 2. Đối tượng áp dụng\nNghị định này áp dụng đối với cơ quan, tổ chức và cá nhân Việt Nam; cơ quan, tổ chức và cá nhân nước ngoài tham gia vào các quan hệ dân sự có yếu tố nước ngoài.\nĐiều 3. Giải thích từ ngữ\nTrong N","evidence_sha256":"8058f350802d80f26ca05c325bf3fe7f7415340a81ad7ea16d955d3b3bf2f9bc"}]}
+{
+  "cluster_id": "cluster_coarse_231",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Áp dụng pháp luật dân sự cộng hoà xã hội chủ nghĩa việt nam, điều ước quốc tế, pháp luật…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Áp dụng pháp luật dân sự Cộng hoà xã hội chủ nghĩa Việt Nam, điều ước quốc tế, pháp luật nước ngoài và tập quán quốc tế; văn bản nguồn: 138/2006/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "304b3da5-4931-536f-84b1-d8138b0a0f98",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 578,
+      "span_end_char": 822
+    },
+    {
+      "node_id": "193aab0f-3ac8-5ae8-9fd2-7c386634363b",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 822,
+      "span_end_char": 1009
+    },
+    {
+      "node_id": "1bb6de8e-867c-5be9-9849-1e48a698b185",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 2391,
+      "span_end_char": 3132
+    },
+    {
+      "node_id": "be0dcbf9-167e-5629-9be1-9786a2b6d4bd",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 3132,
+      "span_end_char": 3879
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3cca6f7f-ed7a-57d9-af08-d43300eb3fff",
+      "canonical_name": "Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "de41c79f-60e3-53dd-b9d9-b62f13f3747a",
+      "canonical_name": "Trong trường hợp việc lựa chọn hoặc viện dẫn áp dụng pháp luật của nước có nhiều hệ thống ph",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "475d4099-2b96-5e4a-82f2-610abd8df68c",
+      "canonical_name": "có quyền yêu cầu áp dụng hệ thống pháp luật có mối quan hệ gắn bó nhất với đương sự",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "1bb6de8e-867c-5be9-9849-1e48a698b185",
+      "node_label": "Điều 4",
+      "chunk_id": "f4176ecc-fb2b-5374-84c0-d13f11b163ca",
+      "evidence_start": 2652,
+      "evidence_end": 2678,
+      "evidence_text": "theo quy định tại Điều 759",
+      "evidence_sha256": "e827593bce82a1ebe680c2be0b10b10a597718097b9c12877c262965c8d3d102"
+    },
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "304b3da5-4931-536f-84b1-d8138b0a0f98",
+      "node_label": "Điều 1",
+      "chunk_id": "304b3da5-4931-536f-84b1-d8138b0a0f98",
+      "evidence_start": 578,
+      "evidence_end": 798,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết thi hành các quy định của Bộ luật dân sự về việc áp dụng pháp luật Việt Nam, pháp luật nước ngoài, điều ước quốc tế và tập quán quốc tế đối với các quan hệ dân s",
+      "evidence_sha256": "978df19f2a76254c9949a851341c3350098d50ae9ac39e367adfd5a9a1eff1c9"
+    },
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "193aab0f-3ac8-5ae8-9fd2-7c386634363b",
+      "node_label": "Điều 2",
+      "chunk_id": "193aab0f-3ac8-5ae8-9fd2-7c386634363b",
+      "evidence_start": 822,
+      "evidence_end": 1042,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nNghị định này áp dụng đối với cơ quan, tổ chức và cá nhân Việt Nam; cơ quan, tổ chức và cá nhân nước ngoài tham gia vào các quan hệ dân sự có yếu tố nước ngoài.\nĐiều 3. Giải thích từ ngữ\nTrong N",
+      "evidence_sha256": "8058f350802d80f26ca05c325bf3fe7f7415340a81ad7ea16d955d3b3bf2f9bc"
+    }
+  ],
+  "source_topic_name": "áp dụng · Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị",
+  "topic_keywords": [
+    "Áp dụng pháp luật dân sự cộng hoà xã hội chủ nghĩa việt nam, điều ước quốc tế, pháp luật…",
+    "áp dụng · Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị",
+    "Trong trường hợp có sự khác nhau giữa quy định tại Phần thứ bẩy của Bộ luật dân sự và quy đị",
+    "Trong trường hợp việc lựa chọn hoặc viện dẫn áp dụng pháp luật của nước có nhiều hệ thống ph",
+    "có quyền yêu cầu áp dụng hệ thống pháp luật có mối quan hệ gắn bó nhất với đương sự"
+  ]
+}

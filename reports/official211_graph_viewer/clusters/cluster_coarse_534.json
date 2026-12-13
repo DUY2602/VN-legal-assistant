@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_534","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 11/2015/TT-BKHCN Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29/8/2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương III · Điều 29","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 29.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"f2118228-e012-5394-9602-b23d318943d6","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 29","span_start_char":57693,"span_end_char":58072},{"node_id":"4d7c9350-0d24-5141-bd8d-d24cd11e7a8d","vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","label":"Điều 31","span_start_char":58882,"span_end_char":59243}],"key_entities":[],"summary_points":[{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"f2118228-e012-5394-9602-b23d318943d6","node_label":"Điều 29","chunk_id":"f2118228-e012-5394-9602-b23d318943d6","evidence_start":57693,"evidence_end":57913,"evidence_text":"Điều 29. Thẩm quyền của Trưởng đoàn thanh tra chuyên ngành Khoa học và Công nghệ\nTrưởng đoàn thanh tra chuyên ngành Bộ Khoa học và Công nghệ, Trưởng đoàn thanh tra chuyên ngành Sở Khoa học và Công nghệ được sử dụng dấu c","evidence_sha256":"039a61bd626f6605ccd559b73d74dae52b9bfadcd448440b38bd1dc152ea6c52"},{"vbpl_id":"69640","so_ky_hieu":"11/2015/TT-BKHCN","node_id":"4d7c9350-0d24-5141-bd8d-d24cd11e7a8d","node_label":"Điều 31","chunk_id":"4d7c9350-0d24-5141-bd8d-d24cd11e7a8d","evidence_start":58882,"evidence_end":59102,"evidence_text":"Điều 31. Hiệu lực thi hành\nThông tư này có hiệu lực kể từ ngày 11 tháng 8 năm 2015 và thay thế Thông tư số 37/2011/TT-BKHCN ngày 27 tháng 12 năm 2011 của Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn thi hành một số điều ","evidence_sha256":"2aa297c1dbb85ed1819de180d1120c078ed6a2e5fc9f49be27d80bbcdadf4b20"}]}
+{
+  "cluster_id": "cluster_coarse_534",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thẩm quyền của trưởng đoàn thanh tra chuyên ngành khoa học và công nghệ",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thẩm quyền của Trưởng đoàn thanh tra chuyên ngành Khoa học và Công nghệ; thuộc văn bản về Một số điều của nghị định số 99/2013/NĐ-CP ngày 29/8/2013 của chính phủ… (11/2015/TT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f2118228-e012-5394-9602-b23d318943d6",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 29",
+      "span_start_char": 57693,
+      "span_end_char": 58072
+    },
+    {
+      "node_id": "4d7c9350-0d24-5141-bd8d-d24cd11e7a8d",
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "label": "Điều 31",
+      "span_start_char": 58882,
+      "span_end_char": 59243
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "f2118228-e012-5394-9602-b23d318943d6",
+      "node_label": "Điều 29",
+      "chunk_id": "f2118228-e012-5394-9602-b23d318943d6",
+      "evidence_start": 57693,
+      "evidence_end": 57913,
+      "evidence_text": "Điều 29. Thẩm quyền của Trưởng đoàn thanh tra chuyên ngành Khoa học và Công nghệ\nTrưởng đoàn thanh tra chuyên ngành Bộ Khoa học và Công nghệ, Trưởng đoàn thanh tra chuyên ngành Sở Khoa học và Công nghệ được sử dụng dấu c",
+      "evidence_sha256": "039a61bd626f6605ccd559b73d74dae52b9bfadcd448440b38bd1dc152ea6c52"
+    },
+    {
+      "vbpl_id": "69640",
+      "so_ky_hieu": "11/2015/TT-BKHCN",
+      "node_id": "4d7c9350-0d24-5141-bd8d-d24cd11e7a8d",
+      "node_label": "Điều 31",
+      "chunk_id": "4d7c9350-0d24-5141-bd8d-d24cd11e7a8d",
+      "evidence_start": 58882,
+      "evidence_end": 59102,
+      "evidence_text": "Điều 31. Hiệu lực thi hành\nThông tư này có hiệu lực kể từ ngày 11 tháng 8 năm 2015 và thay thế Thông tư số 37/2011/TT-BKHCN ngày 27 tháng 12 năm 2011 của Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn thi hành một số điều ",
+      "evidence_sha256": "2aa297c1dbb85ed1819de180d1120c078ed6a2e5fc9f49be27d80bbcdadf4b20"
+    }
+  ],
+  "source_topic_name": "Thông tư số 11/2015/TT-BKHCN Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29/8/2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương III · Điều 29",
+  "topic_keywords": [
+    "Thẩm quyền của trưởng đoàn thanh tra chuyên ngành khoa học và công nghệ",
+    "Thông tư số 11/2015/TT-BKHCN Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29/8/2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương III · Điều 29"
+  ]
+}

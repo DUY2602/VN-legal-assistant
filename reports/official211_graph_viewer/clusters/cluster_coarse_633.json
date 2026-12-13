@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_633","level":"shelf","parent_cluster_id":null,"topic_name":"vi phạm trong · Điều 19","naming_reason":"Cụm từ ‘vi phạm trong’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 19.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 19","span_start_char":21237,"span_end_char":21777},{"node_id":"334ed5ef-f8ee-508d-a0d9-65f45d3c17cb","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 24","span_start_char":29615,"span_end_char":29875}],"key_entities":[],"summary_points":[{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc","node_label":"Điều 19","chunk_id":"2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc","evidence_start":21237,"evidence_end":21457,"evidence_text":"Điều 19. Vi phạm trong chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn\nPhạt tiền từ 12.000.000 đồng đến 20.000.000 đồng đối với hành vi thực ","evidence_sha256":"37b61d61bb80cdfec4aab3a642159d03149dea3eb86ff4a902c43cf423032333"},{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"334ed5ef-f8ee-508d-a0d9-65f45d3c17cb","node_label":"Điều 24","chunk_id":"334ed5ef-f8ee-508d-a0d9-65f45d3c17cb","evidence_start":29615,"evidence_end":29835,"evidence_text":"Điều 24. Vi phạm trong việc sử dụng công nghệ đã được cấp có thẩm quyền phê duyệt, cấp phép\nPhạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi sử dụng công nghệ không đúng với công nghệ đã được cơ quan nhà ","evidence_sha256":"389c4e98b6c1953e1425ddf20f093caf00bfe761cf50d90a16ae757fa32fd98d"}]}
+{
+  "cluster_id": "cluster_coarse_633",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Vi phạm trong chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Vi phạm trong chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn; văn bản nguồn: 51/2019/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 19",
+      "span_start_char": 21237,
+      "span_end_char": 21777
+    },
+    {
+      "node_id": "334ed5ef-f8ee-508d-a0d9-65f45d3c17cb",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 29615,
+      "span_end_char": 29875
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc",
+      "node_label": "Điều 19",
+      "chunk_id": "2fbfd3b9-0cc3-5746-9b20-cc2fdcaad2bc",
+      "evidence_start": 21237,
+      "evidence_end": 21457,
+      "evidence_text": "Điều 19. Vi phạm trong chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn\nPhạt tiền từ 12.000.000 đồng đến 20.000.000 đồng đối với hành vi thực ",
+      "evidence_sha256": "37b61d61bb80cdfec4aab3a642159d03149dea3eb86ff4a902c43cf423032333"
+    },
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "334ed5ef-f8ee-508d-a0d9-65f45d3c17cb",
+      "node_label": "Điều 24",
+      "chunk_id": "334ed5ef-f8ee-508d-a0d9-65f45d3c17cb",
+      "evidence_start": 29615,
+      "evidence_end": 29835,
+      "evidence_text": "Điều 24. Vi phạm trong việc sử dụng công nghệ đã được cấp có thẩm quyền phê duyệt, cấp phép\nPhạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi sử dụng công nghệ không đúng với công nghệ đã được cơ quan nhà ",
+      "evidence_sha256": "389c4e98b6c1953e1425ddf20f093caf00bfe761cf50d90a16ae757fa32fd98d"
+    }
+  ],
+  "source_topic_name": "vi phạm trong · Điều 19",
+  "topic_keywords": [
+    "Vi phạm trong chuyển giao công nghệ cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
+    "vi phạm trong · Điều 19"
+  ]
+}

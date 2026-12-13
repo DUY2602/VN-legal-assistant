@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_510","level":"shelf","parent_cluster_id":null,"topic_name":"thi hành phán · Điều 65","naming_reason":"Cụm từ ‘thi hành phán’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 65.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 65","span_start_char":60599,"span_end_char":60719},{"node_id":"2d0286d3-3478-51d7-aae9-803b6bcd2a3b","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 67","span_start_char":61329,"span_end_char":61454}],"key_entities":[],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d","node_label":"Điều 65","chunk_id":"dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d","evidence_start":60599,"evidence_end":60819,"evidence_text":"Điều 65. Tự nguyện thi hành phán quyết trọng tài\nNhà nước khuyến khích các bên tự nguyện thi hành phán quyết trọng tài.\nĐiều 66. Quyền yêu cầu thi hành phán quyết trọng tài\n1. Hết thời hạn thi hành phán quyết trọng tài m","evidence_sha256":"c5edcd77072e99e45248b239b7da7e76ec2e33493ba6cdc1ba14e7894b725744"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"2d0286d3-3478-51d7-aae9-803b6bcd2a3b","node_label":"Điều 67","chunk_id":"2d0286d3-3478-51d7-aae9-803b6bcd2a3b","evidence_start":61329,"evidence_end":61549,"evidence_text":"Điều 67. Thi hành phán quyết trọng tài\nPhán quyết trọng tài được thi hành theo quy định của pháp luật về thi hành án dân sự.\nChương XI\nHUỶ PHÁN QUYẾT TRỌNG TÀI\nĐiều 68. Căn cứ huỷ phán quyết trọng tài\n1. Tòa án xem xét v","evidence_sha256":"86fc57e2745adf70de830b822f89b07e221fa75d4815bf72bceecd400fa309ac"}]}
+{
+  "cluster_id": "cluster_coarse_510",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tự nguyện thi hành phán quyết trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tự nguyện thi hành phán quyết trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 65",
+      "span_start_char": 60599,
+      "span_end_char": 60719
+    },
+    {
+      "node_id": "2d0286d3-3478-51d7-aae9-803b6bcd2a3b",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 67",
+      "span_start_char": 61329,
+      "span_end_char": 61454
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d",
+      "node_label": "Điều 65",
+      "chunk_id": "dd8b7041-3c93-5c4d-a9f0-3ca632b10f6d",
+      "evidence_start": 60599,
+      "evidence_end": 60819,
+      "evidence_text": "Điều 65. Tự nguyện thi hành phán quyết trọng tài\nNhà nước khuyến khích các bên tự nguyện thi hành phán quyết trọng tài.\nĐiều 66. Quyền yêu cầu thi hành phán quyết trọng tài\n1. Hết thời hạn thi hành phán quyết trọng tài m",
+      "evidence_sha256": "c5edcd77072e99e45248b239b7da7e76ec2e33493ba6cdc1ba14e7894b725744"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "2d0286d3-3478-51d7-aae9-803b6bcd2a3b",
+      "node_label": "Điều 67",
+      "chunk_id": "2d0286d3-3478-51d7-aae9-803b6bcd2a3b",
+      "evidence_start": 61329,
+      "evidence_end": 61549,
+      "evidence_text": "Điều 67. Thi hành phán quyết trọng tài\nPhán quyết trọng tài được thi hành theo quy định của pháp luật về thi hành án dân sự.\nChương XI\nHUỶ PHÁN QUYẾT TRỌNG TÀI\nĐiều 68. Căn cứ huỷ phán quyết trọng tài\n1. Tòa án xem xét v",
+      "evidence_sha256": "86fc57e2745adf70de830b822f89b07e221fa75d4815bf72bceecd400fa309ac"
+    }
+  ],
+  "source_topic_name": "thi hành phán · Điều 65",
+  "topic_keywords": [
+    "Tự nguyện thi hành phán quyết trọng tài",
+    "thi hành phán · Điều 65"
+  ]
+}

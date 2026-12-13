@@ -1,1 +1,93 @@
-{"cluster_id":"cluster_coarse_206","level":"shelf","parent_cluster_id":null,"topic_name":"bổ sung · Điều 4","naming_reason":"Cụm từ ‘bổ sung’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: Điều 4.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"303b3411-9c39-5bad-b68f-50fcf9147350","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 4","span_start_char":5346,"span_end_char":5836},{"node_id":"819fd9db-1557-5fbe-be6b-bb34b2a6025a","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 7","span_start_char":9534,"span_end_char":9720},{"node_id":"d94901ad-017e-554e-bf46-05cb7c5ba3b5","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 22","span_start_char":45693,"span_end_char":48326},{"node_id":"21a45795-ce78-50ad-94a2-185602c31fea","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 42","span_start_char":143107,"span_end_char":145065},{"node_id":"94f79a2d-7048-5397-809c-826f60949463","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 48","span_start_char":153488,"span_end_char":154473}],"key_entities":[],"summary_points":[{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"21a45795-ce78-50ad-94a2-185602c31fea","node_label":"Điều 42","chunk_id":"919a03b7-4a43-5b33-8d35-aaec0a65b130","evidence_start":143116,"evidence_end":143133,"evidence_text":"Bổ sung Điều 111a","evidence_sha256":"06c1bde0d00a03affd26566d9e95dae40fc930170d81226fd98ff6b0cd40ec59"},{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"303b3411-9c39-5bad-b68f-50fcf9147350","node_label":"Điều 4","chunk_id":"303b3411-9c39-5bad-b68f-50fcf9147350","evidence_start":5346,"evidence_end":5566,"evidence_text":"Điều 4. Sửa đổi, bổ sung điểm e, khoản 1 Điều 5\n“e) Xây dựng cơ sở dữ liệu và nền tảng số dùng chung phục vụ quản lý nhà nước về sở hữu trí tuệ, bao gồm bảo vệ quyền sở hữu trí tuệ và thông tin về giá giao dịch quyền sở ","evidence_sha256":"57cb47205b9470f2e6efc2229e367be88765da355644d783491f08296ff1dd90"},{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"819fd9db-1557-5fbe-be6b-bb34b2a6025a","node_label":"Điều 7","chunk_id":"819fd9db-1557-5fbe-be6b-bb34b2a6025a","evidence_start":9534,"evidence_end":9754,"evidence_text":"Điều 7. Bổ sung điểm d1 vào sau điểm d, khoản 1 Điều 9\n“d1) Tổ chức thực hiện các thủ tục hành chính và các hoạt động khác về sở hữu công nghiệp được giao theo quy định của pháp luật;”.\nĐiều 8. Bổ sung Điều 9a vào sau Đi","evidence_sha256":"e358aecfee2820eae4142123fb37beaa1dee7cc1fd2fae2377dcb67ac3a29402"}]}
+{
+  "cluster_id": "cluster_coarse_206",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 206",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 100/2026/NĐ-CP; thành viên gồm Điều 4 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 100/2026/NĐ-CP, Điều 4, 7, 22, 42. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "303b3411-9c39-5bad-b68f-50fcf9147350",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 5346,
+      "span_end_char": 5836
+    },
+    {
+      "node_id": "819fd9db-1557-5fbe-be6b-bb34b2a6025a",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 9534,
+      "span_end_char": 9720
+    },
+    {
+      "node_id": "d94901ad-017e-554e-bf46-05cb7c5ba3b5",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 45693,
+      "span_end_char": 48326
+    },
+    {
+      "node_id": "21a45795-ce78-50ad-94a2-185602c31fea",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 42",
+      "span_start_char": 143107,
+      "span_end_char": 145065
+    },
+    {
+      "node_id": "94f79a2d-7048-5397-809c-826f60949463",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 153488,
+      "span_end_char": 154473
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "21a45795-ce78-50ad-94a2-185602c31fea",
+      "node_label": "Điều 42",
+      "chunk_id": "919a03b7-4a43-5b33-8d35-aaec0a65b130",
+      "evidence_start": 143116,
+      "evidence_end": 143133,
+      "evidence_text": "Bổ sung Điều 111a",
+      "evidence_sha256": "06c1bde0d00a03affd26566d9e95dae40fc930170d81226fd98ff6b0cd40ec59"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "303b3411-9c39-5bad-b68f-50fcf9147350",
+      "node_label": "Điều 4",
+      "chunk_id": "303b3411-9c39-5bad-b68f-50fcf9147350",
+      "evidence_start": 5346,
+      "evidence_end": 5566,
+      "evidence_text": "Điều 4. Sửa đổi, bổ sung điểm e, khoản 1 Điều 5\n“e) Xây dựng cơ sở dữ liệu và nền tảng số dùng chung phục vụ quản lý nhà nước về sở hữu trí tuệ, bao gồm bảo vệ quyền sở hữu trí tuệ và thông tin về giá giao dịch quyền sở ",
+      "evidence_sha256": "57cb47205b9470f2e6efc2229e367be88765da355644d783491f08296ff1dd90"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "819fd9db-1557-5fbe-be6b-bb34b2a6025a",
+      "node_label": "Điều 7",
+      "chunk_id": "819fd9db-1557-5fbe-be6b-bb34b2a6025a",
+      "evidence_start": 9534,
+      "evidence_end": 9754,
+      "evidence_text": "Điều 7. Bổ sung điểm d1 vào sau điểm d, khoản 1 Điều 9\n“d1) Tổ chức thực hiện các thủ tục hành chính và các hoạt động khác về sở hữu công nghiệp được giao theo quy định của pháp luật;”.\nĐiều 8. Bổ sung Điều 9a vào sau Đi",
+      "evidence_sha256": "e358aecfee2820eae4142123fb37beaa1dee7cc1fd2fae2377dcb67ac3a29402"
+    }
+  ],
+  "source_topic_name": "bổ sung · Điều 4",
+  "topic_keywords": [
+    "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 206",
+    "bổ sung · Điều 4"
+  ]
+}

@@ -1,1 +1,137 @@
-{"cluster_id":"cluster_coarse_230","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"bổ sung · dữ liệu","naming_reason":"Cụm từ ‘bổ sung’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"62fd63de-994a-5bc2-a6f7-b847caa8b891","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 9","span_start_char":12418,"span_end_char":13795},{"node_id":"a248cb22-dab9-55b1-846d-34a2aaa3da45","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 11","span_start_char":15260,"span_end_char":17686},{"node_id":"2a40c800-735b-5f3d-80f3-f70416994969","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 12","span_start_char":17686,"span_end_char":19548},{"node_id":"81568a48-1fbb-5cdb-b2d7-bcd150c7dab8","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 13","span_start_char":19548,"span_end_char":22161},{"node_id":"136a3cc7-1a44-5797-a548-2bd23f3fe480","vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","label":"Điều 44","span_start_char":147618,"span_end_char":149382}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":36},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":3},{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":2},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":2},{"entity_id":"fbd152ca-8006-5bfe-800d-6f98e9d6171f","canonical_name":"hành vi xâm phạm quyền sở hữu trí tuệ trên không gian mạng th","entity_type":"permitted_or_prohibited_act","count_in_cluster":2},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":2}],"summary_points":[{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"81568a48-1fbb-5cdb-b2d7-bcd150c7dab8","node_label":"Điều 13","chunk_id":"3cebafd8-7c06-5f7c-a065-30585c41a346","evidence_start":19557,"evidence_end":19572,"evidence_text":"Bổ sung Điều 9e","evidence_sha256":"16299b87e76b451b73cc2044f736751b935536a48a6d78f432fdc35fcf654f60"},{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"a248cb22-dab9-55b1-846d-34a2aaa3da45","node_label":"Điều 11","chunk_id":"4a61b89b-08f0-5185-adca-0719157dde2a","evidence_start":15269,"evidence_end":15284,"evidence_text":"Bổ sung Điều 9d","evidence_sha256":"895c8e50ad1ac46aa0a38e65a88741308c7f106ef008cc570c76820e96b5983c"},{"vbpl_id":"77f6ec20-b243-11f1-92d7-a3066cdef145","so_ky_hieu":"100/2026/NĐ-CP","node_id":"62fd63de-994a-5bc2-a6f7-b847caa8b891","node_label":"Điều 9","chunk_id":"61e62ffc-aa5f-5a4b-8882-40a8d5e2e261","evidence_start":12426,"evidence_end":12441,"evidence_text":"Bổ sung Điều 9b","evidence_sha256":"1176b654ade623ddf48c51ffb902a5711d2a4ec94c5e2498be9d2a83a3ec54c0"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_230",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 230",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 100/2026/NĐ-CP; thành viên gồm Điều 9 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 100/2026/NĐ-CP, Điều 9, 11, 12, 13. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "62fd63de-994a-5bc2-a6f7-b847caa8b891",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 12418,
+      "span_end_char": 13795
+    },
+    {
+      "node_id": "a248cb22-dab9-55b1-846d-34a2aaa3da45",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 15260,
+      "span_end_char": 17686
+    },
+    {
+      "node_id": "2a40c800-735b-5f3d-80f3-f70416994969",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 17686,
+      "span_end_char": 19548
+    },
+    {
+      "node_id": "81568a48-1fbb-5cdb-b2d7-bcd150c7dab8",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 19548,
+      "span_end_char": 22161
+    },
+    {
+      "node_id": "136a3cc7-1a44-5797-a548-2bd23f3fe480",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 44",
+      "span_start_char": 147618,
+      "span_end_char": 149382
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 36
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "fbd152ca-8006-5bfe-800d-6f98e9d6171f",
+      "canonical_name": "hành vi xâm phạm quyền sở hữu trí tuệ trên không gian mạng th",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "81568a48-1fbb-5cdb-b2d7-bcd150c7dab8",
+      "node_label": "Điều 13",
+      "chunk_id": "3cebafd8-7c06-5f7c-a065-30585c41a346",
+      "evidence_start": 19557,
+      "evidence_end": 19572,
+      "evidence_text": "Bổ sung Điều 9e",
+      "evidence_sha256": "16299b87e76b451b73cc2044f736751b935536a48a6d78f432fdc35fcf654f60"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "a248cb22-dab9-55b1-846d-34a2aaa3da45",
+      "node_label": "Điều 11",
+      "chunk_id": "4a61b89b-08f0-5185-adca-0719157dde2a",
+      "evidence_start": 15269,
+      "evidence_end": 15284,
+      "evidence_text": "Bổ sung Điều 9d",
+      "evidence_sha256": "895c8e50ad1ac46aa0a38e65a88741308c7f106ef008cc570c76820e96b5983c"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "62fd63de-994a-5bc2-a6f7-b847caa8b891",
+      "node_label": "Điều 9",
+      "chunk_id": "61e62ffc-aa5f-5a4b-8882-40a8d5e2e261",
+      "evidence_start": 12426,
+      "evidence_end": 12441,
+      "evidence_text": "Bổ sung Điều 9b",
+      "evidence_sha256": "1176b654ade623ddf48c51ffb902a5711d2a4ec94c5e2498be9d2a83a3ec54c0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "bổ sung · dữ liệu",
+  "topic_keywords": [
+    "Sửa đổi quy định về một số điều và biện pháp thi hành luật sở hữu… — cụm 230",
+    "bổ sung · dữ liệu",
+    "dữ liệu",
+    "Bộ Khoa học và Công nghệ",
+    "quyền sở hữu công nghiệp",
+    "quyền sử dụng",
+    "hành vi xâm phạm quyền sở hữu trí tuệ trên không gian mạng th",
+    "Giấy chứng nhận đăng ký"
+  ]
+}

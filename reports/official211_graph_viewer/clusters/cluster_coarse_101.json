@@ -1,1 +1,176 @@
-{"cluster_id":"cluster_coarse_101","level":"shelf","parent_cluster_id":null,"topic_name":"thông tin · Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng","naming_reason":"Cụm từ ‘thông tin’ lặp trong tiêu đề Điều của 9 thành viên. Display label disambiguated with member evidence: Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":10,"member_articles":[{"node_id":"d277ca8c-ad1f-53e1-85ec-99f4e6be1e68","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 16","span_start_char":14644,"span_end_char":15712},{"node_id":"564b9512-6a9e-5317-8939-c42a96425124","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 17","span_start_char":15712,"span_end_char":16095},{"node_id":"8e40eff8-9cc9-594c-b1a8-1a14bda3b837","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 18","span_start_char":16129,"span_end_char":17144},{"node_id":"a606dfae-bbed-5132-a49d-99086fc12b27","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 22","span_start_char":19227,"span_end_char":19903},{"node_id":"9a640260-a3e0-55f0-94cf-480d31f198c0","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 23","span_start_char":19903,"span_end_char":20710},{"node_id":"cef3c6b2-e0d3-5ce7-b3af-214c3c60c6de","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 24","span_start_char":20710,"span_end_char":20927},{"node_id":"1f28d12f-4d31-5316-88d3-ea5554760170","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 28","span_start_char":24396,"span_end_char":24792},{"node_id":"5cd556e6-7b68-5408-8c6c-dcf1d7ef3c2c","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 30","span_start_char":25506,"span_end_char":25792},{"node_id":"ba9056a8-09f9-5563-9115-5acfc44201b5","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 31","span_start_char":25792,"span_end_char":26118},{"node_id":"79a5fa17-2939-5429-9990-28d5a1e3cf74","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 32","span_start_char":26118,"span_end_char":26445}],"key_entities":[{"entity_id":"20fa84d8-9cfa-502e-a21b-6e544ec04788","canonical_name":"Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng","entity_type":"condition","count_in_cluster":1},{"entity_id":"1af4c7a2-de11-5fa6-8b36-0a16a49b68d9","canonical_name":"trừ trường hợp bất khả kháng, và tiến hành các biện pháp khắc phục sự cố ngay sau khi hệ t","entity_type":"condition","count_in_cluster":1},{"entity_id":"5994345d-e7a9-55cc-8d3f-50ea7b7edf3c","canonical_name":"chậm nhất là 07 ngày làm việc trước khi chủ động tạm ngừng cung cấp t","entity_type":"deadline","count_in_cluster":1},{"entity_id":"78857bc2-5c80-5b39-be36-42c381268f8b","canonical_name":"có trách nhiệm chuẩn bị và triển khai các phương án sử dụng cơ sở hạ tầng thông tin dự phò","entity_type":"obligation","count_in_cluster":1},{"entity_id":"c022c5bb-d9e7-5ab5-8418-c5a1b2f5c8b4","canonical_name":"có trách nhiệm kết nối hạ tầng kỹ thuật của mình với mạng Internet để cung cấp thông tin v","entity_type":"obligation","count_in_cluster":1},{"entity_id":"497dff90-02dd-5070-bd60-52b642075255","canonical_name":"có trách nhiệm cung cấp trên môi trường mạng những thông tin theo quy định tại Điều 4 Nghị","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"d277ca8c-ad1f-53e1-85ec-99f4e6be1e68","node_label":"Điều 16","chunk_id":"c63ce95d-d7fc-5907-ac26-05f976bf017e","evidence_start":14733,"evidence_end":14823,"evidence_text":"Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng","evidence_sha256":"b314225f5db06647dabe2fe321ef9d25603c03ceed83cad7bae8efb3bd474376"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"8e40eff8-9cc9-594c-b1a8-1a14bda3b837","node_label":"Điều 18","chunk_id":"18019181-db59-520e-9c7b-0684f7e72ebf","evidence_start":16282,"evidence_end":16306,"evidence_text":"theo quy định tại Điều 4","evidence_sha256":"f0935afd89e64c1e2b5123913699266244c8491d69e2e624700d93928174b722"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"564b9512-6a9e-5317-8939-c42a96425124","node_label":"Điều 17","chunk_id":"09a10db3-603d-597e-a048-49a3f1177f0f","evidence_start":16019,"evidence_end":16044,"evidence_text":"theo quy định tại Điều 41","evidence_sha256":"69175971e5717f4e9bd2c70c40d4ccea2904ae0ee4438ae96c0064c174e0f8ca"}]}
+{
+  "cluster_id": "cluster_coarse_101",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ưu đãi nhân lực công nghệ thông tin trong cơ quan nhà nước",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ưu đãi nhân lực công nghệ thông tin trong cơ quan nhà nước; văn bản nguồn: 64/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "d277ca8c-ad1f-53e1-85ec-99f4e6be1e68",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 14644,
+      "span_end_char": 15712
+    },
+    {
+      "node_id": "564b9512-6a9e-5317-8939-c42a96425124",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 15712,
+      "span_end_char": 16095
+    },
+    {
+      "node_id": "8e40eff8-9cc9-594c-b1a8-1a14bda3b837",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 16129,
+      "span_end_char": 17144
+    },
+    {
+      "node_id": "a606dfae-bbed-5132-a49d-99086fc12b27",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 19227,
+      "span_end_char": 19903
+    },
+    {
+      "node_id": "9a640260-a3e0-55f0-94cf-480d31f198c0",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 19903,
+      "span_end_char": 20710
+    },
+    {
+      "node_id": "cef3c6b2-e0d3-5ce7-b3af-214c3c60c6de",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 20710,
+      "span_end_char": 20927
+    },
+    {
+      "node_id": "1f28d12f-4d31-5316-88d3-ea5554760170",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 24396,
+      "span_end_char": 24792
+    },
+    {
+      "node_id": "5cd556e6-7b68-5408-8c6c-dcf1d7ef3c2c",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 25506,
+      "span_end_char": 25792
+    },
+    {
+      "node_id": "ba9056a8-09f9-5563-9115-5acfc44201b5",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 31",
+      "span_start_char": 25792,
+      "span_end_char": 26118
+    },
+    {
+      "node_id": "79a5fa17-2939-5429-9990-28d5a1e3cf74",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 32",
+      "span_start_char": 26118,
+      "span_end_char": 26445
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "20fa84d8-9cfa-502e-a21b-6e544ec04788",
+      "canonical_name": "Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1af4c7a2-de11-5fa6-8b36-0a16a49b68d9",
+      "canonical_name": "trừ trường hợp bất khả kháng, và tiến hành các biện pháp khắc phục sự cố ngay sau khi hệ t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5994345d-e7a9-55cc-8d3f-50ea7b7edf3c",
+      "canonical_name": "chậm nhất là 07 ngày làm việc trước khi chủ động tạm ngừng cung cấp t",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "78857bc2-5c80-5b39-be36-42c381268f8b",
+      "canonical_name": "có trách nhiệm chuẩn bị và triển khai các phương án sử dụng cơ sở hạ tầng thông tin dự phò",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c022c5bb-d9e7-5ab5-8418-c5a1b2f5c8b4",
+      "canonical_name": "có trách nhiệm kết nối hạ tầng kỹ thuật của mình với mạng Internet để cung cấp thông tin v",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "497dff90-02dd-5070-bd60-52b642075255",
+      "canonical_name": "có trách nhiệm cung cấp trên môi trường mạng những thông tin theo quy định tại Điều 4 Nghị",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "d277ca8c-ad1f-53e1-85ec-99f4e6be1e68",
+      "node_label": "Điều 16",
+      "chunk_id": "c63ce95d-d7fc-5907-ac26-05f976bf017e",
+      "evidence_start": 14733,
+      "evidence_end": 14823,
+      "evidence_text": "Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng",
+      "evidence_sha256": "b314225f5db06647dabe2fe321ef9d25603c03ceed83cad7bae8efb3bd474376"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "8e40eff8-9cc9-594c-b1a8-1a14bda3b837",
+      "node_label": "Điều 18",
+      "chunk_id": "18019181-db59-520e-9c7b-0684f7e72ebf",
+      "evidence_start": 16282,
+      "evidence_end": 16306,
+      "evidence_text": "theo quy định tại Điều 4",
+      "evidence_sha256": "f0935afd89e64c1e2b5123913699266244c8491d69e2e624700d93928174b722"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "564b9512-6a9e-5317-8939-c42a96425124",
+      "node_label": "Điều 17",
+      "chunk_id": "09a10db3-603d-597e-a048-49a3f1177f0f",
+      "evidence_start": 16019,
+      "evidence_end": 16044,
+      "evidence_text": "theo quy định tại Điều 41",
+      "evidence_sha256": "69175971e5717f4e9bd2c70c40d4ccea2904ae0ee4438ae96c0064c174e0f8ca"
+    }
+  ],
+  "source_topic_name": "thông tin · Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng",
+  "topic_keywords": [
+    "Ưu đãi nhân lực công nghệ thông tin trong cơ quan nhà nước",
+    "thông tin · Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng",
+    "Trừ trường hợp bất khả kháng, cơ quan nhà nước phải thông báo công khai chậm nhất là 07 ng",
+    "trừ trường hợp bất khả kháng, và tiến hành các biện pháp khắc phục sự cố ngay sau khi hệ t",
+    "chậm nhất là 07 ngày làm việc trước khi chủ động tạm ngừng cung cấp t",
+    "có trách nhiệm chuẩn bị và triển khai các phương án sử dụng cơ sở hạ tầng thông tin dự phò",
+    "có trách nhiệm kết nối hạ tầng kỹ thuật của mình với mạng Internet để cung cấp thông tin v",
+    "có trách nhiệm cung cấp trên môi trường mạng những thông tin theo quy định tại Điều 4 Nghị"
+  ]
+}

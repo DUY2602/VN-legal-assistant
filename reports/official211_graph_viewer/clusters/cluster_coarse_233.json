@@ -1,1 +1,85 @@
-{"cluster_id":"cluster_coarse_233","level":"shelf","parent_cluster_id":null,"topic_name":"sở hữu trí · Điều 212","naming_reason":"Cụm từ ‘sở hữu trí’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 212.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":4,"member_articles":[{"node_id":"74af1486-fa48-58a9-ad37-56dc3cd2f519","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 212","span_start_char":191854,"span_end_char":192077},{"node_id":"b7435c2d-a4d1-5abe-b572-33b73ef40c6d","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 219","span_start_char":199766,"span_end_char":200513},{"node_id":"f5e250ef-780d-549a-aa75-cd88bb2735c1","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 221","span_start_char":202163,"span_end_char":202251},{"node_id":"e291cae0-ead1-5d0b-86d2-b6b33b9e82c7","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 222","span_start_char":202251,"span_end_char":202530}],"key_entities":[],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"74af1486-fa48-58a9-ad37-56dc3cd2f519","node_label":"Điều 212","chunk_id":"74af1486-fa48-58a9-ad37-56dc3cd2f519","evidence_start":191854,"evidence_end":192074,"evidence_text":"Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự\nCá nhân thực hiện hành vi xâm phạm quyền sở hữu trí tuệ có yếu tố cấu thành tội phạm thì bị truy cứu trách nhiệm hình sự theo quy định của pháp luật hình s","evidence_sha256":"176a229d9cf12583998a0574a8ffda88105f2b9bc4f8aa3e402c0f745c1ac47c"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"b7435c2d-a4d1-5abe-b572-33b73ef40c6d","node_label":"Điều 219","chunk_id":"b7435c2d-a4d1-5abe-b572-33b73ef40c6d","evidence_start":199766,"evidence_end":199986,"evidence_text":"Điều 219. Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ\nTrong trường hợp chủ thể quyền sở hữu trí tuệ có đề nghị kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở","evidence_sha256":"d90b848a37138d6a9e96f03fbedfbddcb1f06cb8c8197283f45218fe3dd88744"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"f5e250ef-780d-549a-aa75-cd88bb2735c1","node_label":"Điều 221","chunk_id":"f5e250ef-780d-549a-aa75-cd88bb2735c1","evidence_start":202163,"evidence_end":202383,"evidence_text":"Điều 221. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 07 năm 2006.\nĐiều 222. Hướng dẫn thi hành\nChính phủ, Tòa án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này.\nLuật này đã được Q","evidence_sha256":"6ff968445e4b655c71c87b53ef27dfae8f6939de58b1be76e92252e8191c4601"}]}
+{
+  "cluster_id": "cluster_coarse_233",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "74af1486-fa48-58a9-ad37-56dc3cd2f519",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 212",
+      "span_start_char": 191854,
+      "span_end_char": 192077
+    },
+    {
+      "node_id": "b7435c2d-a4d1-5abe-b572-33b73ef40c6d",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 219",
+      "span_start_char": 199766,
+      "span_end_char": 200513
+    },
+    {
+      "node_id": "f5e250ef-780d-549a-aa75-cd88bb2735c1",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 221",
+      "span_start_char": 202163,
+      "span_end_char": 202251
+    },
+    {
+      "node_id": "e291cae0-ead1-5d0b-86d2-b6b33b9e82c7",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 222",
+      "span_start_char": 202251,
+      "span_end_char": 202530
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "74af1486-fa48-58a9-ad37-56dc3cd2f519",
+      "node_label": "Điều 212",
+      "chunk_id": "74af1486-fa48-58a9-ad37-56dc3cd2f519",
+      "evidence_start": 191854,
+      "evidence_end": 192074,
+      "evidence_text": "Điều 212. Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự\nCá nhân thực hiện hành vi xâm phạm quyền sở hữu trí tuệ có yếu tố cấu thành tội phạm thì bị truy cứu trách nhiệm hình sự theo quy định của pháp luật hình s",
+      "evidence_sha256": "176a229d9cf12583998a0574a8ffda88105f2b9bc4f8aa3e402c0f745c1ac47c"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "b7435c2d-a4d1-5abe-b572-33b73ef40c6d",
+      "node_label": "Điều 219",
+      "chunk_id": "b7435c2d-a4d1-5abe-b572-33b73ef40c6d",
+      "evidence_start": 199766,
+      "evidence_end": 199986,
+      "evidence_text": "Điều 219. Kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở hữu trí tuệ\nTrong trường hợp chủ thể quyền sở hữu trí tuệ có đề nghị kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm quyền sở",
+      "evidence_sha256": "d90b848a37138d6a9e96f03fbedfbddcb1f06cb8c8197283f45218fe3dd88744"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "f5e250ef-780d-549a-aa75-cd88bb2735c1",
+      "node_label": "Điều 221",
+      "chunk_id": "f5e250ef-780d-549a-aa75-cd88bb2735c1",
+      "evidence_start": 202163,
+      "evidence_end": 202383,
+      "evidence_text": "Điều 221. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 07 năm 2006.\nĐiều 222. Hướng dẫn thi hành\nChính phủ, Tòa án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này.\nLuật này đã được Q",
+      "evidence_sha256": "6ff968445e4b655c71c87b53ef27dfae8f6939de58b1be76e92252e8191c4601"
+    }
+  ],
+  "source_topic_name": "sở hữu trí · Điều 212",
+  "topic_keywords": [
+    "Hành vi xâm phạm quyền sở hữu trí tuệ bị xử lý hình sự",
+    "sở hữu trí · Điều 212"
+  ]
+}

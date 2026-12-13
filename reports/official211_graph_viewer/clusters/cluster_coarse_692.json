@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_692","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư liên tịch số 99/TC-KHCNMT Hướng dẫn quản lý, thu chi tài chính trong hoạt động sáng kiến và sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC KÈM","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: PHỤ LỤC KÈM.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":1,"member_articles":[{"node_id":"a791923c-1039-580e-9e05-09d3dda94714","vbpl_id":"10549","so_ky_hieu":"99/TC-KHCNMT","label":"PHỤ LỤC KÈM","span_start_char":11508,"span_end_char":14673}],"key_entities":[],"summary_points":[{"vbpl_id":"10549","so_ky_hieu":"99/TC-KHCNMT","node_id":"a791923c-1039-580e-9e05-09d3dda94714","node_label":"PHỤ LỤC KÈM","chunk_id":"a791923c-1039-580e-9e05-09d3dda94714","evidence_start":11508,"evidence_end":11728,"evidence_text":"PHỤ LỤC KÈM THEO THÔNG TƯ\nMỨC LỆ PHÍ LIÊN QUAN ĐẾN VIỆC CẤP, SỬA ĐỔI VÀ DUY TRÌ HIỆU LỰC VĂN BẰNG BẢO HỘ\nA.Mức lệ phí bằng tiền Việt Nam (1000đồng)\nB. Mức lệ phí bằng đôla Mỹ (USD)\nSố TT\nKhoản lệ phí\nSáng chế\nGiải pháp h","evidence_sha256":"f81de174686afab71711ed8e27b23964b3d9b3231b0a51df0edc737960c0c706"}]}
+{
+  "cluster_id": "cluster_coarse_692",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Mức lệ phí liên quan đến việc cấp, sửa đổi và duy trì hiệu lực văn bằng bảo hộ",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: MỨC LỆ PHÍ LIÊN QUAN ĐẾN VIỆC CẤP, SỬA ĐỔI VÀ DUY TRÌ HIỆU LỰC VĂN BẰNG BẢO HỘ; thuộc văn bản về Quản lý, thu chi tài chính trong hoạt động sáng kiến và sở hữu công… (99/TC-KHCNMT).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "a791923c-1039-580e-9e05-09d3dda94714",
+      "vbpl_id": "10549",
+      "so_ky_hieu": "99/TC-KHCNMT",
+      "label": "PHỤ LỤC KÈM",
+      "span_start_char": 11508,
+      "span_end_char": 14673
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "10549",
+      "so_ky_hieu": "99/TC-KHCNMT",
+      "node_id": "a791923c-1039-580e-9e05-09d3dda94714",
+      "node_label": "PHỤ LỤC KÈM",
+      "chunk_id": "a791923c-1039-580e-9e05-09d3dda94714",
+      "evidence_start": 11508,
+      "evidence_end": 11728,
+      "evidence_text": "PHỤ LỤC KÈM THEO THÔNG TƯ\nMỨC LỆ PHÍ LIÊN QUAN ĐẾN VIỆC CẤP, SỬA ĐỔI VÀ DUY TRÌ HIỆU LỰC VĂN BẰNG BẢO HỘ\nA.Mức lệ phí bằng tiền Việt Nam (1000đồng)\nB. Mức lệ phí bằng đôla Mỹ (USD)\nSố TT\nKhoản lệ phí\nSáng chế\nGiải pháp h",
+      "evidence_sha256": "f81de174686afab71711ed8e27b23964b3d9b3231b0a51df0edc737960c0c706"
+    }
+  ],
+  "source_topic_name": "Thông tư liên tịch số 99/TC-KHCNMT Hướng dẫn quản lý, thu chi tài chính trong hoạt động sáng kiến và sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC KÈM",
+  "topic_keywords": [
+    "Mức lệ phí liên quan đến việc cấp, sửa đổi và duy trì hiệu lực văn bằng bảo hộ",
+    "Thông tư liên tịch số 99/TC-KHCNMT Hướng dẫn quản lý, thu chi tài chính trong hoạt động sáng kiến và sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC KÈM"
+  ]
+}

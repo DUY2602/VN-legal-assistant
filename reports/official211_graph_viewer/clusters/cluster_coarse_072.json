@@ -1,1 +1,193 @@
-{"cluster_id":"cluster_coarse_072","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"dữ liệu · dữ liệu · Điều 5","naming_reason":"Cụm từ ‘dữ liệu’ lặp trong tiêu đề Điều của 15 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 5.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":12,"member_articles":[{"node_id":"b6fc637a-31c8-5e23-a40a-da032e6752e2","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 5","span_start_char":4215,"span_end_char":8174},{"node_id":"10497e2b-7f58-59d2-a534-212430bba60c","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 6","span_start_char":8174,"span_end_char":9546},{"node_id":"0d763668-f1d2-5f5a-82f1-7020930e3c64","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 7","span_start_char":9546,"span_end_char":12568},{"node_id":"b9bf2ddd-da09-5030-ac13-1d6a1b8a25a9","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 8","span_start_char":12568,"span_end_char":14160},{"node_id":"a80bf8e3-ea3d-50f5-ada7-992520db5d35","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 9","span_start_char":14160,"span_end_char":16953},{"node_id":"104dff8c-0d6c-58a6-aa93-d755a3b2f8fb","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 10","span_start_char":16953,"span_end_char":19245},{"node_id":"7a490b31-d648-568d-8487-f29970ea35f2","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 11","span_start_char":19245,"span_end_char":20098},{"node_id":"0556ca26-8d29-5e59-baf9-436d37eb71ce","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 12","span_start_char":20098,"span_end_char":22099},{"node_id":"e83b93a2-1b50-52ff-bb09-362118bc0f80","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 13","span_start_char":22099,"span_end_char":23677},{"node_id":"44138f26-534b-58ad-b243-36e336475188","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 14","span_start_char":23677,"span_end_char":25921},{"node_id":"29f2cf6a-a649-525b-af80-7005989b5cf2","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 15","span_start_char":25921,"span_end_char":27302},{"node_id":"f671adaf-a0cd-5c24-bc23-2bd90200327b","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 16","span_start_char":27302,"span_end_char":29442}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":294},{"entity_id":"bbf94a11-b4df-551e-b5cc-50388e63389e","canonical_name":"trong thời hạn 02 ngày làm việc, cung cấp đầy đủ thông tin cho chủ thể","entity_type":"deadline","count_in_cluster":4},{"entity_id":"4e4ce384-ed22-5140-b713-afd31350778c","canonical_name":"trong thời hạn 15 ngày","entity_type":"deadline","count_in_cluster":2},{"entity_id":"bfcd66f8-84eb-5101-92f6-ecbf6baed809","canonical_name":"trong thời hạn 20 ngày","entity_type":"deadline","count_in_cluster":2},{"entity_id":"bbcd8c62-21c5-51e1-9bef-1ccaf625788c","canonical_name":"trừ trường hợp xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ liệu cá nhân theo","entity_type":"condition","count_in_cluster":1},{"entity_id":"12a2e51e-e4fa-5a29-a753-9d9b74f44a01","canonical_name":"trong thời hạn 10 ngày","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"b6fc637a-31c8-5e23-a40a-da032e6752e2","node_label":"Điều 5","chunk_id":"2a0a48f1-edcd-54d9-9941-ca407042d939","evidence_start":4600,"evidence_end":4627,"evidence_text":"quy định tại khoản 1 Điều 4","evidence_sha256":"8e4e64cd229f859c779c33c70f0be18cf619be861a96548a49190f2f303912bd"},{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"0d763668-f1d2-5f5a-82f1-7020930e3c64","node_label":"Điều 7","chunk_id":"235cd8a8-4c8a-54ac-bce7-d699f51118bd","evidence_start":10352,"evidence_end":10418,"evidence_text":"trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân","evidence_sha256":"b78d997df2185a4c091d8a1daadedc03f1785f5eaa34492ba4546e10930e38b9"},{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"a80bf8e3-ea3d-50f5-ada7-992520db5d35","node_label":"Điều 9","chunk_id":"0324ef2f-6291-5bc5-969e-74e19418014d","evidence_start":16297,"evidence_end":16387,"evidence_text":"trừ trường hợp pháp luật chuyên ngành có quy định khác hoặc khi việc xử lý yêu cầu dữ liệu","evidence_sha256":"d606f38927f80ad37c24bb1f041cbb33dffc45623afd697b164f8ca3f6f58bb5"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_072",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Thực hiện quyền của chủ thể dữ liệu cá nhân",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thực hiện quyền của chủ thể dữ liệu cá nhân; văn bản nguồn: 356/2025/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 12,
+  "member_articles": [
+    {
+      "node_id": "b6fc637a-31c8-5e23-a40a-da032e6752e2",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 4215,
+      "span_end_char": 8174
+    },
+    {
+      "node_id": "10497e2b-7f58-59d2-a534-212430bba60c",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 8174,
+      "span_end_char": 9546
+    },
+    {
+      "node_id": "0d763668-f1d2-5f5a-82f1-7020930e3c64",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 9546,
+      "span_end_char": 12568
+    },
+    {
+      "node_id": "b9bf2ddd-da09-5030-ac13-1d6a1b8a25a9",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 12568,
+      "span_end_char": 14160
+    },
+    {
+      "node_id": "a80bf8e3-ea3d-50f5-ada7-992520db5d35",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 14160,
+      "span_end_char": 16953
+    },
+    {
+      "node_id": "104dff8c-0d6c-58a6-aa93-d755a3b2f8fb",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 16953,
+      "span_end_char": 19245
+    },
+    {
+      "node_id": "7a490b31-d648-568d-8487-f29970ea35f2",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 19245,
+      "span_end_char": 20098
+    },
+    {
+      "node_id": "0556ca26-8d29-5e59-baf9-436d37eb71ce",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 20098,
+      "span_end_char": 22099
+    },
+    {
+      "node_id": "e83b93a2-1b50-52ff-bb09-362118bc0f80",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 22099,
+      "span_end_char": 23677
+    },
+    {
+      "node_id": "44138f26-534b-58ad-b243-36e336475188",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 23677,
+      "span_end_char": 25921
+    },
+    {
+      "node_id": "29f2cf6a-a649-525b-af80-7005989b5cf2",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 25921,
+      "span_end_char": 27302
+    },
+    {
+      "node_id": "f671adaf-a0cd-5c24-bc23-2bd90200327b",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 27302,
+      "span_end_char": 29442
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 294
+    },
+    {
+      "entity_id": "bbf94a11-b4df-551e-b5cc-50388e63389e",
+      "canonical_name": "trong thời hạn 02 ngày làm việc, cung cấp đầy đủ thông tin cho chủ thể",
+      "entity_type": "deadline",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "4e4ce384-ed22-5140-b713-afd31350778c",
+      "canonical_name": "trong thời hạn 15 ngày",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "bfcd66f8-84eb-5101-92f6-ecbf6baed809",
+      "canonical_name": "trong thời hạn 20 ngày",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "bbcd8c62-21c5-51e1-9bef-1ccaf625788c",
+      "canonical_name": "trừ trường hợp xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ liệu cá nhân theo",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "12a2e51e-e4fa-5a29-a753-9d9b74f44a01",
+      "canonical_name": "trong thời hạn 10 ngày",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "b6fc637a-31c8-5e23-a40a-da032e6752e2",
+      "node_label": "Điều 5",
+      "chunk_id": "2a0a48f1-edcd-54d9-9941-ca407042d939",
+      "evidence_start": 4600,
+      "evidence_end": 4627,
+      "evidence_text": "quy định tại khoản 1 Điều 4",
+      "evidence_sha256": "8e4e64cd229f859c779c33c70f0be18cf619be861a96548a49190f2f303912bd"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "0d763668-f1d2-5f5a-82f1-7020930e3c64",
+      "node_label": "Điều 7",
+      "chunk_id": "235cd8a8-4c8a-54ac-bce7-d699f51118bd",
+      "evidence_start": 10352,
+      "evidence_end": 10418,
+      "evidence_text": "trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân",
+      "evidence_sha256": "b78d997df2185a4c091d8a1daadedc03f1785f5eaa34492ba4546e10930e38b9"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "a80bf8e3-ea3d-50f5-ada7-992520db5d35",
+      "node_label": "Điều 9",
+      "chunk_id": "0324ef2f-6291-5bc5-969e-74e19418014d",
+      "evidence_start": 16297,
+      "evidence_end": 16387,
+      "evidence_text": "trừ trường hợp pháp luật chuyên ngành có quy định khác hoặc khi việc xử lý yêu cầu dữ liệu",
+      "evidence_sha256": "d606f38927f80ad37c24bb1f041cbb33dffc45623afd697b164f8ca3f6f58bb5"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · dữ liệu · Điều 5",
+  "topic_keywords": [
+    "Thực hiện quyền của chủ thể dữ liệu cá nhân",
+    "dữ liệu · dữ liệu · Điều 5",
+    "dữ liệu",
+    "trong thời hạn 02 ngày làm việc, cung cấp đầy đủ thông tin cho chủ thể",
+    "trong thời hạn 15 ngày",
+    "trong thời hạn 20 ngày",
+    "trừ trường hợp xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ liệu cá nhân theo",
+    "trong thời hạn 10 ngày"
+  ]
+}

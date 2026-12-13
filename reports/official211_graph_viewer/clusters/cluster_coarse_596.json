@@ -1,1 +1,74 @@
-{"cluster_id":"cluster_coarse_596","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"Doanh nghiệp · CHÍNH PHỦ · Điều 2","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: Doanh nghiệp, CHÍNH PHỦ. Duplicate display name resolved with member heading/identifier: Điều 2.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"ce72b621-e911-5717-9e0c-b6db07b7a54b","vbpl_id":"26837","so_ky_hieu":"21/2011/TT-BLĐTBXH","label":"Điều 2","span_start_char":2050,"span_end_char":3450},{"node_id":"0cb68cb7-984b-54e0-8276-0f75a33e33b3","vbpl_id":"26837","so_ky_hieu":"21/2011/TT-BLĐTBXH","label":"Phần mở đầu","span_start_char":0,"span_end_char":4720}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"26837","so_ky_hieu":"21/2011/TT-BLĐTBXH","node_id":"0cb68cb7-984b-54e0-8276-0f75a33e33b3","node_label":"Phần mở đầu","chunk_id":"aacec150-fd92-576a-b322-3bcceb4ad58f","evidence_start":462,"evidence_end":509,"evidence_text":"Căn cứ Luật Dạy nghề, ngày 29 tháng 11 năm 2006","evidence_sha256":"882da1f77cacba35e70fc6fb2bdf7a8be2a639b1b4ce5e0568cefe135718d7b0"},{"vbpl_id":"26837","so_ky_hieu":"21/2011/TT-BLĐTBXH","node_id":"ce72b621-e911-5717-9e0c-b6db07b7a54b","node_label":"Điều 2","chunk_id":"f4bdfe2a-279d-51a5-af95-8dd2cbcdd043","evidence_start":3422,"evidence_end":3434,"evidence_text":"doanh nghiệp","evidence_sha256":"fd30e861c3ebe41a097c9a9976a01deef6c14030a0563aa330715ce94f0a996b"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_596",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Chương trình khung quy định tại thông tư này bao gồm",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Chương trình khung quy định tại Thông tư này bao gồm; thuộc văn bản về Chương trình khung trình độ trung cấp nghề, chương trình khung trình độ… (21/2011/TT-BLĐTBXH).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "ce72b621-e911-5717-9e0c-b6db07b7a54b",
+      "vbpl_id": "26837",
+      "so_ky_hieu": "21/2011/TT-BLĐTBXH",
+      "label": "Điều 2",
+      "span_start_char": 2050,
+      "span_end_char": 3450
+    },
+    {
+      "node_id": "0cb68cb7-984b-54e0-8276-0f75a33e33b3",
+      "vbpl_id": "26837",
+      "so_ky_hieu": "21/2011/TT-BLĐTBXH",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 4720
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26837",
+      "so_ky_hieu": "21/2011/TT-BLĐTBXH",
+      "node_id": "0cb68cb7-984b-54e0-8276-0f75a33e33b3",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "aacec150-fd92-576a-b322-3bcceb4ad58f",
+      "evidence_start": 462,
+      "evidence_end": 509,
+      "evidence_text": "Căn cứ Luật Dạy nghề, ngày 29 tháng 11 năm 2006",
+      "evidence_sha256": "882da1f77cacba35e70fc6fb2bdf7a8be2a639b1b4ce5e0568cefe135718d7b0"
+    },
+    {
+      "vbpl_id": "26837",
+      "so_ky_hieu": "21/2011/TT-BLĐTBXH",
+      "node_id": "ce72b621-e911-5717-9e0c-b6db07b7a54b",
+      "node_label": "Điều 2",
+      "chunk_id": "f4bdfe2a-279d-51a5-af95-8dd2cbcdd043",
+      "evidence_start": 3422,
+      "evidence_end": 3434,
+      "evidence_text": "doanh nghiệp",
+      "evidence_sha256": "fd30e861c3ebe41a097c9a9976a01deef6c14030a0563aa330715ce94f0a996b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "Doanh nghiệp · CHÍNH PHỦ · Điều 2",
+  "topic_keywords": [
+    "Chương trình khung quy định tại thông tư này bao gồm",
+    "Doanh nghiệp · CHÍNH PHỦ · Điều 2",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ"
+  ]
+}

@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_203","level":"shelf","parent_cluster_id":null,"topic_name":"đầu tư · trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan","naming_reason":"Cụm từ ‘đầu tư’ lặp trong tiêu đề Điều của 6 thành viên. Display label disambiguated with member evidence: trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":5,"member_articles":[{"node_id":"94772366-7115-560f-9603-e5a68898dd3e","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 13","span_start_char":15305,"span_end_char":16888},{"node_id":"d4aa1df5-bd69-5489-822a-2d9013c2de52","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 15","span_start_char":18714,"span_end_char":19786},{"node_id":"a2bff600-61d7-5b68-b82f-fec7cbd5e13b","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 18","span_start_char":23180,"span_end_char":25597},{"node_id":"aac05085-a199-50a9-a71c-d30394630beb","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 20","span_start_char":27017,"span_end_char":28224},{"node_id":"9c3ae467-5b18-57a4-a8b5-891fbc6bad6a","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 21","span_start_char":28224,"span_end_char":29060}],"key_entities":[{"entity_id":"f853aba1-274c-587d-9252-a815b05bee31","canonical_name":"trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan","entity_type":"deadline","count_in_cluster":1},{"entity_id":"a69c5bd4-0e1e-559b-9b61-230f3943f673","canonical_name":"có trách nhiệm gửi văn bản kèm theo trích lục hồ sơ có liên quan đến cơ quan thực hiện chứ","entity_type":"obligation","count_in_cluster":1},{"entity_id":"b2f9d69f-7f2c-50e0-96ed-20863753870d","canonical_name":"có trách nhiệm thông báo cho cơ quan chuyên môn về xây dựng hoặc chủ đầu tư về việc gia hạ","entity_type":"obligation","count_in_cluster":1},{"entity_id":"b4989810-f620-5b07-8d2c-5e0996c91006","canonical_name":"có trách nhiệm chủ trì, phối hợp với các cơ quan có liên quan kiểm tra hoạt động chuyển gi","entity_type":"obligation","count_in_cluster":1},{"entity_id":"ff1ff9f1-ab7b-565d-8c3f-6e35699d1101","canonical_name":"có trách nhiệm chủ trì, phối hợp với cơ quan quản lý nhà nước chuyên ngành để kiểm tra, gi","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","node_id":"a2bff600-61d7-5b68-b82f-fec7cbd5e13b","node_label":"Điều 18","chunk_id":"352e6d52-cbfc-538f-bcfd-e36c5386bb3c","evidence_start":23381,"evidence_end":23416,"evidence_text":"quy định tại điểm a khoản 3 Điều 13","evidence_sha256":"505c64d235c079965e3eb9dd48d47821e45cdea68fe50823db1c1fa0604dc8c3"},{"vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","node_id":"d4aa1df5-bd69-5489-822a-2d9013c2de52","node_label":"Điều 15","chunk_id":"49883f1d-4995-55c8-bdf8-42b53f0fa6d0","evidence_start":18868,"evidence_end":18903,"evidence_text":"quy định tại điểm a khoản 3 Điều 13","evidence_sha256":"505c64d235c079965e3eb9dd48d47821e45cdea68fe50823db1c1fa0604dc8c3"},{"vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","node_id":"9c3ae467-5b18-57a4-a8b5-891fbc6bad6a","node_label":"Điều 21","chunk_id":"da561a9b-aa41-5eff-a5a1-6160e8fdf836","evidence_start":28367,"evidence_end":28392,"evidence_text":"theo quy định tại Điều 13","evidence_sha256":"0a859f127590496ac7daabced06330ee2c307f5ffa1448a58711b397a3ba436a"}]}
+{
+  "cluster_id": "cluster_coarse_203",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kiểm tra, giám sát công nghệ trong dự án đầu tư và chuyển giao công nghệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Kiểm tra, giám sát công nghệ trong dự án đầu tư và chuyển giao công nghệ; văn bản nguồn: 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "94772366-7115-560f-9603-e5a68898dd3e",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 13",
+      "span_start_char": 15305,
+      "span_end_char": 16888
+    },
+    {
+      "node_id": "d4aa1df5-bd69-5489-822a-2d9013c2de52",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 15",
+      "span_start_char": 18714,
+      "span_end_char": 19786
+    },
+    {
+      "node_id": "a2bff600-61d7-5b68-b82f-fec7cbd5e13b",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 18",
+      "span_start_char": 23180,
+      "span_end_char": 25597
+    },
+    {
+      "node_id": "aac05085-a199-50a9-a71c-d30394630beb",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 20",
+      "span_start_char": 27017,
+      "span_end_char": 28224
+    },
+    {
+      "node_id": "9c3ae467-5b18-57a4-a8b5-891fbc6bad6a",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 21",
+      "span_start_char": 28224,
+      "span_end_char": 29060
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f853aba1-274c-587d-9252-a815b05bee31",
+      "canonical_name": "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a69c5bd4-0e1e-559b-9b61-230f3943f673",
+      "canonical_name": "có trách nhiệm gửi văn bản kèm theo trích lục hồ sơ có liên quan đến cơ quan thực hiện chứ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b2f9d69f-7f2c-50e0-96ed-20863753870d",
+      "canonical_name": "có trách nhiệm thông báo cho cơ quan chuyên môn về xây dựng hoặc chủ đầu tư về việc gia hạ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b4989810-f620-5b07-8d2c-5e0996c91006",
+      "canonical_name": "có trách nhiệm chủ trì, phối hợp với các cơ quan có liên quan kiểm tra hoạt động chuyển gi",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ff1ff9f1-ab7b-565d-8c3f-6e35699d1101",
+      "canonical_name": "có trách nhiệm chủ trì, phối hợp với cơ quan quản lý nhà nước chuyên ngành để kiểm tra, gi",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "a2bff600-61d7-5b68-b82f-fec7cbd5e13b",
+      "node_label": "Điều 18",
+      "chunk_id": "352e6d52-cbfc-538f-bcfd-e36c5386bb3c",
+      "evidence_start": 23381,
+      "evidence_end": 23416,
+      "evidence_text": "quy định tại điểm a khoản 3 Điều 13",
+      "evidence_sha256": "505c64d235c079965e3eb9dd48d47821e45cdea68fe50823db1c1fa0604dc8c3"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "d4aa1df5-bd69-5489-822a-2d9013c2de52",
+      "node_label": "Điều 15",
+      "chunk_id": "49883f1d-4995-55c8-bdf8-42b53f0fa6d0",
+      "evidence_start": 18868,
+      "evidence_end": 18903,
+      "evidence_text": "quy định tại điểm a khoản 3 Điều 13",
+      "evidence_sha256": "505c64d235c079965e3eb9dd48d47821e45cdea68fe50823db1c1fa0604dc8c3"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "9c3ae467-5b18-57a4-a8b5-891fbc6bad6a",
+      "node_label": "Điều 21",
+      "chunk_id": "da561a9b-aa41-5eff-a5a1-6160e8fdf836",
+      "evidence_start": 28367,
+      "evidence_end": 28392,
+      "evidence_text": "theo quy định tại Điều 13",
+      "evidence_sha256": "0a859f127590496ac7daabced06330ee2c307f5ffa1448a58711b397a3ba436a"
+    }
+  ],
+  "source_topic_name": "đầu tư · trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan",
+  "topic_keywords": [
+    "Kiểm tra, giám sát công nghệ trong dự án đầu tư và chuyển giao công nghệ",
+    "đầu tư · trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án, cơ quan",
+    "có trách nhiệm gửi văn bản kèm theo trích lục hồ sơ có liên quan đến cơ quan thực hiện chứ",
+    "có trách nhiệm thông báo cho cơ quan chuyên môn về xây dựng hoặc chủ đầu tư về việc gia hạ",
+    "có trách nhiệm chủ trì, phối hợp với các cơ quan có liên quan kiểm tra hoạt động chuyển gi",
+    "có trách nhiệm chủ trì, phối hợp với cơ quan quản lý nhà nước chuyên ngành để kiểm tra, gi"
+  ]
+}

@@ -1,1 +1,66 @@
-{"cluster_id":"cluster_coarse_529","level":"shelf","parent_cluster_id":null,"topic_name":"Quyết định số 105/2006/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ — Chương II · không được phép của chủ Bằng bảo hộ","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: không được phép của chủ Bằng bảo hộ.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"41c9abcc-906d-5ab9-8a9b-26e4ba4d3928","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 14","span_start_char":19041,"span_end_char":20190},{"node_id":"473c514d-679d-5e93-8d4d-d0c344d97ba2","vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","label":"Điều 20","span_start_char":24375,"span_end_char":24869}],"key_entities":[{"entity_id":"f76f54c9-0424-5a3c-bdb0-9b1a06f50565","canonical_name":"không được phép của chủ Bằng bảo hộ","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"41c9abcc-906d-5ab9-8a9b-26e4ba4d3928","node_label":"Điều 14","chunk_id":"a8e8617f-8bdf-5fa1-a32f-757bbb4ebfa8","evidence_start":19300,"evidence_end":19329,"evidence_text":"quy định tại khoản 1 Điều 186","evidence_sha256":"71184e328dcdb5fea34026615026ed37d92f31aa8136ecfbf87b40d10d38a892"},{"vbpl_id":"41624","so_ky_hieu":"105/2006/NĐ-CP","node_id":"473c514d-679d-5e93-8d4d-d0c344d97ba2","node_label":"Điều 20","chunk_id":"473c514d-679d-5e93-8d4d-d0c344d97ba2","evidence_start":24375,"evidence_end":24595,"evidence_text":"Điều 20. Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại\nChi phí hợp lý để ngăn chặn, khắc phục thiệt hại quy định tại điểm a khoản 1 Điều 7889 của Luật Sở hữu trí tuệ gồm chi phí cho việc tạm giữ, bảo quản, lưu kho, lư","evidence_sha256":"3536adafc0c25701c8b1bb969c6eb3e094031b3166e96f18722e5678dd0cc84c"}]}
+{
+  "cluster_id": "cluster_coarse_529",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại; thuộc văn bản về Một số điều của luật sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và… (105/2006/NĐ-CP).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "41c9abcc-906d-5ab9-8a9b-26e4ba4d3928",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 19041,
+      "span_end_char": 20190
+    },
+    {
+      "node_id": "473c514d-679d-5e93-8d4d-d0c344d97ba2",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 24375,
+      "span_end_char": 24869
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f76f54c9-0424-5a3c-bdb0-9b1a06f50565",
+      "canonical_name": "không được phép của chủ Bằng bảo hộ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "41c9abcc-906d-5ab9-8a9b-26e4ba4d3928",
+      "node_label": "Điều 14",
+      "chunk_id": "a8e8617f-8bdf-5fa1-a32f-757bbb4ebfa8",
+      "evidence_start": 19300,
+      "evidence_end": 19329,
+      "evidence_text": "quy định tại khoản 1 Điều 186",
+      "evidence_sha256": "71184e328dcdb5fea34026615026ed37d92f31aa8136ecfbf87b40d10d38a892"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "473c514d-679d-5e93-8d4d-d0c344d97ba2",
+      "node_label": "Điều 20",
+      "chunk_id": "473c514d-679d-5e93-8d4d-d0c344d97ba2",
+      "evidence_start": 24375,
+      "evidence_end": 24595,
+      "evidence_text": "Điều 20. Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại\nChi phí hợp lý để ngăn chặn, khắc phục thiệt hại quy định tại điểm a khoản 1 Điều 7889 của Luật Sở hữu trí tuệ gồm chi phí cho việc tạm giữ, bảo quản, lưu kho, lư",
+      "evidence_sha256": "3536adafc0c25701c8b1bb969c6eb3e094031b3166e96f18722e5678dd0cc84c"
+    }
+  ],
+  "source_topic_name": "Quyết định số 105/2006/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ — Chương II · không được phép của chủ Bằng bảo hộ",
+  "topic_keywords": [
+    "Chi phí hợp lý để ngăn chặn, khắc phục thiệt hại",
+    "Quyết định số 105/2006/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ — Chương II · không được phép của chủ Bằng bảo hộ",
+    "không được phép của chủ Bằng bảo hộ"
+  ]
+}

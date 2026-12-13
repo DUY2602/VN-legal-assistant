@@ -1,1 +1,92 @@
-{"cluster_id":"cluster_coarse_304","level":"shelf","parent_cluster_id":null,"topic_name":"hồ sơ · có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp","naming_reason":"Cụm từ ‘hồ sơ’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"cb505186-cb86-57cb-85cb-d5bcfab6941f","vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","label":"Điều 18","span_start_char":19816,"span_end_char":20195},{"node_id":"78fc461e-1d9f-564e-a683-a347ef247341","vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","label":"Điều 21","span_start_char":21645,"span_end_char":22149},{"node_id":"942e4ccd-a02e-5232-8c79-d0698051c22a","vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","label":"Điều 23","span_start_char":24435,"span_end_char":25621}],"key_entities":[{"entity_id":"ee15ab55-ef2a-5151-a2a2-bb73246907af","canonical_name":"có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp","entity_type":"right","count_in_cluster":1},{"entity_id":"f957af78-3504-56f1-b8c4-1e110f9bebf5","canonical_name":"Trong trường hợp các hồ sơ có điểm trung bình cộng của cả 02 tiêu chí nêu trên bằng nhau, Ch","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","node_id":"cb505186-cb86-57cb-85cb-d5bcfab6941f","node_label":"Điều 18","chunk_id":"02844131-ff43-5b49-a507-43e1c6482e47","evidence_start":20051,"evidence_end":20120,"evidence_text":"có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp","evidence_sha256":"846d136934f7a86f0092a30f88594647ac2bd805af6b787db8bb4c0f056244b6"},{"vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","node_id":"942e4ccd-a02e-5232-8c79-d0698051c22a","node_label":"Điều 23","chunk_id":"c835007b-3776-53a1-a632-3af7998063ff","evidence_start":25416,"evidence_end":25508,"evidence_text":"Trong trường hợp các hồ sơ có điểm trung bình cộng của cả 02 tiêu chí nêu trên bằng nhau, Ch","evidence_sha256":"7f85aac06756df9c35a2ddd388ce7d20ad15f880fbb8684f1fa34501d71c688b"},{"vbpl_id":"150673","so_ky_hieu":"03/2021/TT-BKHCN","node_id":"78fc461e-1d9f-564e-a683-a347ef247341","node_label":"Điều 21","chunk_id":"78fc461e-1d9f-564e-a683-a347ef247341","evidence_start":21645,"evidence_end":21865,"evidence_text":"Điều 21. Tiêu chí, thang điểm đánh giá hồ sơ đăng ký tuyển chọn, giao trực tiếp tổ chức chủ trì nhiệm vụ\nViệc đánh giá hồ sơ đăng ký chủ trì nhiệm vụ được tiến hành bằng cách cho điểm vào Phiếu đánh giá hồ sơ theo mẫu B8","evidence_sha256":"62c2d10e55f7282195615784d4f8acf1ff6b8b5c9dff909ee2b9653fcf9890be"}]}
+{
+  "cluster_id": "cluster_coarse_304",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quản lý chương trình phát triển tài sản trí tuệ đến năm 2030",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 03/2021/TT-BKHCN; thành viên gồm Nộp và tiếp nhận hồ sơ trong cụm.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "cb505186-cb86-57cb-85cb-d5bcfab6941f",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 18",
+      "span_start_char": 19816,
+      "span_end_char": 20195
+    },
+    {
+      "node_id": "78fc461e-1d9f-564e-a683-a347ef247341",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 21",
+      "span_start_char": 21645,
+      "span_end_char": 22149
+    },
+    {
+      "node_id": "942e4ccd-a02e-5232-8c79-d0698051c22a",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 23",
+      "span_start_char": 24435,
+      "span_end_char": 25621
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ee15ab55-ef2a-5151-a2a2-bb73246907af",
+      "canonical_name": "có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f957af78-3504-56f1-b8c4-1e110f9bebf5",
+      "canonical_name": "Trong trường hợp các hồ sơ có điểm trung bình cộng của cả 02 tiêu chí nêu trên bằng nhau, Ch",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "cb505186-cb86-57cb-85cb-d5bcfab6941f",
+      "node_label": "Điều 18",
+      "chunk_id": "02844131-ff43-5b49-a507-43e1c6482e47",
+      "evidence_start": 20051,
+      "evidence_end": 20120,
+      "evidence_text": "có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp",
+      "evidence_sha256": "846d136934f7a86f0092a30f88594647ac2bd805af6b787db8bb4c0f056244b6"
+    },
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "942e4ccd-a02e-5232-8c79-d0698051c22a",
+      "node_label": "Điều 23",
+      "chunk_id": "c835007b-3776-53a1-a632-3af7998063ff",
+      "evidence_start": 25416,
+      "evidence_end": 25508,
+      "evidence_text": "Trong trường hợp các hồ sơ có điểm trung bình cộng của cả 02 tiêu chí nêu trên bằng nhau, Ch",
+      "evidence_sha256": "7f85aac06756df9c35a2ddd388ce7d20ad15f880fbb8684f1fa34501d71c688b"
+    },
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "78fc461e-1d9f-564e-a683-a347ef247341",
+      "node_label": "Điều 21",
+      "chunk_id": "78fc461e-1d9f-564e-a683-a347ef247341",
+      "evidence_start": 21645,
+      "evidence_end": 21865,
+      "evidence_text": "Điều 21. Tiêu chí, thang điểm đánh giá hồ sơ đăng ký tuyển chọn, giao trực tiếp tổ chức chủ trì nhiệm vụ\nViệc đánh giá hồ sơ đăng ký chủ trì nhiệm vụ được tiến hành bằng cách cho điểm vào Phiếu đánh giá hồ sơ theo mẫu B8",
+      "evidence_sha256": "62c2d10e55f7282195615784d4f8acf1ff6b8b5c9dff909ee2b9653fcf9890be"
+    }
+  ],
+  "source_topic_name": "hồ sơ · có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp",
+  "topic_keywords": [
+    "Quản lý chương trình phát triển tài sản trí tuệ đến năm 2030",
+    "hồ sơ · có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp",
+    "có quyền rút hồ sơ, thay hồ sơ mới hoặc bổ sung, sửa đổi hồ sơ đã nộp",
+    "Trong trường hợp các hồ sơ có điểm trung bình cộng của cả 02 tiêu chí nêu trên bằng nhau, Ch"
+  ]
+}

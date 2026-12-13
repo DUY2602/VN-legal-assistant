@@ -1,1 +1,128 @@
-{"cluster_id":"cluster_coarse_259","level":"shelf","parent_cluster_id":null,"topic_name":"bản án quyết · trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu","naming_reason":"Cụm từ ‘bản án quyết’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"78c9a8aa-d88a-5269-bae6-3b8dcb990ec0","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 484","span_start_char":471443,"span_end_char":471744},{"node_id":"dc0ad6e2-58d8-545b-8e0c-f5285a1d4a9b","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 485","span_start_char":471744,"span_end_char":472879},{"node_id":"e0509e34-4d79-5d4a-bac0-cda2b0087e4b","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 486","span_start_char":472879,"span_end_char":473753},{"node_id":"46d99e49-b0e0-5657-861e-6ff175f2222c","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 487","span_start_char":473753,"span_end_char":474170}],"key_entities":[{"entity_id":"eeb2726d-c2b8-5eb2-b48f-6d0e30118522","canonical_name":"trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu","entity_type":"deadline","count_in_cluster":1},{"entity_id":"0633c8cd-b33e-513b-a967-7374ea4efac1","canonical_name":"trong thời hạn 15 ngày, kể từ ngày ra bản án, quyết định","entity_type":"deadline","count_in_cluster":1},{"entity_id":"bcc66f57-73d0-5062-8681-c37e46c58641","canonical_name":"có trách nhiệm giải thích, sửa chữa bản án, quyết định của Tòa án","entity_type":"obligation","count_in_cluster":1},{"entity_id":"33c3ecfd-2f65-5115-9891-a532afe47495","canonical_name":"có trách nhiệm giải thích, sửa chữa những điểm chưa rõ trong bản án, quyết định của Tòa án","entity_type":"obligation","count_in_cluster":1},{"entity_id":"a9207a8a-c74a-5ae6-9966-7c2be1dc31d9","canonical_name":"có quyền lợi, nghĩa vụ liên quan đến việc thi hành bản án, quyết định của Tòa án và","entity_type":"right","count_in_cluster":1},{"entity_id":"734198e3-df29-5eb9-87f7-c9382dd932d6","canonical_name":"có quyền yêu cầu bằng văn bản Tòa án đã ra bản án, quyết định, giải thích, sửa chữa","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"e0509e34-4d79-5d4a-bac0-cda2b0087e4b","node_label":"Điều 486","chunk_id":"813e38c0-6245-5cbe-bad3-4522faa78b75","evidence_start":473709,"evidence_end":473735,"evidence_text":"theo quy định tại Điều 268","evidence_sha256":"571e4e3b40f9650c6acbd2c71a8ecffa18202686d7766f82e854c73fbaeba234"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"dc0ad6e2-58d8-545b-8e0c-f5285a1d4a9b","node_label":"Điều 485","chunk_id":"577df333-0203-5451-9e8f-b2b0acaf7655","evidence_start":471829,"evidence_end":471858,"evidence_text":"quy định tại khoản 1 Điều 482","evidence_sha256":"15951cda062489b39ef78016c2f662ed3c8be59919d15f112c3d40d5cb23f2ab"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"78c9a8aa-d88a-5269-bae6-3b8dcb990ec0","node_label":"Điều 484","chunk_id":"78c9a8aa-d88a-5269-bae6-3b8dcb990ec0","evidence_start":471443,"evidence_end":471663,"evidence_text":"Điều 484. Cấp bản án, quyết định của Tòa án\nKhi bản án, quyết định của Tòa án thuộc trường hợp được thi hành theo quy định tại Điều 482 của Bộ luật này thì Tòa án đã ra bản án, quyết định đó phải cấp cho người được thi h","evidence_sha256":"2d6e0fa4ef9e7134a8e4688f2bc04cff6aa4b67237496f0bdbff5cc60138387e"}]}
+{
+  "cluster_id": "cluster_coarse_259",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thời hạn chuyển giao bản án, quyết định",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thời hạn chuyển giao bản án, quyết định; thuộc văn bản về Tố tụng dân sự số 92/2015/qh13 (92/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "78c9a8aa-d88a-5269-bae6-3b8dcb990ec0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 484",
+      "span_start_char": 471443,
+      "span_end_char": 471744
+    },
+    {
+      "node_id": "dc0ad6e2-58d8-545b-8e0c-f5285a1d4a9b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 485",
+      "span_start_char": 471744,
+      "span_end_char": 472879
+    },
+    {
+      "node_id": "e0509e34-4d79-5d4a-bac0-cda2b0087e4b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 486",
+      "span_start_char": 472879,
+      "span_end_char": 473753
+    },
+    {
+      "node_id": "46d99e49-b0e0-5657-861e-6ff175f2222c",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 487",
+      "span_start_char": 473753,
+      "span_end_char": 474170
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "eeb2726d-c2b8-5eb2-b48f-6d0e30118522",
+      "canonical_name": "trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0633c8cd-b33e-513b-a967-7374ea4efac1",
+      "canonical_name": "trong thời hạn 15 ngày, kể từ ngày ra bản án, quyết định",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "bcc66f57-73d0-5062-8681-c37e46c58641",
+      "canonical_name": "có trách nhiệm giải thích, sửa chữa bản án, quyết định của Tòa án",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "33c3ecfd-2f65-5115-9891-a532afe47495",
+      "canonical_name": "có trách nhiệm giải thích, sửa chữa những điểm chưa rõ trong bản án, quyết định của Tòa án",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a9207a8a-c74a-5ae6-9966-7c2be1dc31d9",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan đến việc thi hành bản án, quyết định của Tòa án và",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "734198e3-df29-5eb9-87f7-c9382dd932d6",
+      "canonical_name": "có quyền yêu cầu bằng văn bản Tòa án đã ra bản án, quyết định, giải thích, sửa chữa",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "e0509e34-4d79-5d4a-bac0-cda2b0087e4b",
+      "node_label": "Điều 486",
+      "chunk_id": "813e38c0-6245-5cbe-bad3-4522faa78b75",
+      "evidence_start": 473709,
+      "evidence_end": 473735,
+      "evidence_text": "theo quy định tại Điều 268",
+      "evidence_sha256": "571e4e3b40f9650c6acbd2c71a8ecffa18202686d7766f82e854c73fbaeba234"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "dc0ad6e2-58d8-545b-8e0c-f5285a1d4a9b",
+      "node_label": "Điều 485",
+      "chunk_id": "577df333-0203-5451-9e8f-b2b0acaf7655",
+      "evidence_start": 471829,
+      "evidence_end": 471858,
+      "evidence_text": "quy định tại khoản 1 Điều 482",
+      "evidence_sha256": "15951cda062489b39ef78016c2f662ed3c8be59919d15f112c3d40d5cb23f2ab"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "78c9a8aa-d88a-5269-bae6-3b8dcb990ec0",
+      "node_label": "Điều 484",
+      "chunk_id": "78c9a8aa-d88a-5269-bae6-3b8dcb990ec0",
+      "evidence_start": 471443,
+      "evidence_end": 471663,
+      "evidence_text": "Điều 484. Cấp bản án, quyết định của Tòa án\nKhi bản án, quyết định của Tòa án thuộc trường hợp được thi hành theo quy định tại Điều 482 của Bộ luật này thì Tòa án đã ra bản án, quyết định đó phải cấp cho người được thi h",
+      "evidence_sha256": "2d6e0fa4ef9e7134a8e4688f2bc04cff6aa4b67237496f0bdbff5cc60138387e"
+    }
+  ],
+  "source_topic_name": "bản án quyết · trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu",
+  "topic_keywords": [
+    "Thời hạn chuyển giao bản án, quyết định",
+    "bản án quyết · trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu",
+    "trong thời hạn 01 tháng, kể từ ngày bản án, quyết định có hiệu",
+    "trong thời hạn 15 ngày, kể từ ngày ra bản án, quyết định",
+    "có trách nhiệm giải thích, sửa chữa bản án, quyết định của Tòa án",
+    "có trách nhiệm giải thích, sửa chữa những điểm chưa rõ trong bản án, quyết định của Tòa án",
+    "có quyền lợi, nghĩa vụ liên quan đến việc thi hành bản án, quyết định của Tòa án và",
+    "có quyền yêu cầu bằng văn bản Tòa án đã ra bản án, quyết định, giải thích, sửa chữa"
+  ]
+}

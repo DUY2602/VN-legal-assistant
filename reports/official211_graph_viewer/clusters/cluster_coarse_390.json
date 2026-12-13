@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_390","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"an ninh · CHÍNH PHỦ","naming_reason":"Cụm từ ‘an ninh’ lặp trong tiêu đề Điều của 6 thành viên; nhãn phụ ‘CHÍNH PHỦ’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"2df0c864-7a66-5e40-a0ac-c647704f227e","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 11","span_start_char":14483,"span_end_char":15842},{"node_id":"7b3f1444-832d-5825-9fcb-afed4bfdf2c4","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 13","span_start_char":17562,"span_end_char":21343},{"node_id":"93bc57af-a442-52ac-9c91-56d15a3a5099","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 15","span_start_char":22493,"span_end_char":24652}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":9},{"entity_id":"647a3607-d3be-5e65-9369-7f7c669ccfc8","canonical_name":"trừ trường hợp quy định tại điểm b và điểm c khoản này","entity_type":"condition","count_in_cluster":2},{"entity_id":"205c287d-9ff2-5d06-9658-ed08acb151f0","canonical_name":"hành vi xâm phạm an ninh mạng","entity_type":"permitted_or_prohibited_act","count_in_cluster":2},{"entity_id":"3d385b15-71ee-5518-970b-d7e14fc74a79","canonical_name":"trong trường hợp có yêu cầu quản lý nhà nước về an ninh mạng hoặc hết thời hạn khắc phục điể","entity_type":"condition","count_in_cluster":1},{"entity_id":"d0be39ae-2c01-556a-b73c-90cba5363b6f","canonical_name":"trong trường hợp phát hiện điểm yếu, lỗ hổng bảo mật","entity_type":"condition","count_in_cluster":1},{"entity_id":"6564be07-3d0a-5a8f-88e4-a18826be91bf","canonical_name":"trong trường hợp quy định tại các điểm a, b và c khoản 2 Điều này","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"7b3f1444-832d-5825-9fcb-afed4bfdf2c4","node_label":"Điều 13","chunk_id":"7a0f69b6-b65f-593e-b7f9-c7f836e49347","evidence_start":20646,"evidence_end":20655,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"93bc57af-a442-52ac-9c91-56d15a3a5099","node_label":"Điều 15","chunk_id":"867676ea-4e80-5c92-83a3-60fd2e04895d","evidence_start":24302,"evidence_end":24311,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"2df0c864-7a66-5e40-a0ac-c647704f227e","node_label":"Điều 11","chunk_id":"69108bb8-b15f-586e-991b-9a45d1bf2af0","evidence_start":15747,"evidence_end":15756,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_390",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "An ninh và kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc…",
+  "naming_reason": "Chủ đề an ninh; tiêu đề thành viên: Kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia; văn bản nguồn 24/2018/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "2df0c864-7a66-5e40-a0ac-c647704f227e",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 11",
+      "span_start_char": 14483,
+      "span_end_char": 15842
+    },
+    {
+      "node_id": "7b3f1444-832d-5825-9fcb-afed4bfdf2c4",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 13",
+      "span_start_char": 17562,
+      "span_end_char": 21343
+    },
+    {
+      "node_id": "93bc57af-a442-52ac-9c91-56d15a3a5099",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 15",
+      "span_start_char": 22493,
+      "span_end_char": 24652
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "647a3607-d3be-5e65-9369-7f7c669ccfc8",
+      "canonical_name": "trừ trường hợp quy định tại điểm b và điểm c khoản này",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "205c287d-9ff2-5d06-9658-ed08acb151f0",
+      "canonical_name": "hành vi xâm phạm an ninh mạng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "3d385b15-71ee-5518-970b-d7e14fc74a79",
+      "canonical_name": "trong trường hợp có yêu cầu quản lý nhà nước về an ninh mạng hoặc hết thời hạn khắc phục điể",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d0be39ae-2c01-556a-b73c-90cba5363b6f",
+      "canonical_name": "trong trường hợp phát hiện điểm yếu, lỗ hổng bảo mật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6564be07-3d0a-5a8f-88e4-a18826be91bf",
+      "canonical_name": "trong trường hợp quy định tại các điểm a, b và c khoản 2 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "7b3f1444-832d-5825-9fcb-afed4bfdf2c4",
+      "node_label": "Điều 13",
+      "chunk_id": "7a0f69b6-b65f-593e-b7f9-c7f836e49347",
+      "evidence_start": 20646,
+      "evidence_end": 20655,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "93bc57af-a442-52ac-9c91-56d15a3a5099",
+      "node_label": "Điều 15",
+      "chunk_id": "867676ea-4e80-5c92-83a3-60fd2e04895d",
+      "evidence_start": 24302,
+      "evidence_end": 24311,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "2df0c864-7a66-5e40-a0ac-c647704f227e",
+      "node_label": "Điều 11",
+      "chunk_id": "69108bb8-b15f-586e-991b-9a45d1bf2af0",
+      "evidence_start": 15747,
+      "evidence_end": 15756,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "an ninh · CHÍNH PHỦ",
+  "topic_keywords": [
+    "An ninh và kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc…",
+    "an ninh · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "trừ trường hợp quy định tại điểm b và điểm c khoản này",
+    "hành vi xâm phạm an ninh mạng",
+    "trong trường hợp có yêu cầu quản lý nhà nước về an ninh mạng hoặc hết thời hạn khắc phục điể",
+    "trong trường hợp phát hiện điểm yếu, lỗ hổng bảo mật",
+    "trong trường hợp quy định tại các điểm a, b và c khoản 2 Điều này"
+  ]
+}

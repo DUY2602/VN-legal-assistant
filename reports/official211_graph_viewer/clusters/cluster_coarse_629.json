@@ -1,1 +1,74 @@
-{"cluster_id":"cluster_coarse_629","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"yêu cầu chức · dữ liệu","naming_reason":"Cụm từ ‘yêu cầu chức’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"85dd0c77-9c65-545c-bd04-914c15f3cad9","vbpl_id":"146205","so_ky_hieu":"22/2020/TT-BTTTT","label":"Điều 5","span_start_char":3085,"span_end_char":5483},{"node_id":"d853cecd-2fae-548e-a959-1311afbfe254","vbpl_id":"146205","so_ky_hieu":"22/2020/TT-BTTTT","label":"Điều 7","span_start_char":5701,"span_end_char":8637}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":27},{"entity_id":"872af7a3-99f3-500d-b385-50495fd3e2cc","canonical_name":"trong trường hợp tổ chức cung cấp dịch vụ chứng thực chữ ký số có cung cấp dịch vụ OCSP","entity_type":"condition","count_in_cluster":2}],"summary_points":[{"vbpl_id":"146205","so_ky_hieu":"22/2020/TT-BTTTT","node_id":"d853cecd-2fae-548e-a959-1311afbfe254","node_label":"Điều 7","chunk_id":"b572e065-32e8-541c-a78f-5a04fe68ff49","evidence_start":6532,"evidence_end":6619,"evidence_text":"trong trường hợp tổ chức cung cấp dịch vụ chứng thực chữ ký số có cung cấp dịch vụ OCSP","evidence_sha256":"862a53c2198a70c76945f486b3f23a7497f10bc69f719ec7ba5ca80097031fc5"},{"vbpl_id":"146205","so_ky_hieu":"22/2020/TT-BTTTT","node_id":"85dd0c77-9c65-545c-bd04-914c15f3cad9","node_label":"Điều 5","chunk_id":"424d7e48-570b-5f2b-b083-b21fee99ee98","evidence_start":3131,"evidence_end":3288,"evidence_text":"a) Trường hợp người ký số trên thông điệp dữ liệu là cá nhân, cho phép người ký số sử dụng khóa bí mật cá nhân để thực hiện việc ký số vào thông điệp dữ liệu","evidence_sha256":"970037ac2bf1ea0bfeddd03010c37d6695a23938aa816c5dbe51fa29c25c04d0"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_629",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Yêu cầu chức và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: yêu cầu chức; dữ liệu. Văn bản nguồn: 22/2020/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "85dd0c77-9c65-545c-bd04-914c15f3cad9",
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 3085,
+      "span_end_char": 5483
+    },
+    {
+      "node_id": "d853cecd-2fae-548e-a959-1311afbfe254",
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "label": "Điều 7",
+      "span_start_char": 5701,
+      "span_end_char": 8637
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 27
+    },
+    {
+      "entity_id": "872af7a3-99f3-500d-b385-50495fd3e2cc",
+      "canonical_name": "trong trường hợp tổ chức cung cấp dịch vụ chứng thực chữ ký số có cung cấp dịch vụ OCSP",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "node_id": "d853cecd-2fae-548e-a959-1311afbfe254",
+      "node_label": "Điều 7",
+      "chunk_id": "b572e065-32e8-541c-a78f-5a04fe68ff49",
+      "evidence_start": 6532,
+      "evidence_end": 6619,
+      "evidence_text": "trong trường hợp tổ chức cung cấp dịch vụ chứng thực chữ ký số có cung cấp dịch vụ OCSP",
+      "evidence_sha256": "862a53c2198a70c76945f486b3f23a7497f10bc69f719ec7ba5ca80097031fc5"
+    },
+    {
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "node_id": "85dd0c77-9c65-545c-bd04-914c15f3cad9",
+      "node_label": "Điều 5",
+      "chunk_id": "424d7e48-570b-5f2b-b083-b21fee99ee98",
+      "evidence_start": 3131,
+      "evidence_end": 3288,
+      "evidence_text": "a) Trường hợp người ký số trên thông điệp dữ liệu là cá nhân, cho phép người ký số sử dụng khóa bí mật cá nhân để thực hiện việc ký số vào thông điệp dữ liệu",
+      "evidence_sha256": "970037ac2bf1ea0bfeddd03010c37d6695a23938aa816c5dbe51fa29c25c04d0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "yêu cầu chức · dữ liệu",
+  "topic_keywords": [
+    "Yêu cầu chức và dữ liệu",
+    "yêu cầu chức · dữ liệu",
+    "dữ liệu",
+    "trong trường hợp tổ chức cung cấp dịch vụ chứng thực chữ ký số có cung cấp dịch vụ OCSP"
+  ]
+}

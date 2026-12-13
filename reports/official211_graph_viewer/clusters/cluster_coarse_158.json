@@ -1,1 +1,101 @@
-{"cluster_id":"cluster_coarse_158","level":"shelf","parent_cluster_id":null,"topic_name":"bằng bảo hộ · Điều 88","naming_reason":"Cụm từ ‘bằng bảo hộ’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 88.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":6,"member_articles":[{"node_id":"2e68e3b7-8a16-556c-823e-8561cf759889","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 88","span_start_char":71558,"span_end_char":71980},{"node_id":"5bb6b947-9cf1-59cf-82de-f0f236738b29","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 99","span_start_char":82713,"span_end_char":83013},{"node_id":"ae96be0e-5e95-567d-8ba5-bd5d86c0a20c","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 104","span_start_char":87628,"span_end_char":88029},{"node_id":"7a78d3a0-8cd2-571a-b62b-523db5d37a10","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 112","span_start_char":96594,"span_end_char":97061},{"node_id":"9425a5d9-dbc7-5343-8c63-d41d73573943","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 118","span_start_char":101981,"span_end_char":102351},{"node_id":"3f0aac4e-2964-5f22-b2c1-1da7071398af","vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","label":"Điều 120","span_start_char":103277,"span_end_char":103738}],"key_entities":[],"summary_points":[{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"2e68e3b7-8a16-556c-823e-8561cf759889","node_label":"Điều 88","chunk_id":"2e68e3b7-8a16-556c-823e-8561cf759889","evidence_start":71558,"evidence_end":71778,"evidence_text":"Điều 88. Quyền đăng ký chỉ dẫn địa lý\nQuyền đăng ký chỉ dẫn địa lý của Việt Nam thuộc về Nhà nước. Nhà nước cho phép tổ chức, cá nhân sản xuất sản phẩm mang chỉ dẫn địa lý, tổ chức tập thể đại diện cho các tổ chức, cá nh","evidence_sha256":"1fce07d9a205fcecfa9cdc1daf578b17bab3b9473499b38c0c1e38c9ce0da6c4"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"5bb6b947-9cf1-59cf-82de-f0f236738b29","node_label":"Điều 99","chunk_id":"5bb6b947-9cf1-59cf-82de-f0f236738b29","evidence_start":82713,"evidence_end":82933,"evidence_text":"Điều 99. Công bố các quyết định liên quan đến văn bằng bảo hộ\nQuyết định cấp, chấm dứt, hủy bỏ, sửa đổi văn bằng bảo hộ quyền sở hữu công nghiệp được cơ quan quản lý nhà nước về quyền sở hữu công nghiệp công bố trên Công","evidence_sha256":"aaaad101ede151c15da990c68c004cfec2db0968178719547a86b1ac02518475"},{"vbpl_id":"16748","so_ky_hieu":"50/2005/QH11","node_id":"ae96be0e-5e95-567d-8ba5-bd5d86c0a20c","node_label":"Điều 104","chunk_id":"ae96be0e-5e95-567d-8ba5-bd5d86c0a20c","evidence_start":87628,"evidence_end":87848,"evidence_text":"Điều 104. Yêu cầu đối với đơn đăng ký thiết kế bố trí\nTài liệu, mẫu vật, thông tin xác định thiết kế bố trí cần bảo hộ trong đơn đăng ký thiết kế bố trí bao gồm:\n1. Bản vẽ, ảnh chụp thiết kế bố trí;\n2. Thông tin về chức ","evidence_sha256":"383680e4d9543e304e7f4b798d675daaa352d817f8547add6ba7d07e07caac67"}]}
+{
+  "cluster_id": "cluster_coarse_158",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Cấp văn bằng bảo hộ, đăng bạ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cấp văn bằng bảo hộ, đăng bạ; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "2e68e3b7-8a16-556c-823e-8561cf759889",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 88",
+      "span_start_char": 71558,
+      "span_end_char": 71980
+    },
+    {
+      "node_id": "5bb6b947-9cf1-59cf-82de-f0f236738b29",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 99",
+      "span_start_char": 82713,
+      "span_end_char": 83013
+    },
+    {
+      "node_id": "ae96be0e-5e95-567d-8ba5-bd5d86c0a20c",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 104",
+      "span_start_char": 87628,
+      "span_end_char": 88029
+    },
+    {
+      "node_id": "7a78d3a0-8cd2-571a-b62b-523db5d37a10",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 112",
+      "span_start_char": 96594,
+      "span_end_char": 97061
+    },
+    {
+      "node_id": "9425a5d9-dbc7-5343-8c63-d41d73573943",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 118",
+      "span_start_char": 101981,
+      "span_end_char": 102351
+    },
+    {
+      "node_id": "3f0aac4e-2964-5f22-b2c1-1da7071398af",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 120",
+      "span_start_char": 103277,
+      "span_end_char": 103738
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "2e68e3b7-8a16-556c-823e-8561cf759889",
+      "node_label": "Điều 88",
+      "chunk_id": "2e68e3b7-8a16-556c-823e-8561cf759889",
+      "evidence_start": 71558,
+      "evidence_end": 71778,
+      "evidence_text": "Điều 88. Quyền đăng ký chỉ dẫn địa lý\nQuyền đăng ký chỉ dẫn địa lý của Việt Nam thuộc về Nhà nước. Nhà nước cho phép tổ chức, cá nhân sản xuất sản phẩm mang chỉ dẫn địa lý, tổ chức tập thể đại diện cho các tổ chức, cá nh",
+      "evidence_sha256": "1fce07d9a205fcecfa9cdc1daf578b17bab3b9473499b38c0c1e38c9ce0da6c4"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "5bb6b947-9cf1-59cf-82de-f0f236738b29",
+      "node_label": "Điều 99",
+      "chunk_id": "5bb6b947-9cf1-59cf-82de-f0f236738b29",
+      "evidence_start": 82713,
+      "evidence_end": 82933,
+      "evidence_text": "Điều 99. Công bố các quyết định liên quan đến văn bằng bảo hộ\nQuyết định cấp, chấm dứt, hủy bỏ, sửa đổi văn bằng bảo hộ quyền sở hữu công nghiệp được cơ quan quản lý nhà nước về quyền sở hữu công nghiệp công bố trên Công",
+      "evidence_sha256": "aaaad101ede151c15da990c68c004cfec2db0968178719547a86b1ac02518475"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "ae96be0e-5e95-567d-8ba5-bd5d86c0a20c",
+      "node_label": "Điều 104",
+      "chunk_id": "ae96be0e-5e95-567d-8ba5-bd5d86c0a20c",
+      "evidence_start": 87628,
+      "evidence_end": 87848,
+      "evidence_text": "Điều 104. Yêu cầu đối với đơn đăng ký thiết kế bố trí\nTài liệu, mẫu vật, thông tin xác định thiết kế bố trí cần bảo hộ trong đơn đăng ký thiết kế bố trí bao gồm:\n1. Bản vẽ, ảnh chụp thiết kế bố trí;\n2. Thông tin về chức ",
+      "evidence_sha256": "383680e4d9543e304e7f4b798d675daaa352d817f8547add6ba7d07e07caac67"
+    }
+  ],
+  "source_topic_name": "bằng bảo hộ · Điều 88",
+  "topic_keywords": [
+    "Cấp văn bằng bảo hộ, đăng bạ",
+    "bằng bảo hộ · Điều 88"
+  ]
+}

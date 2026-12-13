@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_325","level":"shelf","parent_cluster_id":null,"topic_name":"mức đầu tư · Điều 4","naming_reason":"Cụm từ ‘mức đầu tư’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 4.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"b98f5eb0-0b64-5dc0-8602-a9d50b2c3d01","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Điều 4","span_start_char":3577,"span_end_char":4104},{"node_id":"161fad8e-99ba-5dfc-9826-6c74d5489f5e","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Điều 5","span_start_char":4104,"span_end_char":4450},{"node_id":"745547dc-40d4-5abe-a276-438fa642611a","vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","label":"Điều 7","span_start_char":8663,"span_end_char":9556}],"key_entities":[],"summary_points":[{"vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","node_id":"b98f5eb0-0b64-5dc0-8602-a9d50b2c3d01","node_label":"Điều 4","chunk_id":"f29e9239-4dfa-54e4-8169-4ed840130649","evidence_start":3855,"evidence_end":3910,"evidence_text":"quy định tại khoản 2 Điều 12 Nghị định số 73/2019/NĐ-CP","evidence_sha256":"ea4d768cbb5755872ca759738013c4f6b221835b7eef507db036a0905a94b4e3"},{"vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","node_id":"161fad8e-99ba-5dfc-9826-6c74d5489f5e","node_label":"Điều 5","chunk_id":"161fad8e-99ba-5dfc-9826-6c74d5489f5e","evidence_start":4104,"evidence_end":4324,"evidence_text":"Điều 5. Phương pháp xác định tổng mức đầu tư\nTổng mức đầu tư được xác định theo các phương pháp quy định tại khoản 4 Điều 19 Nghị định số 73/2019/NĐ-CP (được sửa đổi, bổ sung tại điểm đ khoản 13 Điều 1 Nghị định số 82/20","evidence_sha256":"fa1fc6775ab89556d95b8e2f0683ae98702acc22f2b8667f88cdc2d6277c4f2b"},{"vbpl_id":"174931","so_ky_hieu":"18/2024/TT-BTTTT","node_id":"745547dc-40d4-5abe-a276-438fa642611a","node_label":"Điều 7","chunk_id":"745547dc-40d4-5abe-a276-438fa642611a","evidence_start":8663,"evidence_end":8883,"evidence_text":"Điều 7. Hệ thống định mức ứng dụng công nghệ thông tin\n1. Hệ thống định mức ứng dụng công nghệ thông tin bao gồm định mức kinh tế - kỹ thuật và định mức chi phí tỷ lệ.\n2. Định mức kinh tế - kỹ thuật là mức hao phí cần th","evidence_sha256":"b83ffb94d6e0391ee676f4aafe9482c4f21ee9bb440895dbad8b83b26887e468"}]}
+{
+  "cluster_id": "cluster_coarse_325",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phương pháp xác định tổng mức đầu tư",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phương pháp xác định tổng mức đầu tư; văn bản nguồn: 18/2024/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b98f5eb0-0b64-5dc0-8602-a9d50b2c3d01",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 3577,
+      "span_end_char": 4104
+    },
+    {
+      "node_id": "161fad8e-99ba-5dfc-9826-6c74d5489f5e",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 4104,
+      "span_end_char": 4450
+    },
+    {
+      "node_id": "745547dc-40d4-5abe-a276-438fa642611a",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 7",
+      "span_start_char": 8663,
+      "span_end_char": 9556
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "b98f5eb0-0b64-5dc0-8602-a9d50b2c3d01",
+      "node_label": "Điều 4",
+      "chunk_id": "f29e9239-4dfa-54e4-8169-4ed840130649",
+      "evidence_start": 3855,
+      "evidence_end": 3910,
+      "evidence_text": "quy định tại khoản 2 Điều 12 Nghị định số 73/2019/NĐ-CP",
+      "evidence_sha256": "ea4d768cbb5755872ca759738013c4f6b221835b7eef507db036a0905a94b4e3"
+    },
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "161fad8e-99ba-5dfc-9826-6c74d5489f5e",
+      "node_label": "Điều 5",
+      "chunk_id": "161fad8e-99ba-5dfc-9826-6c74d5489f5e",
+      "evidence_start": 4104,
+      "evidence_end": 4324,
+      "evidence_text": "Điều 5. Phương pháp xác định tổng mức đầu tư\nTổng mức đầu tư được xác định theo các phương pháp quy định tại khoản 4 Điều 19 Nghị định số 73/2019/NĐ-CP (được sửa đổi, bổ sung tại điểm đ khoản 13 Điều 1 Nghị định số 82/20",
+      "evidence_sha256": "fa1fc6775ab89556d95b8e2f0683ae98702acc22f2b8667f88cdc2d6277c4f2b"
+    },
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "745547dc-40d4-5abe-a276-438fa642611a",
+      "node_label": "Điều 7",
+      "chunk_id": "745547dc-40d4-5abe-a276-438fa642611a",
+      "evidence_start": 8663,
+      "evidence_end": 8883,
+      "evidence_text": "Điều 7. Hệ thống định mức ứng dụng công nghệ thông tin\n1. Hệ thống định mức ứng dụng công nghệ thông tin bao gồm định mức kinh tế - kỹ thuật và định mức chi phí tỷ lệ.\n2. Định mức kinh tế - kỹ thuật là mức hao phí cần th",
+      "evidence_sha256": "b83ffb94d6e0391ee676f4aafe9482c4f21ee9bb440895dbad8b83b26887e468"
+    }
+  ],
+  "source_topic_name": "mức đầu tư · Điều 4",
+  "topic_keywords": [
+    "Phương pháp xác định tổng mức đầu tư",
+    "mức đầu tư · Điều 4"
+  ]
+}

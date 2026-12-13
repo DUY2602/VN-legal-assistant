@@ -1,1 +1,94 @@
-{"cluster_id":"cluster_coarse_278","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"phụ lục · CHÍNH PHỦ","naming_reason":"Cụm từ ‘phụ lục’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘CHÍNH PHỦ’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":4,"member_articles":[{"node_id":"3e71c511-92c0-50f4-9473-4c267b45f7ed","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Phụ lục I","span_start_char":90192,"span_end_char":91781},{"node_id":"444bd736-7097-596c-a289-f509af3b80c4","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Phụ lục II","span_start_char":91781,"span_end_char":93440},{"node_id":"339431b0-b8f5-5197-b18a-25a1e7561e91","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Phụ lục III","span_start_char":93440,"span_end_char":94902},{"node_id":"24074fcb-481c-503f-9c5f-b5fc71e1d966","vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","label":"Phụ lục IV","span_start_char":94902,"span_end_char":96641}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":8}],"summary_points":[{"vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","node_id":"3e71c511-92c0-50f4-9473-4c267b45f7ed","node_label":"Phụ lục I","chunk_id":"2188c38d-ac28-55f2-9a9c-f1e0ed884f83","evidence_start":90538,"evidence_end":90594,"evidence_text":"Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006","evidence_sha256":"c4d1fe452174213a76d8e4ad7bfb9bb8ffae252f63ca7a5b27a17b0dea3ae5ce"},{"vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","node_id":"339431b0-b8f5-5197-b18a-25a1e7561e91","node_label":"Phụ lục III","chunk_id":"f023d6e8-11ec-5de1-b53c-38358ea80cb7","evidence_start":93850,"evidence_end":93906,"evidence_text":"Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006","evidence_sha256":"c4d1fe452174213a76d8e4ad7bfb9bb8ffae252f63ca7a5b27a17b0dea3ae5ce"},{"vbpl_id":"137805","so_ky_hieu":"73/2019/NĐ-CP","node_id":"444bd736-7097-596c-a289-f509af3b80c4","node_label":"Phụ lục II","chunk_id":"b1c69b03-23ca-588f-b9cf-4ae873239f24","evidence_start":91889,"evidence_end":91898,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_278",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Phụ lục và mẫu tờ trình thẩm định, phê duyệt dự án",
+  "naming_reason": "Chủ đề phụ lục; tiêu đề thành viên: MẪU TỜ TRÌNH THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN; văn bản nguồn 73/2019/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "3e71c511-92c0-50f4-9473-4c267b45f7ed",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Phụ lục I",
+      "span_start_char": 90192,
+      "span_end_char": 91781
+    },
+    {
+      "node_id": "444bd736-7097-596c-a289-f509af3b80c4",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Phụ lục II",
+      "span_start_char": 91781,
+      "span_end_char": 93440
+    },
+    {
+      "node_id": "339431b0-b8f5-5197-b18a-25a1e7561e91",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Phụ lục III",
+      "span_start_char": 93440,
+      "span_end_char": 94902
+    },
+    {
+      "node_id": "24074fcb-481c-503f-9c5f-b5fc71e1d966",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Phụ lục IV",
+      "span_start_char": 94902,
+      "span_end_char": 96641
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 8
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "3e71c511-92c0-50f4-9473-4c267b45f7ed",
+      "node_label": "Phụ lục I",
+      "chunk_id": "2188c38d-ac28-55f2-9a9c-f1e0ed884f83",
+      "evidence_start": 90538,
+      "evidence_end": 90594,
+      "evidence_text": "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006",
+      "evidence_sha256": "c4d1fe452174213a76d8e4ad7bfb9bb8ffae252f63ca7a5b27a17b0dea3ae5ce"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "339431b0-b8f5-5197-b18a-25a1e7561e91",
+      "node_label": "Phụ lục III",
+      "chunk_id": "f023d6e8-11ec-5de1-b53c-38358ea80cb7",
+      "evidence_start": 93850,
+      "evidence_end": 93906,
+      "evidence_text": "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006",
+      "evidence_sha256": "c4d1fe452174213a76d8e4ad7bfb9bb8ffae252f63ca7a5b27a17b0dea3ae5ce"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "444bd736-7097-596c-a289-f509af3b80c4",
+      "node_label": "Phụ lục II",
+      "chunk_id": "b1c69b03-23ca-588f-b9cf-4ae873239f24",
+      "evidence_start": 91889,
+      "evidence_end": 91898,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "phụ lục · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Phụ lục và mẫu tờ trình thẩm định, phê duyệt dự án",
+    "phụ lục · CHÍNH PHỦ",
+    "CHÍNH PHỦ"
+  ]
+}

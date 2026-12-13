@@ -1,1 +1,125 @@
-{"cluster_id":"cluster_coarse_114","level":"shelf","parent_cluster_id":null,"topic_name":"mẫu số · Mẫu số 02","naming_reason":"Cụm từ ‘mẫu số’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Mẫu số 02.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":9,"member_articles":[{"node_id":"03030059-a93b-5319-a410-33d2c1f93918","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Điều 2","span_start_char":18039,"span_end_char":18312},{"node_id":"e3bcd357-fd36-5b18-9fc6-afc91615d09d","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Điều 3","span_start_char":18312,"span_end_char":18594},{"node_id":"18cf56f5-16e6-55d2-aee2-1faab4c4dc6d","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Điều 4","span_start_char":18594,"span_end_char":18844},{"node_id":"52b1df03-b354-5f42-a746-f6f75c8904e9","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"PHỤ LỤC","span_start_char":18844,"span_end_char":18961},{"node_id":"471c06e4-d9e6-56ff-a715-4d1640ae77eb","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 01","span_start_char":18961,"span_end_char":19006},{"node_id":"d9a80fec-528d-5a8f-9e85-33f644cc6655","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 02","span_start_char":19006,"span_end_char":19036},{"node_id":"bd0973f7-82b3-521d-b159-b09a3228653b","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 03","span_start_char":19036,"span_end_char":19086},{"node_id":"4cefefa2-b8bc-5c92-b785-ed5da8ce7d8d","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 02","span_start_char":20121,"span_end_char":21043},{"node_id":"8926b35a-c742-57a8-a502-dc4a37007a33","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 03","span_start_char":21043,"span_end_char":22327}],"key_entities":[],"summary_points":[{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"03030059-a93b-5319-a410-33d2c1f93918","node_label":"Điều 2","chunk_id":"03030059-a93b-5319-a410-33d2c1f93918","evidence_start":18039,"evidence_end":18259,"evidence_text":"Điều 2. Tổ chức thực hiện\nCục trưởng Cục Viễn thông, Thủ trưởng cơ quan, đơn vị thuộc Bộ Thông tin và Truyền thông, Giám đốc Sở Thông tin và Truyền thông các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân ","evidence_sha256":"6ad7f462a99392bb08fe7edb6cf7f4cbee3c17af25b48b6af5eeb8b9cf8d9578"},{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"e3bcd357-fd36-5b18-9fc6-afc91615d09d","node_label":"Điều 3","chunk_id":"e3bcd357-fd36-5b18-9fc6-afc91615d09d","evidence_start":18312,"evidence_end":18532,"evidence_text":"Điều 3. Hiệu lực thi hành\n1.Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2019.\n2. Thông báo tiếp nhận bản công bố hợp quy được cấp trước ngày Thông tư này có hiệu lực thi hành được tiếp tục thực hiện cho ","evidence_sha256":"bbbf5c7e5681ee4e08120784fe05619237c6fe8ea42d1dbd0572547d31f490d1"},{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"18cf56f5-16e6-55d2-aee2-1faab4c4dc6d","node_label":"Điều 4","chunk_id":"18cf56f5-16e6-55d2-aee2-1faab4c4dc6d","evidence_start":18594,"evidence_end":18814,"evidence_text":"Điều 4. Trách nhiệm thi hành\nTrong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Thông tin và Truyền thông (Cục Viễn thông) để xem xét, giải quyết./.\nBỘ TR","evidence_sha256":"91fb0ebe1632a6bbe0ad9be1086610849a6b9088f9d829f9289afb1b5464e784"}]}
+{
+  "cluster_id": "cluster_coarse_114",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu chứng nhận hợp quy sản phẩm công nghệ thông tin",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "03030059-a93b-5319-a410-33d2c1f93918",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 18039,
+      "span_end_char": 18312
+    },
+    {
+      "node_id": "e3bcd357-fd36-5b18-9fc6-afc91615d09d",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 18312,
+      "span_end_char": 18594
+    },
+    {
+      "node_id": "18cf56f5-16e6-55d2-aee2-1faab4c4dc6d",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 18594,
+      "span_end_char": 18844
+    },
+    {
+      "node_id": "52b1df03-b354-5f42-a746-f6f75c8904e9",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "PHỤ LỤC",
+      "span_start_char": 18844,
+      "span_end_char": 18961
+    },
+    {
+      "node_id": "471c06e4-d9e6-56ff-a715-4d1640ae77eb",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 01",
+      "span_start_char": 18961,
+      "span_end_char": 19006
+    },
+    {
+      "node_id": "d9a80fec-528d-5a8f-9e85-33f644cc6655",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 02",
+      "span_start_char": 19006,
+      "span_end_char": 19036
+    },
+    {
+      "node_id": "bd0973f7-82b3-521d-b159-b09a3228653b",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 03",
+      "span_start_char": 19036,
+      "span_end_char": 19086
+    },
+    {
+      "node_id": "4cefefa2-b8bc-5c92-b785-ed5da8ce7d8d",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 02",
+      "span_start_char": 20121,
+      "span_end_char": 21043
+    },
+    {
+      "node_id": "8926b35a-c742-57a8-a502-dc4a37007a33",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 03",
+      "span_start_char": 21043,
+      "span_end_char": 22327
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "03030059-a93b-5319-a410-33d2c1f93918",
+      "node_label": "Điều 2",
+      "chunk_id": "03030059-a93b-5319-a410-33d2c1f93918",
+      "evidence_start": 18039,
+      "evidence_end": 18259,
+      "evidence_text": "Điều 2. Tổ chức thực hiện\nCục trưởng Cục Viễn thông, Thủ trưởng cơ quan, đơn vị thuộc Bộ Thông tin và Truyền thông, Giám đốc Sở Thông tin và Truyền thông các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân ",
+      "evidence_sha256": "6ad7f462a99392bb08fe7edb6cf7f4cbee3c17af25b48b6af5eeb8b9cf8d9578"
+    },
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "e3bcd357-fd36-5b18-9fc6-afc91615d09d",
+      "node_label": "Điều 3",
+      "chunk_id": "e3bcd357-fd36-5b18-9fc6-afc91615d09d",
+      "evidence_start": 18312,
+      "evidence_end": 18532,
+      "evidence_text": "Điều 3. Hiệu lực thi hành\n1.Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2019.\n2. Thông báo tiếp nhận bản công bố hợp quy được cấp trước ngày Thông tư này có hiệu lực thi hành được tiếp tục thực hiện cho ",
+      "evidence_sha256": "bbbf5c7e5681ee4e08120784fe05619237c6fe8ea42d1dbd0572547d31f490d1"
+    },
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "18cf56f5-16e6-55d2-aee2-1faab4c4dc6d",
+      "node_label": "Điều 4",
+      "chunk_id": "18cf56f5-16e6-55d2-aee2-1faab4c4dc6d",
+      "evidence_start": 18594,
+      "evidence_end": 18814,
+      "evidence_text": "Điều 4. Trách nhiệm thi hành\nTrong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Thông tin và Truyền thông (Cục Viễn thông) để xem xét, giải quyết./.\nBỘ TR",
+      "evidence_sha256": "91fb0ebe1632a6bbe0ad9be1086610849a6b9088f9d829f9289afb1b5464e784"
+    }
+  ],
+  "source_topic_name": "mẫu số · Mẫu số 02",
+  "topic_keywords": [
+    "Biểu mẫu chứng nhận hợp quy sản phẩm công nghệ thông tin",
+    "mẫu số · Mẫu số 02"
+  ]
+}

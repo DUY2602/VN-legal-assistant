@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_689","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương II · Điều 14","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 14.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":1,"member_articles":[{"node_id":"6afd26dc-08b4-5d3d-96f8-910f081fc816","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 14","span_start_char":10255,"span_end_char":10743}],"key_entities":[],"summary_points":[{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"6afd26dc-08b4-5d3d-96f8-910f081fc816","node_label":"Điều 14","chunk_id":"6afd26dc-08b4-5d3d-96f8-910f081fc816","evidence_start":10255,"evidence_end":10475,"evidence_text":"Điều 14. Vi phạm quy định về liên doanh, liên kết, nhận tài trợ để hoạt động khoa học và công nghệ\nPhạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với cá nhân thuộc tổ chức khoa học và công nghệ nhận tài trợ trực ti","evidence_sha256":"11e98a1e8d4c4bd59b7bf3a728a9fadec5a0b4b475ddd13a153ef96c42cecbb6"}]}
+{
+  "cluster_id": "cluster_coarse_689",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Vi phạm quy định về liên doanh, liên kết, nhận tài trợ để hoạt động khoa học và công…",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Vi phạm quy định về liên doanh, liên kết, nhận tài trợ để hoạt động khoa học và công nghệ; thuộc văn bản về Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển… (64/2013/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "6afd26dc-08b4-5d3d-96f8-910f081fc816",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 10255,
+      "span_end_char": 10743
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "6afd26dc-08b4-5d3d-96f8-910f081fc816",
+      "node_label": "Điều 14",
+      "chunk_id": "6afd26dc-08b4-5d3d-96f8-910f081fc816",
+      "evidence_start": 10255,
+      "evidence_end": 10475,
+      "evidence_text": "Điều 14. Vi phạm quy định về liên doanh, liên kết, nhận tài trợ để hoạt động khoa học và công nghệ\nPhạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với cá nhân thuộc tổ chức khoa học và công nghệ nhận tài trợ trực ti",
+      "evidence_sha256": "11e98a1e8d4c4bd59b7bf3a728a9fadec5a0b4b475ddd13a153ef96c42cecbb6"
+    }
+  ],
+  "source_topic_name": "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương II · Điều 14",
+  "topic_keywords": [
+    "Vi phạm quy định về liên doanh, liên kết, nhận tài trợ để hoạt động khoa học và công…",
+    "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương II · Điều 14"
+  ]
+}

@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_280","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"quyền sở hữu công nghiệp · CHÍNH PHỦ","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: quyền sở hữu công nghiệp, CHÍNH PHỦ.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":4,"member_articles":[{"node_id":"d0f22889-b610-5ffb-9344-22b0eb9a481a","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 1","span_start_char":1215,"span_end_char":1993},{"node_id":"b84082a2-957c-5325-8eb3-864ab224a869","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 2","span_start_char":1993,"span_end_char":2460},{"node_id":"979ebe59-7b0f-552d-923e-51d407340c18","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 3","span_start_char":2460,"span_end_char":6152},{"node_id":"f69344f4-daa7-56ba-93c6-8b05fb5f90c3","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Phần mở đầu","span_start_char":6152,"span_end_char":292304}],"key_entities":[{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":30},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":10},{"entity_id":"b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22","canonical_name":"sáng chế","entity_type":"object","count_in_cluster":10},{"entity_id":"cbdadadc-4153-5d32-9205-388f70444093","canonical_name":"kiểu dáng công nghiệp","entity_type":"object","count_in_cluster":5},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":5},{"entity_id":"0cbc9bd2-fcb3-5b9d-97fa-a8de62a0243e","canonical_name":"hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn","entity_type":"permitted_or_prohibited_act","count_in_cluster":4}],"summary_points":[{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"f69344f4-daa7-56ba-93c6-8b05fb5f90c3","node_label":"Phần mở đầu","chunk_id":"92e842fb-e7b8-565d-b448-bc92b5d036dd","evidence_start":6333,"evidence_end":6353,"evidence_text":"quy định tại Điều 10","evidence_sha256":"16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"},{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"979ebe59-7b0f-552d-923e-51d407340c18","node_label":"Điều 3","chunk_id":"f9664762-e03a-5dee-a870-32aaa16d048f","evidence_start":3330,"evidence_end":3351,"evidence_text":"kiểu dáng công nghiệp","evidence_sha256":"5aa882f188e21b6d17e44200a804bc2a2177726f2e604bec89076548ac80e564"},{"vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","node_id":"d0f22889-b610-5ffb-9344-22b0eb9a481a","node_label":"Điều 1","chunk_id":"66bbc398-fc5c-5e64-933d-9c4ff4409190","evidence_start":384,"evidence_end":438,"evidence_text":"Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015","evidence_sha256":"592f69778f6f4e5e6080c40341f072c623b9574b047c7c6ab3fa6defa63ba3c5"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_280",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Quyền sở hữu công nghiệp và một số điều và biện pháp thi hành luật sở hữu trí tuệ về sở…",
+  "naming_reason": "Chủ đề quyền sở hữu công nghiệp; tiêu đề thành viên: Một số điều và biện pháp thi hành luật sở hữu trí tuệ về sở hữu công…; văn bản nguồn 65/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "d0f22889-b610-5ffb-9344-22b0eb9a481a",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 1215,
+      "span_end_char": 1993
+    },
+    {
+      "node_id": "b84082a2-957c-5325-8eb3-864ab224a869",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1993,
+      "span_end_char": 2460
+    },
+    {
+      "node_id": "979ebe59-7b0f-552d-923e-51d407340c18",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 2460,
+      "span_end_char": 6152
+    },
+    {
+      "node_id": "f69344f4-daa7-56ba-93c6-8b05fb5f90c3",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 6152,
+      "span_end_char": 292304
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 30
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "cbdadadc-4153-5d32-9205-388f70444093",
+      "canonical_name": "kiểu dáng công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "0cbc9bd2-fcb3-5b9d-97fa-a8de62a0243e",
+      "canonical_name": "hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 4
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "f69344f4-daa7-56ba-93c6-8b05fb5f90c3",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "92e842fb-e7b8-565d-b448-bc92b5d036dd",
+      "evidence_start": 6333,
+      "evidence_end": 6353,
+      "evidence_text": "quy định tại Điều 10",
+      "evidence_sha256": "16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "979ebe59-7b0f-552d-923e-51d407340c18",
+      "node_label": "Điều 3",
+      "chunk_id": "f9664762-e03a-5dee-a870-32aaa16d048f",
+      "evidence_start": 3330,
+      "evidence_end": 3351,
+      "evidence_text": "kiểu dáng công nghiệp",
+      "evidence_sha256": "5aa882f188e21b6d17e44200a804bc2a2177726f2e604bec89076548ac80e564"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "d0f22889-b610-5ffb-9344-22b0eb9a481a",
+      "node_label": "Điều 1",
+      "chunk_id": "66bbc398-fc5c-5e64-933d-9c4ff4409190",
+      "evidence_start": 384,
+      "evidence_end": 438,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015",
+      "evidence_sha256": "592f69778f6f4e5e6080c40341f072c623b9574b047c7c6ab3fa6defa63ba3c5"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "quyền sở hữu công nghiệp · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Quyền sở hữu công nghiệp và một số điều và biện pháp thi hành luật sở hữu trí tuệ về sở…",
+    "quyền sở hữu công nghiệp · CHÍNH PHỦ",
+    "quyền sở hữu công nghiệp",
+    "CHÍNH PHỦ",
+    "sáng chế",
+    "kiểu dáng công nghiệp",
+    "nhãn hiệu",
+    "hành vi xâm phạm quyền sở hữu công nghiệp, quyền đối với giốn"
+  ]
+}

@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_618","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bồi thường thiệt hại · pháp nhân","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: bồi thường thiệt hại, pháp nhân.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"12e1455d-d63e-5ee3-9795-9af861cbee24","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 658","span_start_char":349250,"span_end_char":349743},{"node_id":"cd2f6d9a-6a39-5b50-9e53-c670fc2f37db","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 659","span_start_char":349743,"span_end_char":350552}],"key_entities":[{"entity_id":"3e8adb82-21be-5881-acd4-fdc94f598943","canonical_name":"bồi thường thiệt hại","entity_type":"penalty","count_in_cluster":2},{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":1},{"entity_id":"4e52ead8-c98f-50a9-8d6d-9355d4455b60","canonical_name":"có quyền yêu cầu bồi thường thiệt hại","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"12e1455d-d63e-5ee3-9795-9af861cbee24","node_label":"Điều 658","chunk_id":"015783ac-2e14-56e5-a3e2-3c72eeacffc1","evidence_start":349577,"evidence_end":349597,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"cd2f6d9a-6a39-5b50-9e53-c670fc2f37db","node_label":"Điều 659","chunk_id":"15121fb5-5b43-5e50-9e90-cc93ce2abab5","evidence_start":350344,"evidence_end":350364,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_618",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Bồi thường thiệt hại và pháp nhân",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: bồi thường thiệt hại; pháp nhân. Văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "12e1455d-d63e-5ee3-9795-9af861cbee24",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 658",
+      "span_start_char": 349250,
+      "span_end_char": 349743
+    },
+    {
+      "node_id": "cd2f6d9a-6a39-5b50-9e53-c670fc2f37db",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 659",
+      "span_start_char": 349743,
+      "span_end_char": 350552
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4e52ead8-c98f-50a9-8d6d-9355d4455b60",
+      "canonical_name": "có quyền yêu cầu bồi thường thiệt hại",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "12e1455d-d63e-5ee3-9795-9af861cbee24",
+      "node_label": "Điều 658",
+      "chunk_id": "015783ac-2e14-56e5-a3e2-3c72eeacffc1",
+      "evidence_start": 349577,
+      "evidence_end": 349597,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "cd2f6d9a-6a39-5b50-9e53-c670fc2f37db",
+      "node_label": "Điều 659",
+      "chunk_id": "15121fb5-5b43-5e50-9e90-cc93ce2abab5",
+      "evidence_start": 350344,
+      "evidence_end": 350364,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bồi thường thiệt hại · pháp nhân",
+  "topic_keywords": [
+    "Bồi thường thiệt hại và pháp nhân",
+    "bồi thường thiệt hại · pháp nhân",
+    "bồi thường thiệt hại",
+    "pháp nhân",
+    "có quyền yêu cầu bồi thường thiệt hại"
+  ]
+}

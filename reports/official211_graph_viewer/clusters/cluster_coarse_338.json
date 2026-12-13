@@ -1,1 +1,92 @@
-{"cluster_id":"cluster_coarse_338","level":"shelf","parent_cluster_id":null,"topic_name":"dấu hợp quy · được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế","naming_reason":"Cụm từ ‘dấu hợp quy’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"ced10f56-b42d-56e8-9cae-e68d7978af87","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 18","span_start_char":14331,"span_end_char":15092},{"node_id":"54542ff3-6cc4-5625-a412-6166a8eb9a69","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 19","span_start_char":15092,"span_end_char":15871},{"node_id":"74d7b2e8-bfb8-5b06-a7b3-33c8c5105098","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 20","span_start_char":15871,"span_end_char":16709}],"key_entities":[{"entity_id":"fd012afc-277c-50ce-836e-688d8e7d62bb","canonical_name":"được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"98f68fa7-4674-5c30-8154-9aee74999600","canonical_name":"Không được in thêm bất kỳ ký tự, hình ảnh, hoa văn khác trong phạm vi dấu hợp quy","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"ced10f56-b42d-56e8-9cae-e68d7978af87","node_label":"Điều 18","chunk_id":"628d2fbb-af3f-5ec4-8ed8-6813569263c3","evidence_start":14494,"evidence_end":14514,"evidence_text":"quy định tại Điều 15","evidence_sha256":"6938fefd2633a06a4424380e1659650e815afe6ed436459c792124afeee975ce"},{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"54542ff3-6cc4-5625-a412-6166a8eb9a69","node_label":"Điều 19","chunk_id":"550026f2-0099-5ab2-a7ea-8f5679918b0a","evidence_start":15374,"evidence_end":15455,"evidence_text":"Không được in thêm bất kỳ ký tự, hình ảnh, hoa văn khác trong phạm vi dấu hợp quy","evidence_sha256":"f419c8dfd00e884b7231738f621610564d24530689063fbd5ddfda380603cf09"},{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"74d7b2e8-bfb8-5b06-a7b3-33c8c5105098","node_label":"Điều 20","chunk_id":"74d7b2e8-bfb8-5b06-a7b3-33c8c5105098","evidence_start":15871,"evidence_end":16091,"evidence_text":"Điều 20. Quản lý dấu hợp quy\n1. Tổ chức, cá nhân sử dụng dấu hợp quy phải tuân thủ theo Thông tư này và chịu trách nhiệm trước cơ quan có thẩm quyền về tính chính xác của dấu hợp quy.\n2. Tổ chức, cá nhân có sản phẩm chứn","evidence_sha256":"b752e42071774888a445f93c8e03dc289291a1d153be0c6defe464ba6443959a"}]}
+{
+  "cluster_id": "cluster_coarse_338",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sử dụng dấu hợp quy",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Sử dụng dấu hợp quy; văn bản nguồn: 30/2011/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "ced10f56-b42d-56e8-9cae-e68d7978af87",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 18",
+      "span_start_char": 14331,
+      "span_end_char": 15092
+    },
+    {
+      "node_id": "54542ff3-6cc4-5625-a412-6166a8eb9a69",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 19",
+      "span_start_char": 15092,
+      "span_end_char": 15871
+    },
+    {
+      "node_id": "74d7b2e8-bfb8-5b06-a7b3-33c8c5105098",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 20",
+      "span_start_char": 15871,
+      "span_end_char": 16709
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "fd012afc-277c-50ce-836e-688d8e7d62bb",
+      "canonical_name": "được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "98f68fa7-4674-5c30-8154-9aee74999600",
+      "canonical_name": "Không được in thêm bất kỳ ký tự, hình ảnh, hoa văn khác trong phạm vi dấu hợp quy",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "ced10f56-b42d-56e8-9cae-e68d7978af87",
+      "node_label": "Điều 18",
+      "chunk_id": "628d2fbb-af3f-5ec4-8ed8-6813569263c3",
+      "evidence_start": 14494,
+      "evidence_end": 14514,
+      "evidence_text": "quy định tại Điều 15",
+      "evidence_sha256": "6938fefd2633a06a4424380e1659650e815afe6ed436459c792124afeee975ce"
+    },
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "54542ff3-6cc4-5625-a412-6166a8eb9a69",
+      "node_label": "Điều 19",
+      "chunk_id": "550026f2-0099-5ab2-a7ea-8f5679918b0a",
+      "evidence_start": 15374,
+      "evidence_end": 15455,
+      "evidence_text": "Không được in thêm bất kỳ ký tự, hình ảnh, hoa văn khác trong phạm vi dấu hợp quy",
+      "evidence_sha256": "f419c8dfd00e884b7231738f621610564d24530689063fbd5ddfda380603cf09"
+    },
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "74d7b2e8-bfb8-5b06-a7b3-33c8c5105098",
+      "node_label": "Điều 20",
+      "chunk_id": "74d7b2e8-bfb8-5b06-a7b3-33c8c5105098",
+      "evidence_start": 15871,
+      "evidence_end": 16091,
+      "evidence_text": "Điều 20. Quản lý dấu hợp quy\n1. Tổ chức, cá nhân sử dụng dấu hợp quy phải tuân thủ theo Thông tư này và chịu trách nhiệm trước cơ quan có thẩm quyền về tính chính xác của dấu hợp quy.\n2. Tổ chức, cá nhân có sản phẩm chứn",
+      "evidence_sha256": "b752e42071774888a445f93c8e03dc289291a1d153be0c6defe464ba6443959a"
+    }
+  ],
+  "source_topic_name": "dấu hợp quy · được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế",
+  "topic_keywords": [
+    "Sử dụng dấu hợp quy",
+    "dấu hợp quy · được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế",
+    "được phép sử dụng dấu hợp quy sau khi đã đăng ký mẫu dấu hợp quy tại cơ quan tiế",
+    "Không được in thêm bất kỳ ký tự, hình ảnh, hoa văn khác trong phạm vi dấu hợp quy"
+  ]
+}

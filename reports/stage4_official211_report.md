@@ -31,3 +31,11 @@
 - Snapshot nén: `reports/official211_graph_viewer/graph_snapshot.json.gz`. Dung lượng trước/sau nén: 73286338 / 9389687 byte, giảm 87.2%. SHA-256 gzip: `ea817c467419fd756e338a60aa5a248696ff0ac71be5b6a6bb7c6db9d6be1e68`; SHA-256 nội dung sau giải nén: `b95d885c4ae116a5a02e4b816e524910930ab2378f74a2ff6d66536e3d28b551`.
 - Viewer đọc `index.json`, tải chi tiết từ `clusters/` khi bấm và tải `search_index.json` khi tìm kiếm; không cần nạp snapshot gộp. Từ thư mục gốc repo chạy `python -m http.server 8000`, rồi mở `http://localhost:8000/reports/official211_graph_viewer/`.
 - Muốn kiểm chứng snapshot: chạy `.venv\Scripts\python.exe scripts/verify_official211_snapshot.py`.
+
+
+## Chu?n h?a t?n hi?n th? (2026-12-13)
+
+- ?? chu?n h?a 711/711 t?n; tr?ng trong khu v?c 0, t?n m?t t? 0; k? l? l?n nh?t 240.
+- T?m ki?m t?n t? nhi?n ??t 34/34 bi?n th?; t?n c? ???c gi? l?m b? danh.
+- D?u v?n tay c?u tr?c tr??c/sau `e6f79eaa92365b865d8cb52a971d94a882df213116bdbe43e56b14255d018876`; membership, quan h?, ch?ng c? v? v?n b?n kh?ng ??i.
+- Danh s?ch ??y ?? t?n c?/m?i/c?n c?: `reports/stage4_cluster_name_changes.csv`; 12 t?n l?n nh?t trong m?u r? so?t v?n ch? nh?m duy?t.

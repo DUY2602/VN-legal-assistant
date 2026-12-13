@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_598","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"nhận hợp quy · Giấy chứng nhận đăng ký","naming_reason":"Cụm từ ‘nhận hợp quy’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Giấy chứng nhận đăng ký’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"ff309375-5ec1-5be9-a798-f81949cb4629","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 13","span_start_char":9787,"span_end_char":10727},{"node_id":"66618ec2-af6f-5fe2-87ce-322e81feb796","vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","label":"Điều 14","span_start_char":10727,"span_end_char":11804}],"key_entities":[{"entity_id":"5d0fa234-e8b6-5b8f-9a2a-a89f30c9f1a2","canonical_name":"có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận biết lý do","entity_type":"obligation","count_in_cluster":1},{"entity_id":"79d020f7-0883-5754-9c2b-41b037c1e622","canonical_name":"có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận và nêu rõ lý","entity_type":"obligation","count_in_cluster":1},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":1},{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":1}],"summary_points":[{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"ff309375-5ec1-5be9-a798-f81949cb4629","node_label":"Điều 13","chunk_id":"ea5a0c42-d6e8-5846-8aa4-b711b19d050b","evidence_start":9884,"evidence_end":9917,"evidence_text":"theo quy định tại khoản 1 Điều 14","evidence_sha256":"661bd1502eb567e8befa2f5b02dbd4da1232194651a314f1c50c6e4b1ea2ec80"},{"vbpl_id":"27071","so_ky_hieu":"30/2011/TT-BTTTT","node_id":"66618ec2-af6f-5fe2-87ce-322e81feb796","node_label":"Điều 14","chunk_id":"7670e9a5-626d-5a51-b900-13791880f879","evidence_start":11019,"evidence_end":11042,"evidence_text":"Giấy chứng nhận đăng ký","evidence_sha256":"965fd753fe3a110209f38d849094fc05bc69c675fbf0680f998b387b29b3eb4d"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_598",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nhận hợp quy và giấy chứng nhận đăng ký",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nhận hợp quy; Giấy chứng nhận đăng ký. Văn bản nguồn: 30/2011/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "ff309375-5ec1-5be9-a798-f81949cb4629",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 13",
+      "span_start_char": 9787,
+      "span_end_char": 10727
+    },
+    {
+      "node_id": "66618ec2-af6f-5fe2-87ce-322e81feb796",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Điều 14",
+      "span_start_char": 10727,
+      "span_end_char": 11804
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "5d0fa234-e8b6-5b8f-9a2a-a89f30c9f1a2",
+      "canonical_name": "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận biết lý do",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "79d020f7-0883-5754-9c2b-41b037c1e622",
+      "canonical_name": "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận và nêu rõ lý",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "ff309375-5ec1-5be9-a798-f81949cb4629",
+      "node_label": "Điều 13",
+      "chunk_id": "ea5a0c42-d6e8-5846-8aa4-b711b19d050b",
+      "evidence_start": 9884,
+      "evidence_end": 9917,
+      "evidence_text": "theo quy định tại khoản 1 Điều 14",
+      "evidence_sha256": "661bd1502eb567e8befa2f5b02dbd4da1232194651a314f1c50c6e4b1ea2ec80"
+    },
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "66618ec2-af6f-5fe2-87ce-322e81feb796",
+      "node_label": "Điều 14",
+      "chunk_id": "7670e9a5-626d-5a51-b900-13791880f879",
+      "evidence_start": 11019,
+      "evidence_end": 11042,
+      "evidence_text": "Giấy chứng nhận đăng ký",
+      "evidence_sha256": "965fd753fe3a110209f38d849094fc05bc69c675fbf0680f998b387b29b3eb4d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhận hợp quy · Giấy chứng nhận đăng ký",
+  "topic_keywords": [
+    "Nhận hợp quy và giấy chứng nhận đăng ký",
+    "nhận hợp quy · Giấy chứng nhận đăng ký",
+    "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận biết lý do",
+    "có trách nhiệm thông báo bằng văn bản cho tổ chức, cá nhân đề nghị chứng nhận và nêu rõ lý",
+    "Giấy chứng nhận đăng ký",
+    "pháp nhân"
+  ]
+}

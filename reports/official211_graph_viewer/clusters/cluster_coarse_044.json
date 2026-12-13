@@ -1,1 +1,205 @@
-{"cluster_id":"cluster_coarse_044","level":"shelf","parent_cluster_id":null,"topic_name":"mẫu số · Điều 47","naming_reason":"Cụm từ ‘mẫu số’ lặp trong tiêu đề Điều của 15 thành viên. Display label disambiguated with member evidence: Điều 47.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":19,"member_articles":[{"node_id":"df869992-19ae-5c62-a32e-82d814adc63e","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 47","span_start_char":54169,"span_end_char":54847},{"node_id":"9448728f-993a-5190-b018-5637e80875f8","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 53","span_start_char":59351,"span_end_char":60934},{"node_id":"f91ac89d-7829-579b-95c6-9acf8b0d1856","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 82","span_start_char":89930,"span_end_char":90178},{"node_id":"c20f0148-ee47-5f20-a567-81203aaae623","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"PHỤ LỤC","span_start_char":92324,"span_end_char":92410},{"node_id":"0db56a9f-db3d-5ba6-9c48-dace8196a3c8","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 01","span_start_char":92410,"span_end_char":92494},{"node_id":"4922c8c2-9f4b-5c90-80f2-aff2d7085201","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 02","span_start_char":92494,"span_end_char":92592},{"node_id":"3ce715df-5b0e-5b1f-b657-060dd93659a7","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 03","span_start_char":92592,"span_end_char":92680},{"node_id":"fb5318f6-ec89-575d-8e96-fce9a509e48e","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 04","span_start_char":92680,"span_end_char":92719},{"node_id":"13dec16a-772c-5a37-a2fa-8764ad4b84ab","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 05","span_start_char":92719,"span_end_char":92787},{"node_id":"9f97e186-f95b-5260-b855-f2748ca04d08","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 06","span_start_char":92787,"span_end_char":92909},{"node_id":"097ad6ed-00c3-5785-9dbc-2cfd9577f2a0","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 07","span_start_char":92909,"span_end_char":93045},{"node_id":"1ca890fe-df54-5456-984e-e400f47f03c4","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 08","span_start_char":93045,"span_end_char":93171},{"node_id":"1687b8db-2845-546e-9da0-08786d98de4c","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 09","span_start_char":93171,"span_end_char":93277},{"node_id":"4780e2fe-6f62-54dc-bde3-90dbd9a7fae1","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 10","span_start_char":93277,"span_end_char":93374},{"node_id":"7bdd4fe9-f0a5-569d-b606-d2666442bec4","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 11","span_start_char":93374,"span_end_char":93485},{"node_id":"64a96d18-b43a-5aa4-a100-bb4dc321c5f4","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 12","span_start_char":93485,"span_end_char":93586},{"node_id":"a6b44825-8bfd-5949-908f-1625fdcaebda","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 13","span_start_char":93586,"span_end_char":93667},{"node_id":"819d8fbe-087a-5e81-b490-f4bcf5afbcfd","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 14","span_start_char":93667,"span_end_char":93748},{"node_id":"9c026a6e-2a73-5607-b539-cc9dad22ab43","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Mẫu số 15","span_start_char":93748,"span_end_char":93813}],"key_entities":[],"summary_points":[{"vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","node_id":"9448728f-993a-5190-b018-5637e80875f8","node_label":"Điều 53","chunk_id":"b1af019f-c2a8-5e5f-9a38-5d56e466f47f","evidence_start":60160,"evidence_end":60180,"evidence_text":"quy định tại Điều 24","evidence_sha256":"0116dc832ad9991eac22c1ac1f80d279636126808ca5ee5b66a599a58a1d2e0b"},{"vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","node_id":"df869992-19ae-5c62-a32e-82d814adc63e","node_label":"Điều 47","chunk_id":"a88dc754-e6f1-5681-8d4a-285961dc1e9e","evidence_start":54449,"evidence_end":54469,"evidence_text":"quy định tại Điều 46","evidence_sha256":"ce078049a31dd1e13cdf4db883da9640fe08923304703aee2ee7826baf65cf8a"},{"vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","node_id":"f91ac89d-7829-579b-95c6-9acf8b0d1856","node_label":"Điều 82","chunk_id":"f91ac89d-7829-579b-95c6-9acf8b0d1856","evidence_start":89930,"evidence_end":90150,"evidence_text":"Điều 82. Điều khoản chuyển tiếp\nĐối với các tổ chức cung cấp dịch vụ chứng thực chữ ký số đang hoạt động hợp pháp, trong vòng 02 năm kể từ ngày Nghị định này có hiệu lực, phải đáp ứng các điều kiện cung cấp dịch vụ theo ","evidence_sha256":"06a131e13b7a328dbd349e3de0cedebfc7b5e2bef505812481a8281887ee187b"}]}
+{
+  "cluster_id": "cluster_coarse_044",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu về chữ ký số và dịch vụ chứng thực chữ ký số",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 19,
+  "member_articles": [
+    {
+      "node_id": "df869992-19ae-5c62-a32e-82d814adc63e",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 47",
+      "span_start_char": 54169,
+      "span_end_char": 54847
+    },
+    {
+      "node_id": "9448728f-993a-5190-b018-5637e80875f8",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 53",
+      "span_start_char": 59351,
+      "span_end_char": 60934
+    },
+    {
+      "node_id": "f91ac89d-7829-579b-95c6-9acf8b0d1856",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 82",
+      "span_start_char": 89930,
+      "span_end_char": 90178
+    },
+    {
+      "node_id": "c20f0148-ee47-5f20-a567-81203aaae623",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "PHỤ LỤC",
+      "span_start_char": 92324,
+      "span_end_char": 92410
+    },
+    {
+      "node_id": "0db56a9f-db3d-5ba6-9c48-dace8196a3c8",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 01",
+      "span_start_char": 92410,
+      "span_end_char": 92494
+    },
+    {
+      "node_id": "4922c8c2-9f4b-5c90-80f2-aff2d7085201",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 02",
+      "span_start_char": 92494,
+      "span_end_char": 92592
+    },
+    {
+      "node_id": "3ce715df-5b0e-5b1f-b657-060dd93659a7",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 03",
+      "span_start_char": 92592,
+      "span_end_char": 92680
+    },
+    {
+      "node_id": "fb5318f6-ec89-575d-8e96-fce9a509e48e",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 04",
+      "span_start_char": 92680,
+      "span_end_char": 92719
+    },
+    {
+      "node_id": "13dec16a-772c-5a37-a2fa-8764ad4b84ab",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 05",
+      "span_start_char": 92719,
+      "span_end_char": 92787
+    },
+    {
+      "node_id": "9f97e186-f95b-5260-b855-f2748ca04d08",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 06",
+      "span_start_char": 92787,
+      "span_end_char": 92909
+    },
+    {
+      "node_id": "097ad6ed-00c3-5785-9dbc-2cfd9577f2a0",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 07",
+      "span_start_char": 92909,
+      "span_end_char": 93045
+    },
+    {
+      "node_id": "1ca890fe-df54-5456-984e-e400f47f03c4",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 08",
+      "span_start_char": 93045,
+      "span_end_char": 93171
+    },
+    {
+      "node_id": "1687b8db-2845-546e-9da0-08786d98de4c",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 09",
+      "span_start_char": 93171,
+      "span_end_char": 93277
+    },
+    {
+      "node_id": "4780e2fe-6f62-54dc-bde3-90dbd9a7fae1",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 10",
+      "span_start_char": 93277,
+      "span_end_char": 93374
+    },
+    {
+      "node_id": "7bdd4fe9-f0a5-569d-b606-d2666442bec4",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 11",
+      "span_start_char": 93374,
+      "span_end_char": 93485
+    },
+    {
+      "node_id": "64a96d18-b43a-5aa4-a100-bb4dc321c5f4",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 12",
+      "span_start_char": 93485,
+      "span_end_char": 93586
+    },
+    {
+      "node_id": "a6b44825-8bfd-5949-908f-1625fdcaebda",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 13",
+      "span_start_char": 93586,
+      "span_end_char": 93667
+    },
+    {
+      "node_id": "819d8fbe-087a-5e81-b490-f4bcf5afbcfd",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 14",
+      "span_start_char": 93667,
+      "span_end_char": 93748
+    },
+    {
+      "node_id": "9c026a6e-2a73-5607-b539-cc9dad22ab43",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Mẫu số 15",
+      "span_start_char": 93748,
+      "span_end_char": 93813
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "9448728f-993a-5190-b018-5637e80875f8",
+      "node_label": "Điều 53",
+      "chunk_id": "b1af019f-c2a8-5e5f-9a38-5d56e466f47f",
+      "evidence_start": 60160,
+      "evidence_end": 60180,
+      "evidence_text": "quy định tại Điều 24",
+      "evidence_sha256": "0116dc832ad9991eac22c1ac1f80d279636126808ca5ee5b66a599a58a1d2e0b"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "df869992-19ae-5c62-a32e-82d814adc63e",
+      "node_label": "Điều 47",
+      "chunk_id": "a88dc754-e6f1-5681-8d4a-285961dc1e9e",
+      "evidence_start": 54449,
+      "evidence_end": 54469,
+      "evidence_text": "quy định tại Điều 46",
+      "evidence_sha256": "ce078049a31dd1e13cdf4db883da9640fe08923304703aee2ee7826baf65cf8a"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "f91ac89d-7829-579b-95c6-9acf8b0d1856",
+      "node_label": "Điều 82",
+      "chunk_id": "f91ac89d-7829-579b-95c6-9acf8b0d1856",
+      "evidence_start": 89930,
+      "evidence_end": 90150,
+      "evidence_text": "Điều 82. Điều khoản chuyển tiếp\nĐối với các tổ chức cung cấp dịch vụ chứng thực chữ ký số đang hoạt động hợp pháp, trong vòng 02 năm kể từ ngày Nghị định này có hiệu lực, phải đáp ứng các điều kiện cung cấp dịch vụ theo ",
+      "evidence_sha256": "06a131e13b7a328dbd349e3de0cedebfc7b5e2bef505812481a8281887ee187b"
+    }
+  ],
+  "source_topic_name": "mẫu số · Điều 47",
+  "topic_keywords": [
+    "Biểu mẫu về chữ ký số và dịch vụ chứng thực chữ ký số",
+    "mẫu số · Điều 47"
+  ]
+}

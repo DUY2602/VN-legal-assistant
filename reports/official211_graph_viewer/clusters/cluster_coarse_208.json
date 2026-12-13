@@ -1,1 +1,93 @@
-{"cluster_id":"cluster_coarse_208","level":"shelf","parent_cluster_id":null,"topic_name":"bãi bỏ · Điều 43","naming_reason":"Cụm từ ‘bãi bỏ’ lặp trong tiêu đề Điều của 5 thành viên. Display label disambiguated with member evidence: Điều 43.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":5,"member_articles":[{"node_id":"d6d06a00-3e45-5817-ada9-0018e7794cfa","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 43","span_start_char":73098,"span_end_char":73126},{"node_id":"282bddcd-c687-5d50-bb71-0407da94f80b","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 44","span_start_char":73126,"span_end_char":73154},{"node_id":"6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 45","span_start_char":73154,"span_end_char":73182},{"node_id":"4fe946e4-a67e-5fa2-a4c4-58d5d4e51483","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 46","span_start_char":73182,"span_end_char":73210},{"node_id":"0ee2226c-1e8a-547a-88cd-a3d709fd4e3f","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 47","span_start_char":73210,"span_end_char":73238}],"key_entities":[],"summary_points":[{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"d6d06a00-3e45-5817-ada9-0018e7794cfa","node_label":"Điều 43","chunk_id":"d6d06a00-3e45-5817-ada9-0018e7794cfa","evidence_start":73098,"evidence_end":73318,"evidence_text":"Điều 43. [75] (Được bãi bỏ)\nĐiều 44. [76] (Được bãi bỏ)\nĐiều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế","evidence_sha256":"1b3489ecf4aaeddc710e831dfab15e283064da7d32f3422a4afc59fb116467f6"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"282bddcd-c687-5d50-bb71-0407da94f80b","node_label":"Điều 44","chunk_id":"282bddcd-c687-5d50-bb71-0407da94f80b","evidence_start":73126,"evidence_end":73346,"evidence_text":"Điều 44. [76] (Được bãi bỏ)\nĐiều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế mật phải được nộp ở dạng gi","evidence_sha256":"991d35fbfd76bedbe56fdf6e591cc4413fea655feca879b644e64a14dae3e42a"},{"vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","node_id":"6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b","node_label":"Điều 45","chunk_id":"6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b","evidence_start":73154,"evidence_end":73374,"evidence_text":"Điều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế mật phải được nộp ở dạng giấy cho cơ quan quản lý nhà n","evidence_sha256":"bc5bf78d3f8e1e275909b5612edbd0c899c1487be7e466a069cf0a4b97055229"}]}
+{
+  "cluster_id": "cluster_coarse_208",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bãi bỏ quy định về sở hữu công nghiệp và giống cây trồng — 04/VBHN-bkhcn, điều 43–47",
+  "naming_reason": "Tên phản ánh điều khoản được đánh dấu bãi bỏ và chủ đề của văn bản hợp nhất thành viên. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/VBHN-BKHCN, Điều 43–47.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "d6d06a00-3e45-5817-ada9-0018e7794cfa",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 43",
+      "span_start_char": 73098,
+      "span_end_char": 73126
+    },
+    {
+      "node_id": "282bddcd-c687-5d50-bb71-0407da94f80b",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 44",
+      "span_start_char": 73126,
+      "span_end_char": 73154
+    },
+    {
+      "node_id": "6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 45",
+      "span_start_char": 73154,
+      "span_end_char": 73182
+    },
+    {
+      "node_id": "4fe946e4-a67e-5fa2-a4c4-58d5d4e51483",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 46",
+      "span_start_char": 73182,
+      "span_end_char": 73210
+    },
+    {
+      "node_id": "0ee2226c-1e8a-547a-88cd-a3d709fd4e3f",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 47",
+      "span_start_char": 73210,
+      "span_end_char": 73238
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "d6d06a00-3e45-5817-ada9-0018e7794cfa",
+      "node_label": "Điều 43",
+      "chunk_id": "d6d06a00-3e45-5817-ada9-0018e7794cfa",
+      "evidence_start": 73098,
+      "evidence_end": 73318,
+      "evidence_text": "Điều 43. [75] (Được bãi bỏ)\nĐiều 44. [76] (Được bãi bỏ)\nĐiều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế",
+      "evidence_sha256": "1b3489ecf4aaeddc710e831dfab15e283064da7d32f3422a4afc59fb116467f6"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "282bddcd-c687-5d50-bb71-0407da94f80b",
+      "node_label": "Điều 44",
+      "chunk_id": "282bddcd-c687-5d50-bb71-0407da94f80b",
+      "evidence_start": 73126,
+      "evidence_end": 73346,
+      "evidence_text": "Điều 44. [76] (Được bãi bỏ)\nĐiều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế mật phải được nộp ở dạng gi",
+      "evidence_sha256": "991d35fbfd76bedbe56fdf6e591cc4413fea655feca879b644e64a14dae3e42a"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b",
+      "node_label": "Điều 45",
+      "chunk_id": "6ec4b4d9-eeaa-5d83-988b-2d59d6cb645b",
+      "evidence_start": 73154,
+      "evidence_end": 73374,
+      "evidence_text": "Điều 45. [77] (Được bãi bỏ)\nĐiều 46. [78] (Được bãi bỏ)\nĐiều 47. [79] (Được bãi bỏ)\nChương IV\nSÁNG CHẾ MẬT\nĐiều 48. Đơn đăng ký sáng chế mật\n1. Đơn đăng ký sáng chế mật phải được nộp ở dạng giấy cho cơ quan quản lý nhà n",
+      "evidence_sha256": "bc5bf78d3f8e1e275909b5612edbd0c899c1487be7e466a069cf0a4b97055229"
+    }
+  ],
+  "source_topic_name": "bãi bỏ · Điều 43",
+  "topic_keywords": [
+    "Bãi bỏ quy định về sở hữu công nghiệp và giống cây trồng — 04/VBHN-bkhcn, điều 43–47",
+    "bãi bỏ · Điều 43"
+  ]
+}

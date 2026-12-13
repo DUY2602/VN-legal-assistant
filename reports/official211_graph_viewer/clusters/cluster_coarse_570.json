@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_570","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"công nghệ · Phạt tiền","naming_reason":"Cụm từ ‘công nghệ’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘Phạt tiền’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"c0bf4fb5-01c1-5984-8cc9-407756dc67c7","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 13","span_start_char":14955,"span_end_char":16608},{"node_id":"c7894377-e4f0-5a83-a3b6-6f6db7d0d504","vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","label":"Điều 20","span_start_char":21777,"span_end_char":24727}],"key_entities":[{"entity_id":"5c52937b-2b92-597b-b3bf-9a91946c4a3f","canonical_name":"Phạt tiền","entity_type":"penalty","count_in_cluster":10},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":8},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":1},{"entity_id":"b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22","canonical_name":"sáng chế","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"c0bf4fb5-01c1-5984-8cc9-407756dc67c7","node_label":"Điều 13","chunk_id":"a7768197-3e1a-50c1-b3ad-9d957677ef1f","evidence_start":15050,"evidence_end":15059,"evidence_text":"Phạt tiền","evidence_sha256":"830b813381bff32c6c4f061195a3fd505df46840871663043dbefef4b5b44d19"},{"vbpl_id":"135704","so_ky_hieu":"51/2019/NĐ-CP","node_id":"c7894377-e4f0-5a83-a3b6-6f6db7d0d504","node_label":"Điều 20","chunk_id":"203a18c8-c3e5-5b6c-b059-277cab6eff85","evidence_start":21930,"evidence_end":21939,"evidence_text":"Phạt tiền","evidence_sha256":"830b813381bff32c6c4f061195a3fd505df46840871663043dbefef4b5b44d19"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_570",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Xử phạt trong lĩnh vực khoa học và công nghệ",
+  "naming_reason": "Hai chủ đề đối chiếu trong điều khoản thành viên và văn bản 51/2019/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c0bf4fb5-01c1-5984-8cc9-407756dc67c7",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 14955,
+      "span_end_char": 16608
+    },
+    {
+      "node_id": "c7894377-e4f0-5a83-a3b6-6f6db7d0d504",
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 21777,
+      "span_end_char": 24727
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "5c52937b-2b92-597b-b3bf-9a91946c4a3f",
+      "canonical_name": "Phạt tiền",
+      "entity_type": "penalty",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "c0bf4fb5-01c1-5984-8cc9-407756dc67c7",
+      "node_label": "Điều 13",
+      "chunk_id": "a7768197-3e1a-50c1-b3ad-9d957677ef1f",
+      "evidence_start": 15050,
+      "evidence_end": 15059,
+      "evidence_text": "Phạt tiền",
+      "evidence_sha256": "830b813381bff32c6c4f061195a3fd505df46840871663043dbefef4b5b44d19"
+    },
+    {
+      "vbpl_id": "135704",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "node_id": "c7894377-e4f0-5a83-a3b6-6f6db7d0d504",
+      "node_label": "Điều 20",
+      "chunk_id": "203a18c8-c3e5-5b6c-b059-277cab6eff85",
+      "evidence_start": 21930,
+      "evidence_end": 21939,
+      "evidence_text": "Phạt tiền",
+      "evidence_sha256": "830b813381bff32c6c4f061195a3fd505df46840871663043dbefef4b5b44d19"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "công nghệ · Phạt tiền",
+  "topic_keywords": [
+    "Xử phạt trong lĩnh vực khoa học và công nghệ",
+    "công nghệ · Phạt tiền",
+    "Phạt tiền",
+    "Doanh nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "sáng chế"
+  ]
+}

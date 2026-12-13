@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_586","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"bán dẫn · Doanh nghiệp","naming_reason":"Cụm từ ‘bán dẫn’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"11b02f2c-3963-5a04-84b5-57d02ec426ae","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 39","span_start_char":45706,"span_end_char":47565},{"node_id":"f1737bc8-2d59-5181-bac5-b9e906ce0a83","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 40","span_start_char":47565,"span_end_char":49837}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":12},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":3},{"entity_id":"29b989cf-8950-5904-a039-5ffc30d87887","canonical_name":"với điều kiện của địa phương","entity_type":"condition","count_in_cluster":2},{"entity_id":"471f1da6-ce9a-5ef5-9ce5-b8754a665cb6","canonical_name":"thương nhân","entity_type":"subject","count_in_cluster":2}],"summary_points":[{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"f1737bc8-2d59-5181-bac5-b9e906ce0a83","node_label":"Điều 40","chunk_id":"81761866-35a4-5954-b515-5fe65c94f2e7","evidence_start":48129,"evidence_end":48157,"evidence_text":"quy định tại khoản 5 Điều 28","evidence_sha256":"42e52fc997e3db044e6dc43019bab6242ef1f3718fcbd4b7d32c37d1d8b5ed25"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"11b02f2c-3963-5a04-84b5-57d02ec426ae","node_label":"Điều 39","chunk_id":"75653f81-6e76-5808-83c5-b5c545c5b06e","evidence_start":46459,"evidence_end":46479,"evidence_text":"quy định tại Điều 11","evidence_sha256":"6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_586",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Bán dẫn và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: bán dẫn; Doanh nghiệp. Văn bản nguồn: 71/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "11b02f2c-3963-5a04-84b5-57d02ec426ae",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 39",
+      "span_start_char": 45706,
+      "span_end_char": 47565
+    },
+    {
+      "node_id": "f1737bc8-2d59-5181-bac5-b9e906ce0a83",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 40",
+      "span_start_char": 47565,
+      "span_end_char": 49837
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 12
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "29b989cf-8950-5904-a039-5ffc30d87887",
+      "canonical_name": "với điều kiện của địa phương",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "471f1da6-ce9a-5ef5-9ce5-b8754a665cb6",
+      "canonical_name": "thương nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "f1737bc8-2d59-5181-bac5-b9e906ce0a83",
+      "node_label": "Điều 40",
+      "chunk_id": "81761866-35a4-5954-b515-5fe65c94f2e7",
+      "evidence_start": 48129,
+      "evidence_end": 48157,
+      "evidence_text": "quy định tại khoản 5 Điều 28",
+      "evidence_sha256": "42e52fc997e3db044e6dc43019bab6242ef1f3718fcbd4b7d32c37d1d8b5ed25"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "11b02f2c-3963-5a04-84b5-57d02ec426ae",
+      "node_label": "Điều 39",
+      "chunk_id": "75653f81-6e76-5808-83c5-b5c545c5b06e",
+      "evidence_start": 46459,
+      "evidence_end": 46479,
+      "evidence_text": "quy định tại Điều 11",
+      "evidence_sha256": "6d7927da202a4b7d66c7623e0e62f354560039ba7bcb167519dff561ebbc944e"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bán dẫn · Doanh nghiệp",
+  "topic_keywords": [
+    "Bán dẫn và doanh nghiệp",
+    "bán dẫn · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Bộ Khoa học và Công nghệ",
+    "với điều kiện của địa phương",
+    "thương nhân"
+  ]
+}

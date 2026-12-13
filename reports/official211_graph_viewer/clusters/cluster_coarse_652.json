@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_652","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"cơ sở · dữ liệu","naming_reason":"Cụm từ ‘cơ sở’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"4eea2083-b034-5a44-b9b1-9ff68d7a7da4","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 46","span_start_char":120282,"span_end_char":121481},{"node_id":"9995b256-f8b1-5613-9d06-e2a2eaa9f1cf","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 48","span_start_char":123083,"span_end_char":126527}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":4},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":4},{"entity_id":"a61a9451-e334-59a5-ae50-22c3c23c05d1","canonical_name":"tài sản trí tuệ","entity_type":"object","count_in_cluster":2},{"entity_id":"b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22","canonical_name":"sáng chế","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","node_id":"9995b256-f8b1-5613-9d06-e2a2eaa9f1cf","node_label":"Điều 48","chunk_id":"1f7ec9c4-9752-569e-9792-1f891e1778bc","evidence_start":123855,"evidence_end":123862,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"},{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","node_id":"4eea2083-b034-5a44-b9b1-9ff68d7a7da4","node_label":"Điều 46","chunk_id":"141db206-3e7a-56fd-92a2-0842209d5510","evidence_start":120861,"evidence_end":120868,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_652",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Cơ sở và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cơ sở; dữ liệu. Văn bản nguồn: 101/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4eea2083-b034-5a44-b9b1-9ff68d7a7da4",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 46",
+      "span_start_char": 120282,
+      "span_end_char": 121481
+    },
+    {
+      "node_id": "9995b256-f8b1-5613-9d06-e2a2eaa9f1cf",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 123083,
+      "span_end_char": 126527
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "a61a9451-e334-59a5-ae50-22c3c23c05d1",
+      "canonical_name": "tài sản trí tuệ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "node_id": "9995b256-f8b1-5613-9d06-e2a2eaa9f1cf",
+      "node_label": "Điều 48",
+      "chunk_id": "1f7ec9c4-9752-569e-9792-1f891e1778bc",
+      "evidence_start": 123855,
+      "evidence_end": 123862,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "node_id": "4eea2083-b034-5a44-b9b1-9ff68d7a7da4",
+      "node_label": "Điều 46",
+      "chunk_id": "141db206-3e7a-56fd-92a2-0842209d5510",
+      "evidence_start": 120861,
+      "evidence_end": 120868,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ sở · dữ liệu",
+  "topic_keywords": [
+    "Cơ sở và dữ liệu",
+    "cơ sở · dữ liệu",
+    "dữ liệu",
+    "Doanh nghiệp",
+    "tài sản trí tuệ",
+    "sáng chế"
+  ]
+}

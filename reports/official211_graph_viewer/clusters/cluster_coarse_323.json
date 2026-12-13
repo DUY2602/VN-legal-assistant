@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_323","level":"shelf","parent_cluster_id":null,"topic_name":"thi hành · Điều 41","naming_reason":"Cụm từ ‘thi hành’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 41.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"3bef24e9-5d52-529e-b3fe-484096db6652","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 41","span_start_char":49692,"span_end_char":49783},{"node_id":"d1d98679-aa8e-54bc-882a-2e54dfe90814","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 42","span_start_char":49783,"span_end_char":50566},{"node_id":"03612f3b-4fdc-5172-9298-8ad8ec541b3e","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 43","span_start_char":50566,"span_end_char":51665}],"key_entities":[],"summary_points":[{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"3bef24e9-5d52-529e-b3fe-484096db6652","node_label":"Điều 41","chunk_id":"3bef24e9-5d52-529e-b3fe-484096db6652","evidence_start":49692,"evidence_end":49912,"evidence_text":"Điều 41. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2024.\nĐiều 42. Quy định chuyển tiếp\n1. Chứng thư số được cấp đến ngày Nghị định này có hiệu lực thi hành vẫn còn hiệu lực thi được tiếp","evidence_sha256":"a93c25354dcb15410044dfeb5393588f0fee6cb03e046d199cb26c5fd820f220"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"d1d98679-aa8e-54bc-882a-2e54dfe90814","node_label":"Điều 42","chunk_id":"d1d98679-aa8e-54bc-882a-2e54dfe90814","evidence_start":49783,"evidence_end":50003,"evidence_text":"Điều 42. Quy định chuyển tiếp\n1. Chứng thư số được cấp đến ngày Nghị định này có hiệu lực thi hành vẫn còn hiệu lực thi được tiếp tục thực hiện theo quy định có liên quan và có giá trị tương đương chứng thư chữ ký số the","evidence_sha256":"b05e2b33e91e2e38f4bc7ab1020f78833aad4e28afae1a7ea43dde1be14dc5e3"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"03612f3b-4fdc-5172-9298-8ad8ec541b3e","node_label":"Điều 43","chunk_id":"03612f3b-4fdc-5172-9298-8ad8ec541b3e","evidence_start":50566,"evidence_end":50786,"evidence_text":"Điều 43. Trách nhiệm thi hành\nBộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách","evidence_sha256":"7e6272ddfe050c8af956a97aec2e87590bfd81cd46c9b5978278af6b6ded358b"}]}
+{
+  "cluster_id": "cluster_coarse_323",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chuyển tiếp — 68/2024/NĐ-CP, điều 41–43",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quy định chuyển tiếp; thuộc văn bản về Chữ ký số chuyên dùng công vụ (68/2024/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 68/2024/NĐ-CP, Điều 41–43.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "3bef24e9-5d52-529e-b3fe-484096db6652",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 41",
+      "span_start_char": 49692,
+      "span_end_char": 49783
+    },
+    {
+      "node_id": "d1d98679-aa8e-54bc-882a-2e54dfe90814",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 42",
+      "span_start_char": 49783,
+      "span_end_char": 50566
+    },
+    {
+      "node_id": "03612f3b-4fdc-5172-9298-8ad8ec541b3e",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 43",
+      "span_start_char": 50566,
+      "span_end_char": 51665
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "3bef24e9-5d52-529e-b3fe-484096db6652",
+      "node_label": "Điều 41",
+      "chunk_id": "3bef24e9-5d52-529e-b3fe-484096db6652",
+      "evidence_start": 49692,
+      "evidence_end": 49912,
+      "evidence_text": "Điều 41. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2024.\nĐiều 42. Quy định chuyển tiếp\n1. Chứng thư số được cấp đến ngày Nghị định này có hiệu lực thi hành vẫn còn hiệu lực thi được tiếp",
+      "evidence_sha256": "a93c25354dcb15410044dfeb5393588f0fee6cb03e046d199cb26c5fd820f220"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "d1d98679-aa8e-54bc-882a-2e54dfe90814",
+      "node_label": "Điều 42",
+      "chunk_id": "d1d98679-aa8e-54bc-882a-2e54dfe90814",
+      "evidence_start": 49783,
+      "evidence_end": 50003,
+      "evidence_text": "Điều 42. Quy định chuyển tiếp\n1. Chứng thư số được cấp đến ngày Nghị định này có hiệu lực thi hành vẫn còn hiệu lực thi được tiếp tục thực hiện theo quy định có liên quan và có giá trị tương đương chứng thư chữ ký số the",
+      "evidence_sha256": "b05e2b33e91e2e38f4bc7ab1020f78833aad4e28afae1a7ea43dde1be14dc5e3"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "03612f3b-4fdc-5172-9298-8ad8ec541b3e",
+      "node_label": "Điều 43",
+      "chunk_id": "03612f3b-4fdc-5172-9298-8ad8ec541b3e",
+      "evidence_start": 50566,
+      "evidence_end": 50786,
+      "evidence_text": "Điều 43. Trách nhiệm thi hành\nBộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách",
+      "evidence_sha256": "7e6272ddfe050c8af956a97aec2e87590bfd81cd46c9b5978278af6b6ded358b"
+    }
+  ],
+  "source_topic_name": "thi hành · Điều 41",
+  "topic_keywords": [
+    "Quy định chuyển tiếp — 68/2024/NĐ-CP, điều 41–43",
+    "thi hành · Điều 41"
+  ]
+}

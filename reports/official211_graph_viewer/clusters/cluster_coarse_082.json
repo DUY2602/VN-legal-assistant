@@ -1,1 +1,187 @@
-{"cluster_id":"cluster_coarse_082","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"công nghệ · Bộ Khoa học và Công nghệ","naming_reason":"Cụm từ ‘công nghệ’ lặp trong tiêu đề Điều của 6 thành viên; nhãn phụ ‘Bộ Khoa học và Công nghệ’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":["1. Bản quyền / SHTT / phần mềm"],"member_count":11,"member_articles":[{"node_id":"f560e841-3903-5d29-93af-d52f333c9e99","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 24","span_start_char":65299,"span_end_char":70230},{"node_id":"dc4c1b20-6b28-5890-8c23-f8b4f71a909d","vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","label":"Điều 58","span_start_char":137957,"span_end_char":140843},{"node_id":"1f8926c5-622a-556c-a5a6-62eb33182178","vbpl_id":"1a902710-b179-11f1-ba0a-b9e37e0b9d54","so_ky_hieu":"09/2026/TT-BKHCN","label":"Mẫu số 5.5","span_start_char":98626,"span_end_char":103073},{"node_id":"423f8a05-dbe4-51bf-9c53-4f61a62b4805","vbpl_id":"164372","so_ky_hieu":"65/2023/NĐ-CP","label":"Điều 67","span_start_char":175336,"span_end_char":176376},{"node_id":"b2b5fa03-d553-5211-bb91-e21378952474","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 54","span_start_char":66638,"span_end_char":68439},{"node_id":"2153970c-4c90-5116-8a33-641b2a2b4dfd","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 57","span_start_char":71233,"span_end_char":72631},{"node_id":"882262d6-1d98-55a4-b535-fcc5b3c942c9","vbpl_id":"89fa0ef0-b245-11f1-887d-83005783852f","so_ky_hieu":"04/VBHN-BKHCN","label":"Điều 67","span_start_char":141303,"span_end_char":142343},{"node_id":"d1dfc2b1-5009-5146-b15e-c2c083d75fa9","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 5","span_start_char":5028,"span_end_char":6525},{"node_id":"1479f633-8016-5c8e-b224-49e14e375da5","vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","label":"Điều 7","span_start_char":10527,"span_end_char":11029},{"node_id":"ea37aa6e-a81b-54b1-a414-6639dc6dc1ea","vbpl_id":"180820","so_ky_hieu":"15/2025/TT-BKHCN","label":"Điều 8","span_start_char":11029,"span_end_char":12500},{"node_id":"94e63a13-39fb-53e4-a931-3cffcf5e1477","vbpl_id":"185049","so_ky_hieu":"28/2025/TT-BKHCN","label":"Điều 1","span_start_char":708,"span_end_char":1458}],"key_entities":[{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":24},{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":13},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":8},{"entity_id":"41ca2502-e40c-5087-ab1a-703b917bb672","canonical_name":"hợp đồng chuyển giao công nghệ","entity_type":"object","count_in_cluster":5},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":4},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":3}],"summary_points":[{"vbpl_id":"1a902710-b179-11f1-ba0a-b9e37e0b9d54","so_ky_hieu":"09/2026/TT-BKHCN","node_id":"1f8926c5-622a-556c-a5a6-62eb33182178","node_label":"Mẫu số 5.5","chunk_id":"523a076c-0d4a-5cae-9a01-af38b1f3a669","evidence_start":98923,"evidence_end":98947,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"},{"vbpl_id":"185049","so_ky_hieu":"28/2025/TT-BKHCN","node_id":"94e63a13-39fb-53e4-a931-3cffcf5e1477","node_label":"Điều 1","chunk_id":"c7c35fe4-58b7-5db2-b32a-28b21062b16c","evidence_start":206,"evidence_end":251,"evidence_text":"Căn cứ Luật Giao dịch điện tử số 20/2023/QH15","evidence_sha256":"7312e4c3da53b59f7b3312f492fa728f56c2aad1c442017bfc22651ca8e5ace1"},{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","so_ky_hieu":"101/2026/NĐ-CP","node_id":"f560e841-3903-5d29-93af-d52f333c9e99","node_label":"Điều 24","chunk_id":"e3f81594-4377-5cec-b538-034401490793","evidence_start":66567,"evidence_end":66606,"evidence_text":"theo quy định tại điểm a khoản 2 Điều 3","evidence_sha256":"ba84516dce2cd0caeb7191ff5e8d03552b1287cebfc82da25c1183f597fa734f"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_082",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Công nghệ và trách nhiệm của bộ khoa học và công nghệ",
+  "naming_reason": "Chủ đề công nghệ; tiêu đề thành viên: Trách nhiệm của Bộ Khoa học và Công nghệ; văn bản nguồn 101/2026/NĐ-CP; 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "1. Bản quyền / SHTT / phần mềm"
+  ],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "f560e841-3903-5d29-93af-d52f333c9e99",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 65299,
+      "span_end_char": 70230
+    },
+    {
+      "node_id": "dc4c1b20-6b28-5890-8c23-f8b4f71a909d",
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "label": "Điều 58",
+      "span_start_char": 137957,
+      "span_end_char": 140843
+    },
+    {
+      "node_id": "1f8926c5-622a-556c-a5a6-62eb33182178",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.5",
+      "span_start_char": 98626,
+      "span_end_char": 103073
+    },
+    {
+      "node_id": "423f8a05-dbe4-51bf-9c53-4f61a62b4805",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 67",
+      "span_start_char": 175336,
+      "span_end_char": 176376
+    },
+    {
+      "node_id": "b2b5fa03-d553-5211-bb91-e21378952474",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 54",
+      "span_start_char": 66638,
+      "span_end_char": 68439
+    },
+    {
+      "node_id": "2153970c-4c90-5116-8a33-641b2a2b4dfd",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 57",
+      "span_start_char": 71233,
+      "span_end_char": 72631
+    },
+    {
+      "node_id": "882262d6-1d98-55a4-b535-fcc5b3c942c9",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 67",
+      "span_start_char": 141303,
+      "span_end_char": 142343
+    },
+    {
+      "node_id": "d1dfc2b1-5009-5146-b15e-c2c083d75fa9",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 5",
+      "span_start_char": 5028,
+      "span_end_char": 6525
+    },
+    {
+      "node_id": "1479f633-8016-5c8e-b224-49e14e375da5",
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "label": "Điều 7",
+      "span_start_char": 10527,
+      "span_end_char": 11029
+    },
+    {
+      "node_id": "ea37aa6e-a81b-54b1-a414-6639dc6dc1ea",
+      "vbpl_id": "180820",
+      "so_ky_hieu": "15/2025/TT-BKHCN",
+      "label": "Điều 8",
+      "span_start_char": 11029,
+      "span_end_char": 12500
+    },
+    {
+      "node_id": "94e63a13-39fb-53e4-a931-3cffcf5e1477",
+      "vbpl_id": "185049",
+      "so_ky_hieu": "28/2025/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 708,
+      "span_end_char": 1458
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 24
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 13
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "41ca2502-e40c-5087-ab1a-703b917bb672",
+      "canonical_name": "hợp đồng chuyển giao công nghệ",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "1f8926c5-622a-556c-a5a6-62eb33182178",
+      "node_label": "Mẫu số 5.5",
+      "chunk_id": "523a076c-0d4a-5cae-9a01-af38b1f3a669",
+      "evidence_start": 98923,
+      "evidence_end": 98947,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "185049",
+      "so_ky_hieu": "28/2025/TT-BKHCN",
+      "node_id": "94e63a13-39fb-53e4-a931-3cffcf5e1477",
+      "node_label": "Điều 1",
+      "chunk_id": "c7c35fe4-58b7-5db2-b32a-28b21062b16c",
+      "evidence_start": 206,
+      "evidence_end": 251,
+      "evidence_text": "Căn cứ Luật Giao dịch điện tử số 20/2023/QH15",
+      "evidence_sha256": "7312e4c3da53b59f7b3312f492fa728f56c2aad1c442017bfc22651ca8e5ace1"
+    },
+    {
+      "vbpl_id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "node_id": "f560e841-3903-5d29-93af-d52f333c9e99",
+      "node_label": "Điều 24",
+      "chunk_id": "e3f81594-4377-5cec-b538-034401490793",
+      "evidence_start": 66567,
+      "evidence_end": 66606,
+      "evidence_text": "theo quy định tại điểm a khoản 2 Điều 3",
+      "evidence_sha256": "ba84516dce2cd0caeb7191ff5e8d03552b1287cebfc82da25c1183f597fa734f"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "công nghệ · Bộ Khoa học và Công nghệ",
+  "topic_keywords": [
+    "Công nghệ và trách nhiệm của bộ khoa học và công nghệ",
+    "công nghệ · Bộ Khoa học và Công nghệ",
+    "Bộ Khoa học và Công nghệ",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "hợp đồng chuyển giao công nghệ",
+    "Giao dịch điện tử",
+    "Ủy ban nhân dân"
+  ]
+}

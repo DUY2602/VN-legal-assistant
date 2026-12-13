@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_501","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 07/2010/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho một số nghề thuộc các nhóm nghề kinh doanh và Quản lý - Máy tính và Công nghệ thông tin — Nội dung cùng văn bản · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"a4d23282-75d6-5261-94eb-e1619336845a","vbpl_id":"25310","so_ky_hieu":"07/2010/TT-BLĐTBXH","label":"Điều 1","span_start_char":1326,"span_end_char":1919},{"node_id":"d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5","vbpl_id":"25310","so_ky_hieu":"07/2010/TT-BLĐTBXH","label":"Điều 3","span_start_char":2619,"span_end_char":2975}],"key_entities":[],"summary_points":[{"vbpl_id":"25310","so_ky_hieu":"07/2010/TT-BLĐTBXH","node_id":"a4d23282-75d6-5261-94eb-e1619336845a","node_label":"Điều 1","chunk_id":"a4d23282-75d6-5261-94eb-e1619336845a","evidence_start":1326,"evidence_end":1546,"evidence_text":"Điều 1. Phạm vi điều chỉnh và Đối tượng áp dụng:\nThông tư này quy định chương trình khung trình độ trung cấp nghề và chương trình khung trình độ cao đẳng nghề để áp dụng đối với các trường cao đẳng nghề, trường trung cấp","evidence_sha256":"0ce079786e6d4286e5653436b7c37d5701f937ab0c8e647f7c3316091b24dabb"},{"vbpl_id":"25310","so_ky_hieu":"07/2010/TT-BLĐTBXH","node_id":"d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5","node_label":"Điều 3","chunk_id":"d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5","evidence_start":2619,"evidence_end":2839,"evidence_text":"Điều 3. Trách nhiệm xây dựng chương trình dạy nghề:\nCăn cứ quy định tại Thông tư này, Hiệu trưởng các trường cao đẳng nghề, trường trung cấp nghề, trường đại học, trường cao đẳng và trường trung cấp chuyên nghiệp có đăng","evidence_sha256":"b6f07829089fd3a9202fa688ee7618f6c5eccbc12a341082cab040d743f0e650"}]}
+{
+  "cluster_id": "cluster_coarse_501",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm xây dựng chương trình dạy nghề — 07/2010/tt-blđtbxh, điều 1, 3",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm xây dựng chương trình dạy nghề; thuộc văn bản về Chương trình khung trình độ trung cấp nghề, chương trình khung trình độ… (07/2010/TT-BLĐTBXH). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 07/2010/TT-BLĐTBXH, Điều 1, 3.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "a4d23282-75d6-5261-94eb-e1619336845a",
+      "vbpl_id": "25310",
+      "so_ky_hieu": "07/2010/TT-BLĐTBXH",
+      "label": "Điều 1",
+      "span_start_char": 1326,
+      "span_end_char": 1919
+    },
+    {
+      "node_id": "d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5",
+      "vbpl_id": "25310",
+      "so_ky_hieu": "07/2010/TT-BLĐTBXH",
+      "label": "Điều 3",
+      "span_start_char": 2619,
+      "span_end_char": 2975
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25310",
+      "so_ky_hieu": "07/2010/TT-BLĐTBXH",
+      "node_id": "a4d23282-75d6-5261-94eb-e1619336845a",
+      "node_label": "Điều 1",
+      "chunk_id": "a4d23282-75d6-5261-94eb-e1619336845a",
+      "evidence_start": 1326,
+      "evidence_end": 1546,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh và Đối tượng áp dụng:\nThông tư này quy định chương trình khung trình độ trung cấp nghề và chương trình khung trình độ cao đẳng nghề để áp dụng đối với các trường cao đẳng nghề, trường trung cấp",
+      "evidence_sha256": "0ce079786e6d4286e5653436b7c37d5701f937ab0c8e647f7c3316091b24dabb"
+    },
+    {
+      "vbpl_id": "25310",
+      "so_ky_hieu": "07/2010/TT-BLĐTBXH",
+      "node_id": "d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5",
+      "node_label": "Điều 3",
+      "chunk_id": "d0dcd5c0-8f28-5a82-9569-ebbd7bbd9ff5",
+      "evidence_start": 2619,
+      "evidence_end": 2839,
+      "evidence_text": "Điều 3. Trách nhiệm xây dựng chương trình dạy nghề:\nCăn cứ quy định tại Thông tư này, Hiệu trưởng các trường cao đẳng nghề, trường trung cấp nghề, trường đại học, trường cao đẳng và trường trung cấp chuyên nghiệp có đăng",
+      "evidence_sha256": "b6f07829089fd3a9202fa688ee7618f6c5eccbc12a341082cab040d743f0e650"
+    }
+  ],
+  "source_topic_name": "Thông tư số 07/2010/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho một số nghề thuộc các nhóm nghề kinh doanh và Quản lý - Máy tính và Công nghệ thông tin — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Trách nhiệm xây dựng chương trình dạy nghề — 07/2010/tt-blđtbxh, điều 1, 3",
+    "Thông tư số 07/2010/TT-BLĐTBXH Quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho một số nghề thuộc các nhóm nghề kinh doanh và Quản lý - Máy tính và Công nghệ thông tin — Nội dung cùng văn bản · Điều 1"
+  ]
+}

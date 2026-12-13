@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_467","level":"shelf","parent_cluster_id":null,"topic_name":"Quyết định số 12/2023/QĐ-TTg Về cấp Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao — Nội dung cùng văn bản · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"6fedd8f4-b22e-519d-b018-b2f872183351","vbpl_id":"160854","so_ky_hieu":"12/2023/QĐ-TTg","label":"Điều 1","span_start_char":1000,"span_end_char":1267},{"node_id":"751cda08-e055-5022-97d0-01c5cdc86b8e","vbpl_id":"160854","so_ky_hieu":"12/2023/QĐ-TTg","label":"Điều 8","span_start_char":12169,"span_end_char":12571}],"key_entities":[],"summary_points":[{"vbpl_id":"160854","so_ky_hieu":"12/2023/QĐ-TTg","node_id":"6fedd8f4-b22e-519d-b018-b2f872183351","node_label":"Điều 1","chunk_id":"6fedd8f4-b22e-519d-b018-b2f872183351","evidence_start":1000,"evidence_end":1220,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nQuyết định này quy định về thẩm quyền, hồ sơ, trình tự, thủ tục và kinh phí thực hiện việc cấp, cấp lại, sửa đổi, bổ sung, hủy bỏ hiệu lực Giấy chứng nhận chuyển giao công nghệ khuyến khích chu","evidence_sha256":"dcffc80ef25e884ddfe7631bfa254150c38b193717d6b1ef03d4f46ae1e18cf6"},{"vbpl_id":"160854","so_ky_hieu":"12/2023/QĐ-TTg","node_id":"751cda08-e055-5022-97d0-01c5cdc86b8e","node_label":"Điều 8","chunk_id":"751cda08-e055-5022-97d0-01c5cdc86b8e","evidence_start":12169,"evidence_end":12389,"evidence_text":"Điều 8. Kinh phí thực hiện\n1. Nguồn kinh phí thẩm định hồ sơ đề nghị cấp Giấy chứng nhận được bố trí từ nguồn kinh phí sự nghiệp khoa học và công nghệ cấp hằng năm cho Cơ quan cấp Giấy chứng nhận theo quy định về phân cấ","evidence_sha256":"0b4626a938eca3ac9c8e565393edfe690efc69c0d8fb16c75700d59911a8c6a4"}]}
+{
+  "cluster_id": "cluster_coarse_467",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kinh phí thực hiện",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Kinh phí thực hiện; thuộc văn bản về Về cấp giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao (12/2023/QĐ-TTg).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "6fedd8f4-b22e-519d-b018-b2f872183351",
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "label": "Điều 1",
+      "span_start_char": 1000,
+      "span_end_char": 1267
+    },
+    {
+      "node_id": "751cda08-e055-5022-97d0-01c5cdc86b8e",
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "label": "Điều 8",
+      "span_start_char": 12169,
+      "span_end_char": 12571
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "node_id": "6fedd8f4-b22e-519d-b018-b2f872183351",
+      "node_label": "Điều 1",
+      "chunk_id": "6fedd8f4-b22e-519d-b018-b2f872183351",
+      "evidence_start": 1000,
+      "evidence_end": 1220,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nQuyết định này quy định về thẩm quyền, hồ sơ, trình tự, thủ tục và kinh phí thực hiện việc cấp, cấp lại, sửa đổi, bổ sung, hủy bỏ hiệu lực Giấy chứng nhận chuyển giao công nghệ khuyến khích chu",
+      "evidence_sha256": "dcffc80ef25e884ddfe7631bfa254150c38b193717d6b1ef03d4f46ae1e18cf6"
+    },
+    {
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "node_id": "751cda08-e055-5022-97d0-01c5cdc86b8e",
+      "node_label": "Điều 8",
+      "chunk_id": "751cda08-e055-5022-97d0-01c5cdc86b8e",
+      "evidence_start": 12169,
+      "evidence_end": 12389,
+      "evidence_text": "Điều 8. Kinh phí thực hiện\n1. Nguồn kinh phí thẩm định hồ sơ đề nghị cấp Giấy chứng nhận được bố trí từ nguồn kinh phí sự nghiệp khoa học và công nghệ cấp hằng năm cho Cơ quan cấp Giấy chứng nhận theo quy định về phân cấ",
+      "evidence_sha256": "0b4626a938eca3ac9c8e565393edfe690efc69c0d8fb16c75700d59911a8c6a4"
+    }
+  ],
+  "source_topic_name": "Quyết định số 12/2023/QĐ-TTg Về cấp Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Kinh phí thực hiện",
+    "Quyết định số 12/2023/QĐ-TTg Về cấp Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao — Nội dung cùng văn bản · Điều 1"
+  ]
+}

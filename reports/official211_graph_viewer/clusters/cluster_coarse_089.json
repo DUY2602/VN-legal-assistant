@@ -1,1 +1,141 @@
-{"cluster_id":"cluster_coarse_089","level":"shelf","parent_cluster_id":null,"topic_name":"tài sản · trừ trường hợp pháp luật về đăng ký tài sản có quy định khác","naming_reason":"Cụm từ ‘tài sản’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: trừ trường hợp pháp luật về đăng ký tài sản có quy định khác.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":10,"member_articles":[{"node_id":"02b12ac3-98e3-55f0-9a3f-2f28fb4e6706","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 106","span_start_char":67485,"span_end_char":67830},{"node_id":"9910789d-2c66-560b-9041-a5b82ae021cd","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 107","span_start_char":67830,"span_end_char":68118},{"node_id":"2191a9c5-c70e-586d-934c-56441d64263b","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 108","span_start_char":68118,"span_end_char":68509},{"node_id":"af14b7ed-569a-5081-8ee3-80b555638fea","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 109","span_start_char":68509,"span_end_char":68648},{"node_id":"0e3b1220-e200-54a9-b172-23a03e17eb9d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 110","span_start_char":68648,"span_end_char":69010},{"node_id":"323b0f67-7f65-5442-8111-418758241023","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 111","span_start_char":69010,"span_end_char":69341},{"node_id":"08e8dff9-399d-542d-aaaa-5bdef25c0184","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 112","span_start_char":69341,"span_end_char":69732},{"node_id":"a532ccf6-9df3-58c1-a02c-144a42cb90ca","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 113","span_start_char":69732,"span_end_char":70171},{"node_id":"ed82f10c-ff39-5999-a7f1-15325239ee6c","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 114","span_start_char":70171,"span_end_char":70607},{"node_id":"b4a52196-0aad-564b-991d-25e918cf3877","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 115","span_start_char":70607,"span_end_char":70785}],"key_entities":[{"entity_id":"d09751bf-7a42-59da-933c-1428566f872f","canonical_name":"trừ trường hợp pháp luật về đăng ký tài sản có quy định khác","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"02b12ac3-98e3-55f0-9a3f-2f28fb4e6706","node_label":"Điều 106","chunk_id":"0cc0fb84-4cd7-56dc-ace8-e27edd7fe41f","evidence_start":67723,"evidence_end":67783,"evidence_text":"trừ trường hợp pháp luật về đăng ký tài sản có quy định khác","evidence_sha256":"6bd8952f3cf82afefb23d47c21181a1a2983c799e0ff850af6a5d9caf20cd78d"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"2191a9c5-c70e-586d-934c-56441d64263b","node_label":"Điều 108","chunk_id":"e9d6b649-d550-506b-9ec6-b60d3588f66b","evidence_start":68182,"evidence_end":68331,"evidence_text":"1. Tài sản hiện có là tài sản đã hình thành và chủ thể đã xác lập quyền sở hữu, quyền khác đối với tài sản trước hoặc tại thời điểm xác lập giao dịch","evidence_sha256":"6d53596e08478793101e60b13bcb678efb84c957695b2cfe19903512285272de"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"9910789d-2c66-560b-9041-a5b82ae021cd","node_label":"Điều 107","chunk_id":"9910789d-2c66-560b-9041-a5b82ae021cd","evidence_start":67830,"evidence_end":68050,"evidence_text":"Điều 107. Bất động sản và động sản\n1. Bất động sản bao gồm:\na) Đất đai;\nb) Nhà, công trình xây dựng gắn liền với đất đai;\nc) Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;\nd) Tài sản khác theo quy định của ","evidence_sha256":"16893f4958a43df2aab85968f8d9baa47ee41e55d1a3c5929dbc064ea212600c"}]}
+{
+  "cluster_id": "cluster_coarse_089",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đăng ký tài sản",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đăng ký tài sản; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "02b12ac3-98e3-55f0-9a3f-2f28fb4e6706",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 106",
+      "span_start_char": 67485,
+      "span_end_char": 67830
+    },
+    {
+      "node_id": "9910789d-2c66-560b-9041-a5b82ae021cd",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 107",
+      "span_start_char": 67830,
+      "span_end_char": 68118
+    },
+    {
+      "node_id": "2191a9c5-c70e-586d-934c-56441d64263b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 108",
+      "span_start_char": 68118,
+      "span_end_char": 68509
+    },
+    {
+      "node_id": "af14b7ed-569a-5081-8ee3-80b555638fea",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 109",
+      "span_start_char": 68509,
+      "span_end_char": 68648
+    },
+    {
+      "node_id": "0e3b1220-e200-54a9-b172-23a03e17eb9d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 110",
+      "span_start_char": 68648,
+      "span_end_char": 69010
+    },
+    {
+      "node_id": "323b0f67-7f65-5442-8111-418758241023",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 111",
+      "span_start_char": 69010,
+      "span_end_char": 69341
+    },
+    {
+      "node_id": "08e8dff9-399d-542d-aaaa-5bdef25c0184",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 112",
+      "span_start_char": 69341,
+      "span_end_char": 69732
+    },
+    {
+      "node_id": "a532ccf6-9df3-58c1-a02c-144a42cb90ca",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 113",
+      "span_start_char": 69732,
+      "span_end_char": 70171
+    },
+    {
+      "node_id": "ed82f10c-ff39-5999-a7f1-15325239ee6c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 114",
+      "span_start_char": 70171,
+      "span_end_char": 70607
+    },
+    {
+      "node_id": "b4a52196-0aad-564b-991d-25e918cf3877",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 115",
+      "span_start_char": 70607,
+      "span_end_char": 70785
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d09751bf-7a42-59da-933c-1428566f872f",
+      "canonical_name": "trừ trường hợp pháp luật về đăng ký tài sản có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "02b12ac3-98e3-55f0-9a3f-2f28fb4e6706",
+      "node_label": "Điều 106",
+      "chunk_id": "0cc0fb84-4cd7-56dc-ace8-e27edd7fe41f",
+      "evidence_start": 67723,
+      "evidence_end": 67783,
+      "evidence_text": "trừ trường hợp pháp luật về đăng ký tài sản có quy định khác",
+      "evidence_sha256": "6bd8952f3cf82afefb23d47c21181a1a2983c799e0ff850af6a5d9caf20cd78d"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "2191a9c5-c70e-586d-934c-56441d64263b",
+      "node_label": "Điều 108",
+      "chunk_id": "e9d6b649-d550-506b-9ec6-b60d3588f66b",
+      "evidence_start": 68182,
+      "evidence_end": 68331,
+      "evidence_text": "1. Tài sản hiện có là tài sản đã hình thành và chủ thể đã xác lập quyền sở hữu, quyền khác đối với tài sản trước hoặc tại thời điểm xác lập giao dịch",
+      "evidence_sha256": "6d53596e08478793101e60b13bcb678efb84c957695b2cfe19903512285272de"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "9910789d-2c66-560b-9041-a5b82ae021cd",
+      "node_label": "Điều 107",
+      "chunk_id": "9910789d-2c66-560b-9041-a5b82ae021cd",
+      "evidence_start": 67830,
+      "evidence_end": 68050,
+      "evidence_text": "Điều 107. Bất động sản và động sản\n1. Bất động sản bao gồm:\na) Đất đai;\nb) Nhà, công trình xây dựng gắn liền với đất đai;\nc) Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;\nd) Tài sản khác theo quy định của ",
+      "evidence_sha256": "16893f4958a43df2aab85968f8d9baa47ee41e55d1a3c5929dbc064ea212600c"
+    }
+  ],
+  "source_topic_name": "tài sản · trừ trường hợp pháp luật về đăng ký tài sản có quy định khác",
+  "topic_keywords": [
+    "Đăng ký tài sản",
+    "tài sản · trừ trường hợp pháp luật về đăng ký tài sản có quy định khác",
+    "trừ trường hợp pháp luật về đăng ký tài sản có quy định khác"
+  ]
+}

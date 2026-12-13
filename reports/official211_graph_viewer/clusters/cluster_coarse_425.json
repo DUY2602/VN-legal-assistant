@@ -1,1 +1,120 @@
-{"cluster_id":"cluster_coarse_425","level":"shelf","parent_cluster_id":null,"topic_name":"trọng tài · trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k","naming_reason":"Cụm từ ‘trọng tài’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"f84cba79-e71f-527a-8ba1-b42f423434db","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 35","span_start_char":24005,"span_end_char":25474},{"node_id":"eb34111a-7c92-5629-a5bb-7ea0f18319ef","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 40","span_start_char":27530,"span_end_char":29477},{"node_id":"45cbd605-5130-59dc-b038-afd4b4d1195c","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 41","span_start_char":29477,"span_end_char":31450}],"key_entities":[{"entity_id":"a492d1e8-42e5-5e59-98ac-00dbd7965197","canonical_name":"trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k","entity_type":"deadline","count_in_cluster":3},{"entity_id":"a408982e-6d93-5ba6-abb6-5283975af9b2","canonical_name":"trong thời hạn 30 ngày, kể từ ngày bị đơn nhận được đơn khởi k","entity_type":"deadline","count_in_cluster":3},{"entity_id":"02c5b81e-361d-5c09-8761-e0a5a55315c3","canonical_name":"trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện của","entity_type":"deadline","count_in_cluster":2},{"entity_id":"50550ded-e073-5016-b570-986ac7328fd8","canonical_name":"trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện và","entity_type":"deadline","count_in_cluster":2},{"entity_id":"5a2a99e8-61f4-52b9-bbbb-463efe1d1f30","canonical_name":"Trong trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng t","entity_type":"condition","count_in_cluster":1},{"entity_id":"54dd2609-796f-5aa2-adbd-6ea7d122582f","canonical_name":"Trong thời hạn 15 ngày, kể từ ngày các Trọng tài viên được các","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"45cbd605-5130-59dc-b038-afd4b4d1195c","node_label":"Điều 41","chunk_id":"79d26617-1580-5a92-8663-155b749a6ca2","evidence_start":30844,"evidence_end":30935,"evidence_text":"Trong trường hợp các bên thoả thuận vụ tranh chấp do một Trọng tài viên duy nhất giải quyết","evidence_sha256":"1db5ce840fa0ff1d8cb17710a726bc92384e971acee387c59eacd80db89b0426"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"eb34111a-7c92-5629-a5bb-7ea0f18319ef","node_label":"Điều 40","chunk_id":"0032f756-7dd6-5001-adae-3332229fd552","evidence_start":27592,"evidence_end":27684,"evidence_text":"Trong trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng t","evidence_sha256":"6cb96bff09452f97b7d4b1e5ae3deb6b4a009250bf0997a97b0c0feb3cc1f623"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"f84cba79-e71f-527a-8ba1-b42f423434db","node_label":"Điều 35","chunk_id":"63c03536-7f3c-5bbc-85c5-7da41f3616a1","evidence_start":24867,"evidence_end":24929,"evidence_text":"trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện của","evidence_sha256":"a90adba4308755af87423c20fe6a3cc4f2ff7dcabd749cd6f9c3a162569319ed"}]}
+{
+  "cluster_id": "cluster_coarse_425",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thành lập hội đồng trọng tài tại trung tâm trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thành lập Hội đồng trọng tài tại Trung tâm trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "f84cba79-e71f-527a-8ba1-b42f423434db",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 35",
+      "span_start_char": 24005,
+      "span_end_char": 25474
+    },
+    {
+      "node_id": "eb34111a-7c92-5629-a5bb-7ea0f18319ef",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 40",
+      "span_start_char": 27530,
+      "span_end_char": 29477
+    },
+    {
+      "node_id": "45cbd605-5130-59dc-b038-afd4b4d1195c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 41",
+      "span_start_char": 29477,
+      "span_end_char": 31450
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a492d1e8-42e5-5e59-98ac-00dbd7965197",
+      "canonical_name": "trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k",
+      "entity_type": "deadline",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "a408982e-6d93-5ba6-abb6-5283975af9b2",
+      "canonical_name": "trong thời hạn 30 ngày, kể từ ngày bị đơn nhận được đơn khởi k",
+      "entity_type": "deadline",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "02c5b81e-361d-5c09-8761-e0a5a55315c3",
+      "canonical_name": "trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện của",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "50550ded-e073-5016-b570-986ac7328fd8",
+      "canonical_name": "trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện và",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5a2a99e8-61f4-52b9-bbbb-463efe1d1f30",
+      "canonical_name": "Trong trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "54dd2609-796f-5aa2-adbd-6ea7d122582f",
+      "canonical_name": "Trong thời hạn 15 ngày, kể từ ngày các Trọng tài viên được các",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "45cbd605-5130-59dc-b038-afd4b4d1195c",
+      "node_label": "Điều 41",
+      "chunk_id": "79d26617-1580-5a92-8663-155b749a6ca2",
+      "evidence_start": 30844,
+      "evidence_end": 30935,
+      "evidence_text": "Trong trường hợp các bên thoả thuận vụ tranh chấp do một Trọng tài viên duy nhất giải quyết",
+      "evidence_sha256": "1db5ce840fa0ff1d8cb17710a726bc92384e971acee387c59eacd80db89b0426"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "eb34111a-7c92-5629-a5bb-7ea0f18319ef",
+      "node_label": "Điều 40",
+      "chunk_id": "0032f756-7dd6-5001-adae-3332229fd552",
+      "evidence_start": 27592,
+      "evidence_end": 27684,
+      "evidence_text": "Trong trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng t",
+      "evidence_sha256": "6cb96bff09452f97b7d4b1e5ae3deb6b4a009250bf0997a97b0c0feb3cc1f623"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "f84cba79-e71f-527a-8ba1-b42f423434db",
+      "node_label": "Điều 35",
+      "chunk_id": "63c03536-7f3c-5bbc-85c5-7da41f3616a1",
+      "evidence_start": 24867,
+      "evidence_end": 24929,
+      "evidence_text": "trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện của",
+      "evidence_sha256": "a90adba4308755af87423c20fe6a3cc4f2ff7dcabd749cd6f9c3a162569319ed"
+    }
+  ],
+  "source_topic_name": "trọng tài · trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k",
+  "topic_keywords": [
+    "Thành lập hội đồng trọng tài tại trung tâm trọng tài",
+    "trọng tài · trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k",
+    "trong thời hạn 07 ngày, kể từ ngày hết thời hạn quy định tại k",
+    "trong thời hạn 30 ngày, kể từ ngày bị đơn nhận được đơn khởi k",
+    "trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện của",
+    "trong thời hạn 30 ngày, kể từ ngày nhận được đơn khởi kiện và",
+    "Trong trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng t",
+    "Trong thời hạn 15 ngày, kể từ ngày các Trọng tài viên được các"
+  ]
+}

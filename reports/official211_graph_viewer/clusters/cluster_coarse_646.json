@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_646","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"đầu tư · dữ liệu","naming_reason":"Cụm từ ‘đầu tư’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"ca40150c-e08b-5cf0-909d-f2dc9168dbbc","vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","label":"Điều 3","span_start_char":1879,"span_end_char":6989},{"node_id":"be40edc3-003e-5bdd-b59e-a459a1f98436","vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","label":"Điều 4","span_start_char":6989,"span_end_char":11851}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":14},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":8},{"entity_id":"ac879260-b224-549e-8bcd-604ec39b5750","canonical_name":"trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)","entity_type":"condition","count_in_cluster":6}],"summary_points":[{"vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","node_id":"ca40150c-e08b-5cf0-909d-f2dc9168dbbc","node_label":"Điều 3","chunk_id":"d73b490c-2af8-5d46-95cf-f4d0277ade2f","evidence_start":3533,"evidence_end":3595,"evidence_text":"trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)","evidence_sha256":"7ddaa90dd51713c03b7e11d09ffa11b49573a4ec49b6d597174fd1068462160b"},{"vbpl_id":"186184","so_ky_hieu":"57/2025/TT-BKHCN","node_id":"be40edc3-003e-5bdd-b59e-a459a1f98436","node_label":"Điều 4","chunk_id":"0e822766-a830-57cd-bc0f-2e6e2c24db2d","evidence_start":8396,"evidence_end":8458,"evidence_text":"trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)","evidence_sha256":"7ddaa90dd51713c03b7e11d09ffa11b49573a4ec49b6d597174fd1068462160b"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_646",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Đầu tư và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: đầu tư; dữ liệu. Văn bản nguồn: 57/2025/TT-BKHCN.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "ca40150c-e08b-5cf0-909d-f2dc9168dbbc",
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "label": "Điều 3",
+      "span_start_char": 1879,
+      "span_end_char": 6989
+    },
+    {
+      "node_id": "be40edc3-003e-5bdd-b59e-a459a1f98436",
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 6989,
+      "span_end_char": 11851
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 14
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "ac879260-b224-549e-8bcd-604ec39b5750",
+      "canonical_name": "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)",
+      "entity_type": "condition",
+      "count_in_cluster": 6
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "node_id": "ca40150c-e08b-5cf0-909d-f2dc9168dbbc",
+      "node_label": "Điều 3",
+      "chunk_id": "d73b490c-2af8-5d46-95cf-f4d0277ade2f",
+      "evidence_start": 3533,
+      "evidence_end": 3595,
+      "evidence_text": "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)",
+      "evidence_sha256": "7ddaa90dd51713c03b7e11d09ffa11b49573a4ec49b6d597174fd1068462160b"
+    },
+    {
+      "vbpl_id": "186184",
+      "so_ky_hieu": "57/2025/TT-BKHCN",
+      "node_id": "be40edc3-003e-5bdd-b59e-a459a1f98436",
+      "node_label": "Điều 4",
+      "chunk_id": "0e822766-a830-57cd-bc0f-2e6e2c24db2d",
+      "evidence_start": 8396,
+      "evidence_end": 8458,
+      "evidence_text": "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)",
+      "evidence_sha256": "7ddaa90dd51713c03b7e11d09ffa11b49573a4ec49b6d597174fd1068462160b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "đầu tư · dữ liệu",
+  "topic_keywords": [
+    "Đầu tư và dữ liệu",
+    "đầu tư · dữ liệu",
+    "dữ liệu",
+    "phần mềm",
+    "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật)"
+  ]
+}

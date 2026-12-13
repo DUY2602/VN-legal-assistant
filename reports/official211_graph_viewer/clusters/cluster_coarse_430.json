@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_430","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"ký số · dữ liệu","naming_reason":"Cụm từ ‘ký số’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":["2. Hợp đồng / dân sự / thương mại / tranh chấp"],"member_count":3,"member_articles":[{"node_id":"fd848e6a-cf5d-5a72-b61e-fb39e8265b13","vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","label":"Điều 51","span_start_char":47365,"span_end_char":49433},{"node_id":"5fdc622d-ed78-5cbe-8b7a-f1ad46afefab","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 78","span_start_char":86275,"span_end_char":87084},{"node_id":"29503466-c199-5567-bf59-6112311ebe2c","vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","label":"Điều 79","span_start_char":87084,"span_end_char":88833}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":3},{"entity_id":"4d3c98e7-c2d8-5edc-9aac-1bd743ec6a38","canonical_name":"Trong trường hợp người ký sử dụng chứng thư số do tổ chức cung cấp dịch vụ chứng thực chữ ký","entity_type":"condition","count_in_cluster":2},{"entity_id":"a18d6ffd-83dd-5623-8c61-9818af16dd25","canonical_name":"trừ trường hợp tài sản bảo đảm bị xử lý ngay theo quy định tại khoản 1 Điều 300 của Bộ luậ","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"147004","so_ky_hieu":"21/2021/NĐ-CP","node_id":"fd848e6a-cf5d-5a72-b61e-fb39e8265b13","node_label":"Điều 51","chunk_id":"d0831ef1-ebe9-5e1e-a0cc-1e28d56ac972","evidence_start":49150,"evidence_end":49184,"evidence_text":"theo quy định tại khoản 1 Điều 300","evidence_sha256":"af00c5b44f1e93beffa7275405222b4b25e406848958a7658c958c5cef59bebc"},{"vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","node_id":"29503466-c199-5567-bf59-6112311ebe2c","node_label":"Điều 79","chunk_id":"11fdd4a3-7790-5cd1-b0d6-df1dfde677f3","evidence_start":88012,"evidence_end":88036,"evidence_text":"theo quy định tại Điều 5","evidence_sha256":"59b198d5e95a5971e886a8864f8af9e491803716fc931c60f1f0398764634442"},{"vbpl_id":"134267","so_ky_hieu":"130/2018/NĐ-CP","node_id":"5fdc622d-ed78-5cbe-8b7a-f1ad46afefab","node_label":"Điều 78","chunk_id":"369107eb-a2e5-5815-b45e-54489a1a77b7","evidence_start":86572,"evidence_end":86664,"evidence_text":"Trong trường hợp người ký sử dụng chứng thư số do tổ chức cung cấp dịch vụ chứng thực chữ ký","evidence_sha256":"c4ceeea929dffd5aea228eb73a39f20a61eace83f964412e170f4bf6e61cc5cb"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_430",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Ký số và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: ký số; dữ liệu. Văn bản nguồn: 130/2018/NĐ-CP; 21/2021/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp"
+  ],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "fd848e6a-cf5d-5a72-b61e-fb39e8265b13",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 51",
+      "span_start_char": 47365,
+      "span_end_char": 49433
+    },
+    {
+      "node_id": "5fdc622d-ed78-5cbe-8b7a-f1ad46afefab",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 78",
+      "span_start_char": 86275,
+      "span_end_char": 87084
+    },
+    {
+      "node_id": "29503466-c199-5567-bf59-6112311ebe2c",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 79",
+      "span_start_char": 87084,
+      "span_end_char": 88833
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "4d3c98e7-c2d8-5edc-9aac-1bd743ec6a38",
+      "canonical_name": "Trong trường hợp người ký sử dụng chứng thư số do tổ chức cung cấp dịch vụ chứng thực chữ ký",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "a18d6ffd-83dd-5623-8c61-9818af16dd25",
+      "canonical_name": "trừ trường hợp tài sản bảo đảm bị xử lý ngay theo quy định tại khoản 1 Điều 300 của Bộ luậ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "fd848e6a-cf5d-5a72-b61e-fb39e8265b13",
+      "node_label": "Điều 51",
+      "chunk_id": "d0831ef1-ebe9-5e1e-a0cc-1e28d56ac972",
+      "evidence_start": 49150,
+      "evidence_end": 49184,
+      "evidence_text": "theo quy định tại khoản 1 Điều 300",
+      "evidence_sha256": "af00c5b44f1e93beffa7275405222b4b25e406848958a7658c958c5cef59bebc"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "29503466-c199-5567-bf59-6112311ebe2c",
+      "node_label": "Điều 79",
+      "chunk_id": "11fdd4a3-7790-5cd1-b0d6-df1dfde677f3",
+      "evidence_start": 88012,
+      "evidence_end": 88036,
+      "evidence_text": "theo quy định tại Điều 5",
+      "evidence_sha256": "59b198d5e95a5971e886a8864f8af9e491803716fc931c60f1f0398764634442"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "5fdc622d-ed78-5cbe-8b7a-f1ad46afefab",
+      "node_label": "Điều 78",
+      "chunk_id": "369107eb-a2e5-5815-b45e-54489a1a77b7",
+      "evidence_start": 86572,
+      "evidence_end": 86664,
+      "evidence_text": "Trong trường hợp người ký sử dụng chứng thư số do tổ chức cung cấp dịch vụ chứng thực chữ ký",
+      "evidence_sha256": "c4ceeea929dffd5aea228eb73a39f20a61eace83f964412e170f4bf6e61cc5cb"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "ký số · dữ liệu",
+  "topic_keywords": [
+    "Ký số và dữ liệu",
+    "ký số · dữ liệu",
+    "dữ liệu",
+    "Trong trường hợp người ký sử dụng chứng thư số do tổ chức cung cấp dịch vụ chứng thực chữ ký",
+    "trừ trường hợp tài sản bảo đảm bị xử lý ngay theo quy định tại khoản 1 Điều 300 của Bộ luậ"
+  ]
+}

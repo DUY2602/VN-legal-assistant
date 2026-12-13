@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_311","level":"shelf","parent_cluster_id":null,"topic_name":"nhận đăng ký · Điều 44","naming_reason":"Cụm từ ‘nhận đăng ký’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 44.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"31b7b847-21f1-563e-b85f-8a05a777cede","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 44","span_start_char":94152,"span_end_char":94521},{"node_id":"890bea64-d282-59a5-925b-11935fe7aa12","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 45","span_start_char":94611,"span_end_char":95034},{"node_id":"a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d","vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","label":"Điều 116","span_start_char":218204,"span_end_char":218531}],"key_entities":[],"summary_points":[{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"31b7b847-21f1-563e-b85f-8a05a777cede","node_label":"Điều 44","chunk_id":"31b7b847-21f1-563e-b85f-8a05a777cede","evidence_start":94152,"evidence_end":94372,"evidence_text":"Điều 44. Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan\nCác loại Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan do Hãng Bảo hộ quyền tác giả Việt N","evidence_sha256":"169bccaffa9a96588b7cd02302cc7b0aa14d005abcd1f84af50c66b9895e3edb"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"890bea64-d282-59a5-925b-11935fe7aa12","node_label":"Điều 45","chunk_id":"890bea64-d282-59a5-925b-11935fe7aa12","evidence_start":94611,"evidence_end":94831,"evidence_text":"Điều 45. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan\nTổ chức đại diện tập thể quyền tác giả, quyền liên quan theo quy định tại khoản 1 Điều 56 của Luật Sở hữu trí tuệ thực hiện đúng phạm vi, chức năng hoạt độ","evidence_sha256":"4744751e01bada8c2978ad9690db3af64fdfe332a8b20a7931d8a19e713dae2b"},{"vbpl_id":"160235","so_ky_hieu":"17/2023/NĐ-CP","node_id":"a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d","node_label":"Điều 116","chunk_id":"a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d","evidence_start":218204,"evidence_end":218424,"evidence_text":"Điều 116. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức, cá nhân có quyền và nghĩa vụ liên quan chịu trách nhiệm ","evidence_sha256":"10a33ecfbb89ef4c34935837e1aac884ac271399c9ee264d639eaf11d9f21433"}]}
+{
+  "cluster_id": "cluster_coarse_311",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hiệu lực giấy chứng nhận đăng ký quyền tác giả, giấy chứng nhận đăng ký quyền liên quan",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan; văn bản nguồn: 17/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "31b7b847-21f1-563e-b85f-8a05a777cede",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 44",
+      "span_start_char": 94152,
+      "span_end_char": 94521
+    },
+    {
+      "node_id": "890bea64-d282-59a5-925b-11935fe7aa12",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 45",
+      "span_start_char": 94611,
+      "span_end_char": 95034
+    },
+    {
+      "node_id": "a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 116",
+      "span_start_char": 218204,
+      "span_end_char": 218531
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "31b7b847-21f1-563e-b85f-8a05a777cede",
+      "node_label": "Điều 44",
+      "chunk_id": "31b7b847-21f1-563e-b85f-8a05a777cede",
+      "evidence_start": 94152,
+      "evidence_end": 94372,
+      "evidence_text": "Điều 44. Hiệu lực Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan\nCác loại Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký quyền liên quan do Hãng Bảo hộ quyền tác giả Việt N",
+      "evidence_sha256": "169bccaffa9a96588b7cd02302cc7b0aa14d005abcd1f84af50c66b9895e3edb"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "890bea64-d282-59a5-925b-11935fe7aa12",
+      "node_label": "Điều 45",
+      "chunk_id": "890bea64-d282-59a5-925b-11935fe7aa12",
+      "evidence_start": 94611,
+      "evidence_end": 94831,
+      "evidence_text": "Điều 45. Tổ chức đại diện tập thể quyền tác giả, quyền liên quan\nTổ chức đại diện tập thể quyền tác giả, quyền liên quan theo quy định tại khoản 1 Điều 56 của Luật Sở hữu trí tuệ thực hiện đúng phạm vi, chức năng hoạt độ",
+      "evidence_sha256": "4744751e01bada8c2978ad9690db3af64fdfe332a8b20a7931d8a19e713dae2b"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d",
+      "node_label": "Điều 116",
+      "chunk_id": "a9f2ac0d-e52d-5cd2-b490-caa5f337cd1d",
+      "evidence_start": 218204,
+      "evidence_end": 218424,
+      "evidence_text": "Điều 116. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức, cá nhân có quyền và nghĩa vụ liên quan chịu trách nhiệm ",
+      "evidence_sha256": "10a33ecfbb89ef4c34935837e1aac884ac271399c9ee264d639eaf11d9f21433"
+    }
+  ],
+  "source_topic_name": "nhận đăng ký · Điều 44",
+  "topic_keywords": [
+    "Hiệu lực giấy chứng nhận đăng ký quyền tác giả, giấy chứng nhận đăng ký quyền liên quan",
+    "nhận đăng ký · Điều 44"
+  ]
+}

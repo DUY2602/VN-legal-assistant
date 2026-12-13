@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_679","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 28/2025/TT-BKHCN Quy định định dạng thông tin trên chứng thư chữ ký số — Nội dung cùng văn bản · Điều 2","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 2.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"df8384ac-ef5f-58f5-9382-c21d99e90373","vbpl_id":"185049","so_ky_hieu":"28/2025/TT-BKHCN","label":"Điều 2","span_start_char":1458,"span_end_char":1895}],"key_entities":[],"summary_points":[{"vbpl_id":"185049","so_ky_hieu":"28/2025/TT-BKHCN","node_id":"df8384ac-ef5f-58f5-9382-c21d99e90373","node_label":"Điều 2","chunk_id":"df8384ac-ef5f-58f5-9382-c21d99e90373","evidence_start":1458,"evidence_end":1678,"evidence_text":"Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với:\n1. Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia.\n2. Tổ chức cung cấp dịch vụ tin cậy.\n3. Tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử nước ngoài đề ng","evidence_sha256":"89f9d89278eeae4d8ac8ddbbf6eeda35b0e9c231409b73e556b9b6f85a180a12"}]}
+{
+  "cluster_id": "cluster_coarse_679",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Định dạng thông tin trên chứng thư chữ ký số",
+  "naming_reason": "Rút từ tên văn bản nguồn: Định dạng thông tin trên chứng thư chữ ký số (28/2025/TT-BKHCN).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "df8384ac-ef5f-58f5-9382-c21d99e90373",
+      "vbpl_id": "185049",
+      "so_ky_hieu": "28/2025/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1458,
+      "span_end_char": 1895
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "185049",
+      "so_ky_hieu": "28/2025/TT-BKHCN",
+      "node_id": "df8384ac-ef5f-58f5-9382-c21d99e90373",
+      "node_label": "Điều 2",
+      "chunk_id": "df8384ac-ef5f-58f5-9382-c21d99e90373",
+      "evidence_start": 1458,
+      "evidence_end": 1678,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với:\n1. Tổ chức cung cấp dịch vụ chứng thực điện tử quốc gia.\n2. Tổ chức cung cấp dịch vụ tin cậy.\n3. Tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử nước ngoài đề ng",
+      "evidence_sha256": "89f9d89278eeae4d8ac8ddbbf6eeda35b0e9c231409b73e556b9b6f85a180a12"
+    }
+  ],
+  "source_topic_name": "Thông tư số 28/2025/TT-BKHCN Quy định định dạng thông tin trên chứng thư chữ ký số — Nội dung cùng văn bản · Điều 2",
+  "topic_keywords": [
+    "Định dạng thông tin trên chứng thư chữ ký số",
+    "Thông tư số 28/2025/TT-BKHCN Quy định định dạng thông tin trên chứng thư chữ ký số — Nội dung cùng văn bản · Điều 2"
+  ]
+}

@@ -1,1 +1,114 @@
-{"cluster_id":"cluster_coarse_441","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"hệ thống · dữ liệu · Điều 9","naming_reason":"Cụm từ ‘hệ thống’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 9.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"60c50169-f053-59d7-91a0-7be2bf4e6b88","vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","label":"Điều 9","span_start_char":12020,"span_end_char":13296},{"node_id":"62d64518-76fa-5044-b875-7fe05f146fdc","vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","label":"Điều 10","span_start_char":13296,"span_end_char":15055},{"node_id":"d699dc99-5264-5a8f-9856-a7ad33b8ecc6","vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","label":"Điều 11","span_start_char":15055,"span_end_char":16393}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":28},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":3},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":1},{"entity_id":"fdef8c1a-4f5c-5676-af22-7a0b642c825b","canonical_name":"trong trường hợp dữ liệu thuộc phạm vi bí mật nhà nước, căn cứ Điều 9 Luật Bí mật nhà nước s","entity_type":"condition","count_in_cluster":1},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","node_id":"62d64518-76fa-5044-b875-7fe05f146fdc","node_label":"Điều 10","chunk_id":"e99a583c-9540-5f24-ba35-363ce14bd5ea","evidence_start":14678,"evidence_end":14702,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"},{"vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","node_id":"60c50169-f053-59d7-91a0-7be2bf4e6b88","node_label":"Điều 9","chunk_id":"4a67b95f-268d-5c2d-9463-d98c80204ef9","evidence_start":12064,"evidence_end":12071,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"},{"vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","node_id":"d699dc99-5264-5a8f-9856-a7ad33b8ecc6","node_label":"Điều 11","chunk_id":"aa722e46-93ba-536a-8b39-f4c5ac5bd7b0","evidence_start":15489,"evidence_end":15496,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_441",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Quy định cụ thể về kết nối, chia sẻ dữ liệu đối với hệ thống dtm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quy định cụ thể về kết nối, chia sẻ dữ liệu đối với Hệ thống DTM; văn bản nguồn: 12/2025/TT-BKHCN.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "60c50169-f053-59d7-91a0-7be2bf4e6b88",
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "label": "Điều 9",
+      "span_start_char": 12020,
+      "span_end_char": 13296
+    },
+    {
+      "node_id": "62d64518-76fa-5044-b875-7fe05f146fdc",
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "label": "Điều 10",
+      "span_start_char": 13296,
+      "span_end_char": 15055
+    },
+    {
+      "node_id": "d699dc99-5264-5a8f-9856-a7ad33b8ecc6",
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "label": "Điều 11",
+      "span_start_char": 15055,
+      "span_end_char": 16393
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 28
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "fdef8c1a-4f5c-5676-af22-7a0b642c825b",
+      "canonical_name": "trong trường hợp dữ liệu thuộc phạm vi bí mật nhà nước, căn cứ Điều 9 Luật Bí mật nhà nước s",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "node_id": "62d64518-76fa-5044-b875-7fe05f146fdc",
+      "node_label": "Điều 10",
+      "chunk_id": "e99a583c-9540-5f24-ba35-363ce14bd5ea",
+      "evidence_start": 14678,
+      "evidence_end": 14702,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "node_id": "60c50169-f053-59d7-91a0-7be2bf4e6b88",
+      "node_label": "Điều 9",
+      "chunk_id": "4a67b95f-268d-5c2d-9463-d98c80204ef9",
+      "evidence_start": 12064,
+      "evidence_end": 12071,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "node_id": "d699dc99-5264-5a8f-9856-a7ad33b8ecc6",
+      "node_label": "Điều 11",
+      "chunk_id": "aa722e46-93ba-536a-8b39-f4c5ac5bd7b0",
+      "evidence_start": 15489,
+      "evidence_end": 15496,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "hệ thống · dữ liệu · Điều 9",
+  "topic_keywords": [
+    "Quy định cụ thể về kết nối, chia sẻ dữ liệu đối với hệ thống dtm",
+    "hệ thống · dữ liệu · Điều 9",
+    "dữ liệu",
+    "Giao dịch điện tử",
+    "Bộ Khoa học và Công nghệ",
+    "trong trường hợp dữ liệu thuộc phạm vi bí mật nhà nước, căn cứ Điều 9 Luật Bí mật nhà nước s",
+    "phần mềm"
+  ]
+}

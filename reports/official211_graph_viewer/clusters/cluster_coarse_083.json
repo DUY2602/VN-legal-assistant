@@ -1,1 +1,185 @@
-{"cluster_id":"cluster_coarse_083","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"bảo vệ dữ · dữ liệu","naming_reason":"Cụm từ ‘bảo vệ dữ’ lặp trong tiêu đề Điều của 7 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":11,"member_articles":[{"node_id":"d0016d3b-f29f-5c79-80b1-7d47dc6b61bf","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 30","span_start_char":52743,"span_end_char":53305},{"node_id":"6bef3805-f713-522e-9034-e41aa192c56b","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 31","span_start_char":53305,"span_end_char":55094},{"node_id":"9cb18ff1-6ade-5990-b615-9835ab917a18","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 32","span_start_char":55094,"span_end_char":56135},{"node_id":"cdbf1add-8ef5-5e9a-8f36-07f013096549","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 33","span_start_char":56135,"span_end_char":57364},{"node_id":"14d98fdf-f5d3-51a9-83a3-ff5234d88660","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 34","span_start_char":57364,"span_end_char":58695},{"node_id":"2c53a7ae-02c5-512f-b43a-e46143bf7c67","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 35","span_start_char":58695,"span_end_char":59840},{"node_id":"002223f1-bdc2-5484-85ac-6188cb23a0b2","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 36","span_start_char":59840,"span_end_char":60495},{"node_id":"058408bd-fe57-5d00-96ba-9215334a656e","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 37","span_start_char":60495,"span_end_char":61760},{"node_id":"24ef270b-d555-5e87-8917-ab18d8b0f1c5","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 38","span_start_char":61760,"span_end_char":62951},{"node_id":"86097ede-3aa5-5ca9-9cb6-b732a419df1e","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 39","span_start_char":62951,"span_end_char":63690},{"node_id":"79d2fd94-16c0-505b-9239-6381345d0c9e","vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","label":"Điều 40","span_start_char":63690,"span_end_char":64382}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":114},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":5},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":4},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":4},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":3},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":2}],"summary_points":[{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"6bef3805-f713-522e-9034-e41aa192c56b","node_label":"Điều 31","chunk_id":"bb68ecc5-7487-5235-83df-6e1241cac5ef","evidence_start":53340,"evidence_end":53347,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"},{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"14d98fdf-f5d3-51a9-83a3-ff5234d88660","node_label":"Điều 34","chunk_id":"731de335-c54d-5f1b-9a85-7012370db2d1","evidence_start":57876,"evidence_end":57900,"evidence_text":"Bộ Khoa học và Công nghệ","evidence_sha256":"16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"},{"vbpl_id":"187276","so_ky_hieu":"356/2025/NĐ-CP","node_id":"9cb18ff1-6ade-5990-b615-9835ab917a18","node_label":"Điều 32","chunk_id":"8807ae93-41ff-56c9-a0f4-0354afaa39e1","evidence_start":55147,"evidence_end":55154,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_083",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Bảo vệ dữ và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: bảo vệ dữ; dữ liệu. Văn bản nguồn: 356/2025/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "d0016d3b-f29f-5c79-80b1-7d47dc6b61bf",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 52743,
+      "span_end_char": 53305
+    },
+    {
+      "node_id": "6bef3805-f713-522e-9034-e41aa192c56b",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 31",
+      "span_start_char": 53305,
+      "span_end_char": 55094
+    },
+    {
+      "node_id": "9cb18ff1-6ade-5990-b615-9835ab917a18",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 32",
+      "span_start_char": 55094,
+      "span_end_char": 56135
+    },
+    {
+      "node_id": "cdbf1add-8ef5-5e9a-8f36-07f013096549",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 56135,
+      "span_end_char": 57364
+    },
+    {
+      "node_id": "14d98fdf-f5d3-51a9-83a3-ff5234d88660",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 57364,
+      "span_end_char": 58695
+    },
+    {
+      "node_id": "2c53a7ae-02c5-512f-b43a-e46143bf7c67",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 58695,
+      "span_end_char": 59840
+    },
+    {
+      "node_id": "002223f1-bdc2-5484-85ac-6188cb23a0b2",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 36",
+      "span_start_char": 59840,
+      "span_end_char": 60495
+    },
+    {
+      "node_id": "058408bd-fe57-5d00-96ba-9215334a656e",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 60495,
+      "span_end_char": 61760
+    },
+    {
+      "node_id": "24ef270b-d555-5e87-8917-ab18d8b0f1c5",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 38",
+      "span_start_char": 61760,
+      "span_end_char": 62951
+    },
+    {
+      "node_id": "86097ede-3aa5-5ca9-9cb6-b732a419df1e",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 62951,
+      "span_end_char": 63690
+    },
+    {
+      "node_id": "79d2fd94-16c0-505b-9239-6381345d0c9e",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Điều 40",
+      "span_start_char": 63690,
+      "span_end_char": 64382
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 114
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "6bef3805-f713-522e-9034-e41aa192c56b",
+      "node_label": "Điều 31",
+      "chunk_id": "bb68ecc5-7487-5235-83df-6e1241cac5ef",
+      "evidence_start": 53340,
+      "evidence_end": 53347,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "14d98fdf-f5d3-51a9-83a3-ff5234d88660",
+      "node_label": "Điều 34",
+      "chunk_id": "731de335-c54d-5f1b-9a85-7012370db2d1",
+      "evidence_start": 57876,
+      "evidence_end": 57900,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "9cb18ff1-6ade-5990-b615-9835ab917a18",
+      "node_label": "Điều 32",
+      "chunk_id": "8807ae93-41ff-56c9-a0f4-0354afaa39e1",
+      "evidence_start": 55147,
+      "evidence_end": 55154,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "bảo vệ dữ · dữ liệu",
+  "topic_keywords": [
+    "Bảo vệ dữ và dữ liệu",
+    "bảo vệ dữ · dữ liệu",
+    "dữ liệu",
+    "Bộ Khoa học và Công nghệ",
+    "CHÍNH PHỦ",
+    "Doanh nghiệp",
+    "phần mềm",
+    "Ủy ban nhân dân"
+  ]
+}

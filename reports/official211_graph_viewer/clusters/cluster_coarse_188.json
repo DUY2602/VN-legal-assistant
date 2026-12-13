@@ -1,1 +1,123 @@
-{"cluster_id":"cluster_coarse_188","level":"shelf","parent_cluster_id":null,"topic_name":"bản điện tử · có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương","naming_reason":"Cụm từ ‘bản điện tử’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":6,"member_articles":[{"node_id":"280c2ef1-487a-5ffd-9477-fd668c0be8aa","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 33","span_start_char":26534,"span_end_char":27126},{"node_id":"f507eac2-e6f6-572f-8664-d90771054683","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 34","span_start_char":27126,"span_end_char":27589},{"node_id":"9bb5d767-4127-57bd-984b-78de1e152c88","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 37","span_start_char":28458,"span_end_char":28671},{"node_id":"2f0c39ca-f4d9-57c1-9475-8ba5a770c378","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 38","span_start_char":28671,"span_end_char":29114},{"node_id":"e5a0bdd2-e508-50f7-ad1f-e600b348d47d","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 39","span_start_char":29114,"span_end_char":29373},{"node_id":"e366f446-94db-5fb9-8db1-fb6eb74b78f6","vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","label":"Điều 42","span_start_char":32051,"span_end_char":33374}],"key_entities":[{"entity_id":"65af0825-d1a1-5833-ade9-ae5a5ae96489","canonical_name":"có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương","entity_type":"obligation","count_in_cluster":1},{"entity_id":"6f6d5066-12cd-5c49-a0a1-ef862b9ebd95","canonical_name":"có trách nhiệm áp dụng hệ thống quản lý chất lượng theo tiêu chuẩn quy định trong các hoạt","entity_type":"obligation","count_in_cluster":1},{"entity_id":"3babdc6e-e9d8-5368-98cc-c6985daf8abf","canonical_name":"có trách nhiệm ứng dụng công nghệ thông tin để tăng cường khả năng liên thông giữa các quy","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"280c2ef1-487a-5ffd-9477-fd668c0be8aa","node_label":"Điều 33","chunk_id":"4ba57a4d-1a77-5526-bbc5-f6e24c508b26","evidence_start":26614,"evidence_end":26704,"evidence_text":"có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương","evidence_sha256":"abf9dbe277f4b78dd8fac9a829e100109839742afaf5342031bb01c5f7a9549d"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"f507eac2-e6f6-572f-8664-d90771054683","node_label":"Điều 34","chunk_id":"10f23d8c-73d4-5ed1-a955-bb942910c786","evidence_start":27364,"evidence_end":27454,"evidence_text":"có trách nhiệm ứng dụng công nghệ thông tin để tăng cường khả năng liên thông giữa các quy","evidence_sha256":"388a667d49aca42b664f333647db35b4058c26365be0edc93d0c0cfa91890e98"},{"vbpl_id":"14476","so_ky_hieu":"64/2007/NĐ-CP","node_id":"e366f446-94db-5fb9-8db1-fb6eb74b78f6","node_label":"Điều 42","chunk_id":"44797b99-a487-5fef-91f0-c32b0eb2c869","evidence_start":32460,"evidence_end":32480,"evidence_text":"quy định tại Điều 43","evidence_sha256":"58305bcb7cf5f1c88b4bcd0fd6ea35469cbc3e3ec2196c48937c131404b7d74c"}]}
+{
+  "cluster_id": "cluster_coarse_188",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chuẩn hóa quy trình công việc của cơ quan nhà nước",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Chuẩn hóa quy trình công việc của cơ quan nhà nước; thuộc văn bản về Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước (64/2007/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "280c2ef1-487a-5ffd-9477-fd668c0be8aa",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 26534,
+      "span_end_char": 27126
+    },
+    {
+      "node_id": "f507eac2-e6f6-572f-8664-d90771054683",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 27126,
+      "span_end_char": 27589
+    },
+    {
+      "node_id": "9bb5d767-4127-57bd-984b-78de1e152c88",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 28458,
+      "span_end_char": 28671
+    },
+    {
+      "node_id": "2f0c39ca-f4d9-57c1-9475-8ba5a770c378",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 38",
+      "span_start_char": 28671,
+      "span_end_char": 29114
+    },
+    {
+      "node_id": "e5a0bdd2-e508-50f7-ad1f-e600b348d47d",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 29114,
+      "span_end_char": 29373
+    },
+    {
+      "node_id": "e366f446-94db-5fb9-8db1-fb6eb74b78f6",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 42",
+      "span_start_char": 32051,
+      "span_end_char": 33374
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "65af0825-d1a1-5833-ade9-ae5a5ae96489",
+      "canonical_name": "có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6f6d5066-12cd-5c49-a0a1-ef862b9ebd95",
+      "canonical_name": "có trách nhiệm áp dụng hệ thống quản lý chất lượng theo tiêu chuẩn quy định trong các hoạt",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3babdc6e-e9d8-5368-98cc-c6985daf8abf",
+      "canonical_name": "có trách nhiệm ứng dụng công nghệ thông tin để tăng cường khả năng liên thông giữa các quy",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "280c2ef1-487a-5ffd-9477-fd668c0be8aa",
+      "node_label": "Điều 33",
+      "chunk_id": "4ba57a4d-1a77-5526-bbc5-f6e24c508b26",
+      "evidence_start": 26614,
+      "evidence_end": 26704,
+      "evidence_text": "có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương",
+      "evidence_sha256": "abf9dbe277f4b78dd8fac9a829e100109839742afaf5342031bb01c5f7a9549d"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "f507eac2-e6f6-572f-8664-d90771054683",
+      "node_label": "Điều 34",
+      "chunk_id": "10f23d8c-73d4-5ed1-a955-bb942910c786",
+      "evidence_start": 27364,
+      "evidence_end": 27454,
+      "evidence_text": "có trách nhiệm ứng dụng công nghệ thông tin để tăng cường khả năng liên thông giữa các quy",
+      "evidence_sha256": "388a667d49aca42b664f333647db35b4058c26365be0edc93d0c0cfa91890e98"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "e366f446-94db-5fb9-8db1-fb6eb74b78f6",
+      "node_label": "Điều 42",
+      "chunk_id": "44797b99-a487-5fef-91f0-c32b0eb2c869",
+      "evidence_start": 32460,
+      "evidence_end": 32480,
+      "evidence_text": "quy định tại Điều 43",
+      "evidence_sha256": "58305bcb7cf5f1c88b4bcd0fd6ea35469cbc3e3ec2196c48937c131404b7d74c"
+    }
+  ],
+  "source_topic_name": "bản điện tử · có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương",
+  "topic_keywords": [
+    "Chuẩn hóa quy trình công việc của cơ quan nhà nước",
+    "bản điện tử · có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương",
+    "có trách nhiệm cải tiến và chuẩn hóa các quy trình công việc theo hướng phù hợp với chương",
+    "có trách nhiệm áp dụng hệ thống quản lý chất lượng theo tiêu chuẩn quy định trong các hoạt",
+    "có trách nhiệm ứng dụng công nghệ thông tin để tăng cường khả năng liên thông giữa các quy"
+  ]
+}

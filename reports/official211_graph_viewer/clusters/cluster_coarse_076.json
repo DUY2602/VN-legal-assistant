@@ -1,1 +1,141 @@
-{"cluster_id":"cluster_coarse_076","level":"shelf","parent_cluster_id":null,"topic_name":"vi phạm · Điều 293","naming_reason":"Cụm từ ‘vi phạm’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 293.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":11,"member_articles":[{"node_id":"5bf40831-2422-51d1-a0db-b1891b9d130a","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 293","span_start_char":159747,"span_end_char":160005},{"node_id":"a4da10fe-30cd-57da-b4fe-499439ebe4bf","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 298","span_start_char":163964,"span_end_char":164137},{"node_id":"3f8035f4-7d57-5e63-a4c8-89bb42658c16","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 300","span_start_char":164641,"span_end_char":164870},{"node_id":"7079df39-35ef-5fd5-92bd-be236deafcd6","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 301","span_start_char":164870,"span_end_char":165132},{"node_id":"637ac7d8-5a14-5cc0-bf27-ebd9b8a1cca5","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 304","span_start_char":165837,"span_end_char":166067},{"node_id":"b05213d9-c498-5403-91ec-c26cfc70e7cb","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 305","span_start_char":166067,"span_end_char":166480},{"node_id":"c2d8c0d3-f9cd-5aab-8ac7-4d4d540bffed","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 306","span_start_char":166480,"span_end_char":166914},{"node_id":"c546bf0b-bc73-5110-8872-390c5173531d","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 315","span_start_char":171272,"span_end_char":171722},{"node_id":"0763a971-1e21-5fe8-a313-7215af6cc343","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 316","span_start_char":171722,"span_end_char":171937},{"node_id":"83fbca31-9d57-53d3-81f2-fc2e161b00b3","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 317","span_start_char":171982,"span_end_char":172365},{"node_id":"263fb01c-592d-523f-a5d4-03f5371b60a4","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 319","span_start_char":173026,"span_end_char":173251}],"key_entities":[],"summary_points":[{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"5bf40831-2422-51d1-a0db-b1891b9d130a","node_label":"Điều 293","chunk_id":"5bf40831-2422-51d1-a0db-b1891b9d130a","evidence_start":159747,"evidence_end":159967,"evidence_text":"Điều 293. Áp dụng chế tài trong thương mại đối với vi phạm không cơ bản\nTrừ trường hợp có thoả thuận khác, bên bị vi phạm không được áp dụng chế tài tạm ngừng thực hiện hợp đồng, đình chỉ thực hiện hợp đồng hoặc hủy bỏ h","evidence_sha256":"d357f560af863da7686537ec10fe37d005846a693c5297e9ff77c0da939525aa"},{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"a4da10fe-30cd-57da-b4fe-499439ebe4bf","node_label":"Điều 298","chunk_id":"a4da10fe-30cd-57da-b4fe-499439ebe4bf","evidence_start":163964,"evidence_end":164184,"evidence_text":"Điều 298. Gia hạn thực hiện nghĩa vụ\nTrường hợp buộc thực hiện đúng hợp đồng, bên bị vi phạm có thể gia hạn một thời gian hợp lý để bên vi phạm thực hiện nghĩa vụ hợp đồng.\nĐiều 299. Quan hệ giữa chế tài buộc thực hiện đ","evidence_sha256":"a36b25ebcc1af37a6f9cc4fa77f5c9a51a4e9f5c2bff86e324df25fa6782e8fc"},{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"3f8035f4-7d57-5e63-a4c8-89bb42658c16","node_label":"Điều 300","chunk_id":"3f8035f4-7d57-5e63-a4c8-89bb42658c16","evidence_start":164641,"evidence_end":164861,"evidence_text":"Điều 300. Phạt vi phạm\nPhạt vi phạm là việc bên bị vi phạm yêu cầu bên vi phạm trả một khoản tiền phạt do vi phạm hợp đồng nếu trong hợp đồng có thoả thuận, trừ các trường hợp miễn trách nhiệm quy định tại Điều 294 của L","evidence_sha256":"ebf04240ac09a84dceb17ab997a84d1551553a832d66ad1b5e946e75ceb99de2"}]}
+{
+  "cluster_id": "cluster_coarse_076",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Mức phạt vi phạm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Mức phạt vi phạm; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "5bf40831-2422-51d1-a0db-b1891b9d130a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 293",
+      "span_start_char": 159747,
+      "span_end_char": 160005
+    },
+    {
+      "node_id": "a4da10fe-30cd-57da-b4fe-499439ebe4bf",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 298",
+      "span_start_char": 163964,
+      "span_end_char": 164137
+    },
+    {
+      "node_id": "3f8035f4-7d57-5e63-a4c8-89bb42658c16",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 300",
+      "span_start_char": 164641,
+      "span_end_char": 164870
+    },
+    {
+      "node_id": "7079df39-35ef-5fd5-92bd-be236deafcd6",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 301",
+      "span_start_char": 164870,
+      "span_end_char": 165132
+    },
+    {
+      "node_id": "637ac7d8-5a14-5cc0-bf27-ebd9b8a1cca5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 304",
+      "span_start_char": 165837,
+      "span_end_char": 166067
+    },
+    {
+      "node_id": "b05213d9-c498-5403-91ec-c26cfc70e7cb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 305",
+      "span_start_char": 166067,
+      "span_end_char": 166480
+    },
+    {
+      "node_id": "c2d8c0d3-f9cd-5aab-8ac7-4d4d540bffed",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 306",
+      "span_start_char": 166480,
+      "span_end_char": 166914
+    },
+    {
+      "node_id": "c546bf0b-bc73-5110-8872-390c5173531d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 315",
+      "span_start_char": 171272,
+      "span_end_char": 171722
+    },
+    {
+      "node_id": "0763a971-1e21-5fe8-a313-7215af6cc343",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 316",
+      "span_start_char": 171722,
+      "span_end_char": 171937
+    },
+    {
+      "node_id": "83fbca31-9d57-53d3-81f2-fc2e161b00b3",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 317",
+      "span_start_char": 171982,
+      "span_end_char": 172365
+    },
+    {
+      "node_id": "263fb01c-592d-523f-a5d4-03f5371b60a4",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 319",
+      "span_start_char": 173026,
+      "span_end_char": 173251
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "5bf40831-2422-51d1-a0db-b1891b9d130a",
+      "node_label": "Điều 293",
+      "chunk_id": "5bf40831-2422-51d1-a0db-b1891b9d130a",
+      "evidence_start": 159747,
+      "evidence_end": 159967,
+      "evidence_text": "Điều 293. Áp dụng chế tài trong thương mại đối với vi phạm không cơ bản\nTrừ trường hợp có thoả thuận khác, bên bị vi phạm không được áp dụng chế tài tạm ngừng thực hiện hợp đồng, đình chỉ thực hiện hợp đồng hoặc hủy bỏ h",
+      "evidence_sha256": "d357f560af863da7686537ec10fe37d005846a693c5297e9ff77c0da939525aa"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "a4da10fe-30cd-57da-b4fe-499439ebe4bf",
+      "node_label": "Điều 298",
+      "chunk_id": "a4da10fe-30cd-57da-b4fe-499439ebe4bf",
+      "evidence_start": 163964,
+      "evidence_end": 164184,
+      "evidence_text": "Điều 298. Gia hạn thực hiện nghĩa vụ\nTrường hợp buộc thực hiện đúng hợp đồng, bên bị vi phạm có thể gia hạn một thời gian hợp lý để bên vi phạm thực hiện nghĩa vụ hợp đồng.\nĐiều 299. Quan hệ giữa chế tài buộc thực hiện đ",
+      "evidence_sha256": "a36b25ebcc1af37a6f9cc4fa77f5c9a51a4e9f5c2bff86e324df25fa6782e8fc"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "3f8035f4-7d57-5e63-a4c8-89bb42658c16",
+      "node_label": "Điều 300",
+      "chunk_id": "3f8035f4-7d57-5e63-a4c8-89bb42658c16",
+      "evidence_start": 164641,
+      "evidence_end": 164861,
+      "evidence_text": "Điều 300. Phạt vi phạm\nPhạt vi phạm là việc bên bị vi phạm yêu cầu bên vi phạm trả một khoản tiền phạt do vi phạm hợp đồng nếu trong hợp đồng có thoả thuận, trừ các trường hợp miễn trách nhiệm quy định tại Điều 294 của L",
+      "evidence_sha256": "ebf04240ac09a84dceb17ab997a84d1551553a832d66ad1b5e946e75ceb99de2"
+    }
+  ],
+  "source_topic_name": "vi phạm · Điều 293",
+  "topic_keywords": [
+    "Mức phạt vi phạm",
+    "vi phạm · Điều 293"
+  ]
+}

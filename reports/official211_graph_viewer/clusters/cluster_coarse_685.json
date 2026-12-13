@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_685","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 04/2009/TT-BKHCN Sửa đổi, bổ sung Thông tư số 01/2008/TT-BKHCN ngày 25/02/2008 hướng dẫn việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp và Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC I","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: PHỤ LỤC I.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":1,"member_articles":[{"node_id":"5996b5ce-ea16-5e62-a07e-515d5bafe89a","vbpl_id":"12113","so_ky_hieu":"04/2009/TT-BKHCN","label":"PHỤ LỤC I","span_start_char":2724,"span_end_char":4246}],"key_entities":[],"summary_points":[{"vbpl_id":"12113","so_ky_hieu":"04/2009/TT-BKHCN","node_id":"5996b5ce-ea16-5e62-a07e-515d5bafe89a","node_label":"PHỤ LỤC I","chunk_id":"5996b5ce-ea16-5e62-a07e-515d5bafe89a","evidence_start":2724,"evidence_end":2944,"evidence_text":"PHỤ LỤC I\nMẪU TỜ KHAI ĐĂNG KÝ DỰ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH SỞ HỮU CÔNG NGHIỆP (Ban hành kèm theo Thông tư số 04/2009/TT-BKHCN ngày 27 tháng 3 năm 2009 của Bộ trưởng Bộ Khoa học và Công nghệ)\nTỜ KHAI ĐĂNG KÝ DỰ KIỂM TR","evidence_sha256":"ab177e867a0285e0b3428c040336453a1cda43e62183c820775756fdc29598e6"}]}
+{
+  "cluster_id": "cluster_coarse_685",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi, bổ sung thông tư số 01/2008/tt-bkhcn ngày 25/02/2008 hướng dẫn…",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 04/2009/TT-BKHCN; thành viên gồm MẪU TỜ KHAI ĐĂNG KÝ DỰ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH SỞ HỮU CÔNG NGHIỆP (Ban hành kèm theo Thông tư số 04/2009/TT-BKHCN ngày 27 tháng 3 năm 2009 của Bộ trưởng Bộ Khoa học và Công nghệ) trong cụm.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "5996b5ce-ea16-5e62-a07e-515d5bafe89a",
+      "vbpl_id": "12113",
+      "so_ky_hieu": "04/2009/TT-BKHCN",
+      "label": "PHỤ LỤC I",
+      "span_start_char": 2724,
+      "span_end_char": 4246
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "12113",
+      "so_ky_hieu": "04/2009/TT-BKHCN",
+      "node_id": "5996b5ce-ea16-5e62-a07e-515d5bafe89a",
+      "node_label": "PHỤ LỤC I",
+      "chunk_id": "5996b5ce-ea16-5e62-a07e-515d5bafe89a",
+      "evidence_start": 2724,
+      "evidence_end": 2944,
+      "evidence_text": "PHỤ LỤC I\nMẪU TỜ KHAI ĐĂNG KÝ DỰ KIỂM TRA NGHIỆP VỤ GIÁM ĐỊNH SỞ HỮU CÔNG NGHIỆP (Ban hành kèm theo Thông tư số 04/2009/TT-BKHCN ngày 27 tháng 3 năm 2009 của Bộ trưởng Bộ Khoa học và Công nghệ)\nTỜ KHAI ĐĂNG KÝ DỰ KIỂM TR",
+      "evidence_sha256": "ab177e867a0285e0b3428c040336453a1cda43e62183c820775756fdc29598e6"
+    }
+  ],
+  "source_topic_name": "Thông tư số 04/2009/TT-BKHCN Sửa đổi, bổ sung Thông tư số 01/2008/TT-BKHCN ngày 25/02/2008 hướng dẫn việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp và Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC I",
+  "topic_keywords": [
+    "Sửa đổi, bổ sung thông tư số 01/2008/tt-bkhcn ngày 25/02/2008 hướng dẫn…",
+    "Thông tư số 04/2009/TT-BKHCN Sửa đổi, bổ sung Thông tư số 01/2008/TT-BKHCN ngày 25/02/2008 hướng dẫn việc cấp, thu hồi Thẻ giám định viên sở hữu công nghiệp và Giấy chứng nhận tổ chức đủ điều kiện hoạt động giám định sở hữu công nghiệp — Nội dung cùng văn bản · PHỤ LỤC I"
+  ]
+}

@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_525","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương IV · Điều 27","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 27.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"be260992-9a8c-55e0-b8ca-b1c2296ca788","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 27","span_start_char":21299,"span_end_char":21584},{"node_id":"16df27d0-c784-57dc-9718-25d8500545d6","vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","label":"Điều 29","span_start_char":22242,"span_end_char":23238}],"key_entities":[],"summary_points":[{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"be260992-9a8c-55e0-b8ca-b1c2296ca788","node_label":"Điều 27","chunk_id":"be260992-9a8c-55e0-b8ca-b1c2296ca788","evidence_start":21299,"evidence_end":21519,"evidence_text":"Điều 27. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ xảy ra trước ngày 01 tháng 7 năm 2013 mà sau đó mới bị phát hiện hoặc đang xem xét, giải quy","evidence_sha256":"8785157e093da11746009cbd5f802d5828794ed06fb01920153b5b8ade862191"},{"vbpl_id":"32527","so_ky_hieu":"64/2013/NĐ-CP","node_id":"16df27d0-c784-57dc-9718-25d8500545d6","node_label":"Điều 29","chunk_id":"16df27d0-c784-57dc-9718-25d8500545d6","evidence_start":22242,"evidence_end":22462,"evidence_text":"Điều 29. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.\n","evidence_sha256":"ae4f76d22ffb96135171aee4406794f897344a93366e6c68b895f79a450439ce"}]}
+{
+  "cluster_id": "cluster_coarse_525",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển…",
+  "naming_reason": "Rút từ tên văn bản nguồn: Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển… (64/2013/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "be260992-9a8c-55e0-b8ca-b1c2296ca788",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 21299,
+      "span_end_char": 21584
+    },
+    {
+      "node_id": "16df27d0-c784-57dc-9718-25d8500545d6",
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 22242,
+      "span_end_char": 23238
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "be260992-9a8c-55e0-b8ca-b1c2296ca788",
+      "node_label": "Điều 27",
+      "chunk_id": "be260992-9a8c-55e0-b8ca-b1c2296ca788",
+      "evidence_start": 21299,
+      "evidence_end": 21519,
+      "evidence_text": "Điều 27. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ xảy ra trước ngày 01 tháng 7 năm 2013 mà sau đó mới bị phát hiện hoặc đang xem xét, giải quy",
+      "evidence_sha256": "8785157e093da11746009cbd5f802d5828794ed06fb01920153b5b8ade862191"
+    },
+    {
+      "vbpl_id": "32527",
+      "so_ky_hieu": "64/2013/NĐ-CP",
+      "node_id": "16df27d0-c784-57dc-9718-25d8500545d6",
+      "node_label": "Điều 29",
+      "chunk_id": "16df27d0-c784-57dc-9718-25d8500545d6",
+      "evidence_start": 22242,
+      "evidence_end": 22462,
+      "evidence_text": "Điều 29. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.\n",
+      "evidence_sha256": "ae4f76d22ffb96135171aee4406794f897344a93366e6c68b895f79a450439ce"
+    }
+  ],
+  "source_topic_name": "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương IV · Điều 27",
+  "topic_keywords": [
+    "Xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển…",
+    "Nghị định số 64/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương IV · Điều 27"
+  ]
+}

@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_490","level":"shelf","parent_cluster_id":null,"topic_name":"công nghệ số · Điều 15","naming_reason":"Cụm từ ‘công nghệ số’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 15.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"e6e41e75-249c-556a-aea0-5a38171c62db","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 15","span_start_char":14772,"span_end_char":15113},{"node_id":"80aa51ce-1d79-5a42-af51-cb11696e2f4d","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 24","span_start_char":28572,"span_end_char":30095}],"key_entities":[],"summary_points":[{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"e6e41e75-249c-556a-aea0-5a38171c62db","node_label":"Điều 15","chunk_id":"e6e41e75-249c-556a-aea0-5a38171c62db","evidence_start":14772,"evidence_end":14992,"evidence_text":"Điều 15. Sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao\nDanh mục sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao; thẩm quyền, trình tự, thủ tục xem xét chấp thuận chuyển giao đối với sản phẩm, dịch vụ công nghệ số","evidence_sha256":"e70ac2b04ba3de6d9cb6f7c3aeca4dfb96162c567a5505acca5b6261ce52aeb4"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"80aa51ce-1d79-5a42-af51-cb11696e2f4d","node_label":"Điều 24","chunk_id":"80aa51ce-1d79-5a42-af51-cb11696e2f4d","evidence_start":28572,"evidence_end":28792,"evidence_text":"Điều 24. Ưu đãi đối với khu công nghệ số tập trung\n1. Khu công nghệ số tập trung được áp dụng chính sách ưu đãi đầu tư đối với địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp luật về đầu tư","evidence_sha256":"7fbfd56186d7b5bbd8a773d5e6645a27e4ba4bb5650e79055cf88846a11747e4"}]}
+{
+  "cluster_id": "cluster_coarse_490",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ưu đãi đối với khu công nghệ số tập trung",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ưu đãi đối với khu công nghệ số tập trung; văn bản nguồn: 71/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "e6e41e75-249c-556a-aea0-5a38171c62db",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 15",
+      "span_start_char": 14772,
+      "span_end_char": 15113
+    },
+    {
+      "node_id": "80aa51ce-1d79-5a42-af51-cb11696e2f4d",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 24",
+      "span_start_char": 28572,
+      "span_end_char": 30095
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "e6e41e75-249c-556a-aea0-5a38171c62db",
+      "node_label": "Điều 15",
+      "chunk_id": "e6e41e75-249c-556a-aea0-5a38171c62db",
+      "evidence_start": 14772,
+      "evidence_end": 14992,
+      "evidence_text": "Điều 15. Sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao\nDanh mục sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao; thẩm quyền, trình tự, thủ tục xem xét chấp thuận chuyển giao đối với sản phẩm, dịch vụ công nghệ số",
+      "evidence_sha256": "e70ac2b04ba3de6d9cb6f7c3aeca4dfb96162c567a5505acca5b6261ce52aeb4"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "80aa51ce-1d79-5a42-af51-cb11696e2f4d",
+      "node_label": "Điều 24",
+      "chunk_id": "80aa51ce-1d79-5a42-af51-cb11696e2f4d",
+      "evidence_start": 28572,
+      "evidence_end": 28792,
+      "evidence_text": "Điều 24. Ưu đãi đối với khu công nghệ số tập trung\n1. Khu công nghệ số tập trung được áp dụng chính sách ưu đãi đầu tư đối với địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp luật về đầu tư",
+      "evidence_sha256": "7fbfd56186d7b5bbd8a773d5e6645a27e4ba4bb5650e79055cf88846a11747e4"
+    }
+  ],
+  "source_topic_name": "công nghệ số · Điều 15",
+  "topic_keywords": [
+    "Ưu đãi đối với khu công nghệ số tập trung",
+    "công nghệ số · Điều 15"
+  ]
+}

@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_420","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"tòa án · Doanh nghiệp","naming_reason":"Cụm từ ‘tòa án’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"980933a4-5558-5579-ad50-3037819c3394","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 31","span_start_char":22529,"span_end_char":23592},{"node_id":"a26bfddc-664d-5dbe-85c6-9fcb551e4534","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 39","span_start_char":32772,"span_end_char":39800},{"node_id":"dc48f241-1455-5e7d-864b-610f32d6d751","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 40","span_start_char":39800,"span_end_char":42603}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2},{"entity_id":"3e8adb82-21be-5881-acd4-fdc94f598943","canonical_name":"bồi thường thiệt hại","entity_type":"penalty","count_in_cluster":2},{"entity_id":"f368115c-f2cf-5f12-aae3-c5abf81d4b90","canonical_name":"trừ trường hợp bắt giữ tàu bay, tàu biển để bảo đảm giải quyết vụ án","entity_type":"condition","count_in_cluster":1},{"entity_id":"837a0250-bfce-5d7a-8955-1812a3e13688","canonical_name":"trừ trường hợp thuộc thẩm quyền giải quyết của cơ quan, tổ chức khác theo quy định của phá","entity_type":"condition","count_in_cluster":1},{"entity_id":"ace63783-63e0-5ef3-8bed-105fcc2a05b9","canonical_name":"có quyền tự thoả thuận với nhau bằng văn bản yêu cầu Tòa án nơi cư trú, làm việc của","entity_type":"right","count_in_cluster":1},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"dc48f241-1455-5e7d-864b-610f32d6d751","node_label":"Điều 40","chunk_id":"43eef37e-e9b3-5891-ae81-fd1aaed8613c","evidence_start":40592,"evidence_end":40612,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"a26bfddc-664d-5dbe-85c6-9fcb551e4534","node_label":"Điều 39","chunk_id":"ee378904-1b20-5399-9321-da2d1c007132","evidence_start":32903,"evidence_end":33083,"evidence_text":"a) Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấ","evidence_sha256":"0c951b5f40c7885ed6d280114a61c8c33932ee57881f8a6724482631c864a1d0"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"980933a4-5558-5579-ad50-3037819c3394","node_label":"Điều 31","chunk_id":"24a9ca9f-412e-5c0b-bc46-1d3b6ba092c6","evidence_start":23007,"evidence_end":23075,"evidence_text":"trừ trường hợp bắt giữ tàu bay, tàu biển để bảo đảm giải quyết vụ án","evidence_sha256":"0d0289cab3a134ef1e04847940ea45cc479d3c4315d1ae22b4458fb57577fb56"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_420",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Tòa án và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: tòa án; Doanh nghiệp. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "980933a4-5558-5579-ad50-3037819c3394",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 31",
+      "span_start_char": 22529,
+      "span_end_char": 23592
+    },
+    {
+      "node_id": "a26bfddc-664d-5dbe-85c6-9fcb551e4534",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 39",
+      "span_start_char": 32772,
+      "span_end_char": 39800
+    },
+    {
+      "node_id": "dc48f241-1455-5e7d-864b-610f32d6d751",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 40",
+      "span_start_char": 39800,
+      "span_end_char": 42603
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "f368115c-f2cf-5f12-aae3-c5abf81d4b90",
+      "canonical_name": "trừ trường hợp bắt giữ tàu bay, tàu biển để bảo đảm giải quyết vụ án",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "837a0250-bfce-5d7a-8955-1812a3e13688",
+      "canonical_name": "trừ trường hợp thuộc thẩm quyền giải quyết của cơ quan, tổ chức khác theo quy định của phá",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ace63783-63e0-5ef3-8bed-105fcc2a05b9",
+      "canonical_name": "có quyền tự thoả thuận với nhau bằng văn bản yêu cầu Tòa án nơi cư trú, làm việc của",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "dc48f241-1455-5e7d-864b-610f32d6d751",
+      "node_label": "Điều 40",
+      "chunk_id": "43eef37e-e9b3-5891-ae81-fd1aaed8613c",
+      "evidence_start": 40592,
+      "evidence_end": 40612,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "a26bfddc-664d-5dbe-85c6-9fcb551e4534",
+      "node_label": "Điều 39",
+      "chunk_id": "ee378904-1b20-5399-9321-da2d1c007132",
+      "evidence_start": 32903,
+      "evidence_end": 33083,
+      "evidence_text": "a) Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấ",
+      "evidence_sha256": "0c951b5f40c7885ed6d280114a61c8c33932ee57881f8a6724482631c864a1d0"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "980933a4-5558-5579-ad50-3037819c3394",
+      "node_label": "Điều 31",
+      "chunk_id": "24a9ca9f-412e-5c0b-bc46-1d3b6ba092c6",
+      "evidence_start": 23007,
+      "evidence_end": 23075,
+      "evidence_text": "trừ trường hợp bắt giữ tàu bay, tàu biển để bảo đảm giải quyết vụ án",
+      "evidence_sha256": "0d0289cab3a134ef1e04847940ea45cc479d3c4315d1ae22b4458fb57577fb56"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "tòa án · Doanh nghiệp",
+  "topic_keywords": [
+    "Tòa án và doanh nghiệp",
+    "tòa án · Doanh nghiệp",
+    "Doanh nghiệp",
+    "bồi thường thiệt hại",
+    "trừ trường hợp bắt giữ tàu bay, tàu biển để bảo đảm giải quyết vụ án",
+    "trừ trường hợp thuộc thẩm quyền giải quyết của cơ quan, tổ chức khác theo quy định của phá",
+    "có quyền tự thoả thuận với nhau bằng văn bản yêu cầu Tòa án nơi cư trú, làm việc của",
+    "quyền sử dụng"
+  ]
+}

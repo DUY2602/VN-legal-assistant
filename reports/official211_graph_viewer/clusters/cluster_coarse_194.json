@@ -1,1 +1,101 @@
-{"cluster_id":"cluster_coarse_194","level":"shelf","parent_cluster_id":null,"topic_name":"thư điện tử · trừ trường hợp được miễn theo quy định của pháp luật Việt Nam","naming_reason":"Cụm từ ‘thư điện tử’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: trừ trường hợp được miễn theo quy định của pháp luật Việt Nam.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":5,"member_articles":[{"node_id":"19ec17a2-fa19-587e-95fc-8cd68d93634b","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 8","span_start_char":6728,"span_end_char":6908},{"node_id":"6fe880f1-39aa-5a10-9a91-d1670c63d47d","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 18","span_start_char":17382,"span_end_char":17660},{"node_id":"1233e0bf-768b-5c0d-bfec-f808ecd43eb9","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 19","span_start_char":17684,"span_end_char":18354},{"node_id":"a97f300d-da22-5f09-ab44-bbd350be58f2","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 20","span_start_char":18354,"span_end_char":19708},{"node_id":"4b23266f-0f2a-5c13-8b99-05f0eac32289","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 21","span_start_char":19708,"span_end_char":20068}],"key_entities":[{"entity_id":"5aff8b7d-b3ef-5018-a0c1-552008fc0185","canonical_name":"trừ trường hợp được miễn theo quy định của pháp luật Việt Nam","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"a97f300d-da22-5f09-ab44-bbd350be58f2","node_label":"Điều 20","chunk_id":"17a48e1e-b97e-57bb-a8f1-6110dedb5300","evidence_start":18651,"evidence_end":18671,"evidence_text":"quy định tại Điều 10","evidence_sha256":"16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"},{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"1233e0bf-768b-5c0d-bfec-f808ecd43eb9","node_label":"Điều 19","chunk_id":"0fd6e216-2bc4-5b56-887b-980b816acb47","evidence_start":18291,"evidence_end":18352,"evidence_text":"trừ trường hợp được miễn theo quy định của pháp luật Việt Nam","evidence_sha256":"47e80702b67b7b4f4f88b47d60dd744dd1f166261e213eb76c18ae35fbbab23d"},{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"19ec17a2-fa19-587e-95fc-8cd68d93634b","node_label":"Điều 8","chunk_id":"19ec17a2-fa19-587e-95fc-8cd68d93634b","evidence_start":6728,"evidence_end":6948,"evidence_text":"Điều 8. Giá trị pháp lý của thông điệp dữ liệu\nThông tin trong thông điệp dữ liệu không bị phủ nhận giá trị pháp lý chỉ vì thông tin đó được thể hiện dưới dạng thông điệp dữ liệu.\nĐiều 9. Thông điệp dữ liệu có giá trị nh","evidence_sha256":"f57b3b31d3df59b013e4a512e588523c8cb5682c3efe035e845b21ea1fcadf8a"}]}
+{
+  "cluster_id": "cluster_coarse_194",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giá trị pháp lý của chứng thư điện tử",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Giá trị pháp lý của chứng thư điện tử; văn bản nguồn: 20/2023/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "19ec17a2-fa19-587e-95fc-8cd68d93634b",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 8",
+      "span_start_char": 6728,
+      "span_end_char": 6908
+    },
+    {
+      "node_id": "6fe880f1-39aa-5a10-9a91-d1670c63d47d",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 18",
+      "span_start_char": 17382,
+      "span_end_char": 17660
+    },
+    {
+      "node_id": "1233e0bf-768b-5c0d-bfec-f808ecd43eb9",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 19",
+      "span_start_char": 17684,
+      "span_end_char": 18354
+    },
+    {
+      "node_id": "a97f300d-da22-5f09-ab44-bbd350be58f2",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 20",
+      "span_start_char": 18354,
+      "span_end_char": 19708
+    },
+    {
+      "node_id": "4b23266f-0f2a-5c13-8b99-05f0eac32289",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 21",
+      "span_start_char": 19708,
+      "span_end_char": 20068
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "5aff8b7d-b3ef-5018-a0c1-552008fc0185",
+      "canonical_name": "trừ trường hợp được miễn theo quy định của pháp luật Việt Nam",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "a97f300d-da22-5f09-ab44-bbd350be58f2",
+      "node_label": "Điều 20",
+      "chunk_id": "17a48e1e-b97e-57bb-a8f1-6110dedb5300",
+      "evidence_start": 18651,
+      "evidence_end": 18671,
+      "evidence_text": "quy định tại Điều 10",
+      "evidence_sha256": "16177824c9ec47127c43cea5af3a888826d384af3a17e1ff24a7f1414ae8b68c"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "1233e0bf-768b-5c0d-bfec-f808ecd43eb9",
+      "node_label": "Điều 19",
+      "chunk_id": "0fd6e216-2bc4-5b56-887b-980b816acb47",
+      "evidence_start": 18291,
+      "evidence_end": 18352,
+      "evidence_text": "trừ trường hợp được miễn theo quy định của pháp luật Việt Nam",
+      "evidence_sha256": "47e80702b67b7b4f4f88b47d60dd744dd1f166261e213eb76c18ae35fbbab23d"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "19ec17a2-fa19-587e-95fc-8cd68d93634b",
+      "node_label": "Điều 8",
+      "chunk_id": "19ec17a2-fa19-587e-95fc-8cd68d93634b",
+      "evidence_start": 6728,
+      "evidence_end": 6948,
+      "evidence_text": "Điều 8. Giá trị pháp lý của thông điệp dữ liệu\nThông tin trong thông điệp dữ liệu không bị phủ nhận giá trị pháp lý chỉ vì thông tin đó được thể hiện dưới dạng thông điệp dữ liệu.\nĐiều 9. Thông điệp dữ liệu có giá trị nh",
+      "evidence_sha256": "f57b3b31d3df59b013e4a512e588523c8cb5682c3efe035e845b21ea1fcadf8a"
+    }
+  ],
+  "source_topic_name": "thư điện tử · trừ trường hợp được miễn theo quy định của pháp luật Việt Nam",
+  "topic_keywords": [
+    "Giá trị pháp lý của chứng thư điện tử",
+    "thư điện tử · trừ trường hợp được miễn theo quy định của pháp luật Việt Nam",
+    "trừ trường hợp được miễn theo quy định của pháp luật Việt Nam"
+  ]
+}

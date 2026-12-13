@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_658","level":"shelf","parent_cluster_id":null,"topic_name":"thông tư này · Điều 2 · Điều 2 (2)","naming_reason":"Cụm từ ‘thông tư này’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 2. Duplicate display name resolved with member heading/identifier: Điều 2.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"8efb91b0-92e1-5f00-a70e-169bb299495f","vbpl_id":"141011","so_ky_hieu":"21/2019/TT-BLĐTBXH","label":"Điều 2","span_start_char":2228,"span_end_char":2650},{"node_id":"54b12a51-5936-5dda-95a3-f0a0f923fea9","vbpl_id":"141011","so_ky_hieu":"21/2019/TT-BLĐTBXH","label":"Điều 3","span_start_char":2650,"span_end_char":3154}],"key_entities":[],"summary_points":[{"vbpl_id":"141011","so_ky_hieu":"21/2019/TT-BLĐTBXH","node_id":"8efb91b0-92e1-5f00-a70e-169bb299495f","node_label":"Điều 2","chunk_id":"8efb91b0-92e1-5f00-a70e-169bb299495f","evidence_start":2228,"evidence_end":2448,"evidence_text":"Điều 2. Tổng Cục trưởng Tổng cục Giáo dục nghề nghiệp ban hành hướng dẫn chi tiết khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng cho từn","evidence_sha256":"75133fa3be9ef1450f4378a2de58838aef2257fdd5b1ca3189c759c3268c8742"},{"vbpl_id":"141011","so_ky_hieu":"21/2019/TT-BLĐTBXH","node_id":"54b12a51-5936-5dda-95a3-f0a0f923fea9","node_label":"Điều 3","chunk_id":"54b12a51-5936-5dda-95a3-f0a0f923fea9","evidence_start":2650,"evidence_end":2870,"evidence_text":"Điều 3. Thông tư này có hiệu lực thi hành kể từ ngày 06 tháng 02 năm 2020.\nCác Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và các tổ chức chính trị - xã hội, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có","evidence_sha256":"42d3795babb76fccdc94be68700667c54a1819456ca0c728c0dd1fd7c5c5ed8a"}]}
+{
+  "cluster_id": "cluster_coarse_658",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thông tư này có hiệu lực thi hành kể từ ngày 06 tháng 02 năm 2020",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thông tư này có hiệu lực thi hành kể từ ngày 06 tháng 02 năm 2020; văn bản nguồn: 21/2019/TT-BLĐTBXH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "8efb91b0-92e1-5f00-a70e-169bb299495f",
+      "vbpl_id": "141011",
+      "so_ky_hieu": "21/2019/TT-BLĐTBXH",
+      "label": "Điều 2",
+      "span_start_char": 2228,
+      "span_end_char": 2650
+    },
+    {
+      "node_id": "54b12a51-5936-5dda-95a3-f0a0f923fea9",
+      "vbpl_id": "141011",
+      "so_ky_hieu": "21/2019/TT-BLĐTBXH",
+      "label": "Điều 3",
+      "span_start_char": 2650,
+      "span_end_char": 3154
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "141011",
+      "so_ky_hieu": "21/2019/TT-BLĐTBXH",
+      "node_id": "8efb91b0-92e1-5f00-a70e-169bb299495f",
+      "node_label": "Điều 2",
+      "chunk_id": "8efb91b0-92e1-5f00-a70e-169bb299495f",
+      "evidence_start": 2228,
+      "evidence_end": 2448,
+      "evidence_text": "Điều 2. Tổng Cục trưởng Tổng cục Giáo dục nghề nghiệp ban hành hướng dẫn chi tiết khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng cho từn",
+      "evidence_sha256": "75133fa3be9ef1450f4378a2de58838aef2257fdd5b1ca3189c759c3268c8742"
+    },
+    {
+      "vbpl_id": "141011",
+      "so_ky_hieu": "21/2019/TT-BLĐTBXH",
+      "node_id": "54b12a51-5936-5dda-95a3-f0a0f923fea9",
+      "node_label": "Điều 3",
+      "chunk_id": "54b12a51-5936-5dda-95a3-f0a0f923fea9",
+      "evidence_start": 2650,
+      "evidence_end": 2870,
+      "evidence_text": "Điều 3. Thông tư này có hiệu lực thi hành kể từ ngày 06 tháng 02 năm 2020.\nCác Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và các tổ chức chính trị - xã hội, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có",
+      "evidence_sha256": "42d3795babb76fccdc94be68700667c54a1819456ca0c728c0dd1fd7c5c5ed8a"
+    }
+  ],
+  "source_topic_name": "thông tư này · Điều 2 · Điều 2 (2)",
+  "topic_keywords": [
+    "Thông tư này có hiệu lực thi hành kể từ ngày 06 tháng 02 năm 2020",
+    "thông tư này · Điều 2 · Điều 2 (2)"
+  ]
+}

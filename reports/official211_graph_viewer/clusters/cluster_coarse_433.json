@@ -1,1 +1,107 @@
-{"cluster_id":"cluster_coarse_433","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"dữ liệu · người tiêu dùng","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: dữ liệu, người tiêu dùng.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"2e6365f6-fe3d-5e5b-90ab-2152f425e01e","vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","label":"Điều 41","span_start_char":49864,"span_end_char":51036},{"node_id":"0ce1616e-c1c4-5ce3-b158-251894724969","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 6","span_start_char":6652,"span_end_char":9369},{"node_id":"b4f9521b-9c7a-558c-97c3-5554fee06537","vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","label":"Điều 20","span_start_char":29291,"span_end_char":30899}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":7},{"entity_id":"32ddb390-f621-5673-8354-451473a1bffa","canonical_name":"người tiêu dùng","entity_type":"subject","count_in_cluster":5},{"entity_id":"0c756d13-108e-502d-9006-840e34571a40","canonical_name":"bí mật kinh doanh","entity_type":"object","count_in_cluster":1},{"entity_id":"66f095b5-851b-50f3-b6a4-d92f20cc3dd3","canonical_name":"trong thời hạn 24 giờ kể từ khi nhận được yêu cầu của cơ quan","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"0ce1616e-c1c4-5ce3-b158-251894724969","node_label":"Điều 6","chunk_id":"c66187c5-8646-589b-bd82-0caaa4218baa","evidence_start":8797,"evidence_end":8820,"evidence_text":"xử lý vi phạm pháp luật","evidence_sha256":"95457e2ab9013f1ef2970a3557a7801b1d8b527155422a2f692238de8c570964"},{"vbpl_id":"914f2b30-7ab5-11f1-9e84-897d9939f4f2","so_ky_hieu":"248/2026/NĐ-CP","node_id":"b4f9521b-9c7a-558c-97c3-5554fee06537","node_label":"Điều 20","chunk_id":"81979223-f1f6-56c3-84b3-1454c7d9854e","evidence_start":29557,"evidence_end":29577,"evidence_text":"quy định tại Điều 17","evidence_sha256":"20e6293107bcab2b8c5873677c7be0f01a1575e2d8ebed77d4566d7775984aa7"},{"vbpl_id":"179989","so_ky_hieu":"71/2025/QH15","node_id":"2e6365f6-fe3d-5e5b-90ab-2152f425e01e","node_label":"Điều 41","chunk_id":"8abe2580-d01d-5dee-a23d-6c366f15f8e2","evidence_start":50551,"evidence_end":50558,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_433",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Dữ liệu và người tiêu dùng",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: dữ liệu; người tiêu dùng. Văn bản nguồn: 248/2026/NĐ-CP; 71/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "2e6365f6-fe3d-5e5b-90ab-2152f425e01e",
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "label": "Điều 41",
+      "span_start_char": 49864,
+      "span_end_char": 51036
+    },
+    {
+      "node_id": "0ce1616e-c1c4-5ce3-b158-251894724969",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 6652,
+      "span_end_char": 9369
+    },
+    {
+      "node_id": "b4f9521b-9c7a-558c-97c3-5554fee06537",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 29291,
+      "span_end_char": 30899
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "0c756d13-108e-502d-9006-840e34571a40",
+      "canonical_name": "bí mật kinh doanh",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "66f095b5-851b-50f3-b6a4-d92f20cc3dd3",
+      "canonical_name": "trong thời hạn 24 giờ kể từ khi nhận được yêu cầu của cơ quan",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "0ce1616e-c1c4-5ce3-b158-251894724969",
+      "node_label": "Điều 6",
+      "chunk_id": "c66187c5-8646-589b-bd82-0caaa4218baa",
+      "evidence_start": 8797,
+      "evidence_end": 8820,
+      "evidence_text": "xử lý vi phạm pháp luật",
+      "evidence_sha256": "95457e2ab9013f1ef2970a3557a7801b1d8b527155422a2f692238de8c570964"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "b4f9521b-9c7a-558c-97c3-5554fee06537",
+      "node_label": "Điều 20",
+      "chunk_id": "81979223-f1f6-56c3-84b3-1454c7d9854e",
+      "evidence_start": 29557,
+      "evidence_end": 29577,
+      "evidence_text": "quy định tại Điều 17",
+      "evidence_sha256": "20e6293107bcab2b8c5873677c7be0f01a1575e2d8ebed77d4566d7775984aa7"
+    },
+    {
+      "vbpl_id": "179989",
+      "so_ky_hieu": "71/2025/QH15",
+      "node_id": "2e6365f6-fe3d-5e5b-90ab-2152f425e01e",
+      "node_label": "Điều 41",
+      "chunk_id": "8abe2580-d01d-5dee-a23d-6c366f15f8e2",
+      "evidence_start": 50551,
+      "evidence_end": 50558,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · người tiêu dùng",
+  "topic_keywords": [
+    "Dữ liệu và người tiêu dùng",
+    "dữ liệu · người tiêu dùng",
+    "dữ liệu",
+    "người tiêu dùng",
+    "bí mật kinh doanh",
+    "trong thời hạn 24 giờ kể từ khi nhận được yêu cầu của cơ quan"
+  ]
+}

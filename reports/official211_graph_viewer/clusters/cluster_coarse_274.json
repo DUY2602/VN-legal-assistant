@@ -1,1 +1,115 @@
-{"cluster_id":"cluster_coarse_274","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"vị trí · Doanh nghiệp","naming_reason":"Cụm từ ‘vị trí’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"246dd05b-dfe5-5e4f-8d0c-3ac7724c6984","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 24","span_start_char":19214,"span_end_char":20242},{"node_id":"b76d64cc-a61d-5745-ac3b-8c2fe71bdf31","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 26","span_start_char":20448,"span_end_char":21303},{"node_id":"014fd1e8-8b0e-53df-9430-109c2750d3c7","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 27","span_start_char":21303,"span_end_char":22965},{"node_id":"35b60700-72b0-55bf-bcef-d69167dabf72","vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","label":"Điều 28","span_start_char":22965,"span_end_char":23815}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":30},{"entity_id":"cd3bec1f-1b71-5ee5-aee7-a23454a9a24c","canonical_name":"bị cấm theo quy định của luật khác","entity_type":"permitted_or_prohibited_act","count_in_cluster":2},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":1},{"entity_id":"11196946-9a1f-53a8-815a-689033748c7f","canonical_name":"quyền sử dụng","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"246dd05b-dfe5-5e4f-8d0c-3ac7724c6984","node_label":"Điều 24","chunk_id":"52702271-5e89-51b6-a0ea-6f9e081fd81d","evidence_start":19396,"evidence_end":19421,"evidence_text":"theo quy định tại Điều 26","evidence_sha256":"f3b9e5e9ddd7232de28cece4da45edc8395c9a5764dc47efd12de6f8f0cb3042"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"014fd1e8-8b0e-53df-9430-109c2750d3c7","node_label":"Điều 27","chunk_id":"628e6e1d-c496-5901-a339-f8f466083c9b","evidence_start":22567,"evidence_end":22601,"evidence_text":"bị cấm theo quy định của luật khác","evidence_sha256":"8fc87ae7c2e7681df1bb13391fef920dc70f7721f5b272032c4f206e9f662e96"},{"vbpl_id":"133401","so_ky_hieu":"23/2018/QH14","node_id":"b76d64cc-a61d-5745-ac3b-8c2fe71bdf31","node_label":"Điều 26","chunk_id":"44f8cb7b-5ab6-5b6c-9540-8fd46cc9dde3","evidence_start":21257,"evidence_end":21266,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_274",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Vị trí và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: vị trí; Doanh nghiệp. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "246dd05b-dfe5-5e4f-8d0c-3ac7724c6984",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 24",
+      "span_start_char": 19214,
+      "span_end_char": 20242
+    },
+    {
+      "node_id": "b76d64cc-a61d-5745-ac3b-8c2fe71bdf31",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 26",
+      "span_start_char": 20448,
+      "span_end_char": 21303
+    },
+    {
+      "node_id": "014fd1e8-8b0e-53df-9430-109c2750d3c7",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 27",
+      "span_start_char": 21303,
+      "span_end_char": 22965
+    },
+    {
+      "node_id": "35b60700-72b0-55bf-bcef-d69167dabf72",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 28",
+      "span_start_char": 22965,
+      "span_end_char": 23815
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 30
+    },
+    {
+      "entity_id": "cd3bec1f-1b71-5ee5-aee7-a23454a9a24c",
+      "canonical_name": "bị cấm theo quy định của luật khác",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "246dd05b-dfe5-5e4f-8d0c-3ac7724c6984",
+      "node_label": "Điều 24",
+      "chunk_id": "52702271-5e89-51b6-a0ea-6f9e081fd81d",
+      "evidence_start": 19396,
+      "evidence_end": 19421,
+      "evidence_text": "theo quy định tại Điều 26",
+      "evidence_sha256": "f3b9e5e9ddd7232de28cece4da45edc8395c9a5764dc47efd12de6f8f0cb3042"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "014fd1e8-8b0e-53df-9430-109c2750d3c7",
+      "node_label": "Điều 27",
+      "chunk_id": "628e6e1d-c496-5901-a339-f8f466083c9b",
+      "evidence_start": 22567,
+      "evidence_end": 22601,
+      "evidence_text": "bị cấm theo quy định của luật khác",
+      "evidence_sha256": "8fc87ae7c2e7681df1bb13391fef920dc70f7721f5b272032c4f206e9f662e96"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "b76d64cc-a61d-5745-ac3b-8c2fe71bdf31",
+      "node_label": "Điều 26",
+      "chunk_id": "44f8cb7b-5ab6-5b6c-9540-8fd46cc9dde3",
+      "evidence_start": 21257,
+      "evidence_end": 21266,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "vị trí · Doanh nghiệp",
+  "topic_keywords": [
+    "Vị trí và doanh nghiệp",
+    "vị trí · Doanh nghiệp",
+    "Doanh nghiệp",
+    "bị cấm theo quy định của luật khác",
+    "CHÍNH PHỦ",
+    "quyền sử dụng"
+  ]
+}

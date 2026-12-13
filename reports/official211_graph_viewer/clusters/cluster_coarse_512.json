@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_512","level":"shelf","parent_cluster_id":null,"topic_name":"thi hành · Điều 323","naming_reason":"Cụm từ ‘thi hành’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 323.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"7c50365e-e0b7-5344-924a-090b911c212f","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 323","span_start_char":175480,"span_end_char":175628},{"node_id":"dc8cfd7f-6b47-59e2-9819-a3a233a8fded","vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","label":"Điều 324","span_start_char":175628,"span_end_char":175902}],"key_entities":[],"summary_points":[{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"7c50365e-e0b7-5344-924a-090b911c212f","node_label":"Điều 323","chunk_id":"7c50365e-e0b7-5344-924a-090b911c212f","evidence_start":175480,"evidence_end":175700,"evidence_text":"Điều 323. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2006. Luật này thay thế Luật Thương mại ngày 10 tháng 5 năm 1997.\nĐiều 324. Quy định chi tiết và hướng dẫn thi hành\nChính phủ quy định chi","evidence_sha256":"57bf876324a12446a98eebe1e89ddc5b96b71eabfc25f75cc0b5e2dfc5531030"},{"vbpl_id":"26117","so_ky_hieu":"36/2005/QH11","node_id":"dc8cfd7f-6b47-59e2-9819-a3a233a8fded","node_label":"Điều 324","chunk_id":"dc8cfd7f-6b47-59e2-9819-a3a233a8fded","evidence_start":175628,"evidence_end":175848,"evidence_text":"Điều 324. Quy định chi tiết và hướng dẫn thi hành\nChính phủ quy định chi tiết và hướng dẫn thi hành Luật này.\nLuật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 7 thông qua ngày 14 thán","evidence_sha256":"8e1d86ff33c58173cf066404ae26b6e31a88a11f4a55575708b23262cdea6553"}]}
+{
+  "cluster_id": "cluster_coarse_512",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chi tiết và hướng dẫn thi hành",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quy định chi tiết và hướng dẫn thi hành; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "7c50365e-e0b7-5344-924a-090b911c212f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 323",
+      "span_start_char": 175480,
+      "span_end_char": 175628
+    },
+    {
+      "node_id": "dc8cfd7f-6b47-59e2-9819-a3a233a8fded",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 324",
+      "span_start_char": 175628,
+      "span_end_char": 175902
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "7c50365e-e0b7-5344-924a-090b911c212f",
+      "node_label": "Điều 323",
+      "chunk_id": "7c50365e-e0b7-5344-924a-090b911c212f",
+      "evidence_start": 175480,
+      "evidence_end": 175700,
+      "evidence_text": "Điều 323. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2006. Luật này thay thế Luật Thương mại ngày 10 tháng 5 năm 1997.\nĐiều 324. Quy định chi tiết và hướng dẫn thi hành\nChính phủ quy định chi",
+      "evidence_sha256": "57bf876324a12446a98eebe1e89ddc5b96b71eabfc25f75cc0b5e2dfc5531030"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "dc8cfd7f-6b47-59e2-9819-a3a233a8fded",
+      "node_label": "Điều 324",
+      "chunk_id": "dc8cfd7f-6b47-59e2-9819-a3a233a8fded",
+      "evidence_start": 175628,
+      "evidence_end": 175848,
+      "evidence_text": "Điều 324. Quy định chi tiết và hướng dẫn thi hành\nChính phủ quy định chi tiết và hướng dẫn thi hành Luật này.\nLuật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 7 thông qua ngày 14 thán",
+      "evidence_sha256": "8e1d86ff33c58173cf066404ae26b6e31a88a11f4a55575708b23262cdea6553"
+    }
+  ],
+  "source_topic_name": "thi hành · Điều 323",
+  "topic_keywords": [
+    "Quy định chi tiết và hướng dẫn thi hành",
+    "thi hành · Điều 323"
+  ]
+}

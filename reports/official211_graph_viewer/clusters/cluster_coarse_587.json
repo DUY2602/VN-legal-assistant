@@ -1,1 +1,88 @@
-{"cluster_id":"cluster_coarse_587","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"CHÍNH PHỦ · trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này","naming_reason":"Chọn theo các thực thể ngắn xuất hiện nhiều nhất trong điều khoản thành viên: CHÍNH PHỦ. Display label disambiguated with member evidence: trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"9dfffdaf-44e6-57bf-853e-bf2bbafa6d20","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 19","span_start_char":45644,"span_end_char":47114},{"node_id":"18f19798-c60b-597b-86fa-4b37ed35877f","vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","label":"Điều 22","span_start_char":51558,"span_end_char":52879}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":3},{"entity_id":"0a28414a-6ab9-5e0f-a1d5-a33fa7ab3ef0","canonical_name":"trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này","entity_type":"condition","count_in_cluster":1},{"entity_id":"94f2347f-47bf-52b2-9d55-ef389cdda1d6","canonical_name":"có trách nhiệm tiếp nhận đầy đủ tin báo về khủng bố mạng và kịp thời thông báo cho lực lượ","entity_type":"obligation","count_in_cluster":1},{"entity_id":"e5f10ee4-6a6c-5c42-bba6-168470c8faaf","canonical_name":"có trách nhiệm áp dụng biện pháp theo quy định của Luật này và pháp luật về phòng, chống k","entity_type":"obligation","count_in_cluster":1}],"summary_points":[{"vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","node_id":"9dfffdaf-44e6-57bf-853e-bf2bbafa6d20","node_label":"Điều 19","chunk_id":"fed4890c-a176-5dea-b8ad-c9ef640e21e3","evidence_start":46836,"evidence_end":46845,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"187039","so_ky_hieu":"116/2025/QH15","node_id":"18f19798-c60b-597b-86fa-4b37ed35877f","node_label":"Điều 22","chunk_id":"de871ae6-e6f2-55b5-a743-e7a671d9beb7","evidence_start":51617,"evidence_end":51766,"evidence_text":"1. Xung đột thông tin là việc hai hoặc nhiều tổ chức trong nước và nước ngoài sử dụng biện pháp công nghệ, kỹ thuật thông tin gây tổn hại đến thông t","evidence_sha256":"9a96669feaa0cf6b8e99ddc637abeecedc67724333672b7f7b071d2733406fc7"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_587",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Ngăn chặn xung đột thông tin trên không gian mạng",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Ngăn chặn xung đột thông tin trên không gian mạng; thuộc văn bản về An ninh mạng số 116/2025/qh15 (116/2025/QH15).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9dfffdaf-44e6-57bf-853e-bf2bbafa6d20",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 19",
+      "span_start_char": 45644,
+      "span_end_char": 47114
+    },
+    {
+      "node_id": "18f19798-c60b-597b-86fa-4b37ed35877f",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 22",
+      "span_start_char": 51558,
+      "span_end_char": 52879
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "0a28414a-6ab9-5e0f-a1d5-a33fa7ab3ef0",
+      "canonical_name": "trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "94f2347f-47bf-52b2-9d55-ef389cdda1d6",
+      "canonical_name": "có trách nhiệm tiếp nhận đầy đủ tin báo về khủng bố mạng và kịp thời thông báo cho lực lượ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e5f10ee4-6a6c-5c42-bba6-168470c8faaf",
+      "canonical_name": "có trách nhiệm áp dụng biện pháp theo quy định của Luật này và pháp luật về phòng, chống k",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "9dfffdaf-44e6-57bf-853e-bf2bbafa6d20",
+      "node_label": "Điều 19",
+      "chunk_id": "fed4890c-a176-5dea-b8ad-c9ef640e21e3",
+      "evidence_start": 46836,
+      "evidence_end": 46845,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "18f19798-c60b-597b-86fa-4b37ed35877f",
+      "node_label": "Điều 22",
+      "chunk_id": "de871ae6-e6f2-55b5-a743-e7a671d9beb7",
+      "evidence_start": 51617,
+      "evidence_end": 51766,
+      "evidence_text": "1. Xung đột thông tin là việc hai hoặc nhiều tổ chức trong nước và nước ngoài sử dụng biện pháp công nghệ, kỹ thuật thông tin gây tổn hại đến thông t",
+      "evidence_sha256": "9a96669feaa0cf6b8e99ddc637abeecedc67724333672b7f7b071d2733406fc7"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này",
+  "topic_keywords": [
+    "Ngăn chặn xung đột thông tin trên không gian mạng",
+    "CHÍNH PHỦ · trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này",
+    "CHÍNH PHỦ",
+    "trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này",
+    "có trách nhiệm tiếp nhận đầy đủ tin báo về khủng bố mạng và kịp thời thông báo cho lực lượ",
+    "có trách nhiệm áp dụng biện pháp theo quy định của Luật này và pháp luật về phòng, chống k"
+  ]
+}

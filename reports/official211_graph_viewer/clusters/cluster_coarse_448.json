@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_448","level":"shelf","parent_cluster_id":null,"topic_name":"bãi bỏ · Điều 7","naming_reason":"Cụm từ ‘bãi bỏ’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 7.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"bdc15658-6756-54be-9536-baee82699975","vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","label":"Điều 7","span_start_char":8946,"span_end_char":9656},{"node_id":"b244d450-4f4d-5080-9be7-6517ae5d7aab","vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","label":"Điều 8","span_start_char":9773,"span_end_char":9796},{"node_id":"62cc6373-f3f1-58d0-959c-e48af593dce3","vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","label":"Điều 21","span_start_char":26973,"span_end_char":26997}],"key_entities":[],"summary_points":[{"vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","node_id":"bdc15658-6756-54be-9536-baee82699975","node_label":"Điều 7","chunk_id":"bdc15658-6756-54be-9536-baee82699975","evidence_start":8946,"evidence_end":9166,"evidence_text":"Điều 7. Các hình thức của website khuyến mại trực tuyến\nWebsite khuyến mại trực tuyến theo quy định tại Khoản 10 Điều 3 Nghị\nđịnh số 52/2013/NĐ-CP bao gồm:\n1. Website hoạt động theo hình thức quy định tại điểm a và b Kho","evidence_sha256":"e33b23db2ab7e77c6bf6e12f4503e86768bc500680014fd506f98a2ec40e966b"},{"vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","node_id":"b244d450-4f4d-5080-9be7-6517ae5d7aab","node_label":"Điều 8","chunk_id":"b244d450-4f4d-5080-9be7-6517ae5d7aab","evidence_start":9773,"evidence_end":9993,"evidence_text":"Điều 8.2 (được bãi bỏ)\nĐiều 9. Quy trình thông báo\n1. Việc tiếp nhận, xử lý thông báo website thương mại điện tử bán\nhàngđược Bộ Công Thương thực hiện trực tuyến tại Cổng thông tin Quản lý hoạt\nđộng thương mại điện tử tạ","evidence_sha256":"1229a4b98fcefe0adf79182441cca70a6785833e4d19dd7d66a270cde6ca75d4"},{"vbpl_id":"142362","so_ky_hieu":"20/VBHN-BCT","node_id":"62cc6373-f3f1-58d0-959c-e48af593dce3","node_label":"Điều 21","chunk_id":"62cc6373-f3f1-58d0-959c-e48af593dce3","evidence_start":26973,"evidence_end":27193,"evidence_text":"Điều 21.9 (được bãi bỏ)\nĐiều 22. Hồ sơ đăng ký\n1. Đơn đăng ký hoạt động đánh giá tín nhiệm website thương mại điện tử\n(theo Mẫu TMĐT-2 tại Phụ lụcban hành kèm theo Thông tư này).\n2.10 Bản sao từ sổ gốc hoặc bản sao có ch","evidence_sha256":"a9ad16b84bc94455e0b717655222fbe324ca6cdf39b0dd32cb763b27d1b4550a"}]}
+{
+  "cluster_id": "cluster_coarse_448",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bãi bỏ quy định về quản lý website thương mại điện tử",
+  "naming_reason": "Tên phản ánh điều khoản được đánh dấu bãi bỏ và chủ đề của văn bản hợp nhất thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "bdc15658-6756-54be-9536-baee82699975",
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "label": "Điều 7",
+      "span_start_char": 8946,
+      "span_end_char": 9656
+    },
+    {
+      "node_id": "b244d450-4f4d-5080-9be7-6517ae5d7aab",
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "label": "Điều 8",
+      "span_start_char": 9773,
+      "span_end_char": 9796
+    },
+    {
+      "node_id": "62cc6373-f3f1-58d0-959c-e48af593dce3",
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "label": "Điều 21",
+      "span_start_char": 26973,
+      "span_end_char": 26997
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "node_id": "bdc15658-6756-54be-9536-baee82699975",
+      "node_label": "Điều 7",
+      "chunk_id": "bdc15658-6756-54be-9536-baee82699975",
+      "evidence_start": 8946,
+      "evidence_end": 9166,
+      "evidence_text": "Điều 7. Các hình thức của website khuyến mại trực tuyến\nWebsite khuyến mại trực tuyến theo quy định tại Khoản 10 Điều 3 Nghị\nđịnh số 52/2013/NĐ-CP bao gồm:\n1. Website hoạt động theo hình thức quy định tại điểm a và b Kho",
+      "evidence_sha256": "e33b23db2ab7e77c6bf6e12f4503e86768bc500680014fd506f98a2ec40e966b"
+    },
+    {
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "node_id": "b244d450-4f4d-5080-9be7-6517ae5d7aab",
+      "node_label": "Điều 8",
+      "chunk_id": "b244d450-4f4d-5080-9be7-6517ae5d7aab",
+      "evidence_start": 9773,
+      "evidence_end": 9993,
+      "evidence_text": "Điều 8.2 (được bãi bỏ)\nĐiều 9. Quy trình thông báo\n1. Việc tiếp nhận, xử lý thông báo website thương mại điện tử bán\nhàngđược Bộ Công Thương thực hiện trực tuyến tại Cổng thông tin Quản lý hoạt\nđộng thương mại điện tử tạ",
+      "evidence_sha256": "1229a4b98fcefe0adf79182441cca70a6785833e4d19dd7d66a270cde6ca75d4"
+    },
+    {
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "node_id": "62cc6373-f3f1-58d0-959c-e48af593dce3",
+      "node_label": "Điều 21",
+      "chunk_id": "62cc6373-f3f1-58d0-959c-e48af593dce3",
+      "evidence_start": 26973,
+      "evidence_end": 27193,
+      "evidence_text": "Điều 21.9 (được bãi bỏ)\nĐiều 22. Hồ sơ đăng ký\n1. Đơn đăng ký hoạt động đánh giá tín nhiệm website thương mại điện tử\n(theo Mẫu TMĐT-2 tại Phụ lụcban hành kèm theo Thông tư này).\n2.10 Bản sao từ sổ gốc hoặc bản sao có ch",
+      "evidence_sha256": "a9ad16b84bc94455e0b717655222fbe324ca6cdf39b0dd32cb763b27d1b4550a"
+    }
+  ],
+  "source_topic_name": "bãi bỏ · Điều 7",
+  "topic_keywords": [
+    "Bãi bỏ quy định về quản lý website thương mại điện tử",
+    "bãi bỏ · Điều 7"
+  ]
+}

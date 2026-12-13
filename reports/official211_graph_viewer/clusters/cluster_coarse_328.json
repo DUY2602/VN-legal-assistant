@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_328","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 08/2010/TT-BGDĐT Quy định về sử dụng phần mềm tự do mã nguồn mở trong các cơ sở giáo dục — Chương I · Điều 4","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 4.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"310a57df-ae48-5372-b231-63dcb7a899ea","vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","label":"Điều 4","span_start_char":3070,"span_end_char":3309},{"node_id":"f07d33e9-bfec-5908-81f6-ebf380772160","vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","label":"Điều 6","span_start_char":4018,"span_end_char":4202},{"node_id":"e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab","vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","label":"Điều 19","span_start_char":9831,"span_end_char":10765}],"key_entities":[],"summary_points":[{"vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","node_id":"310a57df-ae48-5372-b231-63dcb7a899ea","node_label":"Điều 4","chunk_id":"310a57df-ae48-5372-b231-63dcb7a899ea","evidence_start":3070,"evidence_end":3290,"evidence_text":"Điều 4. Định dạng chuẩn tài liệu mở trong giao dịch điện tử\nÁp dụng Quyết định số 1761/QĐ-BKHCN ngày 27 tháng 8 năm 2009 về tiêu chuẩn Việt Nam TCVN 7978:2009 về định dạng tài liệu mở ODF (Open Document Format) cho các ứ","evidence_sha256":"559430dfc5ce5376504e50b4e869ca7e973d488c836467dea4093523ad091b01"},{"vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","node_id":"f07d33e9-bfec-5908-81f6-ebf380772160","node_label":"Điều 6","chunk_id":"f07d33e9-bfec-5908-81f6-ebf380772160","evidence_start":4018,"evidence_end":4238,"evidence_text":"Điều 6. Danh mục các phần mềm mã nguồn mở được khuyến khích sử dụng trong các cơ sở giáo dục\nDanh mục phần mềm mã nguồn mở được quy định tại Phụ lục I, ban hành kèm theo Thông tư này.\nChương III ÁP DỤNG PHẦN MỀM TỰ DO MÃ","evidence_sha256":"826741a03ad05e2c34c62330a11f415caa9279902225f5ab7a12bbc5eeabb903"},{"vbpl_id":"25044","so_ky_hieu":"08/2010/TT-BGDĐT","node_id":"e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab","node_label":"Điều 19","chunk_id":"e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab","evidence_start":9831,"evidence_end":10051,"evidence_text":"Điều 19. Hiệu lực thi hành.\nThông tư này có hiệu lực thi hành kể từ ngày 15 tháng 4 năm 2010.\nTrong quá trình thực hiện nếu có vấn đề phát sinh, vướng mắc, các cơ sở giáo dục cần phản ánh kịp thời về Bộ Giáo dục và Đào t","evidence_sha256":"25e7c6344b95f61f14404c1077bfaca875b1b531d2a119b8323cde2fdcd3f74f"}]}
+{
+  "cluster_id": "cluster_coarse_328",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Danh mục các phần mềm mã nguồn mở được khuyến khích sử dụng trong các cơ sở giáo dục",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Danh mục các phần mềm mã nguồn mở được khuyến khích sử dụng trong các cơ sở giáo dục; thuộc văn bản về Sử dụng phần mềm tự do mã nguồn mở trong các cơ sở giáo dục (08/2010/TT-BGDĐT).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "310a57df-ae48-5372-b231-63dcb7a899ea",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 4",
+      "span_start_char": 3070,
+      "span_end_char": 3309
+    },
+    {
+      "node_id": "f07d33e9-bfec-5908-81f6-ebf380772160",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 6",
+      "span_start_char": 4018,
+      "span_end_char": 4202
+    },
+    {
+      "node_id": "e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 19",
+      "span_start_char": 9831,
+      "span_end_char": 10765
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "310a57df-ae48-5372-b231-63dcb7a899ea",
+      "node_label": "Điều 4",
+      "chunk_id": "310a57df-ae48-5372-b231-63dcb7a899ea",
+      "evidence_start": 3070,
+      "evidence_end": 3290,
+      "evidence_text": "Điều 4. Định dạng chuẩn tài liệu mở trong giao dịch điện tử\nÁp dụng Quyết định số 1761/QĐ-BKHCN ngày 27 tháng 8 năm 2009 về tiêu chuẩn Việt Nam TCVN 7978:2009 về định dạng tài liệu mở ODF (Open Document Format) cho các ứ",
+      "evidence_sha256": "559430dfc5ce5376504e50b4e869ca7e973d488c836467dea4093523ad091b01"
+    },
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "f07d33e9-bfec-5908-81f6-ebf380772160",
+      "node_label": "Điều 6",
+      "chunk_id": "f07d33e9-bfec-5908-81f6-ebf380772160",
+      "evidence_start": 4018,
+      "evidence_end": 4238,
+      "evidence_text": "Điều 6. Danh mục các phần mềm mã nguồn mở được khuyến khích sử dụng trong các cơ sở giáo dục\nDanh mục phần mềm mã nguồn mở được quy định tại Phụ lục I, ban hành kèm theo Thông tư này.\nChương III ÁP DỤNG PHẦN MỀM TỰ DO MÃ",
+      "evidence_sha256": "826741a03ad05e2c34c62330a11f415caa9279902225f5ab7a12bbc5eeabb903"
+    },
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab",
+      "node_label": "Điều 19",
+      "chunk_id": "e0989a40-79ae-5ad1-b1a5-dd29f4bbd9ab",
+      "evidence_start": 9831,
+      "evidence_end": 10051,
+      "evidence_text": "Điều 19. Hiệu lực thi hành.\nThông tư này có hiệu lực thi hành kể từ ngày 15 tháng 4 năm 2010.\nTrong quá trình thực hiện nếu có vấn đề phát sinh, vướng mắc, các cơ sở giáo dục cần phản ánh kịp thời về Bộ Giáo dục và Đào t",
+      "evidence_sha256": "25e7c6344b95f61f14404c1077bfaca875b1b531d2a119b8323cde2fdcd3f74f"
+    }
+  ],
+  "source_topic_name": "Thông tư số 08/2010/TT-BGDĐT Quy định về sử dụng phần mềm tự do mã nguồn mở trong các cơ sở giáo dục — Chương I · Điều 4",
+  "topic_keywords": [
+    "Danh mục các phần mềm mã nguồn mở được khuyến khích sử dụng trong các cơ sở giáo dục",
+    "Thông tư số 08/2010/TT-BGDĐT Quy định về sử dụng phần mềm tự do mã nguồn mở trong các cơ sở giáo dục — Chương I · Điều 4"
+  ]
+}

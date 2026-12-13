@@ -1,1 +1,121 @@
-{"cluster_id":"cluster_coarse_407","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"thông tin và · CHÍNH PHỦ","naming_reason":"Cụm từ ‘thông tin và’ lặp trong tiêu đề Điều của 3 thành viên; nhãn phụ ‘CHÍNH PHỦ’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"c2154c7d-b3ef-5dc0-b44f-cdc70718f443","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Điều 1","span_start_char":2839,"span_end_char":18039},{"node_id":"68a64d67-ee32-5b31-92d6-94ba2934692e","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Mẫu số 01","span_start_char":19086,"span_end_char":20121},{"node_id":"3656ff26-8d12-5783-ac89-0a154edb9bcd","vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","label":"Phần mở đầu","span_start_char":0,"span_end_char":2839}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":14},{"entity_id":"1cff9e1b-4766-525b-9ab6-ef7400aba88b","canonical_name":"Bộ Thông tin và Truyền thông","entity_type":"authority","count_in_cluster":8},{"entity_id":"8522c6d4-aaf8-57ef-9041-6d846c576cda","canonical_name":"Thông tin điện tử","entity_type":"object","count_in_cluster":5},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":5},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":2},{"entity_id":"1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98","canonical_name":"Bộ Khoa học và Công nghệ","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"c2154c7d-b3ef-5dc0-b44f-cdc70718f443","node_label":"Điều 1","chunk_id":"200297d0-1943-58be-b899-23828973b898","evidence_start":1676,"evidence_end":1735,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 25/2011/NĐ-CP","evidence_sha256":"82077d5f69260fe4890e18455569b12f08c4fde255b8ad8923dccd285566fd92"},{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"3656ff26-8d12-5783-ac89-0a154edb9bcd","node_label":"Phần mở đầu","chunk_id":"c10f2bea-60b4-57ea-95b4-5346cc2f4ae8","evidence_start":889,"evidence_end":949,"evidence_text":"sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP","evidence_sha256":"bfd088d42bd6da0ec38cfc85dbd1430df7d87f13cd221db80e2e110f687ced79"},{"vbpl_id":"133255","so_ky_hieu":"15/2018/TT-BTTTT","node_id":"68a64d67-ee32-5b31-92d6-94ba2934692e","node_label":"Mẫu số 01","chunk_id":"565c94ef-d131-5ec3-b34c-71d164bb8fc5","evidence_start":19938,"evidence_end":19966,"evidence_text":"Bộ Thông tin và Truyền thông","evidence_sha256":"65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_407",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 15/2018/TT-BTTTT; đối chiếu tiêu đề thành viên: (Tên tổ chức, cá nhân).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c2154c7d-b3ef-5dc0-b44f-cdc70718f443",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 2839,
+      "span_end_char": 18039
+    },
+    {
+      "node_id": "68a64d67-ee32-5b31-92d6-94ba2934692e",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Mẫu số 01",
+      "span_start_char": 19086,
+      "span_end_char": 20121
+    },
+    {
+      "node_id": "3656ff26-8d12-5783-ac89-0a154edb9bcd",
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 2839
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 14
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "c2154c7d-b3ef-5dc0-b44f-cdc70718f443",
+      "node_label": "Điều 1",
+      "chunk_id": "200297d0-1943-58be-b899-23828973b898",
+      "evidence_start": 1676,
+      "evidence_end": 1735,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 25/2011/NĐ-CP",
+      "evidence_sha256": "82077d5f69260fe4890e18455569b12f08c4fde255b8ad8923dccd285566fd92"
+    },
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "3656ff26-8d12-5783-ac89-0a154edb9bcd",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "c10f2bea-60b4-57ea-95b4-5346cc2f4ae8",
+      "evidence_start": 889,
+      "evidence_end": 949,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP",
+      "evidence_sha256": "bfd088d42bd6da0ec38cfc85dbd1430df7d87f13cd221db80e2e110f687ced79"
+    },
+    {
+      "vbpl_id": "133255",
+      "so_ky_hieu": "15/2018/TT-BTTTT",
+      "node_id": "68a64d67-ee32-5b31-92d6-94ba2934692e",
+      "node_label": "Mẫu số 01",
+      "chunk_id": "565c94ef-d131-5ec3-b34c-71d164bb8fc5",
+      "evidence_start": 19938,
+      "evidence_end": 19966,
+      "evidence_text": "Bộ Thông tin và Truyền thông",
+      "evidence_sha256": "65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "thông tin và · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Sửa đổi quy định về phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông",
+    "thông tin và · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "Bộ Thông tin và Truyền thông",
+    "Thông tin điện tử",
+    "Doanh nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "Bộ Khoa học và Công nghệ"
+  ]
+}

@@ -1,1 +1,114 @@
-{"cluster_id":"cluster_coarse_443","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"an ninh · dữ liệu · Điều 8","naming_reason":"Cụm từ ‘an ninh’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 8.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":3,"member_articles":[{"node_id":"4d42c368-7ab0-5426-803f-f0e7422efac4","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 8","span_start_char":17958,"span_end_char":19049},{"node_id":"73ddac69-5a7a-5433-80ea-2a0fc27ecebb","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 11","span_start_char":21937,"span_end_char":25137},{"node_id":"378235e6-2c79-52be-888c-bf7cb6063032","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 12","span_start_char":25137,"span_end_char":25970}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":7},{"entity_id":"e961b059-2ece-50bb-952d-36e4c751581e","canonical_name":"phần mềm","entity_type":"object","count_in_cluster":3},{"entity_id":"fe7ca2cd-38be-56e6-9397-665cdfb263a3","canonical_name":"có quyền quản trị","entity_type":"right","count_in_cluster":2},{"entity_id":"ce9ece2e-1850-5068-865a-90df357aa4ec","canonical_name":"có quyền quản trị phải được giới hạn đảm bảo chỉ có 1 truy cập quyền quản trị duy nh","entity_type":"right","count_in_cluster":1},{"entity_id":"1596a621-e444-53cf-bc2c-650f84022df7","canonical_name":"có quyền quản trị để bảo đảm không một tài khoản nào sử dụng được khi chưa được cấp","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"73ddac69-5a7a-5433-80ea-2a0fc27ecebb","node_label":"Điều 11","chunk_id":"ee9afaae-e33a-58a5-a81b-6eca9cd6f323","evidence_start":22405,"evidence_end":22412,"evidence_text":"Dữ liệu","evidence_sha256":"f3f7c493a8d1cde1cec07289d9835e72fa71b14ec7081e68ec05c53cdb36d06f"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"4d42c368-7ab0-5426-803f-f0e7422efac4","node_label":"Điều 8","chunk_id":"50c960ff-d075-5bca-8097-83e66a11a0ae","evidence_start":18721,"evidence_end":18728,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"378235e6-2c79-52be-888c-bf7cb6063032","node_label":"Điều 12","chunk_id":"390db3da-4873-5afe-af90-009d15ed0335","evidence_start":25880,"evidence_end":25887,"evidence_text":"dữ liệu","evidence_sha256":"e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_443",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Một số điều của luật an ninh mạng — 53/2022/NĐ-CP, điều 8, 11, 12",
+  "naming_reason": "Rút từ tên văn bản nguồn: Một số điều của luật an ninh mạng (53/2022/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 53/2022/NĐ-CP, Điều 8, 11, 12.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "4d42c368-7ab0-5426-803f-f0e7422efac4",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 17958,
+      "span_end_char": 19049
+    },
+    {
+      "node_id": "73ddac69-5a7a-5433-80ea-2a0fc27ecebb",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 21937,
+      "span_end_char": 25137
+    },
+    {
+      "node_id": "378235e6-2c79-52be-888c-bf7cb6063032",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 25137,
+      "span_end_char": 25970
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "fe7ca2cd-38be-56e6-9397-665cdfb263a3",
+      "canonical_name": "có quyền quản trị",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "ce9ece2e-1850-5068-865a-90df357aa4ec",
+      "canonical_name": "có quyền quản trị phải được giới hạn đảm bảo chỉ có 1 truy cập quyền quản trị duy nh",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1596a621-e444-53cf-bc2c-650f84022df7",
+      "canonical_name": "có quyền quản trị để bảo đảm không một tài khoản nào sử dụng được khi chưa được cấp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "73ddac69-5a7a-5433-80ea-2a0fc27ecebb",
+      "node_label": "Điều 11",
+      "chunk_id": "ee9afaae-e33a-58a5-a81b-6eca9cd6f323",
+      "evidence_start": 22405,
+      "evidence_end": 22412,
+      "evidence_text": "Dữ liệu",
+      "evidence_sha256": "f3f7c493a8d1cde1cec07289d9835e72fa71b14ec7081e68ec05c53cdb36d06f"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "4d42c368-7ab0-5426-803f-f0e7422efac4",
+      "node_label": "Điều 8",
+      "chunk_id": "50c960ff-d075-5bca-8097-83e66a11a0ae",
+      "evidence_start": 18721,
+      "evidence_end": 18728,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "378235e6-2c79-52be-888c-bf7cb6063032",
+      "node_label": "Điều 12",
+      "chunk_id": "390db3da-4873-5afe-af90-009d15ed0335",
+      "evidence_start": 25880,
+      "evidence_end": 25887,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "an ninh · dữ liệu · Điều 8",
+  "topic_keywords": [
+    "Một số điều của luật an ninh mạng — 53/2022/NĐ-CP, điều 8, 11, 12",
+    "an ninh · dữ liệu · Điều 8",
+    "dữ liệu",
+    "phần mềm",
+    "có quyền quản trị",
+    "có quyền quản trị phải được giới hạn đảm bảo chỉ có 1 truy cập quyền quản trị duy nh",
+    "có quyền quản trị để bảo đảm không một tài khoản nào sử dụng được khi chưa được cấp"
+  ]
+}

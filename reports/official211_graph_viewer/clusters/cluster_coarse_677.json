@@ -1,1 +1,39 @@
-{"cluster_id":"cluster_coarse_677","level":"shelf","parent_cluster_id":null,"topic_name":"Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 — Chương III · Điều 35","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 35.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":1,"member_articles":[{"node_id":"20e05ba0-8c20-50f3-9d85-09f47d79aa7c","vbpl_id":"179252","so_ky_hieu":"91/2025/QH15","label":"Điều 35","span_start_char":46936,"span_end_char":47108}],"key_entities":[],"summary_points":[{"vbpl_id":"179252","so_ky_hieu":"91/2025/QH15","node_id":"20e05ba0-8c20-50f3-9d85-09f47d79aa7c","node_label":"Điều 35","chunk_id":"20e05ba0-8c20-50f3-9d85-09f47d79aa7c","evidence_start":46936,"evidence_end":47156,"evidence_text":"Điều 35. Kiểm tra hoạt động bảo vệ dữ liệu cá nhân\nViệc kiểm tra hoạt động bảo vệ dữ liệu cá nhân được thực hiện theo quy định của Luật này và theo quy định của Chính phủ.\nChương IV\nTRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ N","evidence_sha256":"bffe20776f15afd7483fd48a037ff272f88a2388371faaba1115b32f98f0404b"}]}
+{
+  "cluster_id": "cluster_coarse_677",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kiểm tra hoạt động bảo vệ dữ liệu cá nhân",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Kiểm tra hoạt động bảo vệ dữ liệu cá nhân; thuộc văn bản về Bảo vệ dữ liệu cá nhân số 91/2025/qh15 (91/2025/QH15).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "20e05ba0-8c20-50f3-9d85-09f47d79aa7c",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 35",
+      "span_start_char": 46936,
+      "span_end_char": 47108
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "node_id": "20e05ba0-8c20-50f3-9d85-09f47d79aa7c",
+      "node_label": "Điều 35",
+      "chunk_id": "20e05ba0-8c20-50f3-9d85-09f47d79aa7c",
+      "evidence_start": 46936,
+      "evidence_end": 47156,
+      "evidence_text": "Điều 35. Kiểm tra hoạt động bảo vệ dữ liệu cá nhân\nViệc kiểm tra hoạt động bảo vệ dữ liệu cá nhân được thực hiện theo quy định của Luật này và theo quy định của Chính phủ.\nChương IV\nTRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ N",
+      "evidence_sha256": "bffe20776f15afd7483fd48a037ff272f88a2388371faaba1115b32f98f0404b"
+    }
+  ],
+  "source_topic_name": "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 — Chương III · Điều 35",
+  "topic_keywords": [
+    "Kiểm tra hoạt động bảo vệ dữ liệu cá nhân",
+    "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 — Chương III · Điều 35"
+  ]
+}

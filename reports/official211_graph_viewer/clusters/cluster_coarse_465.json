@@ -1,1 +1,73 @@
-{"cluster_id":"cluster_coarse_465","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ — Chương II · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"13ecd71a-0054-5248-84f5-881cd6126903","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 10","span_start_char":8415,"span_end_char":9468},{"node_id":"a5bca410-80f1-5bcb-94e5-a43849db56a9","vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","label":"Điều 15","span_start_char":11840,"span_end_char":11933}],"key_entities":[{"entity_id":"753d5cb8-03db-509a-aa1f-35643010cf13","canonical_name":"trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă","entity_type":"deadline","count_in_cluster":1},{"entity_id":"132854f9-87a6-5fe2-b039-e92343e8bb89","canonical_name":"Trong thời hạn 05 ngày làm việc, kể từ ngày hết thời hạn thi hành biện","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","node_id":"13ecd71a-0054-5248-84f5-881cd6126903","node_label":"Điều 10","chunk_id":"d7ceb6c1-19cb-5602-8c61-f75cb7823315","evidence_start":8562,"evidence_end":8596,"evidence_text":"quy định tại Điểm a Khoản 1 Điều 7","evidence_sha256":"29b2503f70d4e599b24948e71fe22b0da0bf3c71ddaa5d9395afd70041e23be9"},{"vbpl_id":"113462","so_ky_hieu":"14/2016/TTLT-BTTTT-BKHCN","node_id":"a5bca410-80f1-5bcb-94e5-a43849db56a9","node_label":"Điều 15","chunk_id":"a5bca410-80f1-5bcb-94e5-a43849db56a9","evidence_start":11840,"evidence_end":12060,"evidence_text":"Điều 15. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 25 tháng 7 năm 2016.\nĐiều 16. Tổ chức thực hiện\n1. Thủ trưởng các đơn vị trực thuộc Bộ Thông tin và Truyền thông, Bộ Khoa học và Công nghệ, thủ trưở","evidence_sha256":"d2962e6945e8b1312e3033a13d0c40c859eeefef40438978aac33b5f9a6b1da8"}]}
+{
+  "cluster_id": "cluster_coarse_465",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trình tự, thủ tục thu hồi tên miền “.vn”",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trình tự, thủ tục thu hồi tên miền “.vn”; thuộc văn bản về Trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu… (14/2016/TTLT-BTTTT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "13ecd71a-0054-5248-84f5-881cd6126903",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 10",
+      "span_start_char": 8415,
+      "span_end_char": 9468
+    },
+    {
+      "node_id": "a5bca410-80f1-5bcb-94e5-a43849db56a9",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 15",
+      "span_start_char": 11840,
+      "span_end_char": 11933
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "753d5cb8-03db-509a-aa1f-35643010cf13",
+      "canonical_name": "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "132854f9-87a6-5fe2-b039-e92343e8bb89",
+      "canonical_name": "Trong thời hạn 05 ngày làm việc, kể từ ngày hết thời hạn thi hành biện",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "13ecd71a-0054-5248-84f5-881cd6126903",
+      "node_label": "Điều 10",
+      "chunk_id": "d7ceb6c1-19cb-5602-8c61-f75cb7823315",
+      "evidence_start": 8562,
+      "evidence_end": 8596,
+      "evidence_text": "quy định tại Điểm a Khoản 1 Điều 7",
+      "evidence_sha256": "29b2503f70d4e599b24948e71fe22b0da0bf3c71ddaa5d9395afd70041e23be9"
+    },
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "a5bca410-80f1-5bcb-94e5-a43849db56a9",
+      "node_label": "Điều 15",
+      "chunk_id": "a5bca410-80f1-5bcb-94e5-a43849db56a9",
+      "evidence_start": 11840,
+      "evidence_end": 12060,
+      "evidence_text": "Điều 15. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 25 tháng 7 năm 2016.\nĐiều 16. Tổ chức thực hiện\n1. Thủ trưởng các đơn vị trực thuộc Bộ Thông tin và Truyền thông, Bộ Khoa học và Công nghệ, thủ trưở",
+      "evidence_sha256": "d2962e6945e8b1312e3033a13d0c40c859eeefef40438978aac33b5f9a6b1da8"
+    }
+  ],
+  "source_topic_name": "Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ — Chương II · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă",
+  "topic_keywords": [
+    "Trình tự, thủ tục thu hồi tên miền “.vn”",
+    "Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ — Chương II · trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă",
+    "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản và gửi vă",
+    "Trong thời hạn 05 ngày làm việc, kể từ ngày hết thời hạn thi hành biện"
+  ]
+}

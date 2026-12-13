@@ -1,1 +1,185 @@
-{"cluster_id":"cluster_coarse_080","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"sở hữu · bồi thường thiệt hại","naming_reason":"Cụm từ ‘sở hữu’ lặp trong tiêu đề Điều của 10 thành viên; nhãn phụ ‘bồi thường thiệt hại’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":11,"member_articles":[{"node_id":"2f2ff36b-caf0-59e3-b447-a706b52eb43a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 196","span_start_char":115729,"span_end_char":116156},{"node_id":"6dae4c4e-9a1f-5229-83eb-18d7f5065b50","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 205","span_start_char":119438,"span_end_char":119631},{"node_id":"356f865b-0905-5a0a-908e-bcef7fb6236b","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 206","span_start_char":119631,"span_end_char":120110},{"node_id":"e13f8330-b39f-59a5-8c29-830b9b395588","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 211","span_start_char":121134,"span_end_char":121853},{"node_id":"2e8fdff0-3886-5803-b56e-aedadfe271f2","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 218","span_start_char":125244,"span_end_char":127090},{"node_id":"ffff0f82-40f9-522b-9ce5-cd654597510a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 219","span_start_char":127090,"span_end_char":128205},{"node_id":"acc41ede-9976-5b87-9fae-dcae6bf5f86d","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 225","span_start_char":130326,"span_end_char":132241},{"node_id":"f304137b-d2e4-539e-9660-8da1f0f79024","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 226","span_start_char":132241,"span_end_char":133024},{"node_id":"43f4bb4a-f3c1-5242-a12b-9ceef5679c0e","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 227","span_start_char":133024,"span_end_char":133814},{"node_id":"cafff505-879c-581f-9d8d-04f93a52e3e4","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 231","span_start_char":138050,"span_end_char":138874},{"node_id":"d3e010fd-1dc6-5167-9b18-5eae2fb7255f","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 232","span_start_char":138874,"span_end_char":139593}],"key_entities":[{"entity_id":"3e8adb82-21be-5881-acd4-fdc94f598943","canonical_name":"bồi thường thiệt hại","entity_type":"penalty","count_in_cluster":9},{"entity_id":"45249791-c136-5062-8470-e0fbdb968848","canonical_name":"quyền định đoạt","entity_type":"right","count_in_cluster":2},{"entity_id":"349a4b91-49be-5df7-a7b6-45268ad5270e","canonical_name":"pháp nhân","entity_type":"subject","count_in_cluster":2},{"entity_id":"0def2f7c-d14c-53e7-a1a6-2f356d2fbc71","canonical_name":"không được sự đồng ý của chủ sở hữu tài sản bị sáp nhập thì chủ sở hữu tài sản bị","entity_type":"permitted_or_prohibited_act","count_in_cluster":2},{"entity_id":"d7614ef2-d97e-560d-a56f-9de47000a8b0","canonical_name":"trong trường hợp do luật quy định","entity_type":"condition","count_in_cluster":1},{"entity_id":"7f57bcfc-d3e7-5f94-b497-018667bf92fb","canonical_name":"có quyền ưu tiên mua","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"acc41ede-9976-5b87-9fae-dcae6bf5f86d","node_label":"Điều 225","chunk_id":"e254b760-862a-5b25-8f50-e17b91ed94b2","evidence_start":131399,"evidence_end":131419,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"2e8fdff0-3886-5803-b56e-aedadfe271f2","node_label":"Điều 218","chunk_id":"e8bd797b-c5e2-5bfb-8f2d-dba535d651c0","evidence_start":126386,"evidence_end":126406,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"ffff0f82-40f9-522b-9ce5-cd654597510a","node_label":"Điều 219","chunk_id":"2520aae8-f391-5f81-ad10-ca1d4c984405","evidence_start":127592,"evidence_end":127646,"evidence_text":"trừ trường hợp các chủ sở hữu chung có thỏa thuận khác","evidence_sha256":"d08ab1ce3e261a390aa4f9697af19ddf4b4b8b0923e934816c0fc6a5673547ce"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_080",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sở hữu và bồi thường thiệt hại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: sở hữu; bồi thường thiệt hại. Văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "2f2ff36b-caf0-59e3-b447-a706b52eb43a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 196",
+      "span_start_char": 115729,
+      "span_end_char": 116156
+    },
+    {
+      "node_id": "6dae4c4e-9a1f-5229-83eb-18d7f5065b50",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 205",
+      "span_start_char": 119438,
+      "span_end_char": 119631
+    },
+    {
+      "node_id": "356f865b-0905-5a0a-908e-bcef7fb6236b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 206",
+      "span_start_char": 119631,
+      "span_end_char": 120110
+    },
+    {
+      "node_id": "e13f8330-b39f-59a5-8c29-830b9b395588",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 211",
+      "span_start_char": 121134,
+      "span_end_char": 121853
+    },
+    {
+      "node_id": "2e8fdff0-3886-5803-b56e-aedadfe271f2",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 218",
+      "span_start_char": 125244,
+      "span_end_char": 127090
+    },
+    {
+      "node_id": "ffff0f82-40f9-522b-9ce5-cd654597510a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 219",
+      "span_start_char": 127090,
+      "span_end_char": 128205
+    },
+    {
+      "node_id": "acc41ede-9976-5b87-9fae-dcae6bf5f86d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 225",
+      "span_start_char": 130326,
+      "span_end_char": 132241
+    },
+    {
+      "node_id": "f304137b-d2e4-539e-9660-8da1f0f79024",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 226",
+      "span_start_char": 132241,
+      "span_end_char": 133024
+    },
+    {
+      "node_id": "43f4bb4a-f3c1-5242-a12b-9ceef5679c0e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 227",
+      "span_start_char": 133024,
+      "span_end_char": 133814
+    },
+    {
+      "node_id": "cafff505-879c-581f-9d8d-04f93a52e3e4",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 231",
+      "span_start_char": 138050,
+      "span_end_char": 138874
+    },
+    {
+      "node_id": "d3e010fd-1dc6-5167-9b18-5eae2fb7255f",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 232",
+      "span_start_char": 138874,
+      "span_end_char": 139593
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "45249791-c136-5062-8470-e0fbdb968848",
+      "canonical_name": "quyền định đoạt",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "0def2f7c-d14c-53e7-a1a6-2f356d2fbc71",
+      "canonical_name": "không được sự đồng ý của chủ sở hữu tài sản bị sáp nhập thì chủ sở hữu tài sản bị",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d7614ef2-d97e-560d-a56f-9de47000a8b0",
+      "canonical_name": "trong trường hợp do luật quy định",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7f57bcfc-d3e7-5f94-b497-018667bf92fb",
+      "canonical_name": "có quyền ưu tiên mua",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "acc41ede-9976-5b87-9fae-dcae6bf5f86d",
+      "node_label": "Điều 225",
+      "chunk_id": "e254b760-862a-5b25-8f50-e17b91ed94b2",
+      "evidence_start": 131399,
+      "evidence_end": 131419,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "2e8fdff0-3886-5803-b56e-aedadfe271f2",
+      "node_label": "Điều 218",
+      "chunk_id": "e8bd797b-c5e2-5bfb-8f2d-dba535d651c0",
+      "evidence_start": 126386,
+      "evidence_end": 126406,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "ffff0f82-40f9-522b-9ce5-cd654597510a",
+      "node_label": "Điều 219",
+      "chunk_id": "2520aae8-f391-5f81-ad10-ca1d4c984405",
+      "evidence_start": 127592,
+      "evidence_end": 127646,
+      "evidence_text": "trừ trường hợp các chủ sở hữu chung có thỏa thuận khác",
+      "evidence_sha256": "d08ab1ce3e261a390aa4f9697af19ddf4b4b8b0923e934816c0fc6a5673547ce"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "sở hữu · bồi thường thiệt hại",
+  "topic_keywords": [
+    "Sở hữu và bồi thường thiệt hại",
+    "sở hữu · bồi thường thiệt hại",
+    "bồi thường thiệt hại",
+    "quyền định đoạt",
+    "pháp nhân",
+    "không được sự đồng ý của chủ sở hữu tài sản bị sáp nhập thì chủ sở hữu tài sản bị",
+    "trong trường hợp do luật quy định",
+    "có quyền ưu tiên mua"
+  ]
+}

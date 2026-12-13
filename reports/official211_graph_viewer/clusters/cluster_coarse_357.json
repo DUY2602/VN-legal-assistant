@@ -1,1 +1,92 @@
-{"cluster_id":"cluster_coarse_357","level":"shelf","parent_cluster_id":null,"topic_name":"hành vi vi · được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ","naming_reason":"Cụm từ ‘hành vi vi’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"029b994b-7a53-5541-929b-12acd6b6b83f","vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","label":"Điều 4","span_start_char":4029,"span_end_char":5484},{"node_id":"a3314862-5f20-5f01-a5a7-074a72dc988f","vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","label":"Điều 6","span_start_char":6663,"span_end_char":7485},{"node_id":"cc08f47d-5353-52ee-9310-2cdde515e5a5","vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","label":"Điều 8","span_start_char":10735,"span_end_char":11324}],"key_entities":[{"entity_id":"fe84b6ea-d8e0-5675-b6ec-a4bb17be9f1d","canonical_name":"được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"0f2ae7df-69be-5348-8d27-265d826ab410","canonical_name":"không được sự đồng ý của cơ quan quản lý nhà nước giao nhiệm vụ là hành vi của tổ","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","node_id":"029b994b-7a53-5541-929b-12acd6b6b83f","node_label":"Điều 4","chunk_id":"75a42ec9-b143-58d4-8d3c-388e923fc494","evidence_start":4101,"evidence_end":4155,"evidence_text":"quy định tại Khoản 2 Điều 1 Nghị định số 93/2014/NĐ-CP","evidence_sha256":"790b79a60f5954c8de8029d1a8abbfb32b87c0d23ce9c33756ae9b8864ff3c6e"},{"vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","node_id":"a3314862-5f20-5f01-a5a7-074a72dc988f","node_label":"Điều 6","chunk_id":"1f14564c-4758-58b2-a7b2-bf31fa5f4d12","evidence_start":6722,"evidence_end":6776,"evidence_text":"quy định tại Khoản 4 Điều 1 Nghị định số 93/2014/NĐ-CP","evidence_sha256":"70661ce6cac342e077f0fd76b4c3a2491d96cdc5d04e5c7e12442b2c0352d502"},{"vbpl_id":"92839","so_ky_hieu":"20/2015/TT-BKHCN","node_id":"cc08f47d-5353-52ee-9310-2cdde515e5a5","node_label":"Điều 8","chunk_id":"cc08f47d-5353-52ee-9310-2cdde515e5a5","evidence_start":10735,"evidence_end":10955,"evidence_text":"Điều 8. Hành vi vi phạm về đánh giá, xếp hạng tổ chức khoa học và công nghệ công lập quy định tại Khoản 6 Điều 1 Nghị định số 93/2014/NĐ-CP\nHành vi thực hiện đánh giá, xếp hạng không đúng phương pháp, tiêu chí đánh giá l","evidence_sha256":"3156813a7b0b884cb7e3eb7714637f3f01885fe3506894c8f970b43ee4a3a4f2"}]}
+{
+  "cluster_id": "cluster_coarse_357",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hành vi vi phạm về hoạt động của hội đồng khoa học và công nghệ quy định tại khoản 2…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hành vi vi phạm về hoạt động của hội đồng khoa học và công nghệ quy định tại Khoản 2 Điều 1 Nghị định số 93/2014/NĐ-CP; văn bản nguồn: 20/2015/TT-BKHCN.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "029b994b-7a53-5541-929b-12acd6b6b83f",
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 4029,
+      "span_end_char": 5484
+    },
+    {
+      "node_id": "a3314862-5f20-5f01-a5a7-074a72dc988f",
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "label": "Điều 6",
+      "span_start_char": 6663,
+      "span_end_char": 7485
+    },
+    {
+      "node_id": "cc08f47d-5353-52ee-9310-2cdde515e5a5",
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "label": "Điều 8",
+      "span_start_char": 10735,
+      "span_end_char": 11324
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "fe84b6ea-d8e0-5675-b6ec-a4bb17be9f1d",
+      "canonical_name": "được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0f2ae7df-69be-5348-8d27-265d826ab410",
+      "canonical_name": "không được sự đồng ý của cơ quan quản lý nhà nước giao nhiệm vụ là hành vi của tổ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "node_id": "029b994b-7a53-5541-929b-12acd6b6b83f",
+      "node_label": "Điều 4",
+      "chunk_id": "75a42ec9-b143-58d4-8d3c-388e923fc494",
+      "evidence_start": 4101,
+      "evidence_end": 4155,
+      "evidence_text": "quy định tại Khoản 2 Điều 1 Nghị định số 93/2014/NĐ-CP",
+      "evidence_sha256": "790b79a60f5954c8de8029d1a8abbfb32b87c0d23ce9c33756ae9b8864ff3c6e"
+    },
+    {
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "node_id": "a3314862-5f20-5f01-a5a7-074a72dc988f",
+      "node_label": "Điều 6",
+      "chunk_id": "1f14564c-4758-58b2-a7b2-bf31fa5f4d12",
+      "evidence_start": 6722,
+      "evidence_end": 6776,
+      "evidence_text": "quy định tại Khoản 4 Điều 1 Nghị định số 93/2014/NĐ-CP",
+      "evidence_sha256": "70661ce6cac342e077f0fd76b4c3a2491d96cdc5d04e5c7e12442b2c0352d502"
+    },
+    {
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "node_id": "cc08f47d-5353-52ee-9310-2cdde515e5a5",
+      "node_label": "Điều 8",
+      "chunk_id": "cc08f47d-5353-52ee-9310-2cdde515e5a5",
+      "evidence_start": 10735,
+      "evidence_end": 10955,
+      "evidence_text": "Điều 8. Hành vi vi phạm về đánh giá, xếp hạng tổ chức khoa học và công nghệ công lập quy định tại Khoản 6 Điều 1 Nghị định số 93/2014/NĐ-CP\nHành vi thực hiện đánh giá, xếp hạng không đúng phương pháp, tiêu chí đánh giá l",
+      "evidence_sha256": "3156813a7b0b884cb7e3eb7714637f3f01885fe3506894c8f970b43ee4a3a4f2"
+    }
+  ],
+  "source_topic_name": "hành vi vi · được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ",
+  "topic_keywords": [
+    "Hành vi vi phạm về hoạt động của hội đồng khoa học và công nghệ quy định tại khoản 2…",
+    "hành vi vi · được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ",
+    "được phép công bố về quá trình đánh giá, nhận xét, kết quả tư vấn của hội đồng đ",
+    "không được sự đồng ý của cơ quan quản lý nhà nước giao nhiệm vụ là hành vi của tổ"
+  ]
+}

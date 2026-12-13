@@ -1,1 +1,301 @@
-{"cluster_id":"cluster_coarse_028","level":"shelf","parent_cluster_id":null,"topic_name":"mẫu số · Điều 1","naming_reason":"Cụm từ ‘mẫu số’ lặp trong tiêu đề Điều của 28 thành viên. Display label disambiguated with member evidence: Điều 1.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":31,"member_articles":[{"node_id":"514760e9-ad38-5e43-8323-0d99d6cd671f","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Điều 1","span_start_char":754,"span_end_char":913},{"node_id":"54b8d2e4-cb10-565f-9abe-569660b2a059","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Điều 2","span_start_char":913,"span_end_char":1392},{"node_id":"215b569c-41b8-5bbc-827f-e2cb5968bec1","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Điều 3","span_start_char":1392,"span_end_char":1577},{"node_id":"5074ab8e-6d7a-556c-8f5b-363dcbef92b8","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 01/TP-TTTM","span_start_char":1577,"span_end_char":1640},{"node_id":"cf299713-1884-541b-8458-91b50e7a9aa8","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 02/TP-TTTM","span_start_char":1640,"span_end_char":1758},{"node_id":"e1dffcde-5b68-566a-be5c-5a8a901e3e8c","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 03/TP-TTTM","span_start_char":1758,"span_end_char":1821},{"node_id":"515d9913-5bfb-5f16-bf57-0d5f8bd98c9b","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 04/TP-TTTM","span_start_char":1821,"span_end_char":1950},{"node_id":"ac1fed17-85a5-5db5-a599-01f2ce2fe6c7","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 05/TP-TTTM","span_start_char":1950,"span_end_char":2014},{"node_id":"2d6bb610-8d7c-5c8f-8f13-3b8c8a19f221","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 06/TP-TTTM","span_start_char":2014,"span_end_char":2092},{"node_id":"e02cf256-b735-5224-85ce-99e29ef5e5af","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 07/TP-TTTM","span_start_char":2092,"span_end_char":2192},{"node_id":"b2dbcbc6-42c3-5e11-89d9-980144cd81c4","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 08/TP-TTTM","span_start_char":2192,"span_end_char":2343},{"node_id":"c19680d4-e770-57bb-b158-6a895aca324b","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 09/TP-TTTM","span_start_char":2343,"span_end_char":2498},{"node_id":"7ba8ac0c-9d70-546e-90c5-ffef06b32f08","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 10/TP-TTTM","span_start_char":2498,"span_end_char":2661},{"node_id":"17cc107f-aa59-52b9-a0d3-016255b58a60","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 11/TP-TTTM","span_start_char":2661,"span_end_char":2840},{"node_id":"ebdc141b-57de-5315-b845-e2963aacac86","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 12/TP-TTTM","span_start_char":2840,"span_end_char":2984},{"node_id":"1617054b-1491-5fe6-96da-e6bf7c7c1d29","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 13/TP-TTTM","span_start_char":2984,"span_end_char":3088},{"node_id":"2b35a423-c87d-5138-b6eb-97b3ac6b5981","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 14/TP-TTTM","span_start_char":3088,"span_end_char":3330},{"node_id":"158b006e-1f43-583d-8512-c8ec63597b70","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 15/TP-TTTM","span_start_char":3330,"span_end_char":3535},{"node_id":"5b3ce7d9-f5eb-546c-9948-eea347ac1ec5","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 16/TP-TTTM","span_start_char":3535,"span_end_char":3776},{"node_id":"2664d8f1-c198-59e8-b97a-2f0f4d610e90","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 17/TP-TTTM","span_start_char":3776,"span_end_char":3922},{"node_id":"0df24a53-7820-5d22-b47b-d703044e9537","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 18/TP-TTTM","span_start_char":3922,"span_end_char":4127},{"node_id":"88ac7806-0a5f-50f8-bcd8-fe801118d1a8","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 19/TP-TTTM","span_start_char":4127,"span_end_char":4233},{"node_id":"e65d2995-900c-5fd8-ab6a-56385d8c8be1","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 20/TP-TTTM","span_start_char":4233,"span_end_char":4395},{"node_id":"e36152fa-661c-5ab1-982b-daea5c9edd9e","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 21/TP-TTTM","span_start_char":4395,"span_end_char":4504},{"node_id":"a35245b4-ebc7-581f-b5bf-27388d921e1a","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 22/TP-TTTM","span_start_char":4504,"span_end_char":4661},{"node_id":"88fa94a1-c5ff-5952-a0b8-6b47360fa0dd","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 23/TP-TTTM","span_start_char":4661,"span_end_char":4731},{"node_id":"8efb1ef7-a127-55d0-91f1-79ba1c033128","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 24/TP-TTTM","span_start_char":4731,"span_end_char":4783},{"node_id":"ae94dfd4-d20b-537a-b970-49f6b34e485c","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 25/TP-TTTM","span_start_char":4783,"span_end_char":4839},{"node_id":"2806d209-39e5-547c-b16a-c2de9e11cb83","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 26/TP-TTTM","span_start_char":4839,"span_end_char":4888},{"node_id":"3fceac3a-be91-553e-b345-ca5f719bb7dd","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 27/TP-TTTM","span_start_char":4888,"span_end_char":4954},{"node_id":"e879b3e7-d0cb-5ba2-b136-d307d16459db","vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","label":"Mẫu số 28/TP-TTTM","span_start_char":4954,"span_end_char":5013}],"key_entities":[],"summary_points":[{"vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","node_id":"514760e9-ad38-5e43-8323-0d99d6cd671f","node_label":"Điều 1","chunk_id":"514760e9-ad38-5e43-8323-0d99d6cd671f","evidence_start":754,"evidence_end":974,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nThông tư này ban hành một số biểu mẫu được sử dụng trong tổ chức và hoạt động trọng tài thương mại (sau đây gọi chung là biểu mẫu).\nĐiều 2. Đối tượng sử dụng biểu mẫu\nCông dân Việt Nam có đủ đi","evidence_sha256":"a21a6e75db28af8084fc424ac5d3d470c3cd60be4c7ccd5eedc3487d06bd1232"},{"vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","node_id":"54b8d2e4-cb10-565f-9abe-569660b2a059","node_label":"Điều 2","chunk_id":"54b8d2e4-cb10-565f-9abe-569660b2a059","evidence_start":913,"evidence_end":1133,"evidence_text":"Điều 2. Đối tượng sử dụng biểu mẫu\nCông dân Việt Nam có đủ điều kiện là trọng tài viên và làm thủ tục đề nghị thành lập Trung tâm trọng tài.\nSở Tư pháp các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Sở T","evidence_sha256":"0a16dc803e1a564d2f20e1c0c82583fa592493847cc3f13acee148529e6613df"},{"vbpl_id":"27892","so_ky_hieu":"12/2012/TT-BTP","node_id":"215b569c-41b8-5bbc-827f-e2cb5968bec1","node_label":"Điều 3","chunk_id":"215b569c-41b8-5bbc-827f-e2cb5968bec1","evidence_start":1392,"evidence_end":1612,"evidence_text":"Điều 3. Các biểu mẫu ban hành kèm theo Thông tư\n1. Ban hành 29 loại biểu mẫu với ký hiệu như quy định tại danh mục dưới đây:\nSTT\nTên biểu mẫu\nKý hiệu\n1\nĐiều lệ của Trung tâm trọng tài;\nMẫu số 01/TP-TTTM\n2\nĐơn đề nghị thà","evidence_sha256":"49fb25298af55459acbbce475b09baffa8d8199cfb2ebaa35290000dc05cf442"}]}
+{
+  "cluster_id": "cluster_coarse_028",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu tổ chức và hoạt động trọng tài thương mại",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 31,
+  "member_articles": [
+    {
+      "node_id": "514760e9-ad38-5e43-8323-0d99d6cd671f",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Điều 1",
+      "span_start_char": 754,
+      "span_end_char": 913
+    },
+    {
+      "node_id": "54b8d2e4-cb10-565f-9abe-569660b2a059",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Điều 2",
+      "span_start_char": 913,
+      "span_end_char": 1392
+    },
+    {
+      "node_id": "215b569c-41b8-5bbc-827f-e2cb5968bec1",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Điều 3",
+      "span_start_char": 1392,
+      "span_end_char": 1577
+    },
+    {
+      "node_id": "5074ab8e-6d7a-556c-8f5b-363dcbef92b8",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 01/TP-TTTM",
+      "span_start_char": 1577,
+      "span_end_char": 1640
+    },
+    {
+      "node_id": "cf299713-1884-541b-8458-91b50e7a9aa8",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 02/TP-TTTM",
+      "span_start_char": 1640,
+      "span_end_char": 1758
+    },
+    {
+      "node_id": "e1dffcde-5b68-566a-be5c-5a8a901e3e8c",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 03/TP-TTTM",
+      "span_start_char": 1758,
+      "span_end_char": 1821
+    },
+    {
+      "node_id": "515d9913-5bfb-5f16-bf57-0d5f8bd98c9b",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 04/TP-TTTM",
+      "span_start_char": 1821,
+      "span_end_char": 1950
+    },
+    {
+      "node_id": "ac1fed17-85a5-5db5-a599-01f2ce2fe6c7",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 05/TP-TTTM",
+      "span_start_char": 1950,
+      "span_end_char": 2014
+    },
+    {
+      "node_id": "2d6bb610-8d7c-5c8f-8f13-3b8c8a19f221",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 06/TP-TTTM",
+      "span_start_char": 2014,
+      "span_end_char": 2092
+    },
+    {
+      "node_id": "e02cf256-b735-5224-85ce-99e29ef5e5af",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 07/TP-TTTM",
+      "span_start_char": 2092,
+      "span_end_char": 2192
+    },
+    {
+      "node_id": "b2dbcbc6-42c3-5e11-89d9-980144cd81c4",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 08/TP-TTTM",
+      "span_start_char": 2192,
+      "span_end_char": 2343
+    },
+    {
+      "node_id": "c19680d4-e770-57bb-b158-6a895aca324b",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 09/TP-TTTM",
+      "span_start_char": 2343,
+      "span_end_char": 2498
+    },
+    {
+      "node_id": "7ba8ac0c-9d70-546e-90c5-ffef06b32f08",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 10/TP-TTTM",
+      "span_start_char": 2498,
+      "span_end_char": 2661
+    },
+    {
+      "node_id": "17cc107f-aa59-52b9-a0d3-016255b58a60",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 11/TP-TTTM",
+      "span_start_char": 2661,
+      "span_end_char": 2840
+    },
+    {
+      "node_id": "ebdc141b-57de-5315-b845-e2963aacac86",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 12/TP-TTTM",
+      "span_start_char": 2840,
+      "span_end_char": 2984
+    },
+    {
+      "node_id": "1617054b-1491-5fe6-96da-e6bf7c7c1d29",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 13/TP-TTTM",
+      "span_start_char": 2984,
+      "span_end_char": 3088
+    },
+    {
+      "node_id": "2b35a423-c87d-5138-b6eb-97b3ac6b5981",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 14/TP-TTTM",
+      "span_start_char": 3088,
+      "span_end_char": 3330
+    },
+    {
+      "node_id": "158b006e-1f43-583d-8512-c8ec63597b70",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 15/TP-TTTM",
+      "span_start_char": 3330,
+      "span_end_char": 3535
+    },
+    {
+      "node_id": "5b3ce7d9-f5eb-546c-9948-eea347ac1ec5",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 16/TP-TTTM",
+      "span_start_char": 3535,
+      "span_end_char": 3776
+    },
+    {
+      "node_id": "2664d8f1-c198-59e8-b97a-2f0f4d610e90",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 17/TP-TTTM",
+      "span_start_char": 3776,
+      "span_end_char": 3922
+    },
+    {
+      "node_id": "0df24a53-7820-5d22-b47b-d703044e9537",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 18/TP-TTTM",
+      "span_start_char": 3922,
+      "span_end_char": 4127
+    },
+    {
+      "node_id": "88ac7806-0a5f-50f8-bcd8-fe801118d1a8",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 19/TP-TTTM",
+      "span_start_char": 4127,
+      "span_end_char": 4233
+    },
+    {
+      "node_id": "e65d2995-900c-5fd8-ab6a-56385d8c8be1",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 20/TP-TTTM",
+      "span_start_char": 4233,
+      "span_end_char": 4395
+    },
+    {
+      "node_id": "e36152fa-661c-5ab1-982b-daea5c9edd9e",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 21/TP-TTTM",
+      "span_start_char": 4395,
+      "span_end_char": 4504
+    },
+    {
+      "node_id": "a35245b4-ebc7-581f-b5bf-27388d921e1a",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 22/TP-TTTM",
+      "span_start_char": 4504,
+      "span_end_char": 4661
+    },
+    {
+      "node_id": "88fa94a1-c5ff-5952-a0b8-6b47360fa0dd",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 23/TP-TTTM",
+      "span_start_char": 4661,
+      "span_end_char": 4731
+    },
+    {
+      "node_id": "8efb1ef7-a127-55d0-91f1-79ba1c033128",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 24/TP-TTTM",
+      "span_start_char": 4731,
+      "span_end_char": 4783
+    },
+    {
+      "node_id": "ae94dfd4-d20b-537a-b970-49f6b34e485c",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 25/TP-TTTM",
+      "span_start_char": 4783,
+      "span_end_char": 4839
+    },
+    {
+      "node_id": "2806d209-39e5-547c-b16a-c2de9e11cb83",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 26/TP-TTTM",
+      "span_start_char": 4839,
+      "span_end_char": 4888
+    },
+    {
+      "node_id": "3fceac3a-be91-553e-b345-ca5f719bb7dd",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 27/TP-TTTM",
+      "span_start_char": 4888,
+      "span_end_char": 4954
+    },
+    {
+      "node_id": "e879b3e7-d0cb-5ba2-b136-d307d16459db",
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "label": "Mẫu số 28/TP-TTTM",
+      "span_start_char": 4954,
+      "span_end_char": 5013
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "node_id": "514760e9-ad38-5e43-8323-0d99d6cd671f",
+      "node_label": "Điều 1",
+      "chunk_id": "514760e9-ad38-5e43-8323-0d99d6cd671f",
+      "evidence_start": 754,
+      "evidence_end": 974,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này ban hành một số biểu mẫu được sử dụng trong tổ chức và hoạt động trọng tài thương mại (sau đây gọi chung là biểu mẫu).\nĐiều 2. Đối tượng sử dụng biểu mẫu\nCông dân Việt Nam có đủ đi",
+      "evidence_sha256": "a21a6e75db28af8084fc424ac5d3d470c3cd60be4c7ccd5eedc3487d06bd1232"
+    },
+    {
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "node_id": "54b8d2e4-cb10-565f-9abe-569660b2a059",
+      "node_label": "Điều 2",
+      "chunk_id": "54b8d2e4-cb10-565f-9abe-569660b2a059",
+      "evidence_start": 913,
+      "evidence_end": 1133,
+      "evidence_text": "Điều 2. Đối tượng sử dụng biểu mẫu\nCông dân Việt Nam có đủ điều kiện là trọng tài viên và làm thủ tục đề nghị thành lập Trung tâm trọng tài.\nSở Tư pháp các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Sở T",
+      "evidence_sha256": "0a16dc803e1a564d2f20e1c0c82583fa592493847cc3f13acee148529e6613df"
+    },
+    {
+      "vbpl_id": "27892",
+      "so_ky_hieu": "12/2012/TT-BTP",
+      "node_id": "215b569c-41b8-5bbc-827f-e2cb5968bec1",
+      "node_label": "Điều 3",
+      "chunk_id": "215b569c-41b8-5bbc-827f-e2cb5968bec1",
+      "evidence_start": 1392,
+      "evidence_end": 1612,
+      "evidence_text": "Điều 3. Các biểu mẫu ban hành kèm theo Thông tư\n1. Ban hành 29 loại biểu mẫu với ký hiệu như quy định tại danh mục dưới đây:\nSTT\nTên biểu mẫu\nKý hiệu\n1\nĐiều lệ của Trung tâm trọng tài;\nMẫu số 01/TP-TTTM\n2\nĐơn đề nghị thà",
+      "evidence_sha256": "49fb25298af55459acbbce475b09baffa8d8199cfb2ebaa35290000dc05cf442"
+    }
+  ],
+  "source_topic_name": "mẫu số · Điều 1",
+  "topic_keywords": [
+    "Biểu mẫu tổ chức và hoạt động trọng tài thương mại",
+    "mẫu số · Điều 1"
+  ]
+}

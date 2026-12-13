@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_276","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"an ninh · Doanh nghiệp","naming_reason":"Cụm từ ‘an ninh’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":4,"member_articles":[{"node_id":"597b2d40-d023-5aba-84ab-b545578a534f","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 15","span_start_char":30295,"span_end_char":32536},{"node_id":"1aa3d7f8-293b-5306-a630-e4f05ac5cf94","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 17","span_start_char":34215,"span_end_char":37109},{"node_id":"22a6ee54-0506-5682-8e00-d30b8667c582","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 19","span_start_char":37974,"span_end_char":40336},{"node_id":"339c4be2-c167-54f4-ae31-837817a5513d","vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","label":"Điều 22","span_start_char":46391,"span_end_char":48245}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":10},{"entity_id":"1cff9e1b-4766-525b-9ab6-ef7400aba88b","canonical_name":"Bộ Thông tin và Truyền thông","entity_type":"authority","count_in_cluster":3},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":2},{"entity_id":"f94ba2f5-dc6b-5a4f-875e-cde7c8111461","canonical_name":"có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng trong giám sát an n","entity_type":"obligation","count_in_cluster":1},{"entity_id":"4a698c9a-3963-5261-96a4-b6edff42b53d","canonical_name":"có trách nhiệm thực hiện giám sát an ninh mạng đối với không gian mạng quốc gia, hệ thống","entity_type":"obligation","count_in_cluster":1},{"entity_id":"650f94d9-863e-5a93-863f-a5848ba64273","canonical_name":"trong trường hợp cần thiết","entity_type":"condition","count_in_cluster":1}],"summary_points":[{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"339c4be2-c167-54f4-ae31-837817a5513d","node_label":"Điều 22","chunk_id":"90d1b6cd-fac5-5fe7-b605-33f8552bd1fc","evidence_start":47702,"evidence_end":47730,"evidence_text":"Bộ Thông tin và Truyền thông","evidence_sha256":"65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"1aa3d7f8-293b-5306-a630-e4f05ac5cf94","node_label":"Điều 17","chunk_id":"26589664-4ab2-5b42-953c-024c5d040302","evidence_start":35953,"evidence_end":35979,"evidence_text":"trong trường hợp cần thiết","evidence_sha256":"4130f05eb6fa1f30f8be00b1318e891d21234e5ee778f20200165d98b03ddfbb"},{"vbpl_id":"180306","so_ky_hieu":"53/2022/NĐ-CP","node_id":"597b2d40-d023-5aba-84ab-b545578a534f","node_label":"Điều 15","chunk_id":"82752266-5c2c-55d6-96d8-efb29f285d1e","evidence_start":30664,"evidence_end":30673,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_276",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "An ninh và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: an ninh; Doanh nghiệp. Văn bản nguồn: 53/2022/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "597b2d40-d023-5aba-84ab-b545578a534f",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 30295,
+      "span_end_char": 32536
+    },
+    {
+      "node_id": "1aa3d7f8-293b-5306-a630-e4f05ac5cf94",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 34215,
+      "span_end_char": 37109
+    },
+    {
+      "node_id": "22a6ee54-0506-5682-8e00-d30b8667c582",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 19",
+      "span_start_char": 37974,
+      "span_end_char": 40336
+    },
+    {
+      "node_id": "339c4be2-c167-54f4-ae31-837817a5513d",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 46391,
+      "span_end_char": 48245
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "f94ba2f5-dc6b-5a4f-875e-cde7c8111461",
+      "canonical_name": "có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng trong giám sát an n",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4a698c9a-3963-5261-96a4-b6edff42b53d",
+      "canonical_name": "có trách nhiệm thực hiện giám sát an ninh mạng đối với không gian mạng quốc gia, hệ thống",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "650f94d9-863e-5a93-863f-a5848ba64273",
+      "canonical_name": "trong trường hợp cần thiết",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "339c4be2-c167-54f4-ae31-837817a5513d",
+      "node_label": "Điều 22",
+      "chunk_id": "90d1b6cd-fac5-5fe7-b605-33f8552bd1fc",
+      "evidence_start": 47702,
+      "evidence_end": 47730,
+      "evidence_text": "Bộ Thông tin và Truyền thông",
+      "evidence_sha256": "65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "1aa3d7f8-293b-5306-a630-e4f05ac5cf94",
+      "node_label": "Điều 17",
+      "chunk_id": "26589664-4ab2-5b42-953c-024c5d040302",
+      "evidence_start": 35953,
+      "evidence_end": 35979,
+      "evidence_text": "trong trường hợp cần thiết",
+      "evidence_sha256": "4130f05eb6fa1f30f8be00b1318e891d21234e5ee778f20200165d98b03ddfbb"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "597b2d40-d023-5aba-84ab-b545578a534f",
+      "node_label": "Điều 15",
+      "chunk_id": "82752266-5c2c-55d6-96d8-efb29f285d1e",
+      "evidence_start": 30664,
+      "evidence_end": 30673,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "an ninh · Doanh nghiệp",
+  "topic_keywords": [
+    "An ninh và doanh nghiệp",
+    "an ninh · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Bộ Thông tin và Truyền thông",
+    "CHÍNH PHỦ",
+    "có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng trong giám sát an n",
+    "có trách nhiệm thực hiện giám sát an ninh mạng đối với không gian mạng quốc gia, hệ thống",
+    "trong trường hợp cần thiết"
+  ]
+}

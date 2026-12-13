@@ -96,12 +96,44 @@
       document.querySelectorAll("#detail .card").forEach(button => button.onclick = () => openCluster(button.dataset.id));
     }
 
+    function normalizeSearchText(value) {
+      return String(value ?? "")
+        .toLocaleLowerCase("vi")
+        .replace(/đ/g, "d")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim()
+        .split(/\s+/)
+        .filter(token => token && !["va", "ve", "cua", "trong", "theo", "tai", "cho", "duoc", "la", "mot", "cac", "nhung"].includes(token))
+        .join(" ");
+    }
+
     async function search() {
-      const query = document.querySelector("#q").value.trim().toLocaleLowerCase("vi");
+      const query = normalizeSearchText(document.querySelector("#q").value);
       if (query.length < 2) return drawShelves();
       if (!searchData) searchData = await (await fetch("./search_index.json")).json();
-      const hits = searchData.filter(item => [item.so_ky_hieu, item.title, item.label, item.excerpt, ...(item.entities || [])].join(" ").toLocaleLowerCase("vi").includes(query)).slice(0, 100);
-      document.querySelector("#cards").innerHTML = hits.map(item => `<button class="card" data-id="${esc(item.cluster_id || "")}"><span class="zone">${esc(item.zone)}</span><br><b>${esc(item.so_ky_hieu)} · ${esc(item.label)}</b><br>${esc(item.title)}<br>${esc(item.excerpt)}</button>`).join("") || "Không tìm thấy kết quả phù hợp.";
+      const terms = query.split(" ").filter(Boolean);
+      const hits = searchData.filter(item => {
+        const text = normalizeSearchText([
+          item.topic_name, ...(item.topic_keywords || []), item.so_ky_hieu,
+          item.title, item.label, item.excerpt, ...(item.entities || [])
+        ].join(" "));
+        return terms.every(term => text.includes(term));
+      });
+      const byCluster = new Map();
+      for (const item of hits) {
+        const key = item.cluster_id || `${item.so_ky_hieu}:${item.label}`;
+        if (!byCluster.has(key)) byCluster.set(key, []);
+        if (byCluster.get(key).length < 3) byCluster.get(key).push(item);
+      }
+      const groups = [...byCluster.entries()].slice(0, 60);
+      document.querySelector("#cards").innerHTML = groups.map(([id, items]) => {
+        const first = items[0];
+        const cluster = indexData.clusters.find(entry => entry.cluster_id === id);
+        const name = cluster?.topic_name || first.topic_name || first.title;
+        return `<button class="card" data-id="${esc(id)}"><span class="zone">${esc(first.zone)}</span><br><span class="card-title">${esc(name)}</span><br><b>${items.length} điều khoản khớp</b><br>${items.map(item => `${esc(item.so_ky_hieu)} · ${esc(item.label)} — ${esc(item.title)}`).join("<br>")}</button>`;
+      }).join("") || "Không tìm thấy kết quả phù hợp.";
       document.querySelectorAll("#cards .card").forEach(button => { if (button.dataset.id) button.onclick = () => openCluster(button.dataset.id); });
     }
 

@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_292","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"dữ liệu · dữ liệu · Điều 40","naming_reason":"Cụm từ ‘dữ liệu’ lặp trong tiêu đề Điều của 5 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 40.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":4,"member_articles":[{"node_id":"71770b7d-d9b3-5496-b459-c2fa0ba94eba","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 40","span_start_char":35495,"span_end_char":38351},{"node_id":"86ddabe8-0502-5d36-ba4c-f1b9018764da","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 41","span_start_char":38351,"span_end_char":39422},{"node_id":"cd904c08-7e9e-50e0-82e6-cc055c29500d","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 42","span_start_char":39422,"span_end_char":42026},{"node_id":"9c84aa68-851e-58e1-b585-6f84d8262edc","vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","label":"Điều 43","span_start_char":42026,"span_end_char":43474}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":98},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":7},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":3},{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":2},{"entity_id":"5435cc79-64e4-590b-a966-0a44a56e3d7f","canonical_name":"Thủ tướng Chính phủ","entity_type":"authority","count_in_cluster":1},{"entity_id":"82fb3fc2-fdee-568e-8aa5-8a55c0819019","canonical_name":"Ủy ban nhân dân","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"71770b7d-d9b3-5496-b459-c2fa0ba94eba","node_label":"Điều 40","chunk_id":"58b2a475-f0de-56c9-a330-2f2da09135e7","evidence_start":37085,"evidence_end":37094,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"cd904c08-7e9e-50e0-82e6-cc055c29500d","node_label":"Điều 42","chunk_id":"7139ec53-8cf3-5a55-8109-5d265f3acfe4","evidence_start":41850,"evidence_end":41859,"evidence_text":"Chính phủ","evidence_sha256":"98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"},{"vbpl_id":"165913","so_ky_hieu":"20/2023/QH15","node_id":"9c84aa68-851e-58e1-b585-6f84d8262edc","node_label":"Điều 43","chunk_id":"12b32dbd-b694-5fa8-9c3a-e277bd05dcc8","evidence_start":42067,"evidence_end":42231,"evidence_text":"1. Dữ liệu mở của cơ quan nhà nước là dữ liệu được cơ quan nhà nước có thẩm quyền công bố rộng rãi cho cơ quan, tổ chức, cá nhân tự do sử dụng, tái sử dụng, chia sẻ","evidence_sha256":"6c0faefd5fdf27cec32e1e120417a2700c1f8fdc6d4d20ea23dbfc79db126fef"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_292",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Quản lý dữ liệu, cơ sở dữ liệu dùng chung",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quản lý dữ liệu, cơ sở dữ liệu dùng chung; văn bản nguồn: 20/2023/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "71770b7d-d9b3-5496-b459-c2fa0ba94eba",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 40",
+      "span_start_char": 35495,
+      "span_end_char": 38351
+    },
+    {
+      "node_id": "86ddabe8-0502-5d36-ba4c-f1b9018764da",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 41",
+      "span_start_char": 38351,
+      "span_end_char": 39422
+    },
+    {
+      "node_id": "cd904c08-7e9e-50e0-82e6-cc055c29500d",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 42",
+      "span_start_char": 39422,
+      "span_end_char": 42026
+    },
+    {
+      "node_id": "9c84aa68-851e-58e1-b585-6f84d8262edc",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 43",
+      "span_start_char": 42026,
+      "span_end_char": 43474
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 98
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "71770b7d-d9b3-5496-b459-c2fa0ba94eba",
+      "node_label": "Điều 40",
+      "chunk_id": "58b2a475-f0de-56c9-a330-2f2da09135e7",
+      "evidence_start": 37085,
+      "evidence_end": 37094,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "cd904c08-7e9e-50e0-82e6-cc055c29500d",
+      "node_label": "Điều 42",
+      "chunk_id": "7139ec53-8cf3-5a55-8109-5d265f3acfe4",
+      "evidence_start": 41850,
+      "evidence_end": 41859,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "9c84aa68-851e-58e1-b585-6f84d8262edc",
+      "node_label": "Điều 43",
+      "chunk_id": "12b32dbd-b694-5fa8-9c3a-e277bd05dcc8",
+      "evidence_start": 42067,
+      "evidence_end": 42231,
+      "evidence_text": "1. Dữ liệu mở của cơ quan nhà nước là dữ liệu được cơ quan nhà nước có thẩm quyền công bố rộng rãi cho cơ quan, tổ chức, cá nhân tự do sử dụng, tái sử dụng, chia sẻ",
+      "evidence_sha256": "6c0faefd5fdf27cec32e1e120417a2700c1f8fdc6d4d20ea23dbfc79db126fef"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · dữ liệu · Điều 40",
+  "topic_keywords": [
+    "Quản lý dữ liệu, cơ sở dữ liệu dùng chung",
+    "dữ liệu · dữ liệu · Điều 40",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "Giao dịch điện tử",
+    "Doanh nghiệp",
+    "Thủ tướng Chính phủ",
+    "Ủy ban nhân dân"
+  ]
+}

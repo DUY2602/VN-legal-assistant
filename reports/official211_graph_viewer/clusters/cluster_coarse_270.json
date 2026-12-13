@@ -1,1 +1,129 @@
-{"cluster_id":"cluster_coarse_270","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"biện pháp · quyền yêu cầu","naming_reason":"Cụm từ ‘biện pháp’ lặp trong tiêu đề Điều của 4 thành viên; nhãn phụ ‘quyền yêu cầu’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"c7c4e305-4c46-5737-b9dd-e466864f85a1","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 111","span_start_char":119035,"span_end_char":120114},{"node_id":"7a80ea80-4419-553a-b5ce-013d87734d29","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 113","span_start_char":120441,"span_end_char":121634},{"node_id":"1bc9b2c6-e96c-57bf-a2f2-5c8ceca9d261","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 114","span_start_char":121634,"span_end_char":123091},{"node_id":"d720b4a1-451f-5e48-9f30-e68a90875a07","vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","label":"Điều 136","span_start_char":135426,"span_end_char":136775}],"key_entities":[{"entity_id":"a8cf211a-943a-58ad-8845-0ad76a1f22ec","canonical_name":"quyền yêu cầu","entity_type":"right","count_in_cluster":2},{"entity_id":"3e8adb82-21be-5881-acd4-fdc94f598943","canonical_name":"bồi thường thiệt hại","entity_type":"penalty","count_in_cluster":2},{"entity_id":"4479325c-0ec7-50a6-8942-9b5414a3758e","canonical_name":"Trong trường hợp do tình thế khẩn cấp, cần phải bảo vệ ngay chứng cứ, ngăn chặn hậu quả nghi","entity_type":"condition","count_in_cluster":1},{"entity_id":"188e10d9-40a2-57e6-977f-69ca3a9de25b","canonical_name":"trong trường hợp quy định tại Điều 135 của Bộ luật này","entity_type":"condition","count_in_cluster":1},{"entity_id":"e1abefbd-38f1-59e8-b258-bf16e56d2b14","canonical_name":"có quyền yêu cầu Tòa án có thẩm quyền ra quyết định áp dụng biện pháp khẩn cấp tạm t","entity_type":"right","count_in_cluster":1},{"entity_id":"efa43297-9f50-5a35-9f78-fc87e3673f5d","canonical_name":"có quyền yêu cầu Tòa án đang giải quyết vụ án đó áp dụng một hoặc nhiều biện pháp kh","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"c7c4e305-4c46-5737-b9dd-e466864f85a1","node_label":"Điều 111","chunk_id":"01e1f528-9003-51c2-a595-4dcc44481ce4","evidence_start":119226,"evidence_end":119247,"evidence_text":"quy định tại Điều 187","evidence_sha256":"eb0e88c9e62cf3b33929c5e3c4319abd0f4cd47360d8488bef0665bd13820eaf"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"d720b4a1-451f-5e48-9f30-e68a90875a07","node_label":"Điều 136","chunk_id":"91c8dbf3-ba34-5572-a555-327ae37578ee","evidence_start":136173,"evidence_end":136202,"evidence_text":"quy định tại khoản 2 Điều 111","evidence_sha256":"18c0d8b22e2e34ca8bdbdab86d371f419e573d747ad01114240056abc5ab4dba"},{"vbpl_id":"96115","so_ky_hieu":"92/2015/QH13","node_id":"1bc9b2c6-e96c-57bf-a2f2-5c8ceca9d261","node_label":"Điều 114","chunk_id":"366bce50-ad71-5797-85b5-eb623e690c33","evidence_start":121956,"evidence_end":121976,"evidence_text":"bồi thường thiệt hại","evidence_sha256":"60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_270",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Biện pháp và quyền yêu cầu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: biện pháp; quyền yêu cầu. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "c7c4e305-4c46-5737-b9dd-e466864f85a1",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 111",
+      "span_start_char": 119035,
+      "span_end_char": 120114
+    },
+    {
+      "node_id": "7a80ea80-4419-553a-b5ce-013d87734d29",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 113",
+      "span_start_char": 120441,
+      "span_end_char": 121634
+    },
+    {
+      "node_id": "1bc9b2c6-e96c-57bf-a2f2-5c8ceca9d261",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 114",
+      "span_start_char": 121634,
+      "span_end_char": 123091
+    },
+    {
+      "node_id": "d720b4a1-451f-5e48-9f30-e68a90875a07",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 136",
+      "span_start_char": 135426,
+      "span_end_char": 136775
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "4479325c-0ec7-50a6-8942-9b5414a3758e",
+      "canonical_name": "Trong trường hợp do tình thế khẩn cấp, cần phải bảo vệ ngay chứng cứ, ngăn chặn hậu quả nghi",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "188e10d9-40a2-57e6-977f-69ca3a9de25b",
+      "canonical_name": "trong trường hợp quy định tại Điều 135 của Bộ luật này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e1abefbd-38f1-59e8-b258-bf16e56d2b14",
+      "canonical_name": "có quyền yêu cầu Tòa án có thẩm quyền ra quyết định áp dụng biện pháp khẩn cấp tạm t",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "efa43297-9f50-5a35-9f78-fc87e3673f5d",
+      "canonical_name": "có quyền yêu cầu Tòa án đang giải quyết vụ án đó áp dụng một hoặc nhiều biện pháp kh",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "c7c4e305-4c46-5737-b9dd-e466864f85a1",
+      "node_label": "Điều 111",
+      "chunk_id": "01e1f528-9003-51c2-a595-4dcc44481ce4",
+      "evidence_start": 119226,
+      "evidence_end": 119247,
+      "evidence_text": "quy định tại Điều 187",
+      "evidence_sha256": "eb0e88c9e62cf3b33929c5e3c4319abd0f4cd47360d8488bef0665bd13820eaf"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "d720b4a1-451f-5e48-9f30-e68a90875a07",
+      "node_label": "Điều 136",
+      "chunk_id": "91c8dbf3-ba34-5572-a555-327ae37578ee",
+      "evidence_start": 136173,
+      "evidence_end": 136202,
+      "evidence_text": "quy định tại khoản 2 Điều 111",
+      "evidence_sha256": "18c0d8b22e2e34ca8bdbdab86d371f419e573d747ad01114240056abc5ab4dba"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "1bc9b2c6-e96c-57bf-a2f2-5c8ceca9d261",
+      "node_label": "Điều 114",
+      "chunk_id": "366bce50-ad71-5797-85b5-eb623e690c33",
+      "evidence_start": 121956,
+      "evidence_end": 121976,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "biện pháp · quyền yêu cầu",
+  "topic_keywords": [
+    "Biện pháp và quyền yêu cầu",
+    "biện pháp · quyền yêu cầu",
+    "quyền yêu cầu",
+    "bồi thường thiệt hại",
+    "Trong trường hợp do tình thế khẩn cấp, cần phải bảo vệ ngay chứng cứ, ngăn chặn hậu quả nghi",
+    "trong trường hợp quy định tại Điều 135 của Bộ luật này",
+    "có quyền yêu cầu Tòa án có thẩm quyền ra quyết định áp dụng biện pháp khẩn cấp tạm t",
+    "có quyền yêu cầu Tòa án đang giải quyết vụ án đó áp dụng một hoặc nhiều biện pháp kh"
+  ]
+}

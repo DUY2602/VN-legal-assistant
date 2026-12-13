@@ -1,1 +1,87 @@
-{"cluster_id":"cluster_coarse_480","level":"shelf","parent_cluster_id":null,"topic_name":"hòa giải viên · bị cấm khác theo quy định của pháp luật","naming_reason":"Cụm từ ‘hòa giải viên’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘bị cấm khác theo quy định của pháp luật’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"73140d55-64d2-5aea-bd75-f99446099596","vbpl_id":"119091","so_ky_hieu":"22/2017/NĐ-CP","label":"Điều 7","span_start_char":4117,"span_end_char":5218},{"node_id":"b0a5f6fd-bbfb-5f93-8de1-606bbb88da98","vbpl_id":"119091","so_ky_hieu":"22/2017/NĐ-CP","label":"Điều 10","span_start_char":8813,"span_end_char":9284}],"key_entities":[{"entity_id":"06da4dd4-2f3d-524d-a15b-ae93002a3ff1","canonical_name":"không được làm hòa giải viên thương mại","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"006069f7-df0e-53b9-93b1-f0c9a0dc7620","canonical_name":"trừ trường hợp được các bên tranh chấp đồng ý bằng văn bản hoặc pháp luật có quy định khác","entity_type":"condition","count_in_cluster":1},{"entity_id":"0035e5a2-8876-527f-8178-28234059ad79","canonical_name":"bị cấm khác theo quy định của pháp luật","entity_type":"permitted_or_prohibited_act","count_in_cluster":1},{"entity_id":"1a245f66-e98b-5007-8d56-0a54b7e021f7","canonical_name":"bị cấm đối với hòa giải viên thương mại","entity_type":"permitted_or_prohibited_act","count_in_cluster":1}],"summary_points":[{"vbpl_id":"119091","so_ky_hieu":"22/2017/NĐ-CP","node_id":"b0a5f6fd-bbfb-5f93-8de1-606bbb88da98","node_label":"Điều 10","chunk_id":"ae82f0d1-1fe1-5d1c-9449-ac2c6140a37a","evidence_start":8964,"evidence_end":9054,"evidence_text":"trừ trường hợp được các bên tranh chấp đồng ý bằng văn bản hoặc pháp luật có quy định khác","evidence_sha256":"56b931ee0e614f5d062f89e95e619cf23ad9c611a1f1807674eac0ee1b685b0b"},{"vbpl_id":"119091","so_ky_hieu":"22/2017/NĐ-CP","node_id":"73140d55-64d2-5aea-bd75-f99446099596","node_label":"Điều 7","chunk_id":"aeaccc42-5a12-5e59-b82a-f15bfe649e81","evidence_start":5177,"evidence_end":5216,"evidence_text":"không được làm hòa giải viên thương mại","evidence_sha256":"67072eca773b7b0290e543a4fdeb3a64d4c5c7f18a5e150cb25c62da513b6e9a"}]}
+{
+  "cluster_id": "cluster_coarse_480",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hòa giải viên và bị cấm khác theo quy định của pháp luật",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hòa giải viên; bị cấm khác theo quy định của pháp luật. Văn bản nguồn: 22/2017/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "73140d55-64d2-5aea-bd75-f99446099596",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 4117,
+      "span_end_char": 5218
+    },
+    {
+      "node_id": "b0a5f6fd-bbfb-5f93-8de1-606bbb88da98",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 8813,
+      "span_end_char": 9284
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "06da4dd4-2f3d-524d-a15b-ae93002a3ff1",
+      "canonical_name": "không được làm hòa giải viên thương mại",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "006069f7-df0e-53b9-93b1-f0c9a0dc7620",
+      "canonical_name": "trừ trường hợp được các bên tranh chấp đồng ý bằng văn bản hoặc pháp luật có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0035e5a2-8876-527f-8178-28234059ad79",
+      "canonical_name": "bị cấm khác theo quy định của pháp luật",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1a245f66-e98b-5007-8d56-0a54b7e021f7",
+      "canonical_name": "bị cấm đối với hòa giải viên thương mại",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "b0a5f6fd-bbfb-5f93-8de1-606bbb88da98",
+      "node_label": "Điều 10",
+      "chunk_id": "ae82f0d1-1fe1-5d1c-9449-ac2c6140a37a",
+      "evidence_start": 8964,
+      "evidence_end": 9054,
+      "evidence_text": "trừ trường hợp được các bên tranh chấp đồng ý bằng văn bản hoặc pháp luật có quy định khác",
+      "evidence_sha256": "56b931ee0e614f5d062f89e95e619cf23ad9c611a1f1807674eac0ee1b685b0b"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "73140d55-64d2-5aea-bd75-f99446099596",
+      "node_label": "Điều 7",
+      "chunk_id": "aeaccc42-5a12-5e59-b82a-f15bfe649e81",
+      "evidence_start": 5177,
+      "evidence_end": 5216,
+      "evidence_text": "không được làm hòa giải viên thương mại",
+      "evidence_sha256": "67072eca773b7b0290e543a4fdeb3a64d4c5c7f18a5e150cb25c62da513b6e9a"
+    }
+  ],
+  "source_topic_name": "hòa giải viên · bị cấm khác theo quy định của pháp luật",
+  "topic_keywords": [
+    "Hòa giải viên và bị cấm khác theo quy định của pháp luật",
+    "hòa giải viên · bị cấm khác theo quy định của pháp luật",
+    "không được làm hòa giải viên thương mại",
+    "trừ trường hợp được các bên tranh chấp đồng ý bằng văn bản hoặc pháp luật có quy định khác",
+    "bị cấm khác theo quy định của pháp luật",
+    "bị cấm đối với hòa giải viên thương mại"
+  ]
+}

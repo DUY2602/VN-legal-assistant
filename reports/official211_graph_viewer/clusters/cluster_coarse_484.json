@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_484","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương V · Điều 23","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 23.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"da3fa868-7937-57d1-b5c9-99f4cbe95b90","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 23","span_start_char":51443,"span_end_char":51728},{"node_id":"e728464d-bc52-542f-88ee-09d3ec4ec5e2","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 24","span_start_char":51728,"span_end_char":52785}],"key_entities":[],"summary_points":[{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"da3fa868-7937-57d1-b5c9-99f4cbe95b90","node_label":"Điều 23","chunk_id":"da3fa868-7937-57d1-b5c9-99f4cbe95b90","evidence_start":51443,"evidence_end":51663,"evidence_text":"Điều 23. Điều khoản chuyển tiếp\nHệ thống thông tin phục vụ chuyển đổi văn bản có giá trị pháp lý theo quy định của pháp luật liên quan phải được rà soát và đáp ứng các yêu cầu tại khoản 2 Điều 4 và khoản 3 Điều 5 Nghị đị","evidence_sha256":"e394b3262da8d60b4770f431ffd20ad4227331ff43cf67d974501575479b8774"},{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"e728464d-bc52-542f-88ee-09d3ec4ec5e2","node_label":"Điều 24","chunk_id":"e728464d-bc52-542f-88ee-09d3ec4ec5e2","evidence_start":51728,"evidence_end":51948,"evidence_text":"Điều 24. Trách nhiệm thi hành\nBộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách","evidence_sha256":"016533dc72ed24c7fa0932d424f28298e6b8d8b86ae50a3f26638161ede5e4f7"}]}
+{
+  "cluster_id": "cluster_coarse_484",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 484",
+  "naming_reason": "Rút từ tên văn bản nguồn: Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ… (137/2024/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 137/2024/NĐ-CP, Điều 23–24. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "da3fa868-7937-57d1-b5c9-99f4cbe95b90",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 51443,
+      "span_end_char": 51728
+    },
+    {
+      "node_id": "e728464d-bc52-542f-88ee-09d3ec4ec5e2",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 51728,
+      "span_end_char": 52785
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "da3fa868-7937-57d1-b5c9-99f4cbe95b90",
+      "node_label": "Điều 23",
+      "chunk_id": "da3fa868-7937-57d1-b5c9-99f4cbe95b90",
+      "evidence_start": 51443,
+      "evidence_end": 51663,
+      "evidence_text": "Điều 23. Điều khoản chuyển tiếp\nHệ thống thông tin phục vụ chuyển đổi văn bản có giá trị pháp lý theo quy định của pháp luật liên quan phải được rà soát và đáp ứng các yêu cầu tại khoản 2 Điều 4 và khoản 3 Điều 5 Nghị đị",
+      "evidence_sha256": "e394b3262da8d60b4770f431ffd20ad4227331ff43cf67d974501575479b8774"
+    },
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "e728464d-bc52-542f-88ee-09d3ec4ec5e2",
+      "node_label": "Điều 24",
+      "chunk_id": "e728464d-bc52-542f-88ee-09d3ec4ec5e2",
+      "evidence_start": 51728,
+      "evidence_end": 51948,
+      "evidence_text": "Điều 24. Trách nhiệm thi hành\nBộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách",
+      "evidence_sha256": "016533dc72ed24c7fa0932d424f28298e6b8d8b86ae50a3f26638161ede5e4f7"
+    }
+  ],
+  "source_topic_name": "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương V · Điều 23",
+  "topic_keywords": [
+    "Giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục… — cụm 484",
+    "Nghị định số 137/2024/NĐ-CP Quy định về giao dịch điện tử của cơ quan nhà nước và hệ thống thông tin phục vụ giao dịch điện tử — Chương V · Điều 23"
+  ]
+}

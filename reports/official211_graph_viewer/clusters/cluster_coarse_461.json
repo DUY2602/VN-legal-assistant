@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_461","level":"shelf","parent_cluster_id":null,"topic_name":"thông tư số · Điều 3","naming_reason":"Cụm từ ‘thông tư số’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 3.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"9d544d3b-7bfe-5f84-87ce-239d21ddbb85","vbpl_id":"152615","so_ky_hieu":"01/2022/TT-BCT","label":"Điều 3","span_start_char":5837,"span_end_char":6378},{"node_id":"7c24d572-a270-550a-9448-7071fc1ed0b5","vbpl_id":"152615","so_ky_hieu":"01/2022/TT-BCT","label":"Phần mở đầu","span_start_char":7267,"span_end_char":10404}],"key_entities":[],"summary_points":[{"vbpl_id":"152615","so_ky_hieu":"01/2022/TT-BCT","node_id":"9d544d3b-7bfe-5f84-87ce-239d21ddbb85","node_label":"Điều 3","chunk_id":"889280a0-3882-5ff5-b8be-20c1a65743ef","evidence_start":6033,"evidence_end":6054,"evidence_text":"Bãi bỏ khoản 2 Điều 1","evidence_sha256":"ee283570ba7ca6e02e9de3d454278af3320a4270ac39300468eda3a6a392b337"},{"vbpl_id":"152615","so_ky_hieu":"01/2022/TT-BCT","node_id":"7c24d572-a270-550a-9448-7071fc1ed0b5","node_label":"Phần mở đầu","chunk_id":"7c24d572-a270-550a-9448-7071fc1ed0b5","evidence_start":7267,"evidence_end":7487,"evidence_text":"PHỤ LỤC\nBiểu mẫu ban hành kèm theo Thông tư\nMẪU TMĐT-1\nTÊN THƯƠNG NHÂN, TỔ CHỨC ______\nSố: ............\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc _______________________\n………, ngày …. tháng …. năm …….","evidence_sha256":"24c08f4e30dee89a658cbe85b2a749ebd5453698745f62ae5a8375247719574f"}]}
+{
+  "cluster_id": "cluster_coarse_461",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bãi bỏ, thay thế một số khoản, điều của thông tư số 47/2014/TT-BCT và thông tư số…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bãi bỏ, thay thế một số khoản, điều của Thông tư số 47/2014/TT-BCT và Thông tư số 59/2015/TT-BCT; văn bản nguồn: 01/2022/TT-BCT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9d544d3b-7bfe-5f84-87ce-239d21ddbb85",
+      "vbpl_id": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "label": "Điều 3",
+      "span_start_char": 5837,
+      "span_end_char": 6378
+    },
+    {
+      "node_id": "7c24d572-a270-550a-9448-7071fc1ed0b5",
+      "vbpl_id": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "label": "Phần mở đầu",
+      "span_start_char": 7267,
+      "span_end_char": 10404
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "node_id": "9d544d3b-7bfe-5f84-87ce-239d21ddbb85",
+      "node_label": "Điều 3",
+      "chunk_id": "889280a0-3882-5ff5-b8be-20c1a65743ef",
+      "evidence_start": 6033,
+      "evidence_end": 6054,
+      "evidence_text": "Bãi bỏ khoản 2 Điều 1",
+      "evidence_sha256": "ee283570ba7ca6e02e9de3d454278af3320a4270ac39300468eda3a6a392b337"
+    },
+    {
+      "vbpl_id": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "node_id": "7c24d572-a270-550a-9448-7071fc1ed0b5",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "7c24d572-a270-550a-9448-7071fc1ed0b5",
+      "evidence_start": 7267,
+      "evidence_end": 7487,
+      "evidence_text": "PHỤ LỤC\nBiểu mẫu ban hành kèm theo Thông tư\nMẪU TMĐT-1\nTÊN THƯƠNG NHÂN, TỔ CHỨC ______\nSố: ............\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc _______________________\n………, ngày …. tháng …. năm …….",
+      "evidence_sha256": "24c08f4e30dee89a658cbe85b2a749ebd5453698745f62ae5a8375247719574f"
+    }
+  ],
+  "source_topic_name": "thông tư số · Điều 3",
+  "topic_keywords": [
+    "Bãi bỏ, thay thế một số khoản, điều của thông tư số 47/2014/TT-BCT và thông tư số…",
+    "thông tư số · Điều 3"
+  ]
+}

@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_340","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 99/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương IV · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":3,"member_articles":[{"node_id":"6fe17212-1f7b-50f6-adf2-4240820a9b7d","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 1","span_start_char":823,"span_end_char":1156},{"node_id":"b1b409bb-121e-5ac9-92bc-52b712edc5fa","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 30","span_start_char":66477,"span_end_char":66881},{"node_id":"330e4667-f9f2-57e1-b8ff-5efc34488cd0","vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","label":"Điều 34","span_start_char":70825,"span_end_char":71083}],"key_entities":[],"summary_points":[{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"b1b409bb-121e-5ac9-92bc-52b712edc5fa","node_label":"Điều 30","chunk_id":"9bb65cf3-64db-587b-89df-21be00afec2a","evidence_start":66774,"evidence_end":66800,"evidence_text":"xử phạt vi phạm hành chính","evidence_sha256":"960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"},{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"6fe17212-1f7b-50f6-adf2-4240820a9b7d","node_label":"Điều 1","chunk_id":"6fe17212-1f7b-50f6-adf2-4240820a9b7d","evidence_start":823,"evidence_end":1043,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về các hành vi vi phạm, hình thức xử phạt, mức phạt, biện pháp khắc phục hậu quả; thủ tục nộp đơn yêu cầu xử lý vi phạm; thẩm quyền, thủ tục giải quyết đơn yêu cầu xử lý ","evidence_sha256":"5113ba9c2b0ee591e41920112dd84ce74d65d7cfab41577ff643da09597e6960"},{"vbpl_id":"31905","so_ky_hieu":"99/2013/NĐ-CP","node_id":"330e4667-f9f2-57e1-b8ff-5efc34488cd0","node_label":"Điều 34","chunk_id":"330e4667-f9f2-57e1-b8ff-5efc34488cd0","evidence_start":70825,"evidence_end":71045,"evidence_text":"Điều 34. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong lĩnh vực sở hữu công nghiệp xảy ra trước ngày 01 tháng 7 năm 2013 mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy định","evidence_sha256":"b05082dc04f54f930f6c0c72f4c1c009ef2ba6734806e6b664108e2892b2f45f"}]}
+{
+  "cluster_id": "cluster_coarse_340",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thủ tục xử phạt",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thủ tục xử phạt; thuộc văn bản về Xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp (99/2013/NĐ-CP).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "6fe17212-1f7b-50f6-adf2-4240820a9b7d",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 823,
+      "span_end_char": 1156
+    },
+    {
+      "node_id": "b1b409bb-121e-5ac9-92bc-52b712edc5fa",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 66477,
+      "span_end_char": 66881
+    },
+    {
+      "node_id": "330e4667-f9f2-57e1-b8ff-5efc34488cd0",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 70825,
+      "span_end_char": 71083
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "b1b409bb-121e-5ac9-92bc-52b712edc5fa",
+      "node_label": "Điều 30",
+      "chunk_id": "9bb65cf3-64db-587b-89df-21be00afec2a",
+      "evidence_start": 66774,
+      "evidence_end": 66800,
+      "evidence_text": "xử phạt vi phạm hành chính",
+      "evidence_sha256": "960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "6fe17212-1f7b-50f6-adf2-4240820a9b7d",
+      "node_label": "Điều 1",
+      "chunk_id": "6fe17212-1f7b-50f6-adf2-4240820a9b7d",
+      "evidence_start": 823,
+      "evidence_end": 1043,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định về các hành vi vi phạm, hình thức xử phạt, mức phạt, biện pháp khắc phục hậu quả; thủ tục nộp đơn yêu cầu xử lý vi phạm; thẩm quyền, thủ tục giải quyết đơn yêu cầu xử lý ",
+      "evidence_sha256": "5113ba9c2b0ee591e41920112dd84ce74d65d7cfab41577ff643da09597e6960"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "330e4667-f9f2-57e1-b8ff-5efc34488cd0",
+      "node_label": "Điều 34",
+      "chunk_id": "330e4667-f9f2-57e1-b8ff-5efc34488cd0",
+      "evidence_start": 70825,
+      "evidence_end": 71045,
+      "evidence_text": "Điều 34. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong lĩnh vực sở hữu công nghiệp xảy ra trước ngày 01 tháng 7 năm 2013 mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy định",
+      "evidence_sha256": "b05082dc04f54f930f6c0c72f4c1c009ef2ba6734806e6b664108e2892b2f45f"
+    }
+  ],
+  "source_topic_name": "Nghị định số 99/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương IV · Điều 1",
+  "topic_keywords": [
+    "Thủ tục xử phạt",
+    "Nghị định số 99/2013/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp — Chương IV · Điều 1"
+  ]
+}

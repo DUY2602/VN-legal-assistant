@@ -1,1 +1,125 @@
-{"cluster_id":"cluster_coarse_107","level":"shelf","parent_cluster_id":null,"topic_name":"tài sản · Điều 677","naming_reason":"Cụm từ ‘tài sản’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 677.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":9,"member_articles":[{"node_id":"963c37ab-595a-52c1-8384-67836a51b738","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 677","span_start_char":360335,"span_end_char":360466},{"node_id":"152bcaa3-4b04-5bb5-95a1-c22dde788643","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 679","span_start_char":360892,"span_end_char":361038},{"node_id":"1f532c5f-77e9-5882-97ae-bd4738927671","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 680","span_start_char":361038,"span_end_char":361285},{"node_id":"bd6a5fc2-facb-5ca0-b51c-b198fda51fd6","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 681","span_start_char":361285,"span_end_char":361958},{"node_id":"d5697755-02eb-5f99-8add-510a60f94ebd","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 682","span_start_char":361958,"span_end_char":362053},{"node_id":"e744d3f5-0c1f-5938-a815-b5c484fcac59","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 684","span_start_char":364731,"span_end_char":364935},{"node_id":"fa40a5ce-e836-57f0-a1e7-9034577d4fb4","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 685","span_start_char":364935,"span_end_char":365271},{"node_id":"efc1685f-b11d-59de-9ac8-074c314f3fb2","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 686","span_start_char":365271,"span_end_char":365536},{"node_id":"296ec28f-c3b1-5645-af4f-e676f9a6260a","vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","label":"Điều 689","span_start_char":367577,"span_end_char":367916}],"key_entities":[],"summary_points":[{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"963c37ab-595a-52c1-8384-67836a51b738","node_label":"Điều 677","chunk_id":"963c37ab-595a-52c1-8384-67836a51b738","evidence_start":360335,"evidence_end":360555,"evidence_text":"Điều 677. Phân loại tài sản\nViệc phân loại tài sản là động sản, bất động sản được xác định theo pháp luật của nước nơi có tài sản.\nĐiều 678. Quyền sở hữu và quyền khác đối với tài sản\n1. Việc xác lập, thực hiện, thay đổi","evidence_sha256":"6da3d302d18b94b86fe99a90422d3de43a3cc595bc9063b5097b7bfbbdb885fc"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"152bcaa3-4b04-5bb5-95a1-c22dde788643","node_label":"Điều 679","chunk_id":"152bcaa3-4b04-5bb5-95a1-c22dde788643","evidence_start":360892,"evidence_end":361112,"evidence_text":"Điều 679. Quyền sở hữu trí tuệ\nQuyền sở hữu trí tuệ được xác định theo pháp luật của nước nơi đối tượng quyền sở hữu trí tuệ được yêu cầu bảo hộ.\nĐiều 680. Thừa kế\n1. Thừa kế được xác định theo pháp luật của nước mà ngườ","evidence_sha256":"445a1032ff427c0f070855edf9ca1c59f36be4f14e1f121cd2d74e893c62b629"},{"vbpl_id":"95942","so_ky_hieu":"91/2015/QH13","node_id":"1f532c5f-77e9-5882-97ae-bd4738927671","node_label":"Điều 680","chunk_id":"1f532c5f-77e9-5882-97ae-bd4738927671","evidence_start":361038,"evidence_end":361258,"evidence_text":"Điều 680. Thừa kế\n1. Thừa kế được xác định theo pháp luật của nước mà người để lại di sản thừa kế có quốc tịch ngay trước khi chết.\n2. Việc thực hiện quyền thừa kế đối với bất động sản được xác định theo pháp luật của nư","evidence_sha256":"5c2333e9f82d6a8957359879df0d75ee1aac831f5a23e7bbb5186e053f115036"}]}
+{
+  "cluster_id": "cluster_coarse_107",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phân loại tài sản",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phân loại tài sản; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "963c37ab-595a-52c1-8384-67836a51b738",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 677",
+      "span_start_char": 360335,
+      "span_end_char": 360466
+    },
+    {
+      "node_id": "152bcaa3-4b04-5bb5-95a1-c22dde788643",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 679",
+      "span_start_char": 360892,
+      "span_end_char": 361038
+    },
+    {
+      "node_id": "1f532c5f-77e9-5882-97ae-bd4738927671",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 680",
+      "span_start_char": 361038,
+      "span_end_char": 361285
+    },
+    {
+      "node_id": "bd6a5fc2-facb-5ca0-b51c-b198fda51fd6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 681",
+      "span_start_char": 361285,
+      "span_end_char": 361958
+    },
+    {
+      "node_id": "d5697755-02eb-5f99-8add-510a60f94ebd",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 682",
+      "span_start_char": 361958,
+      "span_end_char": 362053
+    },
+    {
+      "node_id": "e744d3f5-0c1f-5938-a815-b5c484fcac59",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 684",
+      "span_start_char": 364731,
+      "span_end_char": 364935
+    },
+    {
+      "node_id": "fa40a5ce-e836-57f0-a1e7-9034577d4fb4",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 685",
+      "span_start_char": 364935,
+      "span_end_char": 365271
+    },
+    {
+      "node_id": "efc1685f-b11d-59de-9ac8-074c314f3fb2",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 686",
+      "span_start_char": 365271,
+      "span_end_char": 365536
+    },
+    {
+      "node_id": "296ec28f-c3b1-5645-af4f-e676f9a6260a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 689",
+      "span_start_char": 367577,
+      "span_end_char": 367916
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "963c37ab-595a-52c1-8384-67836a51b738",
+      "node_label": "Điều 677",
+      "chunk_id": "963c37ab-595a-52c1-8384-67836a51b738",
+      "evidence_start": 360335,
+      "evidence_end": 360555,
+      "evidence_text": "Điều 677. Phân loại tài sản\nViệc phân loại tài sản là động sản, bất động sản được xác định theo pháp luật của nước nơi có tài sản.\nĐiều 678. Quyền sở hữu và quyền khác đối với tài sản\n1. Việc xác lập, thực hiện, thay đổi",
+      "evidence_sha256": "6da3d302d18b94b86fe99a90422d3de43a3cc595bc9063b5097b7bfbbdb885fc"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "152bcaa3-4b04-5bb5-95a1-c22dde788643",
+      "node_label": "Điều 679",
+      "chunk_id": "152bcaa3-4b04-5bb5-95a1-c22dde788643",
+      "evidence_start": 360892,
+      "evidence_end": 361112,
+      "evidence_text": "Điều 679. Quyền sở hữu trí tuệ\nQuyền sở hữu trí tuệ được xác định theo pháp luật của nước nơi đối tượng quyền sở hữu trí tuệ được yêu cầu bảo hộ.\nĐiều 680. Thừa kế\n1. Thừa kế được xác định theo pháp luật của nước mà ngườ",
+      "evidence_sha256": "445a1032ff427c0f070855edf9ca1c59f36be4f14e1f121cd2d74e893c62b629"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "1f532c5f-77e9-5882-97ae-bd4738927671",
+      "node_label": "Điều 680",
+      "chunk_id": "1f532c5f-77e9-5882-97ae-bd4738927671",
+      "evidence_start": 361038,
+      "evidence_end": 361258,
+      "evidence_text": "Điều 680. Thừa kế\n1. Thừa kế được xác định theo pháp luật của nước mà người để lại di sản thừa kế có quốc tịch ngay trước khi chết.\n2. Việc thực hiện quyền thừa kế đối với bất động sản được xác định theo pháp luật của nư",
+      "evidence_sha256": "5c2333e9f82d6a8957359879df0d75ee1aac831f5a23e7bbb5186e053f115036"
+    }
+  ],
+  "source_topic_name": "tài sản · Điều 677",
+  "topic_keywords": [
+    "Phân loại tài sản",
+    "tài sản · Điều 677"
+  ]
+}

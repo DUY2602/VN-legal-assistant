@@ -1,1 +1,93 @@
-{"cluster_id":"cluster_coarse_219","level":"shelf","parent_cluster_id":null,"topic_name":"an ninh mạng · Điều 1","naming_reason":"Cụm từ ‘an ninh mạng’ lặp trong tiêu đề Điều của 3 thành viên. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":5,"member_articles":[{"node_id":"a0a34828-64f2-5bc3-afbd-f0be6128149b","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 1","span_start_char":274,"span_end_char":469},{"node_id":"c57165f9-e853-510d-89a6-0533c654cb45","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 3","span_start_char":4462,"span_end_char":5370},{"node_id":"e6fae3ce-3757-514f-bddb-56efee61dfa4","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 4","span_start_char":5370,"span_end_char":6834},{"node_id":"78202b8c-f239-516c-8fbd-8d6189d891e2","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 6","span_start_char":8317,"span_end_char":8580},{"node_id":"61323231-d75d-54b6-9511-4bda982bf7f1","vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","label":"Điều 9","span_start_char":12485,"span_end_char":12775}],"key_entities":[],"summary_points":[{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"a0a34828-64f2-5bc3-afbd-f0be6128149b","node_label":"Điều 1","chunk_id":"a0a34828-64f2-5bc3-afbd-f0be6128149b","evidence_start":274,"evidence_end":494,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nLuật này quy định về hoạt động bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội trên không gian mạng; trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan.\nĐiều 2. Giải thích từ ngữ","evidence_sha256":"504a945f802be5ef18379c333f2e979c09f074d95df7d3dfe86eda18dfeabc4c"},{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"c57165f9-e853-510d-89a6-0533c654cb45","node_label":"Điều 3","chunk_id":"c57165f9-e853-510d-89a6-0533c654cb45","evidence_start":4462,"evidence_end":4682,"evidence_text":"Điều 3. Chính sách của Nhà nước về an ninh mạng\n1. Ưu tiên bảo vệ an ninh mạng trong quốc phòng, an ninh, phát triển kinh tế - xã hội, khoa học, công nghệ và đối ngoại.\n2. Xây dựng không gian mạng lành mạnh, không gây ph","evidence_sha256":"12ed7eb7c351655cfbc62b99c5138a5d4210d5397d53c63141b8b751d24630b6"},{"vbpl_id":"132957","so_ky_hieu":"24/2018/QH14","node_id":"e6fae3ce-3757-514f-bddb-56efee61dfa4","node_label":"Điều 4","chunk_id":"e6fae3ce-3757-514f-bddb-56efee61dfa4","evidence_start":5370,"evidence_end":5590,"evidence_text":"Điều 4. Nguyên tắc bảo vệ an ninh mạng\n1. Tuân thủ Hiến pháp và pháp luật; bảo đảm lợi ích của Nhà nước, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.\n2. Đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, sự quả","evidence_sha256":"833a4445fc5f1aea0fe5098301fb1b378df647d820d57893abb0dee456a81529"}]}
+{
+  "cluster_id": "cluster_coarse_219",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xử lý vi phạm pháp luật về an ninh mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xử lý vi phạm pháp luật về an ninh mạng; văn bản nguồn: 24/2018/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "a0a34828-64f2-5bc3-afbd-f0be6128149b",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 1",
+      "span_start_char": 274,
+      "span_end_char": 469
+    },
+    {
+      "node_id": "c57165f9-e853-510d-89a6-0533c654cb45",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 3",
+      "span_start_char": 4462,
+      "span_end_char": 5370
+    },
+    {
+      "node_id": "e6fae3ce-3757-514f-bddb-56efee61dfa4",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 4",
+      "span_start_char": 5370,
+      "span_end_char": 6834
+    },
+    {
+      "node_id": "78202b8c-f239-516c-8fbd-8d6189d891e2",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 6",
+      "span_start_char": 8317,
+      "span_end_char": 8580
+    },
+    {
+      "node_id": "61323231-d75d-54b6-9511-4bda982bf7f1",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 9",
+      "span_start_char": 12485,
+      "span_end_char": 12775
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "a0a34828-64f2-5bc3-afbd-f0be6128149b",
+      "node_label": "Điều 1",
+      "chunk_id": "a0a34828-64f2-5bc3-afbd-f0be6128149b",
+      "evidence_start": 274,
+      "evidence_end": 494,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định về hoạt động bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội trên không gian mạng; trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan.\nĐiều 2. Giải thích từ ngữ",
+      "evidence_sha256": "504a945f802be5ef18379c333f2e979c09f074d95df7d3dfe86eda18dfeabc4c"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "c57165f9-e853-510d-89a6-0533c654cb45",
+      "node_label": "Điều 3",
+      "chunk_id": "c57165f9-e853-510d-89a6-0533c654cb45",
+      "evidence_start": 4462,
+      "evidence_end": 4682,
+      "evidence_text": "Điều 3. Chính sách của Nhà nước về an ninh mạng\n1. Ưu tiên bảo vệ an ninh mạng trong quốc phòng, an ninh, phát triển kinh tế - xã hội, khoa học, công nghệ và đối ngoại.\n2. Xây dựng không gian mạng lành mạnh, không gây ph",
+      "evidence_sha256": "12ed7eb7c351655cfbc62b99c5138a5d4210d5397d53c63141b8b751d24630b6"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "e6fae3ce-3757-514f-bddb-56efee61dfa4",
+      "node_label": "Điều 4",
+      "chunk_id": "e6fae3ce-3757-514f-bddb-56efee61dfa4",
+      "evidence_start": 5370,
+      "evidence_end": 5590,
+      "evidence_text": "Điều 4. Nguyên tắc bảo vệ an ninh mạng\n1. Tuân thủ Hiến pháp và pháp luật; bảo đảm lợi ích của Nhà nước, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.\n2. Đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, sự quả",
+      "evidence_sha256": "833a4445fc5f1aea0fe5098301fb1b378df647d820d57893abb0dee456a81529"
+    }
+  ],
+  "source_topic_name": "an ninh mạng · Điều 1",
+  "topic_keywords": [
+    "Xử lý vi phạm pháp luật về an ninh mạng",
+    "an ninh mạng · Điều 1"
+  ]
+}

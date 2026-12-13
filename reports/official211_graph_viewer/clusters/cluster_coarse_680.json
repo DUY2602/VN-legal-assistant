@@ -1,1 +1,54 @@
-{"cluster_id":"cluster_coarse_680","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 04/2010/TT-BKHCN Hướng dẫn thực hiện một số điều của Nghị định số 49/2009/NĐ-CP ngày 21 tháng 5 năm 2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ — Nội dung cùng văn bản · Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":1,"member_articles":[{"node_id":"2b7ec033-aca2-5bcc-a6c7-7940e7b578ac","vbpl_id":"25484","so_ky_hieu":"04/2010/TT-BKHCN","label":"Mục III","span_start_char":12731,"span_end_char":13813}],"key_entities":[{"entity_id":"6a1918fa-1445-53ab-a6a6-9588733ff1d3","canonical_name":"Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công","entity_type":"condition","count_in_cluster":1},{"entity_id":"6cee6e5f-019f-56fa-a23f-b7d803fab683","canonical_name":"trong thời hạn 10 ngày làm việc kể từ ngày lập biên bản, chuyển biên bả","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25484","so_ky_hieu":"04/2010/TT-BKHCN","node_id":"2b7ec033-aca2-5bcc-a6c7-7940e7b578ac","node_label":"Mục III","chunk_id":"6bc0e2b0-88d0-52e5-8f83-fd80cd22fe36","evidence_start":12142,"evidence_end":12177,"evidence_text":"quy định tại điểm e khoản 2 Điều 14","evidence_sha256":"786bc62e80ff52a3269afce0cd66319a61fda1360c437945d619fb4dc6febeb2"}]}
+{
+  "cluster_id": "cluster_coarse_680",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Iii. thẩm quyền và thủ tục xử phạt vi phạm hành chính",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: III. THẨM QUYỀN VÀ THỦ TỤC XỬ PHẠT VI PHẠM HÀNH CHÍNH; thuộc văn bản về Thực hiện một số điều của nghị định số 49/2009/NĐ-CP ngày 21 tháng 5 năm… (04/2010/TT-BKHCN).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "2b7ec033-aca2-5bcc-a6c7-7940e7b578ac",
+      "vbpl_id": "25484",
+      "so_ky_hieu": "04/2010/TT-BKHCN",
+      "label": "Mục III",
+      "span_start_char": 12731,
+      "span_end_char": 13813
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "6a1918fa-1445-53ab-a6a6-9588733ff1d3",
+      "canonical_name": "Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6cee6e5f-019f-56fa-a23f-b7d803fab683",
+      "canonical_name": "trong thời hạn 10 ngày làm việc kể từ ngày lập biên bản, chuyển biên bả",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25484",
+      "so_ky_hieu": "04/2010/TT-BKHCN",
+      "node_id": "2b7ec033-aca2-5bcc-a6c7-7940e7b578ac",
+      "node_label": "Mục III",
+      "chunk_id": "6bc0e2b0-88d0-52e5-8f83-fd80cd22fe36",
+      "evidence_start": 12142,
+      "evidence_end": 12177,
+      "evidence_text": "quy định tại điểm e khoản 2 Điều 14",
+      "evidence_sha256": "786bc62e80ff52a3269afce0cd66319a61fda1360c437945d619fb4dc6febeb2"
+    }
+  ],
+  "source_topic_name": "Thông tư số 04/2010/TT-BKHCN Hướng dẫn thực hiện một số điều của Nghị định số 49/2009/NĐ-CP ngày 21 tháng 5 năm 2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ — Nội dung cùng văn bản · Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công",
+  "topic_keywords": [
+    "Iii. thẩm quyền và thủ tục xử phạt vi phạm hành chính",
+    "Thông tư số 04/2010/TT-BKHCN Hướng dẫn thực hiện một số điều của Nghị định số 49/2009/NĐ-CP ngày 21 tháng 5 năm 2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ — Nội dung cùng văn bản · Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công",
+    "Trong trường hợp những người quy định tại các Điều 17 và 18 Nghị định 49 đang thi hành công",
+    "trong thời hạn 10 ngày làm việc kể từ ngày lập biên bản, chuyển biên bả"
+  ]
+}

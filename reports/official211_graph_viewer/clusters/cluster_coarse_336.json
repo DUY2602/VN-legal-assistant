@@ -1,1 +1,77 @@
-{"cluster_id":"cluster_coarse_336","level":"shelf","parent_cluster_id":null,"topic_name":"Nghị định số 63/2011/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":3,"member_articles":[{"node_id":"d85cd303-86b1-5e9b-97ef-b255ee3a9e44","vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","label":"Điều 1","span_start_char":415,"span_end_char":998},{"node_id":"800bb158-efa5-5be3-8aaf-9f3610fba7b2","vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","label":"Điều 3","span_start_char":2269,"span_end_char":2655},{"node_id":"1b3dd3dd-b936-56e9-af62-b2c1b85c5db5","vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","label":"Điều 5","span_start_char":4117,"span_end_char":4472}],"key_entities":[],"summary_points":[{"vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","node_id":"d85cd303-86b1-5e9b-97ef-b255ee3a9e44","node_label":"Điều 1","chunk_id":"d85cd303-86b1-5e9b-97ef-b255ee3a9e44","evidence_start":415,"evidence_end":635,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại về quản lý nhà nước về trọng tài; thủ tục đăng ký hoạt động, chấm dứt hoạt động, thu hồi Giấy phé","evidence_sha256":"f5a868cb009e5fd99251d34c3c3d80dbe2901259eea023c2259a97fa1eab6ad3"},{"vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","node_id":"800bb158-efa5-5be3-8aaf-9f3610fba7b2","node_label":"Điều 3","chunk_id":"800bb158-efa5-5be3-8aaf-9f3610fba7b2","evidence_start":2269,"evidence_end":2489,"evidence_text":"Điều 3. Nhiệm vụ của Bộ Tài chính\nBộ Tài chính hướng dẫn về việc thu, quản lý, sử dụng lệ phí cấp Giấy phép, thay đổi nội dung Giấy phép, Giấy đăng ký hoạt động của Trung tâm trọng tài, Giấy đăng ký hoạt động Chi nhánh c","evidence_sha256":"21f8cc017ffed45ab5d7dbd5e4507bd4e5dcd4b06dc1290d490a56e3faea98b5"},{"vbpl_id":"26687","so_ky_hieu":"63/2011/NĐ-CP","node_id":"1b3dd3dd-b936-56e9-af62-b2c1b85c5db5","node_label":"Điều 5","chunk_id":"1b3dd3dd-b936-56e9-af62-b2c1b85c5db5","evidence_start":4117,"evidence_end":4337,"evidence_text":"Điều 5. Cách thức nộp hồ sơ\nHồ sơ xin cấp mới, cấp lại, thay đổi nội dung Giấy phép thành lập, Giấy đăng ký hoạt động, hồ sơ chấm dứt hoạt động của Trung tâm trọng tài, Chi nhánh Trung tâm trọng tài, Chi nhánh, Văn phòng","evidence_sha256":"fddf7c671cdbbdbee3a55989656feba0eaa7c49b01c6697acbaae46d01d76157"}]}
+{
+  "cluster_id": "cluster_coarse_336",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nhiệm vụ của bộ tài chính",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Nhiệm vụ của Bộ Tài chính; thuộc văn bản về Một số điều của luật trọng tài thương mại (63/2011/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "d85cd303-86b1-5e9b-97ef-b255ee3a9e44",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 415,
+      "span_end_char": 998
+    },
+    {
+      "node_id": "800bb158-efa5-5be3-8aaf-9f3610fba7b2",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 2269,
+      "span_end_char": 2655
+    },
+    {
+      "node_id": "1b3dd3dd-b936-56e9-af62-b2c1b85c5db5",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 4117,
+      "span_end_char": 4472
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "d85cd303-86b1-5e9b-97ef-b255ee3a9e44",
+      "node_label": "Điều 1",
+      "chunk_id": "d85cd303-86b1-5e9b-97ef-b255ee3a9e44",
+      "evidence_start": 415,
+      "evidence_end": 635,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại về quản lý nhà nước về trọng tài; thủ tục đăng ký hoạt động, chấm dứt hoạt động, thu hồi Giấy phé",
+      "evidence_sha256": "f5a868cb009e5fd99251d34c3c3d80dbe2901259eea023c2259a97fa1eab6ad3"
+    },
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "800bb158-efa5-5be3-8aaf-9f3610fba7b2",
+      "node_label": "Điều 3",
+      "chunk_id": "800bb158-efa5-5be3-8aaf-9f3610fba7b2",
+      "evidence_start": 2269,
+      "evidence_end": 2489,
+      "evidence_text": "Điều 3. Nhiệm vụ của Bộ Tài chính\nBộ Tài chính hướng dẫn về việc thu, quản lý, sử dụng lệ phí cấp Giấy phép, thay đổi nội dung Giấy phép, Giấy đăng ký hoạt động của Trung tâm trọng tài, Giấy đăng ký hoạt động Chi nhánh c",
+      "evidence_sha256": "21f8cc017ffed45ab5d7dbd5e4507bd4e5dcd4b06dc1290d490a56e3faea98b5"
+    },
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "1b3dd3dd-b936-56e9-af62-b2c1b85c5db5",
+      "node_label": "Điều 5",
+      "chunk_id": "1b3dd3dd-b936-56e9-af62-b2c1b85c5db5",
+      "evidence_start": 4117,
+      "evidence_end": 4337,
+      "evidence_text": "Điều 5. Cách thức nộp hồ sơ\nHồ sơ xin cấp mới, cấp lại, thay đổi nội dung Giấy phép thành lập, Giấy đăng ký hoạt động, hồ sơ chấm dứt hoạt động của Trung tâm trọng tài, Chi nhánh Trung tâm trọng tài, Chi nhánh, Văn phòng",
+      "evidence_sha256": "fddf7c671cdbbdbee3a55989656feba0eaa7c49b01c6697acbaae46d01d76157"
+    }
+  ],
+  "source_topic_name": "Nghị định số 63/2011/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại — Chương I · Điều 1",
+  "topic_keywords": [
+    "Nhiệm vụ của bộ tài chính",
+    "Nghị định số 63/2011/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Trọng tài thương mại — Chương I · Điều 1"
+  ]
+}

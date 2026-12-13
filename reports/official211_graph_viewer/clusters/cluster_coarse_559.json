@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_559","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"địa chỉ của · trừ trường hợp hướng dẫn tại khoản 3 Điều này","naming_reason":"Cụm từ ‘địa chỉ của’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘trừ trường hợp hướng dẫn tại khoản 3 Điều này’ lấy từ thực thể phổ biến.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":2,"member_articles":[{"node_id":"f003842c-40ca-571f-9ba5-080c93bbed14","vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","label":"Điều 5","span_start_char":6244,"span_end_char":8920},{"node_id":"a21b4686-5dbc-578a-98b4-104224bbfeb2","vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","label":"Điều 6","span_start_char":8920,"span_end_char":13787}],"key_entities":[{"entity_id":"2f371a72-3658-5a29-82a2-b6a45b23d46d","canonical_name":"có quyền lợi, nghĩa vụ liên quan","entity_type":"right","count_in_cluster":5},{"entity_id":"545f896f-d2a8-5656-b03e-7e1b369317c4","canonical_name":"trừ trường hợp hướng dẫn tại khoản 3 Điều này","entity_type":"condition","count_in_cluster":2},{"entity_id":"254b163d-af39-53e4-bace-88c711c2c6a3","canonical_name":"có quyền lợi, nghĩa vụ liên quan cho Tòa án theo đúng quy định của pháp luật và hướn","entity_type":"right","count_in_cluster":1},{"entity_id":"47c91de6-65da-5f0e-8171-32fd364c6c4e","canonical_name":"có quyền lợi, nghĩa vụ liên quan là công dân Việt Nam, người Việt Nam định cư ở nước","entity_type":"right","count_in_cluster":1},{"entity_id":"817a8f8a-b242-5f30-abcd-85db74bd8dcc","canonical_name":"có quyền lợi, nghĩa vụ liên quan là cơ quan, tổ chức có quốc tịch Việt Nam thì địa c","entity_type":"right","count_in_cluster":1},{"entity_id":"66edeaf0-6d2f-5744-ac12-fd4e3e3d0232","canonical_name":"có quyền lợi, nghĩa vụ liên quan là người nước ngoài đang cư trú tại Việt Nam thì nơ","entity_type":"right","count_in_cluster":1}],"summary_points":[{"vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","node_id":"a21b4686-5dbc-578a-98b4-104224bbfeb2","node_label":"Điều 6","chunk_id":"6272f94d-a68c-5db9-a06a-0067f378684f","evidence_start":10124,"evidence_end":10157,"evidence_text":"theo quy định tại khoản 3 Điều 40","evidence_sha256":"5f8d4a59a5ff1dfc0dcb4af3f93d6b953ac8be666fb7f90c1569b216811177f1"},{"vbpl_id":"121554","so_ky_hieu":"04/2017/NQ-HĐTP","node_id":"f003842c-40ca-571f-9ba5-080c93bbed14","node_label":"Điều 5","chunk_id":"f3ad1b91-e4fd-5cd0-a05e-a6d3fe224851","evidence_start":6403,"evidence_end":6439,"evidence_text":"quy định tại điểm e khoản 1 Điều 192","evidence_sha256":"44333a9738a611e238bd9f2f1dd0f3fc567ef629ea4f10ff5e46e8e498025ff5"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_559",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Về địa chỉ của người bị kiện, người có quyền lợi, nghĩa vụ liên quan",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Về địa chỉ của người bị kiện, người có quyền lợi, nghĩa vụ liên quan; văn bản nguồn: 04/2017/NQ-HĐTP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f003842c-40ca-571f-9ba5-080c93bbed14",
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "label": "Điều 5",
+      "span_start_char": 6244,
+      "span_end_char": 8920
+    },
+    {
+      "node_id": "a21b4686-5dbc-578a-98b4-104224bbfeb2",
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "label": "Điều 6",
+      "span_start_char": 8920,
+      "span_end_char": 13787
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2f371a72-3658-5a29-82a2-b6a45b23d46d",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan",
+      "entity_type": "right",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "545f896f-d2a8-5656-b03e-7e1b369317c4",
+      "canonical_name": "trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "254b163d-af39-53e4-bace-88c711c2c6a3",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan cho Tòa án theo đúng quy định của pháp luật và hướn",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "47c91de6-65da-5f0e-8171-32fd364c6c4e",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan là công dân Việt Nam, người Việt Nam định cư ở nước",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "817a8f8a-b242-5f30-abcd-85db74bd8dcc",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan là cơ quan, tổ chức có quốc tịch Việt Nam thì địa c",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "66edeaf0-6d2f-5744-ac12-fd4e3e3d0232",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan là người nước ngoài đang cư trú tại Việt Nam thì nơ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "node_id": "a21b4686-5dbc-578a-98b4-104224bbfeb2",
+      "node_label": "Điều 6",
+      "chunk_id": "6272f94d-a68c-5db9-a06a-0067f378684f",
+      "evidence_start": 10124,
+      "evidence_end": 10157,
+      "evidence_text": "theo quy định tại khoản 3 Điều 40",
+      "evidence_sha256": "5f8d4a59a5ff1dfc0dcb4af3f93d6b953ac8be666fb7f90c1569b216811177f1"
+    },
+    {
+      "vbpl_id": "121554",
+      "so_ky_hieu": "04/2017/NQ-HĐTP",
+      "node_id": "f003842c-40ca-571f-9ba5-080c93bbed14",
+      "node_label": "Điều 5",
+      "chunk_id": "f3ad1b91-e4fd-5cd0-a05e-a6d3fe224851",
+      "evidence_start": 6403,
+      "evidence_end": 6439,
+      "evidence_text": "quy định tại điểm e khoản 1 Điều 192",
+      "evidence_sha256": "44333a9738a611e238bd9f2f1dd0f3fc567ef629ea4f10ff5e46e8e498025ff5"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "địa chỉ của · trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+  "topic_keywords": [
+    "Về địa chỉ của người bị kiện, người có quyền lợi, nghĩa vụ liên quan",
+    "địa chỉ của · trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+    "có quyền lợi, nghĩa vụ liên quan",
+    "trừ trường hợp hướng dẫn tại khoản 3 Điều này",
+    "có quyền lợi, nghĩa vụ liên quan cho Tòa án theo đúng quy định của pháp luật và hướn",
+    "có quyền lợi, nghĩa vụ liên quan là công dân Việt Nam, người Việt Nam định cư ở nước",
+    "có quyền lợi, nghĩa vụ liên quan là cơ quan, tổ chức có quốc tịch Việt Nam thì địa c",
+    "có quyền lợi, nghĩa vụ liên quan là người nước ngoài đang cư trú tại Việt Nam thì nơ"
+  ]
+}

@@ -1,1 +1,109 @@
-{"cluster_id":"cluster_coarse_138","level":"shelf","parent_cluster_id":null,"topic_name":"nghệ thông tin · Điều 38","naming_reason":"Cụm từ ‘nghệ thông tin’ lặp trong tiêu đề Điều của 4 thành viên. Display label disambiguated with member evidence: Điều 38.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":7,"member_articles":[{"node_id":"e5a080c4-6e23-5429-a60b-d11573092cc5","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 38","span_start_char":34216,"span_end_char":34935},{"node_id":"bd18284d-b437-5277-b47a-1b36ffb07e60","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 39","span_start_char":34935,"span_end_char":35462},{"node_id":"c6f683c5-5662-5304-a794-5830662ec04c","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 41","span_start_char":36227,"span_end_char":37643},{"node_id":"cf595c5b-3ca3-59b8-b3d7-ca6e301da4a2","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 43","span_start_char":38428,"span_end_char":38757},{"node_id":"e1833c50-d6e0-57a0-a3b7-e87cce42dd7e","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 44","span_start_char":38757,"span_end_char":39059},{"node_id":"54bb6be8-5a32-5fe4-9c9c-c294e59c2e0f","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 45","span_start_char":39059,"span_end_char":39640},{"node_id":"900a8625-986c-5546-8524-297d79d366a8","vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","label":"Điều 53","span_start_char":45364,"span_end_char":45618}],"key_entities":[],"summary_points":[{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"e5a080c4-6e23-5429-a60b-d11573092cc5","node_label":"Điều 38","chunk_id":"e5a080c4-6e23-5429-a60b-d11573092cc5","evidence_start":34216,"evidence_end":34436,"evidence_text":"Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin\n1. Nhà nước khuyến khích tổ chức, cá nhân nghiên cứu - phát triển công\nnghệ, sản phẩm công nghệ thông tin nhằm phát triển kinh tế - xã hội, bảo đảm\nquốc p","evidence_sha256":"0b579681d901e2c19395d80bb56175faf6628bde6315d17419965fb24a8a3351"},{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"bd18284d-b437-5277-b47a-1b36ffb07e60","node_label":"Điều 39","chunk_id":"bd18284d-b437-5277-b47a-1b36ffb07e60","evidence_start":34935,"evidence_end":35155,"evidence_text":"Điều 39. Cơ sở vật chất, kỹ thuật phục vụ cho hoạt động nghiên cứu -\nphát triển công nghệ thông tin\nNhà nước huy động các nguồn vốn để đầu tư xây dựng cơ sở vật chất, kỹ\nthuật của các tổ chức nghiên cứu - phát triển công","evidence_sha256":"12916d18ceb3c0e3c085d0d40baaef2450a10c210870075d43de7ff141e52d64"},{"vbpl_id":"165770","so_ky_hieu":"39/VBHN-VPQH","node_id":"c6f683c5-5662-5304-a794-5830662ec04c","node_label":"Điều 41","chunk_id":"c6f683c5-5662-5304-a794-5830662ec04c","evidence_start":36227,"evidence_end":36447,"evidence_text":"Điều 41. Tiêu chuẩn, chất lượng trong hoạt động ứng dụng và phát triển\ncông nghệ thông tin\n1. Việc quản lý tiêu chuẩn, chất lượng sản phẩm, dịch vụ công nghệ thông\ntin được thực hiện theo quy định của pháp luật về tiêu c","evidence_sha256":"765c2120c0c721026972945f4f8e05087694743ace4757a02611f06811960c2c"}]}
+{
+  "cluster_id": "cluster_coarse_138",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sử dụng nhân lực công nghệ thông tin",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Sử dụng nhân lực công nghệ thông tin; văn bản nguồn: 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "e5a080c4-6e23-5429-a60b-d11573092cc5",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 38",
+      "span_start_char": 34216,
+      "span_end_char": 34935
+    },
+    {
+      "node_id": "bd18284d-b437-5277-b47a-1b36ffb07e60",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 39",
+      "span_start_char": 34935,
+      "span_end_char": 35462
+    },
+    {
+      "node_id": "c6f683c5-5662-5304-a794-5830662ec04c",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 41",
+      "span_start_char": 36227,
+      "span_end_char": 37643
+    },
+    {
+      "node_id": "cf595c5b-3ca3-59b8-b3d7-ca6e301da4a2",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 43",
+      "span_start_char": 38428,
+      "span_end_char": 38757
+    },
+    {
+      "node_id": "e1833c50-d6e0-57a0-a3b7-e87cce42dd7e",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 44",
+      "span_start_char": 38757,
+      "span_end_char": 39059
+    },
+    {
+      "node_id": "54bb6be8-5a32-5fe4-9c9c-c294e59c2e0f",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 45",
+      "span_start_char": 39059,
+      "span_end_char": 39640
+    },
+    {
+      "node_id": "900a8625-986c-5546-8524-297d79d366a8",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 53",
+      "span_start_char": 45364,
+      "span_end_char": 45618
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "e5a080c4-6e23-5429-a60b-d11573092cc5",
+      "node_label": "Điều 38",
+      "chunk_id": "e5a080c4-6e23-5429-a60b-d11573092cc5",
+      "evidence_start": 34216,
+      "evidence_end": 34436,
+      "evidence_text": "Điều 38. Khuyến khích nghiên cứu - phát triển công nghệ thông tin\n1. Nhà nước khuyến khích tổ chức, cá nhân nghiên cứu - phát triển công\nnghệ, sản phẩm công nghệ thông tin nhằm phát triển kinh tế - xã hội, bảo đảm\nquốc p",
+      "evidence_sha256": "0b579681d901e2c19395d80bb56175faf6628bde6315d17419965fb24a8a3351"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "bd18284d-b437-5277-b47a-1b36ffb07e60",
+      "node_label": "Điều 39",
+      "chunk_id": "bd18284d-b437-5277-b47a-1b36ffb07e60",
+      "evidence_start": 34935,
+      "evidence_end": 35155,
+      "evidence_text": "Điều 39. Cơ sở vật chất, kỹ thuật phục vụ cho hoạt động nghiên cứu -\nphát triển công nghệ thông tin\nNhà nước huy động các nguồn vốn để đầu tư xây dựng cơ sở vật chất, kỹ\nthuật của các tổ chức nghiên cứu - phát triển công",
+      "evidence_sha256": "12916d18ceb3c0e3c085d0d40baaef2450a10c210870075d43de7ff141e52d64"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "c6f683c5-5662-5304-a794-5830662ec04c",
+      "node_label": "Điều 41",
+      "chunk_id": "c6f683c5-5662-5304-a794-5830662ec04c",
+      "evidence_start": 36227,
+      "evidence_end": 36447,
+      "evidence_text": "Điều 41. Tiêu chuẩn, chất lượng trong hoạt động ứng dụng và phát triển\ncông nghệ thông tin\n1. Việc quản lý tiêu chuẩn, chất lượng sản phẩm, dịch vụ công nghệ thông\ntin được thực hiện theo quy định của pháp luật về tiêu c",
+      "evidence_sha256": "765c2120c0c721026972945f4f8e05087694743ace4757a02611f06811960c2c"
+    }
+  ],
+  "source_topic_name": "nghệ thông tin · Điều 38",
+  "topic_keywords": [
+    "Sử dụng nhân lực công nghệ thông tin",
+    "nghệ thông tin · Điều 38"
+  ]
+}

@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_488","level":"shelf","parent_cluster_id":null,"topic_name":"Thông tư số 12/2025/TT-BKHCN Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước — Chương I · Điều 1","naming_reason":"Dựa trên tiêu đề văn bản và cấu trúc chương/phần gốc; cụm không có thực thể nổi trội. Display label disambiguated with member evidence: Điều 1.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b","vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","label":"Điều 1","span_start_char":1073,"span_end_char":1654},{"node_id":"bd564356-e61f-5086-b6cf-1af8201c947d","vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","label":"Điều 14","span_start_char":17632,"span_end_char":18111}],"key_entities":[],"summary_points":[{"vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","node_id":"f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b","node_label":"Điều 1","chunk_id":"f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b","evidence_start":1073,"evidence_end":1293,"evidence_text":"Điều 1. Phạm vi điều chỉnh\nThông tư này quy định về việc thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước theo khoản 4 Điều 18 Nghị định số 137/2","evidence_sha256":"42e61e3e3d24cd3e5db8a6c0fab16453903ad1385b29e95835295b8c6218f9a9"},{"vbpl_id":"179572","so_ky_hieu":"12/2025/TT-BKHCN","node_id":"bd564356-e61f-5086-b6cf-1af8201c947d","node_label":"Điều 14","chunk_id":"bd564356-e61f-5086-b6cf-1af8201c947d","evidence_start":17632,"evidence_end":17852,"evidence_text":"Điều 14. Điều khoản chuyển tiếp\nTrong thời hạn 01 năm kể từ ngày Thông tư này có hiệu lực, các bộ, ngành, địa phương và các đơn vị liên quan có trách nhiệm rà soát, xây dựng, điều chỉnh, mở rộng hoặc nâng cấp các hệ thốn","evidence_sha256":"7e4cfde149d8acbcd46a9863a46b4a31ecc4bb4962ae1eaaaed82ddf8856c6f4"}]}
+{
+  "cluster_id": "cluster_coarse_488",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý…",
+  "naming_reason": "Rút từ tên văn bản nguồn: Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý… (12/2025/TT-BKHCN).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b",
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1073,
+      "span_end_char": 1654
+    },
+    {
+      "node_id": "bd564356-e61f-5086-b6cf-1af8201c947d",
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "label": "Điều 14",
+      "span_start_char": 17632,
+      "span_end_char": 18111
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "node_id": "f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b",
+      "node_label": "Điều 1",
+      "chunk_id": "f3af4702-d1c2-5d7f-9731-bc4a0ba34b2b",
+      "evidence_start": 1073,
+      "evidence_end": 1293,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định về việc thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước theo khoản 4 Điều 18 Nghị định số 137/2",
+      "evidence_sha256": "42e61e3e3d24cd3e5db8a6c0fab16453903ad1385b29e95835295b8c6218f9a9"
+    },
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "node_id": "bd564356-e61f-5086-b6cf-1af8201c947d",
+      "node_label": "Điều 14",
+      "chunk_id": "bd564356-e61f-5086-b6cf-1af8201c947d",
+      "evidence_start": 17632,
+      "evidence_end": 17852,
+      "evidence_text": "Điều 14. Điều khoản chuyển tiếp\nTrong thời hạn 01 năm kể từ ngày Thông tư này có hiệu lực, các bộ, ngành, địa phương và các đơn vị liên quan có trách nhiệm rà soát, xây dựng, điều chỉnh, mở rộng hoặc nâng cấp các hệ thốn",
+      "evidence_sha256": "7e4cfde149d8acbcd46a9863a46b4a31ecc4bb4962ae1eaaaed82ddf8856c6f4"
+    }
+  ],
+  "source_topic_name": "Thông tư số 12/2025/TT-BKHCN Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước — Chương I · Điều 1",
+  "topic_keywords": [
+    "Thiết lập, vận hành hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý…",
+    "Thông tư số 12/2025/TT-BKHCN Quy định về thiết lập, vận hành Hệ thống tiếp nhận, tổng hợp dữ liệu phục vụ quản lý nhà nước về giao dịch điện tử của cơ quan nhà nước — Chương I · Điều 1"
+  ]
+}

@@ -1,1 +1,109 @@
-{"cluster_id":"cluster_coarse_139","level":"shelf","parent_cluster_id":null,"topic_name":"chữ ký số · Điều 7","naming_reason":"Cụm từ ‘chữ ký số’ lặp trong tiêu đề Điều của 8 thành viên. Display label disambiguated with member evidence: Điều 7.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":7,"member_articles":[{"node_id":"e198c3af-4d7a-55f2-8873-e4d98f114b42","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 7","span_start_char":6328,"span_end_char":6795},{"node_id":"bdfa1077-c334-5615-a97b-dff1b24286ce","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 9","span_start_char":7544,"span_end_char":8371},{"node_id":"632b0ffd-8986-524e-92cb-baa92820fd60","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 12","span_start_char":11400,"span_end_char":11707},{"node_id":"5b55cc33-3bc1-5098-9345-f70fed6285b5","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 14","span_start_char":12547,"span_end_char":13056},{"node_id":"e708067e-6fef-5680-8994-5a24d1ab7aaa","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 18","span_start_char":16063,"span_end_char":17380},{"node_id":"a7ae1a45-28dd-5b73-8c7c-12cd7c6bd41f","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 21","span_start_char":19886,"span_end_char":20426},{"node_id":"c4181aa8-1b92-5608-8e50-13b6d350f0f4","vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","label":"Điều 22","span_start_char":20426,"span_end_char":21735}],"key_entities":[],"summary_points":[{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"bdfa1077-c334-5615-a97b-dff1b24286ce","node_label":"Điều 9","chunk_id":"e6110ac9-1084-5825-8861-acfae589451a","evidence_start":8137,"evidence_end":8162,"evidence_text":"theo quy định tại Điều 23","evidence_sha256":"0bfb18897eee94c5f94969adcddf91bcf71fea9e55a1e4a8279557fa1b78c53b"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"e708067e-6fef-5680-8994-5a24d1ab7aaa","node_label":"Điều 18","chunk_id":"b236b09c-d46d-5674-8a1a-1c4129e6f9a4","evidence_start":16636,"evidence_end":16721,"evidence_text":".\n3. Trường hợp thuê bao là cá nhân nghỉ hưu, thôi việc, chuyển cơ quan khác, từ trần","evidence_sha256":"357ee3362c58ce3c025b94c416597e8a64ba2852737e453271dabde88d87c251"},{"vbpl_id":"168208","so_ky_hieu":"68/2024/NĐ-CP","node_id":"e198c3af-4d7a-55f2-8873-e4d98f114b42","node_label":"Điều 7","chunk_id":"e198c3af-4d7a-55f2-8873-e4d98f114b42","evidence_start":6328,"evidence_end":6548,"evidence_text":"Điều 7. Nội dung chứng thư chữ ký số chuyên dùng công vụ\n1. Tên của Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ.\n2. Tên của thuê bao.\n3. Số hiệu chứng thư chữ ký số chuyên dùng công vụ.\n4. Thời gian","evidence_sha256":"bd349e06810c1264e3effc16734091f97fa334ca5c382208e7d8da8c26c2d105"}]}
+{
+  "cluster_id": "cluster_coarse_139",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nội dung chứng thư chữ ký số chuyên dùng công vụ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nội dung chứng thư chữ ký số chuyên dùng công vụ; văn bản nguồn: 68/2024/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "e198c3af-4d7a-55f2-8873-e4d98f114b42",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 6328,
+      "span_end_char": 6795
+    },
+    {
+      "node_id": "bdfa1077-c334-5615-a97b-dff1b24286ce",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 7544,
+      "span_end_char": 8371
+    },
+    {
+      "node_id": "632b0ffd-8986-524e-92cb-baa92820fd60",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 11400,
+      "span_end_char": 11707
+    },
+    {
+      "node_id": "5b55cc33-3bc1-5098-9345-f70fed6285b5",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 12547,
+      "span_end_char": 13056
+    },
+    {
+      "node_id": "e708067e-6fef-5680-8994-5a24d1ab7aaa",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 16063,
+      "span_end_char": 17380
+    },
+    {
+      "node_id": "a7ae1a45-28dd-5b73-8c7c-12cd7c6bd41f",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 19886,
+      "span_end_char": 20426
+    },
+    {
+      "node_id": "c4181aa8-1b92-5608-8e50-13b6d350f0f4",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 20426,
+      "span_end_char": 21735
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "bdfa1077-c334-5615-a97b-dff1b24286ce",
+      "node_label": "Điều 9",
+      "chunk_id": "e6110ac9-1084-5825-8861-acfae589451a",
+      "evidence_start": 8137,
+      "evidence_end": 8162,
+      "evidence_text": "theo quy định tại Điều 23",
+      "evidence_sha256": "0bfb18897eee94c5f94969adcddf91bcf71fea9e55a1e4a8279557fa1b78c53b"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "e708067e-6fef-5680-8994-5a24d1ab7aaa",
+      "node_label": "Điều 18",
+      "chunk_id": "b236b09c-d46d-5674-8a1a-1c4129e6f9a4",
+      "evidence_start": 16636,
+      "evidence_end": 16721,
+      "evidence_text": ".\n3. Trường hợp thuê bao là cá nhân nghỉ hưu, thôi việc, chuyển cơ quan khác, từ trần",
+      "evidence_sha256": "357ee3362c58ce3c025b94c416597e8a64ba2852737e453271dabde88d87c251"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "e198c3af-4d7a-55f2-8873-e4d98f114b42",
+      "node_label": "Điều 7",
+      "chunk_id": "e198c3af-4d7a-55f2-8873-e4d98f114b42",
+      "evidence_start": 6328,
+      "evidence_end": 6548,
+      "evidence_text": "Điều 7. Nội dung chứng thư chữ ký số chuyên dùng công vụ\n1. Tên của Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ.\n2. Tên của thuê bao.\n3. Số hiệu chứng thư chữ ký số chuyên dùng công vụ.\n4. Thời gian",
+      "evidence_sha256": "bd349e06810c1264e3effc16734091f97fa334ca5c382208e7d8da8c26c2d105"
+    }
+  ],
+  "source_topic_name": "chữ ký số · Điều 7",
+  "topic_keywords": [
+    "Nội dung chứng thư chữ ký số chuyên dùng công vụ",
+    "chữ ký số · Điều 7"
+  ]
+}

@@ -1,1 +1,58 @@
-{"cluster_id":"cluster_coarse_533","level":"shelf","parent_cluster_id":null,"topic_name":"khó khăn · Điều 45","naming_reason":"Cụm từ ‘khó khăn’ lặp trong tiêu đề Điều của 2 thành viên. Display label disambiguated with member evidence: Điều 45.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"86861714-9f5d-5e65-b571-443ef16dfe83","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 45","span_start_char":58332,"span_end_char":58563},{"node_id":"3a5b6a61-8ee4-5b1d-b608-ff786f76def9","vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","label":"Điều 49","span_start_char":61826,"span_end_char":62762}],"key_entities":[],"summary_points":[{"vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","node_id":"3a5b6a61-8ee4-5b1d-b608-ff786f76def9","node_label":"Điều 49","chunk_id":"47923282-ca45-5e8a-906d-e5eec86a80ca","evidence_start":61985,"evidence_end":62004,"evidence_text":"quy định tại Điều 9","evidence_sha256":"aa146556166718c0d036ece0c756a832b7b090f5e41656dc7fdd5007b4f329d1"},{"vbpl_id":"123514","so_ky_hieu":"07/2017/QH14","node_id":"86861714-9f5d-5e65-b571-443ef16dfe83","node_label":"Điều 45","chunk_id":"86861714-9f5d-5e65-b571-443ef16dfe83","evidence_start":58332,"evidence_end":58552,"evidence_text":"Điều 45. Các loại hình dịch vụ chuyển giao công nghệ\n1. Môi giới chuyển giao công nghệ.\n2. Tư vấn chuyển giao công nghệ.\n3. Đánh giá công nghệ.\n4. Thẩm định giá công nghệ.\n5. Giám định công nghệ.\n6. Xúc tiến chuyển giao ","evidence_sha256":"0e22b09d6c1e62e2e738a5041e57d8228afc85de4df86452b536f1663a1d61d2"}]}
+{
+  "cluster_id": "cluster_coarse_533",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có điều kiện kinh tế - xã hội khó khăn, đặc biệt khó khăn; văn bản nguồn: 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "86861714-9f5d-5e65-b571-443ef16dfe83",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 45",
+      "span_start_char": 58332,
+      "span_end_char": 58563
+    },
+    {
+      "node_id": "3a5b6a61-8ee4-5b1d-b608-ff786f76def9",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 49",
+      "span_start_char": 61826,
+      "span_end_char": 62762
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "3a5b6a61-8ee4-5b1d-b608-ff786f76def9",
+      "node_label": "Điều 49",
+      "chunk_id": "47923282-ca45-5e8a-906d-e5eec86a80ca",
+      "evidence_start": 61985,
+      "evidence_end": 62004,
+      "evidence_text": "quy định tại Điều 9",
+      "evidence_sha256": "aa146556166718c0d036ece0c756a832b7b090f5e41656dc7fdd5007b4f329d1"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "86861714-9f5d-5e65-b571-443ef16dfe83",
+      "node_label": "Điều 45",
+      "chunk_id": "86861714-9f5d-5e65-b571-443ef16dfe83",
+      "evidence_start": 58332,
+      "evidence_end": 58552,
+      "evidence_text": "Điều 45. Các loại hình dịch vụ chuyển giao công nghệ\n1. Môi giới chuyển giao công nghệ.\n2. Tư vấn chuyển giao công nghệ.\n3. Đánh giá công nghệ.\n4. Thẩm định giá công nghệ.\n5. Giám định công nghệ.\n6. Xúc tiến chuyển giao ",
+      "evidence_sha256": "0e22b09d6c1e62e2e738a5041e57d8228afc85de4df86452b536f1663a1d61d2"
+    }
+  ],
+  "source_topic_name": "khó khăn · Điều 45",
+  "topic_keywords": [
+    "Công nghệ khuyến khích chuyển giao cho vùng nông thôn, miền núi, hải đảo, địa bàn có…",
+    "khó khăn · Điều 45"
+  ]
+}

@@ -1,1 +1,81 @@
-{"cluster_id":"cluster_coarse_637","level":"compartment","parent_cluster_id":"parent_shelf_47","topic_name":"hình thức từ · dữ liệu","naming_reason":"Cụm từ ‘hình thức từ’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘dữ liệu’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"5a0962b4-d089-55cd-b0bd-5dfa43dcc7ec","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 4","span_start_char":2779,"span_end_char":4883},{"node_id":"5d62f453-e039-50f6-b436-c4fd566bbbaf","vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","label":"Điều 5","span_start_char":4883,"span_end_char":7528}],"key_entities":[{"entity_id":"076555e9-061a-51bb-912d-e02088c9fb3b","canonical_name":"dữ liệu","entity_type":"object","count_in_cluster":29},{"entity_id":"437c0873-a5b2-5e56-a86c-7917bafe684b","canonical_name":"Giao dịch điện tử","entity_type":"object","count_in_cluster":6},{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":1}],"summary_points":[{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"5d62f453-e039-50f6-b436-c4fd566bbbaf","node_label":"Điều 5","chunk_id":"543204c1-2804-5b37-8191-6503e1e91f87","evidence_start":5031,"evidence_end":5064,"evidence_text":"theo quy định tại khoản 2 Điều 12","evidence_sha256":"37be469d63ce7446984f22b3550422112d70c6422893930705ca34aaf437048d"},{"vbpl_id":"171147","so_ky_hieu":"137/2024/NĐ-CP","node_id":"5a0962b4-d089-55cd-b0bd-5dfa43dcc7ec","node_label":"Điều 4","chunk_id":"e063a2f7-9403-5812-b41b-f573bbc86415","evidence_start":2927,"evidence_end":2955,"evidence_text":"quy định tại khoản 1 Điều 12","evidence_sha256":"5dedb84d826f02a14f25759eeedd79c467597b23528ae7094a72d1ff23298034"}],"parent_shelf_name":"Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"}
+{
+  "cluster_id": "cluster_coarse_637",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Hình thức từ và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hình thức từ; dữ liệu. Văn bản nguồn: 137/2024/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "5a0962b4-d089-55cd-b0bd-5dfa43dcc7ec",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 2779,
+      "span_end_char": 4883
+    },
+    {
+      "node_id": "5d62f453-e039-50f6-b436-c4fd566bbbaf",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 4883,
+      "span_end_char": 7528
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 29
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "5d62f453-e039-50f6-b436-c4fd566bbbaf",
+      "node_label": "Điều 5",
+      "chunk_id": "543204c1-2804-5b37-8191-6503e1e91f87",
+      "evidence_start": 5031,
+      "evidence_end": 5064,
+      "evidence_text": "theo quy định tại khoản 2 Điều 12",
+      "evidence_sha256": "37be469d63ce7446984f22b3550422112d70c6422893930705ca34aaf437048d"
+    },
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "5a0962b4-d089-55cd-b0bd-5dfa43dcc7ec",
+      "node_label": "Điều 4",
+      "chunk_id": "e063a2f7-9403-5812-b41b-f573bbc86415",
+      "evidence_start": 2927,
+      "evidence_end": 2955,
+      "evidence_text": "quy định tại khoản 1 Điều 12",
+      "evidence_sha256": "5dedb84d826f02a14f25759eeedd79c467597b23528ae7094a72d1ff23298034"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "hình thức từ · dữ liệu",
+  "topic_keywords": [
+    "Hình thức từ và dữ liệu",
+    "hình thức từ · dữ liệu",
+    "dữ liệu",
+    "Giao dịch điện tử",
+    "CHÍNH PHỦ"
+  ]
+}

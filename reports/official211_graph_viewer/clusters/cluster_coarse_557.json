@@ -1,1 +1,102 @@
-{"cluster_id":"cluster_coarse_557","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"doanh nghiệp · Doanh nghiệp · Điều 2","naming_reason":"Cụm từ ‘doanh nghiệp’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘Doanh nghiệp’ lấy từ thực thể phổ biến. Duplicate display name resolved with member heading/identifier: Điều 2.","primary_zone":"1. Bản quyền / SHTT / phần mềm","related_zones":[],"member_count":2,"member_articles":[{"node_id":"1d1447d6-b050-54dc-9774-c06bce08aff9","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 2","span_start_char":1613,"span_end_char":2262},{"node_id":"e995f320-86cb-5c11-803f-adf046b382b0","vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","label":"Điều 3","span_start_char":2262,"span_end_char":2828}],"key_entities":[{"entity_id":"dd9e71c6-a4cc-5605-84da-c05c9a541d37","canonical_name":"Doanh nghiệp","entity_type":"subject","count_in_cluster":9},{"entity_id":"2411d7ea-9be1-535f-883b-4f0a3cef0650","canonical_name":"quyền sở hữu công nghiệp","entity_type":"object","count_in_cluster":4},{"entity_id":"96069436-ea6e-54b8-a0f9-afe92d9708c9","canonical_name":"Giấy chứng nhận đăng ký","entity_type":"object","count_in_cluster":2},{"entity_id":"baafcddc-2f0b-5472-9b0c-f745750ad3c2","canonical_name":"chỉ dẫn địa lý","entity_type":"object","count_in_cluster":1},{"entity_id":"9f11692e-069a-539c-841b-e2c49e52ee1e","canonical_name":"nhãn hiệu","entity_type":"object","count_in_cluster":1},{"entity_id":"f94fa4c2-19d2-5265-934f-706f7a24ddfb","canonical_name":"tên thương mại","entity_type":"object","count_in_cluster":1}],"summary_points":[{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"1d1447d6-b050-54dc-9774-c06bce08aff9","node_label":"Điều 2","chunk_id":"81e2e89f-54e1-51f9-97d6-40fb97496a88","evidence_start":1957,"evidence_end":2004,"evidence_text":"xử lý vi phạm trong lĩnh vực sở hữu công nghiệp","evidence_sha256":"2d75917d73442cc4e9b42fc308da32b0d90be082417388b5a93eefeee37c496b"},{"vbpl_id":"110813","so_ky_hieu":"05/2016/TTLT-BKHCN-BKHĐT","node_id":"e995f320-86cb-5c11-803f-adf046b382b0","node_label":"Điều 3","chunk_id":"1c15ba0d-32eb-5002-b5fb-14734af7d98e","evidence_start":2281,"evidence_end":2334,"evidence_text":"xử lý vi phạm và thực hiện việc thay đổi tên doanh ng","evidence_sha256":"aadb50cb37034b6ea305fcb67442dcee666427051d8a6e99bc72d5532bd21b45"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_557",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thẩm quyền xử lý vi phạm và thực hiện việc thay đổi tên doanh nghiệp, thu hồi giấy chứng…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thẩm quyền xử lý vi phạm và thực hiện việc thay đổi tên doanh nghiệp, thu hồi Giấy chứng nhận đăng ký doanh nghiệp; văn bản nguồn: 05/2016/TTLT-BKHCN-BKHĐT.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "1d1447d6-b050-54dc-9774-c06bce08aff9",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 2",
+      "span_start_char": 1613,
+      "span_end_char": 2262
+    },
+    {
+      "node_id": "e995f320-86cb-5c11-803f-adf046b382b0",
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "label": "Điều 3",
+      "span_start_char": 2262,
+      "span_end_char": 2828
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "baafcddc-2f0b-5472-9b0c-f745750ad3c2",
+      "canonical_name": "chỉ dẫn địa lý",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f94fa4c2-19d2-5265-934f-706f7a24ddfb",
+      "canonical_name": "tên thương mại",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "1d1447d6-b050-54dc-9774-c06bce08aff9",
+      "node_label": "Điều 2",
+      "chunk_id": "81e2e89f-54e1-51f9-97d6-40fb97496a88",
+      "evidence_start": 1957,
+      "evidence_end": 2004,
+      "evidence_text": "xử lý vi phạm trong lĩnh vực sở hữu công nghiệp",
+      "evidence_sha256": "2d75917d73442cc4e9b42fc308da32b0d90be082417388b5a93eefeee37c496b"
+    },
+    {
+      "vbpl_id": "110813",
+      "so_ky_hieu": "05/2016/TTLT-BKHCN-BKHĐT",
+      "node_id": "e995f320-86cb-5c11-803f-adf046b382b0",
+      "node_label": "Điều 3",
+      "chunk_id": "1c15ba0d-32eb-5002-b5fb-14734af7d98e",
+      "evidence_start": 2281,
+      "evidence_end": 2334,
+      "evidence_text": "xử lý vi phạm và thực hiện việc thay đổi tên doanh ng",
+      "evidence_sha256": "aadb50cb37034b6ea305fcb67442dcee666427051d8a6e99bc72d5532bd21b45"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "doanh nghiệp · Doanh nghiệp · Điều 2",
+  "topic_keywords": [
+    "Thẩm quyền xử lý vi phạm và thực hiện việc thay đổi tên doanh nghiệp, thu hồi giấy chứng…",
+    "doanh nghiệp · Doanh nghiệp · Điều 2",
+    "Doanh nghiệp",
+    "quyền sở hữu công nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "chỉ dẫn địa lý",
+    "nhãn hiệu",
+    "tên thương mại"
+  ]
+}

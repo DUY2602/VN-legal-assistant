@@ -1,1 +1,74 @@
-{"cluster_id":"cluster_coarse_575","level":"compartment","parent_cluster_id":"parent_shelf_10","topic_name":"đề cương và · CHÍNH PHỦ","naming_reason":"Cụm từ ‘đề cương và’ lặp trong tiêu đề Điều của 2 thành viên; nhãn phụ ‘CHÍNH PHỦ’ lấy từ thực thể phổ biến.","primary_zone":"3. Công nghệ / giao dịch điện tử / dữ liệu","related_zones":[],"member_count":2,"member_articles":[{"node_id":"5fcf0a1c-4f37-5d12-8a75-9d559355c15a","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 3","span_start_char":17858,"span_end_char":19764},{"node_id":"25cd1f7f-43ed-5f52-b018-c2b05fa4dbac","vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","label":"Mẫu số 5","span_start_char":22860,"span_end_char":25768}],"key_entities":[{"entity_id":"d1334731-4cd3-5f7b-adca-da1af6c305d9","canonical_name":"CHÍNH PHỦ","entity_type":"authority","count_in_cluster":6},{"entity_id":"1cff9e1b-4766-525b-9ab6-ef7400aba88b","canonical_name":"Bộ Thông tin và Truyền thông","entity_type":"authority","count_in_cluster":2}],"summary_points":[{"vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","node_id":"5fcf0a1c-4f37-5d12-8a75-9d559355c15a","node_label":"Mẫu số 3","chunk_id":"7806617b-1ffe-563f-a719-1adebf254be2","evidence_start":18166,"evidence_end":18205,"evidence_text":"Căn cứ Luật ngân sách nhà nước năm 2015","evidence_sha256":"206e03e1ee15ac4e41d074c1bffc81a5e41d8d93273653c9009467eece2d4419"},{"vbpl_id":"147148","so_ky_hieu":"03/2020/TT-BTTTT","node_id":"25cd1f7f-43ed-5f52-b018-c2b05fa4dbac","node_label":"Mẫu số 5","chunk_id":"8864a92e-a3a2-54da-b0be-6ea0c4c18475","evidence_start":23365,"evidence_end":23429,"evidence_text":"Căn cứ Luật Ngân sách nhà nước năm 2015 và các văn bản hướng dẫn","evidence_sha256":"20ba02717ee9a66508ced418b5b41b74b69a6cde9106f871ad13627f6e63dfcb"}],"parent_shelf_name":"Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"}
+{
+  "cluster_id": "cluster_coarse_575",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Đề cương và và cơ quan chủ quản",
+  "naming_reason": "Chủ đề đề cương và; tiêu đề thành viên: CƠ QUAN CHỦ QUẢN; văn bản nguồn 03/2020/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "5fcf0a1c-4f37-5d12-8a75-9d559355c15a",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 3",
+      "span_start_char": 17858,
+      "span_end_char": 19764
+    },
+    {
+      "node_id": "25cd1f7f-43ed-5f52-b018-c2b05fa4dbac",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Mẫu số 5",
+      "span_start_char": 22860,
+      "span_end_char": 25768
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "5fcf0a1c-4f37-5d12-8a75-9d559355c15a",
+      "node_label": "Mẫu số 3",
+      "chunk_id": "7806617b-1ffe-563f-a719-1adebf254be2",
+      "evidence_start": 18166,
+      "evidence_end": 18205,
+      "evidence_text": "Căn cứ Luật ngân sách nhà nước năm 2015",
+      "evidence_sha256": "206e03e1ee15ac4e41d074c1bffc81a5e41d8d93273653c9009467eece2d4419"
+    },
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "25cd1f7f-43ed-5f52-b018-c2b05fa4dbac",
+      "node_label": "Mẫu số 5",
+      "chunk_id": "8864a92e-a3a2-54da-b0be-6ea0c4c18475",
+      "evidence_start": 23365,
+      "evidence_end": 23429,
+      "evidence_text": "Căn cứ Luật Ngân sách nhà nước năm 2015 và các văn bản hướng dẫn",
+      "evidence_sha256": "20ba02717ee9a66508ced418b5b41b74b69a6cde9106f871ad13627f6e63dfcb"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "đề cương và · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Đề cương và và cơ quan chủ quản",
+    "đề cương và · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "Bộ Thông tin và Truyền thông"
+  ]
+}

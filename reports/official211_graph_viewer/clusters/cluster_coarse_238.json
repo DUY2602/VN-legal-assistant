@@ -1,1 +1,128 @@
-{"cluster_id":"cluster_coarse_238","level":"shelf","parent_cluster_id":null,"topic_name":"trọng tài · có quyền khởi kiện ra Tòa án để giải quyết","naming_reason":"Cụm từ ‘trọng tài’ lặp trong tiêu đề Điều của 10 thành viên. Display label disambiguated with member evidence: có quyền khởi kiện ra Tòa án để giải quyết.","primary_zone":"2. Hợp đồng / dân sự / thương mại / tranh chấp","related_zones":[],"member_count":4,"member_articles":[{"node_id":"c3c7c891-9b5d-5a38-b428-aa4e89149edf","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 39","span_start_char":27262,"span_end_char":27530},{"node_id":"47049760-d806-58c3-b491-91f7837d2f29","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 43","span_start_char":33971,"span_end_char":36018},{"node_id":"09f8d45b-46d4-56fb-925e-7feff2f14a1a","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 44","span_start_char":36018,"span_end_char":37972},{"node_id":"ff1bcfc5-0da5-5631-ac58-34a16d2ec5ef","vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","label":"Điều 45","span_start_char":37972,"span_end_char":38419}],"key_entities":[{"entity_id":"00e67fb8-84c5-5b45-a1a8-e92fc84fa05d","canonical_name":"có quyền khởi kiện ra Tòa án để giải quyết","entity_type":"right","count_in_cluster":2},{"entity_id":"b333b969-2f7c-55f4-b9a5-7bb3dd55645e","canonical_name":"Trong trường hợp vụ việc thuộc thẩm quyền giải quyết của mình thì Hội đồng trọng tài tiến hà","entity_type":"condition","count_in_cluster":1},{"entity_id":"390af797-a08a-5ee5-b11a-804d74898e68","canonical_name":"có trách nhiệm xem xét, quyết định","entity_type":"obligation","count_in_cluster":1},{"entity_id":"24273f2f-5233-54e5-9cdc-3ec7838bffbe","canonical_name":"Trong trường hợp không đồng ý với quyết định của Hội đồng trọng tài quy định tại Điều 43 của","entity_type":"condition","count_in_cluster":1},{"entity_id":"30484b6a-bbc2-5828-8052-607c39c689eb","canonical_name":"Trong trường hợp Toà án quyết định vụ tranh chấp không thuộc thẩm quyền của Hội đồng trọng t","entity_type":"condition","count_in_cluster":1},{"entity_id":"5be4d191-1afa-5af0-a3fa-6c1066821a96","canonical_name":"trong thời hạn 05 ngày làm việc, kể từ ngày nhận được quyết định của Hộ","entity_type":"deadline","count_in_cluster":1}],"summary_points":[{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"09f8d45b-46d4-56fb-925e-7feff2f14a1a","node_label":"Điều 44","chunk_id":"999a8eb8-a35f-59c9-81e7-5f3bfc0539e0","evidence_start":36316,"evidence_end":36336,"evidence_text":"quy định tại Điều 43","evidence_sha256":"58305bcb7cf5f1c88b4bcd0fd6ea35469cbc3e3ec2196c48937c131404b7d74c"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"47049760-d806-58c3-b491-91f7837d2f29","node_label":"Điều 43","chunk_id":"1482b4dc-afe8-5a1c-804f-67a9c25a0518","evidence_start":34296,"evidence_end":34388,"evidence_text":"Trong trường hợp vụ việc thuộc thẩm quyền giải quyết của mình thì Hội đồng trọng tài tiến hà","evidence_sha256":"4cfa5d357fc624d40dcfd07042dbd4d6114962e617f319c9d546b325e424d533"},{"vbpl_id":"25700","so_ky_hieu":"54/2010/QH12","node_id":"c3c7c891-9b5d-5a38-b428-aa4e89149edf","node_label":"Điều 39","chunk_id":"c3c7c891-9b5d-5a38-b428-aa4e89149edf","evidence_start":27262,"evidence_end":27482,"evidence_text":"Điều 39. Thành phần Hội đồng trọng tài\n1. Thành phần Hội đồng trọng tài có thể bao gồm một hoặc nhiều Trọng tài viên theo sự thỏa thuận của các bên.\n2. Trường hợp các bên không có thoả thuận về số lượng Trọng tài viên th","evidence_sha256":"643d79446a7247631a66bc84b06424ae2ada90c40eff82ffa306db02ba41a613"}]}
+{
+  "cluster_id": "cluster_coarse_238",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Khiếu nại và giải quyết khiếu nại quyết định của hội đồng trọng tài về việc không có…",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Khiếu nại và giải quyết khiếu nại quyết định của Hội đồng trọng tài về việc không có thỏa thuận trọng tài, thỏa thuận trọng tài vô hiệu, thỏa thuận trọng tài không thể thực hiện được, thẩm quyền của Hội đồng trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "c3c7c891-9b5d-5a38-b428-aa4e89149edf",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 39",
+      "span_start_char": 27262,
+      "span_end_char": 27530
+    },
+    {
+      "node_id": "47049760-d806-58c3-b491-91f7837d2f29",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 43",
+      "span_start_char": 33971,
+      "span_end_char": 36018
+    },
+    {
+      "node_id": "09f8d45b-46d4-56fb-925e-7feff2f14a1a",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 44",
+      "span_start_char": 36018,
+      "span_end_char": 37972
+    },
+    {
+      "node_id": "ff1bcfc5-0da5-5631-ac58-34a16d2ec5ef",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 45",
+      "span_start_char": 37972,
+      "span_end_char": 38419
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "00e67fb8-84c5-5b45-a1a8-e92fc84fa05d",
+      "canonical_name": "có quyền khởi kiện ra Tòa án để giải quyết",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "b333b969-2f7c-55f4-b9a5-7bb3dd55645e",
+      "canonical_name": "Trong trường hợp vụ việc thuộc thẩm quyền giải quyết của mình thì Hội đồng trọng tài tiến hà",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "390af797-a08a-5ee5-b11a-804d74898e68",
+      "canonical_name": "có trách nhiệm xem xét, quyết định",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "24273f2f-5233-54e5-9cdc-3ec7838bffbe",
+      "canonical_name": "Trong trường hợp không đồng ý với quyết định của Hội đồng trọng tài quy định tại Điều 43 của",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "30484b6a-bbc2-5828-8052-607c39c689eb",
+      "canonical_name": "Trong trường hợp Toà án quyết định vụ tranh chấp không thuộc thẩm quyền của Hội đồng trọng t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5be4d191-1afa-5af0-a3fa-6c1066821a96",
+      "canonical_name": "trong thời hạn 05 ngày làm việc, kể từ ngày nhận được quyết định của Hộ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "09f8d45b-46d4-56fb-925e-7feff2f14a1a",
+      "node_label": "Điều 44",
+      "chunk_id": "999a8eb8-a35f-59c9-81e7-5f3bfc0539e0",
+      "evidence_start": 36316,
+      "evidence_end": 36336,
+      "evidence_text": "quy định tại Điều 43",
+      "evidence_sha256": "58305bcb7cf5f1c88b4bcd0fd6ea35469cbc3e3ec2196c48937c131404b7d74c"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "47049760-d806-58c3-b491-91f7837d2f29",
+      "node_label": "Điều 43",
+      "chunk_id": "1482b4dc-afe8-5a1c-804f-67a9c25a0518",
+      "evidence_start": 34296,
+      "evidence_end": 34388,
+      "evidence_text": "Trong trường hợp vụ việc thuộc thẩm quyền giải quyết của mình thì Hội đồng trọng tài tiến hà",
+      "evidence_sha256": "4cfa5d357fc624d40dcfd07042dbd4d6114962e617f319c9d546b325e424d533"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "c3c7c891-9b5d-5a38-b428-aa4e89149edf",
+      "node_label": "Điều 39",
+      "chunk_id": "c3c7c891-9b5d-5a38-b428-aa4e89149edf",
+      "evidence_start": 27262,
+      "evidence_end": 27482,
+      "evidence_text": "Điều 39. Thành phần Hội đồng trọng tài\n1. Thành phần Hội đồng trọng tài có thể bao gồm một hoặc nhiều Trọng tài viên theo sự thỏa thuận của các bên.\n2. Trường hợp các bên không có thoả thuận về số lượng Trọng tài viên th",
+      "evidence_sha256": "643d79446a7247631a66bc84b06424ae2ada90c40eff82ffa306db02ba41a613"
+    }
+  ],
+  "source_topic_name": "trọng tài · có quyền khởi kiện ra Tòa án để giải quyết",
+  "topic_keywords": [
+    "Khiếu nại và giải quyết khiếu nại quyết định của hội đồng trọng tài về việc không có…",
+    "trọng tài · có quyền khởi kiện ra Tòa án để giải quyết",
+    "có quyền khởi kiện ra Tòa án để giải quyết",
+    "Trong trường hợp vụ việc thuộc thẩm quyền giải quyết của mình thì Hội đồng trọng tài tiến hà",
+    "có trách nhiệm xem xét, quyết định",
+    "Trong trường hợp không đồng ý với quyết định của Hội đồng trọng tài quy định tại Điều 43 của",
+    "Trong trường hợp Toà án quyết định vụ tranh chấp không thuộc thẩm quyền của Hội đồng trọng t",
+    "trong thời hạn 05 ngày làm việc, kể từ ngày nhận được quyết định của Hộ"
+  ]
+}
