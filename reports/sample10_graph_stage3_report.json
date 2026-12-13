@@ -15,29 +15,20 @@
     }
   },
   "cluster_comparison": {
-    "stage2_5_baseline": {
-      "cluster_count": 382,
-      "avg_size": 6.42,
-      "min_size": 1,
-      "max_size": 120,
-      "modularity": 0.774036
-    },
     "coarse": {
       "cluster_count": 57,
       "avg_size": 18.39,
       "min_size": 1,
-      "max_size": 222,
-      "modularity_gds_connected_subgraph": 0.843575,
-      "shared_entity_edge_coverage": 0.657239
+      "max_size": 205
     },
     "fine": {
-      "cluster_count": 59,
-      "avg_size": 17.76,
+      "cluster_count": 61,
+      "avg_size": 17.18,
       "min_size": 1,
-      "max_size": 189,
-      "modularity_gds_connected_subgraph": 0.716634,
-      "shared_entity_edge_coverage": 0.611454
-    }
+      "max_size": 189
+    },
+    "coarse_duplicate_names_after": 0,
+    "fine_duplicate_names_after": 0
   },
   "selected_default_level": "coarse",
   "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
@@ -45,14 +36,14 @@
   "structural_fallback_nodes_count": 404,
   "neo4j_2x_idempotency": {
     "run1": {
-      "neo4j_nodes": 2862,
-      "neo4j_edges": 9549,
-      "cluster_nodes": 116
+      "neo4j_nodes": 2864,
+      "neo4j_edges": 9551,
+      "cluster_nodes": 118
     },
     "run2": {
-      "neo4j_nodes": 2862,
-      "neo4j_edges": 9549,
-      "cluster_nodes": 116
+      "neo4j_nodes": 2864,
+      "neo4j_edges": 9551,
+      "cluster_nodes": 118
     },
     "passed": true
   },
@@ -156,5 +147,49 @@
       "summary_points_count": 3,
       "sample_summary_text": "quy định tại điểm d khoản 1 Điều 4"
     }
-  ]
+  ],
+  "cluster_comparison_before_naming": {
+    "stage2_5_baseline": {
+      "cluster_count": 382,
+      "avg_size": 6.42,
+      "min_size": 1,
+      "max_size": 120,
+      "modularity": 0.774036
+    },
+    "coarse": {
+      "cluster_count": 57,
+      "avg_size": 18.39,
+      "min_size": 1,
+      "max_size": 222,
+      "modularity_gds_connected_subgraph": 0.843575,
+      "shared_entity_edge_coverage": 0.657239
+    },
+    "fine": {
+      "cluster_count": 59,
+      "avg_size": 17.76,
+      "min_size": 1,
+      "max_size": 189,
+      "modularity_gds_connected_subgraph": 0.716634,
+      "shared_entity_edge_coverage": 0.611454
+    }
+  },
+  "naming_quality": {
+    "duplicate_names_before": 27,
+    "duplicate_names_after": 0,
+    "generic_name_count_before": 54,
+    "generic_name_count_after": 0,
+    "review_file": "reports/sample10_cluster_manual_review.csv"
+  },
+  "hierarchy_check": {
+    "fine_clusters_with_exactly_one_parent": 61,
+    "fine_clusters_not_subset_of_parent": 0,
+    "coarse_parent_count": 57,
+    "fine_clusters_with_same_members_as_parent": 53
+  },
+  "manual_name_review_sample": {
+    "method": "Purposeful sample: six formerly generic/repeated coarse topics plus one largest fine child of each shelf (12 rows).",
+    "count": 12,
+    "status": "pending_group_review",
+    "file": "reports/sample10_cluster_manual_review.csv"
+  }
 }

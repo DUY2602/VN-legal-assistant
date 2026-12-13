@@ -29,6 +29,7 @@ from neo4j import GraphDatabase
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import load_sample10_neo4j as loader  # noqa: E402
+from refine_sample10_cluster_labels import refine_clusters, update_artifacts  # noqa: E402
 
 SNAPSHOT_PATH = REPO_ROOT / "reports" / "sample10_graph_viewer" / "graph_snapshot.json"
 OFFICIAL_211_PATH = REPO_ROOT / "data" / "warehouse_staging" / "vbpl_documents.jsonl"
@@ -637,6 +638,7 @@ def persist_clusters_to_neo4j(driver, clusters_data: dict[str, Any]) -> dict[str
             "topic_name": c["topic_name"],
             "primary_zone": c["primary_zone"],
             "member_count": c["member_count"],
+            "naming_reason": c.get("naming_reason", ""),
         }
         for c in all_clusters
     ]
@@ -656,7 +658,7 @@ def persist_clusters_to_neo4j(driver, clusters_data: dict[str, Any]) -> dict[str
         for batch in loader.batched(c_rows):
             session.run(
                 "UNWIND $rows AS r MERGE (c:Cluster {cluster_id: r.cluster_id}) "
-                "SET c.level=r.level, c.topic_name=r.topic_name, c.primary_zone=r.primary_zone, c.member_count=r.member_count",
+                "SET c.level=r.level, c.topic_name=r.topic_name, c.primary_zone=r.primary_zone, c.member_count=r.member_count, c.naming_reason=r.naming_reason",
                 rows=batch,
             ).consume()
         for batch in loader.batched(in_rows):
@@ -700,9 +702,11 @@ def main() -> None:
     try:
         reload_mapped_graph_to_neo4j(driver, snap, official_by_id, mapping["tid_to_vbpl"])
         gds_res = run_gds_multilevel_clustering(driver)
-        clusters_data = build_clusters_and_summaries(snap, gds_res)
+        clusters_data = refine_clusters(snap, build_clusters_and_summaries(snap, gds_res))
 
         # 2x idempotent reload check
+        with driver.session() as session:
+            session.run("MATCH (c:Cluster) DETACH DELETE c").consume()
         run1 = persist_clusters_to_neo4j(driver, clusters_data)
         run2 = persist_clusters_to_neo4j(driver, clusters_data)
         assert run1 == run2, f"Idempotency failed: {run1} != {run2}"
@@ -735,7 +739,7 @@ def main() -> None:
     }
     snap["clusters"] = {
         "selected_default_level": clusters_data["selected_default_level"],
-        "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
+        "selection_reason": clusters_data["selection_reason"],
         "comparison": clusters_data["comparison"],
         "coarse_clusters": clusters_data["coarse_clusters"],
         "fine_clusters": clusters_data["fine_clusters"],
@@ -758,7 +762,7 @@ def main() -> None:
         },
         "cluster_comparison": clusters_data["comparison"],
         "selected_default_level": clusters_data["selected_default_level"],
-        "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
+        "selection_reason": clusters_data["selection_reason"],
         "unclustered_articles_count": len(clusters_data["unclustered_articles"]),
         "structural_fallback_nodes_count": len(clusters_data["structural_fallback_nodes"]),
         "neo4j_2x_idempotency": {"run1": run1, "run2": run2, "passed": run1 == run2},
@@ -778,6 +782,7 @@ def main() -> None:
         ],
     }
     STAGE3_REPORT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    update_artifacts(snap)
     print(f"[DONE] Coarse={len(coarse)} | Fine={len(clusters_data['fine_clusters'])} | Saved {STAGE3_REPORT_PATH}")
 
 

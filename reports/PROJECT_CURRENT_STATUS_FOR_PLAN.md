@@ -324,3 +324,38 @@ This section supersedes older repository/branch snapshots in this file for the c
 4. Process the 24 blocked documents in their later OCR/source/mismatch workstream; keep them excluded from current graph and citations.
 
 Viewer: from the repo root run `python -m http.server 8000 --directory reports/sample10_graph_viewer` and open `http://localhost:8000`.
+
+
+---
+
+## Latest handoff: Stage 3 cluster names and hierarchy refinement (2026-12-13)
+
+### Starting checkpoint and boundaries
+
+- Work started on `Test-and-changing-data-crawling` at local/remote HEAD `388a40a` (`docs: update GraphRAG Stage 3 project handoff`). Do not merge to `main`.
+- Scope remains the exact 10 sample documents in `reports/sample10_graph_viewer/graph_snapshot.json`. Do not expand to the official 211 documents or attach an answer model in this pass.
+- The verified warehouse remains unchanged and authoritative. Cluster work updates only the static snapshot, viewer, reports, and the rebuildable local Neo4j projection. The 24 blocked records remain excluded.
+- Existing untracked `data/chunk_samples/`, `data/warehouse_staging/`, and `reports/sample10_chunking_report.md` were left untouched.
+
+### Name and hierarchy changes
+
+- Replaced generic and repeated topic labels with titles grounded in provision headings and central entities. Each cluster now carries a naming basis and reason; the CSV includes old and new names for review.
+- Coarse is presented as a broad shelf; Fine is presented as a child compartment with the parent shelf visible in cards and detail view.
+- Fine communities that crossed coarse boundaries were constrained to one parent. Technology-transfer provisions and the public-ownership provision were assigned to matching thematic shelves using their exact provision headings. All Fine memberships are now subsets of exactly one Coarse membership.
+- Coarse: 57 shelves, sizes 1?205 (average 18.39). Fine: 61 compartments, sizes 1?189 (average 17.18). Each level contains 1,048 distinct provision nodes exactly once; maximum remains below the 262 cap.
+- Within-zone duplicate names fell from 27 to 0; exact generic labels from the reviewed list fell from 54 to 0. There are 53/61 Fine compartments with the same membership as their parent; only 8/61 (13.1%) have a narrower membership. This is below the proposed 20% threshold. Fine remains experimental; before Stage 4, either improve meaningful separation or have the team approve using one level for this sample. Do not claim the levels are materially different yet.
+- Twelve purposively selected renamed clusters (six formerly broad/repeated shelves and their largest Fine child) are in `reports/sample10_cluster_manual_review.csv`, all still `pending_group_review`.
+
+### Verification and artifacts
+
+- Independent checks: 10 documents; 1,048/1,048 members exactly once at each level; 0 duplicate display names; 0 remaining generic labels from the explicit list; 0 hierarchy/subset violations; 0 evidence-text or SHA-256 mismatches; backlog overlap 0.
+- Local Neo4j Cluster layer was cleared and reloaded twice. Both runs returned 2,864 nodes, 9,551 edges and 118 cluster nodes (57 coarse + 61 fine); 1,048 Fine membership edges and 61 parent links. The endpoint guard limited this operation to localhost.
+- `.venv` Python compile checks passed for the builder/refinement scripts. Node syntax check passed for the static viewer JavaScript. The refinement script was rerun and the snapshot hash remained unchanged. `git diff --check` passed.
+- Main artifacts: `scripts/refine_sample10_cluster_labels.py`, `scripts/build_sample10_clusters_stage3.py`, `reports/sample10_graph_viewer/graph_snapshot.json`, `reports/sample10_graph_viewer/index.html`, `reports/sample10_graph_stage3_report.json`, `reports/sample10_cluster_manual_review.csv`, and `reports/stage3_cluster_naming_refinement.md`.
+- Viewer: from repository root run `python -m http.server 8000 --directory reports/sample10_graph_viewer`, then open `http://localhost:8000`.
+
+### Remaining work
+
+1. Have the group review the 12 rows in `reports/sample10_cluster_manual_review.csv` for legal accuracy of names and evidence.
+2. Resolve the Fine-level separation shortfall or approve a single level for the 10-document sample before any Stage 4/211-document expansion.
+3. Keep the 24 blocked documents, live warehouse, hosted graph, and answer model outside scope until separately authorized.

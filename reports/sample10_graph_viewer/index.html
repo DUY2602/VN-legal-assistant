@@ -680,9 +680,11 @@
     .cluster-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
     .cluster-card {
       background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px;
-      cursor: pointer; transition: border-color 0.15s;
+      color: #f8fafc; cursor: pointer; transition: border-color 0.15s, background-color 0.15s;
     }
-    .cluster-card:hover { border-color: #38bdf8; }
+    .cluster-card:hover, .cluster-card:focus-visible { border-color: #38bdf8; background: #26364d; outline: none; }
+    .cluster-card .cluster-topic-title { color: #f8fafc; font-size: 14px; font-weight: 700; line-height: 1.4; }
+    .cluster-parent-context { color: #7dd3fc; font-size: 11px; font-weight: 600; margin: 0 0 5px; }
     .cluster-zone-badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; font-weight: 600; }
     .zone-1 { background: rgba(56,189,248,0.18); color: #38bdf8; }
     .zone-2 { background: rgba(52,211,153,0.18); color: #34d399; }
@@ -690,6 +692,8 @@
     .cluster-detail-box {
       margin-top: 18px; background: #1e293b; border: 1px solid #475569; border-radius: 10px; padding: 16px;
     }
+    .cluster-detail-box h3 { color: #f8fafc; font-size: 18px; }
+    .cluster-detail-box h4 { color: #bae6fd; }
     .ev-btn {
       display: block; width: 100%; text-align: left; background: #0f172a; border: 1px solid #334155;
       color: #cbd5e1; padding: 8px 10px; border-radius: 6px; margin: 6px 0; cursor: pointer; font-size: 13px;
@@ -2108,8 +2112,8 @@
           document.body.appendChild(modal);
         }
         modal.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">'
-          + '<strong>V?n b?n n?i b?: ' + esc(doc.so_ky_hieu || vbplId) + ' ? ' + esc(label || '') + '</strong>'
-          + '<button type="button" onclick="this.closest(\'#stage3DocModal\').style.display=\'none\'" style="background:#ef4444;color:#fff;border:none;padding:4px 10px;border-radius:6px;cursor:pointer;">??ng</button></div>'
+          + '<strong>Văn bản nội bộ: ' + esc(doc.so_ky_hieu || vbplId) + ' · ' + esc(label || '') + '</strong>'
+          + '<button type="button" onclick="this.closest(\'#stage3DocModal\').style.display=\'none\'" style="background:#ef4444;color:#fff;border:none;padding:4px 10px;border-radius:6px;cursor:pointer;">Đóng</button></div>'
           + '<pre style="white-space:pre-wrap;font-family:inherit;line-height:1.55;background:#111827;padding:14px;border-radius:8px;">'
           + esc(before) + '<mark style="background:#facc15;color:#000;padding:1px 2px;">' + esc(mid) + '</mark>' + esc(after) + '</pre>';
         modal.style.display = 'block';
@@ -2118,12 +2122,21 @@
       function renderClusters() {
         const snap = window.__GRAPH_SNAPSHOT__ || null;
         if (!snap || !snap.clusters) {
-          grid.textContent = 'Ch?a n?p d? li?u c?m Stage 3. H?y m? graph_snapshot.json.';
+          grid.textContent = 'Chưa nạp dữ liệu cụm Stage 3. Hãy mở graph_snapshot.json.';
           return;
         }
         const level = levelSel.value;
         const list = level === 'fine' ? (snap.clusters.fine_clusters || []) : (snap.clusters.coarse_clusters || []);
-        statsTxt.textContent = `M?c ${level}: ${list.length} c?m ? ?nh ch?p ${snap.snapshot_at || ''}`;
+        let hierarchyNote = '';
+        if (level === 'fine') {
+          const coarseById = new Map((snap.clusters.coarse_clusters || []).map(c => [c.cluster_id, c]));
+          const sameScopeCount = list.filter(c => {
+            const parent = coarseById.get(c.parent_cluster_id);
+            return parent && c.member_count === parent.member_count;
+          }).length;
+          hierarchyNote = ` · ${sameScopeCount} ngăn trùng phạm vi kệ cha trong mẫu 10 văn bản`;
+        }
+        statsTxt.textContent = `Mức ${level}: ${list.length} cụm${hierarchyNote} · ảnh chụp ${snap.snapshot_at || ''}`;
         detail.style.display = 'none';
         grid.replaceChildren();
         list.forEach(cluster => {
@@ -2133,45 +2146,59 @@
           card.style.textAlign = 'left';
           const badge = document.createElement('span');
           badge.className = 'cluster-zone-badge ' + zoneClass(cluster.primary_zone);
-          badge.textContent = cluster.primary_zone || 'Ch?a ph?n v?ng';
+          badge.textContent = cluster.primary_zone || 'Chưa phân vùng';
           const title = document.createElement('div');
-          title.style.cssText = 'font-weight:600;margin-bottom:6px;';
-          title.textContent = cluster.topic_name || 'Ch? ?? ch?a ??t t?n';
+          title.className = 'cluster-topic-title';
+          title.style.marginBottom = '6px';
+          title.textContent = cluster.topic_name || 'Chủ đề chưa đặt tên';
+          const parentContext = document.createElement('div');
+          parentContext.className = 'cluster-parent-context';
+          if (level === 'fine') {
+            parentContext.textContent = `Ngăn thuộc kệ: ${cluster.parent_topic_name || 'chưa xác định'}`;
+          }
           const count = document.createElement('div');
           count.style.cssText = 'font-size:12px;color:#94a3b8;';
-          count.textContent = `${cluster.member_count} ?i?u kho?n ? ${(cluster.summary_points || []).length} ?o?n ch?ng c?`;
-          card.append(badge, title, count);
+          count.textContent = `${cluster.member_count} điều khoản · ${(cluster.summary_points || []).length} đoạn chứng cứ`;
+          card.append(badge);
+          if (level === 'fine') card.append(parentContext);
+          card.append(title, count);
           card.addEventListener('click', () => {
             detail.replaceChildren();
             detail.style.display = 'block';
             const heading = document.createElement('h3');
-            heading.textContent = cluster.topic_name || 'Ch? ?? ch?a ??t t?n';
+            heading.textContent = cluster.topic_name || 'Chủ đề chưa đặt tên';
             detail.appendChild(heading);
+            if (level === 'fine') {
+              const parentHeading = document.createElement('p');
+              parentHeading.className = 'cluster-parent-context';
+              parentHeading.textContent = `Ngăn này thuộc kệ: ${cluster.parent_topic_name || 'chưa xác định'}`;
+              detail.appendChild(parentHeading);
+            }
             const reason = document.createElement('p');
-            reason.textContent = 'C?n c? ??t t?n: ' + (cluster.naming_reason || 'd?a tr?n ?i?u kho?n th?nh vi?n.');
+            reason.textContent = 'Căn cứ đặt tên: ' + (cluster.naming_reason || 'dựa trên điều khoản thành viên.');
             detail.appendChild(reason);
             const metadata = document.createElement('p');
-            metadata.textContent = `Khu v?c ch?nh: ${cluster.primary_zone || '?'} ? Khu v?c li?n quan: ${(cluster.related_zones || []).join(', ') || '?'} ? Th?c th?: ${(cluster.key_entities || []).map(e => `${e.canonical_name} (${e.count_in_cluster})`).join(', ') || '?'}`;
+            metadata.textContent = `Khu vực chính: ${cluster.primary_zone || 'chưa rõ'} · Khu vực liên quan: ${(cluster.related_zones || []).join(', ') || 'không có'} · Thực thể: ${(cluster.key_entities || []).map(e => `${e.canonical_name} (${e.count_in_cluster})`).join(', ') || 'không có'}`;
             detail.appendChild(metadata);
             const evidenceHeading = document.createElement('h4');
-            evidenceHeading.textContent = '?o?n tr?ch nguy?n v?n l?m c?n c? (b?m ?? m? v?n b?n v? t? s?ng)';
+            evidenceHeading.textContent = 'Đoạn trích nguyên văn làm căn cứ (bấm để mở văn bản và tô sáng)';
             detail.appendChild(evidenceHeading);
             (cluster.summary_points || []).forEach(point => {
               const button = document.createElement('button');
               button.type = 'button';
               button.className = 'ev-btn';
-              button.textContent = `[${point.so_ky_hieu} ? ${point.node_label}] ${point.evidence_text}`;
+              button.textContent = `[${point.so_ky_hieu} · ${point.node_label}] ${point.evidence_text}`;
               button.addEventListener('click', () => openInternalDoc(point.vbpl_id, point.evidence_start, point.evidence_end, point.node_label));
               detail.appendChild(button);
             });
             const memberHeading = document.createElement('h4');
-            memberHeading.textContent = `?i?u kho?n th?nh vi?n (${cluster.member_count})`;
+            memberHeading.textContent = `Điều khoản thành viên (${cluster.member_count})`;
             detail.appendChild(memberHeading);
             (cluster.member_articles || []).forEach(member => {
               const button = document.createElement('button');
               button.type = 'button';
               button.className = 'ev-btn';
-              button.textContent = `${member.so_ky_hieu} ? ${member.label}`;
+              button.textContent = `${member.so_ky_hieu} · ${member.label}`;
               button.addEventListener('click', () => openInternalDoc(member.vbpl_id, member.span_start_char || 0, member.span_end_char || 200, member.label));
               detail.appendChild(button);
             });
@@ -2199,7 +2226,7 @@
         <label>Mức chi tiết:
           <select id="clusterLevelSelect" style="background:#1e293b;color:#e2e8f0;border:1px solid #475569;padding:4px 8px;border-radius:6px;">
             <option value="coarse">Coarse (Chủ đề lớn)</option>
-            <option value="fine">Fine (Chi tiết lồng nhau)</option>
+            <option value="fine">Fine (Ngăn con · mức thử nghiệm)</option>
           </select>
         </label>
         <span id="clusterStatsText" style="font-size:13px;color:#94a3b8;"></span>
