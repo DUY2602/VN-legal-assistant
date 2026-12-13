@@ -670,7 +670,33 @@
       padding: 1px 2px;
       font-weight: 600;
     }
-  </style>
+  
+    #clusterPanel {
+      display: none; position: fixed; inset: 56px 0 0 0; background: #0f172a; z-index: 40;
+      overflow-y: auto; padding: 20px; color: #e2e8f0;
+    }
+    #clusterPanel.open { display: block; }
+    .cluster-toolbar { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+    .cluster-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+    .cluster-card {
+      background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px;
+      cursor: pointer; transition: border-color 0.15s;
+    }
+    .cluster-card:hover { border-color: #38bdf8; }
+    .cluster-zone-badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; font-weight: 600; }
+    .zone-1 { background: rgba(56,189,248,0.18); color: #38bdf8; }
+    .zone-2 { background: rgba(52,211,153,0.18); color: #34d399; }
+    .zone-3 { background: rgba(251,191,36,0.18); color: #fbbf24; }
+    .cluster-detail-box {
+      margin-top: 18px; background: #1e293b; border: 1px solid #475569; border-radius: 10px; padding: 16px;
+    }
+    .ev-btn {
+      display: block; width: 100%; text-align: left; background: #0f172a; border: 1px solid #334155;
+      color: #cbd5e1; padding: 8px 10px; border-radius: 6px; margin: 6px 0; cursor: pointer; font-size: 13px;
+    }
+    .ev-btn:hover { border-color: #38bdf8; color: #fff; }
+    
+</style>
 </head>
 <body>
 <div class="app">
@@ -744,7 +770,7 @@
     </label>
 
     <button id="btnFocusToggle" class="ctrl" title="Tự động thu gọn lân cận khi nhấn nút; nhấn để bật/tắt">Lân cận: Tắt</button>
-    <button id="btnShowAll" class="ctrl" title="Thoát chế độ thu gọn lân cận và hiện lại toàn bộ đồ thị" style="display:none;">Hiện tất cả</button>
+    <button id="btnShowAll" class="ctrl" title="Thoát chế độ thu gọn lân cận và hiện lại toàn bộ đồ thị" style="display:none;">Hiện tất cả</button> <button id="btnClusterView" type="button" style="background:#0284c7;color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-weight:600;">Cụm tri thức (Stage 3)</button>
     <button id="btnResetFilters" class="ctrl">Đặt lại lọc</button>
 
     <label class="file-label" title="Mở graph_snapshot.json thủ công">
@@ -2043,6 +2069,130 @@
 
   init();
 })();
+
+    (function initStage3Clusters() {
+      const btnOpen = document.getElementById('btnClusterView');
+      const btnClose = document.getElementById('btnCloseCluster');
+      const panel = document.getElementById('clusterPanel');
+      const levelSel = document.getElementById('clusterLevelSelect');
+      const grid = document.getElementById('clusterGrid');
+      const detail = document.getElementById('clusterDetail');
+      const statsTxt = document.getElementById('clusterStatsText');
+      if (!btnOpen || !panel) return;
+
+      function zoneClass(z) {
+        if (!z) return 'zone-1';
+        if (z.startsWith('1.')) return 'zone-1';
+        if (z.startsWith('2.')) return 'zone-2';
+        return 'zone-3';
+      }
+
+      function openInternalDoc(vbplId, start, end, label) {
+        const snap = window.__GRAPH_SNAPSHOT__ || (typeof snapshot !== 'undefined' ? snapshot : null);
+        if (!snap || !snap.documents) return;
+        const doc = snap.documents.find(d => String(d.vbpl_id) === String(vbplId));
+        if (!doc) return;
+        const txt = doc.normalized_text || '';
+        const s = Math.max(0, Number(start) || 0);
+        const e = Math.min(txt.length, Number(end) || s);
+        const before = txt.slice(Math.max(0, s - 300), s);
+        const mid = txt.slice(s, e);
+        const after = txt.slice(e, Math.min(txt.length, e + 400));
+        const esc = str => str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+        let modal = document.getElementById('stage3DocModal');
+        if (!modal) {
+          modal = document.createElement('div');
+          modal.id = 'stage3DocModal';
+          modal.style.cssText = 'position:fixed;inset:40px;background:#0b1120;border:1px solid #38bdf8;border-radius:10px;z-index:60;padding:18px;overflow-y:auto;color:#e2e8f0;';
+          document.body.appendChild(modal);
+        }
+        modal.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">'
+          + '<strong>Văn bản nội bộ: ' + esc(doc.so_ky_hieu || vbplId) + ' — ' + esc(label || '') + '</strong>'
+          + '<button type="button" onclick="this.closest(\'#stage3DocModal\').style.display=\'none\'" style="background:#ef4444;color:#fff;border:none;padding:4px 10px;border-radius:6px;cursor:pointer;">Đóng</button></div>'
+          + '<pre style="white-space:pre-wrap;font-family:inherit;line-height:1.55;background:#111827;padding:14px;border-radius:8px;">'
+          + esc(before) + '<mark style="background:#facc15;color:#000;padding:1px 2px;">' + esc(mid) + '</mark>' + esc(after) + '</pre>';
+        modal.style.display = 'block';
+      }
+
+      function renderClusters() {
+        const snap = window.__GRAPH_SNAPSHOT__ || (typeof snapshot !== 'undefined' ? snapshot : null);
+        if (!snap || !snap.clusters) {
+          grid.innerHTML = '<p>Chưa nạp dữ liệu cụm Stage 3 (hãy mở graph_snapshot.json).</p>';
+          return;
+        }
+        const lvl = levelSel.value;
+        const list = lvl === 'fine' ? (snap.clusters.fine_clusters || []) : (snap.clusters.coarse_clusters || []);
+        statsTxt.textContent = 'Tổng: ' + list.length + ' cụm | Ảnh chụp: ' + (snap.snapshot_at || '');
+        detail.style.display = 'none';
+        grid.innerHTML = '';
+        list.forEach(c => {
+          const card = document.createElement('div');
+          card.className = 'cluster-card';
+          card.innerHTML = '<span class="cluster-zone-badge ' + zoneClass(c.primary_zone) + '">' + c.primary_zone + '</span>'
+            + '<div style="font-weight:600;margin-bottom:6px;">' + c.topic_name + '</div>'
+            + '<div style="font-size:12px;color:#94a3b8;">' + c.member_count + ' điều khoản · ' + (c.summary_points || []).length + ' ý tóm tắt</div>';
+          card.onclick = () => {
+            detail.style.display = 'block';
+            const ents = (c.key_entities || []).map(e => e.canonical_name + ' (' + e.count_in_cluster + ')').join(', ');
+            let htmlOut = '<h3 style="margin-top:0;">' + c.topic_name + '</h3>'
+              + '<p style="font-size:13px;color:#94a3b8;">Khu vực chính: ' + c.primary_zone + ' | Thực thể chính: ' + ents + '</p>'
+              + '<h4>Tóm tắt trích xuất nguyên văn (bấm để mở văn bản gốc nội bộ):</h4>';
+            (c.summary_points || []).forEach(sp => {
+              const btn = document.createElement('button');
+              btn.className = 'ev-btn';
+              btn.type = 'button';
+              btn.textContent = '[' + sp.so_ky_hieu + ' — ' + sp.node_label + '] ' + sp.evidence_text;
+              btn.onclick = () => openInternalDoc(sp.vbpl_id, sp.evidence_start, sp.evidence_end, sp.node_label);
+              htmlOut += '';
+            });
+            detail.innerHTML = htmlOut;
+            (c.summary_points || []).forEach(sp => {
+              const btn = document.createElement('button');
+              btn.className = 'ev-btn';
+              btn.type = 'button';
+              btn.textContent = '[' + sp.so_ky_hieu + ' — ' + sp.node_label + '] ' + sp.evidence_text;
+              btn.onclick = () => openInternalDoc(sp.vbpl_id, sp.evidence_start, sp.evidence_end, sp.node_label);
+              detail.appendChild(btn);
+            });
+            const h4 = document.createElement('h4');
+            h4.textContent = 'Điều khoản thành viên (' + c.member_count + '):';
+            detail.appendChild(h4);
+            (c.member_articles || []).slice(0, 30).forEach(m => {
+              const b = document.createElement('button');
+              b.className = 'ev-btn';
+              b.type = 'button';
+              b.textContent = m.so_ky_hieu + ' — ' + m.label;
+              b.onclick = () => openInternalDoc(m.vbpl_id, m.span_start_char || 0, m.span_end_char || 200, m.label);
+              detail.appendChild(b);
+            });
+            detail.scrollIntoView({ behavior: 'smooth' });
+          };
+          grid.appendChild(card);
+        });
+      }
+
+      btnOpen.addEventListener('click', () => { panel.classList.add('open'); renderClusters(); });
+      btnClose.addEventListener('click', () => { panel.classList.remove('open'); });
+      levelSel.addEventListener('change', renderClusters);
+    })();
+    
 </script>
+
+    <div id="clusterPanel">
+      <div class="cluster-toolbar">
+        <strong style="font-size:16px;">Cụm tri thức GraphRAG (Giai đoạn 3)</strong>
+        <label>Mức chi tiết:
+          <select id="clusterLevelSelect" style="background:#1e293b;color:#e2e8f0;border:1px solid #475569;padding:4px 8px;border-radius:6px;">
+            <option value="coarse">Coarse (Chủ đề lớn)</option>
+            <option value="fine">Fine (Chi tiết lồng nhau)</option>
+          </select>
+        </label>
+        <span id="clusterStatsText" style="font-size:13px;color:#94a3b8;"></span>
+        <button id="btnCloseCluster" type="button" style="margin-left:auto;background:#334155;color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;">Quay lại Đồ thị điểm</button>
+      </div>
+      <div id="clusterGrid" class="cluster-grid"></div>
+      <div id="clusterDetail" class="cluster-detail-box" style="display:none;"></div>
+    </div>
+    
 </body>
 </html>

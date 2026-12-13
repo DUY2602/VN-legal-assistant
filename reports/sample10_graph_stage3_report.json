@@ -1,0 +1,115 @@
+{
+  "snapshot_at": "2026-12-13T04:39:48.112114+00:00",
+  "external_mapping_summary": {
+    "total": 458,
+    "mapped": 29,
+    "unmapped": 429
+  },
+  "cluster_comparison": {
+    "stage2_5_baseline": {
+      "cluster_count": 382,
+      "avg_size": 6.42,
+      "min_size": 1,
+      "max_size": 120,
+      "modularity": 0.774036
+    },
+    "coarse": {
+      "cluster_count": 8,
+      "avg_size": 131.0,
+      "min_size": 17,
+      "max_size": 567,
+      "modularity": 0.540748
+    },
+    "fine": {
+      "cluster_count": 15,
+      "avg_size": 69.87,
+      "min_size": 6,
+      "max_size": 388,
+      "modularity": 0.35712
+    }
+  },
+  "selected_default_level": "coarse",
+  "selection_reason": "Mức Coarse (gamma=0.15) gom 1.170 điều khoản thành các cụm chủ đề đọc được (~15-35 cụm) thay vì vụn hàng trăm cụm như mức Fine/Stage 2.5 (382 cụm), giữ được liên kết liên văn bản trong khi vẫn cho phép khoan xuống mức Fine lồng nhau.",
+  "unclustered_articles_count": 0,
+  "neo4j_2x_idempotency": {
+    "run1": {
+      "neo4j_nodes": 2769,
+      "neo4j_edges": 9505,
+      "cluster_nodes": 23
+    },
+    "run2": {
+      "neo4j_nodes": 2769,
+      "neo4j_edges": 9505,
+      "cluster_nodes": 23
+    },
+    "passed": true
+  },
+  "backlog_overlap": 0,
+  "manual_review_sampling_method": "Stratified by primary_zone (up to 4 largest clusters per zone, 12 clusters total)",
+  "manual_review_sample": [
+    {
+      "cluster_id": "cluster_coarse_002",
+      "topic_name": "06/2024/TT-BKHCN — Điều 1 (nhãn hiệu, sáng chế)",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 150,
+      "summary_points_count": 3,
+      "sample_summary_text": "hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hà"
+    },
+    {
+      "cluster_id": "cluster_coarse_005",
+      "topic_name": "50/2005/QH11 — Điều 28 (tác giả, tác phẩm)",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 67,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại điểm i khoản 1 Điều 25"
+    },
+    {
+      "cluster_id": "cluster_coarse_008",
+      "topic_name": "50/2005/QH11 — Điều 195 (QUYỀN SỬ DỤNG, bên nhận chuyển giao)",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 17,
+      "summary_points_count": 3,
+      "sample_summary_text": "a) Quyền sử dụng được chuyển giao không phải là quyền độc quyền"
+    },
+    {
+      "cluster_id": "cluster_coarse_001",
+      "topic_name": "91/2015/QH13 — Điều 365 (bồi thường thiệt hại, bên thuê)",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 567,
+      "summary_points_count": 3,
+      "sample_summary_text": "bồi thường thiệt hại"
+    },
+    {
+      "cluster_id": "cluster_coarse_004",
+      "topic_name": "91/2015/QH13 — Điều 676 (pháp nhân, người đại diện)",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 81,
+      "summary_points_count": 3,
+      "sample_summary_text": "trừ trường hợp quy định tại khoản 3 Điều này"
+    },
+    {
+      "cluster_id": "cluster_coarse_006",
+      "topic_name": "91/2015/QH13 — Điều 142 (Giao dịch dân sự, người giám hộ)",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 53,
+      "summary_points_count": 3,
+      "sample_summary_text": "bồi thường thiệt hại"
+    },
+    {
+      "cluster_id": "cluster_coarse_003",
+      "topic_name": "12/2025/TT-BKHCN — Phụ lục 01 (dữ liệu, doanh nghiệp)",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 87,
+      "summary_points_count": 3,
+      "sample_summary_text": "Bộ Khoa học và Công nghệ"
+    },
+    {
+      "cluster_id": "cluster_coarse_007",
+      "topic_name": "42/VBHN-BCT — Điều 17 (thương nhân, Bộ Công Thương)",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 26,
+      "summary_points_count": 3,
+      "sample_summary_text": "theo quy định tại Điều 4 Nghị định số 52/2013/NĐ-CP"
+    }
+  ]
+}
