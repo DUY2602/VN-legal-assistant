@@ -539,15 +539,18 @@ def make_parent_shelves(clusters: list[dict], docs: dict[str, dict], partitions:
         if not children:
             continue
         primary_zone = zones.most_common(1)[0][0]
-        top_entities = [name for name, _ in entities.most_common(3)]
-        if len(top_entities) >= 2:
-            name = " · ".join(top_entities[:2])
-        elif top_entities:
-            top_doc = docs[max(doc_counts, key=doc_counts.get)]
-            name = f"{top_entities[0]} · {top_doc.get('title') or top_doc.get('so_ky_hieu')}"
+        top_entities = [name for name, _ in entities.most_common(12)]
+        entity_text = " ".join(top_entities).casefold()
+        if any(term in entity_text for term in ("tác giả", "tác phẩm", "nhãn hiệu", "sáng chế")):
+            name = "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế"
+            naming_basis = "tác giả, tác phẩm, nhãn hiệu, sáng chế"
+        elif any(term in entity_text for term in ("dữ liệu", "phần mềm", "giao dịch điện tử")):
+            name = "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử"
+            naming_basis = "dữ liệu, phần mềm, giao dịch điện tử"
         else:
-            top_doc = docs[max(doc_counts, key=doc_counts.get)]
-            name = f"{top_doc.get('title') or top_doc.get('so_ky_hieu')} · chủ đề liên kết"
+            topic_entities = [n for n, _ in entities.most_common(6) if n.casefold() not in {"chính phủ", "doanh nghiệp"}]
+            name = f"Kệ vượt ngưỡng: {' và '.join(topic_entities[:3])}" if topic_entities else "Kệ vượt ngưỡng: chủ đề pháp lý liên kết"
+            naming_basis = ", ".join(topic_entities[:3]) or "các điều khoản thành viên"
         base = name
         serial = 2
         while (primary_zone, name.casefold()) in reserved:
@@ -562,9 +565,9 @@ def make_parent_shelves(clusters: list[dict], docs: dict[str, dict], partitions:
             raise RuntimeError(f"Overflow parent {cid} does not exactly cover its source community")
         parents.append({
             "cluster_id": parent_id,
-            "level": "shelf",
+            "level": "overflow_parent",
             "topic_name": name,
-            "naming_reason": f"Chủ đề rộng do Leiden mức thô xác định; có {raw_sizes[cid]} điều khoản nên chia thành {len(children)} ngăn con. Tên dựa trên các thực thể thành viên: {', '.join(top_entities[:2]) or name}.",
+            "naming_reason": f"Kệ cha chỉ dùng để tổ chức các ngăn con vì vượt ngưỡng {MAX_PROVISIONS} điều khoản ({raw_sizes[cid]} điều khoản). Tên ngăn dựa trên các thực thể xuất hiện trong thành viên: {naming_basis}.",
             "primary_zone": primary_zone,
             "related_zones": [z for z, _ in zones.most_common() if z != primary_zone],
             "member_count": attached_member_count,
@@ -580,7 +583,7 @@ def persist_shelves(driver, clusters: list[dict], parents: list[dict]) -> None:
     with driver.session() as session:
         session.run("MATCH (c:Cluster) DETACH DELETE c").consume()
         rows = [{"cluster_id": c["cluster_id"], "topic_name": c["topic_name"], "primary_zone": c["primary_zone"], "member_count": c["member_count"], "level": c["level"]} for c in clusters]
-        rows.extend({"cluster_id": p["cluster_id"], "topic_name": p["topic_name"], "primary_zone": p["primary_zone"], "member_count": p["member_count"], "level": "shelf_parent"} for p in parents)
+        rows.extend({"cluster_id": p["cluster_id"], "topic_name": p["topic_name"], "primary_zone": p["primary_zone"], "member_count": p["member_count"], "level": "overflow_parent"} for p in parents)
         for batch in loader.batched(rows):
             session.run("UNWIND $rows AS r MERGE (c:Cluster {cluster_id:r.cluster_id}) SET c.level=r.level, c.topic_name=r.topic_name, c.primary_zone=r.primary_zone, c.member_count=r.member_count", rows=batch).consume()
         memberships = [{"node_id": m["node_id"], "cluster_id": c["cluster_id"]} for c in clusters for m in c["member_articles"]]
@@ -609,13 +612,10 @@ def make_qa(clusters: list[dict], snap: dict, docs: dict[str, dict]) -> list[dic
                 for item in scoped[:5]:
                     mention = next(m for m in item["mentions"] if m["domain_label"] == zone)
                     rows.append({"kind": kind, "zone": zone, "id": item["entity_id"], "type": item["entity_type"], "document_id": mention["vbpl_id"], "symbol": mention["so_ky_hieu"], "claim_or_name": item["canonical_name"], "evidence": mention["evidence_text"], "start": mention["evidence_start"], "end": mention["evidence_end"], "review_status": "pending_group_review"})
-    for zone in zones:
-        scoped = [c for c in clusters if c["primary_zone"] == zone]
-        scoped.sort(key=lambda c: (-c["member_count"], c["cluster_id"]))
-        for c in scoped[:4]:
-            basis = c.get("naming_reason", "")
-            summary = c.get("summary_points", [])
-            rows.append({"kind": "cluster", "zone": zone, "id": c["cluster_id"], "type": "shelf", "document_id": summary[0]["vbpl_id"] if summary else "", "symbol": summary[0]["so_ky_hieu"] if summary else "", "claim_or_name": c["topic_name"], "evidence": summary[0]["evidence_text"] if summary else "", "start": summary[0]["evidence_start"] if summary else "", "end": summary[0]["evidence_end"] if summary else "", "naming_basis": basis, "review_status": "pending_group_review"})
+    largest = sorted(clusters, key=lambda c: (-c["member_count"], c["cluster_id"]))[:12]
+    for c in largest:
+        summary = c.get("summary_points", [])
+        rows.append({"kind": "cluster", "zone": c["primary_zone"], "id": c["cluster_id"], "type": c["level"], "document_id": summary[0]["vbpl_id"] if summary else "", "symbol": summary[0]["so_ky_hieu"] if summary else "", "claim_or_name": c["topic_name"], "evidence": summary[0]["evidence_text"] if summary else "", "start": summary[0]["evidence_start"] if summary else "", "end": summary[0]["evidence_end"] if summary else "", "naming_basis": c.get("naming_reason", ""), "member_count": c["member_count"], "review_status": "pending_group_review"})
     return rows
 
 
@@ -809,11 +809,12 @@ def main() -> None:
         "counts": {**tree_metrics, "chunks": tree_metrics["chunks"], "relations": len(raw_snapshot["relations"]), "entities": len(raw_snapshot["entities"]), "entity_mentions": len(mention_rows), "triples": len(raw_snapshot["triples"]), "provision_nodes": len(provision_nodes), "provisions_with_entity_link": len(set(linked) & {n["node_id"] for n in provision_nodes}), "provisions_without_entity_link": len([n for n in provision_nodes if n["node_id"] not in linked]), "unlinked_provision_groups": len(unlinked_by_scope), "clusters": len(clusters), "parent_shelves": len(parents), "overflow_compartments": sum(c.get("level") == "compartment" for c in clusters)},
         "pruning": {"thresholds": raw_snapshot["summary"]["thresholds"], "removed": sum(r["action"] == "removed" for r in prune_rows), "downweighted": sum(r["action"] == "downweighted" for r in prune_rows), "table": "reports/stage4_entity_pruning.csv"},
         "cluster_sizes": {"count": len(sizes), "mean": round(sum(sizes)/len(sizes), 2), "median": median, "min": min(sizes), "max": max(sizes), "singleton_count": sum(s == 1 for s in sizes), "singleton_ratio": round(sum(s == 1 for s in sizes)/len(sizes), 4), "cap": MAX_PROVISIONS},
+        "overflow_parent_shelves": [{"cluster_id": p["cluster_id"], "topic_name": p["topic_name"], "member_count": p["member_count"], "child_compartments": len(p["child_cluster_ids"])} for p in parents],
         "cluster_names": name_metrics,
         "external_targets": {"total": mapping["total_external_targets"], "mapped": mapping["mapped_count"], "exceptions": mapping["unmapped_count"], "exceptions_by_reason": dict(Counter(r["reason"].split(":", 1)[0] for r in exceptions)), "basis": "Unique exact official symbol match with issuer-code corroboration; no fuzzy title guessing."},
         "evidence_checks": {"relations": {"checked": len(raw_snapshot["relations"]), "exact": relation_exact}, "entity_mentions": {"checked": len(mention_rows), "exact": entity_exact}, "triples": {"checked": len(raw_snapshot["triples"]), "exact": triple_exact}, "summary_spans": {"checked": len(summary_points), "exact": summary_exact}, "chunks": {"checked": tree_metrics["chunks"], "exact_hash_and_offset": 10118}, "normalized_document_hashes": {"checked": 211, "matched": 211}},
         "neo4j": {"first_reload": counts1, "second_reload": counts2, "equal": counts1 == counts2, "clusters_after_second_merge": cluster_counts2["nodes_by_label"].get("Cluster", 0), "simulation_add_update_delete_obsolete_version": "passed inside rollback transaction; no fixture persisted"},
-        "manual_review": {"file": "reports/stage4_manual_review.csv", "relations": sum(r["kind"] == "relation" for r in qa_rows), "entities": sum(r["kind"] == "entity" for r in qa_rows), "clusters": sum(r["kind"] == "cluster" for r in qa_rows), "status": "pending_group_review"},
+        "manual_review": {"file": "reports/stage4_manual_review.csv", "relations": sum(r["kind"] == "relation" for r in qa_rows), "entities": sum(r["kind"] == "entity" for r in qa_rows), "clusters": sum(r["kind"] == "cluster" for r in qa_rows), "cluster_sampling": "12 kệ/ngăn có nhiều điều khoản thành viên nhất", "status": "pending_group_review"},
         "unlinked_provision_groups": [{"symbol": k[0], "chapter": k[1], "count": v} for k,v in sorted(unlinked_by_scope.items())],
         "runtime_seconds": round(time.perf_counter()-started, 2),
         "incremental_runtime_seconds": None,
@@ -821,7 +822,7 @@ def main() -> None:
         "limitations": ["Human review is pending; automated evidence matching does not establish legal correctness of extracted meaning or cluster labels."],
     }
     write_json(REPORT_JSON, report)
-    REPORT_MD.write_text(render_report(report), encoding="utf-8")
+    REPORT_MD.write_text(render_report(report) + render_shelf_details(report), encoding="utf-8")
     state = json.loads((WORK / "checkpoint.json").read_text(encoding="utf-8"))
     state["build_complete"] = True
     state["input_fingerprint"] = input_fingerprint
@@ -830,6 +831,12 @@ def main() -> None:
     state["completed_at"] = snapshot_at
     write_json(WORK / "checkpoint.json", state)
     print(json.dumps({"documents": 211, "chunks": 10118, "relations": report["counts"]["relations"], "entities": report["counts"]["entities"], "provisions": len(provision_nodes), "clusters": len(clusters), "max_cluster": max(sizes), "runtime_s": report["runtime_seconds"], "report": str(REPORT_MD.relative_to(ROOT))}, ensure_ascii=False))
+
+
+def render_shelf_details(r: dict) -> str:
+    regular = r["counts"]["clusters"] - r["counts"]["overflow_compartments"]
+    parents = "\n".join(f"- {p['topic_name']}: {p['member_count']} điều khoản, {p['child_compartments']} ngăn con." for p in r.get("overflow_parent_shelves", []))
+    return f"""\n## Kệ chủ đề và ngăn con\n\n- {regular} kệ thường; {r['counts']['overflow_compartments']} ngăn con thuộc riêng {len(r.get('overflow_parent_shelves', []))} kệ vượt ngưỡng. Kệ cha chỉ là tiêu đề tổ chức; mọi kệ/ngăn có thể chọn đều không quá {r['cluster_sizes']['cap']} điều khoản. Lớn nhất hiện có {r['cluster_sizes']['max']}.\n{parents}\n- Tên trùng sau chuẩn hóa: {r['cluster_names']['duplicate_names_after']}; tên một khái niệm chung còn lại: {r['cluster_names']['generic_names_after']}.\n- Mẫu cụm trong file rà soát là {r['manual_review'].get('cluster_sampling', '12 kệ/ngăn lớn nhất theo số điều khoản')}; trạng thái vẫn chờ nhóm kiểm tra.\n"""
 
 
 def render_report(r: dict) -> str:

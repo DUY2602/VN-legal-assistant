@@ -17,3 +17,11 @@
 - Có 1841 điều khoản/phần không nối được thực thể (31.3%); được gom theo chương/văn bản, không tạo cạnh giả. Chi tiết trong báo cáo JSON.
 - Mẫu kiểm tra tay và các bảng ngoại lệ được giữ riêng để nhóm duyệt.
 - Chưa gộp `main`; bản chiếu chỉ chạy Neo4j local.
+
+## Kệ chủ đề và ngăn con
+
+- 410 kệ thường; 299 ngăn con thuộc riêng 2 kệ vượt ngưỡng. Kệ cha chỉ là tiêu đề tổ chức; mọi kệ/ngăn có thể chọn đều không quá 250 điều khoản. Lớn nhất hiện có 240.
+- Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế: 2603 điều khoản, 210 ngăn con.
+- Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử: 733 điều khoản, 89 ngăn con.
+- Tên trùng sau chuẩn hóa: 0; tên một khái niệm chung còn lại: 0.
+- Mẫu cụm trong file rà soát là 12 kệ/ngăn có nhiều điều khoản thành viên nhất; trạng thái vẫn chờ nhóm kiểm tra.

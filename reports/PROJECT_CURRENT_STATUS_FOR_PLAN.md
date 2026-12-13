@@ -389,3 +389,13 @@ Viewer: from the repo root run `python -m http.server 8000 --directory reports/s
 - Reports: `reports/stage4_official211_report.md`, `reports/stage4_official211_report.json`, `reports/stage4_manual_review.csv`, `reports/stage4_entity_pruning.csv`, `reports/stage4_external_target_exceptions.csv`.
 - Manual QA has 15 relations, 15 entities, and 12 clusters, stratified across three zones. All remain `pending_group_review`; no legal approval is claimed. This human review is the remaining acceptance gate before Stage 4 can be called fully approved and before proceeding to later phases.
 - Pre-existing untracked `data/chunk_samples/`, `data/warehouse_staging/`, and `reports/sample10_chunking_report.md` were not added to the Stage 4 commit.
+
+### Stage 4 follow-up: single shelf view (2026-12-13)
+
+- Starting checkpoint: `8c2ed4e3dedc4b4cd578cd421deeef8e6ff74ae7` on `Test-and-changing-data-crawling`.
+- The viewer now presents one shelf list. It groups child compartments only under the two source communities that exceed 250 provisions; the two overflow parents are labeled as organizers, not ordinary shelves. The old `coarse` / `fine` level wording is absent from the viewer.
+- Preserved the committed Stage 4 cluster membership rather than rerunning Leiden: 410 ordinary shelves and 299 child compartments under the two overflow parents. Their totals (2,603 and 733 provisions) equal the sum of their children. The largest selectable leaf has 240 provisions. All 5,880 provisions occur exactly once in the 709 leaf units.
+- Overflow parent names are explicit and evidence-based: “Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế” and “Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử”. The 778 leaf labels have 0 duplicate names and 0 generic one-concept labels under the reviewed rule.
+- Refreshed the manual review CSV to contain the 12 largest shelves/compartments by member count. All remain `pending_group_review`; this is still a group review gate, not legal approval.
+- Verification: zone counts 58/55/98; normalized hashes 211/211; summary evidence 1,827/1,827; backlog overlap 0; local Neo4j shelf reloads identical twice with levels 410/299/2 and 5,880 membership edges; JavaScript syntax and `git diff --check` pass. No Supabase or cloud Neo4j access.
+- Updated artifacts: `scripts/build_official211_graph_stage4.py`, `reports/official211_graph_viewer/`, `reports/stage4_manual_review.csv`, and Stage 4 report files. No main-branch merge.
