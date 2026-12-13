@@ -1,0 +1,462 @@
+{
+  "generated_at": "2026-12-13T04:11:59.612529+00:00",
+  "neo4j_uri": "bolt://localhost:7687",
+  "load_idempotency_2x": {
+    "snapshot_path": "reports\\sample10_graph_viewer\\graph_snapshot.json",
+    "snapshot_at": "2026-12-13T04:05:56.614214+00:00",
+    "constraints_and_indexes_count": 9,
+    "skipped_triples_missing_pruned_entity": 0,
+    "expected_from_snapshot": {
+      "total_nodes": 2766,
+      "nodes_by_label": {
+        "Document": 10,
+        "LegalNode": 1170,
+        "Entity": 1283,
+        "ExternalTarget": 303
+      },
+      "total_edges": 7713,
+      "edges_by_type": {
+        "HAS_NODE": 1170,
+        "CONTAINS": 132,
+        "MENTIONS": 5367,
+        "LEGAL_TRIPLE": 187,
+        "AMENDS": 18,
+        "SUPPLEMENTS": 14,
+        "SUPERSEDES": 1,
+        "GUIDES": 25,
+        "REFERS_TO": 324,
+        "DEFINES": 147,
+        "SANCTIONS": 328
+      },
+      "total_legal_relations": 857
+    },
+    "runs": [
+      {
+        "run_index": 1,
+        "elapsed_ms": 1323.17,
+        "total_nodes": 2766,
+        "nodes_by_label": {
+          "Document": 10,
+          "Entity": 1283,
+          "ExternalTarget": 303,
+          "LegalNode": 1170
+        },
+        "total_edges": 7713,
+        "edges_by_type": {
+          "AMENDS": 18,
+          "CONTAINS": 132,
+          "DEFINES": 147,
+          "GUIDES": 25,
+          "HAS_NODE": 1170,
+          "LEGAL_TRIPLE": 187,
+          "MENTIONS": 5367,
+          "REFERS_TO": 324,
+          "SANCTIONS": 328,
+          "SUPERSEDES": 1,
+          "SUPPLEMENTS": 14
+        },
+        "total_legal_relations": 857,
+        "evidence_edges_missing_provenance": 0
+      },
+      {
+        "run_index": 2,
+        "elapsed_ms": 945.52,
+        "total_nodes": 2766,
+        "nodes_by_label": {
+          "Document": 10,
+          "Entity": 1283,
+          "ExternalTarget": 303,
+          "LegalNode": 1170
+        },
+        "total_edges": 7713,
+        "edges_by_type": {
+          "AMENDS": 18,
+          "CONTAINS": 132,
+          "DEFINES": 147,
+          "GUIDES": 25,
+          "HAS_NODE": 1170,
+          "LEGAL_TRIPLE": 187,
+          "MENTIONS": 5367,
+          "REFERS_TO": 324,
+          "SANCTIONS": 328,
+          "SUPERSEDES": 1,
+          "SUPPLEMENTS": 14
+        },
+        "total_legal_relations": 857,
+        "evidence_edges_missing_provenance": 0
+      }
+    ],
+    "idempotent_across_runs": true,
+    "matches_snapshot_exactly": true,
+    "passed": true
+  },
+  "neo4j_and_gds": {
+    "dbms_components": [
+      {
+        "name": "Neo4j Kernel",
+        "versions": [
+          "5.26.35"
+        ],
+        "edition": "community"
+      }
+    ],
+    "gds_available": true,
+    "gds_version": "2.13.16",
+    "gds_projection": {
+      "graphName": "sample10_gds",
+      "nodeCount": 2453,
+      "relationshipCount": 11598,
+      "projectMillis": 13
+    },
+    "louvain": {
+      "status": "PASS",
+      "community_count": 381,
+      "modularity": 0.773393,
+      "ran_levels": 3,
+      "compute_ms": 1510
+    },
+    "leiden": {
+      "status": "PASS",
+      "community_count": 382,
+      "modularity": 0.774036,
+      "ran_levels": 3,
+      "compute_ms": 46
+    },
+    "gds_total_elapsed_ms": 1651.59
+  },
+  "benchmark_2_methods": {
+    "corpus": {
+      "docs": 10,
+      "baseline_chunks": 1257,
+      "question_count": 8
+    },
+    "avg_latency_ms": {
+      "baseline_a_local_hybrid": 9.81,
+      "neo4j_b_cypher_graph": 5.71
+    },
+    "cases": [
+      {
+        "id": "Q1_single_hop_defines",
+        "category": "single_hop_lookup",
+        "question": "Luật Sở hữu trí tuệ 50/2005/QH11 Điều 4 định nghĩa Quyền tác giả",
+        "baseline_a": {
+          "latency_ms": 11.7,
+          "result_count": 10,
+          "target_hit": false,
+          "top1_doc": "50/2005/QH11",
+          "quality_note": "Missed expected Article 4 definition in top-10"
+        },
+        "neo4j_b": {
+          "latency_ms": 4.12,
+          "result_count": 2,
+          "target_hit": true,
+          "sample_targets": [
+            "Quyền tác giả",
+            "Quyền liên quan đến quyền tác giả (sau đây gọi"
+          ],
+          "quality_note": "Exact DEFINES edge match (2 definition spans with verbatim offsets)"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q2_single_hop_amends",
+        "category": "single_hop_lookup",
+        "question": "Thông tư 06/2024/TT-BKHCN sửa đổi văn bản nào",
+        "baseline_a": {
+          "latency_ms": 8.01,
+          "result_count": 10,
+          "expected_targets_found": 2,
+          "target_hit": true,
+          "quality_note": "Found 2/2 amended external docs inside raw chunk snippets"
+        },
+        "neo4j_b": {
+          "latency_ms": 5.08,
+          "result_count": 16,
+          "distinct_targets": 14,
+          "target_hit": true,
+          "sample_targets": [
+            "Nghị định số 99/2013/NĐ-CP",
+            "Thông tư số 11/2015/TT-BKHCN",
+            "khoản 2",
+            "khoản 2 Điều 19",
+            "Điều 1"
+          ],
+          "quality_note": "Returned 14 structured AMENDS targets directly with provenance"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q3_multihop_06_2024_chain",
+        "category": "multi_hop_chain",
+        "question": "Chuỗi sửa đổi bổ sung bãi bỏ dẫn chiếu trong Thông tư 06/2024/TT-BKHCN",
+        "baseline_a": {
+          "latency_ms": 9.62,
+          "result_count": 10,
+          "chains_reconstructed": 0,
+          "max_hops": 0,
+          "quality_note": "Returns flat ranked chunks; cannot traverse or reconstruct directed multi-hop chains"
+        },
+        "neo4j_b": {
+          "latency_ms": 10.16,
+          "result_count": 50,
+          "chains_reconstructed": 50,
+          "multihop_paths_ge_2": 50,
+          "max_hops": 2,
+          "sample_chain": {
+            "path_nodes": [
+              "doc/article:1/clause:article:1:1",
+              "doc/article:1",
+              "Điểm a Khoản 16 Điều 14 Nghị định số 99/2013/NĐ-CP"
+            ],
+            "rel_types": [
+              "AMENDS",
+              "REFERS_TO"
+            ],
+            "hops": 2
+          },
+          "quality_note": "Reconstructed 50 directed chains (max 2 hops, 50 paths >= 2 hops)"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q4_multihop_corpus_2hop_chains",
+        "category": "multi_hop_chain",
+        "question": "Chuỗi liên kết 2 bước giữa các điều khoản sửa đổi bổ sung bãi bỏ và dẫn chiếu trong toàn bộ 10 văn bản",
+        "baseline_a": {
+          "latency_ms": 15.41,
+          "result_count": 10,
+          "chains_reconstructed": 0,
+          "quality_note": "Flat chunk search cannot join Article A -> Article B -> Target C across hops"
+        },
+        "neo4j_b": {
+          "latency_ms": 7.22,
+          "result_count": 50,
+          "chains_reconstructed": 50,
+          "sample_chain": {
+            "doc": "50/2005/QH11",
+            "hop0": "doc/part:PHẦN THỨ HAI/chapter:Chương III/article:43",
+            "rel1": "REFERS_TO",
+            "hop1": "doc/part:PHẦN THỨ HAI/chapter:Chương II/section:Mục 1#2/article:27",
+            "rel2": "REFERS_TO",
+            "hop2": "doc/part:PHẦN THỨ HAI/chapter:Chương II/section:Mục 1#2/article:19"
+          },
+          "quality_note": "Found 50 verified 2-hop directed legal chains across corpus"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q5_all_clauses_bkhcn",
+        "category": "all_clauses_for_entity",
+        "question": "Tất cả các điều khoản đề cập đến Bộ Khoa học và Công nghệ",
+        "ground_truth_distinct_clauses": 30,
+        "baseline_a": {
+          "latency_ms": 10.64,
+          "result_count": 10,
+          "matching_chunks_in_top10": 7,
+          "recall_at_10_upper_bound": 0.2333,
+          "quality_note": "Top-10 capped at 7 chunks out of 30 ground-truth clauses"
+        },
+        "neo4j_b": {
+          "latency_ms": 5.79,
+          "result_count": 30,
+          "exact_clause_recall": 1.0,
+          "distinct_docs": 4,
+          "quality_note": "Exhaustive 100% recall (30/30 clauses across 4 docs)"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q6_all_clauses_sang_che",
+        "category": "all_clauses_for_entity",
+        "question": "Tất cả các điều khoản đề cập đến sáng chế",
+        "ground_truth_distinct_clauses": 61,
+        "baseline_a": {
+          "latency_ms": 7.61,
+          "result_count": 10,
+          "matching_chunks_in_top10": 10,
+          "recall_at_10_upper_bound": 0.1639,
+          "quality_note": "Top-10 capped at 10 chunks out of 61 ground-truth clauses"
+        },
+        "neo4j_b": {
+          "latency_ms": 5.84,
+          "result_count": 61,
+          "exact_clause_recall": 1.0,
+          "distinct_docs": 4,
+          "quality_note": "Exhaustive 100% recall (61/61 clauses across 4 docs)"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q7_shortest_path_bkhcn_vbbh",
+        "category": "shortest_connecting_path",
+        "question": "Đường kết nối ngắn nhất giữa Bộ Khoa học và Công nghệ và Văn bằng bảo hộ",
+        "baseline_a": {
+          "latency_ms": 9.0,
+          "result_count": 10,
+          "cooccurring_chunks": 0,
+          "path_found": false,
+          "quality_note": "No graph path computation; can only check single-chunk co-occurrence"
+        },
+        "neo4j_b": {
+          "latency_ms": 3.69,
+          "result_count": 1,
+          "path_found": true,
+          "shortest_hops": 2,
+          "sample_path": {
+            "hops": 2,
+            "path_nodes": [
+              "Bộ Khoa học và Công nghệ",
+              "doc/article:1/clause:article:1:1",
+              "Văn bằng bảo hộ"
+            ],
+            "rel_types": [
+              "MENTIONS",
+              "MENTIONS"
+            ]
+          },
+          "quality_note": "Found shortest path in 2 hops"
+        },
+        "winner": "neo4j_b"
+      },
+      {
+        "id": "Q8_shortest_path_tac_gia_btth",
+        "category": "shortest_connecting_path",
+        "question": "Đường kết nối ngắn nhất giữa tác giả và bồi thường thiệt hại",
+        "baseline_a": {
+          "latency_ms": 6.49,
+          "result_count": 10,
+          "cooccurring_chunks": 0,
+          "path_found": false,
+          "quality_note": "No graph path computation; cannot link cross-article/cross-entity hops"
+        },
+        "neo4j_b": {
+          "latency_ms": 3.8,
+          "result_count": 1,
+          "path_found": true,
+          "shortest_hops": 2,
+          "sample_path": {
+            "hops": 2,
+            "path_nodes": [
+              "tác giả",
+              "doc/part:PHẦN THỨ TƯ/chapter:Chương XVII/article:203",
+              "bồi thường thiệt hại"
+            ],
+            "rel_types": [
+              "MENTIONS",
+              "MENTIONS"
+            ]
+          },
+          "quality_note": "Found shortest path in 2 hops"
+        },
+        "winner": "neo4j_b"
+      }
+    ],
+    "objective_assessment": {
+      "where_graph_helps": [
+        "Exhaustive entity-to-clause recall (Q5, Q6): 100% recall across all 10 docs vs Top-K truncation in chunk search.",
+        "Multi-hop amendment/supplement/supersede/reference chain traversal (Q3, Q4): directed 1-3 hop chains impossible with flat chunk ranking.",
+        "Shortest connecting path between legal entities (Q7, Q8): explicit explainable hop path with verbatim evidence edges.",
+        "Structured relation filtering (Q2): directly enumerates AMENDS/DEFINES targets with exact character offsets."
+      ],
+      "where_graph_does_not_help": [
+        "Open-ended natural-language / paraphrased legal questions where exact entity names or relation types are not mentioned (requires dense vector + BM25 hybrid retrieval).",
+        "Simple single-hop keyword passage lookup (Q2): local BM25/hybrid already surfaces the amended document snippets in ~8.6 ms without needing a separate graph database.",
+        "External cross-document chains where the amended/guided document is not yet ingested in the 10-doc sample (currently resolved as ExternalTarget placeholders until full 211-doc corpus is loaded)."
+      ]
+    }
+  },
+  "incremental_and_drift": {
+    "initial_sync": {
+      "in_sync": true,
+      "node_delta": 0,
+      "edge_delta": 0,
+      "extra_docs": [],
+      "missing_docs": [],
+      "hash_mismatches": [],
+      "dangling_legal_nodes": 0,
+      "orphan_external_targets": 0,
+      "neo4j_total_nodes": 2766,
+      "neo4j_total_edges": 7713
+    },
+    "step_add_simulated_doc": {
+      "sim_doc_id": "SIM-STAGE25-DOC",
+      "nodes_after_add": 2771,
+      "edges_after_add": 7718
+    },
+    "step_edit_relation": {
+      "relation_id": "sim-rel-amends-1",
+      "updated_target_ref": "Luật 50/2005/QH11 (đã cập nhật)",
+      "updated_sha": "sim_rel1_sha_v2"
+    },
+    "step_delete_relation": {
+      "relation_id": "sim-rel-refers-2",
+      "remaining_count": 0,
+      "orphan_external_targets": 0
+    },
+    "step_expire_version": {
+      "sim_doc_id": "SIM-STAGE25-DOC",
+      "active_docs_count": 10,
+      "expired_docs_count": 1
+    },
+    "step_drift_detection": {
+      "in_sync": false,
+      "node_delta": 4,
+      "edge_delta": 4,
+      "extra_docs": [
+        "SIM-STAGE25-DOC"
+      ],
+      "missing_docs": [],
+      "hash_mismatches": [],
+      "dangling_legal_nodes": 0,
+      "orphan_external_targets": 0,
+      "neo4j_total_nodes": 2770,
+      "neo4j_total_edges": 7717
+    },
+    "step_post_cleanup_sync": {
+      "in_sync": true,
+      "node_delta": 0,
+      "edge_delta": 0,
+      "extra_docs": [],
+      "missing_docs": [],
+      "hash_mismatches": [],
+      "dangling_legal_nodes": 0,
+      "orphan_external_targets": 0,
+      "neo4j_total_nodes": 2766,
+      "neo4j_total_edges": 7713
+    },
+    "passed": true
+  },
+  "verbatim_traceability_and_backlog": {
+    "disk_normalized_txt_matched_docs": 10,
+    "sample_disk_paths": {
+      "16748": "data\\crawl_manifests\\16748\\20261210T135405+0700\\normalized.txt",
+      "95942": "data\\crawl_manifests\\95942\\20261210T131006+0700\\normalized.txt",
+      "123514": "data\\crawl_manifests\\123514\\20261210T132627+0700\\normalized.txt"
+    },
+    "total_neo4j_evidence_edges_checked": 6411,
+    "verbatim_exact_matches": 6411,
+    "verbatim_mismatches": 0,
+    "verbatim_match_rate": 1.0,
+    "backlog_docs_total": 24,
+    "backlog_docs_in_neo4j": 0,
+    "passed": true
+  },
+  "fallback_when_neo4j_down": {
+    "simulated_unavailable_uri": "bolt://localhost:17687",
+    "caught_exception": "ServiceUnavailable",
+    "fallback_used": true,
+    "fallback_engine": "LocalHybridBaseline (BM25 + lexical RRF on local chunks)",
+    "fallback_result_count": 5,
+    "total_latency_ms": 2022.85,
+    "passed": true
+  },
+  "scaling_recommendation_211_docs": {
+    "recommended_architecture": "Hybrid retrieval (Supabase pgvector + BM25 for semantic/passage search) augmented by Neo4j graph projection for multi-hop legal chains, exhaustive entity-clause lookup, and shortest-path explainability.",
+    "prerequisites_before_211_docs": [
+      "Resolve cross-document AMENDS/SUPPLEMENTS/SUPERSEDES/GUIDES target_ref strings to in-corpus Document.vbpl_id so cross-doc chains become native Document/LegalNode edges instead of ExternalTarget placeholders.",
+      "Run Stage 2.5 noise pruning rules tuned to 211-doc document-frequency thresholds (e.g., doc_freq >= 60% instead of >= 7/10).",
+      "Keep Supabase/normalized.txt as source of truth and run automated drift checks after every incremental batch load."
+    ]
+  },
+  "all_checks_passed": true
+}

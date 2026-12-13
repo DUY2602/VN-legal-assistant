@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-13T03:25:39.706342+00:00",
+  "verified_at": "2026-12-13T04:05:56.614214+00:00",
   "sample_doc_ids": [
     "16748",
     "95942",
@@ -27,42 +27,85 @@
       "amends": 18,
       "supersedes": 1
     },
-    "total_entities": 1310,
+    "total_entities": 1283,
     "entities_by_type": {
-      "authority": 15,
-      "condition": 334,
+      "authority": 13,
+      "condition": 317,
       "deadline": 29,
-      "object": 23,
-      "obligation": 188,
+      "object": 21,
+      "obligation": 186,
       "penalty": 10,
       "permitted_or_prohibited_act": 278,
-      "right": 407,
-      "subject": 26
+      "right": 405,
+      "subject": 24
     },
-    "total_entity_mentions": 8498,
-    "merged_duplicate_mentions": 7188,
-    "total_triples": 448,
+    "total_entity_mentions": 5367,
+    "merged_duplicate_mentions": 4084,
+    "total_triples": 187,
     "triples_by_predicate": {
-      "chuyển_giao": 68,
-      "có_nghĩa_vụ": 159,
-      "bị_cấm": 37,
-      "có_quyền": 109,
-      "quản_lý": 62,
-      "được_phép": 1,
-      "bồi_thường": 12
+      "quản_lý": 16,
+      "có_nghĩa_vụ": 71,
+      "bị_cấm": 31,
+      "chuyển_giao": 14,
+      "có_quyền": 47,
+      "bồi_thường": 8
     },
     "uncertain_duplicates_count": 120,
-    "pending_verification_count": 0
+    "pending_verification_count": 0,
+    "stage2_5_pruning": {
+      "entities_removed": 27,
+      "entities_downweighted": 4,
+      "triples_removed": 261,
+      "counts_before": {
+        "total_docs": 10,
+        "structure_nodes": 1173,
+        "entity_nodes": 1310,
+        "total_graph_nodes": 2483,
+        "contains_edges": 1163,
+        "relation_edges": 857,
+        "triple_edges": 448,
+        "mention_edges_dedup": 3878,
+        "total_entity_mentions": 8498,
+        "total_graph_edges": 6346,
+        "semantic_edges_excluding_mentions": 2468
+      },
+      "counts_after": {
+        "total_docs": 10,
+        "structure_nodes": 1170,
+        "entity_nodes": 1283,
+        "total_graph_nodes": 2453,
+        "contains_edges": 1160,
+        "relation_edges": 857,
+        "triple_edges": 187,
+        "mention_edges_dedup": 2833,
+        "total_entity_mentions": 5367,
+        "total_graph_edges": 5037,
+        "semantic_edges_excluding_mentions": 2204
+      },
+      "counts_delta": {
+        "total_docs": 0,
+        "structure_nodes": -3,
+        "entity_nodes": -27,
+        "total_graph_nodes": -30,
+        "contains_edges": -3,
+        "relation_edges": 0,
+        "triple_edges": -261,
+        "mention_edges_dedup": -1045,
+        "total_entity_mentions": -3131,
+        "total_graph_edges": -1309,
+        "semantic_edges_excluding_mentions": -264
+      }
+    }
   },
   "evidence_verification": {
     "relations_checked": 857,
     "relations_exact_matched": 857,
     "relations_mismatched": 0,
-    "entity_mentions_checked": 8498,
-    "entity_mentions_exact_matched": 8498,
+    "entity_mentions_checked": 5367,
+    "entity_mentions_exact_matched": 5367,
     "entity_mentions_mismatched": 0,
-    "triples_checked": 448,
-    "triples_exact_matched": 448,
+    "triples_checked": 187,
+    "triples_exact_matched": 187,
     "triples_mismatched": 0,
     "ungrounded_in_graph": 0
   },
@@ -239,44 +282,34 @@
         "sample_evidence_text": "pháp nhân"
       },
       {
-        "entity_id": "a34ca5ca-7c2b-5c16-948b-81cfc9bd4750",
+        "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
         "entity_type": "subject",
-        "canonical_name": "tổ chức, cá nhân",
-        "mention_count": 260,
+        "canonical_name": "tác giả",
+        "mention_count": 212,
         "sample_so_ky_hieu": "50/2005/QH11",
-        "sample_evidence_start": 777,
-        "sample_evidence_end": 793,
-        "sample_evidence_text": "tổ chức, cá nhân"
+        "sample_evidence_start": 597,
+        "sample_evidence_end": 604,
+        "sample_evidence_text": "tác giả"
       },
       {
-        "entity_id": "921603b4-2099-5d2f-842c-8f29dd04adeb",
+        "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
         "entity_type": "object",
-        "canonical_name": "tài sản",
-        "mention_count": 1272,
+        "canonical_name": "nhãn hiệu",
+        "mention_count": 285,
         "sample_so_ky_hieu": "50/2005/QH11",
-        "sample_evidence_start": 18016,
-        "sample_evidence_end": 18023,
-        "sample_evidence_text": "tài sản"
+        "sample_evidence_start": 1362,
+        "sample_evidence_end": 1371,
+        "sample_evidence_text": "nhãn hiệu"
       },
       {
-        "entity_id": "899408e4-ba8a-5537-abc0-f6555a5d8a57",
+        "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
         "entity_type": "object",
-        "canonical_name": "công nghệ",
-        "mention_count": 754,
+        "canonical_name": "sáng chế",
+        "mention_count": 227,
         "sample_so_ky_hieu": "50/2005/QH11",
-        "sample_evidence_start": 134528,
-        "sample_evidence_end": 134537,
-        "sample_evidence_text": "công nghệ"
-      },
-      {
-        "entity_id": "a3510ef8-4756-58d3-95dc-2c5a51ad6bc6",
-        "entity_type": "right",
-        "canonical_name": "quyền sở hữu",
-        "mention_count": 445,
-        "sample_so_ky_hieu": "50/2005/QH11",
-        "sample_evidence_start": 641,
-        "sample_evidence_end": 653,
-        "sample_evidence_text": "quyền sở hữu"
+        "sample_evidence_start": 1271,
+        "sample_evidence_end": 1279,
+        "sample_evidence_text": "sáng chế"
       },
       {
         "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
@@ -289,14 +322,14 @@
         "sample_evidence_text": "QUYỀN SỬ DỤNG"
       },
       {
-        "entity_id": "73e7af2b-c879-5843-adad-f815c3e39a42",
-        "entity_type": "obligation",
-        "canonical_name": "có nghĩa vụ sau đây",
-        "mention_count": 7,
-        "sample_so_ky_hieu": "91/2015/QH13",
-        "sample_evidence_start": 326098,
-        "sample_evidence_end": 326117,
-        "sample_evidence_text": "có nghĩa vụ sau đây"
+        "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+        "entity_type": "right",
+        "canonical_name": "quyền yêu cầu",
+        "mention_count": 41,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 80389,
+        "sample_evidence_end": 80402,
+        "sample_evidence_text": "quyền yêu cầu"
       },
       {
         "entity_id": "42e3eaaf-87e0-58c2-acbd-8dc7b8c981e1",
@@ -307,6 +340,16 @@
         "sample_evidence_start": 45163,
         "sample_evidence_end": 45182,
         "sample_evidence_text": "nghĩa vụ thanh toán"
+      },
+      {
+        "entity_id": "586661d1-0aaf-5290-828b-b6e1ac736936",
+        "entity_type": "obligation",
+        "canonical_name": "có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ",
+        "mention_count": 3,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 167254,
+        "sample_evidence_end": 167316,
+        "sample_evidence_text": "có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ"
       },
       {
         "entity_id": "d4d6f340-b0de-5f6d-8ec4-4d17c6826f7e",
@@ -329,24 +372,24 @@
         "sample_evidence_text": "hành vi cạnh tranh không lành mạnh liên quan đến việc chiếm hữu, sử dụng tên mi"
       },
       {
-        "entity_id": "d921b882-c00f-544e-b917-5971b27fc8ba",
+        "entity_id": "e814ee31-4086-5d69-b8b4-ffd991b684a6",
         "entity_type": "condition",
-        "canonical_name": "trừ trường hợp có thoả thuận khác",
-        "mention_count": 64,
-        "sample_so_ky_hieu": "50/2005/QH11",
-        "sample_evidence_start": 36045,
-        "sample_evidence_end": 36078,
-        "sample_evidence_text": "trừ trường hợp có thoả thuận khác"
+        "canonical_name": "trừ trường hợp quy định tại khoản 2 Điều này",
+        "mention_count": 8,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 74784,
+        "sample_evidence_end": 74828,
+        "sample_evidence_text": "trừ trường hợp quy định tại khoản 2 Điều này"
       },
       {
-        "entity_id": "9b1cd029-9a9f-5d15-bb47-fea689da1852",
+        "entity_id": "dad9c8e7-0ce2-521b-ac8e-b6bbfd3603f6",
         "entity_type": "condition",
-        "canonical_name": "trong trường hợp sau đây",
-        "mention_count": 48,
+        "canonical_name": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
+        "mention_count": 7,
         "sample_so_ky_hieu": "91/2015/QH13",
-        "sample_evidence_start": 14746,
-        "sample_evidence_end": 14770,
-        "sample_evidence_text": "trong trường hợp sau đây"
+        "sample_evidence_start": 8314,
+        "sample_evidence_end": 8378,
+        "sample_evidence_text": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác"
       },
       {
         "entity_id": "4ac62cc0-663c-5633-8404-d7068c256e6e",
@@ -419,69 +462,6 @@
     },
     {
       "entity_type": "condition",
-      "entity_a_id": "7edfc141-74a0-5476-956f-0fd042159cd1",
-      "entity_a_name": "trong trường hợp các bên có thỏa thuận, trừ trường hợp luật có quy định khác",
-      "entity_b_id": "24a1b257-7d40-5e4f-87ce-41cb079cdf40",
-      "entity_b_name": "trừ trường hợp luật có quy định khác",
-      "token_jaccard": 0.6154,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "d7614ef2-d97e-560d-a56f-9de47000a8b0",
-      "entity_a_name": "trong trường hợp do luật quy định",
-      "entity_b_id": "45ec4c08-73fe-5450-96d4-4328463c420b",
-      "entity_b_name": "trong trường hợp luật có quy định",
-      "token_jaccard": 0.75,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "d7614ef2-d97e-560d-a56f-9de47000a8b0",
-      "entity_a_name": "trong trường hợp do luật quy định",
-      "entity_b_id": "30707f00-6147-5c1c-9ec3-087abc642d55",
-      "entity_b_name": "trong trường hợp luật quy định",
-      "token_jaccard": 0.8571,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "45ec4c08-73fe-5450-96d4-4328463c420b",
-      "entity_a_name": "trong trường hợp luật có quy định",
-      "entity_b_id": "30707f00-6147-5c1c-9ec3-087abc642d55",
-      "entity_b_name": "trong trường hợp luật quy định",
-      "token_jaccard": 0.8571,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "45ec4c08-73fe-5450-96d4-4328463c420b",
-      "entity_a_name": "trong trường hợp luật có quy định",
-      "entity_b_id": "fc3fa0cb-5c30-5e29-b6b8-7b9e3322f335",
-      "entity_b_name": "trong trường hợp pháp luật có quy định",
-      "token_jaccard": 0.875,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "30707f00-6147-5c1c-9ec3-087abc642d55",
-      "entity_a_name": "trong trường hợp luật quy định",
-      "entity_b_id": "fc3fa0cb-5c30-5e29-b6b8-7b9e3322f335",
-      "entity_b_name": "trong trường hợp pháp luật có quy định",
-      "token_jaccard": 0.75,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "30707f00-6147-5c1c-9ec3-087abc642d55",
-      "entity_a_name": "trong trường hợp luật quy định",
-      "entity_b_id": "dd899b48-f8db-5739-8633-5b8f82e58f18",
-      "entity_b_name": "trong trường hợp pháp luật không quy định",
-      "token_jaccard": 0.75,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
       "entity_a_id": "095e742e-b01e-54df-a702-e9d6d4b8ae16",
       "entity_a_name": "Trong trường hợp người nước ngoài cư trú tại Việt Nam, thì việc xác định người đó không có n",
       "entity_b_id": "0e209afc-06ca-50f4-9d50-4e27208f5c28",
@@ -496,15 +476,6 @@
       "entity_b_id": "a56b0dca-6746-5e9c-a0fb-6e5e1601afa8",
       "entity_b_name": "Trong trường hợp từ chối cấp Giấy chứng nhận đăng ký quyền tác giả, Giấy chứng nhận đăng ký",
       "token_jaccard": 0.75,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "fc3fa0cb-5c30-5e29-b6b8-7b9e3322f335",
-      "entity_a_name": "trong trường hợp pháp luật có quy định",
-      "entity_b_id": "dd899b48-f8db-5739-8633-5b8f82e58f18",
-      "entity_b_name": "trong trường hợp pháp luật không quy định",
-      "token_jaccard": 0.7778,
       "status": "kept_separate_needs_review"
     },
     {
@@ -581,29 +552,101 @@
     },
     {
       "entity_type": "condition",
-      "entity_a_id": "1f4bbc16-5d7c-5f54-8c3c-f5e1addcdd5c",
-      "entity_a_name": "trừ trường hợp Bộ luật này có quy định khác",
-      "entity_b_id": "24a1b257-7d40-5e4f-87ce-41cb079cdf40",
-      "entity_b_name": "trừ trường hợp luật có quy định khác",
+      "entity_a_id": "dad9c8e7-0ce2-521b-ac8e-b6bbfd3603f6",
+      "entity_a_name": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
+      "entity_b_id": "85c54756-1083-5be6-9814-188803ae4dfe",
+      "entity_b_name": "trừ trường hợp có thoả thuận khác hoặc Bộ luật này, luật khác có liên quan quy định khác",
       "token_jaccard": 0.8,
-      "status": "kept_separate_needs_review"
-    },
-    {
-      "entity_type": "condition",
-      "entity_a_id": "1f4bbc16-5d7c-5f54-8c3c-f5e1addcdd5c",
-      "entity_a_name": "trừ trường hợp Bộ luật này có quy định khác",
-      "entity_b_id": "fd4e3d13-7efa-56bd-83c3-81807329b0bd",
-      "entity_b_name": "trừ trường hợp pháp luật có quy định khác",
-      "token_jaccard": 0.7273,
       "status": "kept_separate_needs_review"
     },
     {
       "entity_type": "condition",
       "entity_a_id": "dad9c8e7-0ce2-521b-ac8e-b6bbfd3603f6",
       "entity_a_name": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
-      "entity_b_id": "85c54756-1083-5be6-9814-188803ae4dfe",
-      "entity_b_name": "trừ trường hợp có thoả thuận khác hoặc Bộ luật này, luật khác có liên quan quy định khác",
+      "entity_b_id": "79fab445-6cec-5757-95fb-0eaad18dbaed",
+      "entity_b_name": "trừ trường hợp luật khác có liên quan quy định khác",
+      "token_jaccard": 0.8333,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "1a5d9ca8-b054-50a7-b1e8-5ca5edd8920a",
+      "entity_a_name": "trừ trường hợp các bên có thoả thuận khác",
+      "entity_b_id": "11292eb9-a0f4-5c37-a22c-f79462cbefc1",
+      "entity_b_name": "trừ trường hợp các bên có thỏa thuận khác",
       "token_jaccard": 0.8,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "11292eb9-a0f4-5c37-a22c-f79462cbefc1",
+      "entity_a_name": "trừ trường hợp các bên có thỏa thuận khác",
+      "entity_b_id": "2540276f-00bc-59f8-846a-c58ae7a0dfe7",
+      "entity_b_name": "trừ trường hợp các bên có thỏa thuận khác hoặc luật có quy định khác",
+      "token_jaccard": 0.6923,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "2540276f-00bc-59f8-846a-c58ae7a0dfe7",
+      "entity_a_name": "trừ trường hợp các bên có thỏa thuận khác hoặc luật có quy định khác",
+      "entity_b_id": "aa71a382-ae18-510f-875f-f7d88f7217c8",
+      "entity_b_name": "trừ trường hợp luật có quy định khác hoặc có thỏa thuận khác",
+      "token_jaccard": 0.8462,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "bc551fd9-4e33-5117-9a3c-65e22942b5a4",
+      "entity_a_name": "trừ trường hợp các dấu hiệu này đã được sử dụng và thừa nhận rộng rãi với danh nghĩa một n",
+      "entity_b_id": "f519bcc3-569c-5cfb-bb7a-633d5cfec609",
+      "entity_b_name": "trừ trường hợp dấu hiệu đó đã được sử dụng và thừa nhận rộng rãi với danh nghĩa một nhãn h",
+      "token_jaccard": 0.75,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "965c05bf-755a-56cd-a90e-c78aa1a46390",
+      "entity_a_name": "trừ trường hợp có thoả thuận hoặc pháp luật có quy định khác",
+      "entity_b_id": "aa71a382-ae18-510f-875f-f7d88f7217c8",
+      "entity_b_name": "trừ trường hợp luật có quy định khác hoặc có thỏa thuận khác",
+      "token_jaccard": 0.7692,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "037022a2-945b-520d-938c-b73f00bcb2f5",
+      "entity_a_name": "trừ trường hợp người thứ ba đồng ý",
+      "entity_b_id": "cc3f2a0d-c388-5a96-b86b-c01b9f0d7ea0",
+      "entity_b_name": "trừ trường hợp được người thứ ba đồng ý",
+      "token_jaccard": 0.8889,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "c7c33ab5-b3a2-5e9d-88b2-8e7ae87b4d47",
+      "entity_a_name": "trừ trường hợp người đã giao dịch biết hoặc phải biết về việc không có quyền đại diện mà v",
+      "entity_b_id": "8f3eb829-0f8e-5bcb-be63-dcb2b0f3ce31",
+      "entity_b_name": "trừ trường hợp người đó biết hoặc phải biết về việc không có quyền đại diện mà vẫn giao dị",
+      "token_jaccard": 0.7273,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "3b9e3b7a-18ea-503c-8d16-c6b3089b1701",
+      "entity_a_name": "trừ trường hợp người đã giao dịch biết hoặc phải biết về việc vượt quá phạm vi đại diện mà",
+      "entity_b_id": "8ec31887-848e-5734-8a45-6bafe646776d",
+      "entity_b_name": "trừ trường hợp người đó biết hoặc phải biết về việc vượt quá phạm vi đại diện mà vẫn giao",
+      "token_jaccard": 0.8095,
+      "status": "kept_separate_needs_review"
+    },
+    {
+      "entity_type": "condition",
+      "entity_a_id": "c4c65227-1ebc-5e34-8ed7-662a6b2bb881",
+      "entity_a_name": "trừ trường hợp nội dung giao kết gắn liền với nhân thân bên được đề nghị",
+      "entity_b_id": "b2c6f9fa-bdbe-54dd-ac2d-2cc4d31808b4",
+      "entity_b_name": "trừ trường hợp nội dung giao kết gắn liền với nhân thân bên đề nghị",
+      "token_jaccard": 0.9375,
       "status": "kept_separate_needs_review"
     }
   ],
@@ -612,9 +655,11 @@
     "passed": true,
     "run1_relations": 857,
     "run2_relations": 857,
-    "run1_entities": 1310,
-    "run2_entities": 1310,
-    "run1_triples": 448,
-    "run2_triples": 448
+    "run1_entities": 1283,
+    "run2_entities": 1283,
+    "run1_triples": 187,
+    "run2_triples": 187,
+    "run1_pruned_rows": 31,
+    "run2_pruned_rows": 31
   }
 }

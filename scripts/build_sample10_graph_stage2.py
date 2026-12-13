@@ -44,6 +44,7 @@ MASTER_CSV_PATH = REPO_ROOT / "data" / "metadata" / "vbpl_master.csv"
 
 GRAPH_SNAPSHOT_OUT = REPO_ROOT / "reports" / "sample10_graph_viewer" / "graph_snapshot.json"
 VERIFICATION_OUT = REPO_ROOT / "reports" / "sample10_graph_stage2_verification.json"
+PRUNING_REPORT_OUT = REPO_ROOT / "reports" / "sample10_graph_stage2_5_pruning_report.json"
 
 NAMESPACE_STAGE2 = uuid.UUID("7f3c9b20-1d4e-4a8b-9c12-000000000002")
 
@@ -292,6 +293,92 @@ TRIPLE_PREDICATE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("quản_lý", re.compile(r"(?i)\b(?:quản\s+lý\s+nhà\s+nước|hướng\s+dẫn|ban\s+hành|cấp\s+giấy)\b")),
     ("chuyển_giao", re.compile(r"(?i)\b(?:chuyển\s+giao|chuyển\s+nhượng)\b")),
     ("bồi_thường", re.compile(r"(?i)\bbồi\s+thường\s+thiệt\s+hại\b")),
+]
+
+# ---------------------------------------------------------------------------
+# Stage 2.5 Deterministic Noise Pruning Rules
+# ---------------------------------------------------------------------------
+# Explicit stop-entities: (entity_type, normalized_name) -> reason
+STOP_ENTITIES: dict[tuple[str, str], str] = {
+    (
+        "object",
+        "công nghệ",
+    ): "overly broad domain-wide noun (high df/mentions); specific terms like 'hợp đồng chuyển giao công nghệ' preserved",
+    (
+        "object",
+        "tài sản",
+    ): "mega-hub generic noun with low legal specificity; specific terms like 'tài sản trí tuệ' preserved",
+    (
+        "subject",
+        "tổ chức, cá nhân",
+    ): "generic catch-all subject placeholder appearing across corpus",
+    (
+        "subject",
+        "cá nhân, tổ chức",
+    ): "symmetric variant of generic catch-all subject placeholder",
+    (
+        "authority",
+        "cơ quan có thẩm quyền",
+    ): "unnamed placeholder authority with low legal specificity",
+    (
+        "authority",
+        "cơ quan quản lý nhà nước",
+    ): "unnamed placeholder state agency with low legal specificity",
+    (
+        "right",
+        "quyền sở hữu",
+    ): "overly broad bare right across >=7/10 docs; specific ownership rights preserved",
+}
+
+# Boilerplate condition / lead-in clauses (catch-all legal lead-ins / savings clauses)
+RE_BOILERPLATE_CONDITION = re.compile(
+    r"^(?:"
+    r"(?:trong|trừ)\s+trường\s+hợp\s+sau\s+đây|"
+    r"trừ\s+trường\s+hợp\s+(?:có\s+th(?:ỏa|oả)\s+thuận\s+khác"
+    r"(?:\s+(?:hoặc|với)\s+(?:pháp\s+luật|luật|bên\s+liên\s+quan)[^.;]*)?|"
+    r"(?:pháp\s+luật|luật(?:\s+liên\s+quan)?|bộ\s+luật\s+này,?\s*luật\s+khác\s+có\s+liên\s+quan)\s+có\s+quy\s+định\s+khác)|"
+    r"trong\s+trường\s+hợp\s+(?:pháp\s+luật|luật)\s+(?:có\s+)?quy\s+định(?:\s+khác)?"
+    r")$"
+)
+
+RE_BOILERPLATE_LEADIN = re.compile(
+    r"^(?:có\s+(?:quyền|nghĩa\s+vụ|trách\s+nhiệm)|không\s+được|nghiêm\s+cấm)\s+sau\s+đây$"
+)
+
+HIGH_DOC_FREQ_REMOVE_THRESHOLD = 7  # >= 7/10 documents for non-authority entities
+HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT = 6  # >= 6/10 documents for named authorities
+HIGH_MENTION_GENERIC_DOWNWEIGHT_DF = 5
+HIGH_MENTION_GENERIC_DOWNWEIGHT_MENTIONS = 150
+HIGH_MENTION_GENERIC_MAX_TOKENS = 3
+
+PRUNING_RULES_DOC = [
+    {
+        "rule_id": "R1_generic_stop_entity",
+        "action": "removed",
+        "description": "Explicitly curated overly generic stop-entities (e.g., 'công nghệ', 'tài sản', 'tổ chức, cá nhân', 'cơ quan có thẩm quyền', 'cơ quan quản lý nhà nước', 'quyền sở hữu') that form noisy mega-hubs with low legal specificity.",
+    },
+    {
+        "rule_id": "R2_boilerplate_condition",
+        "action": "removed",
+        "description": "Generic Vietnamese statutory boilerplate condition phrases (e.g., 'trong trường hợp sau đây', 'trừ trường hợp có thỏa thuận khác', 'trừ trường hợp pháp luật có quy định khác').",
+    },
+    {
+        "rule_id": "R3_high_doc_freq_non_authority",
+        "action": "removed",
+        "description": f"Any non-authority entity appearing in >= {HIGH_DOC_FREQ_REMOVE_THRESHOLD}/10 documents (doc_freq >= 70% of corpus).",
+    },
+    {
+        "rule_id": "D1_high_doc_freq_authority",
+        "action": "downweighted",
+        "weight": 0.25,
+        "description": f"Named institutional authorities appearing in >= {HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT}/10 documents (e.g., 'Chính phủ', 'QUỐC HỘI'): kept in graph for provenance but downweighted to 0.25 to prevent boilerplate promulgation dominance.",
+    },
+    {
+        "rule_id": "D2_high_freq_short_term",
+        "action": "downweighted",
+        "weight": 0.35,
+        "description": f"Short (<= {HIGH_MENTION_GENERIC_MAX_TOKENS} tokens) right/object entities with doc_freq >= {HIGH_MENTION_GENERIC_DOWNWEIGHT_DF}/10 and mention_count >= {HIGH_MENTION_GENERIC_DOWNWEIGHT_MENTIONS} (e.g., 'quyền sử dụng', 'dữ liệu'): kept but downweighted to 0.35.",
+    },
 ]
 
 
@@ -648,14 +735,11 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
                     }
                 )
 
-    # Finalize entities list & detect uncertain near-duplicates (do NOT auto-merge)
-    entities: list[dict[str, Any]] = []
-    merged_mentions_count = 0
+    # Finalize raw Stage 2 entities list (BEFORE Stage 2.5 pruning)
+    raw_entities: list[dict[str, Any]] = []
     for ent in sorted(entities_by_key.values(), key=lambda x: (x["entity_type"], x["normalized_name"])):
         mentions = ent["mentions"]
-        if len(mentions) > 1:
-            merged_mentions_count += len(mentions) - 1
-        entities.append(
+        raw_entities.append(
             {
                 "entity_id": ent["entity_id"],
                 "entity_type": ent["entity_type"],
@@ -668,6 +752,186 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
                 "mentions": mentions,
             }
         )
+
+    def _compute_graph_metrics(
+        cur_entities: list[dict[str, Any]],
+        cur_triples: list[dict[str, Any]],
+    ) -> dict[str, Any]:
+        ref_nodes: set[str] = set()
+        for r in relations:
+            ref_nodes.add(r["source_node_id"])
+            if r["target_node_id"]:
+                ref_nodes.add(r["target_node_id"])
+        for e in cur_entities:
+            for m in e["mentions"]:
+                ref_nodes.add(m["node_id"])
+        for t in cur_triples:
+            ref_nodes.add(t["source_node_id"])
+
+        structure_nodes_count = 0
+        contains_edges_count = 0
+        included_node_ids: set[str] = set()
+        for doc in docs:
+            for n in doc["nodes"]:
+                if n["node_type"] in {"document", "article"} or n["node_id"] in ref_nodes:
+                    structure_nodes_count += 1
+                    included_node_ids.add(n["node_id"])
+                    if n["node_type"] != "document":
+                        contains_edges_count += 1
+
+        mention_pairs: set[tuple[str, str]] = set()
+        for e in cur_entities:
+            for m in e["mentions"]:
+                if m["node_id"] in included_node_ids:
+                    mention_pairs.add((m["node_id"], e["entity_id"]))
+
+        rel_edges_count = sum(1 for r in relations if r["source_node_id"] in included_node_ids)
+        ent_ids_set = {e["entity_id"] for e in cur_entities}
+        triple_edges_count = sum(
+            1
+            for t in cur_triples
+            if t["subject_entity_id"] in ent_ids_set and t["object_entity_id"] in ent_ids_set
+        )
+        total_mentions = sum(e["mention_count"] for e in cur_entities)
+        total_graph_nodes = structure_nodes_count + len(cur_entities)
+        total_graph_edges = (
+            contains_edges_count + rel_edges_count + triple_edges_count + len(mention_pairs)
+        )
+        semantic_edges_no_mentions = contains_edges_count + rel_edges_count + triple_edges_count
+
+        return {
+            "total_docs": len(docs),
+            "structure_nodes": structure_nodes_count,
+            "entity_nodes": len(cur_entities),
+            "total_graph_nodes": total_graph_nodes,
+            "contains_edges": contains_edges_count,
+            "relation_edges": rel_edges_count,
+            "triple_edges": triple_edges_count,
+            "mention_edges_dedup": len(mention_pairs),
+            "total_entity_mentions": total_mentions,
+            "total_graph_edges": total_graph_edges,
+            "semantic_edges_excluding_mentions": semantic_edges_no_mentions,
+        }
+
+    counts_before = _compute_graph_metrics(raw_entities, triples)
+
+    # -----------------------------------------------------------------------
+    # Stage 2.5 Deterministic Noise Pruning
+    # -----------------------------------------------------------------------
+    pruned_entities_table: list[dict[str, Any]] = []
+    removed_entity_ids: set[str] = set()
+    entities: list[dict[str, Any]] = []
+
+    for ent in raw_entities:
+        etype = ent["entity_type"]
+        norm = ent["normalized_name"]
+        df = len(ent["vbpl_ids"])
+        mc = ent["mention_count"]
+        token_count = len(norm.split())
+
+        action: str | None = None
+        reason: str | None = None
+        weight: float = 1.0
+
+        if (etype, norm) in STOP_ENTITIES:
+            action = "removed"
+            reason = f"R1_generic_stop_entity: {STOP_ENTITIES[(etype, norm)]}"
+            if df >= HIGH_DOC_FREQ_REMOVE_THRESHOLD:
+                reason += f" (also doc_freq={df}/10 >= {HIGH_DOC_FREQ_REMOVE_THRESHOLD}/10)"
+        elif (etype == "condition" and RE_BOILERPLATE_CONDITION.match(norm)) or (
+            etype in {"right", "obligation", "permitted_or_prohibited_act"}
+            and RE_BOILERPLATE_LEADIN.match(norm)
+        ):
+            action = "removed"
+            reason = (
+                "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause"
+            )
+        elif etype != "authority" and df >= HIGH_DOC_FREQ_REMOVE_THRESHOLD:
+            action = "removed"
+            reason = (
+                f"R3_high_doc_freq_non_authority: doc_freq={df}/10 >= "
+                f"{HIGH_DOC_FREQ_REMOVE_THRESHOLD}/10 (low legal specificity)"
+            )
+        elif etype == "authority" and df >= HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT:
+            action = "downweighted"
+            weight = 0.25
+            reason = (
+                f"D1_high_doc_freq_authority: named authority with doc_freq={df}/10 >= "
+                f"{HIGH_DOC_FREQ_AUTHORITY_DOWNWEIGHT}/10; retained at weight=0.25"
+            )
+        elif (
+            etype in {"right", "object"}
+            and df >= HIGH_MENTION_GENERIC_DOWNWEIGHT_DF
+            and mc >= HIGH_MENTION_GENERIC_DOWNWEIGHT_MENTIONS
+            and token_count <= HIGH_MENTION_GENERIC_MAX_TOKENS
+        ):
+            action = "downweighted"
+            weight = 0.35
+            reason = (
+                f"D2_high_freq_short_term: short {etype} ({token_count} tokens) with "
+                f"doc_freq={df}/10 and mention_count={mc}; retained at weight=0.35"
+            )
+
+        if action is not None:
+            pruned_entities_table.append(
+                {
+                    "entity_name": ent["canonical_name"],
+                    "entity_type": etype,
+                    "mention_count": mc,
+                    "doc_freq": df,
+                    "action": action,
+                    "reason": reason,
+                    "normalized_name": norm,
+                    "entity_id": ent["entity_id"],
+                    "relevance_weight": 0.0 if action == "removed" else weight,
+                }
+            )
+
+        if action == "removed":
+            removed_entity_ids.add(ent["entity_id"])
+            continue
+
+        ent_out = dict(ent)
+        if action == "downweighted":
+            ent_out["pruning_status"] = "downweighted"
+            ent_out["relevance_weight"] = weight
+            ent_out["pruning_reason"] = reason
+        else:
+            ent_out["pruning_status"] = "kept"
+            ent_out["relevance_weight"] = 1.0
+        entities.append(ent_out)
+
+    # Sort pruned table deterministically: removed first, then by mention_count desc, doc_freq desc
+    pruned_entities_table.sort(
+        key=lambda row: (
+            0 if row["action"] == "removed" else 1,
+            -row["mention_count"],
+            -row["doc_freq"],
+            row["entity_type"],
+            row["normalized_name"],
+        )
+    )
+
+    # Prune triples referencing removed entities (0 dangling references)
+    pruned_triples_count = 0
+    kept_triples: list[dict[str, Any]] = []
+    for t in triples:
+        if (
+            t["subject_entity_id"] in removed_entity_ids
+            or t["object_entity_id"] in removed_entity_ids
+        ):
+            pruned_triples_count += 1
+            continue
+        kept_triples.append(t)
+    triples = kept_triples
+
+    merged_mentions_count = sum(max(0, e["mention_count"] - 1) for e in entities)
+    counts_after = _compute_graph_metrics(entities, triples)
+    counts_delta = {
+        k: counts_after[k] - counts_before[k]
+        for k in counts_before
+        if isinstance(counts_before[k], int)
+    }
 
     # Detect uncertain near-duplicates within the same entity_type
     uncertain_duplicates: list[dict[str, Any]] = []
@@ -767,6 +1031,9 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
     ent_counts = dict(Counter(e["entity_type"] for e in entities))
     triple_counts = dict(Counter(t["predicate"] for t in triples))
 
+    removed_count = sum(1 for row in pruned_entities_table if row["action"] == "removed")
+    downweighted_count = sum(1 for row in pruned_entities_table if row["action"] == "downweighted")
+
     return {
         "snapshot_at": snapshot_at,
         "domain_zones": DOMAIN_ZONES,
@@ -788,7 +1055,16 @@ def extract_stage2(tree_data: dict[str, Any], snapshot_at: str) -> dict[str, Any
             "triples_by_predicate": triple_counts,
             "uncertain_duplicates_count": len(uncertain_duplicates),
             "pending_verification_count": len(pending_verification),
+            "stage2_5_pruning": {
+                "entities_removed": removed_count,
+                "entities_downweighted": downweighted_count,
+                "triples_removed": pruned_triples_count,
+                "counts_before": counts_before,
+                "counts_after": counts_after,
+                "counts_delta": counts_delta,
+            },
         },
+        "_stage2_5_pruning_table": pruned_entities_table,
     }
 
 
@@ -966,6 +1242,9 @@ def main() -> None:
     snap1 = extract_stage2(tree_data, snapshot_at)
     snap2 = extract_stage2(tree_data, snapshot_at)
 
+    pruning_table_1 = snap1.pop("_stage2_5_pruning_table")
+    pruning_table_2 = snap2.pop("_stage2_5_pruning_table")
+
     idempotent = (
         [r["relation_id"] for r in snap1["relations"]]
         == [r["relation_id"] for r in snap2["relations"]]
@@ -973,6 +1252,7 @@ def main() -> None:
         == [e["entity_id"] for e in snap2["entities"]]
         and [t["triple_id"] for t in snap1["triples"]]
         == [t["triple_id"] for t in snap2["triples"]]
+        and pruning_table_1 == pruning_table_2
     )
 
     verification = verify_snapshot(snap1, tree_data, backlog_ids)
@@ -984,6 +1264,29 @@ def main() -> None:
         "run2_entities": len(snap2["entities"]),
         "run1_triples": len(snap1["triples"]),
         "run2_triples": len(snap2["triples"]),
+        "run1_pruned_rows": len(pruning_table_1),
+        "run2_pruned_rows": len(pruning_table_2),
+    }
+
+    pruning_summary = snap1["summary"]["stage2_5_pruning"]
+    pruning_report = {
+        "generated_at": snapshot_at,
+        "stage": "2.5_deterministic_noise_pruning",
+        "rules": PRUNING_RULES_DOC,
+        "counts_before": pruning_summary["counts_before"],
+        "counts_after": pruning_summary["counts_after"],
+        "counts_delta": pruning_summary["counts_delta"],
+        "entities_removed_count": pruning_summary["entities_removed"],
+        "entities_downweighted_count": pruning_summary["entities_downweighted"],
+        "triples_removed_count": pruning_summary["triples_removed"],
+        "pruned_entities_table": pruning_table_1,
+        "verification_after_pruning": {
+            "backlog_overlap_count": verification["backlog_overlap_count"],
+            "evidence_verification": verification["evidence_verification"],
+            "duplicate_id_check": verification["duplicate_id_check"],
+            "idempotency_check": verification["idempotency_check"],
+        },
+        "manual_review_sample_after_pruning": verification["manual_review_sample"],
     }
 
     GRAPH_SNAPSHOT_OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -993,11 +1296,19 @@ def main() -> None:
     with VERIFICATION_OUT.open("w", encoding="utf-8") as f:
         json.dump(verification, f, ensure_ascii=False, indent=2)
 
-    print("Stage 2 Graph Extraction Complete:")
+    with PRUNING_REPORT_OUT.open("w", encoding="utf-8") as f:
+        json.dump(pruning_report, f, ensure_ascii=False, indent=2)
+
+    print("Stage 2 + 2.5 Graph Extraction & Pruning Complete:")
     print(json.dumps(verification["summary"], ensure_ascii=False, indent=2))
     print("Evidence verification:", verification["evidence_verification"])
     print("Idempotency:", verification["idempotency_check"])
     print("Backlog overlap:", verification["backlog_overlap_count"])
+    print(
+        f"Pruned entities: {pruning_summary['entities_removed']} removed, "
+        f"{pruning_summary['entities_downweighted']} downweighted; "
+        f"report written to {PRUNING_REPORT_OUT.relative_to(REPO_ROOT)}"
+    )
 
 
 if __name__ == "__main__":

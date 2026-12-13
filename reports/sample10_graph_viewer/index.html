@@ -212,6 +212,28 @@
     }
     button.ctrl.primary:hover { background: #1e40af; }
 
+    .ctrl-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .ctrl-check:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .ctrl-check input {
+      margin: 0;
+      cursor: pointer;
+    }
+
     .file-label {
       display: inline-flex;
       align-items: center;
@@ -314,6 +336,38 @@
       color: var(--text-muted);
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
       pointer-events: none;
+    }
+
+    .focus-banner {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: none;
+      align-items: center;
+      gap: 10px;
+      background: rgba(239, 246, 255, 0.96);
+      border: 1px solid #93c5fd;
+      color: #1e3a8a;
+      border-radius: 999px;
+      padding: 5px 8px 5px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.14);
+      z-index: 8;
+      max-width: 60%;
+    }
+    .focus-banner.show { display: inline-flex; }
+    .focus-banner span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .focus-banner button {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      flex-shrink: 0;
     }
 
     /* Legend */
@@ -430,6 +484,7 @@
     .badge-art { background: #e0e7ff; color: #3730a3; }
     .badge-ent { background: #fce7f3; color: #9d174d; }
     .badge-edge { background: #fef3c7; color: #92400e; }
+    .badge-downweighted { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
     .badge-z1 { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
     .badge-z2 { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
     .badge-z3 { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
@@ -683,7 +738,13 @@
       </optgroup>
     </select>
 
-    <button id="btnFocusToggle" class="ctrl" title="Chỉ hiện nút lân cận của nút đang chọn">Lân cận: Tắt</button>
+    <label class="ctrl-check" title="Cạnh mentions bị ẩn mặc định để giảm nhiễu; đánh dấu để hiện các cạnh xuất hiện thực thể">
+      <input type="checkbox" id="toggleMentions" />
+      <span>Hiện mentions</span>
+    </label>
+
+    <button id="btnFocusToggle" class="ctrl" title="Tự động thu gọn lân cận khi nhấn nút; nhấn để bật/tắt">Lân cận: Tắt</button>
+    <button id="btnShowAll" class="ctrl" title="Thoát chế độ thu gọn lân cận và hiện lại toàn bộ đồ thị" style="display:none;">Hiện tất cả</button>
     <button id="btnResetFilters" class="ctrl">Đặt lại lọc</button>
 
     <label class="file-label" title="Mở graph_snapshot.json thủ công">
@@ -707,6 +768,11 @@
       <canvas id="graphCanvas"></canvas>
 
       <div class="canvas-stats" id="canvasStats">Đang tải dữ liệu đồ thị...</div>
+
+      <div class="focus-banner" id="focusBanner">
+        <span id="focusBannerText">Đang thu gọn lân cận</span>
+        <button class="ctrl primary" id="btnShowAllCanvas">Hiện tất cả</button>
+      </div>
 
       <div class="canvas-controls">
         <button class="canvas-btn" id="btnZoomIn" title="Phóng to">+</button>
@@ -845,7 +911,8 @@
       zone: "all",
       nodeType: "all",
       relType: "all",
-      search: ""
+      search: "",
+      showMentions: false
     },
     camera: { x: 0, y: 0, scale: 0.48 },
     drag: { active: false, mode: null, nodeId: null, startX: 0, startY: 0, moved: false }
@@ -862,10 +929,15 @@
   const zoneFilter = document.getElementById("zoneFilter");
   const nodeTypeFilter = document.getElementById("nodeTypeFilter");
   const relTypeFilter = document.getElementById("relTypeFilter");
+  const toggleMentions = document.getElementById("toggleMentions");
   const btnFocusToggle = document.getElementById("btnFocusToggle");
+  const btnShowAll = document.getElementById("btnShowAll");
   const btnResetFilters = document.getElementById("btnResetFilters");
   const fallbackBanner = document.getElementById("fallbackBanner");
   const canvasStats = document.getElementById("canvasStats");
+  const focusBanner = document.getElementById("focusBanner");
+  const focusBannerText = document.getElementById("focusBannerText");
+  const btnShowAllCanvas = document.getElementById("btnShowAllCanvas");
   const docModal = document.getElementById("docModal");
 
   function zoneIdFromLabel(label) {
@@ -1151,11 +1223,38 @@
     if (edge.target !== edge.source && state.edgesByNode.has(edge.target)) state.edgesByNode.get(edge.target).push(edge);
   }
 
+  function updateFocusUI() {
+    const active = Boolean(state.focusNeighborhood && state.selectedNodeId);
+    btnFocusToggle.textContent = "Lân cận: " + (state.focusNeighborhood ? "Bật" : "Tắt");
+    btnFocusToggle.classList.toggle("primary", state.focusNeighborhood);
+    btnShowAll.style.display = active ? "inline-block" : "none";
+    if (active) {
+      const n = state.nodesById.get(state.selectedNodeId);
+      const label = n ? n.label : state.selectedNodeId;
+      const shortLabel = label.length > 42 ? label.slice(0, 40) + "…" : label;
+      focusBannerText.textContent = `Đang thu gọn lân cận: ${shortLabel}`;
+      focusBanner.classList.add("show");
+    } else {
+      focusBanner.classList.remove("show");
+    }
+  }
+
+  function exitNeighborhoodFocus(shouldFit) {
+    state.focusNeighborhood = false;
+    state.selectedNodeId = null;
+    state.selectedEdgeId = null;
+    renderDetailEmpty();
+    updateFocusUI();
+    applyFilters();
+    if (shouldFit) fitView();
+  }
+
   function applyFilters() {
     const zVal = state.filters.zone;
     const ntVal = state.filters.nodeType;
     const rtVal = state.filters.relType;
     const q = state.filters.search.trim().toLowerCase();
+    const allowMentions = Boolean(state.filters.showMentions || rtVal === "mentions");
 
     // Neighborhood set if focus mode is active
     let neighborSet = null;
@@ -1163,6 +1262,8 @@
       neighborSet = new Set([state.selectedNodeId]);
       const adj = state.edgesByNode.get(state.selectedNodeId) || [];
       for (const e of adj) {
+        if (e.edgeGroup === "mentions" && !allowMentions) continue;
+        if (rtVal !== "all" && e.edgeType !== rtVal) continue;
         neighborSet.add(e.source);
         neighborSet.add(e.target);
       }
@@ -1181,6 +1282,7 @@
 
     const visEdges = [];
     for (const e of state.edges) {
+      if (e.edgeGroup === "mentions" && !allowMentions) continue;
       if (rtVal !== "all" && e.edgeType !== rtVal) continue;
       if (!nodeAllowed.has(e.source) || !nodeAllowed.has(e.target)) continue;
       visEdges.push(e);
@@ -1189,7 +1291,9 @@
     state.visibleNodes = visNodes;
     state.visibleEdges = visEdges;
 
-    canvasStats.textContent = `Hiển thị: ${visNodes.length.toLocaleString()} nút • ${visEdges.length.toLocaleString()} cạnh`;
+    const mentionsNote = allowMentions ? "mentions: hiện" : "mentions: ẩn";
+    canvasStats.textContent = `Hiển thị: ${visNodes.length.toLocaleString()} nút • ${visEdges.length.toLocaleString()} cạnh (${mentionsNote})`;
+    updateFocusUI();
     render();
   }
 
@@ -1292,12 +1396,8 @@
     // 2. Draw Edges
     const scale = state.camera.scale;
     for (const e of state.visibleEdges) {
-      // Skip faint mention edges when zoomed way out unless highlighted or filtered
       const isSelected = e.id === state.selectedEdgeId || e.id === state.hoveredEdgeId;
       const touchesActive = activeNodeId && (e.source === activeNodeId || e.target === activeNodeId);
-      if (e.edgeGroup === "mentions" && scale < 0.55 && !touchesActive && !isSelected && state.filters.relType !== "mentions") {
-        continue;
-      }
 
       const s = state.nodesById.get(e.source);
       const t = state.nodesById.get(e.target);
@@ -1536,12 +1636,8 @@
         selectEdge(hitEdge.id);
         return;
       }
-      // Clicked empty space
-      state.selectedNodeId = null;
-      state.selectedEdgeId = null;
-      renderDetailEmpty();
-      if (state.focusNeighborhood) applyFilters();
-      else render();
+      // Clicked empty space: exit neighborhood focus and show all
+      exitNeighborhoodFocus(false);
     }
   });
 
@@ -1565,14 +1661,15 @@
     if (!n) return;
     state.selectedNodeId = nodeId;
     state.selectedEdgeId = null;
+    // Automatically collapse/focus to the clicked node's neighborhood
+    state.focusNeighborhood = true;
     if (panTo) {
       state.camera.x = n.x;
       state.camera.y = n.y;
       if (state.camera.scale < 0.85) state.camera.scale = 0.95;
     }
     renderNodeDetail(n);
-    if (state.focusNeighborhood) applyFilters();
-    else render();
+    applyFilters();
   }
 
   function selectEdge(edgeId) {
@@ -1633,6 +1730,7 @@
         <div class="kv-k">Chuẩn hóa</div><div class="kv-v"><code class="meta-code">${escapeHtml(ent.normalized_name)}</code></div>
         <div class="kv-k">Số lần xuất hiện</div><div class="kv-v">${ent.mention_count} (đã gộp ${Math.max(0, (ent.mention_count || 1) - 1)})</div>
         <div class="kv-k">Biến thể</div><div class="kv-v">${escapeHtml((ent.aliases || []).join(", ") || "Không có")}</div>
+        ${ent.pruning_status === "downweighted" ? `<div class="kv-k">Trọng số (2.5)</div><div class="kv-v"><span class="badge badge-downweighted">downweighted (${ent.relevance_weight})</span><div style="font-size:11px;color:var(--text-muted);margin-top:3px;">${escapeHtml(ent.pruning_reason || "")}</div></div>` : ""}
       `;
       if (firstM) {
         primaryActionHtml = `<button class="ctrl primary" id="btnOpenDocPrimary">Mở bằng chứng đầu tiên trong văn bản (&lt;mark&gt;)</button>`;
@@ -1853,24 +1951,40 @@
   // Filter controls
   zoneFilter.addEventListener("change", () => { state.filters.zone = zoneFilter.value; applyFilters(); });
   nodeTypeFilter.addEventListener("change", () => { state.filters.nodeType = nodeTypeFilter.value; applyFilters(); });
-  relTypeFilter.addEventListener("change", () => { state.filters.relType = relTypeFilter.value; applyFilters(); });
-
-  btnFocusToggle.addEventListener("click", () => {
-    state.focusNeighborhood = !state.focusNeighborhood;
-    btnFocusToggle.textContent = "Lân cận: " + (state.focusNeighborhood ? "Bật" : "Tắt");
-    btnFocusToggle.classList.toggle("primary", state.focusNeighborhood);
+  relTypeFilter.addEventListener("change", () => {
+    state.filters.relType = relTypeFilter.value;
+    if (relTypeFilter.value === "mentions") {
+      state.filters.showMentions = true;
+      toggleMentions.checked = true;
+    }
+    applyFilters();
+  });
+  toggleMentions.addEventListener("change", () => {
+    state.filters.showMentions = toggleMentions.checked;
     applyFilters();
   });
 
+  btnFocusToggle.addEventListener("click", () => {
+    state.focusNeighborhood = !state.focusNeighborhood;
+    updateFocusUI();
+    applyFilters();
+  });
+
+  btnShowAll.addEventListener("click", () => exitNeighborhoodFocus(true));
+  btnShowAllCanvas.addEventListener("click", () => exitNeighborhoodFocus(true));
+
   btnResetFilters.addEventListener("click", () => {
-    state.filters = { zone: "all", nodeType: "all", relType: "all", search: "" };
+    state.filters = { zone: "all", nodeType: "all", relType: "all", search: "", showMentions: false };
     state.focusNeighborhood = false;
+    state.selectedNodeId = null;
+    state.selectedEdgeId = null;
     zoneFilter.value = "all";
     nodeTypeFilter.value = "all";
     relTypeFilter.value = "all";
+    toggleMentions.checked = false;
     searchInput.value = "";
-    btnFocusToggle.textContent = "Lân cận: Tắt";
-    btnFocusToggle.classList.remove("primary");
+    renderDetailEmpty();
+    updateFocusUI();
     applyFilters();
     fitView();
   });
