@@ -23,5 +23,11 @@
 - 410 kệ thường; 299 ngăn con thuộc riêng 2 kệ vượt ngưỡng. Kệ cha chỉ là tiêu đề tổ chức; mọi kệ/ngăn có thể chọn đều không quá 250 điều khoản. Lớn nhất hiện có 240.
 - Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế: 2603 điều khoản, 210 ngăn con.
 - Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử: 733 điều khoản, 89 ngăn con.
-- Tên trùng sau chuẩn hóa: 0; tên một khái niệm chung còn lại: 0.
+- Tên trùng sau chuẩn hóa: 0; tên một khái niệm chung còn lại: 0. Tên rút gọn: 0 tên đổi; tên kệ giữ nguyên.
 - Mẫu cụm trong file rà soát là 12 kệ/ngăn có nhiều điều khoản thành viên nhất; trạng thái vẫn chờ nhóm kiểm tra.
+
+## Snapshot và cách mở viewer
+
+- Snapshot nén: `reports/official211_graph_viewer/graph_snapshot.json.gz`. Dung lượng trước/sau nén: 73286338 / 9389687 byte, giảm 87.2%. SHA-256 gzip: `ea817c467419fd756e338a60aa5a248696ff0ac71be5b6a6bb7c6db9d6be1e68`; SHA-256 nội dung sau giải nén: `b95d885c4ae116a5a02e4b816e524910930ab2378f74a2ff6d66536e3d28b551`.
+- Viewer đọc `index.json`, tải chi tiết từ `clusters/` khi bấm và tải `search_index.json` khi tìm kiếm; không cần nạp snapshot gộp. Từ thư mục gốc repo chạy `python -m http.server 8000`, rồi mở `http://localhost:8000/reports/official211_graph_viewer/`.
+- Muốn kiểm chứng snapshot: chạy `.venv\Scripts\python.exe scripts/verify_official211_snapshot.py`.

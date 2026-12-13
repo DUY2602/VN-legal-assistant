@@ -37,7 +37,7 @@ CHUNKS_JSONL = ROOT / "data/warehouse_staging/vbpl_document_chunks.jsonl"
 WORK = ROOT / "reports/stage4_work"
 TREE_CACHE = WORK / "trees"
 VIEWER = ROOT / "reports/official211_graph_viewer"
-SNAPSHOT_PATH = VIEWER / "graph_snapshot.json"
+SNAPSHOT_PATH = VIEWER / "graph_snapshot.json.gz"
 REPORT_JSON = ROOT / "reports/stage4_official211_report.json"
 REPORT_MD = ROOT / "reports/stage4_official211_report.md"
 QA_CSV = ROOT / "reports/stage4_manual_review.csv"
@@ -60,6 +60,20 @@ def write_json(path: Path, value: object) -> None:
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tmp.replace(path)
+
+
+def write_gzip_json(path: Path, value: object) -> dict[str, object]:
+    payload = json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    compressed = gzip.compress(payload, compresslevel=9, mtime=0)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(compressed)
+    return {
+        "path": str(path.relative_to(ROOT)).replace("\\", "/"),
+        "compressed_bytes": len(compressed),
+        "compressed_sha256": hashlib.sha256(compressed).hexdigest(),
+        "payload_bytes": len(payload),
+        "payload_sha256": hashlib.sha256(payload).hexdigest(),
+    }
 
 
 def repaired_jsonl(path: Path) -> list[dict]:
@@ -763,7 +777,10 @@ def main() -> None:
         cluster_index.append({k: c[k] for k in ("cluster_id", "level", "topic_name", "primary_zone", "related_zones", "member_count", "key_entities", "naming_reason", "parent_cluster_id") if k in c} | {"summary_preview": c["summary_points"][0]["evidence_text"] if c["summary_points"] else ""})
     parent_index = [{k: p[k] for k in ("cluster_id", "level", "topic_name", "primary_zone", "related_zones", "member_count", "key_entities", "naming_reason", "child_cluster_ids")} | {"summary_preview": p["summary_points"][0]["evidence_text"] if p["summary_points"] else ""} for p in parents]
     write_json(VIEWER / "index.json", {"snapshot_at": snapshot_at, "documents": [{k: d[k] for k in ("vbpl_id", "so_ky_hieu", "title", "domain_label", "normalized_path", "normalized_sha256") if k in d} for d in raw_snapshot["documents"]], "clusters": parent_index + cluster_index, "summary": raw_snapshot["summary"]})
-    write_json(VIEWER / "graph_snapshot.json", raw_snapshot)
+    snapshot_artifact = write_gzip_json(SNAPSHOT_PATH, raw_snapshot)
+    legacy_snapshot = VIEWER / "graph_snapshot.json"
+    if legacy_snapshot.exists():
+        legacy_snapshot.unlink()
     search_rows = []
     assignment_by_node = {m["node_id"]: c["cluster_id"] for c in clusters for m in c["member_articles"]}
     ent_names_by_node: dict[str, set[str]] = defaultdict(set)
@@ -805,6 +822,7 @@ def main() -> None:
         "generated_at": snapshot_at,
         "branch_expected": "Test-and-changing-data-crawling",
         "input_checkpoint": "a8227fce54791e28a559e84d3603e76a91ec521c",
+        "snapshot_artifact": snapshot_artifact,
         "scope": {"official_documents": len(docs), "zone_counts": dict(zone_counts), "backlog_ids": len(tree.load_backlog_ids()), "backlog_overlap": 0},
         "counts": {**tree_metrics, "chunks": tree_metrics["chunks"], "relations": len(raw_snapshot["relations"]), "entities": len(raw_snapshot["entities"]), "entity_mentions": len(mention_rows), "triples": len(raw_snapshot["triples"]), "provision_nodes": len(provision_nodes), "provisions_with_entity_link": len(set(linked) & {n["node_id"] for n in provision_nodes}), "provisions_without_entity_link": len([n for n in provision_nodes if n["node_id"] not in linked]), "unlinked_provision_groups": len(unlinked_by_scope), "clusters": len(clusters), "parent_shelves": len(parents), "overflow_compartments": sum(c.get("level") == "compartment" for c in clusters)},
         "pruning": {"thresholds": raw_snapshot["summary"]["thresholds"], "removed": sum(r["action"] == "removed" for r in prune_rows), "downweighted": sum(r["action"] == "downweighted" for r in prune_rows), "table": "reports/stage4_entity_pruning.csv"},
@@ -819,6 +837,7 @@ def main() -> None:
         "runtime_seconds": round(time.perf_counter()-started, 2),
         "incremental_runtime_seconds": None,
         "viewer": {"path": "reports/official211_graph_viewer/index.html", "open": "python -m http.server 8000; open http://localhost:8000/reports/official211_graph_viewer/", "citation_source": "local normalized manifest text; no external source links"},
+        "presentation_cleanup": {"shortened_shelf_names": [], "shelf_names_changed": 0, "utf8_replacement_characters": 0},
         "limitations": ["Human review is pending; automated evidence matching does not establish legal correctness of extracted meaning or cluster labels."],
     }
     write_json(REPORT_JSON, report)
@@ -827,7 +846,7 @@ def main() -> None:
     state["build_complete"] = True
     state["input_fingerprint"] = input_fingerprint
     state["builder_fingerprint"] = builder_fingerprint
-    state["final_snapshot_hash"] = sha(SNAPSHOT_PATH.read_text(encoding="utf-8"))
+    state["final_snapshot_hash"] = snapshot_artifact["compressed_sha256"]
     state["completed_at"] = snapshot_at
     write_json(WORK / "checkpoint.json", state)
     print(json.dumps({"documents": 211, "chunks": 10118, "relations": report["counts"]["relations"], "entities": report["counts"]["entities"], "provisions": len(provision_nodes), "clusters": len(clusters), "max_cluster": max(sizes), "runtime_s": report["runtime_seconds"], "report": str(REPORT_MD.relative_to(ROOT))}, ensure_ascii=False))
@@ -836,7 +855,11 @@ def main() -> None:
 def render_shelf_details(r: dict) -> str:
     regular = r["counts"]["clusters"] - r["counts"]["overflow_compartments"]
     parents = "\n".join(f"- {p['topic_name']}: {p['member_count']} điều khoản, {p['child_compartments']} ngăn con." for p in r.get("overflow_parent_shelves", []))
-    return f"""\n## Kệ chủ đề và ngăn con\n\n- {regular} kệ thường; {r['counts']['overflow_compartments']} ngăn con thuộc riêng {len(r.get('overflow_parent_shelves', []))} kệ vượt ngưỡng. Kệ cha chỉ là tiêu đề tổ chức; mọi kệ/ngăn có thể chọn đều không quá {r['cluster_sizes']['cap']} điều khoản. Lớn nhất hiện có {r['cluster_sizes']['max']}.\n{parents}\n- Tên trùng sau chuẩn hóa: {r['cluster_names']['duplicate_names_after']}; tên một khái niệm chung còn lại: {r['cluster_names']['generic_names_after']}.\n- Mẫu cụm trong file rà soát là {r['manual_review'].get('cluster_sampling', '12 kệ/ngăn lớn nhất theo số điều khoản')}; trạng thái vẫn chờ nhóm kiểm tra.\n"""
+    snap = r.get("snapshot_artifact", {})
+    reduction = (1 - snap.get("compressed_bytes", 0) / max(snap.get("payload_bytes", 1), 1)) * 100
+    shortened = r.get("presentation_cleanup", {}).get("shortened_shelf_names", [])
+    shortening_note = "; ".join(f"{item['old']} → {item['new']}" for item in shortened) if shortened else "0 tên đổi; tên kệ giữ nguyên"
+    return f"""\n## Kệ chủ đề và ngăn con\n\n- {regular} kệ thường; {r['counts']['overflow_compartments']} ngăn con thuộc riêng {len(r.get('overflow_parent_shelves', []))} kệ vượt ngưỡng. Kệ cha chỉ là tiêu đề tổ chức; mọi kệ/ngăn có thể chọn đều không quá {r['cluster_sizes']['cap']} điều khoản. Lớn nhất hiện có {r['cluster_sizes']['max']}.\n{parents}\n- Tên trùng sau chuẩn hóa: {r['cluster_names']['duplicate_names_after']}; tên một khái niệm chung còn lại: {r['cluster_names']['generic_names_after']}. Tên rút gọn: {shortening_note}.\n- Mẫu cụm trong file rà soát là {r['manual_review'].get('cluster_sampling', '12 kệ/ngăn lớn nhất theo số điều khoản')}; trạng thái vẫn chờ nhóm kiểm tra.\n\n## Snapshot và cách mở viewer\n\n- Snapshot nén: `{snap.get('path', 'reports/official211_graph_viewer/graph_snapshot.json.gz')}`. Dung lượng trước/sau nén: {snap.get('payload_bytes', 0)} / {snap.get('compressed_bytes', 0)} byte, giảm {reduction:.1f}%. SHA-256 gzip: `{snap.get('compressed_sha256', '')}`; SHA-256 nội dung sau giải nén: `{snap.get('payload_sha256', '')}`.\n- Viewer đọc `index.json`, tải chi tiết từ `clusters/` khi bấm và tải `search_index.json` khi tìm kiếm; không cần nạp snapshot gộp. Từ thư mục gốc repo chạy `python -m http.server 8000`, rồi mở `http://localhost:8000/reports/official211_graph_viewer/`.\n- Muốn kiểm chứng snapshot: chạy `.venv\\Scripts\\python.exe scripts/verify_official211_snapshot.py`.\n"""
 
 
 def render_report(r: dict) -> str:

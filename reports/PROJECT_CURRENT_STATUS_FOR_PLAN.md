@@ -399,3 +399,13 @@ Viewer: from the repo root run `python -m http.server 8000 --directory reports/s
 - Refreshed the manual review CSV to contain the 12 largest shelves/compartments by member count. All remain `pending_group_review`; this is still a group review gate, not legal approval.
 - Verification: zone counts 58/55/98; normalized hashes 211/211; summary evidence 1,827/1,827; backlog overlap 0; local Neo4j shelf reloads identical twice with levels 410/299/2 and 5,880 membership edges; JavaScript syntax and `git diff --check` pass. No Supabase or cloud Neo4j access.
 - Updated artifacts: `scripts/build_official211_graph_stage4.py`, `reports/official211_graph_viewer/`, `reports/stage4_manual_review.csv`, and Stage 4 report files. No main-branch merge.
+
+### Stage 4 presentation and snapshot compression (2026-12-13)
+
+- Starting checkpoint: `0cfe132d95b26d7725e884f0ca4fb2cd48f27d48` on `Test-and-changing-data-crawling`.
+- Kept the graph payload byte-for-byte identical to the committed single-shelf snapshot. Only static viewer text/layout, compressed packaging, report fingerprints, and snapshot verification tooling changed. No cluster, relation, membership, summary, or evidence text was edited.
+- Replaced the 73,286,338-byte `graph_snapshot.json` with deterministic gzip `reports/official211_graph_viewer/graph_snapshot.json.gz` at 9,389,687 bytes (87.2% smaller). Gzip SHA-256 `ea817c467419fd756e338a60aa5a248696ff0ac71be5b6a6bb7c6db9d6be1e68`; decompressed payload SHA-256 `b95d885c4ae116a5a02e4b816e524910930ab2378f74a2ff6d66536e3d28b551`.
+- Viewer and source page are UTF-8, all interface labels are Vietnamese, and replacement-glyph/question-mark separators were removed. No shelf names were changed; long names are visually clamped in cards while the full name remains available on hover/detail.
+- Added `scripts/verify_official211_snapshot.py`; it verifies gzip SHA, payload SHA, JSON parsing, document/cluster counts, and backlog exclusion. Viewer loads `index.json`, cluster details on click, and `search_index.json` on search; it does not need to inflate the merged snapshot.
+- Verification: baseline payload SHA matched byte-for-byte; 211 documents, 709 units, 410 ordinary shelves, 299 compartments, max 240; 1,827/1,827 summary evidence spans still exact; viewer, source page, normalized text, and gzip snapshot served locally with HTTP 200; JS syntax checks passed; 0 U+FFFD or placeholder ` ? ` in HTML.
+- Open viewer from repo root: `python -m http.server 8000`, then `http://localhost:8000/reports/official211_graph_viewer/`. Verify snapshot with `.venv\Scripts\python.exe scripts/verify_official211_snapshot.py`. No Supabase/cloud changes and no main merge.
