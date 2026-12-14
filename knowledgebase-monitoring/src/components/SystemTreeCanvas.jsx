@@ -426,20 +426,40 @@ export default function SystemTreeCanvas({
 
   const findRelationArcAt = useCallback(
     (wx, wy) => {
-      const tol = 12 / Math.max(0.3, cameraRef.current.scale);
-      const tolSq = tol * tol;
+      const tol = 14 / Math.max(0.25, cameraRef.current.scale);
+      let bestArc = null;
+      let bestDistSq = tol * tol;
+
+      const distToSegmentSq = (px, py, x1, y1, x2, y2) => {
+        const vx = x2 - x1;
+        const vy = y2 - y1;
+        const lenSq = vx * vx + vy * vy;
+        if (lenSq === 0) return (px - x1) * (px - x1) + (py - y1) * (py - y1);
+        const u = Math.max(0, Math.min(1, ((px - x1) * vx + (py - y1) * vy) / lenSq));
+        const projX = x1 + u * vx;
+        const projY = y1 + u * vy;
+        return (px - projX) * (px - projX) + (py - projY) * (py - projY);
+      };
+
       for (const arc of layout.relationArcs) {
-        for (let s = 0; s <= 16; s += 1) {
-          const t = s / 16;
+        let prevX = arc.fromX;
+        let prevY = arc.fromY;
+        const steps = 24;
+        for (let s = 1; s <= steps; s += 1) {
+          const t = s / steps;
           const omt = 1 - t;
-          const px = omt * omt * arc.fromX + 2 * omt * t * arc.cx + t * t * arc.toX;
-          const py = omt * omt * arc.fromY + 2 * omt * t * arc.cy + t * t * arc.toY;
-          const dx = wx - px;
-          const dy = wy - py;
-          if (dx * dx + dy * dy <= tolSq) return arc;
+          const nx = omt * omt * arc.fromX + 2 * omt * t * arc.cx + t * t * arc.toX;
+          const ny = omt * omt * arc.fromY + 2 * omt * t * arc.cy + t * t * arc.toY;
+          const dSq = distToSegmentSq(wx, wy, prevX, prevY, nx, ny);
+          if (dSq <= bestDistSq) {
+            bestDistSq = dSq;
+            bestArc = arc;
+          }
+          prevX = nx;
+          prevY = ny;
         }
       }
-      return null;
+      return bestArc;
     },
     [layout.relationArcs],
   );
@@ -866,7 +886,11 @@ export default function SystemTreeCanvas({
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
         onWheel={handleWheel}
-        className="block h-full w-full cursor-grab active:cursor-grabbing"
+        className={`block h-full w-full ${
+          hoveredNode || hoveredArc
+            ? 'cursor-pointer'
+            : 'cursor-grab active:cursor-grabbing'
+        }`}
         aria-label="Cây cấu trúc toàn hệ thống 211 văn bản"
       />
 
