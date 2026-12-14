@@ -1,0 +1,36 @@
+# Bàn giao & Kiểm chứng — `knowledgebase-monitoring`
+
+Website chạy tại **máy cục bộ** (`http://localhost:5174`), **chưa đưa lên mạng công khai**. Dữ liệu thật **211 văn bản** lấy trực tiếp từ bản chụp kho tri thức (`reports/official211_graph_viewer/` & `reports/stage4_official211_report.json`).
+
+## 1. Bảng kiểm chứng
+
+| Hạng mục kiểm chứng | Kết quả đo thực tế | Trạng thái |
+| :--- | :--- | :--- |
+| Lệnh chạy tại máy (`npm run dev`) | HTTP `200` tại `http://127.0.0.1:5174/` | **Đạt** |
+| Số đếm 3 khu vực & cấu trúc | `211` văn bản (`58 / 55 / 98`), `410` kệ thường, `299` ngăn con, `2` kệ cha | **Đạt** |
+| Tìm kiếm có dấu & không dấu | `"quyền tác giả"` (20 gợi ý), `"quyen tac gia"` (20 gợi ý), 0 tồn đọng | **Đạt** |
+| Trích dẫn nguyên văn nội bộ | Mở `#internal-source-modal`, tô sáng `<mark>` (1 đoạn), `0` link `vbpl.vn` | **Đạt** |
+| Khu chờ 24 văn bản tồn đọng | `stage4_report` ghi `24` (`overlap: 0`); `vbpl_master.csv` liệt kê `23` dòng (`17` quét / `4` nguồn trống / `2` cách ly) | **Đạt (lệch 1 dòng CSV)** |
+| Tạm dừng / Tiếp tục chuyển động | `#toggle-motion-btn`: `false → true → false` | **Đạt** |
+| Thời gian tải & Tốc độ khung hình | `311 ms` (dev) / `148 ms` (preview), `60 FPS` | **Đạt** |
+| Hiển thị máy tính & điện thoại | `1440×900` (`verify_desktop.png`) & `390×844` (`verify_mobile.png`) | **Đạt** |
+
+## 2. Hướng dẫn chạy tại máy
+
+```bash
+cd knowledgebase-monitoring && npm install && npm run dev
+```
+
+Mở trình duyệt tại `http://localhost:5174`.
+
+## 3. Giới hạn còn lại
+
+1. **Chưa kết nối liên tục tới kho dữ liệu thật (Supabase):** nút **Nạp lại bản chụp** chỉ đọc lại file bản chụp tĩnh tại máy.
+2. **Tìm kiếm & cổng báo thiếu căn cứ:** đang ở mức kiểm tra khói trên `search_index.json` (5.880 điều khoản).
+3. **12 kệ lớn nhất:** đang gắn nhãn chờ nhóm duyệt.
+4. **Khu chờ riêng:** 24 văn bản tồn đọng tách biệt hoàn toàn khỏi đồ thị chứng cứ và tìm kiếm.
+
+## 4. Ảnh chụp kiểm chứng
+
+- Máy tính (`1440×900`): `screenshots/verify_desktop.png`
+- Điện thoại (`390×844`): `screenshots/verify_mobile.png`
