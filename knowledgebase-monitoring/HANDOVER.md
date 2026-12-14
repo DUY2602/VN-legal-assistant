@@ -34,3 +34,13 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 - Máy tính (`1440×900`): `screenshots/verify_desktop.png`
 - Điện thoại (`390×844`): `screenshots/verify_mobile.png`
+
+## 5. Kiểm chứng màn hình Cây toàn hệ thống (211 văn bản)
+
+| Hạng mục | Kết quả đo thực tế | Trạng thái |
+| :--- | :--- | :--- |
+| Số đếm & tách tồn đọng | `211` (`58/55/98`), `410` kệ, `299` ngăn con, `2` kệ cha, `0` tồn đọng trong cây | **Đạt** |
+| Mở dần & làm nổi bật đường đi | Mức xa `20` nút tán cây; chọn văn bản mở nhánh + lá điều/khoản, nổi bật `5` cấp | **Đạt** |
+| Tìm kiếm, tạm dừng & trích dẫn | Tìm `"quyen tac gia"` (`20` gợi ý), tạm dừng mượt, mở văn bản gốc `<mark>` (`0` link ngoài) | **Đạt** |
+| Thời gian dựng cây & đồ thị cũ | Dựng cây `171 ms`; đồ thị không gian cũ giữ nguyên `60 FPS`, không hỏng tính năng | **Đạt** |
+| Hiển thị máy tính & điện thoại | `screenshots/tree_part3_desktop.png` & `screenshots/tree_part3_mobile.png` | **Đạt** |
