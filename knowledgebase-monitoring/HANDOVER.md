@@ -73,7 +73,7 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 | Hạng mục kiểm chứng đường ống | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- |
-| Nạp & đối chiếu kho chung Supabase | `211` văn bản (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn (`410/299/2`), `5.880` điều khoản tìm kiếm, `9.646` quan hệ đồ thị, `24` tồn đọng, `211` toàn văn gốc | **Đạt** |
+| Nạp & đối chiếu kho chung Supabase | `211` văn bản (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn (`410/299/2`), `5.880` điều khoản tìm kiếm, `9.646` quan hệ đồ thị, `24` tồn đọng, `211` toàn văn chuẩn hóa | **Đạt** |
 | Đọc trực tiếp qua máy chủ trung gian | Cả 5 endpoint `/data/index.json`, `search_index.json`, `backlog.json`, `relations.json`, `doc-text` trả `X-KB-Data-Source: supabase` | **Đạt** |
 | Bảo mật & chống trùng | `0` rò rỉ key trong `dist/assets`; nạp lại dùng `merge-duplicates` không tạo trùng | **Đạt** |
 
