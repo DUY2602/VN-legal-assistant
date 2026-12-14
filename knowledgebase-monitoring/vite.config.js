@@ -5,6 +5,7 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
+const ENV_FILE = path.resolve(REPO_ROOT, '.env');
 const VIEWER_DIR = path.resolve(REPO_ROOT, 'reports/official211_graph_viewer');
 const SNAPSHOT_INDEX = path.join(VIEWER_DIR, 'index.json');
 const SEARCH_INDEX = path.join(VIEWER_DIR, 'search_index.json');
@@ -13,8 +14,42 @@ const STAGE4_REPORT = path.resolve(
   REPO_ROOT,
   'reports/stage4_official211_report.json',
 );
-const MASTER_CSV = path.resolve(REPO_ROOT, 'data/metadata/vbpl_master.csv');
 const BACKLOG_CSV = path.resolve(REPO_ROOT, 'reports/official_index_backlog.csv');
+
+function loadServerSupabaseConfig() {
+  const env = {};
+  if (fs.existsSync(ENV_FILE)) {
+    for (const rawLine of fs.readFileSync(ENV_FILE, 'utf8').split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!line || line.startsWith('#') || !line.includes('=')) continue;
+      const idx = line.indexOf('=');
+      const k = line.slice(0, idx).trim();
+      const v = line.slice(idx + 1).trim().replace(/^["']|["']$/g, '');
+      env[k] = v;
+    }
+  }
+  const url = (process.env.SUPABASE_URL || env.SUPABASE_URL || '').replace(/\/+$/, '');
+  const key =
+    process.env.SUPABASE_SERVICE_ROLE_KEY || env.SUPABASE_SERVICE_ROLE_KEY || '';
+  return url && key ? { url, key } : null;
+}
+
+async function fetchSupabaseJson(cfg, restPath) {
+  if (!cfg) return null;
+  try {
+    const res = await fetch(`${cfg.url}/rest/v1/${restPath}`, {
+      headers: {
+        apikey: cfg.key,
+        Authorization: `Bearer ${cfg.key}`,
+      },
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    return Array.isArray(data) && data.length > 0 ? data : null;
+  } catch {
+    return null;
+  }
+}
 
 function parseCsvLine(line) {
   const out = [];
@@ -94,35 +129,117 @@ function getOfficialDocMap() {
 }
 
 function serveRealSnapshotData() {
-  const handleSnapshotRequest = (req, res, next) => {
+  const sbCfg = loadServerSupabaseConfig();
+
+  const handleSnapshotRequest = async (req, res, next) => {
     const rawUrl = req.url || '';
     const [urlPath, queryString] = rawUrl.split('?');
 
     if (urlPath === '/data/index.json') {
+      const [docs, clusters] = await Promise.all([
+        fetchSupabaseJson(
+          sbCfg,
+          'vbpl_documents?select=vbpl_id,so_ky_hieu,title,domain_label&limit=500',
+        ),
+        fetchSupabaseJson(
+          sbCfg,
+          'vbpl_knowledge_clusters?select=cluster_id,level,topic_name,primary_zone,related_zones,member_count,key_entities,child_cluster_ids,summary_preview,snapshot_at&limit=1000',
+        ),
+      ]);
+      if (docs && clusters) {
+        const zoneCounts = {};
+        for (const d of docs) {
+          zoneCounts[d.domain_label] = (zoneCounts[d.domain_label] || 0) + 1;
+        }
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(
+          JSON.stringify({
+            snapshot_at: clusters[0]?.snapshot_at || new Date().toISOString(),
+            documents: docs,
+            clusters,
+            summary: { total_docs: docs.length, zone_counts: zoneCounts },
+          }),
+        );
+        return;
+      }
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       fs.createReadStream(SNAPSHOT_INDEX).pipe(res);
       return;
     }
+
     if (urlPath === '/data/stage4_report.json') {
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       fs.createReadStream(STAGE4_REPORT).pipe(res);
       return;
     }
+
     if (urlPath === '/data/search_index.json') {
+      const rows = await fetchSupabaseJson(
+        sbCfg,
+        'vbpl_search_provisions?select=node_id,vbpl_id,so_ky_hieu,title,zone,label,excerpt,start_char,end_char,cluster_id,topic_name&limit=10000',
+      );
+      if (rows) {
+        const mapped = rows.map((r) => ({
+          ...r,
+          start: r.start_char,
+          end: r.end_char,
+        }));
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(JSON.stringify(mapped));
+        return;
+      }
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       fs.createReadStream(SEARCH_INDEX).pipe(res);
       return;
     }
+
     if (urlPath === '/data/backlog.json') {
+      const rows = await fetchSupabaseJson(
+        sbCfg,
+        'vbpl_backlog_queue?select=vbpl_id,so_ky_hieu,crawl_status,review_status,reason,backlog_group&limit=100',
+      );
+      if (rows) {
+        const items = rows.map((r) => ({
+          id: r.vbpl_id,
+          so_ky_hieu: r.so_ky_hieu,
+          title: r.reason || '',
+          loai_van_ban: '',
+          crawl_status: r.crawl_status,
+          review_status: r.review_status,
+          group: r.backlog_group,
+        }));
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(JSON.stringify({ total: items.length, items }));
+        return;
+      }
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       res.end(JSON.stringify(buildBacklogPayload()));
       return;
     }
+
     if (urlPath.startsWith('/data/clusters/')) {
       const fileName = urlPath.slice('/data/clusters/'.length);
       if (!/^[a-zA-Z0-9_-]+\.json$/.test(fileName)) {
         res.statusCode = 400;
         res.end(JSON.stringify({ error: 'Invalid cluster id' }));
+        return;
+      }
+      const clusterId = fileName.replace(/\.json$/, '');
+      const rows = await fetchSupabaseJson(
+        sbCfg,
+        `vbpl_knowledge_clusters?cluster_id=eq.${encodeURIComponent(clusterId)}&select=*&limit=1`,
+      );
+      if (rows && rows[0]) {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(JSON.stringify(rows[0]));
         return;
       }
       const target = path.join(CLUSTERS_DIR, fileName);
@@ -132,12 +249,34 @@ function serveRealSnapshotData() {
         return;
       }
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       fs.createReadStream(target).pipe(res);
       return;
     }
+
     if (urlPath === '/data/doc-text') {
       const params = new URLSearchParams(queryString || '');
       const vbplId = params.get('vbpl_id') || '';
+      const rows = await fetchSupabaseJson(
+        sbCfg,
+        `vbpl_document_fulltexts?vbpl_id=eq.${encodeURIComponent(vbplId)}&select=vbpl_id,so_ky_hieu,title,domain_label,normalized_sha256,normalized_text&limit=1`,
+      );
+      if (rows && rows[0]) {
+        const r = rows[0];
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(
+          JSON.stringify({
+            vbpl_id: r.vbpl_id,
+            so_ky_hieu: r.so_ky_hieu,
+            title: r.title,
+            domain_label: r.domain_label,
+            normalized_sha256: r.normalized_sha256,
+            text: r.normalized_text,
+          }),
+        );
+        return;
+      }
       const doc = getOfficialDocMap().get(vbplId);
       if (!doc || !doc.normalized_path) {
         res.statusCode = 404;
@@ -152,6 +291,7 @@ function serveRealSnapshotData() {
       }
       const text = fs.readFileSync(textPath, 'utf8');
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
       res.end(
         JSON.stringify({
           vbpl_id: doc.vbpl_id,
