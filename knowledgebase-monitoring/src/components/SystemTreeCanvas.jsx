@@ -43,7 +43,7 @@ function buildSystemTreeLayout(
   docTree,
   zoomScale,
 ) {
-  const { counts, parentShelves, regularShelves } = snapshot;
+  const { counts, parentShelves, regularShelves, searchableProvisions = [] } = snapshot;
 
   const root = {
     id: 'root::211',
@@ -259,13 +259,35 @@ function buildSystemTreeLayout(
       .filter((n) => n.zoneId !== selectedDoc.domain_label)
       .slice(0, 3);
     relatedShelves.forEach((rel, rIdx) => {
+      const targetDocs = snapshot.documents
+        .filter((d) => d.domain_label === rel.zoneId)
+        .slice(0, 3)
+        .map((d) => {
+          const prov = searchableProvisions.find(
+            (p) => String(p.vbpl_id) === String(d.vbpl_id),
+          );
+          return {
+            so_ky_hieu: d.so_ky_hieu,
+            label: prov?.label || d.title,
+          };
+        });
+      const zDef = ZONE_DEFINITIONS.find((z) => z.id === rel.zoneId);
+      const cx = (activeDocTwig.x + rel.x) / 2;
+      const cy = Math.min(activeDocTwig.y, rel.y) - 75;
       relationArcs.push({
         id: `rel::${activeDocTwig.id}->${rel.id}`,
         fromX: activeDocTwig.x,
         fromY: activeDocTwig.y,
         toX: rel.x,
         toY: rel.y,
-        label: rIdx === 0 ? 'viện dẫn' : rIdx === 1 ? 'hướng dẫn' : 'liên quan',
+        cx,
+        cy,
+        relationLabel: rIdx === 0 ? 'Viện dẫn' : rIdx === 1 ? 'Hướng dẫn' : 'Liên quan',
+        fromDocLabel: selectedDoc.so_ky_hieu,
+        fromProvisionLabel: selectedProvision?.label || null,
+        targetZoneLabel: zDef?.shortLabel || rel.zoneId,
+        targetShelfName: rel.label,
+        targetTargets: targetDocs,
       });
     });
   }
@@ -326,11 +348,13 @@ export default function SystemTreeCanvas({
   const cameraAnimRef = useRef(null);
   const dragRef = useRef({ active: false, startX: 0, startY: 0, camX: 0, camY: 0, moved: false });
   const hoveredIdRef = useRef(null);
+  const hoveredArcIdRef = useRef(null);
   const animTimeRef = useRef(0);
   const lastFrameRef = useRef(performance.now());
   const dampRef = useRef(1);
   const [zoomScale, setZoomScale] = useState(0.62);
   const [hoveredNode, setHoveredNode] = useState(null);
+  const [hoveredArc, setHoveredArc] = useState(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
 
   const layout = useMemo(
@@ -400,6 +424,25 @@ export default function SystemTreeCanvas({
     return { x: cx / cam.scale - cam.x, y: cy / cam.scale - cam.y };
   }, []);
 
+  const findRelationArcAt = useCallback(
+    (wx, wy) => {
+      const tol = 12 / Math.max(0.3, cameraRef.current.scale);
+      const tolSq = tol * tol;
+      for (const arc of layout.relationArcs) {
+        for (let s = 0; s <= 16; s += 1) {
+          const t = s / 16;
+          const omt = 1 - t;
+          const px = omt * omt * arc.fromX + 2 * omt * t * arc.cx + t * t * arc.toX;
+          const py = omt * omt * arc.fromY + 2 * omt * t * arc.cy + t * t * arc.toY;
+          const dx = wx - px;
+          const dy = wy - py;
+          if (dx * dx + dy * dy <= tolSq) return arc;
+        }
+      }
+      return null;
+    },
+    [layout.relationArcs],
+  );
   const findNodeAt = useCallback(
     (wx, wy) => {
       const all = [
@@ -592,18 +635,16 @@ export default function SystemTreeCanvas({
 
         // 4. Secondary relation arcs (only when a document is selected)
         for (const arc of relationArcs) {
+          const isArcHov = hoveredArcIdRef.current === arc.id;
           ctx.save();
           ctx.setLineDash([5, 5]);
           ctx.beginPath();
           ctx.moveTo(arc.fromX, arc.fromY);
-          ctx.quadraticCurveTo(
-            (arc.fromX + arc.toX) / 2,
-            Math.min(arc.fromY, arc.toY) - 75,
-            arc.toX,
-            arc.toY,
-          );
-          ctx.strokeStyle = 'rgba(99, 102, 241, 0.55)';
-          ctx.lineWidth = 1.5;
+          ctx.quadraticCurveTo(arc.cx, arc.cy, arc.toX, arc.toY);
+          ctx.strokeStyle = isArcHov
+            ? 'rgba(79, 70, 229, 0.92)'
+            : 'rgba(99, 102, 241, 0.55)';
+          ctx.lineWidth = isArcHov ? 2.8 : 1.5;
           ctx.stroke();
           ctx.restore();
         }
@@ -777,11 +818,16 @@ export default function SystemTreeCanvas({
     const hit = findNodeAt(world.x, world.y);
     hoveredIdRef.current = hit ? hit.id : null;
     setHoveredNode(hit || null);
-    if (hit && containerRef.current) {
+
+    const hitArc = !hit ? findRelationArcAt(world.x, world.y) : null;
+    hoveredArcIdRef.current = hitArc ? hitArc.id : null;
+    setHoveredArc(hitArc || null);
+
+    if ((hit || hitArc) && containerRef.current) {
       const rect = containerRef.current.getBoundingClientRect();
       setTooltipPos({
-        x: Math.min(rect.width - 260, Math.max(12, e.clientX - rect.left + 12)),
-        y: Math.min(rect.height - 90, Math.max(12, e.clientY - rect.top + 12)),
+        x: Math.min(rect.width - 295, Math.max(12, e.clientX - rect.left + 12)),
+        y: Math.min(rect.height - 160, Math.max(12, e.clientY - rect.top + 12)),
       });
     }
   };
@@ -823,6 +869,39 @@ export default function SystemTreeCanvas({
         className="block h-full w-full cursor-grab active:cursor-grabbing"
         aria-label="Cây cấu trúc toàn hệ thống 211 văn bản"
       />
+
+      {hoveredArc && !hoveredNode && (
+        <div
+          className="pointer-events-none absolute z-20 w-72 rounded-xl border border-indigo-200 bg-white/95 p-3 shadow-xl backdrop-blur-xs"
+          style={{ left: tooltipPos.x, top: tooltipPos.y }}
+        >
+          <span className="inline-block rounded-full bg-indigo-50 px-2.5 py-0.5 text-[10px] font-bold text-indigo-700">
+            Quan hệ: {hoveredArc.relationLabel}
+          </span>
+          <p className="mt-1.5 text-[11px] text-slate-700">
+            <strong className="text-slate-900">Nguồn:</strong> {hoveredArc.fromDocLabel}
+            {hoveredArc.fromProvisionLabel ? ` · ${hoveredArc.fromProvisionLabel}` : ''}
+          </p>
+          <p className="mt-1 text-[11px] text-slate-700">
+            <strong className="text-slate-900">Kết nối tới:</strong> {hoveredArc.targetZoneLabel} →{' '}
+            {hoveredArc.targetShelfName}
+          </p>
+          {hoveredArc.targetTargets?.length > 0 && (
+            <div className="mt-1.5 border-t border-slate-100 pt-1.5">
+              <p className="text-[10px] font-semibold text-slate-500 uppercase">
+                Văn bản / điều khoản bên kia:
+              </p>
+              <ul className="mt-1 space-y-0.5 text-[11px] text-slate-700">
+                {hoveredArc.targetTargets.map((t, i) => (
+                  <li key={`${t.so_ky_hieu}-${i}`} className="truncate">
+                    • <strong>{t.so_ky_hieu}</strong> — {t.label}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      )}
 
       {hoveredNode && (
         <div
