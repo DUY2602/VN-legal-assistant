@@ -8,8 +8,6 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const ENV_FILE = path.resolve(REPO_ROOT, '.env');
 const VIEWER_DIR = path.resolve(REPO_ROOT, 'reports/official211_graph_viewer');
 const SNAPSHOT_INDEX = path.join(VIEWER_DIR, 'index.json');
-const SEARCH_INDEX = path.join(VIEWER_DIR, 'search_index.json');
-const CLUSTERS_DIR = path.join(VIEWER_DIR, 'clusters');
 const STAGE4_REPORT = path.resolve(
   REPO_ROOT,
   'reports/stage4_official211_report.json',
@@ -202,7 +200,7 @@ function serveRealSnapshotData() {
       }
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
-      fs.createReadStream(SEARCH_INDEX).pipe(res);
+      res.end('[]');
       return;
     }
 
@@ -267,15 +265,9 @@ function serveRealSnapshotData() {
         res.end(JSON.stringify(rows[0]));
         return;
       }
-      const target = path.join(CLUSTERS_DIR, fileName);
-      if (!fs.existsSync(target)) {
-        res.statusCode = 404;
-        res.end(JSON.stringify({ error: 'Cluster not found' }));
-        return;
-      }
-      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.statusCode = 404;
       res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
-      fs.createReadStream(target).pipe(res);
+      res.end(JSON.stringify({ error: 'Cluster unavailable in minimal fallback' }));
       return;
     }
 
@@ -351,12 +343,6 @@ function serveRealSnapshotData() {
         fs.copyFileSync(
           STAGE4_REPORT,
           path.join(distDataDir, 'stage4_report.json'),
-        );
-      }
-      if (fs.existsSync(SEARCH_INDEX)) {
-        fs.copyFileSync(
-          SEARCH_INDEX,
-          path.join(distDataDir, 'search_index.json'),
         );
       }
       fs.writeFileSync(
