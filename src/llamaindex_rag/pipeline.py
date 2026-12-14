@@ -12,7 +12,7 @@ from .query_engine import LegalQueryEngine
 
 def main():
     parser = argparse.ArgumentParser(description="Vietnam Legal Assistant - LlamaIndex Hybrid RAG Pipeline")
-    parser.add_argument("--index", action="store_true", help="Tiến hành lập chỉ mục cho toàn bộ văn bản trong data/raw_text/")
+    parser.add_argument("--index", action="store_true", help="Tiến hành lập chỉ mục cho toàn bộ văn bản trong archive/legacy-demo-pre-recrawl/data/raw_text/")
     parser.add_argument("--rebuild", action="store_true", help="Bắt buộc lập chỉ mục lại từ đầu (ghi đè chỉ mục cũ)")
     parser.add_argument("--query", type=str, help="Câu hỏi tra cứu pháp lý hoặc chính sách")
     parser.add_argument("--domain", type=str, default=None, help="Lọc theo miền dữ liệu: 'legal', 'internal_policy', hoặc 'all'")
