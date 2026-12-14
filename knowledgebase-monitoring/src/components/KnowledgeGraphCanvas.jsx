@@ -30,8 +30,10 @@ export default function KnowledgeGraphCanvas({
   searchQuery,
   onSelectNode,
   onToggleParentExpand,
+  focusTarget,
   loadMs,
   counts,
+  snapshotAt,
 }) {
   const containerRef = useRef(null);
   const canvasRef = useRef(null);
@@ -53,6 +55,7 @@ export default function KnowledgeGraphCanvas({
   const fpsSamplesRef = useRef([]);
   const nodeOffsetsRef = useRef(new Map());
   const expandProgressRef = useRef(new Map());
+  const cameraAnimRef = useRef(null);
 
   const [hoveredNode, setHoveredNode] = useState(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
@@ -89,6 +92,22 @@ export default function KnowledgeGraphCanvas({
   useEffect(() => {
     fitView();
   }, [fitView]);
+
+  // Smooth camera pan & zoom when a search result or node is focused
+  useEffect(() => {
+    if (!focusTarget?.nodeId || !graph?.nodeById) return;
+    const targetNode = graph.nodeById.get(focusTarget.nodeId);
+    if (!targetNode) return;
+    cameraAnimRef.current = {
+      startX: cameraRef.current.x,
+      startY: cameraRef.current.y,
+      startScale: cameraRef.current.scale,
+      endX: -targetNode.x,
+      endY: -targetNode.y,
+      endScale: Math.max(cameraRef.current.scale, 1.05),
+      progress: 0,
+    };
+  }, [focusTarget, graph]);
 
   const screenToWorld = useCallback((clientX, clientY) => {
     const canvas = canvasRef.current;
@@ -144,6 +163,8 @@ export default function KnowledgeGraphCanvas({
             loadMs,
             fps: avg,
             counts,
+            snapshotAt,
+            searchReady: true,
             isMotionPaused,
             nodeCount: graph?.nodes?.length || 0,
             edgeCount: graph?.edges?.length || 0,
@@ -153,6 +174,20 @@ export default function KnowledgeGraphCanvas({
 
       if (!isMotionPaused) {
         animTimeRef.current += dt;
+      }
+
+      if (cameraAnimRef.current) {
+        const anim = cameraAnimRef.current;
+        anim.progress = Math.min(1, anim.progress + dt * 2.6);
+        const ease = 1 - Math.pow(1 - anim.progress, 3);
+        cameraRef.current = {
+          x: anim.startX + (anim.endX - anim.startX) * ease,
+          y: anim.startY + (anim.endY - anim.startY) * ease,
+          scale: anim.startScale + (anim.endScale - anim.startScale) * ease,
+        };
+        if (anim.progress >= 1) {
+          cameraAnimRef.current = null;
+        }
       }
 
       const canvas = canvasRef.current;

@@ -1,3 +1,5 @@
+import { normalizeVi } from './textUtils';
+
 export const ZONE_DEFINITIONS = [
   {
     id: '1. Bản quyền / SHTT / phần mềm',
@@ -53,11 +55,19 @@ function hashString(str) {
   return h >>> 0;
 }
 
-export async function loadKnowledgeSnapshot() {
+const clusterDetailCache = new Map();
+const docTextCache = new Map();
+
+export async function loadKnowledgeSnapshot({ bustCache = false } = {}) {
   const t0 = performance.now();
-  const [indexRes, stage4Res] = await Promise.all([
-    fetch('/data/index.json'),
-    fetch('/data/stage4_report.json'),
+  const suffix = bustCache ? `?t=${Date.now()}` : '';
+  const fetchOpts = bustCache ? { cache: 'no-store' } : {};
+
+  const [indexRes, stage4Res, backlogRes, searchRes] = await Promise.all([
+    fetch(`/data/index.json${suffix}`, fetchOpts),
+    fetch(`/data/stage4_report.json${suffix}`, fetchOpts),
+    fetch(`/data/backlog.json${suffix}`, fetchOpts),
+    fetch(`/data/search_index.json${suffix}`, fetchOpts),
   ]);
 
   if (!indexRes.ok) {
@@ -67,10 +77,13 @@ export async function loadKnowledgeSnapshot() {
     throw new Error(`Không thể tải /data/stage4_report.json (${stage4Res.status})`);
   }
 
-  const [indexData, stage4Data] = await Promise.all([
-    indexRes.json(),
-    stage4Res.json(),
-  ]);
+  const [indexData, stage4Data, backlogData, searchIndexRaw] =
+    await Promise.all([
+      indexRes.json(),
+      stage4Res.json(),
+      backlogRes.ok ? backlogRes.json() : Promise.resolve({ total: 24, items: [] }),
+      searchRes.ok ? searchRes.json() : Promise.resolve([]),
+    ]);
 
   const clusters = Array.isArray(indexData.clusters) ? indexData.clusters : [];
   const documents = Array.isArray(indexData.documents) ? indexData.documents : [];
@@ -80,7 +93,38 @@ export async function loadKnowledgeSnapshot() {
   const regularShelves = clusters.filter((c) => c.level === 'shelf');
   const compartments = clusters.filter((c) => c.level === 'compartment');
 
+  const top12ShelfIds = new Set(
+    [...regularShelves]
+      .sort((a, b) => (b.member_count || 0) - (a.member_count || 0))
+      .slice(0, 12)
+      .map((s) => s.cluster_id),
+  );
+
   const clusterById = Object.fromEntries(clusters.map((c) => [c.cluster_id, c]));
+  const docById = Object.fromEntries(
+    documents.map((d) => [String(d.vbpl_id), d]),
+  );
+
+  // Pre-normalize searchable fields once for instant có dấu & không dấu search
+  const searchableClusters = clusters.map((c) => ({
+    ...c,
+    _normName: normalizeVi(c.topic_name),
+  }));
+
+  const searchableDocs = documents.map((d) => ({
+    ...d,
+    _normSo: normalizeVi(d.so_ky_hieu),
+    _normTitle: normalizeVi(d.title),
+  }));
+
+  const searchableProvisions = (Array.isArray(searchIndexRaw) ? searchIndexRaw : []).map(
+    (p) => ({
+      ...p,
+      _normText: normalizeVi(
+        `${p.so_ky_hieu || ''} ${p.label || ''} ${p.topic_name || ''} ${p.excerpt || ''}`,
+      ),
+    }),
+  );
 
   const counts = {
     totalDocs: documents.length,
@@ -90,29 +134,96 @@ export async function loadKnowledgeSnapshot() {
     shelfCount: regularShelves.length,
     compartmentCount: compartments.length,
     parentCount: parentShelves.length,
-    backlogCount: stage4Data?.scope?.backlog_ids ?? 24,
+    backlogCount: stage4Data?.scope?.backlog_ids ?? backlogData?.total ?? 24,
     backlogOverlap: stage4Data?.scope?.backlog_overlap ?? 0,
   };
 
   return {
     snapshotAt: indexData.snapshot_at,
+    loadedAt: new Date().toISOString(),
     counts,
     documents,
+    docById,
     clusters,
     parentShelves,
     regularShelves,
     compartments,
+    top12ShelfIds,
     clusterById,
+    backlogItems: backlogData?.items || [],
+    searchableClusters,
+    searchableDocs,
+    searchableProvisions,
     loadMs: Math.round(performance.now() - t0),
   };
 }
 
-/**
- * Build deterministic spatial graph nodes and curved edges.
- * - mode: 'overview' (3 zones + 2 parent shelves + top 10 major shelves per zone)
- *         | 'all' (all 410 regular shelves + 2 parent shelves)
- * - expandedParentIds: Set of overflow_parent cluster_ids whose top compartments are expanded
- */
+export async function fetchClusterDetail(clusterId) {
+  if (!clusterId) return null;
+  if (clusterDetailCache.has(clusterId)) {
+    return clusterDetailCache.get(clusterId);
+  }
+  const res = await fetch(`/data/clusters/${encodeURIComponent(clusterId)}.json`);
+  if (!res.ok) {
+    throw new Error(`Không thể tải chi tiết kệ ${clusterId}`);
+  }
+  const data = await res.json();
+  clusterDetailCache.set(clusterId, data);
+  return data;
+}
+
+export async function fetchDocumentText(vbplId) {
+  const key = String(vbplId);
+  if (docTextCache.has(key)) {
+    return docTextCache.get(key);
+  }
+  const res = await fetch(`/data/doc-text?vbpl_id=${encodeURIComponent(key)}`);
+  if (!res.ok) {
+    throw new Error(`Không thể tải toàn văn văn bản ${key}`);
+  }
+  const data = await res.json();
+  docTextCache.set(key, data);
+  return data;
+}
+
+export function searchKnowledgeBase(snapshot, query) {
+  const qNorm = normalizeVi(query);
+  if (!qNorm || qNorm.length < 2 || !snapshot) {
+    return { shelves: [], documents: [], provisions: [], total: 0 };
+  }
+
+  const shelves = [];
+  for (const c of snapshot.searchableClusters) {
+    if (c._normName.includes(qNorm)) {
+      shelves.push(c);
+      if (shelves.length >= 6) break;
+    }
+  }
+
+  const documents = [];
+  for (const d of snapshot.searchableDocs) {
+    if (d._normSo.includes(qNorm) || d._normTitle.includes(qNorm)) {
+      documents.push(d);
+      if (documents.length >= 6) break;
+    }
+  }
+
+  const provisions = [];
+  for (const p of snapshot.searchableProvisions) {
+    if (p._normText.includes(qNorm)) {
+      provisions.push(p);
+      if (provisions.length >= 8) break;
+    }
+  }
+
+  return {
+    shelves,
+    documents,
+    provisions,
+    total: shelves.length + documents.length + provisions.length,
+  };
+}
+
 export function buildGraphModel(
   snapshot,
   { mode = 'overview', activeZone = 'all', expandedParentIds = new Set() },
@@ -155,7 +266,6 @@ export function buildGraphModel(
     nodeById.set(zNode.id, zNode);
   }
 
-  // Group parent shelves and regular shelves by zone
   for (const zone of zonesToRender) {
     const zoneParents = parentShelves.filter((p) => p.primary_zone === zone.id);
     const zoneShelvesAll = regularShelves
@@ -165,7 +275,6 @@ export function buildGraphModel(
     const zoneShelves =
       mode === 'overview' ? zoneShelvesAll.slice(0, 10) : zoneShelvesAll;
 
-    // Place parent shelves on inner ring
     zoneParents.forEach((p, idx) => {
       const angle = -Math.PI / 2 + idx * Math.PI * 0.65;
       const dist = 135;
@@ -202,7 +311,6 @@ export function buildGraphModel(
         curve: 0.16,
       });
 
-      // If expanded, spawn top 18 compartments in an orbital ring
       if (expandedParentIds.has(p.cluster_id)) {
         const childIds = (p.child_cluster_ids || []).slice(0, 18);
         const orbitR = 112;
@@ -224,7 +332,10 @@ export function buildGraphModel(
             baseY: cy,
             x: cx,
             y: cy,
-            radius: Math.max(7, Math.min(13, 6 + Math.sqrt(comp.member_count || 1) * 0.7)),
+            radius: Math.max(
+              7,
+              Math.min(13, 6 + Math.sqrt(comp.member_count || 1) * 0.7),
+            ),
             memberCount: comp.member_count || 0,
             cluster: comp,
             phase: (ch % 628) / 100,
@@ -246,14 +357,12 @@ export function buildGraphModel(
       }
     });
 
-    // Place regular shelves on concentric rings around zone center
     const perRing = mode === 'overview' ? 10 : 28;
     zoneShelves.forEach((s, idx) => {
       const ring = Math.floor(idx / perRing);
       const posInRing = idx % perRing;
       const ringTotal = Math.min(perRing, zoneShelves.length - ring * perRing);
-      const ringRadius =
-        mode === 'overview' ? 235 : 195 + ring * 78;
+      const ringRadius = mode === 'overview' ? 235 : 195 + ring * 78;
       const angleOffset = ring * 0.37 + (zoneParents.length > 0 ? 0.28 : 0);
       const angle = (posInRing / ringTotal) * Math.PI * 2 + angleOffset;
       const bx = zone.center.x + Math.cos(angle) * ringRadius;
@@ -295,7 +404,6 @@ export function buildGraphModel(
     });
   }
 
-  // Add clean cross-zone semantic links between visible shelves sharing related_zones
   const visibleShelves = nodes.filter(
     (n) => n.kind === 'shelf' || n.kind === 'overflow_parent',
   );

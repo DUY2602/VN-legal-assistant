@@ -1,13 +1,14 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   ShieldCheck,
   Pause,
   Play,
-  Search,
   Clock,
   Layers,
   Loader2,
   AlertCircle,
+  FolderTree,
+  RefreshCw,
 } from 'lucide-react';
 import {
   ZONE_DEFINITIONS,
@@ -17,9 +18,13 @@ import {
 import KnowledgeGraphCanvas from './components/KnowledgeGraphCanvas';
 import ShelfInspector from './components/ShelfInspector';
 import BacklogDrawer from './components/BacklogDrawer';
+import SearchAutocomplete from './components/SearchAutocomplete';
+import DocumentTreePanel from './components/DocumentTreePanel';
+import InternalSourceModal from './components/InternalSourceModal';
 
 export default function App() {
   const [snapshot, setSnapshot] = useState(null);
+  const [reloading, setReloading] = useState(false);
   const [error, setError] = useState('');
   const [viewMode, setViewMode] = useState('overview'); // 'overview' | 'all'
   const [activeZone, setActiveZone] = useState('all');
@@ -30,25 +35,29 @@ export default function App() {
   );
   const [expandedParentIds, setExpandedParentIds] = useState(() => new Set());
   const [selectedNode, setSelectedNode] = useState(null);
+  const [focusTarget, setFocusTarget] = useState(null);
   const [backlogOpen, setBacklogOpen] = useState(false);
+  const [docTreeOpen, setDocTreeOpen] = useState(false);
+  const [selectedDoc, setSelectedDoc] = useState(null);
+  const [sourceCitation, setSourceCitation] = useState(null);
 
-  useEffect(() => {
-    let cancelled = false;
-    loadKnowledgeSnapshot()
+  const fetchSnapshot = useCallback((bustCache = false) => {
+    if (bustCache) setReloading(true);
+    return loadKnowledgeSnapshot({ bustCache })
       .then((data) => {
-        if (!cancelled) {
-          setSnapshot(data);
-        }
+        setSnapshot(data);
+        setSelectedDoc((prev) => prev || data.documents?.[0] || null);
+        setReloading(false);
       })
       .catch((err) => {
-        if (!cancelled) {
-          setError(err.message || 'Không thể tải dữ liệu kho tri thức');
-        }
+        setError(err.message || 'Không thể tải dữ liệu kho tri thức');
+        setReloading(false);
       });
-    return () => {
-      cancelled = true;
-    };
   }, []);
+
+  useEffect(() => {
+    fetchSnapshot(false);
+  }, [fetchSnapshot]);
 
   const graph = useMemo(() => {
     if (!snapshot) return null;
@@ -70,6 +79,73 @@ export default function App() {
       return next;
     });
   };
+
+  const focusClusterOnGraph = useCallback(
+    (cluster) => {
+      if (!cluster || !snapshot) return;
+      // Ensure the node is visible in the graph
+      if (cluster.level === 'compartment' && cluster.parent_cluster_id) {
+        setExpandedParentIds((prev) => {
+          const next = new Set(prev);
+          next.add(cluster.parent_cluster_id);
+          return next;
+        });
+      } else if (
+        cluster.level === 'shelf' &&
+        !graph?.nodeById?.has(cluster.cluster_id)
+      ) {
+        setViewMode('all');
+      }
+      setActiveZone('all');
+      setSelectedNode({
+        id: cluster.cluster_id,
+        kind: cluster.level,
+        zoneId: cluster.primary_zone,
+        label: cluster.topic_name,
+        cluster,
+      });
+      setFocusTarget({ nodeId: cluster.cluster_id, ts: Date.now() });
+    },
+    [snapshot, graph],
+  );
+
+  const handleSelectSearchDocument = useCallback(
+    (doc) => {
+      setSelectedDoc(doc);
+      setDocTreeOpen(true);
+      // Also focus its zone center
+      setFocusTarget({ nodeId: `zone::${doc.domain_label}`, ts: Date.now() });
+    },
+    [],
+  );
+
+  const handleSelectSearchProvision = useCallback(
+    (prov) => {
+      const cluster = snapshot?.clusterById?.[prov.cluster_id];
+      if (cluster) {
+        focusClusterOnGraph(cluster);
+      }
+      setSourceCitation({
+        vbpl_id: prov.vbpl_id,
+        so_ky_hieu: prov.so_ky_hieu,
+        start: prov.start,
+        end: prov.end,
+        label: prov.label,
+      });
+    },
+    [snapshot, focusClusterOnGraph],
+  );
+
+  const handleOpenDocTreeById = useCallback(
+    (vbplId) => {
+      const doc = snapshot?.docById?.[String(vbplId)];
+      if (doc) {
+        setSelectedDoc(doc);
+        setDocTreeOpen(true);
+      }
+    },
+    [snapshot],
+  );
 
   if (error) {
     return (
@@ -99,10 +175,12 @@ export default function App() {
   }
 
   const { counts } = snapshot;
+  const formattedSnapshotTime = snapshot.snapshotAt
+    ? new Date(snapshot.snapshotAt).toLocaleString('vi-VN')
+    : 'N/A';
 
   return (
     <div className="flex h-screen flex-col overflow-hidden bg-slate-50 text-slate-900">
-      {/* Top Header */}
       <header className="z-20 border-b border-slate-200 bg-white/95 px-4 py-2.5 backdrop-blur-xs sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
@@ -117,13 +195,12 @@ export default function App() {
                 <span className="font-semibold text-indigo-700">
                   {counts.totalDocs} văn bản
                 </span>{' '}
-                · {counts.shelfCount} kệ thường · {counts.compartmentCount} ngăn con ·{' '}
-                {counts.parentCount} kệ cha
+                · {counts.shelfCount} kệ thường · {counts.compartmentCount} ngăn
+                con · {counts.parentCount} kệ cha
               </p>
             </div>
           </div>
 
-          {/* Zone Count Pills (58 / 55 / 98) + 24 Backlog Button */}
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
             <button
               type="button"
@@ -167,6 +244,7 @@ export default function App() {
             })}
 
             <button
+              id="open-backlog-btn"
               type="button"
               onClick={() => setBacklogOpen(true)}
               className="inline-flex items-center gap-1.5 rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 hover:bg-amber-100"
@@ -177,21 +255,28 @@ export default function App() {
           </div>
         </div>
 
-        {/* Graph Controls Toolbar */}
+        {/* Toolbar */}
         <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
-          <div className="relative min-w-[200px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="search"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm tên kệ tri thức..."
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-1.5 pr-3 pl-9 text-xs text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
-              aria-label="Tìm tên kệ tri thức"
-            />
-          </div>
+          <SearchAutocomplete
+            snapshot={snapshot}
+            query={searchQuery}
+            onQueryChange={setSearchQuery}
+            onSelectShelf={focusClusterOnGraph}
+            onSelectDocument={handleSelectSearchDocument}
+            onSelectProvision={handleSelectSearchProvision}
+          />
 
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              id="open-doc-tree-btn"
+              type="button"
+              onClick={() => setDocTreeOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100"
+            >
+              <FolderTree className="h-3.5 w-3.5 text-indigo-600" />
+              <span>Cây điều khoản (211)</span>
+            </button>
+
             <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs">
               <button
                 type="button"
@@ -223,7 +308,7 @@ export default function App() {
               id="toggle-motion-btn"
               aria-pressed={isMotionPaused}
               onClick={() => setIsMotionPaused((p) => !p)}
-              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
                 isMotionPaused
                   ? 'border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100'
                   : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-100'
@@ -232,20 +317,47 @@ export default function App() {
               {isMotionPaused ? (
                 <>
                   <Play className="h-3.5 w-3.5" />
-                  <span>Tiếp tục chuyển động</span>
+                  <span className="hidden sm:inline">Tiếp tục</span>
                 </>
               ) : (
                 <>
                   <Pause className="h-3.5 w-3.5" />
-                  <span>Tạm dừng chuyển động</span>
+                  <span className="hidden sm:inline">Tạm dừng</span>
                 </>
               )}
             </button>
+
+            <button
+              id="reload-snapshot-btn"
+              type="button"
+              onClick={() => fetchSnapshot(true)}
+              disabled={reloading}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-50"
+              title="Nạp lại dữ liệu mới nhất từ bản chụp kho tri thức"
+            >
+              <RefreshCw
+                className={`h-3.5 w-3.5 ${reloading ? 'animate-spin' : ''}`}
+              />
+              <span className="hidden sm:inline">Nạp lại bản chụp</span>
+            </button>
           </div>
+        </div>
+
+        {/* Snapshot & Smoke-Check Status Strip */}
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+          <span>
+            Dữ liệu bản chụp:{' '}
+            <strong className="text-slate-700">{formattedSnapshotTime}</strong>{' '}
+            (cập nhật trực tiếp ở mức bản chụp, chưa kết nối liên tục tới kho
+            dữ liệu thật)
+          </span>
+          <span>
+            Tìm kiếm & thiếu căn cứ: kiểm tra khói · 12 kệ lớn nhất chờ nhóm
+            duyệt
+          </span>
         </div>
       </header>
 
-      {/* Main Spatial Graph + Optional Inspector */}
       <main className="relative flex min-h-0 flex-1 overflow-hidden">
         <div className="min-w-0 flex-1">
           <KnowledgeGraphCanvas
@@ -256,8 +368,10 @@ export default function App() {
             searchQuery={searchQuery}
             onSelectNode={setSelectedNode}
             onToggleParentExpand={handleToggleParentExpand}
+            focusTarget={focusTarget}
             loadMs={snapshot.loadMs}
             counts={counts}
+            snapshotAt={snapshot.snapshotAt}
           />
         </div>
 
@@ -267,6 +381,8 @@ export default function App() {
             snapshot={snapshot}
             expandedParentIds={expandedParentIds}
             onToggleParentExpand={handleToggleParentExpand}
+            onOpenSource={setSourceCitation}
+            onOpenDocTree={handleOpenDocTreeById}
             onClose={() => setSelectedNode(null)}
           />
         )}
@@ -277,6 +393,21 @@ export default function App() {
         onClose={() => setBacklogOpen(false)}
         backlogCount={counts.backlogCount}
         backlogOverlap={counts.backlogOverlap}
+        items={snapshot.backlogItems}
+      />
+
+      <DocumentTreePanel
+        open={docTreeOpen}
+        snapshot={snapshot}
+        selectedDoc={selectedDoc}
+        onSelectDoc={setSelectedDoc}
+        onOpenSource={setSourceCitation}
+        onClose={() => setDocTreeOpen(false)}
+      />
+
+      <InternalSourceModal
+        citation={sourceCitation}
+        onClose={() => setSourceCitation(null)}
       />
     </div>
   );
