@@ -65,3 +65,14 @@ Mở trình duyệt tại `http://localhost:5174`.
 | Website theo dõi, đồ thị & cây thật | `211` (`58/55/98`), cây thật hiển thị đúng, tìm `"quyen tac gia"` (`20` gợi ý), trích dẫn `<mark>` | **Đạt** |
 | Khu chờ & dấu vân tay 211 văn bản | Khu chờ đủ `24` văn bản (`17/5/2`); `211/211` file chuẩn hóa khớp SHA-256 | **Đạt** |
 | Lớp cũ, tham chiếu & trang quản trị | Mở được file mẫu ở cả 5 nhóm lớp cũ; `0` tham chiếu gãy; `admin-dashboard` build sạch (`2.60s`) | **Đạt** |
+
+## 8. Nguồn dữ liệu chính: Kho chung Supabase & kiểm chứng đường ống
+
+- **Nguồn dữ liệu chính:** Kho chung **Supabase** (đọc trực tiếp qua máy chủ trung gian trong `vite.config.js` bằng `SUPABASE_SERVICE_ROLE_KEY` phía server; tuyệt đối không đưa key xuống trình duyệt). File tĩnh đóng gói chỉ dùng làm **dự phòng** khi mất kết nối (có nhãn hiển thị rõ trên giao diện).
+- **Lưu ý toàn văn:** Toàn văn lưu trong `vbpl_document_fulltexts` trên Supabase là **bản đã chuẩn hóa** (`normalized.txt`); **bản gốc thô** vẫn giữ nguyên trạng trong kho lưu trữ ngoài Git.
+
+| Hạng mục kiểm chứng đường ống | Kết quả đo thực tế | Trạng thái |
+| :--- | :--- | :--- |
+| Nạp & đối chiếu kho chung Supabase | `211` văn bản (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn (`410/299/2`), `5.880` điều khoản tìm kiếm, `9.646` quan hệ đồ thị, `24` tồn đọng, `211` toàn văn gốc | **Đạt** |
+| Đọc trực tiếp qua máy chủ trung gian | Cả 5 endpoint `/data/index.json`, `search_index.json`, `backlog.json`, `relations.json`, `doc-text` trả `X-KB-Data-Source: supabase` | **Đạt** |
+| Bảo mật & chống trùng | `0` rò rỉ key trong `dist/assets`; nạp lại dùng `merge-duplicates` không tạo trùng | **Đạt** |

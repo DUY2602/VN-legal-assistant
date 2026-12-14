@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import glob
+import gzip
 import hashlib
 import json
 import os
@@ -178,11 +179,48 @@ def prepare_payloads() -> dict[str, list[dict]]:
     }
 
 
+def prepare_relations() -> list[dict]:
+    gz_path = VIEWER_DIR / "graph_snapshot.json.gz"
+    with gzip.open(gz_path, "rt", encoding="utf-8") as f:
+        snap = json.load(f)
+    rows: list[dict] = []
+    seen: set[str] = set()
+    for rel in snap.get("relations", []):
+        rid = str(rel.get("relation_id") or "")
+        if not rid or rid in seen:
+            continue
+        seen.add(rid)
+        row = {
+            "relation_id": rid,
+            "source_vbpl_id": str(rel.get("source_vbpl_id") or rel.get("source_id") or ""),
+            "target_vbpl_id": str(rel.get("target_vbpl_id") or rel.get("target_id") or ""),
+            "relation_type": str(rel.get("relation_type") or "related"),
+            "evidence_text": str(rel.get("evidence_text") or "")[:1000],
+            "evidence_start": rel.get("evidence_start"),
+            "evidence_end": rel.get("evidence_end"),
+        }
+        row["content_sha256"] = sha256_json(row)
+        rows.append(row)
+    return rows
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--verify-only", action="store_true")
+    parser.add_argument("--relations-only", action="store_true")
     args = parser.parse_args()
+
+    if args.relations_only:
+        rel_rows = prepare_relations()
+        print("LOCAL_RELATIONS_COUNT:", len(rel_rows))
+        if args.dry_run:
+            return
+        url, key = load_env()
+        sent = upsert_batches(url, key, "vbpl_graph_relations", rel_rows, batch_size=100)
+        remote = count_table(url, key, "vbpl_graph_relations")
+        print(f"UPSERTED vbpl_graph_relations: {sent} | REMOTE_RELATIONS_COUNT: {remote}")
+        return
 
     payloads = prepare_payloads()
     local_counts = {k: len(v) for k, v in payloads.items()}

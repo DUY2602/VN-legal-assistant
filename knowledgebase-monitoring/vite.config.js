@@ -206,6 +206,23 @@ function serveRealSnapshotData() {
       return;
     }
 
+    if (urlPath === '/data/relations.json') {
+      const rows = await fetchSupabaseAll(
+        sbCfg,
+        'vbpl_graph_relations?select=relation_id,source_vbpl_id,target_vbpl_id,relation_type,evidence_text,evidence_start,evidence_end',
+      );
+      if (rows) {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('X-KB-Data-Source', 'supabase');
+        res.end(JSON.stringify(rows));
+        return;
+      }
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('X-KB-Data-Source', 'snapshot-fallback');
+      res.end('[]');
+      return;
+    }
+
     if (urlPath === '/data/backlog.json') {
       const rows = await fetchSupabaseAll(
         sbCfg,
