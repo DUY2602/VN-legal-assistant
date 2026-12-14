@@ -14,6 +14,7 @@ const STAGE4_REPORT = path.resolve(
   'reports/stage4_official211_report.json',
 );
 const MASTER_CSV = path.resolve(REPO_ROOT, 'data/metadata/vbpl_master.csv');
+const BACKLOG_CSV = path.resolve(REPO_ROOT, 'reports/official_index_backlog.csv');
 
 function parseCsvLine(line) {
   const out = [];
@@ -40,46 +41,41 @@ function parseCsvLine(line) {
 }
 
 function buildBacklogPayload() {
-  if (!fs.existsSync(MASTER_CSV)) {
+  if (!fs.existsSync(BACKLOG_CSV)) {
     return { total: 0, items: [] };
   }
-  const raw = fs.readFileSync(MASTER_CSV, 'utf8').replace(/^\uFEFF/, '');
+  const raw = fs.readFileSync(BACKLOG_CSV, 'utf8').replace(/^\uFEFF/, '');
   const lines = raw.split(/\r?\n/).filter((l) => l.trim().length > 0);
   if (lines.length < 2) return { total: 0, items: [] };
 
   const headers = parseCsvLine(lines[0]);
   const col = (name) => headers.indexOf(name);
   const idxId = col('ID');
-  const idxSo = col('Số ký hiệu');
-  const idxTitle = col('Tên văn bản');
-  const idxLoai = col('Loại văn bản');
-  const idxScope = col('scope_status');
-  const idxReview = col('review_status');
+  const idxSo = col('so_ky_hieu');
   const idxCrawl = col('crawl_status');
+  const idxReview = col('review_status');
+  const idxReason = col('reason');
 
   const items = [];
   for (let i = 1; i < lines.length; i += 1) {
     const row = parseCsvLine(lines[i]);
-    const scopeStatus = row[idxScope] || '';
+    const crawlStatus = row[idxCrawl] || '';
     const reviewStatus = row[idxReview] || '';
-    if (scopeStatus === 'in_scope' && reviewStatus !== 'verified') {
-      const crawlStatus = row[idxCrawl] || '';
-      let group = 'ocr';
-      if (reviewStatus === 'quarantined') {
-        group = 'quarantined';
-      } else if (crawlStatus === 'empty_source') {
-        group = 'empty';
-      }
-      items.push({
-        id: row[idxId] || '',
-        so_ky_hieu: row[idxSo] || '',
-        title: row[idxTitle] || '',
-        loai_van_ban: row[idxLoai] || '',
-        crawl_status: crawlStatus,
-        review_status: reviewStatus,
-        group,
-      });
+    let group = 'ocr';
+    if (reviewStatus === 'quarantined') {
+      group = 'quarantined';
+    } else if (crawlStatus === 'empty_source') {
+      group = 'empty';
     }
+    items.push({
+      id: row[idxId] || '',
+      so_ky_hieu: row[idxSo] || '',
+      title: row[idxReason] || '',
+      loai_van_ban: '',
+      crawl_status: crawlStatus,
+      review_status: reviewStatus,
+      group,
+    });
   }
   return { total: items.length, items };
 }

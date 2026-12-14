@@ -10,7 +10,7 @@ Website chạy tại **máy cục bộ** (`http://localhost:5174`), **chưa đư
 | Số đếm 3 khu vực & cấu trúc | `211` văn bản (`58 / 55 / 98`), `410` kệ thường, `299` ngăn con, `2` kệ cha | **Đạt** |
 | Tìm kiếm có dấu & không dấu | `"quyền tác giả"` (20 gợi ý), `"quyen tac gia"` (20 gợi ý), 0 tồn đọng | **Đạt** |
 | Trích dẫn nguyên văn nội bộ | Mở `#internal-source-modal`, tô sáng `<mark>` (1 đoạn), `0` link `vbpl.vn` | **Đạt** |
-| Khu chờ 24 văn bản tồn đọng | `stage4_report` ghi `24` (`overlap: 0`); `vbpl_master.csv` liệt kê `23` dòng (`17` quét / `4` nguồn trống / `2` cách ly) | **Đạt (lệch 1 dòng CSV)** |
+| Khu chờ 24 văn bản tồn đọng | Đủ `24` văn bản (`17` quét chưa kiểm chứng / `5` nguồn trống / `2` cách ly, `overlap: 0`), đối chiếu từ `reports/official_index_backlog.csv` | **Đạt** |
 | Tạm dừng / Tiếp tục chuyển động | `#toggle-motion-btn`: `false → true → false` | **Đạt** |
 | Thời gian tải & Tốc độ khung hình | `311 ms` (dev) / `148 ms` (preview), `60 FPS` | **Đạt** |
 | Hiển thị máy tính & điện thoại | `1440×900` (`verify_desktop.png`) & `390×844` (`verify_mobile.png`) | **Đạt** |
