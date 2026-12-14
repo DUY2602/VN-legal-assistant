@@ -343,18 +343,28 @@ export default function App() {
               <RefreshCw
                 className={`h-3.5 w-3.5 ${reloading ? 'animate-spin' : ''}`}
               />
-              <span className="hidden sm:inline">Nạp lại bản chụp</span>
+              <span className="hidden sm:inline">Tải lại từ kho chung</span>
             </button>
           </div>
         </div>
 
         {/* Snapshot & Smoke-Check Status Strip */}
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-          <span>
-            Dữ liệu bản chụp:{' '}
-            <strong className="text-slate-700">{formattedSnapshotTime}</strong>{' '}
-            (cập nhật trực tiếp ở mức bản chụp, chưa kết nối liên tục tới kho
-            dữ liệu thật)
+          <span className="inline-flex flex-wrap items-center gap-2">
+            <span
+              className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                snapshot.dataSource === 'supabase'
+                  ? 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200'
+                  : 'bg-amber-50 text-amber-800 ring-1 ring-amber-200'
+              }`}
+            >
+              {snapshot.dataSource === 'supabase'
+                ? 'Đọc trực tiếp từ kho chung Supabase'
+                : 'Đang xem dữ liệu dự phòng (bản chụp)'}
+            </span>
+            <span>
+              Cập nhật: <strong className="text-slate-700">{formattedSnapshotTime}</strong>
+            </span>
           </span>
           <span>
             Tìm kiếm & thiếu căn cứ: kiểm tra khói · 12 kệ lớn nhất chờ nhóm

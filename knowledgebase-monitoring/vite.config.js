@@ -34,18 +34,26 @@ function loadServerSupabaseConfig() {
   return url && key ? { url, key } : null;
 }
 
-async function fetchSupabaseJson(cfg, restPath) {
+async function fetchSupabaseAll(cfg, restPath) {
   if (!cfg) return null;
   try {
-    const res = await fetch(`${cfg.url}/rest/v1/${restPath}`, {
-      headers: {
-        apikey: cfg.key,
-        Authorization: `Bearer ${cfg.key}`,
-      },
-    });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return Array.isArray(data) && data.length > 0 ? data : null;
+    const all = [];
+    const pageSize = 1000;
+    for (let offset = 0; offset < 20000; offset += pageSize) {
+      const res = await fetch(`${cfg.url}/rest/v1/${restPath}`, {
+        headers: {
+          apikey: cfg.key,
+          Authorization: `Bearer ${cfg.key}`,
+          Range: `${offset}-${offset + pageSize - 1}`,
+        },
+      });
+      if (!res.ok) return null;
+      const chunk = await res.json();
+      if (!Array.isArray(chunk)) return null;
+      all.push(...chunk);
+      if (chunk.length < pageSize) break;
+    }
+    return all.length > 0 ? all : null;
   } catch {
     return null;
   }
@@ -137,13 +145,13 @@ function serveRealSnapshotData() {
 
     if (urlPath === '/data/index.json') {
       const [docs, clusters] = await Promise.all([
-        fetchSupabaseJson(
+        fetchSupabaseAll(
           sbCfg,
-          'vbpl_documents?select=vbpl_id,so_ky_hieu,title,domain_label&limit=500',
+          'vbpl_documents?select=vbpl_id,so_ky_hieu,title,domain_label',
         ),
-        fetchSupabaseJson(
+        fetchSupabaseAll(
           sbCfg,
-          'vbpl_knowledge_clusters?select=cluster_id,level,topic_name,primary_zone,related_zones,member_count,key_entities,child_cluster_ids,summary_preview,snapshot_at&limit=1000',
+          'vbpl_knowledge_clusters?select=cluster_id,level,topic_name,primary_zone,related_zones,member_count,key_entities,child_cluster_ids,summary_preview,snapshot_at',
         ),
       ]);
       if (docs && clusters) {
@@ -177,9 +185,9 @@ function serveRealSnapshotData() {
     }
 
     if (urlPath === '/data/search_index.json') {
-      const rows = await fetchSupabaseJson(
+      const rows = await fetchSupabaseAll(
         sbCfg,
-        'vbpl_search_provisions?select=node_id,vbpl_id,so_ky_hieu,title,zone,label,excerpt,start_char,end_char,cluster_id,topic_name&limit=10000',
+        'vbpl_search_provisions?select=node_id,vbpl_id,so_ky_hieu,title,zone,label,excerpt,start_char,end_char,cluster_id,topic_name',
       );
       if (rows) {
         const mapped = rows.map((r) => ({
@@ -199,9 +207,9 @@ function serveRealSnapshotData() {
     }
 
     if (urlPath === '/data/backlog.json') {
-      const rows = await fetchSupabaseJson(
+      const rows = await fetchSupabaseAll(
         sbCfg,
-        'vbpl_backlog_queue?select=vbpl_id,so_ky_hieu,crawl_status,review_status,reason,backlog_group&limit=100',
+        'vbpl_backlog_queue?select=vbpl_id,so_ky_hieu,crawl_status,review_status,reason,backlog_group',
       );
       if (rows) {
         const items = rows.map((r) => ({
@@ -232,7 +240,7 @@ function serveRealSnapshotData() {
         return;
       }
       const clusterId = fileName.replace(/\.json$/, '');
-      const rows = await fetchSupabaseJson(
+      const rows = await fetchSupabaseAll(
         sbCfg,
         `vbpl_knowledge_clusters?cluster_id=eq.${encodeURIComponent(clusterId)}&select=*&limit=1`,
       );
@@ -257,7 +265,7 @@ function serveRealSnapshotData() {
     if (urlPath === '/data/doc-text') {
       const params = new URLSearchParams(queryString || '');
       const vbplId = params.get('vbpl_id') || '';
-      const rows = await fetchSupabaseJson(
+      const rows = await fetchSupabaseAll(
         sbCfg,
         `vbpl_document_fulltexts?vbpl_id=eq.${encodeURIComponent(vbplId)}&select=vbpl_id,so_ky_hieu,title,domain_label,normalized_sha256,normalized_text&limit=1`,
       );

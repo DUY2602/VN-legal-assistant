@@ -138,8 +138,12 @@ export async function loadKnowledgeSnapshot({ bustCache = false } = {}) {
     backlogOverlap: stage4Data?.scope?.backlog_overlap ?? 0,
   };
 
+  const dataSource =
+    indexRes.headers.get('X-KB-Data-Source') || 'snapshot-fallback';
+
   return {
     snapshotAt: indexData.snapshot_at,
+    dataSource,
     loadedAt: new Date().toISOString(),
     counts,
     documents,
