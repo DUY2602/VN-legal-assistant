@@ -64,9 +64,9 @@ function buildSystemTreeLayout(
   };
 
   const branches = [
-    { zone: ZONE_DEFINITIONS[0], x: -540, y: -85, docCount: counts.zone1Docs },
-    { zone: ZONE_DEFINITIONS[1], x: 0, y: -210, docCount: counts.zone2Docs },
-    { zone: ZONE_DEFINITIONS[2], x: 540, y: -85, docCount: counts.zone3Docs },
+    { zone: ZONE_DEFINITIONS[0], x: -760, y: -110, docCount: counts.zone1Docs },
+    { zone: ZONE_DEFINITIONS[1], x: 0, y: -290, docCount: counts.zone2Docs },
+    { zone: ZONE_DEFINITIONS[2], x: 760, y: -110, docCount: counts.zone3Docs },
   ];
 
   const canopyNodes = [];
@@ -82,15 +82,15 @@ function buildSystemTreeLayout(
       ...zShelves.map((s) => ({ ...s, _isParent: false })),
     ];
 
-    const spread = 410;
-    const baseY = b.y - 165;
+    const spread = 620;
+    const baseY = b.y - 210;
     items.forEach((item, idx) => {
       const ratio = items.length === 1 ? 0.5 : idx / (items.length - 1);
       const nx =
-        b.x + (ratio - 0.5) * spread + (bIdx === 1 ? 0 : bIdx === 0 ? -25 : 25);
-      const arch = Math.sin(ratio * Math.PI) * 85;
-      const stagger = (idx % 2 === 0 ? -1 : 1) * 26;
-      const ny = baseY - arch + stagger - (item._isParent ? 30 : 0);
+        b.x + (ratio - 0.5) * spread + (bIdx === 1 ? 0 : bIdx === 0 ? -35 : 35);
+      const arch = Math.sin(ratio * Math.PI) * 115;
+      const stagger = (idx % 2 === 0 ? -1 : 1) * 34;
+      const ny = baseY - arch + stagger - (item._isParent ? 36 : 0);
       canopyNodes.push({
         id: item.cluster_id,
         kind: item._isParent ? 'overflow_parent' : 'shelf',
@@ -127,6 +127,16 @@ function buildSystemTreeLayout(
       canopyNodes.find((n) => n.zoneId === selectedDoc.domain_label) || canopyNodes[0];
   }
 
+  // Lift active shelf into clear sky & push sibling shelves outward to prevent crossing
+  if (activeShelfNode) {
+    activeShelfNode.y -= 85;
+    for (const n of canopyNodes) {
+      if (n.id !== activeShelfNode.id && n.zoneId === activeShelfNode.zoneId) {
+        n.x += n.x < activeShelfNode.x ? -90 : 90;
+      }
+    }
+  }
+
   // Progressive Level 1: Document twigs fanned generously around activeShelfNode
   const docTwigs = [];
   const relationArcs = [];
@@ -145,7 +155,7 @@ function buildSystemTreeLayout(
       const spreadAngle =
         -Math.PI * 0.92 +
         (idx / Math.max(1, zoneDocs.length - 1)) * Math.PI * 0.84;
-      const dist = 155 + (idx % 2) * 32;
+      const dist = 190 + (idx % 2) * 38;
       const tx = activeShelfNode.x + Math.cos(spreadAngle) * dist;
       const ty = activeShelfNode.y + Math.sin(spreadAngle) * dist - 18;
       docTwigs.push({
@@ -158,6 +168,7 @@ function buildSystemTreeLayout(
         parentY: activeShelfNode.y,
         x: tx,
         y: ty,
+        twigAngle: spreadAngle,
         radius: 9,
         color: activeShelfNode.color,
         label: doc.so_ky_hieu,
@@ -174,6 +185,11 @@ function buildSystemTreeLayout(
     : null;
 
   if (activeDocTwig && selectedDoc) {
+    // Extend activeDocTwig outward into open space so its leaves never cross sibling twigs
+    const baseAngle = activeDocTwig.twigAngle ?? -Math.PI / 2;
+    activeDocTwig.x += Math.cos(baseAngle) * 120;
+    activeDocTwig.y += Math.sin(baseAngle) * 120;
+
     const articles = [];
     for (const node of docTree || []) {
       if (node.kind === 'article') articles.push(node);
@@ -187,13 +203,14 @@ function buildSystemTreeLayout(
     }
 
     const leafCount = Math.min(10, articles.length);
-    const leafRadius = leafCount > 6 ? 128 : 98;
+    const leafRadius = leafCount > 6 ? 175 : 145;
     articles.slice(0, 10).forEach((art, idx) => {
       const aAngle =
-        -Math.PI * 0.95 +
-        (idx / Math.max(1, leafCount - 1)) * Math.PI * 0.9;
+        baseAngle -
+        0.42 * Math.PI +
+        (idx / Math.max(1, leafCount - 1)) * 0.84 * Math.PI;
       const ax = activeDocTwig.x + Math.cos(aAngle) * leafRadius;
-      const ay = activeDocTwig.y + Math.sin(aAngle) * leafRadius - 12;
+      const ay = activeDocTwig.y + Math.sin(aAngle) * leafRadius;
       articleLeaves.push({
         id: `art::${art.id}`,
         kind: 'article',
@@ -333,7 +350,7 @@ export default function SystemTreeCanvas({
     const container = containerRef.current;
     if (!container) return;
     const rect = container.getBoundingClientRect();
-    const scale = Math.min(0.95, Math.max(0.28, Math.min((rect.width * 0.9) / 1550, (rect.height * 0.88) / 860)));
+    const scale = Math.min(0.92, Math.max(0.24, Math.min((rect.width * 0.9) / 2100, (rect.height * 0.88) / 1100)));
     cameraRef.current = { x: 0, y: 25, scale };
     setZoomScale(scale);
   }, []);
@@ -619,10 +636,11 @@ export default function SystemTreeCanvas({
 
           if (inPath || isHov) {
             const short = n.label.length > 20 ? `${n.label.slice(0, 18)}…` : n.label;
+            const labelY = inPath && hasPath ? ny + n.radius + 16 : ny - n.radius - 13;
             tryPlaceLabel(
               `${short} (${n.memberCount})`,
               nx,
-              ny - n.radius - 13,
+              labelY,
               '600 10.5px Inter, sans-serif',
               isHov,
             );
@@ -654,7 +672,8 @@ export default function SystemTreeCanvas({
           ctx.stroke();
 
           if (inPath || isHov || cam.scale >= 0.85) {
-            tryPlaceLabel(item.label, sx, sy - item.radius - 11, '600 10px Inter, sans-serif', isHov || inPath);
+            const labelY = inPath && hasPath ? sy + item.radius + 15 : sy - item.radius - 11;
+            tryPlaceLabel(item.label, sx, labelY, '600 10px Inter, sans-serif', isHov || inPath);
           }
           ctx.restore();
         }
