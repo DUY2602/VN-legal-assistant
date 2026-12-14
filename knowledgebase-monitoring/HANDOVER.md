@@ -44,3 +44,13 @@ Mở trình duyệt tại `http://localhost:5174`.
 | Tìm kiếm, tạm dừng & trích dẫn | Tìm `"quyen tac gia"` (`20` gợi ý), tạm dừng mượt, mở văn bản gốc `<mark>` (`0` link ngoài) | **Đạt** |
 | Thời gian dựng cây & đồ thị cũ | Dựng cây `171 ms`; đồ thị không gian cũ giữ nguyên `60 FPS`, không hỏng tính năng | **Đạt** |
 | Hiển thị máy tính & điện thoại | `screenshots/tree_part3_desktop.png` & `screenshots/tree_part3_mobile.png` | **Đạt** |
+
+## 6. Kiểm chứng cây thật uốn lượn & chống chồng chéo
+
+| Hạng mục | Kết quả đo thực tế | Trạng thái |
+| :--- | :--- | :--- |
+| Số đếm & tách tồn đọng | `211` (`58/55/98`), `410` kệ, `299` ngăn con, `2` kệ cha, `0` tồn đọng trong cây (`overlap: 0`) | **Đạt** |
+| Dáng cây thật & chống chồng chéo | Rễ, thân vân gỗ, 3 cành lớn uốn lượn, tán tròn, lá hình lá; `labelCollisions: 0` ở cả mức tổng quan & mở chi tiết | **Đạt** |
+| Đồng bộ menu trái, tìm kiếm & tạm dừng | Bấm menu trái mở văn bản đầy đủ & nổi bật `5` cấp trên cây; tìm kiếm `"quyen tac gia"` (`20` gợi ý); tạm dừng đung đưa hoạt động | **Đạt** |
+| Hiệu năng & đồ thị cũ | Dựng cây `171 ms`; đồ thị không gian cũ giữ nguyên `60 FPS`, không hỏng tính năng | **Đạt** |
+| Hiển thị máy tính & điện thoại | `screenshots/tree_organic_overview_desktop.png`, `tree_organic_doc_desktop.png`, `tree_organic_mobile.png` | **Đạt** |
