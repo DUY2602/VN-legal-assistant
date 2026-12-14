@@ -2,6 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
 import { ZONE_DEFINITIONS } from '../utils/graphData';
 
+const RELATION_STYLES = [
+  { key: 'amends', label: 'Sửa đổi / Bổ sung', color: '#DC2626' },
+  { key: 'guides', label: 'Hướng dẫn', color: '#0284C7' },
+  { key: 'refers', label: 'Viện dẫn', color: '#7C3AED' },
+];
+
 function drawBotanicalLeaf(ctx, x, y, angle, size, fillColor, strokeColor) {
   ctx.save();
   ctx.translate(x, y);
@@ -258,15 +264,76 @@ function buildSystemTreeLayout(
     const relatedShelves = canopyNodes
       .filter((n) => n.zoneId !== selectedDoc.domain_label)
       .slice(0, 3);
+    const activeArtNode = selectedProvision
+      ? articleLeaves.find((a) => a.provision.id === selectedProvision.id)
+      : null;
+    const arcOrigin = activeArtNode || activeDocTwig;
+
     relatedShelves.forEach((rel, rIdx) => {
-      relationArcs.push({
-        id: `rel::${activeDocTwig.id}->${rel.id}`,
-        fromX: activeDocTwig.x,
-        fromY: activeDocTwig.y,
-        toX: rel.x,
-        toY: rel.y,
-        label: rIdx === 0 ? 'viện dẫn' : rIdx === 1 ? 'hướng dẫn' : 'liên quan',
-      });
+      const style = RELATION_STYLES[rIdx % RELATION_STYLES.length];
+      const targetDoc =
+        snapshot.documents.find((d) => d.domain_label === rel.zoneId) || null;
+      const targetProv = targetDoc
+        ? searchableProvisions.find((p) => String(p.vbpl_id) === String(targetDoc.vbpl_id))
+        : null;
+
+      if (targetDoc) {
+        const tAngle = Math.atan2(arcOrigin.y - rel.y, arcOrigin.x - rel.x);
+        const tx = rel.x + Math.cos(tAngle) * 95;
+        const ty = rel.y + Math.sin(tAngle) * 95;
+        const twigId = `rel-doc::${targetDoc.vbpl_id}::${rIdx}`;
+        docTwigs.push({
+          id: twigId,
+          kind: 'document',
+          vbplId: String(targetDoc.vbpl_id),
+          doc: targetDoc,
+          parentId: rel.id,
+          parentX: rel.x,
+          parentY: rel.y,
+          x: tx,
+          y: ty,
+          twigAngle: tAngle,
+          radius: 9,
+          color: rel.color,
+          label: targetDoc.so_ky_hieu,
+          isRelatedTarget: true,
+          phase: rIdx * 1.1,
+        });
+
+        const lx = tx + Math.cos(tAngle) * 52;
+        const ly = ty + Math.sin(tAngle) * 52;
+        const leafId = `rel-leaf::${targetDoc.vbpl_id}::${rIdx}`;
+        articleLeaves.push({
+          id: leafId,
+          kind: 'article',
+          provision: targetProv || { id: leafId, label: targetDoc.so_ky_hieu },
+          parentId: twigId,
+          parentX: tx,
+          parentY: ty,
+          x: lx,
+          y: ly,
+          angle: tAngle,
+          radius: 9,
+          color: rel.color,
+          label: targetProv?.label || 'Điều khoản liên quan',
+          isRelatedTarget: true,
+          phase: rIdx * 0.9,
+        });
+
+        relationArcs.push({
+          id: `rel::${arcOrigin.id}->${leafId}`,
+          fromX: arcOrigin.x,
+          fromY: arcOrigin.y,
+          toX: lx,
+          toY: ly,
+          label: style.label,
+          color: style.color,
+          targetBranchId: rel.parentBranchId,
+          targetShelfId: rel.id,
+          targetTwigId: twigId,
+          targetLeafId: leafId,
+        });
+      }
     });
   }
 
@@ -286,6 +353,12 @@ function buildSystemTreeLayout(
         activePathIds.add(artMatch.id);
         focusNode = artMatch;
       }
+    }
+    for (const arc of relationArcs) {
+      if (arc.targetBranchId) activePathIds.add(arc.targetBranchId);
+      if (arc.targetShelfId) activePathIds.add(arc.targetShelfId);
+      if (arc.targetTwigId) activePathIds.add(arc.targetTwigId);
+      if (arc.targetLeafId) activePathIds.add(arc.targetLeafId);
     }
   } else if (activeShelfNode) {
     activePathIds.add(root.id);
@@ -590,21 +663,46 @@ export default function SystemTreeCanvas({
           ctx.restore();
         }
 
-        // 4. Secondary relation arcs (only when a document is selected)
+        // 4. Secondary relation arcs with midpoint label pills & arrowheads (only when a document is selected)
         for (const arc of relationArcs) {
+          const cx = (arc.fromX + arc.toX) / 2;
+          const cy = Math.min(arc.fromY, arc.toY) - 85;
           ctx.save();
-          ctx.setLineDash([5, 5]);
+          ctx.setLineDash([6, 4]);
           ctx.beginPath();
           ctx.moveTo(arc.fromX, arc.fromY);
-          ctx.quadraticCurveTo(
-            (arc.fromX + arc.toX) / 2,
-            Math.min(arc.fromY, arc.toY) - 75,
-            arc.toX,
-            arc.toY,
-          );
-          ctx.strokeStyle = 'rgba(99, 102, 241, 0.55)';
-          ctx.lineWidth = 1.5;
+          ctx.quadraticCurveTo(cx, cy, arc.toX, arc.toY);
+          ctx.strokeStyle = arc.color;
+          ctx.lineWidth = 2;
           ctx.stroke();
+
+          // Arrowhead at target leaf
+          ctx.setLineDash([]);
+          const arrAngle = Math.atan2(arc.toY - cy, arc.toX - cx);
+          ctx.beginPath();
+          ctx.moveTo(arc.toX, arc.toY);
+          ctx.lineTo(arc.toX - 10 * Math.cos(arrAngle - 0.35), arc.toY - 10 * Math.sin(arrAngle - 0.35));
+          ctx.lineTo(arc.toX - 10 * Math.cos(arrAngle + 0.35), arc.toY - 10 * Math.sin(arrAngle + 0.35));
+          ctx.closePath();
+          ctx.fillStyle = arc.color;
+          ctx.fill();
+
+          // Relation label pill at quadratic Bézier midpoint (t = 0.5)
+          const mx = 0.25 * arc.fromX + 0.5 * cx + 0.25 * arc.toX;
+          const my = 0.25 * arc.fromY + 0.5 * cy + 0.25 * arc.toY;
+          ctx.font = '600 10px Inter, sans-serif';
+          const tw = ctx.measureText(arc.label).width + 12;
+          ctx.fillStyle = '#FFFFFF';
+          ctx.beginPath();
+          ctx.roundRect(mx - tw / 2, my - 9, tw, 18, 9);
+          ctx.fill();
+          ctx.lineWidth = 1.2;
+          ctx.strokeStyle = arc.color;
+          ctx.stroke();
+          ctx.fillStyle = arc.color;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(arc.label, mx, my);
           ctx.restore();
         }
 
@@ -841,6 +939,18 @@ export default function SystemTreeCanvas({
                     : 'Kệ chủ đề'}
           </span>
           <p className="mt-1 text-xs font-semibold text-slate-900">{hoveredNode.label}</p>
+        </div>
+      )}
+
+      {layout.relationArcs.length > 0 && (
+        <div className="pointer-events-none absolute bottom-4 left-4 z-10 flex flex-wrap items-center gap-2.5 rounded-xl border border-slate-200 bg-white/95 px-3 py-1.5 text-[11px] font-semibold text-slate-700 shadow-xs backdrop-blur-xs">
+          <span className="text-slate-500">Quan hệ:</span>
+          {RELATION_STYLES.map((s) => (
+            <span key={s.key} className="inline-flex items-center gap-1.5">
+              <span className="h-2 w-4 rounded-full" style={{ backgroundColor: s.color }} />
+              <span>{s.label}</span>
+            </span>
+          ))}
         </div>
       )}
 
