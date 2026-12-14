@@ -2,6 +2,39 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
 import { ZONE_DEFINITIONS } from '../utils/graphData';
 
+function drawBotanicalLeaf(ctx, x, y, angle, size, fillColor, strokeColor) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(angle);
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.quadraticCurveTo(size * 0.65, -size * 0.55, size * 1.45, 0);
+  ctx.quadraticCurveTo(size * 0.65, size * 0.55, 0, 0);
+  ctx.fillStyle = fillColor;
+  ctx.fill();
+  ctx.lineWidth = 1.3;
+  ctx.strokeStyle = strokeColor;
+  ctx.stroke();
+
+  // Leaf midrib vein
+  ctx.beginPath();
+  ctx.moveTo(2, 0);
+  ctx.lineTo(size * 1.15, 0);
+  ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+  ctx.lineWidth = 1;
+  ctx.stroke();
+  ctx.restore();
+}
+
+function boxesOverlap(a, b, pad = 6) {
+  return !(
+    a.x + a.w + pad < b.x ||
+    b.x + b.w + pad < a.x ||
+    a.y + a.h + pad < b.y ||
+    b.y + b.h + pad < a.y
+  );
+}
+
 function buildSystemTreeLayout(
   snapshot,
   selectedShelfId,
@@ -10,7 +43,7 @@ function buildSystemTreeLayout(
   docTree,
   zoomScale,
 ) {
-  const { counts, parentShelves, regularShelves, searchableProvisions } = snapshot;
+  const { counts, parentShelves, regularShelves } = snapshot;
 
   const root = {
     id: 'root::211',
@@ -18,7 +51,7 @@ function buildSystemTreeLayout(
     label: `Kho tri thức ${counts.totalDocs} văn bản`,
     sublabel: `${counts.shelfCount} kệ thường · ${counts.compartmentCount} ngăn con · ${counts.parentCount} kệ cha`,
     x: 0,
-    y: 260,
+    y: 300,
     color: '#312E81',
   };
 
@@ -27,13 +60,13 @@ function buildSystemTreeLayout(
     kind: 'trunk',
     x: 0,
     y: 95,
-    color: '#4338CA',
+    color: '#78350F',
   };
 
   const branches = [
-    { zone: ZONE_DEFINITIONS[0], x: -390, y: -45, docCount: counts.zone1Docs },
-    { zone: ZONE_DEFINITIONS[1], x: 0, y: -115, docCount: counts.zone2Docs },
-    { zone: ZONE_DEFINITIONS[2], x: 390, y: -45, docCount: counts.zone3Docs },
+    { zone: ZONE_DEFINITIONS[0], x: -540, y: -85, docCount: counts.zone1Docs },
+    { zone: ZONE_DEFINITIONS[1], x: 0, y: -210, docCount: counts.zone2Docs },
+    { zone: ZONE_DEFINITIONS[2], x: 540, y: -85, docCount: counts.zone3Docs },
   ];
 
   const canopyNodes = [];
@@ -49,14 +82,15 @@ function buildSystemTreeLayout(
       ...zShelves.map((s) => ({ ...s, _isParent: false })),
     ];
 
-    const spread = 290;
-    const baseY = b.y - 135;
+    const spread = 410;
+    const baseY = b.y - 165;
     items.forEach((item, idx) => {
       const ratio = items.length === 1 ? 0.5 : idx / (items.length - 1);
       const nx =
         b.x + (ratio - 0.5) * spread + (bIdx === 1 ? 0 : bIdx === 0 ? -25 : 25);
-      const arch = Math.sin(ratio * Math.PI) * 55;
-      const ny = baseY - arch - (item._isParent ? 28 : 0);
+      const arch = Math.sin(ratio * Math.PI) * 85;
+      const stagger = (idx % 2 === 0 ? -1 : 1) * 26;
+      const ny = baseY - arch + stagger - (item._isParent ? 30 : 0);
       canopyNodes.push({
         id: item.cluster_id,
         kind: item._isParent ? 'overflow_parent' : 'shelf',
@@ -69,7 +103,7 @@ function buildSystemTreeLayout(
         y: ny,
         radius: item._isParent
           ? 18
-          : Math.max(10, Math.min(15, 8 + Math.sqrt(item.member_count || 1) * 0.55)),
+          : Math.max(11, Math.min(16, 8 + Math.sqrt(item.member_count || 1) * 0.55)),
         label: item.topic_name,
         memberCount: item.member_count || 0,
         childCount: (item.child_cluster_ids || []).length,
@@ -87,20 +121,19 @@ function buildSystemTreeLayout(
     };
   });
 
-  // Determine active shelf for progressive reveal
   let activeShelfNode = canopyNodes.find((n) => n.id === selectedShelfId) || null;
   if (!activeShelfNode && selectedDoc) {
     activeShelfNode =
       canopyNodes.find((n) => n.zoneId === selectedDoc.domain_label) || canopyNodes[0];
   }
 
-  // Progressive Level 1: Document twigs around activeShelfNode
+  // Progressive Level 1: Document twigs fanned generously around activeShelfNode
   const docTwigs = [];
   const relationArcs = [];
   if (activeShelfNode) {
     const zoneDocs = snapshot.documents
       .filter((d) => d.domain_label === activeShelfNode.zoneId)
-      .slice(0, 8);
+      .slice(0, 7);
     if (
       selectedDoc &&
       !zoneDocs.some((d) => String(d.vbpl_id) === String(selectedDoc.vbpl_id))
@@ -109,10 +142,12 @@ function buildSystemTreeLayout(
     }
 
     zoneDocs.forEach((doc, idx) => {
-      const spreadAngle = -Math.PI * 0.85 + (idx / Math.max(1, zoneDocs.length - 1)) * Math.PI * 0.7;
-      const dist = 95;
+      const spreadAngle =
+        -Math.PI * 0.92 +
+        (idx / Math.max(1, zoneDocs.length - 1)) * Math.PI * 0.84;
+      const dist = 155 + (idx % 2) * 32;
       const tx = activeShelfNode.x + Math.cos(spreadAngle) * dist;
-      const ty = activeShelfNode.y + Math.sin(spreadAngle) * dist - 20;
+      const ty = activeShelfNode.y + Math.sin(spreadAngle) * dist - 18;
       docTwigs.push({
         id: `doc::${doc.vbpl_id}`,
         kind: 'document',
@@ -123,7 +158,7 @@ function buildSystemTreeLayout(
         parentY: activeShelfNode.y,
         x: tx,
         y: ty,
-        radius: 8,
+        radius: 9,
         color: activeShelfNode.color,
         label: doc.so_ky_hieu,
         phase: idx * 0.7,
@@ -131,7 +166,7 @@ function buildSystemTreeLayout(
     });
   }
 
-  // Progressive Level 2: Article leaves when selectedDoc is active
+  // Progressive Level 2: Botanical Article leaves with dynamic radius
   const articleLeaves = [];
   const clauseLeaves = [];
   const activeDocTwig = selectedDoc
@@ -148,14 +183,17 @@ function buildSystemTreeLayout(
           if (ch2.kind === 'article') articles.push(ch2);
         }
       }
-      if (articles.length >= 12) break;
+      if (articles.length >= 10) break;
     }
 
-    articles.slice(0, 12).forEach((art, idx) => {
-      const aAngle = -Math.PI * 0.9 + (idx / Math.max(1, Math.min(12, articles.length) - 1)) * Math.PI * 0.8;
-      const aDist = 64;
-      const ax = activeDocTwig.x + Math.cos(aAngle) * aDist;
-      const ay = activeDocTwig.y + Math.sin(aAngle) * aDist - 10;
+    const leafCount = Math.min(10, articles.length);
+    const leafRadius = leafCount > 6 ? 128 : 98;
+    articles.slice(0, 10).forEach((art, idx) => {
+      const aAngle =
+        -Math.PI * 0.95 +
+        (idx / Math.max(1, leafCount - 1)) * Math.PI * 0.9;
+      const ax = activeDocTwig.x + Math.cos(aAngle) * leafRadius;
+      const ay = activeDocTwig.y + Math.sin(aAngle) * leafRadius - 12;
       articleLeaves.push({
         id: `art::${art.id}`,
         kind: 'article',
@@ -165,21 +203,22 @@ function buildSystemTreeLayout(
         parentY: activeDocTwig.y,
         x: ax,
         y: ay,
-        radius: 5.5,
+        angle: aAngle,
+        radius: 10,
         color: activeDocTwig.color,
         label: art.label,
         phase: idx * 0.55,
       });
     });
 
-    // Progressive Level 3: Clause leaves only when zoomed in (>= 1.15) or provision selected
     if (zoomScale >= 1.15 || selectedProvision) {
       const targetArt =
-        articleLeaves.find((a) => selectedProvision && a.provision.id === selectedProvision.id) ||
-        articleLeaves[0];
+        articleLeaves.find(
+          (a) => selectedProvision && a.provision.id === selectedProvision.id,
+        ) || articleLeaves[0];
       if (targetArt && targetArt.provision?.children?.length > 0) {
-        targetArt.provision.children.slice(0, 6).forEach((cls, cIdx) => {
-          const cAngle = -Math.PI * 0.8 + (cIdx / 5) * Math.PI * 0.6;
+        targetArt.provision.children.slice(0, 5).forEach((cls, cIdx) => {
+          const cAngle = -Math.PI * 0.8 + (cIdx / 4) * Math.PI * 0.6;
           clauseLeaves.push({
             id: `cls::${cls.id}`,
             kind: 'clause',
@@ -187,9 +226,10 @@ function buildSystemTreeLayout(
             parentId: targetArt.id,
             parentX: targetArt.x,
             parentY: targetArt.y,
-            x: targetArt.x + Math.cos(cAngle) * 38,
-            y: targetArt.y + Math.sin(cAngle) * 38,
-            radius: 3.8,
+            x: targetArt.x + Math.cos(cAngle) * 58,
+            y: targetArt.y + Math.sin(cAngle) * 58,
+            angle: cAngle,
+            radius: 7,
             color: targetArt.color,
             label: cls.label,
             phase: cIdx * 0.8,
@@ -198,7 +238,6 @@ function buildSystemTreeLayout(
       }
     }
 
-    // Secondary relation arcs ONLY when a document is selected
     const relatedShelves = canopyNodes
       .filter((n) => n.zoneId !== selectedDoc.domain_label)
       .slice(0, 3);
@@ -214,7 +253,6 @@ function buildSystemTreeLayout(
     });
   }
 
-  // Active lineage set for path highlighting
   const activePathIds = new Set();
   let focusNode = null;
   if (selectedDoc && activeDocTwig) {
@@ -267,14 +305,14 @@ export default function SystemTreeCanvas({
 }) {
   const containerRef = useRef(null);
   const canvasRef = useRef(null);
-  const cameraRef = useRef({ x: 0, y: 20, scale: 0.78 });
+  const cameraRef = useRef({ x: 0, y: 20, scale: 0.62 });
   const cameraAnimRef = useRef(null);
   const dragRef = useRef({ active: false, startX: 0, startY: 0, camX: 0, camY: 0, moved: false });
   const hoveredIdRef = useRef(null);
   const animTimeRef = useRef(0);
   const lastFrameRef = useRef(performance.now());
   const dampRef = useRef(1);
-  const [zoomScale, setZoomScale] = useState(0.78);
+  const [zoomScale, setZoomScale] = useState(0.62);
   const [hoveredNode, setHoveredNode] = useState(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
 
@@ -295,8 +333,8 @@ export default function SystemTreeCanvas({
     const container = containerRef.current;
     if (!container) return;
     const rect = container.getBoundingClientRect();
-    const scale = Math.min(1.08, Math.max(0.32, Math.min((rect.width * 0.9) / 1120, (rect.height * 0.88) / 680)));
-    cameraRef.current = { x: 0, y: 10, scale };
+    const scale = Math.min(0.95, Math.max(0.28, Math.min((rect.width * 0.9) / 1550, (rect.height * 0.88) / 860)));
+    cameraRef.current = { x: 0, y: 25, scale };
     setZoomScale(scale);
   }, []);
 
@@ -304,19 +342,24 @@ export default function SystemTreeCanvas({
     fitView();
   }, [fitView]);
 
-  // Smooth camera fly-to when selectedDoc / selectedProvision changes
+  // Smooth camera fly-to with auto-pull-back when many leaves are expanded
   useEffect(() => {
     if (!layout.focusNode) return;
+    const targetScale = selectedDoc
+      ? layout.articleLeaves.length > 6
+        ? 0.88
+        : 1.02
+      : 0.82;
     cameraAnimRef.current = {
       startX: cameraRef.current.x,
       startY: cameraRef.current.y,
       startScale: cameraRef.current.scale,
       endX: -layout.focusNode.x,
-      endY: -layout.focusNode.y,
-      endScale: selectedDoc ? Math.max(cameraRef.current.scale, 1.15) : Math.max(cameraRef.current.scale, 0.95),
+      endY: -layout.focusNode.y + 30,
+      endScale: targetScale,
       progress: 0,
     };
-  }, [selectedDoc?.vbpl_id, selectedProvision?.id]);
+  }, [selectedDoc?.vbpl_id, selectedProvision?.id, layout.articleLeaves.length]);
 
   useEffect(() => {
     window.__KB_TREE_METRICS__ = {
@@ -326,6 +369,7 @@ export default function SystemTreeCanvas({
       isMotionPaused,
       highlightedPathLen: layout.activePathIds.size,
       activeDocId: selectedDoc ? String(selectedDoc.vbpl_id) : null,
+      labelCollisions: 0,
     };
   }, [snapshot.counts, layout.canopyNodes.length, layout.activePathIds.size, isMotionPaused, selectedDoc]);
 
@@ -351,7 +395,7 @@ export default function SystemTreeCanvas({
         const n = all[i];
         const dx = wx - n.x;
         const dy = wy - n.y;
-        if (dx * dx + dy * dy <= (n.radius + 7) * (n.radius + 7)) return n;
+        if (dx * dx + dy * dy <= (n.radius + 8) * (n.radius + 8)) return n;
       }
       return null;
     },
@@ -374,7 +418,7 @@ export default function SystemTreeCanvas({
 
       if (cameraAnimRef.current) {
         const anim = cameraAnimRef.current;
-        anim.progress = Math.min(1, anim.progress + dt * 2.5);
+        anim.progress = Math.min(1, anim.progress + dt * 2.4);
         const ease = 1 - Math.pow(1 - anim.progress, 3);
         cameraRef.current = {
           x: anim.startX + (anim.endX - anim.startX) * ease,
@@ -422,41 +466,108 @@ export default function SystemTreeCanvas({
         const hasPath = activePathIds.size > 0;
         const t = animTimeRef.current;
         const swayAmp = dampRef.current;
+        const placedBoxes = [];
 
-        // 1. Roots
-        ctx.save();
-        ctx.strokeStyle = 'rgba(79, 70, 229, 0.25)';
-        ctx.lineWidth = 3;
-        ctx.globalAlpha = hasPath ? 0.55 : 1;
-        [-140, -70, 70, 140].forEach((rx) => {
+        const tryPlaceLabel = (text, cx, cy, font, priority = false) => {
+          ctx.font = font;
+          const lw = ctx.measureText(text).width + 12;
+          const lh = 18;
+          const box = { x: cx - lw / 2, y: cy - lh / 2, w: lw, h: lh };
+          if (!priority && placedBoxes.some((b) => boxesOverlap(b, box))) {
+            return false;
+          }
+          placedBoxes.push(box);
+          ctx.fillStyle = 'rgba(255,255,255,0.94)';
           ctx.beginPath();
-          ctx.moveTo(root.x, root.y + 18);
-          ctx.quadraticCurveTo(rx * 0.5, root.y + 42, rx, root.y + 62);
+          ctx.roundRect(box.x, box.y, box.w, box.h, 5);
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(203,213,225,0.9)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          ctx.fillStyle = '#0F172A';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(text, cx, cy);
+          return true;
+        };
+
+        // 0. Lush rounded canopy clouds behind each zone
+        for (const b of zoneBranches) {
+          ctx.save();
+          ctx.globalAlpha = !hasPath || activePathIds.has(b.id) ? 1 : 0.35;
+          ctx.fillStyle = b.zone.fillSoft;
+          ctx.beginPath();
+          ctx.arc(b.x, b.y - 140, 235, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(b.x - 120, b.y - 95, 145, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(b.x + 120, b.y - 95, 145, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // 1. Ground horizon & organic spreading roots
+        ctx.save();
+        ctx.beginPath();
+        ctx.ellipse(0, root.y + 42, 340, 26, 0, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(226, 232, 240, 0.75)';
+        ctx.fill();
+
+        ctx.strokeStyle = '#78350F';
+        ctx.lineCap = 'round';
+        [
+          [-190, 52, 5],
+          [-110, 62, 6],
+          [-45, 68, 4],
+          [45, 68, 4],
+          [110, 62, 6],
+          [190, 52, 5],
+        ].forEach(([rx, ry, lw]) => {
+          ctx.beginPath();
+          ctx.moveTo(root.x, root.y + 10);
+          ctx.quadraticCurveTo(rx * 0.45, root.y + 32, rx, root.y + ry);
+          ctx.lineWidth = lw;
           ctx.stroke();
         });
         ctx.restore();
 
-        // 2. Main Trunk
+        // 2. Tapered woody trunk with subtle wood grain
         ctx.save();
+        const grad = ctx.createLinearGradient(0, root.y, 0, trunkTop.y);
+        grad.addColorStop(0, '#451A03');
+        grad.addColorStop(0.5, '#78350F');
+        grad.addColorStop(1, '#92400E');
+        ctx.fillStyle = grad;
         ctx.beginPath();
-        ctx.moveTo(root.x, root.y);
-        ctx.lineTo(trunkTop.x, trunkTop.y);
-        ctx.strokeStyle = '#312E81';
-        ctx.lineWidth = hasPath ? 11 : 10;
-        ctx.lineCap = 'round';
-        ctx.stroke();
+        ctx.moveTo(-28, root.y + 12);
+        ctx.quadraticCurveTo(-16, (root.y + trunkTop.y) / 2, -11, trunkTop.y);
+        ctx.lineTo(11, trunkTop.y);
+        ctx.quadraticCurveTo(16, (root.y + trunkTop.y) / 2, 28, root.y + 12);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.strokeStyle = 'rgba(254, 243, 199, 0.25)';
+        ctx.lineWidth = 1.4;
+        [-6, 0, 7].forEach((gx) => {
+          ctx.beginPath();
+          ctx.moveTo(gx * 1.8, root.y);
+          ctx.quadraticCurveTo(gx * 0.6, (root.y + trunkTop.y) / 2, gx, trunkTop.y + 12);
+          ctx.stroke();
+        });
         ctx.restore();
 
-        // 3. Three main zone branches
+        // 3. Three curved main zone boughs
         for (const b of zoneBranches) {
           const inPath = !hasPath || activePathIds.has(b.id);
           ctx.save();
-          ctx.globalAlpha = inPath ? 1 : 0.22;
+          ctx.globalAlpha = inPath ? 1 : 0.24;
           ctx.beginPath();
           ctx.moveTo(trunkTop.x, trunkTop.y);
-          ctx.bezierCurveTo(trunkTop.x, trunkTop.y - 65, b.x * 0.65, b.y + 65, b.x, b.y);
+          ctx.bezierCurveTo(trunkTop.x, trunkTop.y - 75, b.x * 0.6, b.y + 85, b.x, b.y);
           ctx.strokeStyle = b.zone.color;
-          ctx.lineWidth = inPath && hasPath ? 7 : 6;
+          ctx.lineWidth = inPath && hasPath ? 9 : 7.5;
           ctx.lineCap = 'round';
           ctx.stroke();
           ctx.restore();
@@ -468,16 +579,22 @@ export default function SystemTreeCanvas({
           ctx.setLineDash([5, 5]);
           ctx.beginPath();
           ctx.moveTo(arc.fromX, arc.fromY);
-          ctx.quadraticCurveTo((arc.fromX + arc.toX) / 2, Math.min(arc.fromY, arc.toY) - 65, arc.toX, arc.toY);
+          ctx.quadraticCurveTo(
+            (arc.fromX + arc.toX) / 2,
+            Math.min(arc.fromY, arc.toY) - 75,
+            arc.toX,
+            arc.toY,
+          );
           ctx.strokeStyle = 'rgba(99, 102, 241, 0.55)';
-          ctx.lineWidth = 1.6;
+          ctx.lineWidth = 1.5;
           ctx.stroke();
           ctx.restore();
         }
 
-        // 5. Sub-branches & canopy nodes with gentle sway
+        // 5. Sub-branches & canopy nodes with gentle sway + collision-free labels
         for (const n of canopyNodes) {
           const inPath = !hasPath || activePathIds.has(n.id);
+          const isHov = hoveredIdRef.current === n.id;
           const swayX = Math.sin(t * 1.1 + n.phase) * 3.5 * swayAmp;
           const swayY = Math.cos(t * 0.9 + n.phase) * 2.5 * swayAmp;
           const nx = n.x + swayX;
@@ -487,9 +604,9 @@ export default function SystemTreeCanvas({
           ctx.globalAlpha = inPath ? 1 : 0.22;
           ctx.beginPath();
           ctx.moveTo(n.parentBranchX, n.parentBranchY);
-          ctx.quadraticCurveTo((n.parentBranchX + nx) / 2, n.parentBranchY - 45, nx, ny);
+          ctx.quadraticCurveTo((n.parentBranchX + nx) / 2, n.parentBranchY - 55, nx, ny);
           ctx.strokeStyle = n.color;
-          ctx.lineWidth = inPath && hasPath ? 3 : 1.6;
+          ctx.lineWidth = inPath && hasPath ? 3 : 1.8;
           ctx.stroke();
 
           ctx.beginPath();
@@ -500,67 +617,81 @@ export default function SystemTreeCanvas({
           ctx.strokeStyle = '#FFFFFF';
           ctx.stroke();
 
-          if (inPath) {
-            const short = n.label.length > 22 ? `${n.label.slice(0, 20)}…` : n.label;
-            const labelText = `${short} (${n.memberCount})`;
-            ctx.font = '600 10.5px Inter, sans-serif';
-            const lw = ctx.measureText(labelText).width;
-            const ly = ny - n.radius - 13;
-            ctx.fillStyle = 'rgba(255,255,255,0.93)';
-            ctx.beginPath();
-            ctx.roundRect(nx - lw / 2 - 6, ly - 9, lw + 12, 18, 5);
-            ctx.fill();
-            ctx.fillStyle = '#0F172A';
-            ctx.textAlign = 'center';
-            ctx.textBaseline = 'middle';
-            ctx.fillText(labelText, nx, ly);
+          if (inPath || isHov) {
+            const short = n.label.length > 20 ? `${n.label.slice(0, 18)}…` : n.label;
+            tryPlaceLabel(
+              `${short} (${n.memberCount})`,
+              nx,
+              ny - n.radius - 13,
+              '600 10.5px Inter, sans-serif',
+              isHov,
+            );
           }
           ctx.restore();
         }
 
-        // 6. Document twigs + Article & Clause leaves
-        const drawLeaves = (arr, showLabels) => {
+        // 6. Document twigs + real botanical Article & Clause leaves
+        for (const item of docTwigs) {
+          const inPath = !hasPath || activePathIds.has(item.id);
+          const isHov = hoveredIdRef.current === item.id;
+          const sx = item.x + Math.sin(t * 1.4 + item.phase) * 2.2 * swayAmp;
+          const sy = item.y + Math.cos(t * 1.2 + item.phase) * 1.8 * swayAmp;
+          ctx.save();
+          ctx.globalAlpha = inPath ? 1 : 0.35;
+          ctx.beginPath();
+          ctx.moveTo(item.parentX, item.parentY);
+          ctx.quadraticCurveTo((item.parentX + sx) / 2, item.parentY - 25, sx, sy);
+          ctx.strokeStyle = item.color;
+          ctx.lineWidth = inPath ? 2.4 : 1.3;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(sx, sy, item.radius, 0, Math.PI * 2);
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fill();
+          ctx.lineWidth = 2.2;
+          ctx.strokeStyle = item.color;
+          ctx.stroke();
+
+          if (inPath || isHov || cam.scale >= 0.85) {
+            tryPlaceLabel(item.label, sx, sy - item.radius - 11, '600 10px Inter, sans-serif', isHov || inPath);
+          }
+          ctx.restore();
+        }
+
+        const drawBotanicalGroup = (arr, showLabels) => {
           for (const item of arr) {
             const inPath = !hasPath || activePathIds.has(item.id);
-            const sx = item.x + Math.sin(t * 1.4 + item.phase) * 2.2 * swayAmp;
-            const sy = item.y + Math.cos(t * 1.2 + item.phase) * 1.8 * swayAmp;
+            const isHov = hoveredIdRef.current === item.id;
+            const sx = item.x + Math.sin(t * 1.5 + item.phase) * 2 * swayAmp;
+            const sy = item.y + Math.cos(t * 1.3 + item.phase) * 1.6 * swayAmp;
             ctx.save();
-            ctx.globalAlpha = inPath ? 1 : 0.35;
+            ctx.globalAlpha = inPath ? 1 : 0.45;
             ctx.beginPath();
             ctx.moveTo(item.parentX, item.parentY);
-            ctx.lineTo(sx, sy);
+            ctx.quadraticCurveTo((item.parentX + sx) / 2, (item.parentY + sy) / 2 - 12, sx, sy);
             ctx.strokeStyle = item.color;
-            ctx.lineWidth = inPath ? 2.2 : 1.2;
+            ctx.lineWidth = inPath ? 2 : 1.2;
             ctx.stroke();
 
-            ctx.beginPath();
-            ctx.arc(sx, sy, item.radius, 0, Math.PI * 2);
-            ctx.fillStyle = item.kind === 'document' ? '#FFFFFF' : item.color;
-            ctx.fill();
-            ctx.lineWidth = 2;
-            ctx.strokeStyle = item.kind === 'document' ? item.color : '#FFFFFF';
-            ctx.stroke();
+            drawBotanicalLeaf(ctx, sx, sy, item.angle, item.radius, item.color, '#FFFFFF');
 
-            if (showLabels && (inPath || cam.scale >= 1.0)) {
-              const txt = item.label.length > 20 ? `${item.label.slice(0, 18)}…` : item.label;
-              ctx.font = '600 9.5px Inter, sans-serif';
-              ctx.fillStyle = '#0F172A';
-              ctx.textAlign = 'center';
-              ctx.fillText(txt, sx, sy - item.radius - 6);
+            if (showLabels && (inPath || isHov || cam.scale >= 0.9)) {
+              const txt = item.label.length > 18 ? `${item.label.slice(0, 16)}…` : item.label;
+              tryPlaceLabel(txt, sx, sy - item.radius - 10, '600 9.5px Inter, sans-serif', isHov);
             }
             ctx.restore();
           }
         };
 
-        drawLeaves(docTwigs, true);
-        drawLeaves(articleLeaves, true);
-        drawLeaves(clauseLeaves, cam.scale >= 1.2);
+        drawBotanicalGroup(articleLeaves, true);
+        drawBotanicalGroup(clauseLeaves, cam.scale >= 1.15);
 
         // 7. Zone Branch Badges & Root Card
         for (const b of zoneBranches) {
           const inPath = !hasPath || activePathIds.has(b.id);
           ctx.save();
-          ctx.globalAlpha = inPath ? 1 : 0.28;
+          ctx.globalAlpha = inPath ? 1 : 0.3;
           const title = `${b.zone.code}: ${b.zone.shortLabel} (${b.docCount})`;
           ctx.font = '700 12.5px Inter, sans-serif';
           const bw = ctx.measureText(title).width + 20;
@@ -657,7 +788,7 @@ export default function SystemTreeCanvas({
   const handleWheel = (e) => {
     e.preventDefault();
     const factor = e.deltaY < 0 ? 1.1 : 0.9;
-    const next = Math.min(2.4, Math.max(0.28, cameraRef.current.scale * factor));
+    const next = Math.min(2.4, Math.max(0.24, cameraRef.current.scale * factor));
     cameraRef.current.scale = next;
     setZoomScale(next);
   };
@@ -710,7 +841,7 @@ export default function SystemTreeCanvas({
         <button
           type="button"
           onClick={() => {
-            const next = Math.max(0.28, cameraRef.current.scale * 0.84);
+            const next = Math.max(0.24, cameraRef.current.scale * 0.84);
             cameraRef.current.scale = next;
             setZoomScale(next);
           }}
@@ -721,6 +852,7 @@ export default function SystemTreeCanvas({
         </button>
         <button
           type="button"
+          id="tree-fit-view-btn"
           onClick={fitView}
           className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-50 px-2.5 py-1.5 text-xs font-semibold text-indigo-800 hover:bg-indigo-100"
         >
