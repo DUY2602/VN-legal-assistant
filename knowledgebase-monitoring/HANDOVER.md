@@ -54,3 +54,14 @@ Mở trình duyệt tại `http://localhost:5174`.
 | Đồng bộ menu trái, tìm kiếm & tạm dừng | Bấm menu trái mở văn bản đầy đủ & nổi bật `5` cấp trên cây; tìm kiếm `"quyen tac gia"` (`20` gợi ý); tạm dừng đung đưa hoạt động | **Đạt** |
 | Hiệu năng & đồ thị cũ | Dựng cây `171 ms`; đồ thị không gian cũ giữ nguyên `60 FPS`, không hỏng tính năng | **Đạt** |
 | Hiển thị máy tính & điện thoại | `screenshots/tree_organic_overview_desktop.png`, `tree_organic_doc_desktop.png`, `tree_organic_mobile.png` | **Đạt** |
+
+## 7. Tách lớp cũ/mới & kiểm chứng tổng thể
+
+- **Lớp mới chính thức:** `knowledgebase-monitoring/`, `reports/official211_graph_viewer/`, `reports/stage4_official211_report.json`, `reports/official_index_backlog.csv`, `data/crawl_manifests/`, `data/metadata/`, `data/evaluation/`, `data/policies/`.
+- **Lớp cũ đã tách riêng:** `archive/legacy-demo-pre-recrawl/` (mục lục chi tiết tại `archive/legacy-demo-pre-recrawl/README.md`). Dữ liệu giả 195 văn bản giữ nguyên tại `admin-dashboard/src/data/dashboardData.js` vì `admin-dashboard` đang sử dụng.
+
+| Hạng mục kiểm chứng sau tách lớp | Kết quả đo thực tế | Trạng thái |
+| :--- | :--- | :--- |
+| Website theo dõi, đồ thị & cây thật | `211` (`58/55/98`), cây thật hiển thị đúng, tìm `"quyen tac gia"` (`20` gợi ý), trích dẫn `<mark>` | **Đạt** |
+| Khu chờ & dấu vân tay 211 văn bản | Khu chờ đủ `24` văn bản (`17/5/2`); `211/211` file chuẩn hóa khớp SHA-256 | **Đạt** |
+| Lớp cũ, tham chiếu & trang quản trị | Mở được file mẫu ở cả 5 nhóm lớp cũ; `0` tham chiếu gãy; `admin-dashboard` build sạch (`2.60s`) | **Đạt** |
