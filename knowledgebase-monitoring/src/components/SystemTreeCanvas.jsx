@@ -49,7 +49,7 @@ function buildSystemTreeLayout(
   docTree,
   zoomScale,
 ) {
-  const { counts, parentShelves, regularShelves } = snapshot;
+  const { counts, parentShelves, regularShelves, searchableProvisions = [] } = snapshot;
 
   const root = {
     id: 'root::211',
