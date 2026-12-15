@@ -101,5 +101,5 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 - **Quét trước khi sửa:** `110` đoạn căn cứ từ `19` văn bản (`32` câu trả lời, `8` câu từ chối): `33` đạt, **`74` thiếu lá trên cây** (do chặn `articles.slice(0, 10)` trong `SystemTreeCanvas.jsx`), `0` sai offset, `3` thiếu mục `Điều 4, 5` của `08/2026/TT-BVHTTDL` trong `vbpl_search_provisions` (nhưng `normalized_text` vẫn tô sáng đúng offset).
 - **Sửa lỗi hiển thị cây (`SystemTreeCanvas.jsx`):** bỏ giới hạn 10 lá điều, hiển thị toàn bộ điều theo đợt (`12` lá/đợt) kèm nút `‹ Trước / Tiếp ›`, tự động nhảy tới đợt chứa Điều đang chọn ở menu trái và giữ nguyên dáng cây thật, chuyển động, tìm kiếm, trích dẫn nội bộ, khu chờ 24 văn bản.
-- **Quét sau khi sửa:** `107/110` đoạn đạt trên cây + `110/110` đoạn mở `InternalSourceModal` tô sáng đúng offset; số đếm giữ nguyên `211 / 711 / 24`.
+- **Quét sau khi sửa:** `110/110` đoạn đạt trên cây (`0` thiếu lá, `0` sai offset, `0` thiếu dữ liệu) sau khi nạp bổ sung tăng dần `Điều 4` và `Điều 5` của `08/2026/TT-BVHTTDL` vào `vbpl_search_provisions` (`5.880 → 5.882` điều khoản tìm kiếm); số đếm giữ nguyên `211 / 711 / 24`.
 - **Ảnh chụp kiểm chứng:** `screenshots/tree_long_doc_fixed.png`.
