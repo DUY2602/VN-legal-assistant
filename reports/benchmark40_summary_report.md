@@ -1,7 +1,8 @@
 # Báo cáo tổng hợp chỉ số Bộ 40 câu chuẩn (v1.2 — Chờ duyệt độc lập)
 
-- **Nhánh & Mốc:** `Test-and-changing-data-crawling` (từ `a811aa7`, không gộp `main`).
+- **Nhánh & Mốc:** `Test-and-changing-data-crawling` (đồng bộ sau ánh xạ `668` cạnh quan hệ, không gộp `main`).
 - **Phạm vi:** `40` câu (`32` trả lời được, `8` từ chối, `110` đoạn căn cứ từ `19` văn bản). **Bản ứng viên chờ duyệt độc lập; chưa gắn mô hình trả lời (LLM).**
+- **Lưu ý `Evidence Comp.` (`69.8%` trước nạp cạnh / `68.8%` sau nạp cạnh):** đây là kết quả khi đọc kèm ghi chú `time_scope` (mốc áp dụng) của bộ câu hỏi ứng viên — tức là **đo có thêm gợi ý** nếu người dùng thật không nhập mốc thời gian.
 
 ## 1. Kết quả truy xuất 3 cách đo (32 câu trả lời được)
 
