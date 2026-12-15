@@ -17,14 +17,30 @@ import { normalizeVi, parseProvisionTree } from '../utils/textUtils';
 import SystemTreeCanvas from './SystemTreeCanvas';
 import SearchAutocomplete from './SearchAutocomplete';
 
-function MiniTreeBranch({ node, depth, onSelectProvision, onOpenSpan }) {
+function containsProvision(node, targetId) {
+  if (!targetId || !node) return false;
+  if (node.id === targetId) return true;
+  return (node.children || []).some((ch) => containsProvision(ch, targetId));
+}
+
+function MiniTreeBranch({ node, depth, selectedProvisionId, onSelectProvision, onOpenSpan }) {
   const [expanded, setExpanded] = useState(depth === 0);
   const hasChildren = node.children && node.children.length > 0;
+  const isSelected = Boolean(selectedProvisionId && node.id === selectedProvisionId);
+
+  useEffect(() => {
+    if (hasChildren && selectedProvisionId && containsProvision(node, selectedProvisionId)) {
+      setExpanded(true);
+    }
+  }, [hasChildren, node, selectedProvisionId]);
 
   return (
     <div className="select-none">
       <div
-        className="flex items-center justify-between gap-1.5 rounded-md px-1.5 py-1 text-[11px] hover:bg-slate-100"
+        data-provision-id={node.id}
+        className={`flex items-center justify-between gap-1.5 rounded-md px-1.5 py-1 text-[11px] transition-colors ${
+          isSelected ? 'bg-indigo-50 ring-1 ring-indigo-300' : 'hover:bg-slate-100'
+        }`}
         style={{ paddingLeft: `${depth * 11 + 6}px` }}
       >
         <button
@@ -74,6 +90,7 @@ function MiniTreeBranch({ node, depth, onSelectProvision, onOpenSpan }) {
               key={child.id}
               node={child}
               depth={depth + 1}
+              selectedProvisionId={selectedProvisionId}
               onSelectProvision={onSelectProvision}
               onOpenSpan={onOpenSpan}
             />
@@ -100,6 +117,17 @@ export default function SystemTreeView({
   const [selectedShelfId, setSelectedShelfId] = useState(null);
   const [selectedProvision, setSelectedProvision] = useState(null);
   const listRef = useRef(null);
+
+  useEffect(() => {
+    if (!selectedProvision?.id) return;
+    const raf = requestAnimationFrame(() => {
+      const el = document.querySelector(
+        `[data-provision-id="${CSS.escape(String(selectedProvision.id))}"]`,
+      );
+      el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [selectedProvision?.id]);
 
   const filteredDocs = useMemo(() => {
     const q = normalizeVi(docQuery);
@@ -225,6 +253,7 @@ export default function SystemTreeView({
                 key={node.id}
                 node={node}
                 depth={0}
+                selectedProvisionId={selectedProvision?.id}
                 onSelectProvision={setSelectedProvision}
                 onOpenSpan={(n) =>
                   onOpenSource({
