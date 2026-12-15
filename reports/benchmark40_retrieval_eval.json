@@ -73,15 +73,15 @@
         "n": 32,
         "hit5": 75.0,
         "recall5": 47.7,
-        "mrr": 0.56,
-        "ev_comp": 69.8,
+        "mrr": 0.557,
+        "ev_comp": 68.8,
         "cit_match": 100.0
       },
       "zone1": {
         "n": 9,
         "hit5": 55.6,
         "recall5": 42.6,
-        "mrr": 0.454,
+        "mrr": 0.446,
         "ev_comp": 54.6,
         "cit_match": 100.0
       },
@@ -97,8 +97,8 @@
         "n": 15,
         "hit5": 86.7,
         "recall5": 42.8,
-        "mrr": 0.65,
-        "ev_comp": 79.4,
+        "mrr": 0.649,
+        "ev_comp": 77.2,
         "cit_match": 100.0
       }
     }
@@ -110,10 +110,10 @@
       "type": "A1",
       "hit5": 0.0,
       "recall5": 0.0,
-      "mrr": 0.08333333333333333,
+      "mrr": 0.06666666666666667,
       "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 4996.390399999655,
+      "lat_ms": 5012.7565000002505,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -126,10 +126,10 @@
       "type": "A2",
       "hit5": 0.0,
       "recall5": 0.0,
-      "mrr": 0.16666666666666666,
+      "mrr": 0.1111111111111111,
       "ev_comp": 0.5,
       "cit_match": 1.0,
-      "lat_ms": 5865.4005999997025,
+      "lat_ms": 5873.110500000621,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -146,7 +146,7 @@
       "mrr": 0.0,
       "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 4829.780699999901,
+      "lat_ms": 4663.895499999853,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -163,7 +163,7 @@
       "mrr": 0.3333333333333333,
       "ev_comp": 0.3333333333333333,
       "cit_match": 1.0,
-      "lat_ms": 4256.269000001339,
+      "lat_ms": 3900.9303000002546,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -180,7 +180,7 @@
       "mrr": 0.16666666666666666,
       "ev_comp": 0.3333333333333333,
       "cit_match": 1.0,
-      "lat_ms": 5925.232800000231,
+      "lat_ms": 5790.2706999993825,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -198,7 +198,7 @@
       "mrr": 0.3333333333333333,
       "ev_comp": 0.75,
       "cit_match": 1.0,
-      "lat_ms": 4842.581299999438,
+      "lat_ms": 4859.650999998848,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -215,7 +215,7 @@
       "mrr": 0.0,
       "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 3856.9253999994544,
+      "lat_ms": 3947.3086000016337,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -233,7 +233,7 @@
       "mrr": 0.0,
       "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 5003.032200000234,
+      "lat_ms": 5143.980300001203,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -250,7 +250,7 @@
       "mrr": 1.0,
       "ev_comp": 0.5,
       "cit_match": 1.0,
-      "lat_ms": 5610.473099999581,
+      "lat_ms": 5574.278300000515,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -266,7 +266,7 @@
       "mrr": 0.3333333333333333,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 4400.048399998923,
+      "lat_ms": 4489.577000000281,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -282,7 +282,7 @@
       "mrr": 0.5,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3504.2886000010185,
+      "lat_ms": 3678.7745999990875,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -298,7 +298,7 @@
       "mrr": 0.5,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3510.07860000027,
+      "lat_ms": 3869.311899999957,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -314,7 +314,7 @@
       "mrr": 1.0,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3507.128500001272,
+      "lat_ms": 3543.4683000003133,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -330,7 +330,7 @@
       "mrr": 1.0,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3661.0211999995954,
+      "lat_ms": 3831.4720999987912,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -346,7 +346,7 @@
       "mrr": 0.5,
       "ev_comp": 0.6666666666666666,
       "cit_match": 1.0,
-      "lat_ms": 4346.557499999108,
+      "lat_ms": 4310.663000000204,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -363,7 +363,7 @@
       "mrr": 1.0,
       "ev_comp": 0.75,
       "cit_match": 1.0,
-      "lat_ms": 4415.682400000151,
+      "lat_ms": 4239.8749999993015,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -377,10 +377,10 @@
       "type": "A2",
       "hit5": 0.0,
       "recall5": 0.0,
-      "mrr": 0.1111111111111111,
-      "ev_comp": 0.3333333333333333,
+      "mrr": 0.09090909090909091,
+      "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 4349.2358999992575,
+      "lat_ms": 4591.544899998553,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -398,7 +398,7 @@
       "mrr": 0.5,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 4132.089099999575,
+      "lat_ms": 4158.4943999987445,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -414,7 +414,7 @@
       "mrr": 0.3333333333333333,
       "ev_comp": 0.5,
       "cit_match": 1.0,
-      "lat_ms": 5227.513199999521,
+      "lat_ms": 4956.554600001255,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -432,7 +432,7 @@
       "mrr": 0.25,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 4096.085799999855,
+      "lat_ms": 4120.921400000952,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -448,7 +448,7 @@
       "mrr": 1.0,
       "ev_comp": 0.6666666666666666,
       "cit_match": 1.0,
-      "lat_ms": 4302.704300000187,
+      "lat_ms": 4149.316499999259,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -464,7 +464,7 @@
       "mrr": 1.0,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3960.5054999992717,
+      "lat_ms": 3755.2017999987584,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -480,7 +480,7 @@
       "mrr": 1.0,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3871.1823000012373,
+      "lat_ms": 4090.3348000010737,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -496,7 +496,7 @@
       "mrr": 1.0,
       "ev_comp": 1.0,
       "cit_match": 1.0,
-      "lat_ms": 3733.4572999989177,
+      "lat_ms": 3721.432399999685,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [
@@ -512,7 +512,7 @@
       "mrr": 0.058823529411764705,
       "ev_comp": 0.0,
       "cit_match": 1.0,
-      "lat_ms": 3776.6312999992806,
+      "lat_ms": 3735.7979000007617,
       "rpc_retries": 0,
       "rpc_timed_out": false,
       "missing_top5": [

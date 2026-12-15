@@ -33,8 +33,10 @@ def fetch_all(sb, table: str, select: str) -> list[dict]:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dry-run", action="store_true", default=True)
+    parser.add_argument("--dry-run", action="store_true", default=False)
+    parser.add_argument("--apply", action="store_true", default=False)
     args = parser.parse_args()
+    is_dry = not args.apply
 
     load_dotenv(ROOT / ".env")
     sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
@@ -59,6 +61,7 @@ def main() -> None:
     counts = Counter()
     ambiguous_cases = []
     mapped_both_samples = []
+    to_apply = []
 
     for r in rels:
         ev = str(r.get("evidence_text") or "")
@@ -96,6 +99,7 @@ def main() -> None:
                 })
         elif src_id and tgt_id:
             counts["mapped_both"] += 1
+            to_apply.append({"relation_id": r["relation_id"], "source_vbpl_id": src_id, "target_vbpl_id": tgt_id})
             mapped_both_samples.append({
                 "relation_id": r["relation_id"],
                 "relation_type": r["relation_type"],
@@ -112,10 +116,18 @@ def main() -> None:
         else:
             counts["unmatched"] += 1
 
+    if not is_dry:
+        for item in to_apply:
+            sb.table("vbpl_graph_relations").update({
+                "source_vbpl_id": item["source_vbpl_id"],
+                "target_vbpl_id": item["target_vbpl_id"],
+            }).eq("relation_id", item["relation_id"]).execute()
+
     random.seed(42)
     samples = random.sample(mapped_both_samples, min(5, len(mapped_both_samples)))
     report = {
-        "dry_run": args.dry_run,
+        "dry_run": is_dry,
+        "applied_count": len(to_apply) if not is_dry else 0,
         "total_relations": len(rels),
         "counts": dict(counts),
         "random_samples_mapped_both": samples,
