@@ -96,3 +96,10 @@ Mở trình duyệt tại `http://localhost:5174`.
 - **Trong (`T2 = 09:02:19.556+07:00` → `T3 = 09:02:21.006+07:00`):** sửa tạm `reason = "[KIEM-TRA-LIVE 09:02:19]"`, tải lại `/data/backlog.json` không dựng lại/không sửa file tĩnh → thấy ngay giá trị thử sau **`1.451 ms`**.
 - **Sau:** khôi phục `reason = ""` trên Supabase, tải lại xác nhận trở về nguyên trạng và số đếm `211 / 10.118 / 711 / 5.880 / 9.646 / 24` không đổi.
 - **Giới hạn còn lại:** `HANDOVER.md` và kho mã vẫn giữ 3 file tĩnh tối thiểu làm dự phòng khi mất kết nối Supabase.
+
+## 11. Quét 110 đoạn căn cứ bộ 40 câu & sửa giới hạn 10 lá điều (`2026-12-15`)
+
+- **Quét trước khi sửa:** `110` đoạn căn cứ từ `19` văn bản (`32` câu trả lời, `8` câu từ chối): `33` đạt, **`74` thiếu lá trên cây** (do chặn `articles.slice(0, 10)` trong `SystemTreeCanvas.jsx`), `0` sai offset, `3` thiếu mục `Điều 4, 5` của `08/2026/TT-BVHTTDL` trong `vbpl_search_provisions` (nhưng `normalized_text` vẫn tô sáng đúng offset).
+- **Sửa lỗi hiển thị cây (`SystemTreeCanvas.jsx`):** bỏ giới hạn 10 lá điều, hiển thị toàn bộ điều theo đợt (`12` lá/đợt) kèm nút `‹ Trước / Tiếp ›`, tự động nhảy tới đợt chứa Điều đang chọn ở menu trái và giữ nguyên dáng cây thật, chuyển động, tìm kiếm, trích dẫn nội bộ, khu chờ 24 văn bản.
+- **Quét sau khi sửa:** `107/110` đoạn đạt trên cây + `110/110` đoạn mở `InternalSourceModal` tô sáng đúng offset; số đếm giữ nguyên `211 / 711 / 24`.
+- **Ảnh chụp kiểm chứng:** `screenshots/tree_long_doc_fixed.png`.

@@ -35,6 +35,8 @@ function boxesOverlap(a, b, pad = 6) {
   );
 }
 
+const ARTICLE_PAGE_SIZE = 12;
+
 function buildSystemTreeLayout(
   snapshot,
   selectedShelfId,
@@ -42,6 +44,7 @@ function buildSystemTreeLayout(
   selectedProvision,
   docTree,
   zoomScale,
+  articlePage = 0,
 ) {
   const { counts, parentShelves, regularShelves, searchableProvisions = [] } = snapshot;
 
@@ -199,12 +202,16 @@ function buildSystemTreeLayout(
           if (ch2.kind === 'article') articles.push(ch2);
         }
       }
-      if (articles.length >= 10) break;
     }
 
-    const leafCount = Math.min(10, articles.length);
-    const leafRadius = leafCount > 6 ? 175 : 145;
-    articles.slice(0, 10).forEach((art, idx) => {
+    const totalArticles = articles.length;
+    const maxPage = Math.max(0, Math.ceil(totalArticles / ARTICLE_PAGE_SIZE) - 1);
+    const safePage = Math.min(Math.max(0, articlePage), maxPage);
+    const pageStart = safePage * ARTICLE_PAGE_SIZE;
+    const visibleArticles = articles.slice(pageStart, pageStart + ARTICLE_PAGE_SIZE);
+    const leafCount = visibleArticles.length;
+    const leafRadius = leafCount > 8 ? 205 : leafCount > 5 ? 175 : 145;
+    visibleArticles.forEach((art, idx) => {
       const aAngle =
         baseAngle -
         0.42 * Math.PI +
@@ -317,7 +324,7 @@ function buildSystemTreeLayout(
     focusNode = activeShelfNode;
   }
 
-  return {
+    return {
     root,
     trunkTop,
     zoneBranches,
@@ -328,6 +335,16 @@ function buildSystemTreeLayout(
     relationArcs,
     activePathIds,
     focusNode,
+    totalArticles: activeDocTwig && selectedDoc ? (docTree || []).reduce((acc, n) => {
+      let c = n.kind === 'article' ? 1 : 0;
+      for (const ch of n.children || []) {
+        if (ch.kind === 'article') c += 1;
+        for (const ch2 of ch.children || []) {
+          if (ch2.kind === 'article') c += 1;
+        }
+      }
+      return acc + c;
+    }, 0) : 0,
   };
 }
 
@@ -353,9 +370,36 @@ export default function SystemTreeCanvas({
   const lastFrameRef = useRef(performance.now());
   const dampRef = useRef(1);
   const [zoomScale, setZoomScale] = useState(0.62);
+  const [articlePage, setArticlePage] = useState(0);
   const [hoveredNode, setHoveredNode] = useState(null);
   const [hoveredArc, setHoveredArc] = useState(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    setArticlePage(0);
+  }, [selectedDoc?.vbpl_id]);
+
+  useEffect(() => {
+    if (!selectedProvision || !docTree?.length) return;
+    const articles = [];
+    for (const node of docTree) {
+      if (node.kind === 'article') articles.push(node);
+      for (const ch of node.children || []) {
+        if (ch.kind === 'article') articles.push(ch);
+        for (const ch2 of ch.children || []) {
+          if (ch2.kind === 'article') articles.push(ch2);
+        }
+      }
+    }
+    const idx = articles.findIndex(
+      (a) =>
+        a.id === selectedProvision.id ||
+        (a.children || []).some((c) => c.id === selectedProvision.id),
+    );
+    if (idx >= 0) {
+      setArticlePage(Math.floor(idx / ARTICLE_PAGE_SIZE));
+    }
+  }, [selectedProvision, docTree]);
 
   const layout = useMemo(
     () =>
@@ -366,8 +410,9 @@ export default function SystemTreeCanvas({
         selectedProvision,
         docTree,
         zoomScale,
+        articlePage,
       ),
-    [snapshot, selectedShelfId, selectedDoc, selectedProvision, docTree, zoomScale],
+    [snapshot, selectedShelfId, selectedDoc, selectedProvision, docTree, zoomScale, articlePage],
   );
 
   const fitView = useCallback(() => {
@@ -944,6 +989,39 @@ export default function SystemTreeCanvas({
                     : 'Kệ chủ đề'}
           </span>
           <p className="mt-1 text-xs font-semibold text-slate-900">{hoveredNode.label}</p>
+        </div>
+      )}
+
+      {layout.totalArticles > ARTICLE_PAGE_SIZE && (
+        <div
+          id="tree-article-pagination"
+          className="absolute right-4 bottom-16 z-10 flex items-center gap-2 rounded-xl border border-slate-200 bg-white/95 px-2.5 py-1.5 text-xs shadow-xs backdrop-blur-xs"
+        >
+          <button
+            type="button"
+            disabled={articlePage === 0}
+            onClick={() => setArticlePage((p) => Math.max(0, p - 1))}
+            className="rounded-lg px-2 py-1 font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40"
+          >
+            ‹ Trước
+          </button>
+          <span className="font-medium text-slate-700">
+            Điều {articlePage * ARTICLE_PAGE_SIZE + 1}–
+            {Math.min((articlePage + 1) * ARTICLE_PAGE_SIZE, layout.totalArticles)} /{' '}
+            {layout.totalArticles}
+          </span>
+          <button
+            type="button"
+            disabled={(articlePage + 1) * ARTICLE_PAGE_SIZE >= layout.totalArticles}
+            onClick={() =>
+              setArticlePage((p) =>
+                (p + 1) * ARTICLE_PAGE_SIZE < layout.totalArticles ? p + 1 : p,
+              )
+            }
+            className="rounded-lg px-2 py-1 font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40"
+          >
+            Tiếp ›
+          </button>
         </div>
       )}
 
