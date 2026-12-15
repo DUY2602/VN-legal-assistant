@@ -152,17 +152,22 @@ def main() -> None:
         res = sb.table("vbpl_document_fulltexts").select("normalized_text").eq("vbpl_id", did).execute()
         fulltexts[did] = res.data[0]["normalized_text"] if res.data else ""
 
-    def run_hybrid(qtext: str) -> list[tuple[str, str]]:
+    def run_hybrid(qtext: str) -> tuple[list[tuple[str, str]], int, bool]:
         emb = encoder.encode(qtext)
         res = None
-        for _attempt in range(2):
+        retries = 0
+        timed_out = False
+        for attempt in range(2):
             try:
                 res = sb.rpc(RPC_NAME, {"query_embedding": emb, "query_text": qtext, "match_count": 15}).execute()
                 break
             except Exception:
+                retries += 1
+                if attempt == 1:
+                    timed_out = True
                 time.sleep(0.5)
         if res is None:
-            return []
+            return [], retries, timed_out
         out, seen = [], set()
         for r in res.data or []:
             did = str(r.get("vbpl_id", ""))
@@ -171,7 +176,7 @@ def main() -> None:
             if did and key not in seen:
                 seen.add(key)
                 out.append(key)
-        return out
+        return out, retries, timed_out
 
     def run_graph(qtext: str) -> list[tuple[str, str]]:
         kws = tokenize_kw(qtext)
@@ -246,7 +251,7 @@ def main() -> None:
             continue
         t0 = time.perf_counter()
         eq = expand_query(q["question"])
-        h = run_hybrid(eq)
+        h, h_retries, h_timeout = run_hybrid(eq)
         g = run_graph(eq)
         c = fuse_rrf(h, g, q["question"])
         lat = (time.perf_counter() - t0) * 1000
@@ -277,6 +282,7 @@ def main() -> None:
                 "id": q["id"], "zone": q["zone"], "type": q["type"],
                 "hit5": hit5, "recall5": recall5, "mrr": rr,
                 "ev_comp": ev_comp, "cit_match": cit_rate, "lat_ms": lat,
+                "rpc_retries": h_retries, "rpc_timed_out": h_timeout,
                 "missing_top5": [f"{d}:{a}" for d, a in sorted(unique_req - top5)],
             })
 
