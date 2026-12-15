@@ -55,6 +55,13 @@ def extract_article_label(text: str) -> str:
     return m.group(0).strip() if m else ""
 
 
+def has_strict_temporal_cue(qtext: str) -> bool:
+    q = norm_vi(qtext)
+    if any(k in q for k in ("hieu luc", "het hieu luc", "chuyen tiep", "tu khi nao", "tu ngay")):
+        return True
+    return bool(re.search(r"\b\d{2}/\d{2}/\d{4}\b", q))
+
+
 class BgeM3Encoder:
     def __init__(self, model_dir: Path):
         self.tokenizer = Tokenizer.from_file(str(model_dir / "tokenizer.json"))
@@ -107,8 +114,16 @@ def main() -> None:
             adj[t].append(s)
 
     provs_by_doc: dict[str, list[dict]] = defaultdict(list)
+    eff_provs_by_doc: dict[str, list[tuple[str, str]]] = defaultdict(list)
     for p in provs:
-        provs_by_doc[str(p["vbpl_id"])].append(p)
+        did = str(p["vbpl_id"])
+        provs_by_doc[did].append(p)
+        ex = norm_vi(p.get("excerpt", ""))
+        if "co hieu luc thi hanh" in ex or "quy dinh chuyen tiep" in ex or "dieu khoan chuyen tiep" in ex:
+            art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+            key = (did, art)
+            if key not in eff_provs_by_doc[did]:
+                eff_provs_by_doc[did].append(key)
     prov_kw = []
     for p in provs:
         blob = norm_vi(f"{p.get('so_ky_hieu','')} {p.get('label','')} {p.get('topic_name','')} {p.get('excerpt','')}")
@@ -166,13 +181,24 @@ def main() -> None:
                         expanded[nkey] = max(expanded.get(nkey, 0.0), sc * 0.65)
         return [k for k, _ in sorted(expanded.items(), key=lambda x: x[1], reverse=True)[:30]]
 
-    def fuse_rrf(h: list[tuple[str, str]], g: list[tuple[str, str]]) -> list[tuple[str, str]]:
+    def fuse_rrf(h: list[tuple[str, str]], g: list[tuple[str, str]], qtext: str = "") -> list[tuple[str, str]]:
         scores: dict[tuple[str, str], float] = defaultdict(float)
         for idx, k in enumerate(h):
             scores[k] += W_HYBRID / (RRF_K + idx + 1)
         for idx, k in enumerate(g):
             scores[k] += W_GRAPH / (RRF_K + idx + 1)
-        return [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
+        ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
+        if has_strict_temporal_cue(qtext) and ranked:
+            top_docs = []
+            for did, _ in ranked[:5]:
+                if did not in top_docs:
+                    top_docs.append(did)
+                if len(top_docs) >= 2:
+                    break
+            inject = [k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]]
+            if inject:
+                ranked = ranked[:5] + inject[:2] + [k for k in ranked[5:] if k not in inject[:2]]
+        return ranked[:30]
 
     modes = {"hybrid": [], "graph": [], "combined": []}
     for q in questions:
@@ -181,7 +207,7 @@ def main() -> None:
         t0 = time.perf_counter()
         h = run_hybrid(q["question"])
         g = run_graph(q["question"])
-        c = fuse_rrf(h, g)
+        c = fuse_rrf(h, g, q["question"])
         lat = (time.perf_counter() - t0) * 1000
 
         req_keys = []
