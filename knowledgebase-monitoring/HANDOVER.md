@@ -106,6 +106,6 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 ## 12. Tổng hợp chỉ số bộ 40 câu chuẩn v1.2 (`2026-12-15`)
 
-- **Báo cáo chi tiết:** `reports/benchmark40_summary_report.md` (bộ chuẩn `data/evaluation/ground_truth_40_v1_2.json`, bản ứng viên chờ duyệt độc lập, chưa gắn LLM).
-- **Truy xuất 32 câu (Combined 80/20, Graph 1-hop):** `Hit@5 = 71.9%` (Vùng 1/2/3: `55.6% / 62.5% / 86.7%`, còn cách mục tiêu 90% là `18.1` điểm %), `Recall@5 = 45.3%`, `MRR = 0.510`, `Evidence Comp. = 52.3%`, `Citation Match = 100.0%` (kiểm tra vị trí ký tự `[start, end)`). 9 câu trượt Top-5: `Q03, Q05, Q07 (timeout 57014), Q09, Q15, Q16, Q18, Q28, Q36`.
-- **Cổng báo thiếu căn cứ (40 câu):** mặc định `0.40` đạt từ chối đúng `5/8`, từ chối nhầm `4/32` (`82.5%`); đề xuất `0.45` đạt `6/8` (`75.0%`), từ chối nhầm `6/32` (`18.8%`, `80.0%`). Điểm cổng là tín hiệu bao phủ căn cứ, chưa phải xác suất hiệu chuẩn.
+- **Báo cáo chi tiết:** `reports/benchmark40_summary_report.md` & `reports/benchmark40_self_diagnosis.md` (bộ chuẩn `data/evaluation/ground_truth_40_v1_2.json`, **bản ứng viên chờ duyệt độc lập, chưa gắn mô hình trả lời LLM**).
+- **Truy xuất 32 câu (Combined 80/20 + mở rộng viết tắt 146 mục + liên kết sửa đổi/hướng dẫn Top-6..10):** mốc ổn định đạt `Hit@5 = 75.0%`, `Recall@5 = 47.7%`, `MRR = 0.561`, `Evidence Comp. = 56.8%`, `Citation Match = 100.0%` (kiểm tra `[start, end)`). Lượt chạy lại cuối: `Q07 = 5.93s`, `Q36 = 3.74s` (hết timeout), riêng `Q19` gặp timeout RPC `20.48s` kéo `Hit@5` lượt đó xuống `68.8%`.
+- **Đối soát số đếm & điểm yếu còn lại:** `26` câu có `Recall@5 < 1.0` ở `Combined`; `10` câu duy nhất lỗi cổng ở `0.40/0.45` (`0.40` mặc định: `5/8` đúng, `4/32` nhầm, `82.5%`; `0.45` đề xuất: `6/8`, `6/32`, `80.0%`). Điểm yếu còn lại: (1) tối ưu chỉ mục/timeout RPC `search_vbpl_chunks`; (2) mở rộng điều khoản hiệu lực/sửa đổi cho câu thiếu từ khóa trực tiếp; (3) hiệu chuẩn cổng khi gắn LLM.

@@ -118,11 +118,16 @@ def main() -> None:
     provs = fetch_all(sb, "vbpl_search_provisions", "node_id,vbpl_id,so_ky_hieu,label,excerpt,topic_name,start_char,end_char")
     rels = fetch_all(sb, "vbpl_graph_relations", "source_vbpl_id,target_vbpl_id,relation_type")
     adj: dict[str, list[str]] = defaultdict(list)
+    amend_guide_adj: dict[str, list[str]] = defaultdict(list)
     for r in rels:
         s, t = str(r.get("source_vbpl_id") or ""), str(r.get("target_vbpl_id") or "")
+        rtype = str(r.get("relation_type") or "").lower()
         if s and t:
             adj[s].append(t)
             adj[t].append(s)
+            if rtype in ("amends", "supplements", "guides", "supersedes"):
+                amend_guide_adj[s].append(t)
+                amend_guide_adj[t].append(s)
 
     provs_by_doc: dict[str, list[dict]] = defaultdict(list)
     eff_provs_by_doc: dict[str, list[tuple[str, str]]] = defaultdict(list)
@@ -150,9 +155,9 @@ def main() -> None:
     def run_hybrid(qtext: str) -> list[tuple[str, str]]:
         emb = encoder.encode(qtext)
         res = None
-        for mc in (15, 10):
+        for _attempt in range(2):
             try:
-                res = sb.rpc(RPC_NAME, {"query_embedding": emb, "query_text": qtext, "match_count": mc}).execute()
+                res = sb.rpc(RPC_NAME, {"query_embedding": emb, "query_text": qtext, "match_count": 15}).execute()
                 break
             except Exception:
                 time.sleep(0.5)
@@ -199,6 +204,7 @@ def main() -> None:
         for idx, k in enumerate(g):
             scores[k] += W_GRAPH / (RRF_K + idx + 1)
         ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
+        inject = []
         if has_strict_temporal_cue(qtext) and ranked:
             top_docs = []
             for did, _ in ranked[:5]:
@@ -206,9 +212,32 @@ def main() -> None:
                     top_docs.append(did)
                 if len(top_docs) >= 2:
                     break
-            inject = [k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]]
-            if inject:
-                ranked = ranked[:5] + inject[:2] + [k for k in ranked[5:] if k not in inject[:2]]
+            inject.extend([k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]])
+        if ranked:
+            kws = tokenize_kw(qtext)
+            top_docs = []
+            for did, _ in ranked[:5]:
+                if did not in top_docs:
+                    top_docs.append(did)
+                if len(top_docs) >= 2:
+                    break
+            nb_cands = []
+            for did in top_docs:
+                for nb_doc in amend_guide_adj.get(did, [])[:3]:
+                    for p in provs_by_doc.get(nb_doc, []):
+                        blob = norm_vi(f"{p.get('label','')} {p.get('excerpt','')}")
+                        sc = sum(1.0 for kw in kws if kw in blob)
+                        if sc > 0:
+                            art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+                            k = (str(p["vbpl_id"]), art)
+                            if k not in ranked[:5] and k not in inject:
+                                nb_cands.append((sc, k))
+            nb_cands.sort(key=lambda x: x[0], reverse=True)
+            for _, k in nb_cands[:2]:
+                if k not in inject:
+                    inject.append(k)
+        if inject:
+            ranked = ranked[:5] + inject[:4] + [k for k in ranked[5:] if k not in inject[:4]]
         return ranked[:30]
 
     modes = {"hybrid": [], "graph": [], "combined": []}

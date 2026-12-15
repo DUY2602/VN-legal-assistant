@@ -1,6 +1,8 @@
 # Tự chẩn đoán điểm yếu bộ 40 câu (v1.2)
 
-## 1. Bảng chẩn đoán 23 câu chưa đạt đủ điều khoản bắt buộc (Combined)
+## 1. Bảng chẩn đoán 26 câu chưa đạt đủ điều khoản bắt buộc (Combined)
+
+> **Định nghĩa đếm:** Số câu có `Recall@5 < 1.0` ở chế độ `Combined` (tính cả câu trượt hẳn Top-5 lẫn câu thiếu 1 phần điều khoản bắt buộc; `32 - 6 đạt 100% = 26` câu).
 
 | Câu | Vùng | Loại | Hit@5 | Recall@5 | MRR | Nguyên nhân chính | Nguyên nhân phụ | Điều khoản thiếu trong Top-5 (số đoạn) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
@@ -45,7 +47,9 @@
 | Hạng | Nhóm nguyên nhân | Số câu | Số đoạn thiếu | Vùng 1 / 2 / 3 |
 | :---: | :--- | :---: | :---: | :---: |
 | 1 | thieu_hieu_luc_chuyen_tiep | 13 | 25 | 1 / 0 / 12 |
-| 2 | cong_dem_tu_neo_be_mat | 9 | 0 | 2 / 2 / 5 |
+| 2 | `cong_dem_tu_neo_be_mat` | 10 | 0 | 2 / 2 / 6 |
+
+> **Định nghĩa đếm lỗi cổng:** `10` câu duy nhất bị cổng quyết định sai ở ít nhất một trong hai ngưỡng `0.40` hoặc `0.45` (`Q37, Q38, Q39, Q40` từ chối sót; `Q01, Q03, Q16, Q18, Q26, Q27` từ chối nhầm).
 | 3 | thieu_lien_ket_sua_doi_huong_dan | 7 | 18 | 2 / 3 / 2 |
 | 4 | viet_tat_chua_mo_rong | 4 | 13 | 1 / 2 / 1 |
 | 5 | timeout_ky_thuat | 1 | 3 | 1 / 0 / 0 |
