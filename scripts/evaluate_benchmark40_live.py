@@ -118,7 +118,7 @@ def main() -> None:
     provs = fetch_all(sb, "vbpl_search_provisions", "node_id,vbpl_id,so_ky_hieu,label,excerpt,topic_name,start_char,end_char")
     rels = fetch_all(sb, "vbpl_graph_relations", "source_vbpl_id,target_vbpl_id,relation_type")
     adj: dict[str, list[str]] = defaultdict(list)
-    amend_guide_adj: dict[str, list[str]] = defaultdict(list)
+    amend_guide_adj: dict[str, set[str]] = defaultdict(set)
     for r in rels:
         s, t = str(r.get("source_vbpl_id") or ""), str(r.get("target_vbpl_id") or "")
         rtype = str(r.get("relation_type") or "").lower()
@@ -126,8 +126,8 @@ def main() -> None:
             adj[s].append(t)
             adj[t].append(s)
             if rtype in ("amends", "supplements", "guides", "supersedes"):
-                amend_guide_adj[s].append(t)
-                amend_guide_adj[t].append(s)
+                amend_guide_adj[s].add(t)
+                amend_guide_adj[t].add(s)
 
     provs_by_doc: dict[str, list[dict]] = defaultdict(list)
     eff_provs_by_doc: dict[str, list[tuple[str, str]]] = defaultdict(list)
@@ -226,11 +226,11 @@ def main() -> None:
             for did, _ in ranked[:5]:
                 if did not in top_docs:
                     top_docs.append(did)
-                if len(top_docs) >= 2:
+                if len(top_docs) >= 3:
                     break
             nb_cands = []
             for did in top_docs:
-                for nb_doc in amend_guide_adj.get(did, [])[:3]:
+                for nb_doc in amend_guide_adj.get(did, set()):
                     for p in provs_by_doc.get(nb_doc, []):
                         blob = norm_vi(f"{p.get('label','')} {p.get('excerpt','')}")
                         sc = sum(1.0 for kw in kws if kw in blob)
@@ -240,11 +240,11 @@ def main() -> None:
                             if k not in ranked[:5] and k not in inject:
                                 nb_cands.append((sc, k))
             nb_cands.sort(key=lambda x: x[0], reverse=True)
-            for _, k in nb_cands[:2]:
+            for _, k in nb_cands[:3]:
                 if k not in inject:
                     inject.append(k)
         if inject:
-            ranked = ranked[:5] + inject[:4] + [k for k in ranked[5:] if k not in inject[:4]]
+            ranked = ranked[:5] + inject[:5] + [k for k in ranked[5:] if k not in inject[:5]]
         return ranked[:30]
 
     modes = {"hybrid": [], "graph": [], "combined": []}
