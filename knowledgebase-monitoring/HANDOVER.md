@@ -1,6 +1,6 @@
 # Bàn giao & Kiểm chứng — `knowledgebase-monitoring`
 
-Website chạy tại **máy cục bộ** (`http://localhost:5174`), **chưa đưa lên mạng công khai**. Dữ liệu thật **211 văn bản** lấy trực tiếp từ bản chụp kho tri thức (`reports/official211_graph_viewer/` & `reports/stage4_official211_report.json`).
+Website chạy tại **máy cục bộ** (`http://localhost:5174`), **chưa đưa lên mạng công khai**. Dữ liệu thật **211 văn bản** đọc trực tiếp từ kho chung **Supabase** qua đường phía máy chủ; các file tĩnh tối thiểu chỉ làm **dự phòng có gắn nhãn** khi kho chung không tới được.
 
 ## 1. Bảng kiểm chứng
 
@@ -25,8 +25,8 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 ## 3. Giới hạn còn lại
 
-1. **Chưa kết nối liên tục tới kho dữ liệu thật (Supabase):** nút **Nạp lại bản chụp** chỉ đọc lại file bản chụp tĩnh tại máy.
-2. **Tìm kiếm & cổng báo thiếu căn cứ:** đang ở mức kiểm tra khói trên `search_index.json` (5.880 điều khoản).
+1. **Nguồn dữ liệu trực tiếp (Supabase) & dự phòng:** trang đọc trực tiếp từ kho chung **Supabase** qua đường phía máy chủ (`vite.config.js`); 3 file tĩnh tối thiểu chỉ làm **dự phòng có gắn nhãn** khi kho chung không tới được. Toàn văn trong kho chung là **bản chuẩn hóa** (`normalized.txt`), còn **bản gốc thô** vẫn ở kho lưu trữ ngoài kho mã.
+2. **Tìm kiếm & cổng báo thiếu căn cứ:** đang ở mức kiểm tra khói trên `5.880` điều khoản tìm kiếm đọc trực tiếp từ kho chung Supabase.
 3. **12 kệ lớn nhất:** đang gắn nhãn chờ nhóm duyệt.
 4. **Khu chờ riêng:** 24 văn bản tồn đọng tách biệt hoàn toàn khỏi đồ thị chứng cứ và tìm kiếm.
 
