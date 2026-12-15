@@ -88,3 +88,11 @@ Mở trình duyệt tại `http://localhost:5174`.
 | :--- | :--- | :--- |
 | Đọc trực tiếp từ Supabase | `5/5` endpoint trả `X-KB-Data-Source: supabase` (`211` / `711` / `5.880` / `24` / `9.646` / `16748` `202.530` ký tự) | **Đạt** |
 | Lưu trữ, tham chiếu & bảo mật | `archive/official211-snapshot-evidence/` mở được file mẫu; `0` tham chiếu gãy; `0` rò rỉ key trong `dist/assets` | **Đạt** |
+
+## 10. Kiểm chứng cập nhật liên tục trực tiếp từ Supabase (`2026-12-15`)
+
+- **Trường thử an toàn:** `vbpl_backlog_queue.reason` của bản ghi `174351` (`14/VBHN-BCT`) trong khu chờ (tách biệt hoàn toàn khỏi nội dung pháp lý, tìm kiếm, trích dẫn và số đếm).
+- **Trước (`T1 = 2026-12-15 09:02:19.556+07:00`):** `reason = ""`; số đếm `211` (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn, `5.880` điều khoản tìm kiếm, `9.646` quan hệ, `24` tồn đọng; `X-KB-Data-Source: supabase`.
+- **Trong (`T2 = 09:02:19.556+07:00` → `T3 = 09:02:21.006+07:00`):** sửa tạm `reason = "[KIEM-TRA-LIVE 09:02:19]"`, tải lại `/data/backlog.json` không dựng lại/không sửa file tĩnh → thấy ngay giá trị thử sau **`1.451 ms`**.
+- **Sau:** khôi phục `reason = ""` trên Supabase, tải lại xác nhận trở về nguyên trạng và số đếm `211 / 10.118 / 711 / 5.880 / 9.646 / 24` không đổi.
+- **Giới hạn còn lại:** `HANDOVER.md` và kho mã vẫn giữ 3 file tĩnh tối thiểu làm dự phòng khi mất kết nối Supabase.
