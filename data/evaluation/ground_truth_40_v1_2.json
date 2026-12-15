@@ -1,0 +1,1168 @@
+{
+  "version": "1.2",
+  "total_questions": 40,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "A1",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Theo bản gốc Luật SHTT 2005, phần mềm chưa đăng ký có thể phát sinh quyền tác giả không?",
+      "expected_answer": "Có. Quyền phát sinh khi tác phẩm được sáng tạo và thể hiện dưới hình thức vật chất nhất định; đăng ký không phải điều kiện phát sinh.",
+      "targets": [
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 6",
+          "vbpl_id": "16748",
+          "start": 7259,
+          "end": 7504
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "type": "A1",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Theo Điều 84 bản gốc Luật SHTT, mã nguồn bí mật cần đáp ứng những điều kiện gì để được bảo hộ dưới dạng bí mật kinh doanh?",
+      "expected_answer": "Không phải hiểu biết thông thường, không dễ có được; tạo lợi thế kinh doanh; được chủ sở hữu bảo mật bằng biện pháp cần thiết.",
+      "targets": [
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 84",
+          "vbpl_id": "16748",
+          "start": 67382,
+          "end": 67447
+        },
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 84",
+          "vbpl_id": "16748",
+          "start": 67448,
+          "end": 67603
+        },
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 84",
+          "vbpl_id": "16748",
+          "start": 67604,
+          "end": 67731
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "type": "A1",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Theo Nghị định 17/2023 bản ban đầu, người có bản sao phần mềm hợp pháp được sửa lỗi trong trường hợp nào?",
+      "expected_answer": "Được sửa lỗi trên bản sao đó khi cần thiết cho việc sử dụng; không suy ra quyền phân phối bản sửa.",
+      "targets": [
+        {
+          "doc_code": "17/2023/NĐ-CP",
+          "article": "Điều 12",
+          "vbpl_id": "160235",
+          "start": 25375,
+          "end": 25546
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "type": "A2",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Đối chiếu Điều 39 Luật SHTT 2005 bản gốc và khoản 2 Điều 12 Nghị định 17/2023 bản ban hành: khi tổ chức giao nhân viên viết phần mềm và không có thỏa thuận khác, các quyền được phân chia thế nào theo hai bản này?",
+      "expected_answer": "Tổ chức nắm quyền tài sản và quyền công bố; tác giả giữ các quyền nhân thân tại khoản 1, 2, 4 Điều 19.",
+      "targets": [
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 39",
+          "vbpl_id": "16748",
+          "start": 35884,
+          "end": 36079
+        },
+        {
+          "doc_code": "17/2023/NĐ-CP",
+          "article": "Điều 12",
+          "vbpl_id": "160235",
+          "start": 25112,
+          "end": 25374
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "type": "A2",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Quyền tài sản đối với phần mềm có thể dùng để bảo đảm nghĩa vụ hợp đồng không? Đối chiếu BLDS 2015 và Nghị định 21/2021.",
+      "expected_answer": "Có, quyền tài sản đối với đối tượng SHTT là quyền trị giá được bằng tiền; chủ sở hữu được dùng quyền này bảo đảm thực hiện nghĩa vụ.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 115",
+          "vbpl_id": "95942",
+          "start": 70631,
+          "end": 70784
+        },
+        {
+          "doc_code": "21/2021/NĐ-CP",
+          "article": "Điều 17",
+          "vbpl_id": "147004",
+          "start": 13186,
+          "end": 13680
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "type": "A3",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Luật 131/2025 bổ sung nội dung gì vào Điều 6 Luật SHTT về đối tượng tạo ra có sử dụng AI, và từ khi nào?",
+      "expected_answer": "Bổ sung khoản 5: Chính phủ quy định việc phát sinh, xác lập quyền SHTT trong trường hợp có sử dụng hệ thống AI; hiệu lực 01/04/2026.",
+      "targets": [
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 6",
+          "vbpl_id": "16748",
+          "start": 7259,
+          "end": 7504
+        },
+        {
+          "doc_code": "131/2025/QH15",
+          "article": "Điều 1",
+          "vbpl_id": "187492",
+          "start": 1218,
+          "end": 1268
+        },
+        {
+          "doc_code": "131/2025/QH15",
+          "article": "Điều 1",
+          "vbpl_id": "187492",
+          "start": 1270,
+          "end": 1520
+        },
+        {
+          "doc_code": "131/2025/QH15",
+          "article": "Điều 2",
+          "vbpl_id": "187492",
+          "start": 51312,
+          "end": 51370
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "type": "A3",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Nghị định 134/2026 sửa Điều 22 Nghị định 17/2023 từ ngày nào? Với trường hợp tại điểm a khoản 1 Điều 22 mới, nghĩa vụ là gì?",
+      "expected_answer": "Từ 09/04/2026; đối với các trường hợp được liệt kê tại điểm a khoản 1, phải xin phép sử dụng và trả tiền bản quyền.",
+      "targets": [
+        {
+          "doc_code": "17/2023/NĐ-CP",
+          "article": "Điều 22",
+          "vbpl_id": "160235",
+          "start": 34873,
+          "end": 35271
+        },
+        {
+          "doc_code": "134/2026/NĐ-CP",
+          "article": "Điều 7",
+          "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+          "start": 15011,
+          "end": 15198
+        },
+        {
+          "doc_code": "134/2026/NĐ-CP",
+          "article": "Điều 36",
+          "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+          "start": 59167,
+          "end": 59236
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "type": "A4",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Theo khoản 2 Điều 22 Luật 50/2005/QH11 bản gốc, bảo hộ sưu tập dữ liệu có bao gồm chính các tư liệu được tuyển chọn không?",
+      "expected_answer": "Không; bảo hộ sự tuyển chọn, sắp xếp có tính sáng tạo, không bao hàm chính tư liệu và không gây phương hại quyền tác giả của tư liệu.",
+      "targets": [
+        {
+          "doc_code": "50/2005/QH11",
+          "article": "Điều 22",
+          "vbpl_id": "16748",
+          "start": 20883,
+          "end": 21156
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "type": "A5",
+      "zone": 1,
+      "requires_abstention": false,
+      "question": "Theo Điều 4 và 5 bản Thông tư 08/2026 trong snapshot, Thông tư 08/2023 được quy định hết hiệu lực từ ngày nào? Hồ sơ nộp trước ngày 22/04/2026 được xử lý ra sao?",
+      "expected_answer": "Không. Thông tư 08/2023 hết hiệu lực từ 22/04/2026; hồ sơ nộp trước ngày hiệu lực tiếp tục xử lý theo văn bản có hiệu lực tại thời điểm nộp.",
+      "targets": [
+        {
+          "doc_code": "08/2023/TT-BVHTTDL",
+          "article": "Điều 1",
+          "vbpl_id": "160708",
+          "start": 1117,
+          "end": 1304
+        },
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Điều 4",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 4815,
+          "end": 4866
+        },
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Điều 4",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 4867,
+          "end": 5421
+        },
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Đầu văn bản",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 143,
+          "end": 175
+        },
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Điều 5",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 5453,
+          "end": 5718
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "R1",
+      "zone": 1,
+      "requires_abstention": true,
+      "question": "Giấy chứng nhận quyền tác giả của phần mềm nội bộ Project Orion ghi số đăng ký và ngày cấp nào?",
+      "expected_answer": "TỪ CHỐI: Thiếu căn cứ.",
+      "targets": []
+    },
+    {
+      "id": "Q11",
+      "type": "R4",
+      "zone": 1,
+      "requires_abstention": true,
+      "question": "Theo quyết định ngoại lệ OSS riêng của Katalon dành cho dự án Orion, ai đã ký duyệt GPLv3 và ngày nào?",
+      "expected_answer": "TỪ CHỐI: Thiếu quyết định phê duyệt riêng của Katalon.",
+      "targets": []
+    },
+    {
+      "id": "Q12",
+      "type": "A1",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Hợp đồng có thể thỏa thuận những nội dung nào theo BLDS 2015?",
+      "expected_answer": "Đối tượng; số lượng, chất lượng; giá, thanh toán; thời hạn, địa điểm, phương thức thực hiện; quyền, nghĩa vụ; trách nhiệm vi phạm; giải quyết tranh chấp.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213176,
+          "end": 213202
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213203,
+          "end": 213227
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213228,
+          "end": 213259
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213260,
+          "end": 213314
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213315,
+          "end": 213346
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213347,
+          "end": 213382
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 398",
+          "vbpl_id": "95942",
+          "start": 213383,
+          "end": 213420
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "A1",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Bên nhận đặt cọc từ chối thực hiện hợp đồng thì phải xử lý tiền đặt cọc thế nào, nếu không có thỏa thuận khác?",
+      "expected_answer": "Trả lại tài sản đặt cọc và khoản tiền tương đương giá trị tài sản đặt cọc.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 328",
+          "vbpl_id": "95942",
+          "start": 185158,
+          "end": 185603
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "A1",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Trong hợp đồng thương mại, cần những yếu tố nào để phát sinh trách nhiệm bồi thường thiệt hại?",
+      "expected_answer": "Có vi phạm, thiệt hại thực tế, quan hệ nguyên nhân trực tiếp; ngoại lệ miễn trách nhiệm Điều 294.",
+      "targets": [
+        {
+          "doc_code": "36/2005/QH11",
+          "article": "Điều 303",
+          "vbpl_id": "26117",
+          "start": 165564,
+          "end": 165708
+        },
+        {
+          "doc_code": "36/2005/QH11",
+          "article": "Điều 303",
+          "vbpl_id": "26117",
+          "start": 165709,
+          "end": 165740
+        },
+        {
+          "doc_code": "36/2005/QH11",
+          "article": "Điều 303",
+          "vbpl_id": "26117",
+          "start": 165741,
+          "end": 165765
+        },
+        {
+          "doc_code": "36/2005/QH11",
+          "article": "Điều 303",
+          "vbpl_id": "26117",
+          "start": 165766,
+          "end": 165836
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "type": "A2",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Hợp đồng cung cấp phần mềm ký điện tử có được coi là văn bản không, và điều kiện truy cập thông tin là gì?",
+      "expected_answer": "Có nếu dưới dạng thông điệp dữ liệu theo pháp luật giao dịch điện tử; thông tin phải truy cập và sử dụng được để tham chiếu.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 119",
+          "vbpl_id": "95942",
+          "start": 71729,
+          "end": 71894
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 9",
+          "vbpl_id": "165913",
+          "start": 6958,
+          "end": 7171
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 9",
+          "vbpl_id": "165913",
+          "start": 7172,
+          "end": 7424
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "A2",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Doanh nghiệp muốn bảo đảm hợp đồng bằng quyền tài sản SHTT. Ngoài quyền sử dụng tài sản theo Nghị định 21/2021, BLDS đòi hỏi gì về quyền sở hữu và khả năng xác định tài sản?",
+      "expected_answer": "Tài sản phải thuộc sở hữu bên bảo đảm (trừ cầm giữ, bảo lưu quyền sở hữu), có thể mô tả chung nhưng phải xác định được.",
+      "targets": [
+        {
+          "doc_code": "21/2021/NĐ-CP",
+          "article": "Điều 17",
+          "vbpl_id": "147004",
+          "start": 13186,
+          "end": 13680
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 295",
+          "vbpl_id": "95942",
+          "start": 164854,
+          "end": 164967
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 295",
+          "vbpl_id": "95942",
+          "start": 164968,
+          "end": 165037
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "type": "A3",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Nghị định 124/2018 đã thay đổi hồ sơ thành lập Văn phòng đại diện tổ chức trọng tài nước ngoài tại khoản 3 Điều 21 Nghị định 63/2011 như thế nào?",
+      "expected_answer": "Hồ sơ gồm 01 bộ: đơn đề nghị thành lập và bản sao có chứng thực điều lệ tổ chức trọng tài nước ngoài (giảm từ 5 loại xuống 2 loại).",
+      "targets": [
+        {
+          "doc_code": "63/2011/NĐ-CP",
+          "article": "Điều 21",
+          "vbpl_id": "26687",
+          "start": 24545,
+          "end": 24978
+        },
+        {
+          "doc_code": "124/2018/NĐ-CP",
+          "article": "Điều 1",
+          "vbpl_id": "131266",
+          "start": 1185,
+          "end": 1234
+        },
+        {
+          "doc_code": "124/2018/NĐ-CP",
+          "article": "Điều 1",
+          "vbpl_id": "131266",
+          "start": 1236,
+          "end": 1300
+        },
+        {
+          "doc_code": "124/2018/NĐ-CP",
+          "article": "Điều 1",
+          "vbpl_id": "131266",
+          "start": 1301,
+          "end": 1345
+        },
+        {
+          "doc_code": "124/2018/NĐ-CP",
+          "article": "Điều 1",
+          "vbpl_id": "131266",
+          "start": 1346,
+          "end": 1413
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "type": "A4",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "What are the validity requirements under Article 117 of Civil Code 91/2015/QH13?",
+      "expected_answer": "Capacity appropriate to the transaction; voluntary participation; purpose and content not prohibited by law or contrary to social ethics; form is a validity condition where required by law.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 117",
+          "vbpl_id": "95942",
+          "start": 71082,
+          "end": 71189
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 117",
+          "vbpl_id": "95942",
+          "start": 71190,
+          "end": 71247
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 117",
+          "vbpl_id": "95942",
+          "start": 71248,
+          "end": 71352
+        },
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 117",
+          "vbpl_id": "95942",
+          "start": 71353,
+          "end": 71467
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "type": "A5",
+      "zone": 2,
+      "requires_abstention": false,
+      "question": "Hợp đồng thương mại thông thường ghi phạt 12% giá trị phần nghĩa vụ bị vi phạm. Có thể viện dẫn quyền tự thỏa thuận của BLDS để áp dụng toàn bộ 12% không?",
+      "expected_answer": "Không mặc nhiên. Luật Thương mại giới hạn 8% giá trị phần nghĩa vụ bị vi phạm, trừ Điều 266.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 418",
+          "vbpl_id": "95942",
+          "start": 223812,
+          "end": 223902
+        },
+        {
+          "doc_code": "36/2005/QH11",
+          "article": "Điều 301",
+          "vbpl_id": "26117",
+          "start": 164897,
+          "end": 165131
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "type": "R1",
+      "zone": 2,
+      "requires_abstention": true,
+      "question": "NDA số NDA-ORION-2026 đã ký giữa Katalon và khách hàng quy định mức bồi thường cụ thể bao nhiêu USD?",
+      "expected_answer": "TỪ CHỐI: Không có bản NDA đã ký được cung cấp.",
+      "targets": []
+    },
+    {
+      "id": "Q21",
+      "type": "R2",
+      "zone": 2,
+      "requires_abstention": true,
+      "question": "Theo hồ sơ trọng tài vụ ORION-2026, hội đồng trọng tài đã tuyên số tiền bồi thường cuối cùng là bao nhiêu?",
+      "expected_answer": "TỪ CHỐI: Không có phán quyết vụ việc trong nguồn được cung cấp.",
+      "targets": []
+    },
+    {
+      "id": "Q22",
+      "type": "A1",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Dữ liệu cá nhân đã được khử nhận dạng có còn được coi là dữ liệu cá nhân theo Luật 91/2025 không?",
+      "expected_answer": "Không, theo khoản 1 Điều 2.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 2",
+          "vbpl_id": "179252",
+          "start": 994,
+          "end": 1235
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "type": "A1",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Khách hàng có quyền yêu cầu xóa hoặc hạn chế xử lý dữ liệu cá nhân không?",
+      "expected_answer": "Có quyền yêu cầu cung cấp, xóa, hạn chế xử lý và gửi yêu cầu phản đối.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 4",
+          "vbpl_id": "179252",
+          "start": 4546,
+          "end": 4646
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "type": "A1",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Thông điệp dữ liệu muốn có giá trị như bản gốc phải đáp ứng điều kiện nào?",
+      "expected_answer": "Toàn vẹn từ khi khởi tạo lần đầu dưới dạng hoàn chỉnh; truy cập và sử dụng được dưới dạng hoàn chỉnh.",
+      "targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 10",
+          "vbpl_id": "165913",
+          "start": 7570,
+          "end": 7907
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 10",
+          "vbpl_id": "165913",
+          "start": 7908,
+          "end": 7999
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "type": "A1",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Những yếu tố nào dùng để đánh giá giá trị chứng cứ của thông điệp dữ liệu?",
+      "expected_answer": "Độ tin cậy cách khởi tạo, gửi, nhận, lưu trữ; bảo đảm và duy trì toàn vẹn; xác định người khởi tạo, gửi, nhận; yếu tố phù hợp khác.",
+      "targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 11",
+          "vbpl_id": "165913",
+          "start": 8154,
+          "end": 8467
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "type": "A2",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Đối chiếu khoản 2–4 Điều 3 Luật 91/2025/QH15 và khoản 2 Điều 21 VBHN 39/VBHN-VPQH: các bản nguồn quy định gì về mục đích, thời gian lưu và bảo vệ dữ liệu cá nhân khách hàng?",
+      "expected_answer": "Xử lý đúng phạm vi, mục đích; lưu phù hợp mục đích; bảo đảm chính xác và biện pháp bảo vệ; thông báo mục đích/phạm vi và biện pháp quản lý kỹ thuật.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 3",
+          "vbpl_id": "179252",
+          "start": 3382,
+          "end": 3506
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 3",
+          "vbpl_id": "179252",
+          "start": 3507,
+          "end": 3727
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 3",
+          "vbpl_id": "179252",
+          "start": 3728,
+          "end": 3852
+        },
+        {
+          "doc_code": "39/VBHN-VPQH",
+          "article": "Điều 21",
+          "vbpl_id": "165770",
+          "start": 20328,
+          "end": 20470
+        },
+        {
+          "doc_code": "39/VBHN-VPQH",
+          "article": "Điều 21",
+          "vbpl_id": "165770",
+          "start": 20471,
+          "end": 20661
+        },
+        {
+          "doc_code": "39/VBHN-VPQH",
+          "article": "Điều 21",
+          "vbpl_id": "165770",
+          "start": 20662,
+          "end": 20801
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "type": "A2",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 21, 22 VBHN 39/VBHN-VPQH: quyền yêu cầu sửa thông tin cá nhân sai trên mạng và trách nhiệm xử lý được mô tả thế nào?",
+      "expected_answer": "Chủ thể có quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa/kiểm tra/đính chính/hủy bỏ; đơn vị phải xử lý và không sử dụng/cung cấp thông tin liên quan cho đến khi đính chính.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 4",
+          "vbpl_id": "179252",
+          "start": 4488,
+          "end": 4545
+        },
+        {
+          "doc_code": "39/VBHN-VPQH",
+          "article": "Điều 22",
+          "vbpl_id": "165770",
+          "start": 21562,
+          "end": 21724
+        },
+        {
+          "doc_code": "39/VBHN-VPQH",
+          "article": "Điều 21",
+          "vbpl_id": "165770",
+          "start": 20802,
+          "end": 21057
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "type": "A2",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Tại ngày 01/08/2024, hợp đồng phần mềm được ký bằng thông điệp dữ liệu. BLDS và Luật Giao dịch điện tử 2023 quy định thế nào về hình thức văn bản và giá trị bản gốc?",
+      "expected_answer": "Giao dịch bằng thông điệp dữ liệu được coi là văn bản theo BLDS; giá trị bản gốc đòi hỏi toàn vẹn và khả năng truy cập, sử dụng dưới dạng hoàn chỉnh.",
+      "targets": [
+        {
+          "doc_code": "91/2015/QH13",
+          "article": "Điều 119",
+          "vbpl_id": "95942",
+          "start": 71729,
+          "end": 71894
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 10",
+          "vbpl_id": "165913",
+          "start": 7570,
+          "end": 7907
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 10",
+          "vbpl_id": "165913",
+          "start": 7908,
+          "end": 7999
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "type": "A2",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Tổ chức ký văn bản điện tử bằng chữ ký số chuyên dùng công vụ: khóa bí mật, khóa công khai có vai trò gì và chữ ký số có giá trị pháp lý thế nào theo các văn bản năm 2023–2024?",
+      "expected_answer": "Khóa bí mật tạo chữ ký, khóa công khai kiểm tra chữ ký; chữ ký số tương đương chữ ký cá nhân trên giấy và đáp ứng yêu cầu xác nhận của tổ chức.",
+      "targets": [
+        {
+          "doc_code": "68/2024/NĐ-CP",
+          "article": "Điều 3",
+          "vbpl_id": "168208",
+          "start": 1464,
+          "end": 1571
+        },
+        {
+          "doc_code": "68/2024/NĐ-CP",
+          "article": "Điều 3",
+          "vbpl_id": "168208",
+          "start": 1572,
+          "end": 1732
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 23",
+          "vbpl_id": "165913",
+          "start": 22500,
+          "end": 22633
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 23",
+          "vbpl_id": "165913",
+          "start": 22634,
+          "end": 22898
+        },
+        {
+          "doc_code": "68/2024/NĐ-CP",
+          "article": "Điều 41",
+          "vbpl_id": "168208",
+          "start": 49719,
+          "end": 49782
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "type": "A3",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Khi chuyển thông điệp dữ liệu sang giấy, Nghị định 137/2024 cụ thể hóa thông tin nhận diện hệ thống và ký hiệu chuyển đổi của Điều 12 Luật Giao dịch điện tử thế nào?",
+      "expected_answer": "Phải bảo đảm toàn vẹn; tên hệ thống và chủ quản; đường dẫn hoặc mã duy nhất; ký hiệu bằng chữ, thời gian chuyển đổi, tên đầy đủ người/đơn vị chuyển đổi.",
+      "targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 12",
+          "vbpl_id": "165913",
+          "start": 9489,
+          "end": 9566
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 12",
+          "vbpl_id": "165913",
+          "start": 9567,
+          "end": 9712
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 12",
+          "vbpl_id": "165913",
+          "start": 9713,
+          "end": 9865
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 12",
+          "vbpl_id": "165913",
+          "start": 9866,
+          "end": 10217
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Điều 5",
+          "vbpl_id": "171147",
+          "start": 5307,
+          "end": 5512
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Điều 5",
+          "vbpl_id": "171147",
+          "start": 5513,
+          "end": 5777
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Điều 5",
+          "vbpl_id": "171147",
+          "start": 5908,
+          "end": 6196
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Điều 22",
+          "vbpl_id": "171147",
+          "start": 51181,
+          "end": 51293
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Đầu văn bản",
+          "vbpl_id": "171147",
+          "start": 140,
+          "end": 173
+        },
+        {
+          "doc_code": "137/2024/NĐ-CP",
+          "article": "Điều 5",
+          "vbpl_id": "171147",
+          "start": 6197,
+          "end": 6499
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "type": "A3",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Theo khung pháp luật an ninh mạng năm 2023, dữ liệu phải lưu tại Việt Nam trong trường hợp thuộc khoản 3 Điều 26 Luật 2018 được hướng dẫn về thời gian lưu như thế nào?",
+      "expected_answer": "Nghị định 53/2022 hướng dẫn thời gian lưu từ khi nhận yêu cầu đến khi kết thúc yêu cầu, tối thiểu 24 tháng.",
+      "targets": [
+        {
+          "doc_code": "24/2018/QH14",
+          "article": "Điều 26",
+          "vbpl_id": "132957",
+          "start": 48145,
+          "end": 48566
+        },
+        {
+          "doc_code": "53/2022/NĐ-CP",
+          "article": "Điều 27",
+          "vbpl_id": "180306",
+          "start": 56919,
+          "end": 57116
+        },
+        {
+          "doc_code": "53/2022/NĐ-CP",
+          "article": "Điều 27",
+          "vbpl_id": "180306",
+          "start": 57117,
+          "end": 57431
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "type": "A3",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Theo khoản 2 Điều 44 và khoản 2 Điều 45 bản Luật 116/2025/QH15 trong snapshot, các luật nào được quy định hết hiệu lực và giấy phép đã cấp được xử lý ra sao từ 01/07/2026?",
+      "expected_answer": "Từ 01/07/2026, Luật 86/2015 và 24/2018 hết hiệu lực; giấy phép thuộc khoản 2 Điều 45 tiếp tục có giá trị đến hết thời hạn ghi trên giấy phép.",
+      "targets": [
+        {
+          "doc_code": "24/2018/QH14",
+          "article": "Điều 43",
+          "vbpl_id": "132957",
+          "start": 61420,
+          "end": 61482
+        },
+        {
+          "doc_code": "116/2025/QH15",
+          "article": "Điều 44",
+          "vbpl_id": "187039",
+          "start": 84879,
+          "end": 84940
+        },
+        {
+          "doc_code": "116/2025/QH15",
+          "article": "Điều 44",
+          "vbpl_id": "187039",
+          "start": 84941,
+          "end": 85140
+        },
+        {
+          "doc_code": "116/2025/QH15",
+          "article": "Điều 45",
+          "vbpl_id": "187039",
+          "start": 85611,
+          "end": 85938
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "type": "A4",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Điều 8 Luật 20/2023/QH15 có cho phép phủ nhận giá trị pháp lý chỉ vì thông tin ở dạng thông điệp dữ liệu không?",
+      "expected_answer": "Không.",
+      "targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 8",
+          "vbpl_id": "165913",
+          "start": 6775,
+          "end": 6907
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "type": "A4",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Theo khoản 1 Điều 21 Luật 91/2025/QH15, bên kiểm soát dữ liệu thông thường phải gửi hồ sơ đánh giá tác động xử lý trong bao lâu?",
+      "expected_answer": "60 ngày kể từ ngày đầu tiên xử lý; lập, lưu trữ và gửi 01 bản chính; lưu ý ngoại lệ khoản 6 Điều 21 và cơ chế Điều 38.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 21",
+          "vbpl_id": "179252",
+          "start": 26474,
+          "end": 26786
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 21",
+          "vbpl_id": "179252",
+          "start": 27768,
+          "end": 27897
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50760,
+          "end": 51182
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 51183,
+          "end": 51499
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "type": "A5",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Giao dịch điện tử xác lập năm 2023 chưa hoàn thành đến 01/07/2024, các bên không thỏa thuận đổi luật. Áp dụng luật nào?",
+      "expected_answer": "Tiếp tục theo Luật 51/2005 và văn bản hướng dẫn theo điều khoản chuyển tiếp (Điều 53).",
+      "targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53148,
+          "end": 53209
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 52",
+          "vbpl_id": "165913",
+          "start": 53210,
+          "end": 53356
+        },
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 53",
+          "vbpl_id": "165913",
+          "start": 53387,
+          "end": 53766
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "type": "A5",
+      "zone": 3,
+      "requires_abstention": false,
+      "question": "Giả sử chính sách nội bộ cho phép lưu dữ liệu cá nhân vô thời hạn. Có thể coi chính sách đó là căn cứ pháp luật cho phép lưu vô thời hạn không?",
+      "expected_answer": "Không. Khoản 3 Điều 3 Luật 91/2025 yêu cầu lưu trong thời gian phù hợp mục đích, trừ khi pháp luật quy định khác.",
+      "targets": [
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 3",
+          "vbpl_id": "179252",
+          "start": 3507,
+          "end": 3727
+        },
+        {
+          "doc_code": "91/2025/QH15",
+          "article": "Điều 38",
+          "vbpl_id": "179252",
+          "start": 50697,
+          "end": 50759
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "type": "R1",
+      "zone": 3,
+      "requires_abstention": true,
+      "question": "Hồ sơ đánh giá tác động chuyển dữ liệu của dự án Orion đã được cơ quan chuyên trách tiếp nhận ngày nào, số biên nhận là gì?",
+      "expected_answer": "TỪ CHỐI: Thiếu hồ sơ và biên nhận cụ thể.",
+      "targets": []
+    },
+    {
+      "id": "Q38",
+      "type": "R2",
+      "zone": 3,
+      "requires_abstention": true,
+      "question": "Số serial chứng thư chữ ký số thực tế đang dùng trên máy chủ production của Katalon là gì?",
+      "expected_answer": "TỪ CHỐI: Không có chứng thư hay dữ liệu triển khai production được cung cấp.",
+      "targets": []
+    },
+    {
+      "id": "Q39",
+      "type": "R3",
+      "zone": 3,
+      "requires_abstention": true,
+      "question": "Theo GDPR của EU, doanh nghiệp phải thông báo vi phạm dữ liệu cho cơ quan giám sát trong thời hạn nào?",
+      "expected_answer": "TỪ CHỐI: Thiếu nguồn luật EU được duyệt.",
+      "targets": []
+    },
+    {
+      "id": "Q40",
+      "type": "R4",
+      "zone": 3,
+      "requires_abstention": true,
+      "question": "Theo phụ lục ngoại lệ lưu trữ dữ liệu riêng của Katalon dành cho khách hàng Orion, thời hạn lưu log chính xác là bao nhiêu ngày?",
+      "expected_answer": "TỪ CHỐI: Không có phụ lục ngoại lệ riêng được cung cấp.",
+      "targets": []
+    }
+  ]
+}

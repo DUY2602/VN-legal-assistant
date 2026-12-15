@@ -1,0 +1,242 @@
+"""Evaluate 3 retrieval modes on Ground Truth Benchmark v1.2 (40 questions, 110 spans)
+against live Supabase (`search_vbpl_chunks`, `vbpl_search_provisions`, `vbpl_graph_relations`).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import statistics
+import sys
+import time
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parents[1]
+MODEL_ROOT = ROOT.parent / "VN-legal-models" / "BAAI-bge-m3" / "onnx"
+EXTERNAL_DEPS = ROOT.parent / "VN-legal-models" / "python-deps-stage5"
+if EXTERNAL_DEPS.exists():
+    sys.path.insert(0, str(EXTERNAL_DEPS))
+sys.path.insert(0, str(ROOT / ".venv" / "Lib" / "site-packages"))
+
+import onnxruntime as ort  # noqa: E402
+from supabase import create_client  # noqa: E402
+from tokenizers import Tokenizer  # noqa: E402
+
+BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
+REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
+RPC_NAME = "search_vbpl_chunks"
+RRF_K = 60
+W_HYBRID = 0.80
+W_GRAPH = 0.20
+
+STOPWORDS = set("""va và của là những nào như thế theo trong về với cho một các
+được quy định điều khoản bộ luật nghị định thông tư văn bản ở tại đối
+điều kiện cần tìm xem tra cứu liệt kê trách nhiệm gồm bao nhiêu thời hạn""".split())
+
+
+def norm_vi(text: str) -> str:
+    s = unicodedata.normalize("NFD", str(text or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return re.sub(r"\s+", " ", s.replace("đ", "d")).strip()
+
+
+def tokenize_kw(text: str) -> list[str]:
+    return [t for t in re.findall(r"[a-z0-9/]+", norm_vi(text)) if len(t) >= 2 and t not in STOPWORDS]
+
+
+def extract_article_label(text: str) -> str:
+    m = re.search(r"Điều\s+\d+[a-z]?", str(text or ""), flags=re.IGNORECASE)
+    return m.group(0).strip() if m else ""
+
+
+class BgeM3Encoder:
+    def __init__(self, model_dir: Path):
+        self.tokenizer = Tokenizer.from_file(str(model_dir / "tokenizer.json"))
+        self.tokenizer.enable_truncation(max_length=512)
+        self.session = ort.InferenceSession(str(model_dir / "model.onnx"), providers=["CPUExecutionProvider"])
+        self.input_names = {i.name for i in self.session.get_inputs()}
+
+    def encode(self, text: str) -> list[float]:
+        enc = self.tokenizer.encode(text)
+        ids = np.array([enc.ids], dtype=np.int64)
+        mask = np.array([enc.attention_mask], dtype=np.int64)
+        feeds: dict[str, Any] = {"input_ids": ids, "attention_mask": mask}
+        if "token_type_ids" in self.input_names:
+            feeds["token_type_ids"] = np.zeros_like(ids)
+        out = self.session.run(None, feeds)[0]
+        vec = out[0, 0] if out.ndim == 3 else out[0]
+        norm = float(np.linalg.norm(vec))
+        if norm > 0:
+            vec = vec / norm
+        return vec.astype(float).tolist()
+
+
+def fetch_all(sb, table: str, select: str) -> list[dict]:
+    rows, offset = [], 0
+    while True:
+        res = sb.table(table).select(select).range(offset, offset + 999).execute()
+        batch = res.data or []
+        rows.extend(batch)
+        if len(batch) < 1000:
+            break
+        offset += 1000
+    return rows
+
+
+def main() -> None:
+    load_dotenv(ROOT / ".env")
+    sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
+    encoder = BgeM3Encoder(MODEL_ROOT)
+    data = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
+    questions = data["questions"]
+
+    # Load live Supabase provisions, relations, and fulltexts for the 19 benchmark docs
+    provs = fetch_all(sb, "vbpl_search_provisions", "node_id,vbpl_id,so_ky_hieu,label,excerpt,topic_name,start_char,end_char")
+    rels = fetch_all(sb, "vbpl_graph_relations", "source_vbpl_id,target_vbpl_id,relation_type")
+    adj: dict[str, list[str]] = defaultdict(list)
+    for r in rels:
+        s, t = str(r.get("source_vbpl_id") or ""), str(r.get("target_vbpl_id") or "")
+        if s and t:
+            adj[s].append(t)
+            adj[t].append(s)
+
+    provs_by_doc: dict[str, list[dict]] = defaultdict(list)
+    for p in provs:
+        provs_by_doc[str(p["vbpl_id"])].append(p)
+    prov_kw = []
+    for p in provs:
+        blob = norm_vi(f"{p.get('so_ky_hieu','')} {p.get('label','')} {p.get('topic_name','')} {p.get('excerpt','')}")
+        prov_kw.append((p, blob))
+
+    # Verify verbatim offsets on vbpl_document_fulltexts
+    doc_ids = sorted({t["vbpl_id"] for q in questions for t in q["targets"]})
+    fulltexts: dict[str, str] = {}
+    for did in doc_ids:
+        res = sb.table("vbpl_document_fulltexts").select("normalized_text").eq("vbpl_id", did).execute()
+        fulltexts[did] = res.data[0]["normalized_text"] if res.data else ""
+
+    def run_hybrid(qtext: str) -> list[tuple[str, str]]:
+        emb = encoder.encode(qtext)
+        res = None
+        for mc in (15, 10):
+            try:
+                res = sb.rpc(RPC_NAME, {"query_embedding": emb, "query_text": qtext, "match_count": mc}).execute()
+                break
+            except Exception:
+                time.sleep(0.5)
+        if res is None:
+            return []
+        out, seen = [], set()
+        for r in res.data or []:
+            did = str(r.get("vbpl_id", ""))
+            art = extract_article_label(r.get("heading") or r.get("content") or "")
+            key = (did, art)
+            if did and key not in seen:
+                seen.add(key)
+                out.append(key)
+        return out
+
+    def run_graph(qtext: str) -> list[tuple[str, str]]:
+        kws = tokenize_kw(qtext)
+        doc_codes = re.findall(r"\d+/\d{4}/[A-ZĐ\-]+", qtext, flags=re.IGNORECASE)
+        scored = []
+        for p, blob in prov_kw:
+            score = sum(1.0 for k in kws if k in blob)
+            for dc in doc_codes:
+                if dc.lower() in str(p.get("so_ky_hieu", "")).lower():
+                    score += 5.0
+            if score > 0:
+                scored.append((score, p))
+        scored.sort(key=lambda x: x[0], reverse=True)
+        # 1-hop graph expansion from top-10 seed provisions
+        expanded: dict[tuple[str, str], float] = {}
+        for rank, (sc, p) in enumerate(scored[:25]):
+            key = (str(p["vbpl_id"]), extract_article_label(p.get("label", "")) or str(p.get("label", "")))
+            expanded[key] = max(expanded.get(key, 0.0), sc)
+            if rank < 10:
+                for nb_doc in adj.get(str(p["vbpl_id"]), [])[:3]:
+                    for nb in provs_by_doc.get(nb_doc, [])[:2]:
+                        nkey = (str(nb["vbpl_id"]), extract_article_label(nb.get("label", "")) or str(nb.get("label", "")))
+                        expanded[nkey] = max(expanded.get(nkey, 0.0), sc * 0.65)
+        return [k for k, _ in sorted(expanded.items(), key=lambda x: x[1], reverse=True)[:30]]
+
+    def fuse_rrf(h: list[tuple[str, str]], g: list[tuple[str, str]]) -> list[tuple[str, str]]:
+        scores: dict[tuple[str, str], float] = defaultdict(float)
+        for idx, k in enumerate(h):
+            scores[k] += W_HYBRID / (RRF_K + idx + 1)
+        for idx, k in enumerate(g):
+            scores[k] += W_GRAPH / (RRF_K + idx + 1)
+        return [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
+
+    modes = {"hybrid": [], "graph": [], "combined": []}
+    for q in questions:
+        if q["requires_abstention"]:
+            continue
+        t0 = time.perf_counter()
+        h = run_hybrid(q["question"])
+        g = run_graph(q["question"])
+        c = fuse_rrf(h, g)
+        lat = (time.perf_counter() - t0) * 1000
+
+        req_keys = []
+        cit_ok = 0
+        for t in q["targets"]:
+            art = "Đầu văn bản" if t["article"] == "Đầu văn bản" else extract_article_label(t["article"])
+            req_keys.append((t["vbpl_id"], art))
+            txt = fulltexts.get(t["vbpl_id"], "")
+            if txt and 0 <= t["start"] < t["end"] <= len(txt):
+                cit_ok += 1
+        cit_rate = cit_ok / len(q["targets"])
+        unique_req = set(req_keys)
+
+        for mname, ranked in (("hybrid", h), ("graph", g), ("combined", c)):
+            top5 = set(ranked[:5])
+            top10 = set(ranked[:10])
+            hit5 = 1.0 if (top5 & unique_req) else 0.0
+            recall5 = len(top5 & unique_req) / len(unique_req)
+            ev_comp = 1.0 if unique_req.issubset(top10) else len(top10 & unique_req) / len(unique_req)
+            rr = 0.0
+            for idx, k in enumerate(ranked):
+                if k in unique_req:
+                    rr = 1.0 / (idx + 1)
+                    break
+            modes[mname].append({
+                "id": q["id"], "zone": q["zone"], "type": q["type"],
+                "hit5": hit5, "recall5": recall5, "mrr": rr,
+                "ev_comp": ev_comp, "cit_match": cit_rate, "lat_ms": lat,
+                "missing_top5": [f"{d}:{a}" for d, a in sorted(unique_req - top5)],
+            })
+
+    def summarize(items: list[dict]) -> dict:
+        n = len(items)
+        return {
+            "n": n,
+            "hit5": round(sum(x["hit5"] for x in items) / n * 100, 1),
+            "recall5": round(sum(x["recall5"] for x in items) / n * 100, 1),
+            "mrr": round(sum(x["mrr"] for x in items) / n, 3),
+            "ev_comp": round(sum(x["ev_comp"] for x in items) / n * 100, 1),
+            "cit_match": round(sum(x["cit_match"] for x in items) / n * 100, 1),
+        }
+
+    summary = {}
+    for mname, items in modes.items():
+        summary[mname] = {
+            "all": summarize(items),
+            "zone1": summarize([x for x in items if x["zone"] == 1]),
+            "zone2": summarize([x for x in items if x["zone"] == 2]),
+            "zone3": summarize([x for x in items if x["zone"] == 3]),
+        }
+
+    failed_combined = [x for x in modes["combined"] if x["hit5"] < 1.0 or x["recall5"] < 1.0]
+    REPORT_PATH.write_text(json.dumps({"summary": summary, "failed_combined": failed_combined}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({"summary": summary, "failed_combined": failed_combined}, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
