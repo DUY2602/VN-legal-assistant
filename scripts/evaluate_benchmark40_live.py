@@ -157,15 +157,17 @@ def main() -> None:
         res = None
         retries = 0
         timed_out = False
-        for attempt in range(2):
+        retry_delays = (0.5, 1.5, 3.0)
+        for attempt in range(len(retry_delays) + 1):
             try:
                 res = sb.rpc(RPC_NAME, {"query_embedding": emb, "query_text": qtext, "match_count": 15}).execute()
                 break
             except Exception:
-                retries += 1
-                if attempt == 1:
+                if attempt < len(retry_delays):
+                    retries += 1
+                    time.sleep(retry_delays[attempt])
+                else:
                     timed_out = True
-                time.sleep(0.5)
         if res is None:
             return [], retries, timed_out
         out, seen = [], set()
