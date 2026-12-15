@@ -103,3 +103,9 @@ Mở trình duyệt tại `http://localhost:5174`.
 - **Sửa lỗi hiển thị cây (`SystemTreeCanvas.jsx`):** bỏ giới hạn 10 lá điều, hiển thị toàn bộ điều theo đợt (`12` lá/đợt) kèm nút `‹ Trước / Tiếp ›`, tự động nhảy tới đợt chứa Điều đang chọn ở menu trái và giữ nguyên dáng cây thật, chuyển động, tìm kiếm, trích dẫn nội bộ, khu chờ 24 văn bản.
 - **Quét sau khi sửa:** `110/110` đoạn đạt trên cây (`0` thiếu lá, `0` sai offset, `0` thiếu dữ liệu) sau khi nạp bổ sung tăng dần `Điều 4` và `Điều 5` của `08/2026/TT-BVHTTDL` vào `vbpl_search_provisions` (`5.880 → 5.882` điều khoản tìm kiếm); số đếm giữ nguyên `211 / 711 / 24`.
 - **Ảnh chụp kiểm chứng:** `screenshots/tree_long_doc_fixed.png`.
+
+## 12. Tổng hợp chỉ số bộ 40 câu chuẩn v1.2 (`2026-12-15`)
+
+- **Báo cáo chi tiết:** `reports/benchmark40_summary_report.md` (bộ chuẩn `data/evaluation/ground_truth_40_v1_2.json`, bản ứng viên chờ duyệt độc lập, chưa gắn LLM).
+- **Truy xuất 32 câu (Combined 80/20, Graph 1-hop):** `Hit@5 = 71.9%` (Vùng 1/2/3: `55.6% / 62.5% / 86.7%`, còn cách mục tiêu 90% là `18.1` điểm %), `Recall@5 = 45.3%`, `MRR = 0.510`, `Evidence Comp. = 52.3%`, `Citation Match = 100.0%` (kiểm tra vị trí ký tự `[start, end)`). 9 câu trượt Top-5: `Q03, Q05, Q07 (timeout 57014), Q09, Q15, Q16, Q18, Q28, Q36`.
+- **Cổng báo thiếu căn cứ (40 câu):** mặc định `0.40` đạt từ chối đúng `5/8`, từ chối nhầm `4/32` (`82.5%`); đề xuất `0.45` đạt `6/8` (`75.0%`), từ chối nhầm `6/32` (`18.8%`, `80.0%`). Điểm cổng là tín hiệu bao phủ căn cứ, chưa phải xác suất hiệu chuẩn.
