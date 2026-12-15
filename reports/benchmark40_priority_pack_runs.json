@@ -1,0 +1,39 @@
+[
+  {
+    "run": 1,
+    "combined_all": {
+      "n": 32,
+      "hit5": 71.9,
+      "recall5": 46.1,
+      "mrr": 0.532,
+      "ev_comp": 65.9,
+      "cit_match": 100.0
+    },
+    "timeouts": [
+      "Q35"
+    ],
+    "retries": [
+      [
+        "Q35",
+        3
+      ],
+      [
+        "Q36",
+        1
+      ]
+    ]
+  },
+  {
+    "run": 2,
+    "combined_all": {
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.0,
+      "cit_match": 100.0
+    },
+    "timeouts": [],
+    "retries": []
+  }
+]
