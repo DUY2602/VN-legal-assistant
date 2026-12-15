@@ -29,6 +29,7 @@ from supabase import create_client  # noqa: E402
 from tokenizers import Tokenizer  # noqa: E402
 
 BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
+ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
 RPC_NAME = "search_vbpl_chunks"
 RRF_K = 60
@@ -102,6 +103,16 @@ def main() -> None:
     encoder = BgeM3Encoder(MODEL_ROOT)
     data = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
     questions = data["questions"]
+    abbr_entries = json.loads(ABBR_MAP_PATH.read_text(encoding="utf-8")).get("entries", []) if ABBR_MAP_PATH.exists() else []
+
+    def expand_query(qtext: str) -> str:
+        extras = []
+        ql = qtext.lower()
+        for e in abbr_entries:
+            sh = e["short"]
+            if re.search(r"(?<![A-Za-z0-9/])" + re.escape(sh.lower()) + r"(?![A-Za-z0-9/])", ql):
+                extras.append(e["expansion"])
+        return (qtext + " " + " ".join(extras)).strip() if extras else qtext
 
     # Load live Supabase provisions, relations, and fulltexts for the 19 benchmark docs
     provs = fetch_all(sb, "vbpl_search_provisions", "node_id,vbpl_id,so_ky_hieu,label,excerpt,topic_name,start_char,end_char")
@@ -205,8 +216,9 @@ def main() -> None:
         if q["requires_abstention"]:
             continue
         t0 = time.perf_counter()
-        h = run_hybrid(q["question"])
-        g = run_graph(q["question"])
+        eq = expand_query(q["question"])
+        h = run_hybrid(eq)
+        g = run_graph(eq)
         c = fuse_rrf(h, g, q["question"])
         lat = (time.perf_counter() - t0) * 1000
 
