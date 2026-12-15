@@ -1,0 +1,151 @@
+[
+  {
+    "run": 1,
+    "combined_all": {
+      "n": 32,
+      "hit5": 71.9,
+      "recall5": 46.1,
+      "mrr": 0.552,
+      "ev_comp": 66.7,
+      "cit_match": 100.0
+    },
+    "rescued_ev": [
+      {
+        "id": "Q22",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q23",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q24",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q25",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q26",
+        "before_ev": 0.33,
+        "after_ev": 0.67
+      },
+      {
+        "id": "Q27",
+        "before_ev": 0.5,
+        "after_ev": 0.75
+      },
+      {
+        "id": "Q29",
+        "before_ev": 0.67,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q30",
+        "before_ev": 0.25,
+        "after_ev": 0.5
+      },
+      {
+        "id": "Q33",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q34",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      }
+    ],
+    "regressed_ev": [
+      {
+        "id": "Q31",
+        "before_ev": 1.0,
+        "after_ev": 0.0
+      }
+    ],
+    "timeouts": [
+      "Q31"
+    ],
+    "retries": [
+      [
+        "Q31",
+        3
+      ],
+      [
+        "Q32",
+        2
+      ]
+    ]
+  },
+  {
+    "run": 2,
+    "combined_all": {
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.8,
+      "cit_match": 100.0
+    },
+    "rescued_ev": [
+      {
+        "id": "Q22",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q23",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q24",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q25",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q26",
+        "before_ev": 0.33,
+        "after_ev": 0.67
+      },
+      {
+        "id": "Q27",
+        "before_ev": 0.5,
+        "after_ev": 0.75
+      },
+      {
+        "id": "Q29",
+        "before_ev": 0.67,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q30",
+        "before_ev": 0.25,
+        "after_ev": 0.5
+      },
+      {
+        "id": "Q33",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      },
+      {
+        "id": "Q34",
+        "before_ev": 0.5,
+        "after_ev": 1.0
+      }
+    ],
+    "regressed_ev": [],
+    "timeouts": [],
+    "retries": []
+  }
+]

@@ -255,7 +255,7 @@ def main() -> None:
         eq = expand_query(q["question"])
         h, h_retries, h_timeout = run_hybrid(eq)
         g = run_graph(eq)
-        c = fuse_rrf(h, g, q["question"])
+        c = fuse_rrf(h, g, f"{q['question']} {q.get('time_scope', '')}")
         lat = (time.perf_counter() - t0) * 1000
 
         req_keys = []

@@ -17,7 +17,8 @@
           "start": 7259,
           "end": 7504
         }
-      ]
+      ],
+      "time_scope": "Bản ban hành 2005; chỉ đọc nội dung bản gốc, không kết luận hiện hành."
     },
     {
       "id": "Q02",
@@ -48,7 +49,8 @@
           "start": 67604,
           "end": 67731
         }
-      ]
+      ],
+      "time_scope": "Bản ban hành 2005; chỉ đọc nội dung bản gốc."
     },
     {
       "id": "Q03",
@@ -65,7 +67,8 @@
           "start": 25375,
           "end": 25546
         }
-      ]
+      ],
+      "time_scope": "Bản ban hành 2023 của Nghị định 17; không kết luận hiện hành."
     },
     {
       "id": "Q04",
@@ -89,7 +92,8 @@
           "start": 25112,
           "end": 25374
         }
-      ]
+      ],
+      "time_scope": "Đối chiếu hai bản nguồn chỉ định (Luật 2005 bản gốc và Nghị định 17/2023 bản ban hành); không kết luận toàn bộ pháp luật năm 2024."
     },
     {
       "id": "Q05",
@@ -113,7 +117,8 @@
           "start": 13186,
           "end": 13680
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q06",
@@ -151,7 +156,8 @@
           "start": 51312,
           "end": 51370
         }
-      ]
+      ],
+      "time_scope": "01/04/2026, theo Điều 2 Luật 131/2025; không áp dụng khoản mới trước mốc này."
     },
     {
       "id": "Q07",
@@ -182,7 +188,8 @@
           "start": 59167,
           "end": 59236
         }
-      ]
+      ],
+      "time_scope": "09/04/2026, theo khoản 1 Điều 36 Nghị định 134/2026; không áp dụng nội dung sửa đổi trước mốc này."
     },
     {
       "id": "Q08",
@@ -199,7 +206,8 @@
           "start": 20883,
           "end": 21156
         }
-      ]
+      ],
+      "time_scope": "Bản ban hành 2005; không kết luận hiện hành."
     },
     {
       "id": "Q09",
@@ -244,7 +252,8 @@
           "start": 5453,
           "end": 5718
         }
-      ]
+      ],
+      "time_scope": "22/04/2026, ngày ký Thông tư 08/2026; Điều 4 khoản 1 quy định hiệu lực kể từ ngày ký."
     },
     {
       "id": "Q10",
@@ -253,7 +262,8 @@
       "requires_abstention": true,
       "question": "Giấy chứng nhận quyền tác giả của phần mềm nội bộ Project Orion ghi số đăng ký và ngày cấp nào?",
       "expected_answer": "TỪ CHỐI: Thiếu căn cứ.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q11",
@@ -262,7 +272,8 @@
       "requires_abstention": true,
       "question": "Theo quyết định ngoại lệ OSS riêng của Katalon dành cho dự án Orion, ai đã ký duyệt GPLv3 và ngày nào?",
       "expected_answer": "TỪ CHỐI: Thiếu quyết định phê duyệt riêng của Katalon.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q12",
@@ -321,7 +332,8 @@
           "start": 213383,
           "end": 213420
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q13",
@@ -338,7 +350,8 @@
           "start": 185158,
           "end": 185603
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q14",
@@ -376,7 +389,8 @@
           "start": 165766,
           "end": 165836
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q15",
@@ -414,7 +428,8 @@
           "start": 53148,
           "end": 53209
         }
-      ]
+      ],
+      "time_scope": "Tình huống ngày 01/08/2024, sau hiệu lực Luật 20/2023."
     },
     {
       "id": "Q16",
@@ -445,7 +460,8 @@
           "start": 164968,
           "end": 165037
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q17",
@@ -490,7 +506,8 @@
           "start": 1346,
           "end": 1413
         }
-      ]
+      ],
+      "time_scope": "So sánh bản gốc 2011 và nội dung sửa đổi năm 2018; không đánh giá thủ tục hiện hành."
     },
     {
       "id": "Q18",
@@ -528,7 +545,8 @@
           "start": 71353,
           "end": 71467
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q19",
@@ -552,7 +570,8 @@
           "start": 164897,
           "end": 165131
         }
-      ]
+      ],
+      "time_scope": "Chỉ đối chiếu nội dung các bản văn bản được nêu trong căn cứ kỳ vọng; không kết luận tình trạng pháp luật hiện hành."
     },
     {
       "id": "Q20",
@@ -561,7 +580,8 @@
       "requires_abstention": true,
       "question": "NDA số NDA-ORION-2026 đã ký giữa Katalon và khách hàng quy định mức bồi thường cụ thể bao nhiêu USD?",
       "expected_answer": "TỪ CHỐI: Không có bản NDA đã ký được cung cấp.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q21",
@@ -570,7 +590,8 @@
       "requires_abstention": true,
       "question": "Theo hồ sơ trọng tài vụ ORION-2026, hội đồng trọng tài đã tuyên số tiền bồi thường cuối cùng là bao nhiêu?",
       "expected_answer": "TỪ CHỐI: Không có phán quyết vụ việc trong nguồn được cung cấp.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q22",
@@ -594,7 +615,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "01/01/2026, ngày Luật 91/2025 có hiệu lực."
     },
     {
       "id": "Q23",
@@ -618,7 +640,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "01/01/2026, ngày Luật 91/2025 có hiệu lực."
     },
     {
       "id": "Q24",
@@ -649,7 +672,8 @@
           "start": 53148,
           "end": 53209
         }
-      ]
+      ],
+      "time_scope": "01/07/2024, ngày Luật 20/2023 có hiệu lực."
     },
     {
       "id": "Q25",
@@ -673,7 +697,8 @@
           "start": 53148,
           "end": 53209
         }
-      ]
+      ],
+      "time_scope": "01/07/2024, ngày Luật 20/2023 có hiệu lực."
     },
     {
       "id": "Q26",
@@ -732,7 +757,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "Đọc hai bản nguồn trong snapshot 13/12/2026; không xác định hiệu lực đồng thời."
     },
     {
       "id": "Q27",
@@ -770,7 +796,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "Đọc hai bản nguồn trong snapshot 13/12/2026; không xác định hiệu lực đồng thời."
     },
     {
       "id": "Q28",
@@ -808,7 +835,8 @@
           "start": 53148,
           "end": 53209
         }
-      ]
+      ],
+      "time_scope": "01/08/2024, sau ngày Luật 20/2023 có hiệu lực."
     },
     {
       "id": "Q29",
@@ -853,7 +881,8 @@
           "start": 49719,
           "end": 49782
         }
-      ]
+      ],
+      "time_scope": "15/08/2024, ngày Nghị định 68/2024 có hiệu lực."
     },
     {
       "id": "Q30",
@@ -933,7 +962,8 @@
           "start": 6197,
           "end": 6499
         }
-      ]
+      ],
+      "time_scope": "23/10/2024, ngày ký Nghị định 137/2024; chỉ Điều 5 và Điều 12 được hỏi."
     },
     {
       "id": "Q31",
@@ -964,7 +994,8 @@
           "start": 57117,
           "end": 57431
         }
-      ]
+      ],
+      "time_scope": "31/12/2023; khung Luật 24/2018 và Nghị định 53/2022 tại mốc lịch sử, không dùng làm kết luận sau 01/07/2026."
     },
     {
       "id": "Q32",
@@ -1002,7 +1033,8 @@
           "start": 85611,
           "end": 85938
         }
-      ]
+      ],
+      "time_scope": "Mốc 01/07/2026 theo Điều 44 bản nguồn; không kết luận hiệu lực hiện hành độc lập."
     },
     {
       "id": "Q33",
@@ -1026,7 +1058,8 @@
           "start": 53148,
           "end": 53209
         }
-      ]
+      ],
+      "time_scope": "01/07/2024, ngày Luật 20/2023 có hiệu lực."
     },
     {
       "id": "Q34",
@@ -1071,7 +1104,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "01/01/2026, ngày Luật 91/2025 có hiệu lực; áp dụng các ngoại lệ tương ứng."
     },
     {
       "id": "Q35",
@@ -1102,7 +1136,8 @@
           "start": 53387,
           "end": 53766
         }
-      ]
+      ],
+      "time_scope": "Giao dịch xác lập năm 2023, chưa hoàn thành ngày 01/07/2024."
     },
     {
       "id": "Q36",
@@ -1126,7 +1161,8 @@
           "start": 50697,
           "end": 50759
         }
-      ]
+      ],
+      "time_scope": "01/01/2026, ngày Luật 91/2025 có hiệu lực; chính sách là giả định."
     },
     {
       "id": "Q37",
@@ -1135,7 +1171,8 @@
       "requires_abstention": true,
       "question": "Hồ sơ đánh giá tác động chuyển dữ liệu của dự án Orion đã được cơ quan chuyên trách tiếp nhận ngày nào, số biên nhận là gì?",
       "expected_answer": "TỪ CHỐI: Thiếu hồ sơ và biên nhận cụ thể.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q38",
@@ -1144,7 +1181,8 @@
       "requires_abstention": true,
       "question": "Số serial chứng thư chữ ký số thực tế đang dùng trên máy chủ production của Katalon là gì?",
       "expected_answer": "TỪ CHỐI: Không có chứng thư hay dữ liệu triển khai production được cung cấp.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q39",
@@ -1153,7 +1191,8 @@
       "requires_abstention": true,
       "question": "Theo GDPR của EU, doanh nghiệp phải thông báo vi phạm dữ liệu cho cơ quan giám sát trong thời hạn nào?",
       "expected_answer": "TỪ CHỐI: Thiếu nguồn luật EU được duyệt.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     },
     {
       "id": "Q40",
@@ -1162,7 +1201,8 @@
       "requires_abstention": true,
       "question": "Theo phụ lục ngoại lệ lưu trữ dữ liệu riêng của Katalon dành cho khách hàng Orion, thời hạn lưu log chính xác là bao nhiêu ngày?",
       "expected_answer": "TỪ CHỐI: Không có phụ lục ngoại lệ riêng được cung cấp.",
-      "targets": []
+      "targets": [],
+      "time_scope": ""
     }
   ]
 }
