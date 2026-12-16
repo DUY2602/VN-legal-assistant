@@ -9,11 +9,32 @@ import math
 import re
 import time
 import unicodedata
+from pathlib import Path
 from typing import Any, Sequence
 
 from src.database.vbpl_abstention import assess_hybrid_evidence
 
 RETRY_DELAYS = (0.5, 1.5, 3.0)
+RERANKER_ROOT = Path(__file__).resolve().parents[3] / "VN-legal-models" / "BAAI-bge-reranker-v2-m3"
+_RERANKER_CACHE: tuple[Any, Any] | None = None
+
+
+def _get_reranker() -> tuple[Any, Any]:
+    global _RERANKER_CACHE
+    if _RERANKER_CACHE is not None:
+        return _RERANKER_CACHE
+    if not RERANKER_ROOT.exists():
+        _RERANKER_CACHE = (None, None)
+        return _RERANKER_CACHE
+    try:
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
+        tok = AutoTokenizer.from_pretrained(str(RERANKER_ROOT))
+        mod = AutoModelForSequenceClassification.from_pretrained(str(RERANKER_ROOT))
+        mod.eval()
+        _RERANKER_CACHE = (tok, mod)
+    except Exception:
+        _RERANKER_CACHE = (None, None)
+    return _RERANKER_CACHE
 
 
 def _norm_vi(text: str) -> str:
@@ -35,7 +56,7 @@ def has_intro_scope_cue(query_text: str) -> bool:
     return any(cue in q for cue in ("pham vi", "dieu chinh", "doi tuong ap dung", "giai thich tu ngu"))
 
 
-def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str) -> list[dict[str, Any]]:
+def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str, use_reranker: bool = True) -> list[dict[str, Any]]:
     explicit_arts = extract_explicit_articles(query_text)
     keep_intro = ("Điều 1" in explicit_arts) or has_intro_scope_cue(query_text)
     scored: list[tuple[float, int, dict[str, Any]]] = []
@@ -50,7 +71,21 @@ def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str) -> list[dict[s
             base += 0.020
         scored.append((base, -idx, row))
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    return [r for _, _, r in scored]
+    ordered = [r for _, _, r in scored]
+    if not use_reranker or not ordered:
+        return ordered
+    tok, mod = _get_reranker()
+    if tok is None or mod is None:
+        return ordered
+    import torch
+    cands = ordered[:15]
+    pairs = [(query_text, f"{r.get('heading_path') or r.get('label') or ''} {str(r.get('content') or '')[:400]}") for r in cands]
+    with torch.no_grad():
+        enc = tok(pairs, padding=True, truncation=True, max_length=256, return_tensors="pt")
+        logits = mod(**enc).logits.view(-1).tolist()
+    blended = [(0.70 * (1.0 / (1.0 + math.exp(-float(lg)))) + 0.30 * (1.0 - i / len(cands)), i, r) for i, (r, lg) in enumerate(zip(cands, logits))]
+    blended.sort(key=lambda x: (x[0], -x[1]), reverse=True)
+    return [r for _, _, r in blended] + ordered[len(cands):]
 
 
 def search_vbpl_chunks(
@@ -62,6 +97,7 @@ def search_vbpl_chunks(
     label: str | None = None,
     domain: str | None = None,
     effective_status: str | None = None,
+    use_reranker: bool = True,
 ) -> list[dict[str, Any]]:
     """Call ``public.search_vbpl_chunks`` and return citation-ready matches.
 
@@ -94,7 +130,7 @@ def search_vbpl_chunks(
     for attempt in range(len(RETRY_DELAYS) + 1):
         try:
             response = client.rpc("search_vbpl_chunks", params).execute()
-            return rerank_vbpl_rows(response.data or [], query_text or "")
+            return rerank_vbpl_rows(response.data or [], query_text or "", use_reranker=use_reranker)
         except Exception:
             if attempt < len(RETRY_DELAYS):
                 time.sleep(RETRY_DELAYS[attempt])
