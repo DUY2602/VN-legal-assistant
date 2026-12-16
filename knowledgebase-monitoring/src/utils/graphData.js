@@ -212,13 +212,25 @@ export function searchKnowledgeBase(snapshot, query) {
     }
   }
 
-  const provisions = [];
+  const explicitArts = new Set();
+  for (const m of qNorm.matchAll(/(?:dieu|article)\s+(\d+[a-z]?)/g)) {
+    explicitArts.add(`dieu ${m[1]}`);
+  }
+  const keepIntro = explicitArts.has('dieu 1') || ['pham vi', 'dieu chinh', 'doi tuong ap dung', 'giai thich tu ngu'].some((c) => qNorm.includes(c));
+
+  const matchedProvs = [];
   for (const p of snapshot.searchableProvisions) {
     if (p._normText.includes(qNorm)) {
-      provisions.push(p);
-      if (provisions.length >= 8) break;
+      const m = p._normText.match(/dieu\s+\d+[a-z]?/);
+      const art = m ? m[0] : '';
+      let rankScore = 1.0;
+      if (art === 'dieu 1' && !keepIntro) rankScore *= 0.70;
+      if (art && explicitArts.has(art)) rankScore += 2.0;
+      matchedProvs.push({ p, rankScore });
     }
   }
+  matchedProvs.sort((a, b) => b.rankScore - a.rankScore);
+  const provisions = matchedProvs.slice(0, 8).map((x) => x.p);
 
   return {
     shelves,

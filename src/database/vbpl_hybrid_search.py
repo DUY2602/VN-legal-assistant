@@ -6,9 +6,51 @@ eligibility gate and combines vector and PostgreSQL full-text ranks.
 from __future__ import annotations
 
 import math
+import re
+import time
+import unicodedata
 from typing import Any, Sequence
 
 from src.database.vbpl_abstention import assess_hybrid_evidence
+
+RETRY_DELAYS = (0.5, 1.5, 3.0)
+
+
+def _norm_vi(text: str) -> str:
+    s = unicodedata.normalize("NFD", str(text or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return re.sub(r"\s+", " ", s.replace("đ", "d")).strip()
+
+
+def extract_explicit_articles(query_text: str) -> set[str]:
+    arts: set[str] = set()
+    for m in re.finditer(r"(?:Điều|Article)\s+(\d+[a-z]?(?:\s*(?:,|và|–|-)\s*\d+[a-z]?)*)", str(query_text or ""), flags=re.IGNORECASE):
+        for num in re.findall(r"\d+[a-z]?", m.group(1)):
+            arts.add(f"Điều {num}")
+    return arts
+
+
+def has_intro_scope_cue(query_text: str) -> bool:
+    q = _norm_vi(query_text)
+    return any(cue in q for cue in ("pham vi", "dieu chinh", "doi tuong ap dung", "giai thich tu ngu"))
+
+
+def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str) -> list[dict[str, Any]]:
+    explicit_arts = extract_explicit_articles(query_text)
+    keep_intro = ("Điều 1" in explicit_arts) or has_intro_scope_cue(query_text)
+    scored: list[tuple[float, int, dict[str, Any]]] = []
+    for idx, row in enumerate(rows):
+        base = float(row.get("combined_score") or row.get("score") or (1.0 / (60 + idx + 1)))
+        hp = str(row.get("heading_path") or row.get("label") or row.get("content") or "")
+        m = re.search(r"Điều\s+\d+[a-z]?", hp, flags=re.IGNORECASE)
+        art = m.group(0).strip() if m else ""
+        if art == "Điều 1" and not keep_intro:
+            base *= 0.70
+        if art in explicit_arts:
+            base += 0.020
+        scored.append((base, -idx, row))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [r for _, _, r in scored]
 
 
 def search_vbpl_chunks(
@@ -49,8 +91,16 @@ def search_vbpl_chunks(
         "filter_domain": domain,
         "filter_effective_status": effective_status,
     }
-    response = client.rpc("search_vbpl_chunks", params).execute()
-    return response.data or []
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            response = client.rpc("search_vbpl_chunks", params).execute()
+            return rerank_vbpl_rows(response.data or [], query_text or "")
+        except Exception:
+            if attempt < len(RETRY_DELAYS):
+                time.sleep(RETRY_DELAYS[attempt])
+            else:
+                raise
+    return []
 
 
 def search_vbpl_chunks_with_gate(

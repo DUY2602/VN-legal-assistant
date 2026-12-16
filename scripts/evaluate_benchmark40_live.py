@@ -66,6 +66,11 @@ def extract_explicit_articles(qtext: str) -> set[str]:
     return arts
 
 
+def has_intro_scope_cue(qtext: str) -> bool:
+    q = norm_vi(qtext)
+    return any(cue in q for cue in ("pham vi", "dieu chinh", "doi tuong ap dung", "giai thich tu ngu"))
+
+
 def has_strict_temporal_cue(qtext: str) -> bool:
     q = norm_vi(qtext)
     if any(k in q for k in ("hieu luc", "het hieu luc", "chuyen tiep", "tu khi nao", "tu ngay")):
@@ -224,7 +229,7 @@ def main() -> None:
             scores[k] += W_GRAPH / (RRF_K + idx + 1)
 
         explicit_arts = extract_explicit_articles(qtext)
-        if "Điều 1" not in explicit_arts:
+        if "Điều 1" not in explicit_arts and not has_intro_scope_cue(qtext):
             for k in list(scores):
                 if k[1] == "Điều 1":
                     scores[k] *= 0.70
