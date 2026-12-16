@@ -249,6 +249,20 @@ def main() -> None:
                     if art in explicit_arts and (did, art) not in scores:
                         scores[(did, art)] = 0.018
 
+        kws = tokenize_kw(qtext)
+        if kws:
+            for k in list(scores):
+                did, art = k
+                best_ratio = 0.0
+                for p in provs_by_doc.get(did, []):
+                    part = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+                    if part == art:
+                        blob = norm_vi(f"{p.get('label', '')} {p.get('excerpt', '')}")
+                        ratio = sum(1.0 for kw in kws if kw in blob) / len(kws)
+                        if ratio > best_ratio:
+                            best_ratio = ratio
+                scores[k] += 0.004 * best_ratio
+
         ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
         # Priority pack: Tier 1 = ranked[:5], Tier 2 = effective/transition (<=2),
         # Tier 3 = preserved RRF tail ranked[5:8], Tier 4 = amend/guide links up to Top-10.
