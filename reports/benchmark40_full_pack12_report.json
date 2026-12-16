@@ -1,0 +1,93 @@
+{
+  "note": "Preliminary retrieval + abstention eval on unapproved candidate Benchmark v1.2, no LLM attached, Pack=12 with time_scope hints.",
+  "runs": [
+    {
+      "run": 1,
+      "hit5_all": 75.0,
+      "hit5_v1": 55.6,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp_12": 70.6,
+      "cit_match": 100.0,
+      "gate_040_cr": null,
+      "gate_040_fr": null,
+      "gate_040_acc": null,
+      "retries": 1,
+      "timeouts": 0,
+      "retrieval_sec": 161.8,
+      "gate_sec": 203.3,
+      "missed_hit5": [
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q07",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    },
+    {
+      "run": 2,
+      "hit5_all": 75.0,
+      "hit5_v1": 55.6,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp_12": 70.6,
+      "cit_match": 100.0,
+      "gate_040_cr": null,
+      "gate_040_fr": null,
+      "gate_040_acc": null,
+      "retries": 0,
+      "timeouts": 0,
+      "retrieval_sec": 147.8,
+      "gate_sec": 160.3,
+      "missed_hit5": [
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q07",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    }
+  ]
+}
