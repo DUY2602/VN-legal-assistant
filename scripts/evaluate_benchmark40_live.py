@@ -32,6 +32,8 @@ BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
 ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
 PACK_SIZE = int(os.environ.get("PACK_SIZE", "12"))
+USE_RERANKER = os.environ.get("USE_RERANKER", "1") == "1"
+RERANKER_ROOT = ROOT.parent / "VN-legal-models" / "BAAI-bge-reranker-v2-m3"
 OUT_PATH = Path(os.environ.get("EVAL_OUT_PATH", str(REPORT_PATH)))
 RPC_NAME = "search_vbpl_chunks"
 RRF_K = 60
@@ -116,6 +118,13 @@ def main() -> None:
     load_dotenv(ROOT / ".env")
     sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
     encoder = BgeM3Encoder(MODEL_ROOT)
+    reranker_tok = reranker_mod = None
+    if USE_RERANKER and RERANKER_ROOT.exists():
+        import torch
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
+        reranker_tok = AutoTokenizer.from_pretrained(str(RERANKER_ROOT))
+        reranker_mod = AutoModelForSequenceClassification.from_pretrained(str(RERANKER_ROOT))
+        reranker_mod.eval()
     data = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
     questions = data["questions"]
     abbr_entries = json.loads(ABBR_MAP_PATH.read_text(encoding="utf-8")).get("entries", []) if ABBR_MAP_PATH.exists() else []
@@ -264,6 +273,29 @@ def main() -> None:
                 scores[k] += 0.004 * best_ratio
 
         ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
+        if reranker_mod is not None and ranked:
+            import math
+            import torch
+            cands = ranked[:15]
+            pairs = []
+            for did, art in cands:
+                passage = art
+                for p in provs_by_doc.get(did, []):
+                    part = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+                    if part == art:
+                        passage = f"{p.get('label', '')} {str(p.get('excerpt', ''))[:400]}"
+                        break
+                pairs.append((qtext, passage))
+            with torch.no_grad():
+                enc_r = reranker_tok(pairs, padding=True, truncation=True, max_length=256, return_tensors="pt")
+                logits = reranker_mod(**enc_r).logits.view(-1).tolist()
+            blended = []
+            for idx, (k, lg) in enumerate(zip(cands, logits)):
+                sig = 1.0 / (1.0 + math.exp(-float(lg)))
+                blended.append((0.70 * sig + 0.30 * (1.0 - idx / 15.0), k))
+            blended.sort(key=lambda x: x[0], reverse=True)
+            reranked_head = [k for _, k in blended]
+            ranked = reranked_head + [k for k in ranked if k not in reranked_head]
         # Priority pack: Tier 1 = ranked[:5], Tier 2 = effective/transition (<=2),
         # Tier 3 = preserved RRF tail ranked[5:8], Tier 4 = amend/guide links up to Top-10.
         eff_inject = []
@@ -373,15 +405,21 @@ def main() -> None:
 
     failed_combined = [x for x in modes["combined"] if x["hit5"] < 1.0 or x["recall5"] < 1.0]
     avg_pack_chars = round(sum(x["pack_chars"] for x in modes["combined"]) / len(modes["combined"]), 1)
+    lats = [x["lat_ms"] for x in modes["combined"]]
+    avg_lat_ms = round(sum(lats) / len(lats), 1)
+    max_lat_ms = round(max(lats), 1)
     payload = {
         "pack_size": PACK_SIZE,
+        "use_reranker": USE_RERANKER,
         "avg_pack_chars": avg_pack_chars,
+        "avg_lat_ms": avg_lat_ms,
+        "max_lat_ms": max_lat_ms,
         "summary": summary,
         "failed_combined": failed_combined,
         "per_q": modes["combined"],
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"pack_size": PACK_SIZE, "avg_pack_chars": avg_pack_chars, "summary": summary["combined"]["all"]}, ensure_ascii=False, indent=2))
+    print(json.dumps({"pack_size": PACK_SIZE, "use_reranker": USE_RERANKER, "avg_lat_ms": avg_lat_ms, "max_lat_ms": max_lat_ms, "summary": summary["combined"]["all"]}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
