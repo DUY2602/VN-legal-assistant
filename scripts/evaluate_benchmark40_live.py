@@ -58,6 +58,14 @@ def extract_article_label(text: str) -> str:
     return m.group(0).strip() if m else ""
 
 
+def extract_explicit_articles(qtext: str) -> set[str]:
+    arts: set[str] = set()
+    for m in re.finditer(r"(?:Điều|Article)\s+(\d+[a-z]?(?:\s*(?:,|và|–|-)\s*\d+[a-z]?)*)", str(qtext or ""), flags=re.IGNORECASE):
+        for num in re.findall(r"\d+[a-z]?", m.group(1)):
+            arts.add(f"Điều {num}")
+    return arts
+
+
 def has_strict_temporal_cue(qtext: str) -> bool:
     q = norm_vi(qtext)
     if any(k in q for k in ("hieu luc", "het hieu luc", "chuyen tiep", "tu khi nao", "tu ngay")):
@@ -214,6 +222,28 @@ def main() -> None:
             scores[k] += W_HYBRID / (RRF_K + idx + 1)
         for idx, k in enumerate(g):
             scores[k] += W_GRAPH / (RRF_K + idx + 1)
+
+        explicit_arts = extract_explicit_articles(qtext)
+        if "Điều 1" not in explicit_arts:
+            for k in list(scores):
+                if k[1] == "Điều 1":
+                    scores[k] *= 0.70
+        if explicit_arts:
+            for k in list(scores):
+                if k[1] in explicit_arts:
+                    scores[k] += 0.020
+            top_cand_docs: list[str] = []
+            for did, _ in h[:10] + g[:10]:
+                if did not in top_cand_docs:
+                    top_cand_docs.append(did)
+                if len(top_cand_docs) >= 4:
+                    break
+            for did in top_cand_docs:
+                for p in provs_by_doc.get(did, []):
+                    art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+                    if art in explicit_arts and (did, art) not in scores:
+                        scores[(did, art)] = 0.018
+
         ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
         # Priority pack: Tier 1 = ranked[:5], Tier 2 = effective/transition (<=2),
         # Tier 3 = preserved RRF tail ranked[5:8], Tier 4 = amend/guide links up to Top-10.
