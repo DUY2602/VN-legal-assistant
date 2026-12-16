@@ -31,6 +31,8 @@ from tokenizers import Tokenizer  # noqa: E402
 BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
 ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
+PACK_SIZE = int(os.environ.get("PACK_SIZE", "12"))
+OUT_PATH = Path(os.environ.get("EVAL_OUT_PATH", str(REPORT_PATH)))
 RPC_NAME = "search_vbpl_chunks"
 RRF_K = 60
 W_HYBRID = 0.80
@@ -131,13 +133,15 @@ def main() -> None:
 
     provs_by_doc: dict[str, list[dict]] = defaultdict(list)
     eff_provs_by_doc: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    excerpt_len_by_key: dict[tuple[str, str], int] = {}
     for p in provs:
         did = str(p["vbpl_id"])
         provs_by_doc[did].append(p)
+        art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+        key = (did, art)
+        excerpt_len_by_key[key] = max(excerpt_len_by_key.get(key, 0), len(str(p.get("excerpt") or "")))
         ex = norm_vi(p.get("excerpt", ""))
         if "co hieu luc thi hanh" in ex or "quy dinh chuyen tiep" in ex or "dieu khoan chuyen tiep" in ex:
-            art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
-            key = (did, art)
             if key not in eff_provs_by_doc[did]:
                 eff_provs_by_doc[did].append(key)
     prov_kw = []
@@ -211,7 +215,9 @@ def main() -> None:
         for idx, k in enumerate(g):
             scores[k] += W_GRAPH / (RRF_K + idx + 1)
         ranked = [k for k, _ in sorted(scores.items(), key=lambda x: x[1], reverse=True)[:30]]
-        inject = []
+        # Priority pack: Tier 1 = ranked[:5], Tier 2 = effective/transition (<=2),
+        # Tier 3 = preserved RRF tail ranked[5:8], Tier 4 = amend/guide links up to Top-10.
+        eff_inject = []
         if has_strict_temporal_cue(qtext) and ranked:
             top_docs = []
             for did, _ in ranked[:5]:
@@ -219,8 +225,14 @@ def main() -> None:
                     top_docs.append(did)
                 if len(top_docs) >= 2:
                     break
-            inject.extend([k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]])
-        if ranked:
+            eff_inject = [k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]][:2]
+
+        pack = list(ranked[:5]) + eff_inject
+        for k in ranked[5:8]:
+            if k not in pack:
+                pack.append(k)
+
+        if ranked and len(pack) < PACK_SIZE:
             kws = tokenize_kw(qtext)
             top_docs = []
             for did, _ in ranked[:5]:
@@ -237,15 +249,16 @@ def main() -> None:
                         if sc > 0:
                             art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
                             k = (str(p["vbpl_id"]), art)
-                            if k not in ranked[:5] and k not in inject:
+                            if k not in pack:
                                 nb_cands.append((sc, k))
             nb_cands.sort(key=lambda x: x[0], reverse=True)
-            for _, k in nb_cands[:3]:
-                if k not in inject:
-                    inject.append(k)
-        if inject:
-            ranked = ranked[:5] + inject[:5] + [k for k in ranked[5:] if k not in inject[:5]]
-        return ranked[:30]
+            for _, k in nb_cands:
+                if len(pack) >= PACK_SIZE:
+                    break
+                if k not in pack:
+                    pack.append(k)
+
+        return (pack + [k for k in ranked if k not in pack])[:30]
 
     modes = {"hybrid": [], "graph": [], "combined": []}
     for q in questions:
@@ -271,10 +284,11 @@ def main() -> None:
 
         for mname, ranked in (("hybrid", h), ("graph", g), ("combined", c)):
             top5 = set(ranked[:5])
-            top10 = set(ranked[:10])
+            top_pack = set(ranked[:PACK_SIZE])
             hit5 = 1.0 if (top5 & unique_req) else 0.0
             recall5 = len(top5 & unique_req) / len(unique_req)
-            ev_comp = 1.0 if unique_req.issubset(top10) else len(top10 & unique_req) / len(unique_req)
+            ev_comp = 1.0 if unique_req.issubset(top_pack) else len(top_pack & unique_req) / len(unique_req)
+            pack_chars = sum(excerpt_len_by_key.get(k, 0) for k in ranked[:PACK_SIZE])
             rr = 0.0
             for idx, k in enumerate(ranked):
                 if k in unique_req:
@@ -283,7 +297,7 @@ def main() -> None:
             modes[mname].append({
                 "id": q["id"], "zone": q["zone"], "type": q["type"],
                 "hit5": hit5, "recall5": recall5, "mrr": rr,
-                "ev_comp": ev_comp, "cit_match": cit_rate, "lat_ms": lat,
+                "ev_comp": ev_comp, "cit_match": cit_rate, "pack_chars": pack_chars, "lat_ms": lat,
                 "rpc_retries": h_retries, "rpc_timed_out": h_timeout,
                 "missing_top5": [f"{d}:{a}" for d, a in sorted(unique_req - top5)],
             })
@@ -309,8 +323,16 @@ def main() -> None:
         }
 
     failed_combined = [x for x in modes["combined"] if x["hit5"] < 1.0 or x["recall5"] < 1.0]
-    REPORT_PATH.write_text(json.dumps({"summary": summary, "failed_combined": failed_combined}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"summary": summary, "failed_combined": failed_combined}, ensure_ascii=False, indent=2))
+    avg_pack_chars = round(sum(x["pack_chars"] for x in modes["combined"]) / len(modes["combined"]), 1)
+    payload = {
+        "pack_size": PACK_SIZE,
+        "avg_pack_chars": avg_pack_chars,
+        "summary": summary,
+        "failed_combined": failed_combined,
+        "per_q": modes["combined"],
+    }
+    OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({"pack_size": PACK_SIZE, "avg_pack_chars": avg_pack_chars, "summary": summary["combined"]["all"]}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
