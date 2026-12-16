@@ -26,7 +26,7 @@ Mở trình duyệt tại `http://localhost:5174`.
 ## 3. Giới hạn còn lại
 
 1. **Nguồn dữ liệu trực tiếp (Supabase) & dự phòng:** trang đọc trực tiếp từ kho chung **Supabase** qua đường phía máy chủ (`vite.config.js`); 3 file tĩnh tối thiểu chỉ làm **dự phòng có gắn nhãn** khi kho chung không tới được. Toàn văn trong kho chung là **bản chuẩn hóa** (`normalized.txt`), còn **bản gốc thô** vẫn ở kho lưu trữ ngoài kho mã.
-2. **Tìm kiếm & cổng báo thiếu căn cứ:** đang ở mức kiểm tra khói trên `5.880` điều khoản tìm kiếm đọc trực tiếp từ kho chung Supabase.
+2. **Tìm kiếm & cổng báo thiếu căn cứ:** đang ở mức kiểm tra khói trên `5.882` điều khoản tìm kiếm đọc trực tiếp từ kho chung Supabase.
 3. **12 kệ lớn nhất:** đang gắn nhãn chờ nhóm duyệt.
 4. **Khu chờ riêng:** 24 văn bản tồn đọng tách biệt hoàn toàn khỏi đồ thị chứng cứ và tìm kiếm.
 
@@ -73,7 +73,7 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 | Hạng mục kiểm chứng đường ống | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- |
-| Nạp & đối chiếu kho chung Supabase | `211` văn bản (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn (`410/299/2`), `5.880` điều khoản tìm kiếm, `9.646` quan hệ đồ thị, `24` tồn đọng, `211` toàn văn chuẩn hóa | **Đạt** |
+| Nạp & đối chiếu kho chung Supabase | `211` văn bản (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn (`410/299/2`), `5.882` điều khoản tìm kiếm, `9.646` quan hệ đồ thị, `24` tồn đọng, `211` toàn văn chuẩn hóa | **Đạt** |
 | Đọc trực tiếp qua máy chủ trung gian | Cả 5 endpoint `/data/index.json`, `search_index.json`, `backlog.json`, `relations.json`, `doc-text` trả `X-KB-Data-Source: supabase` | **Đạt** |
 | Bảo mật & chống trùng | `0` rò rỉ key trong `dist/assets`; nạp lại dùng `merge-duplicates` không tạo trùng | **Đạt** |
 
@@ -86,15 +86,15 @@ Mở trình duyệt tại `http://localhost:5174`.
 
 | Hạng mục kiểm chứng | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- |
-| Đọc trực tiếp từ Supabase | `5/5` endpoint trả `X-KB-Data-Source: supabase` (`211` / `711` / `5.880` / `24` / `9.646` / `16748` `202.530` ký tự) | **Đạt** |
+| Đọc trực tiếp từ Supabase | `5/5` endpoint trả `X-KB-Data-Source: supabase` (`211` / `711` / `5.882` / `24` / `9.646` / `16748` `202.530` ký tự) | **Đạt** |
 | Lưu trữ, tham chiếu & bảo mật | `archive/official211-snapshot-evidence/` mở được file mẫu; `0` tham chiếu gãy; `0` rò rỉ key trong `dist/assets` | **Đạt** |
 
 ## 10. Kiểm chứng cập nhật liên tục trực tiếp từ Supabase (`2026-12-15`)
 
 - **Trường thử an toàn:** `vbpl_backlog_queue.reason` của bản ghi `174351` (`14/VBHN-BCT`) trong khu chờ (tách biệt hoàn toàn khỏi nội dung pháp lý, tìm kiếm, trích dẫn và số đếm).
-- **Trước (`T1 = 2026-12-15 09:02:19.556+07:00`):** `reason = ""`; số đếm `211` (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn, `5.880` điều khoản tìm kiếm, `9.646` quan hệ, `24` tồn đọng; `X-KB-Data-Source: supabase`.
+- **Trước (`T1 = 2026-12-15 09:02:19.556+07:00`):** `reason = ""`; số đếm `211` (`58/55/98`), `10.118` đoạn, `711` kệ/ngăn, `5.882` điều khoản tìm kiếm, `9.646` quan hệ, `24` tồn đọng; `X-KB-Data-Source: supabase`.
 - **Trong (`T2 = 09:02:19.556+07:00` → `T3 = 09:02:21.006+07:00`):** sửa tạm `reason = "[KIEM-TRA-LIVE 09:02:19]"`, tải lại `/data/backlog.json` không dựng lại/không sửa file tĩnh → thấy ngay giá trị thử sau **`1.451 ms`**.
-- **Sau:** khôi phục `reason = ""` trên Supabase, tải lại xác nhận trở về nguyên trạng và số đếm `211 / 10.118 / 711 / 5.880 / 9.646 / 24` không đổi.
+- **Sau:** khôi phục `reason = ""` trên Supabase, tải lại xác nhận trở về nguyên trạng và số đếm `211 / 10.118 / 711 / 5.882 / 9.646 / 24` không đổi.
 - **Giới hạn còn lại:** `HANDOVER.md` và kho mã vẫn giữ 3 file tĩnh tối thiểu làm dự phòng khi mất kết nối Supabase.
 
 ## 11. Quét 110 đoạn căn cứ bộ 40 câu & sửa giới hạn 10 lá điều (`2026-12-15`)
@@ -107,5 +107,8 @@ Mở trình duyệt tại `http://localhost:5174`.
 ## 12. Tổng hợp chỉ số bộ 40 câu chuẩn v1.2 (`2026-12-15`)
 
 - **Báo cáo chi tiết:** `reports/benchmark40_summary_report.md` & `reports/benchmark40_self_diagnosis.md` (bộ chuẩn `data/evaluation/ground_truth_40_v1_2.json`, **bản ứng viên chờ duyệt độc lập, chưa gắn mô hình trả lời LLM**).
-- **Truy xuất 32 câu (sau ánh xạ `668` cạnh quan hệ + retry 3x + mở rộng viết tắt 146 mục + `time_scope`):** `Hit@5 = 75.0%`, `Recall@5 = 47.7%`, `MRR = 0.557`, `Evidence Comp. = 68.8%` (trước nạp cạnh là `69.8%`), `Citation Match = 100.0%` (`0` timeout, `0` retry ở cả 2 lượt). **Lưu ý:** mức `69.8%`/`68.8%` có đọc kèm gợi ý `time_scope` của bộ ứng viên (người dùng thật có thể không nhập mốc thời gian); bộ 40 câu v1.2 vẫn chờ duyệt độc lập và chưa gắn LLM.
+- **Truy xuất 32 câu (đo truy xuất sơ bộ trên bộ ứng viên v1.2 chưa duyệt độc lập, chưa gắn LLM):**
+  - Ba mốc tách biệt: `68,8%` (số nền sau khi ghi `668` cạnh quan hệ, có gợi ý `time_scope`), `69,8%` (số lịch sử trước khi ghi cạnh, có gợi ý `time_scope`, không dùng làm mốc đạt/không đạt), `56,8%` (không có gợi ý `time_scope`).
+  - **Đo đối chứng gói 10 vs gói 12 (`7bd05fa`, `reports/benchmark40_pack10_vs_pack12.json`, có gợi ý `time_scope`):** gói 10 đối chứng `69,0%` (2 lượt sạch) vs gói 12 `70,6%` (2 lượt sạch; `Hit@5 = 75,0%`, `Recall@5 = 47,7%`, `MRR = 0,560`, cứu `Q17` `0,5 → 1,0`, `0` câu tụt, `+564,8` ký tự / `~141,2` token) → **giữ gói 12 vị trí**.
+  - **Đếm lại từ nguồn `vbpl_graph_relations` (`668` cạnh đủ mã nguồn & đích):** `guides` (hướng dẫn) = `79`, `supplements` (bổ sung) = `5`, `amends` = `230`, `supersedes` = `2`, `refers_to` = `352`. Bộ 40 câu vẫn là ứng viên v1.2 chưa duyệt độc lập; mọi con số chỉ là đo truy xuất sơ bộ, chưa phải độ chính xác cuối cùng.
 - **Đối soát số đếm & điểm yếu còn lại:** `26` câu có `Recall@5 < 1.0` ở `Combined`; `10` câu duy nhất lỗi cổng ở `0.40/0.45` (`0.40` mặc định: `5/8` đúng, `4/32` nhầm, `82.5%`; `0.45` đề xuất: `6/8`, `6/32`, `80.0%`). Điểm yếu còn lại: (1) tối ưu chỉ mục/timeout RPC `search_vbpl_chunks`; (2) mở rộng điều khoản hiệu lực/sửa đổi cho câu thiếu từ khóa trực tiếp; (3) hiệu chuẩn cổng khi gắn LLM.
