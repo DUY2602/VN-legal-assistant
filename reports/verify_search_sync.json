@@ -1,0 +1,114 @@
+{
+  "reranker_status": {
+    "available": true,
+    "model_path": "C:\\Uni\\COS40005 Project A\\Project Building\\VN-legal-models\\BAAI-bge-reranker-v2-m3",
+    "warning": null
+  },
+  "missing_reranker_warning_emitted": true,
+  "parity": [
+    {
+      "query": "Điều 117 Bộ luật Dân sự 91/2015/QH13 quy định điều kiện có hiệu lực của giao dịch dân sự thế nào?",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_available": true
+    },
+    {
+      "query": "Luật 131/2025/QH15 bổ sung khoản 5 Điều 6 Luật SHTT về AI như thế nào?",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_available": true
+    },
+    {
+      "query": "Hợp đồng NDA-ORION-2026 quy định mức bồi thường bao nhiêu USD?",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_available": true
+    }
+  ],
+  "new10": [
+    {
+      "id": "N01",
+      "type": "amends",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 11030.3
+    },
+    {
+      "id": "N02",
+      "type": "amends",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 10439.2
+    },
+    {
+      "id": "N03",
+      "type": "guides",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 11781.6
+    },
+    {
+      "id": "N04",
+      "type": "guides",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 10089.4
+    },
+    {
+      "id": "N05",
+      "type": "supersedes",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 10957.0
+    },
+    {
+      "id": "N06",
+      "type": "supersedes",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 10489.2
+    },
+    {
+      "id": "N07",
+      "type": "historical",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 11181.5
+    },
+    {
+      "id": "N08",
+      "type": "direct",
+      "abstained": false,
+      "expected_abstain": false,
+      "ok": true,
+      "latency_ms": 10703.1
+    },
+    {
+      "id": "N09",
+      "type": "abstain",
+      "abstained": true,
+      "expected_abstain": true,
+      "ok": true,
+      "latency_ms": 9656.4
+    },
+    {
+      "id": "N10",
+      "type": "abstain",
+      "abstained": false,
+      "expected_abstain": true,
+      "ok": false,
+      "latency_ms": 8585.5
+    }
+  ],
+  "new10_passed": 9
+}

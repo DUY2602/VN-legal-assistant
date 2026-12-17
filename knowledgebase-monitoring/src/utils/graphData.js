@@ -218,6 +218,7 @@ export function searchKnowledgeBase(snapshot, query) {
   }
   const keepIntro = explicitArts.has('dieu 1') || ['pham vi', 'dieu chinh', 'doi tuong ap dung', 'giai thich tu ngu'].some((c) => qNorm.includes(c));
 
+  const kws = qNorm.split(/\s+/).filter((t) => t.length >= 2);
   const matchedProvs = [];
   for (const p of snapshot.searchableProvisions) {
     if (p._normText.includes(qNorm)) {
@@ -226,6 +227,10 @@ export function searchKnowledgeBase(snapshot, query) {
       let rankScore = 1.0;
       if (art === 'dieu 1' && !keepIntro) rankScore *= 0.70;
       if (art && explicitArts.has(art)) rankScore += 2.0;
+      if (kws.length > 0) {
+        const hitRatio = kws.filter((kw) => p._normText.includes(kw)).length / kws.length;
+        rankScore += 0.004 * hitRatio;
+      }
       matchedProvs.push({ p, rankScore });
     }
   }
@@ -238,6 +243,16 @@ export function searchKnowledgeBase(snapshot, query) {
     provisions,
     total: shelves.length + documents.length + provisions.length,
   };
+}
+
+export async function searchKnowledgeBaseLive(query) {
+  const q = String(query || '').trim();
+  if (!q) return null;
+  const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+  if (!res.ok) {
+    throw new Error(`Tìm kiếm trực tiếp thất bại (${res.status})`);
+  }
+  return res.json();
 }
 
 export function buildGraphModel(

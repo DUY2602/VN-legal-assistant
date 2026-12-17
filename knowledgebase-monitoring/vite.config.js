@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFile } from 'node:child_process';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
@@ -319,6 +320,29 @@ function serveRealSnapshotData() {
           text,
         }),
       );
+      return;
+    }
+
+    if (urlPath === '/api/search') {
+      const params = new URLSearchParams(queryString || '');
+      const q = (params.get('q') || '').trim();
+      if (!q) {
+        res.statusCode = 400;
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.end(JSON.stringify({ error: 'Missing query parameter q' }));
+        return;
+      }
+      const scriptPath = path.resolve(REPO_ROOT, 'scripts/live_search_api.py');
+      const args = [scriptPath, '--query', q, '--top-k', '12'];
+      execFile('python', args, { cwd: REPO_ROOT, timeout: 45000, maxBuffer: 4 * 1024 * 1024 }, (err, stdout, stderr) => {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        if (err) {
+          res.statusCode = 502;
+          res.end(JSON.stringify({ error: 'Live search failed', detail: String(stderr || err.message).slice(0, 300) }));
+          return;
+        }
+        res.end(stdout);
+      });
       return;
     }
 

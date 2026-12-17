@@ -9,6 +9,7 @@ import math
 import re
 import time
 import unicodedata
+import warnings
 from pathlib import Path
 from typing import Any, Sequence
 
@@ -17,6 +18,17 @@ from src.database.vbpl_abstention import assess_hybrid_evidence
 RETRY_DELAYS = (0.5, 1.5, 3.0)
 RERANKER_ROOT = Path(__file__).resolve().parents[3] / "VN-legal-models" / "BAAI-bge-reranker-v2-m3"
 _RERANKER_CACHE: tuple[Any, Any] | None = None
+
+STOPWORDS = set("""va và của là những nào như thế theo trong về với cho một các
+được quy định điều khoản bộ luật nghị định thông tư văn bản ở tại đối
+điều kiện cần tìm xem tra cứu liệt kê trách nhiệm gồm bao nhiêu thời hạn""".split())
+
+
+def get_reranker_status() -> dict[str, Any]:
+    tok, mod = _get_reranker()
+    available = tok is not None and mod is not None
+    warning = None if available else f"Missing reranker model at {RERANKER_ROOT}; falling back to RRF + lexical score."
+    return {"available": available, "model_path": str(RERANKER_ROOT), "warning": warning}
 
 
 def _get_reranker() -> tuple[Any, Any]:
@@ -43,6 +55,10 @@ def _norm_vi(text: str) -> str:
     return re.sub(r"\s+", " ", s.replace("đ", "d")).strip()
 
 
+def _tokenize_kw(text: str) -> list[str]:
+    return [t for t in re.findall(r"[a-z0-9/]+", _norm_vi(text)) if len(t) >= 2 and t not in STOPWORDS]
+
+
 def extract_explicit_articles(query_text: str) -> set[str]:
     arts: set[str] = set()
     for m in re.finditer(r"(?:Điều|Article)\s+(\d+[a-z]?(?:\s*(?:,|và|–|-)\s*\d+[a-z]?)*)", str(query_text or ""), flags=re.IGNORECASE):
@@ -56,11 +72,31 @@ def has_intro_scope_cue(query_text: str) -> bool:
     return any(cue in q for cue in ("pham vi", "dieu chinh", "doi tuong ap dung", "giai thich tu ngu"))
 
 
-def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str, use_reranker: bool = True) -> list[dict[str, Any]]:
+def rerank_vbpl_rows(
+    rows: list[dict[str, Any]],
+    query_text: str,
+    use_reranker: bool = True,
+    allowed_domains: set[str] | None = None,
+    effective_status: str | None = None,
+) -> list[dict[str, Any]]:
+    # Access & effective-status gate before scoring/packing
+    filtered: list[dict[str, Any]] = []
+    for row in rows:
+        if str(row.get("review_status") or "").lower() == "quarantined":
+            continue
+        if str(row.get("access_level") or "").lower() == "restricted":
+            continue
+        if allowed_domains is not None and row.get("domain") not in allowed_domains:
+            continue
+        if effective_status and row.get("tinh_trang_hieu_luc") and str(row.get("tinh_trang_hieu_luc")).lower() != effective_status.lower():
+            continue
+        filtered.append(row)
+
     explicit_arts = extract_explicit_articles(query_text)
     keep_intro = ("Điều 1" in explicit_arts) or has_intro_scope_cue(query_text)
+    kws = _tokenize_kw(query_text)
     scored: list[tuple[float, int, dict[str, Any]]] = []
-    for idx, row in enumerate(rows):
+    for idx, row in enumerate(filtered):
         base = float(row.get("combined_score") or row.get("score") or (1.0 / (60 + idx + 1)))
         hp = str(row.get("heading_path") or row.get("label") or row.get("content") or "")
         m = re.search(r"Điều\s+\d+[a-z]?", hp, flags=re.IGNORECASE)
@@ -69,6 +105,10 @@ def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str, use_reranker: 
             base *= 0.70
         if art in explicit_arts:
             base += 0.020
+        if kws:
+            blob = _norm_vi(f"{row.get('heading_path') or ''} {row.get('label') or ''} {row.get('content') or ''}")
+            hit_ratio = sum(1.0 for kw in kws if kw in blob) / len(kws)
+            base += 0.004 * hit_ratio
         scored.append((base, -idx, row))
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
     ordered = [r for _, _, r in scored]
@@ -76,6 +116,7 @@ def rerank_vbpl_rows(rows: list[dict[str, Any]], query_text: str, use_reranker: 
         return ordered
     tok, mod = _get_reranker()
     if tok is None or mod is None:
+        warnings.warn(f"Missing reranker model at {RERANKER_ROOT}; falling back to RRF + lexical score.", RuntimeWarning)
         return ordered
     import torch
     cands = ordered[:15]
