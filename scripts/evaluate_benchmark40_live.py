@@ -314,7 +314,9 @@ def main() -> None:
             eff_inject = [k for did in top_docs for k in eff_provs_by_doc.get(did, [])[:2] if k not in ranked[:5]][:2]
 
         pack = list(ranked[:5]) + eff_inject
-        for k in ranked[5:8]:
+        for k in ranked[5:10]:
+            if len(pack) >= PACK_SIZE:
+                break
             if k not in pack:
                 pack.append(k)
 
@@ -326,6 +328,26 @@ def main() -> None:
                     top_docs.append(did)
                 if len(top_docs) >= 3:
                     break
+            # In-doc lexical candidates from top_docs[:3] (max 2)
+            indoc_cands = []
+            for did in top_docs:
+                for p in provs_by_doc.get(did, []):
+                    blob = norm_vi(f"{p.get('label','')} {p.get('excerpt','')}")
+                    sc = sum(1.0 for kw in kws if kw in blob)
+                    if sc > 0:
+                        art = extract_article_label(p.get("label", "")) or str(p.get("label", ""))
+                        k = (str(p["vbpl_id"]), art)
+                        if k not in pack:
+                            indoc_cands.append((sc, k))
+            indoc_cands.sort(key=lambda x: x[0], reverse=True)
+            added_indoc = 0
+            for _, k in indoc_cands:
+                if len(pack) >= PACK_SIZE or added_indoc >= 2:
+                    break
+                if k not in pack:
+                    pack.append(k)
+                    added_indoc += 1
+
             nb_cands = []
             for did in top_docs:
                 for nb_doc in amend_guide_adj.get(did, set()):

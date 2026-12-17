@@ -96,7 +96,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 11188.6
+      "latency_ms": 11295.7
     },
     {
       "id": "N02",
@@ -105,7 +105,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 10787.9
+      "latency_ms": 11003.3
     },
     {
       "id": "N03",
@@ -114,7 +114,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 11518.9
+      "latency_ms": 12418.8
     },
     {
       "id": "N04",
@@ -123,7 +123,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 11016.5
+      "latency_ms": 11334.4
     },
     {
       "id": "N05",
@@ -132,7 +132,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 10943.3
+      "latency_ms": 11971.8
     },
     {
       "id": "N06",
@@ -141,7 +141,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 10412.8
+      "latency_ms": 11655.9
     },
     {
       "id": "N07",
@@ -150,7 +150,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 11535.7
+      "latency_ms": 13869.8
     },
     {
       "id": "N08",
@@ -159,7 +159,7 @@
       "abstained": false,
       "expected_abstain": false,
       "expected_ground_ok": true,
-      "latency_ms": 10614.7
+      "latency_ms": 13510.3
     },
     {
       "id": "N09",
@@ -168,7 +168,7 @@
       "abstained": true,
       "expected_abstain": true,
       "expected_ground_ok": true,
-      "latency_ms": 9696.1
+      "latency_ms": 11153.9
     },
     {
       "id": "N10",
@@ -177,7 +177,7 @@
       "abstained": false,
       "expected_abstain": true,
       "expected_ground_ok": false,
-      "latency_ms": 8601.6
+      "latency_ms": 9876.1
     }
   ],
   "new10_passed": 9
