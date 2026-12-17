@@ -6,9 +6,11 @@ confidence or replace legal review.
 """
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from datetime import date, datetime
+from pathlib import Path
 from typing import Any, Sequence
 
 MIN_ANCHOR_COVERAGE = 0.40
@@ -47,6 +49,84 @@ def _citation_ready(row: dict[str, Any]) -> bool:
         and row.get("source_document_url")
         and row.get("content")
     )
+
+
+_STANDARD_LEGAL_CODES = {
+    "nd-cp", "tt-btc", "tt-btttt", "tt-bkhcn", "tt-bvhttdl",
+    "nq-hdtp", "qd-ttg", "vbhn-vpqh", "ttlt-tandtc", "vksndtc-bvhtt-bkh-btp",
+}
+_GENERIC_ENTITY_EXCLUSIONS = {
+    "viet", "viet nam", "chinh phu", "quoc hoi", "nha nuoc", "bo", "uy ban",
+    "toa an", "vien kiem sat", "luat", "nghi dinh", "thong tu", "phap lenh",
+    "quyet dinh", "dieu", "khoan", "chuong", "phu luc", "cuc", "so", "ban",
+    "hoi dong", "ngan hang", "tong cuc", "ubnd", "tand", "vksnd", "cp", "qh",
+    "vn", "civil", "code", "article", "law", "decree", "circular", "vietnam",
+    "eu", "gdpr", "dmca", "usa", "wto", "wipo", "asean",
+}
+
+
+def _load_legal_abbreviations() -> set[str]:
+    """Load folded standard legal abbreviations from project metadata."""
+    path = Path(__file__).resolve().parents[2] / "data" / "metadata" / "legal_abbreviation_map.json"
+    if not path.exists():
+        return set()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return set()
+    entries = data.get("entries", []) if isinstance(data, dict) else []
+    if not isinstance(entries, list):
+        return set()
+    out: set[str] = set()
+    for entry in entries:
+        if not isinstance(entry, dict) or not entry.get("short"):
+            continue
+        folded = _fold(str(entry["short"])).strip()
+        if folded:
+            out.add(folded)
+            for tok in re.findall(r"[a-z0-9-]+", folded):
+                if len(tok) >= 2:
+                    out.add(tok)
+    return out
+
+
+_LEGAL_ABBR_EXCLUSIONS: set[str] | None = None
+_PRIVATE_CONTEXT_RE = re.compile(
+    r"(?:dự án|du an|project|công ty|cong ty|doanh nghiệp|doanh nghiep|"
+    r"khách hàng|khach hang|vụ án|vu an|vụ việc|vu viec|vụ|vu|"
+    r"hệ thống|he thong|máy chủ|may chu|phần mềm nội bộ|phan mem noi bo|"
+    r"nội bộ|noi bo|hợp đồng|hop dong|phụ lục|phu luc)"
+    r"\s+(?:của\s+|cua\s+|riêng\s+của\s+|rieng\s+cua\s+)?"
+    r"([A-Z][A-Za-z0-9_-]{2,}(?:\s+[A-Z][A-Za-z0-9_-]{1,})?)"
+)
+_OF_ENTITY_RE = re.compile(r"\b(?:của|cua)\s+([A-Z][A-Za-z0-9_-]{2,})\b")
+_RECORD_CODE_RE = re.compile(r"\b([A-Z]{2,}(?:-[A-Z0-9]{2,})+)\b")
+
+
+def _extract_named_private_entities(question: str) -> set[str]:
+    """Extract named private entities, internal systems, or case/project codes."""
+    global _LEGAL_ABBR_EXCLUSIONS
+    if _LEGAL_ABBR_EXCLUSIONS is None:
+        _LEGAL_ABBR_EXCLUSIONS = _GENERIC_ENTITY_EXCLUSIONS | _load_legal_abbreviations()
+
+    cleaned = _SOURCE_REF.sub(" ", question or "")
+    cleaned = _VBPL_ID.sub(" ", cleaned)
+    entities: set[str] = set()
+
+    for code in _RECORD_CODE_RE.findall(cleaned):
+        folded = _fold(code)
+        if folded not in _STANDARD_LEGAL_CODES and folded not in _LEGAL_ABBR_EXCLUSIONS:
+            entities.add(folded)
+
+    for raw in _PRIVATE_CONTEXT_RE.findall(cleaned) + _OF_ENTITY_RE.findall(cleaned):
+        folded = _fold(raw).strip()
+        if len(folded) < 3 or folded in _LEGAL_ABBR_EXCLUSIONS:
+            continue
+        if any(folded.startswith(prefix + " ") for prefix in ("luat", "nghi dinh", "thong tu", "bo", "uy ban")):
+            continue
+        entities.add(folded)
+
+    return entities
 
 
 def _universal_claim_unsupported(question: str, rows: Sequence[dict[str, Any]]) -> bool:
@@ -129,6 +209,18 @@ def assess_hybrid_evidence(
             for row in exact_rows
         ):
             reasons.append("explicit_article_not_found_for_requested_source")
+
+    if usable:
+        private_entities = _extract_named_private_entities(question)
+        if private_entities:
+            evidence_text = _fold(
+                " ".join(
+                    " ".join(str(row.get(k) or "") for k in ("content", "title", "so_ky_hieu"))
+                    for row in usable
+                )
+            )
+            if any(entity not in evidence_text for entity in private_entities):
+                reasons.append("requested_entity_or_private_record_not_in_evidence")
 
     if _universal_claim_unsupported(question, usable):
         reasons.append("universal_claim_lacks_direct_textual_support")
