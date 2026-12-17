@@ -215,4 +215,7 @@ def search_vbpl_chunks_with_gate(
     )
     if not decision["abstained"]:
         decision["results"] = decision["results"][:min(max(int(top_k), 1), 100)]
+    r_status = get_reranker_status()
+    decision["reranker_status"] = r_status
+    decision["reranker_warning"] = r_status.get("warning")
     return decision

@@ -28,6 +28,10 @@ import onnxruntime as ort  # noqa: E402
 from supabase import create_client  # noqa: E402
 from tokenizers import Tokenizer  # noqa: E402
 
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
+
 BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
 ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
@@ -178,7 +182,7 @@ def main() -> None:
         res = sb.table("vbpl_document_fulltexts").select("normalized_text").eq("vbpl_id", did).execute()
         fulltexts[did] = res.data[0]["normalized_text"] if res.data else ""
 
-    def run_hybrid(qtext: str) -> tuple[list[tuple[str, str]], int, bool]:
+    def run_hybrid(qtext: str) -> tuple[list[tuple[str, str]], list[dict], int, bool]:
         emb = encoder.encode(qtext)
         res = None
         retries = 0
@@ -195,16 +199,17 @@ def main() -> None:
                 else:
                     timed_out = True
         if res is None:
-            return [], retries, timed_out
+            return [], [], retries, timed_out
+        raw_rows = res.data or []
         out, seen = [], set()
-        for r in res.data or []:
+        for r in raw_rows:
             did = str(r.get("vbpl_id", ""))
             art = extract_article_label(r.get("heading") or r.get("content") or "")
             key = (did, art)
             if did and key not in seen:
                 seen.add(key)
                 out.append(key)
-        return out, retries, timed_out
+        return out, raw_rows, retries, timed_out
 
     def run_graph(qtext: str) -> list[tuple[str, str]]:
         kws = tokenize_kw(qtext)
@@ -342,15 +347,37 @@ def main() -> None:
         return (pack + [k for k in ranked if k not in pack])[:30]
 
     modes = {"hybrid": [], "graph": [], "combined": []}
+    gate_stats = {"correct_refusal": 0, "abstention_total": 0, "false_refusal": 0, "answerable_total": 0, "per_q_gate": []}
     for q in questions:
-        if q["requires_abstention"]:
-            continue
         t0 = time.perf_counter()
         eq = expand_query(q["question"])
-        h, h_retries, h_timeout = run_hybrid(eq)
+        t_h0 = time.perf_counter()
+        h, raw_rows, h_retries, h_timeout = run_hybrid(eq)
+        embed_rpc_ms = round((time.perf_counter() - t_h0) * 1000, 1)
+
+        gate_dec = assess_hybrid_evidence(q["question"], raw_rows, corpus_as_of="2026-12-13")
+        abstained = bool(gate_dec.get("abstained"))
+        if q["requires_abstention"]:
+            gate_stats["abstention_total"] += 1
+            if abstained:
+                gate_stats["correct_refusal"] += 1
+        else:
+            gate_stats["answerable_total"] += 1
+            if abstained:
+                gate_stats["false_refusal"] += 1
+        gate_stats["per_q_gate"].append({"id": q["id"], "requires_abstention": q["requires_abstention"], "abstained": abstained, "confidence": gate_dec.get("confidence")})
+
+        if q["requires_abstention"]:
+            continue
+
+        t_g0 = time.perf_counter()
         g = run_graph(eq)
+        graph_ms = round((time.perf_counter() - t_g0) * 1000, 1)
+
+        t_f0 = time.perf_counter()
         c = fuse_rrf(h, g, f"{q['question']} {q.get('time_scope', '')}")
-        lat = (time.perf_counter() - t0) * 1000
+        fuse_rerank_ms = round((time.perf_counter() - t_f0) * 1000, 1)
+        lat = round((time.perf_counter() - t0) * 1000, 1)
 
         req_keys = []
         cit_ok = 0
@@ -378,7 +405,8 @@ def main() -> None:
             modes[mname].append({
                 "id": q["id"], "zone": q["zone"], "type": q["type"],
                 "hit5": hit5, "recall5": recall5, "mrr": rr,
-                "ev_comp": ev_comp, "cit_match": cit_rate, "pack_chars": pack_chars, "lat_ms": lat,
+                "ev_comp": ev_comp, "cit_match": cit_rate, "pack_chars": pack_chars,
+                "latency_ms": lat, "embed_rpc_ms": embed_rpc_ms, "graph_ms": graph_ms, "fuse_rerank_ms": fuse_rerank_ms,
                 "rpc_retries": h_retries, "rpc_timed_out": h_timeout,
                 "missing_top5": [f"{d}:{a}" for d, a in sorted(unique_req - top5)],
             })
@@ -405,21 +433,39 @@ def main() -> None:
 
     failed_combined = [x for x in modes["combined"] if x["hit5"] < 1.0 or x["recall5"] < 1.0]
     avg_pack_chars = round(sum(x["pack_chars"] for x in modes["combined"]) / len(modes["combined"]), 1)
-    lats = [x["lat_ms"] for x in modes["combined"]]
+    lats = [x["latency_ms"] for x in modes["combined"]]
     avg_lat_ms = round(sum(lats) / len(lats), 1)
+    p95_lat_ms = round(float(np.percentile(lats, 95)), 1)
     max_lat_ms = round(max(lats), 1)
+    over_30s = [{"id": x["id"], "latency_ms": x["latency_ms"], "embed_rpc_ms": x["embed_rpc_ms"], "fuse_rerank_ms": x["fuse_rerank_ms"]} for x in modes["combined"] if x["latency_ms"] > 30000]
+    tech_errors = sum(1 for x in modes["combined"] if x["rpc_timed_out"])
+    total_retries = sum(x["rpc_retries"] for x in modes["combined"])
+    gate_acc = round((gate_stats["correct_refusal"] + (gate_stats["answerable_total"] - gate_stats["false_refusal"])) / 40.0 * 100, 1)
     payload = {
         "pack_size": PACK_SIZE,
         "use_reranker": USE_RERANKER,
         "avg_pack_chars": avg_pack_chars,
         "avg_lat_ms": avg_lat_ms,
+        "p95_lat_ms": p95_lat_ms,
         "max_lat_ms": max_lat_ms,
+        "over_30s_count": len(over_30s),
+        "over_30s_questions": over_30s,
+        "tech_errors_count": tech_errors,
+        "total_rpc_retries": total_retries,
+        "abstention_gate": {
+            "threshold": 0.40,
+            "correct_refusal": gate_stats["correct_refusal"],
+            "abstention_total": gate_stats["abstention_total"],
+            "false_refusal": gate_stats["false_refusal"],
+            "answerable_total": gate_stats["answerable_total"],
+            "gate_accuracy": gate_acc,
+        },
         "summary": summary,
         "failed_combined": failed_combined,
         "per_q": modes["combined"],
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"pack_size": PACK_SIZE, "use_reranker": USE_RERANKER, "avg_lat_ms": avg_lat_ms, "max_lat_ms": max_lat_ms, "summary": summary["combined"]["all"]}, ensure_ascii=False, indent=2))
+    print(json.dumps({"pack_size": PACK_SIZE, "use_reranker": USE_RERANKER, "avg_lat_ms": avg_lat_ms, "p95_lat_ms": p95_lat_ms, "max_lat_ms": max_lat_ms, "over_30s_count": len(over_30s), "abstention_gate": payload["abstention_gate"], "summary": summary["combined"]["all"]}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

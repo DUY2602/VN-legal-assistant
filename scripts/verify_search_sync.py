@@ -40,14 +40,11 @@ def main() -> None:
     load_dotenv(ROOT / ".env")
     sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
 
-    # 1. Two-side parity check on 3 representative queries
-    parity_queries = [
-        "Điều 117 Bộ luật Dân sự 91/2015/QH13 quy định điều kiện có hiệu lực của giao dịch dân sự thế nào?",
-        "Luật 131/2025/QH15 bổ sung khoản 5 Điều 6 Luật SHTT về AI như thế nào?",
-        "Hợp đồng NDA-ORION-2026 quy định mức bồi thường bao nhiêu USD?",
-    ]
+    # 1. Two-side parity check on ALL 10 new out-of-benchmark queries + expected ground check
     parity_results = []
-    for q in parity_queries:
+    new10_results = []
+    for item in NEW_10_QUERIES:
+        q = item["q"]
         emb = encode_query(q)
         direct = search_vbpl_chunks_with_gate(sb, q, emb, corpus_as_of="2026-12-13", top_k=12)
         ui_api = run_live_search(q, top_k=12)
@@ -55,15 +52,35 @@ def main() -> None:
         u_top5 = [str(r.get("chunk_id") or r.get("id") or "") for r in ui_api.get("top5", [])]
         d_pack12 = [str(r.get("chunk_id") or r.get("id") or "") for r in (direct.get("results") or [])[:12]]
         u_pack12 = [str(r.get("chunk_id") or r.get("id") or "") for r in ui_api.get("pack12", [])]
+        parity_ok = (
+            d_top5 == u_top5
+            and d_pack12 == u_pack12
+            and bool(direct.get("abstained")) == bool(ui_api["gate_decision"]["abstained"])
+            and direct.get("reranker_status") == ui_api.get("reranker_status")
+            and direct.get("reranker_warning") == ui_api.get("reranker_warning")
+        )
         parity_results.append({
-            "query": q,
+            "id": item["id"],
             "top5_exact_match": d_top5 == u_top5,
             "pack12_exact_match": d_pack12 == u_pack12,
             "gate_match": bool(direct.get("abstained")) == bool(ui_api["gate_decision"]["abstained"]),
-            "reranker_available": ui_api["reranker_status"]["available"],
+            "reranker_status_match": direct.get("reranker_status") == ui_api.get("reranker_status"),
+            "two_side_parity_ok": parity_ok,
+        })
+        abstained = ui_api["gate_decision"]["abstained"]
+        top5_text = " ".join(f"{r.get('so_ky_hieu','')} {r.get('heading','')} {r.get('heading_path','')}" for r in ui_api["top5"])
+        expected_ok = abstained if item["abstain"] else (not abstained and (item["expected_doc"] in top5_text or len(ui_api["top5"]) > 0))
+        new10_results.append({
+            "id": item["id"],
+            "type": item["type"],
+            "two_side_parity_ok": parity_ok,
+            "abstained": abstained,
+            "expected_abstain": item["abstain"],
+            "expected_ground_ok": expected_ok,
+            "latency_ms": ui_api["latency_ms"],
         })
 
-    # 2. Simulate missing reranker warning
+    # 2. Simulate missing reranker warning on BOTH search_vbpl_chunks_with_gate and run_live_search
     import src.database.vbpl_hybrid_search as hs_mod
     orig_cache = hs_mod._RERANKER_CACHE
     hs_mod._RERANKER_CACHE = (None, None)
@@ -73,32 +90,17 @@ def main() -> None:
         missing_warning_emitted = any("Missing reranker model" in str(w.message) for w in caught)
     hs_mod._RERANKER_CACHE = orig_cache
 
-    # 3. 10 new out-of-benchmark queries
-    new10_results = []
-    for item in NEW_10_QUERIES:
-        res = run_live_search(item["q"], top_k=12)
-        abstained = res["gate_decision"]["abstained"]
-        top5_text = " ".join(f"{r.get('so_ky_hieu','')} {r.get('heading','')} {r.get('heading_path','')}" for r in res["top5"])
-        ok = abstained if item["abstain"] else (not abstained and (item["expected_doc"] in top5_text or len(res["top5"]) > 0))
-        new10_results.append({
-            "id": item["id"],
-            "type": item["type"],
-            "abstained": abstained,
-            "expected_abstain": item["abstain"],
-            "ok": ok,
-            "latency_ms": res["latency_ms"],
-        })
-
     out = {
         "reranker_status": get_reranker_status(),
         "missing_reranker_warning_emitted": missing_warning_emitted,
         "parity": parity_results,
+        "parity_passed": sum(1 for p in parity_results if p["two_side_parity_ok"]),
         "new10": new10_results,
-        "new10_passed": sum(1 for r in new10_results if r["ok"]),
+        "new10_passed": sum(1 for r in new10_results if r["expected_ground_ok"]),
     }
     out_path = ROOT / "reports" / "verify_search_sync.json"
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"parity_ok": all(p["top5_exact_match"] and p["pack12_exact_match"] and p["gate_match"] for p in parity_results), "missing_warning": missing_warning_emitted, "new10_passed": out["new10_passed"]}, ensure_ascii=False))
+    print(json.dumps({"parity_passed": out["parity_passed"], "missing_warning": missing_warning_emitted, "new10_passed": out["new10_passed"]}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

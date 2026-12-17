@@ -7,107 +7,177 @@
   "missing_reranker_warning_emitted": true,
   "parity": [
     {
-      "query": "Điều 117 Bộ luật Dân sự 91/2015/QH13 quy định điều kiện có hiệu lực của giao dịch dân sự thế nào?",
+      "id": "N01",
       "top5_exact_match": true,
       "pack12_exact_match": true,
       "gate_match": true,
-      "reranker_available": true
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
     },
     {
-      "query": "Luật 131/2025/QH15 bổ sung khoản 5 Điều 6 Luật SHTT về AI như thế nào?",
+      "id": "N02",
       "top5_exact_match": true,
       "pack12_exact_match": true,
       "gate_match": true,
-      "reranker_available": true
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
     },
     {
-      "query": "Hợp đồng NDA-ORION-2026 quy định mức bồi thường bao nhiêu USD?",
+      "id": "N03",
       "top5_exact_match": true,
       "pack12_exact_match": true,
       "gate_match": true,
-      "reranker_available": true
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N04",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N05",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N06",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N07",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N08",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N09",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N10",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
     }
   ],
+  "parity_passed": 10,
   "new10": [
     {
       "id": "N01",
       "type": "amends",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 11030.3
+      "expected_ground_ok": true,
+      "latency_ms": 11188.6
     },
     {
       "id": "N02",
       "type": "amends",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 10439.2
+      "expected_ground_ok": true,
+      "latency_ms": 10787.9
     },
     {
       "id": "N03",
       "type": "guides",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 11781.6
+      "expected_ground_ok": true,
+      "latency_ms": 11518.9
     },
     {
       "id": "N04",
       "type": "guides",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 10089.4
+      "expected_ground_ok": true,
+      "latency_ms": 11016.5
     },
     {
       "id": "N05",
       "type": "supersedes",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 10957.0
+      "expected_ground_ok": true,
+      "latency_ms": 10943.3
     },
     {
       "id": "N06",
       "type": "supersedes",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 10489.2
+      "expected_ground_ok": true,
+      "latency_ms": 10412.8
     },
     {
       "id": "N07",
       "type": "historical",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 11181.5
+      "expected_ground_ok": true,
+      "latency_ms": 11535.7
     },
     {
       "id": "N08",
       "type": "direct",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": false,
-      "ok": true,
-      "latency_ms": 10703.1
+      "expected_ground_ok": true,
+      "latency_ms": 10614.7
     },
     {
       "id": "N09",
       "type": "abstain",
+      "two_side_parity_ok": true,
       "abstained": true,
       "expected_abstain": true,
-      "ok": true,
-      "latency_ms": 9656.4
+      "expected_ground_ok": true,
+      "latency_ms": 9696.1
     },
     {
       "id": "N10",
       "type": "abstain",
+      "two_side_parity_ok": true,
       "abstained": false,
       "expected_abstain": true,
-      "ok": false,
-      "latency_ms": 8585.5
+      "expected_ground_ok": false,
+      "latency_ms": 8601.6
     }
   ],
   "new10_passed": 9
