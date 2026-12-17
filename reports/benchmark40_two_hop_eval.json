@@ -1,0 +1,123 @@
+{
+  "note": "Preliminary retrieval eval on unapproved candidate Benchmark v1.2, no LLM attached, Pack=12 + reranker + time_scope hints.",
+  "before_337bcfc": {
+    "attempt": 2,
+    "clean": true,
+    "timeouts": 0,
+    "retries": 0,
+    "avg_lat_ms": 8665.8,
+    "max_lat_ms": 11030.4,
+    "hit5_all": 84.4,
+    "hit5_v1": 88.9,
+    "hit5_v2": 75.0,
+    "hit5_v3": 86.7,
+    "recall5": 62.2,
+    "mrr": 0.781,
+    "ev_comp_12": 76.8,
+    "cit_match": 100.0,
+    "missed_hit5": [
+      "Q05",
+      "Q15",
+      "Q16",
+      "Q28",
+      "Q36"
+    ],
+    "missing_ev12": [
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q09",
+      "Q15",
+      "Q16",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q29",
+      "Q30",
+      "Q32",
+      "Q36"
+    ]
+  },
+  "after_runs": [
+    {
+      "attempt": 1,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 1,
+      "avg_lat_ms": 9045.4,
+      "max_lat_ms": 21697.2,
+      "hit5_all": 84.4,
+      "hit5_v1": 88.9,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 62.2,
+      "mrr": 0.781,
+      "ev_comp_12": 76.8,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q05",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    },
+    {
+      "attempt": 2,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 3,
+      "avg_lat_ms": 9625.6,
+      "max_lat_ms": 38564.0,
+      "hit5_all": 84.4,
+      "hit5_v1": 88.9,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 62.2,
+      "mrr": 0.781,
+      "ev_comp_12": 76.8,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q05",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    }
+  ],
+  "rescued_hit5": [],
+  "regressed_hit5": [],
+  "rescued_ev12": [],
+  "regressed_ev12": []
+}
