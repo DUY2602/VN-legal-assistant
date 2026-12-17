@@ -129,6 +129,68 @@ def rerank_vbpl_rows(
     return [r for _, _, r in blended] + ordered[len(cands):]
 
 
+def _expand_indoc_pack12(
+    client: Any,
+    ranked: list[dict[str, Any]],
+    query_text: str,
+    top_k: int,
+) -> list[dict[str, Any]]:
+    if not ranked or top_k < 10:
+        return ranked
+    pack = list(ranked[:10])
+    seen_keys: set[tuple[str, str]] = set()
+    for r in pack:
+        did = str(r.get("vbpl_id") or "")
+        hp = str(r.get("heading_path") or r.get("label") or r.get("heading") or r.get("content") or "")
+        m = re.search(r"Điều\s+\d+[a-z]?", hp, flags=re.IGNORECASE)
+        seen_keys.add((did, m.group(0).strip() if m else hp[:40]))
+
+    top_docs: list[str] = []
+    for r in ranked[:5]:
+        did = str(r.get("vbpl_id") or "")
+        if did and did not in top_docs:
+            top_docs.append(did)
+        if len(top_docs) >= 3:
+            break
+
+    kws = _tokenize_kw(query_text)
+    if top_docs and kws:
+        try:
+            res = client.table("vbpl_search_provisions").select("node_id,vbpl_id,so_ky_hieu,label,excerpt").in_("vbpl_id", top_docs).execute()
+            cands: list[tuple[float, dict[str, Any]]] = []
+            for p in res.data or []:
+                did = str(p.get("vbpl_id") or "")
+                lbl = str(p.get("label") or "")
+                m = re.search(r"Điều\s+\d+[a-z]?", lbl, flags=re.IGNORECASE)
+                art = m.group(0).strip() if m else lbl[:40]
+                if (did, art) in seen_keys:
+                    continue
+                blob = _norm_vi(f"{lbl} {p.get('excerpt') or ''}")
+                sc = sum(1.0 for kw in kws if kw in blob)
+                if sc > 0:
+                    cands.append((sc, {
+                        "chunk_id": p.get("node_id"),
+                        "vbpl_id": did,
+                        "so_ky_hieu": p.get("so_ky_hieu") or "",
+                        "heading_path": lbl,
+                        "label": lbl,
+                        "content": p.get("excerpt") or "",
+                        "source": "indoc_lexical",
+                    }))
+            cands.sort(key=lambda x: (-x[0], str(x[1].get("chunk_id") or "")))
+            added = 0
+            for _, item in cands:
+                if len(pack) >= top_k or added >= 2:
+                    break
+                pack.append(item)
+                added += 1
+        except Exception:
+            pass
+
+    pack_ids = {str(r.get("chunk_id") or id(r)) for r in pack}
+    return pack + [r for r in ranked[10:] if str(r.get("chunk_id") or id(r)) not in pack_ids]
+
+
 def search_vbpl_chunks(
     client: Any,
     query_text: str,
@@ -171,7 +233,8 @@ def search_vbpl_chunks(
     for attempt in range(len(RETRY_DELAYS) + 1):
         try:
             response = client.rpc("search_vbpl_chunks", params).execute()
-            return rerank_vbpl_rows(response.data or [], query_text or "", use_reranker=use_reranker)
+            ranked = rerank_vbpl_rows(response.data or [], query_text or "", use_reranker=use_reranker)
+            return _expand_indoc_pack12(client, ranked, query_text or "", top_k=min(max(int(top_k), 1), 100))
         except Exception:
             if attempt < len(RETRY_DELAYS):
                 time.sleep(RETRY_DELAYS[attempt])
