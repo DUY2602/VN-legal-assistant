@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 import re
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -19,10 +20,18 @@ if str(ROOT) not in sys.path:
 from scripts.live_search_api import run_live_search  # noqa: E402
 
 _MENTION_RE = re.compile(r"<@[A-Z0-9]+>\s*")
-
-
 _ART_RE = re.compile(r"\b(?:điều|dieu|article)\s+(\d+[a-z]?)\b", re.I)
 _SYM_RE = re.compile(r"\b(\d{1,4}/\d{4}/[A-ZĐ0-9-]+)\b", re.I)
+VIEWER_BASE_URL = os.getenv("VIEWER_BASE_URL", "http://localhost:5174").rstrip("/")
+
+
+def warm_up() -> float:
+    """Pre-load ONNX & reranker models with an internal warm-up query."""
+    t0 = time.perf_counter()
+    run_live_search("quyền tác giả", top_k=5)
+    ms = round((time.perf_counter() - t0) * 1000, 1)
+    print(f"[SlackBot] Models warmed up and ready in {ms} ms", flush=True)
+    return ms
 
 
 def handle_query(query_text: str, top_k: int = 12) -> dict[str, Any]:
@@ -43,18 +52,37 @@ def handle_query(query_text: str, top_k: int = 12) -> dict[str, Any]:
     return res
 
 
+def _resolve_article_label(item: dict[str, Any]) -> str:
+    art = str(item.get("article_number") or "").strip()
+    if art and art.lower() not in ("đầu văn bản", "0", "none"):
+        return f"Điều {art}"
+    for field in (item.get("heading_path"), item.get("content")):
+        m = _ART_RE.search(str(field or ""))
+        if m:
+            return f"Điều {m.group(1)}"
+    return "Đầu văn bản"
+
+
+def _truncate_words(text: str, limit: int) -> str:
+    clean = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(clean) <= limit:
+        return clean
+    cut = clean[:limit].rsplit(" ", 1)[0] if " " in clean[:limit] else clean[:limit]
+    return cut + "..."
+
+
 def _format_source_line(item: dict[str, Any]) -> str:
     sym = item.get("so_ky_hieu") or ""
-    art = item.get("article_number") or "Đầu văn bản"
+    art_label = _resolve_article_label(item)
     vid = item.get("vbpl_id") or ""
     s_ch = item.get("source_start_char")
     e_ch = item.get("source_end_char")
     link = (
-        f" (<http://localhost:5173/source.html?id={vid}&start={s_ch}&end={e_ch}|Mở bản lưu>)"
+        f" (<{VIEWER_BASE_URL}/source.html?id={vid}&start={s_ch}&end={e_ch}|Mở bản lưu>)"
         if vid and s_ch is not None and e_ch is not None
         else ""
     )
-    return f"Nguồn: *{sym} · Điều {art}*{link}"
+    return f"Nguồn: *{sym} · {art_label}*{link}"
 
 
 def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> str:
@@ -71,49 +99,67 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
     art_m = _ART_RE.search(q)
     sym_m = _SYM_RE.search(q)
 
-    if art_m and pack:
+    if art_m:
         req_art = art_m.group(1).lower()
         req_sym = sym_m.group(1).lower() if sym_m else None
-        matched = next(
-            (
-                it for it in pack
-                if str(it.get("article_number") or "").lower() == req_art
-                and (not req_sym or req_sym in str(it.get("so_ky_hieu") or "").lower())
-            ),
-            None,
+        matches = [
+            it for it in pack
+            if _resolve_article_label(it).lower() == f"điều {req_art}"
+            and (not req_sym or req_sym in str(it.get("so_ky_hieu") or "").lower())
+        ]
+        if not matches:
+            return (
+                f"Chưa tìm thấy đúng *Điều {art_m.group(1)}* trong gói bằng chứng hiện tại. "
+                "Bạn vui lòng nêu rõ thêm số hiệu văn bản hoặc kiểm tra lại điều khoản."
+            )
+        matched = matches[0]
+        sym = matched.get("so_ky_hieu") or ""
+        body = _truncate_words(matched.get("content") or "", 600)
+        distinct_docs = list(dict.fromkeys(str(m.get("so_ky_hieu") or "") for m in matches if m.get("so_ky_hieu")))
+        note = (
+            f"\n_Lưu ý: có nhiều văn bản có Điều {art_m.group(1)} ({', '.join(distinct_docs[:3])}); đang hiển thị theo *{sym}*._"
+            if (not req_sym and len(distinct_docs) > 1)
+            else ""
         )
-        if matched:
-            sym = matched.get("so_ky_hieu") or ""
-            art = matched.get("article_number") or ""
-            body = re.sub(r"\s+", " ", str(matched.get("content") or "")).strip()[:600]
-            return f"Theo *Điều {art} {sym}*:\n\n{body}\n\n{_format_source_line(matched)}"
+        return f"Theo *Điều {art_m.group(1)} {sym}*:\n\n{body}\n\n{_format_source_line(matched)}{note}"
 
+    seen: set[tuple[str, str]] = set()
     blocks = []
-    for i, item in enumerate(pack[:3], 1):
-        body = re.sub(r"\s+", " ", str(item.get("content") or "")).strip()[:200]
-        blocks.append(f"{i}. {body}\n   {_format_source_line(item)}")
+    for item in pack:
+        key = (str(item.get("vbpl_id") or item.get("so_ky_hieu") or ""), _resolve_article_label(item))
+        if key in seen:
+            continue
+        seen.add(key)
+        body = _truncate_words(item.get("content") or "", 200)
+        blocks.append(f"{len(blocks) + 1}. {body}\n   {_format_source_line(item)}")
+        if len(blocks) >= 3:
+            break
     return "\n\n".join(blocks) if blocks else "Không tìm thấy căn cứ phù hợp."
 
 
 def create_app() -> App:
     app = App(token=os.environ["SLACK_BOT_TOKEN"])
 
+    def _reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
+        ack = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
+        res = handle_query(text)
+        client.chat_update(channel=channel, ts=ack["ts"], text=format_slack_reply(res))
+
     @app.event("app_mention")
-    def on_mention(event: dict[str, Any], say: Any) -> None:
-        res = handle_query(event.get("text", ""))
-        say(format_slack_reply(res), thread_ts=event.get("thread_ts") or event.get("ts"))
+    def on_mention(event: dict[str, Any], client: Any) -> None:
+        _reply_with_ack(client, event["channel"], event.get("text", ""), event.get("thread_ts") or event["ts"])
 
     @app.event("message")
-    def on_dm(event: dict[str, Any], say: Any) -> None:
+    def on_dm(event: dict[str, Any], client: Any) -> None:
         if event.get("channel_type") != "im" or event.get("bot_id"):
             return
-        res = handle_query(event.get("text", ""))
-        say(format_slack_reply(res))
+        _reply_with_ack(client, event["channel"], event.get("text", ""))
 
     return app
 
 
 def main() -> None:
+    warm_up()
     app = create_app()
     handler = SocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])
     handler.start()

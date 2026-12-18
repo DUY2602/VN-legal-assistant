@@ -1,0 +1,25 @@
+{
+  "warm_up_ms": 63840.6,
+  "cases": [
+    {
+      "case": "1_specific_article",
+      "latency_ms": 11525.6,
+      "reply": "Theo *Điều 6 50/2005/QH11*:\n\nĐiều 6. Căn cứ phát sinh, xác lập quyền sở hữu trí tuệ 1. Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký. 2. Quyền liên quan phát sinh kể từ khi cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hoá được định hình hoặc thực hiện mà không gây phương hại đến quyền tác giả. 3. Quyền sở hữu công nghiệp được xác lập như sau: a) Quyền sở hữu công nghiệp...\n\nNguồn: *50/2005/QH11 · Điều 6*"
+    },
+    {
+      "case": "2_general_question",
+      "latency_ms": 8887.5,
+      "reply": "1. Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc giúp xác định một con người cụ thể, bao...\n   Nguồn: *91/2025/QH15 · Điều 2*\n\n2. 6. Việc khử nhân dạng dữ liệu cá nhân được quy định như sau: a) Cơ quan, tổ chức, cá nhân khử nhận dạng dữ liệu cá nhân có trách nhiệm kiểm soát và giám sát chặt chẽ quá trình khử nhận dạng dữ liệu...\n   Nguồn: *91/2025/QH15 · Điều 14*\n\n3. 4. Trường hợp chia sẻ dữ liệu cá nhân giữa các bộ phận trong cùng một cơ quan, tổ chức để xử lý dữ liệu cá nhân phù hợp với mục đích xử lý đã xác lập, cơ quan, tổ chức phải xây dựng quy trình kiểm...\n   Nguồn: *356/2025/NĐ-CP · Điều 7*"
+    },
+    {
+      "case": "3_abstention_question",
+      "latency_ms": 9137.0,
+      "reply": "Chưa đủ căn cứ trong kho tri thức hiện tại để trả lời câu hỏi này. Bạn vui lòng thu hẹp phạm vi hoặc bổ sung thêm thông tin, văn bản cần tra cứu."
+    },
+    {
+      "case": "4_dm_91_2025",
+      "latency_ms": 10421.8,
+      "reply": "1. Điều 4. Quyền và nghĩa vụ của chủ thể dữ liệu cá nhân 1. Quyền của chủ thể dữ liệu cá nhân bao gồm: a) Được biết về hoạt động xử lý dữ liệu cá nhân; b) Đồng ý hoặc không đồng ý, yêu cầu rút lại sự...\n   Nguồn: *91/2025/QH15 · Điều 4*\n\n2. Điều 10. Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý dữ liệu cá nhân 1. Chủ thể dữ liệu cá nhân có quyền yêu cầu rút lại sự đồng ý cho phép xử lý dữ liệu cá nhân, yêu cầu hạn chế xử lý dữ liệu...\n   Nguồn: *91/2025/QH15 · Điều 10*\n\n3. Mục 1 BẢO VỆ DỮ LIỆU CÁ NHÂN TRONG QUÁ TRÌNH XỬ LÝ DỮ LIỆU CÁ NHÂN Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân 1. Sự đồng ý của chủ thể dữ liệu cá nhân là việc chủ thể dữ liệu cá nhân cho phép xử...\n   Nguồn: *91/2025/QH15 · Điều 9*"
+    }
+  ]
+}
