@@ -37,26 +37,29 @@ def handle_query(query_text: str, top_k: int = 12) -> dict[str, Any]:
 
 
 def format_slack_reply(res: dict[str, Any]) -> str:
-    """Format search result or abstention gate decision for Slack."""
+    """Format search result or abstention gate decision cleanly for end users."""
     gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
     if gate.get("abstained"):
-        reasons = ", ".join(gate.get("reason_codes") or []) or "insufficient_basis"
-        msg = gate.get("message") or "Chưa đủ căn cứ trong kho tri thức hiện tại."
-        return f"*Trạng thái cổng:* Chưa đủ căn cứ (`{reasons}`)\n{msg}"
+        return (
+            "Chưa đủ căn cứ trong kho tri thức hiện tại để trả lời câu hỏi này. "
+            "Bạn vui lòng thu hẹp phạm vi hoặc bổ sung thêm thông tin, văn bản cần tra cứu."
+        )
 
     pack = res.get("pack12") or res.get("top5") or []
-    lines = [f"*Trạng thái cổng:* Đủ căn cứ (Pack-{len(pack)})"]
-    for i, item in enumerate(pack[:5], 1):
-        sym = item.get("so_ky_hieu") or item.get("vbpl_id") or ""
+    lines = ["Tìm thấy các căn cứ pháp lý liên quan:"]
+    for i, item in enumerate(pack[:3], 1):
+        sym = item.get("so_ky_hieu") or ""
         art = item.get("article_number") or "Đầu văn bản"
         vid = item.get("vbpl_id") or ""
         s_ch = item.get("source_start_char")
         e_ch = item.get("source_end_char")
-        span = f"[{s_ch}:{e_ch}]" if s_ch is not None and e_ch is not None else ""
+        link = (
+            f" (<http://localhost:5173/source.html?id={vid}&start={s_ch}&end={e_ch}|Mở bản lưu>)"
+            if vid and s_ch is not None and e_ch is not None
+            else ""
+        )
         excerpt = re.sub(r"\s+", " ", str(item.get("content") or "")).strip()[:160]
-        lines.append(f"{i}. *{sym} · Điều {art}* (`vbpl_id={vid}` {span})\n   _{excerpt}..._")
-    if res.get("reranker_warning"):
-        lines.append(f"_Cảnh báo reranker: {res['reranker_warning']}_")
+        lines.append(f"{i}. *{sym} · Điều {art}*{link}\n   _{excerpt}..._")
     return "\n".join(lines)
 
 
