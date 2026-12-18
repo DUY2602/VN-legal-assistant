@@ -158,6 +158,35 @@ def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = F
         return []
 
 
+def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
+    """Query Neo4j for newer documents that supersede any document in vbpl_ids."""
+    import os
+    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1":
+        return []
+    uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
+    user = os.getenv("NEO4J_USERNAME", "")
+    pwd = os.getenv("NEO4J_PASSWORD", "")
+    if not (uri and user and pwd and vbpl_ids):
+        return []
+    try:
+        from neo4j import GraphDatabase
+        driver = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=3.0)
+        with driver.session(database=os.getenv("NEO4J_DATABASE", "neo4j")) as s:
+            rows = s.run(
+                """
+                MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
+                WHERE old_doc.vbpl_id IN $ids
+                RETURN DISTINCT new_doc.vbpl_id AS vid LIMIT $lim
+                """,
+                ids=vbpl_ids, lim=limit,
+            )
+            out = [str(r["vid"]) for r in rows if r.get("vid")]
+        driver.close()
+        return out
+    except Exception:
+        return []
+
+
 def _expand_neo4j_supersedes_pack12(
     client: Any,
     ranked: list[dict[str, Any]],
@@ -168,11 +197,12 @@ def _expand_neo4j_supersedes_pack12(
     if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1" or not ranked or top_k < 10:
         return ranked
     top_docs = list(dict.fromkeys(str(r.get("vbpl_id")) for r in ranked[:5] if r.get("vbpl_id")))
-    rel_docs = _get_neo4j_related_docs(top_docs, limit=3)
+    rel_docs = _get_neo4j_superseding_docs(top_docs, limit=3)
     if not rel_docs:
         return ranked
-    seen = {(str(r.get("vbpl_id") or ""), str(r.get("article_number") or "")) for r in ranked}
+    seen = {(str(r.get("vbpl_id") or ""), str(r.get("article_number") or ""), int(r.get("chunk_index") or -1)) for r in ranked}
     extra: list[dict[str, Any]] = []
+    cues = ("hiệu lực", "chuyển tiếp", "hết hiệu lực", "bãi bỏ", "thay thế", "tổ chức thực hiện", "nộp cho cơ quan nhà nước có thẩm quyền trước ngày")
     for vid in rel_docs:
         if vid in top_docs:
             continue
@@ -189,8 +219,8 @@ def _expand_neo4j_supersedes_pack12(
             )
             for row in rows:
                 txt = (row.get("content") or "").lower()
-                if any(kw in txt for kw in ("hiệu lực", "chuyển tiếp", "hết hiệu lực")):
-                    key = (str(row.get("vbpl_id") or ""), str(row.get("article_number") or ""))
+                if any(kw in txt for kw in cues):
+                    key = (str(row.get("vbpl_id") or ""), str(row.get("article_number") or ""), int(row.get("chunk_index") or -1))
                     if key not in seen:
                         seen.add(key)
                         row.setdefault("similarity", 0.5)
