@@ -38,6 +38,26 @@ def _get_doc_meta(vbpl_ids: list[str]) -> dict[str, dict[str, Any]]:
     return {vid: _DOC_META_CACHE[vid] for vid in vbpl_ids if vid in _DOC_META_CACHE}
 
 
+def _split_slack_messages(text: str, max_len: int = 3500) -> list[str]:
+    """Split long Slack replies at sentence/newline boundaries without cutting mid-sentence."""
+    if len(text) <= max_len:
+        return [text]
+    parts: list[str] = []
+    rest = text
+    while len(rest) > max_len:
+        sub = rest[:max_len]
+        cut = max(sub.rfind("\n\n"), sub.rfind("\n"), sub.rfind(". "), sub.rfind(".; "))
+        if cut <= max_len // 3:
+            cut = max_len
+        else:
+            cut += 1
+        parts.append(rest[:cut].strip())
+        rest = rest[cut:].strip()
+    if rest:
+        parts.append(rest)
+    return parts
+
+
 def _truncate_sentences(text: str, limit: int) -> str:
     clean = re.sub(r"\s+", " ", str(text or "")).strip()
     if len(clean) <= limit:
@@ -138,7 +158,7 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
             )
         matched = matches[0]
         sym = matched.get("so_ky_hieu") or ""
-        body = _truncate_words(matched.get("content") or "", 600)
+        body = re.sub(r"\s+", " ", str(matched.get("content") or "")).strip()
         distinct_docs = list(dict.fromkeys(str(m.get("so_ky_hieu") or "") for m in matches if m.get("so_ky_hieu")))
         note = (
             f"\n_Lưu ý: có nhiều văn bản có Điều {art_m.group(1)} ({', '.join(distinct_docs[:3])}); đang hiển thị theo *{sym}*._"
@@ -183,7 +203,7 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
         if key in seen:
             continue
         seen.add(key)
-        body = _truncate_words(item.get("content") or "", 200)
+        body = _truncate_sentences(item.get("content") or "", 280)
         blocks.append(f"{len(blocks) + 1}. {body}\n   {_format_source_line(item)}")
         if len(blocks) >= 3:
             break
@@ -196,7 +216,10 @@ def create_app() -> App:
     def _reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
         ack = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
         res = handle_query(text)
-        client.chat_update(channel=channel, ts=ack["ts"], text=format_slack_reply(res))
+        parts = _split_slack_messages(format_slack_reply(res))
+        client.chat_update(channel=channel, ts=ack["ts"], text=parts[0])
+        for extra in parts[1:]:
+            client.chat_postMessage(channel=channel, thread_ts=thread_ts or ack["ts"], text=extra)
 
     @app.event("app_mention")
     def on_mention(event: dict[str, Any], client: Any) -> None:
