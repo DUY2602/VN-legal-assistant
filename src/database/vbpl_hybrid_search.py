@@ -129,8 +129,11 @@ def rerank_vbpl_rows(
     return [r for _, _, r in blended] + ordered[len(cands):]
 
 
-def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
-    """Query Neo4j cloud for related document IDs (supersedes/amends/guides), with safe fallback."""
+def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = False) -> list[str]:
+    """Query Neo4j cloud for related document IDs (opt-in via ENABLE_NEO4J_GRAPH=1 or force=True)."""
+    import os
+    if not force and os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1":
+        return []
     uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
     user = os.getenv("NEO4J_USERNAME", "")
     pwd = os.getenv("NEO4J_PASSWORD", "")
