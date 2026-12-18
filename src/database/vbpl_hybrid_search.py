@@ -158,6 +158,55 @@ def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = F
         return []
 
 
+def _expand_neo4j_supersedes_pack12(
+    client: Any,
+    ranked: list[dict[str, Any]],
+    top_k: int,
+) -> list[dict[str, Any]]:
+    """Opt-in (ENABLE_NEO4J_GRAPH=1): pull effectiveness/transitional articles of superseding docs into Pack-12."""
+    import os
+    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1" or not ranked or top_k < 10:
+        return ranked
+    top_docs = list(dict.fromkeys(str(r.get("vbpl_id")) for r in ranked[:5] if r.get("vbpl_id")))
+    rel_docs = _get_neo4j_related_docs(top_docs, limit=3)
+    if not rel_docs:
+        return ranked
+    seen = {(str(r.get("vbpl_id") or ""), str(r.get("article_number") or "")) for r in ranked}
+    extra: list[dict[str, Any]] = []
+    for vid in rel_docs:
+        if vid in top_docs:
+            continue
+        try:
+            rows = (
+                client.table("vbpl_document_chunks")
+                .select("vbpl_id,article_number,content,chunk_index")
+                .eq("vbpl_id", vid)
+                .order("chunk_index")
+                .limit(20)
+                .execute()
+                .data
+                or []
+            )
+            for row in rows:
+                txt = (row.get("content") or "").lower()
+                if any(kw in txt for kw in ("hiệu lực", "chuyển tiếp", "hết hiệu lực")):
+                    key = (str(row.get("vbpl_id") or ""), str(row.get("article_number") or ""))
+                    if key not in seen:
+                        seen.add(key)
+                        row.setdefault("similarity", 0.5)
+                        extra.append(row)
+                        if len(extra) >= 2:
+                            break
+        except Exception:
+            continue
+        if len(extra) >= 2:
+            break
+    if not extra:
+        return ranked
+    base = ranked[: max(5, top_k - len(extra))]
+    return (base + extra)[:top_k]
+
+
 def _expand_indoc_pack12(
     client: Any,
     ranked: list[dict[str, Any]],
@@ -263,7 +312,9 @@ def search_vbpl_chunks(
         try:
             response = client.rpc("search_vbpl_chunks", params).execute()
             ranked = rerank_vbpl_rows(response.data or [], query_text or "", use_reranker=use_reranker)
-            return _expand_indoc_pack12(client, ranked, query_text or "", top_k=min(max(int(top_k), 1), 100))
+            k_lim = min(max(int(top_k), 1), 100)
+            out = _expand_indoc_pack12(client, ranked, query_text or "", top_k=k_lim)
+            return _expand_neo4j_supersedes_pack12(client, out, top_k=k_lim)
         except Exception:
             if attempt < len(RETRY_DELAYS):
                 time.sleep(RETRY_DELAYS[attempt])
