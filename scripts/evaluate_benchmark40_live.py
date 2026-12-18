@@ -32,7 +32,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
 
-BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_2.json"
+BENCHMARK_PATH = Path(os.environ.get("BENCHMARK_PATH", str(ROOT / "data/evaluation/ground_truth_40_v1_2.json")))
 ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
 PACK_SIZE = int(os.environ.get("PACK_SIZE", "12"))
@@ -403,7 +403,7 @@ def main() -> None:
 
         req_keys = []
         cit_ok = 0
-        for t in q["targets"]:
+        for t in (q.get("direct_targets") or q["targets"]):
             art = "Đầu văn bản" if t["article"] == "Đầu văn bản" else extract_article_label(t["article"])
             req_keys.append((t["vbpl_id"], art))
             txt = fulltexts.get(t["vbpl_id"], "")
