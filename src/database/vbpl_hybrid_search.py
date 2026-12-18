@@ -129,6 +129,32 @@ def rerank_vbpl_rows(
     return [r for _, _, r in blended] + ordered[len(cands):]
 
 
+def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
+    """Query Neo4j cloud for related document IDs (supersedes/amends/guides), with safe fallback."""
+    uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
+    user = os.getenv("NEO4J_USERNAME", "")
+    pwd = os.getenv("NEO4J_PASSWORD", "")
+    if not (uri and user and pwd and vbpl_ids):
+        return []
+    try:
+        from neo4j import GraphDatabase
+        driver = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=3.0)
+        with driver.session(database=os.getenv("NEO4J_DATABASE", "neo4j")) as s:
+            rows = s.run(
+                """
+                MATCH (d:Document)-[e:RELATES_TO]-(rel:Document)
+                WHERE d.vbpl_id IN $ids AND e.relation_type IN ['supersedes', 'amends', 'guides']
+                RETURN DISTINCT rel.vbpl_id AS vid LIMIT $lim
+                """,
+                ids=vbpl_ids, lim=limit,
+            )
+            out = [str(r["vid"]) for r in rows if r.get("vid")]
+        driver.close()
+        return out
+    except Exception:
+        return []
+
+
 def _expand_indoc_pack12(
     client: Any,
     ranked: list[dict[str, Any]],
