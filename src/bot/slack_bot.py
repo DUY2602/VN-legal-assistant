@@ -11,6 +11,7 @@ from typing import Any
 from dotenv import load_dotenv
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
+from supabase import create_client
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -22,7 +23,30 @@ from scripts.live_search_api import run_live_search  # noqa: E402
 _MENTION_RE = re.compile(r"<@[A-Z0-9]+>\s*")
 _ART_RE = re.compile(r"\b(?:điều|dieu|article)\s+(\d+[a-z]?)\b", re.I)
 _SYM_RE = re.compile(r"\b(\d{1,4}/\d{4}/[A-ZĐ0-9-]+)\b", re.I)
+_LATEST_RE = re.compile(r"\b(mới nhất|moi nhat|hiện hành|hien hanh|mới ban hành|moi ban hanh)\b", re.I)
+_YEAR_RE = re.compile(r"/(\d{4})/")
 VIEWER_BASE_URL = os.getenv("VIEWER_BASE_URL", "http://localhost:5174").rstrip("/")
+_DOC_META_CACHE: dict[str, dict[str, Any]] | None = None
+
+
+def _get_doc_meta(vbpl_ids: list[str]) -> dict[str, dict[str, Any]]:
+    global _DOC_META_CACHE
+    if _DOC_META_CACHE is None:
+        sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
+        rows = sb.table("vbpl_documents").select("vbpl_id,so_ky_hieu,title,ngay_ban_hanh,tinh_trang_hieu_luc").execute().data or []
+        _DOC_META_CACHE = {str(r["vbpl_id"]): r for r in rows}
+    return {vid: _DOC_META_CACHE[vid] for vid in vbpl_ids if vid in _DOC_META_CACHE}
+
+
+def _truncate_sentences(text: str, limit: int) -> str:
+    clean = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(clean) <= limit:
+        return clean
+    sub = clean[:limit]
+    last_dot = max(sub.rfind(". "), sub.rfind(".; "))
+    if last_dot > limit // 3:
+        return sub[: last_dot + 1].strip()
+    return _truncate_words(clean, limit)
 
 
 def warm_up() -> float:
@@ -122,6 +146,35 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
             else ""
         )
         return f"Theo *Điều {art_m.group(1)} {sym}*:\n\n{body}\n\n{_format_source_line(matched)}{note}"
+
+    if _LATEST_RE.search(q) and pack:
+        vids = [str(it.get("vbpl_id") or "") for it in pack if it.get("vbpl_id")]
+        meta_map = _get_doc_meta(vids)
+        candidates = []
+        for it in pack:
+            vid = str(it.get("vbpl_id") or "")
+            m = meta_map.get(vid)
+            if not m:
+                continue
+            status = str(m.get("tinh_trang_hieu_luc") or "")
+            if "hết hiệu lực" in status.lower() and "một phần" not in status.lower():
+                continue
+            date_str = str(m.get("ngay_ban_hanh") or "")
+            ym = _YEAR_RE.search(str(m.get("so_ky_hieu") or ""))
+            year = int(ym.group(1)) if ym else 0
+            candidates.append((date_str, year, it, m))
+        if not candidates:
+            return (
+                "Kho hiện tại chưa đủ thông tin ngày ban hành hoặc trạng thái hiệu lực để xác định "
+                "văn bản mới nhất cho câu hỏi này."
+            )
+        candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        _, _, best_it, best_m = candidates[0]
+        body = _truncate_sentences(best_it.get("content") or "", 650)
+        ngay = best_m.get("ngay_ban_hanh") or "chưa rõ ngày"
+        tt = best_m.get("tinh_trang_hieu_luc") or "Chưa xác định"
+        header = f"Văn bản mới nhất hiện có trong kho liên quan tới câu hỏi là *{best_m.get('title')}* (*{best_m.get('so_ky_hieu')}*, ban hành {ngay}, trạng thái: {tt}):"
+        return f"{header}\n\n{body}\n\n{_format_source_line(best_it)}"
 
     seen: set[tuple[str, str]] = set()
     blocks = []
