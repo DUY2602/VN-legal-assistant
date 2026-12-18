@@ -187,7 +187,11 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
         return []
 
 
-def _infer_article_and_span(content: str, fulltext: str) -> tuple[str | None, int | None, int | None]:
+def _infer_article_and_span(
+    content: str,
+    fulltext: str,
+    cues: tuple[str, ...] = (),
+) -> tuple[str | None, int | None, int | None]:
     """Infer owning article number and (char_start, char_end) of a chunk from document fulltext."""
     import re
     if not content:
@@ -197,6 +201,14 @@ def _infer_article_and_span(content: str, fulltext: str) -> tuple[str | None, in
         start = fulltext.find(probe)
         if start >= 0:
             end = min(len(fulltext), start + len(content))
+            if cues:
+                headings = list(re.finditer(r"(?:^|\n)\s*Điều\s+(\d+[a-z]?)\b[^\n]*", content, re.I))
+                for idx, hm in enumerate(headings):
+                    sec_end = headings[idx + 1].start() if idx + 1 < len(headings) else len(content)
+                    sec_txt = content[hm.start():sec_end].lower()
+                    if any(kw in sec_txt for kw in cues):
+                        h_off = hm.start() + (1 if hm.group(0).startswith("\n") else 0)
+                        return hm.group(1), start + h_off, end
             matches = list(re.finditer(r"(?:^|\n)\s*Điều\s+(\d+[a-z]?)\b", fulltext[: start + 15], re.I))
             if matches:
                 return matches[-1].group(1), start, end
@@ -267,7 +279,7 @@ def _expand_neo4j_supersedes_pack12(
             for row in rows:
                 txt = (row.get("content") or "").lower()
                 if any(kw in txt for kw in cues):
-                    inferred_art, c_start, c_end = _infer_article_and_span(row.get("content") or "", fulltext)
+                    inferred_art, c_start, c_end = _infer_article_and_span(row.get("content") or "", fulltext, cues=cues)
                     if not row.get("article_number") and inferred_art:
                         row["article_number"] = inferred_art
                     if c_start is not None:

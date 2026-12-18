@@ -14,3 +14,16 @@ def test_infer_article_mid_chunk_opening():
     assert art == "5"
     assert start == fulltext.find(chunk)
     assert end == start + len(chunk)
+
+
+def test_infer_article_mid_chunk_effectiveness_heading():
+    fulltext = (
+        "Điều 3. Các mẫu văn bản\na) Mẫu số 01: Giấy chứng nhận.\n"
+        "Điều 4. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành từ ngày 01/07/2026."
+    )
+    chunk = "a) Mẫu số 01: Giấy chứng nhận.\nĐiều 4. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành từ ngày 01/07/2026."
+    cues = ("hiệu lực thi hành", "quy định chuyển tiếp", "điều khoản chuyển tiếp", "có hiệu lực kể từ")
+    art, start, end = _infer_article_and_span(chunk, fulltext, cues=cues)
+    assert art == "4"
+    assert start == fulltext.find("Điều 4. Hiệu lực thi hành")
+    assert end == fulltext.find(chunk) + len(chunk)
