@@ -49,3 +49,13 @@ def test_is_effectiveness_query_and_slack_supersedes():
     reply = format_slack_reply(res, "Thông tư 08/2023/TT-BVHTTDL còn hiệu lực không?")
     assert "08/2026/TT-BVHTTDL" in reply
     assert "Điều 4" in reply and "Điều 5" in reply
+
+
+def test_expand_preserves_top5_and_skips_non_effectiveness(monkeypatch):
+    from src.database.vbpl_hybrid_search import _expand_neo4j_supersedes_pack12
+
+    monkeypatch.setenv("ENABLE_NEO4J_GRAPH", "1")
+    ranked = [{"vbpl_id": f"d{i}", "article_number": str(i)} for i in range(6)]
+    out = _expand_neo4j_supersedes_pack12(None, ranked, 12, query_text="Quyền tác giả là gì?")
+    assert out == ranked
+    assert out[:5] == ranked[:5]
