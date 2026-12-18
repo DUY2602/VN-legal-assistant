@@ -403,13 +403,14 @@ def main() -> None:
 
         req_keys = []
         cit_ok = 0
-        for t in (q.get("direct_targets") or q["targets"]):
+        direct_targets = q.get("direct_targets") or q["targets"]
+        for t in direct_targets:
             art = "Đầu văn bản" if t["article"] == "Đầu văn bản" else extract_article_label(t["article"])
             req_keys.append((t["vbpl_id"], art))
             txt = fulltexts.get(t["vbpl_id"], "")
             if txt and 0 <= t["start"] < t["end"] <= len(txt):
                 cit_ok += 1
-        cit_rate = cit_ok / len(q["targets"])
+        cit_rate = cit_ok / len(direct_targets)
         unique_req = set(req_keys)
 
         for mname, ranked in (("hybrid", h), ("graph", g), ("combined", c)):
