@@ -187,6 +187,24 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
         return []
 
 
+def _infer_article_and_span(content: str, fulltext: str) -> tuple[str | None, int | None, int | None]:
+    """Infer owning article number and (char_start, char_end) of a chunk from document fulltext."""
+    import re
+    if not content:
+        return None, None, None
+    if fulltext:
+        probe = content[:80]
+        start = fulltext.find(probe)
+        if start >= 0:
+            end = min(len(fulltext), start + len(content))
+            matches = list(re.finditer(r"(?:^|\n)\s*Điều\s+(\d+[a-z]?)\b", fulltext[: start + 15], re.I))
+            if matches:
+                return matches[-1].group(1), start, end
+            return None, start, end
+    m = re.search(r"Điều\s+(\d+[a-z]?)\b", content, re.I)
+    return (m.group(1) if m else None), None, None
+
+
 def _expand_neo4j_supersedes_pack12(
     client: Any,
     ranked: list[dict[str, Any]],
@@ -226,6 +244,16 @@ def _expand_neo4j_supersedes_pack12(
                 or []
             )
             so_ky_hieu = doc_meta[0].get("so_ky_hieu") if doc_meta else None
+            ft_rows = (
+                client.table("vbpl_document_fulltexts")
+                .select("normalized_text")
+                .eq("vbpl_id", vid)
+                .limit(1)
+                .execute()
+                .data
+                or []
+            )
+            fulltext = (ft_rows[0].get("normalized_text") or "") if ft_rows else ""
             rows = (
                 client.table("vbpl_document_chunks")
                 .select("vbpl_id,article_number,content,chunk_index")
@@ -236,14 +264,15 @@ def _expand_neo4j_supersedes_pack12(
                 .data
                 or []
             )
-            import re
             for row in rows:
                 txt = (row.get("content") or "").lower()
                 if any(kw in txt for kw in cues):
-                    if not row.get("article_number"):
-                        m_art = re.search(r"Điều\s+(\d+[a-z]?)", row.get("content") or "", re.I)
-                        if m_art:
-                            row["article_number"] = m_art.group(1)
+                    inferred_art, c_start, c_end = _infer_article_and_span(row.get("content") or "", fulltext)
+                    if not row.get("article_number") and inferred_art:
+                        row["article_number"] = inferred_art
+                    if c_start is not None:
+                        row["char_start"] = c_start
+                        row["char_end"] = c_end
                     if so_ky_hieu and not row.get("so_ky_hieu"):
                         row["so_ky_hieu"] = so_ky_hieu
                     key = (str(row.get("vbpl_id") or ""), str(row.get("article_number") or ""), int(row.get("chunk_index") or -1))
