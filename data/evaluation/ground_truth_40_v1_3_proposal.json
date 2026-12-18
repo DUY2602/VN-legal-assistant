@@ -400,13 +400,6 @@
       "time_scope": "22/04/2026, ngày ký Thông tư 08/2026; Điều 4 khoản 1 quy định hiệu lực kể từ ngày ký.",
       "direct_targets": [
         {
-          "doc_code": "08/2023/TT-BVHTTDL",
-          "article": "Điều 1",
-          "vbpl_id": "160708",
-          "start": 1117,
-          "end": 1304
-        },
-        {
           "doc_code": "08/2026/TT-BVHTTDL",
           "article": "Điều 4",
           "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
@@ -422,6 +415,13 @@
         },
         {
           "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Đầu văn bản",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 143,
+          "end": 175
+        },
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
           "article": "Điều 5",
           "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
           "start": 5453,
@@ -430,11 +430,11 @@
       ],
       "context_targets": [
         {
-          "doc_code": "08/2026/TT-BVHTTDL",
-          "article": "Đầu văn bản",
-          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
-          "start": 143,
-          "end": 175
+          "doc_code": "08/2023/TT-BVHTTDL",
+          "article": "Điều 1",
+          "vbpl_id": "160708",
+          "start": 1117,
+          "end": 1304
         }
       ],
       "v1_3_standardization_note": "Bỏ 'Không.' mở đầu; đối soát metadata 08/2023 (hết HL một phần) vs Điều 4(2) 08/2026 (hết HL toàn bộ từ 22/04/2026)."
@@ -957,7 +957,7 @@
       "zone": 2,
       "requires_abstention": false,
       "question": "Hợp đồng thương mại thông thường ghi phạt 12% giá trị phần nghĩa vụ bị vi phạm. Có thể viện dẫn quyền tự thỏa thuận của BLDS để áp dụng toàn bộ 12% không?",
-      "expected_answer": "Không mặc nhiên. Luật Thương mại giới hạn 8% giá trị phần nghĩa vụ bị vi phạm, trừ Điều 266.",
+      "expected_answer": "Không mặc nhiên. BLDS (khoản 2 Điều 418) cho phép các bên thỏa thuận mức phạt vi phạm trừ trường hợp luật liên quan có quy định khác; Luật Thương mại (Điều 301) giới hạn không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm, trừ trường hợp quy định tại Điều 266.",
       "targets": [
         {
           "doc_code": "91/2015/QH13",
@@ -1204,7 +1204,7 @@
       "zone": 3,
       "requires_abstention": false,
       "question": "Đối chiếu khoản 2–4 Điều 3 Luật 91/2025/QH15 và khoản 2 Điều 21 VBHN 39/VBHN-VPQH: các bản nguồn quy định gì về mục đích, thời gian lưu và bảo vệ dữ liệu cá nhân khách hàng?",
-      "expected_answer": "Xử lý đúng phạm vi, mục đích; lưu phù hợp mục đích; bảo đảm chính xác và biện pháp bảo vệ; thông báo mục đích/phạm vi và biện pháp quản lý kỹ thuật.",
+      "expected_answer": "Luật 91/2025/QH15 (Điều 3 khoản 2–4): thu thập, xử lý đúng phạm vi, mục đích cụ thể, rõ ràng; bảo đảm chính xác, lưu trữ trong khoảng thời gian phù hợp với mục đích xử lý trừ trường hợp pháp luật có quy định khác; thực hiện đồng bộ biện pháp thể chế, kỹ thuật, con người. VBHN 39/VBHN-VPQH (Điều 21 khoản 2 điểm a–c): thông báo hình thức, phạm vi, địa điểm, mục đích; sử dụng đúng mục đích và lưu trữ trong khoảng thời gian nhất định theo quy định pháp luật hoặc theo thỏa thuận giữa hai bên; tiến hành biện pháp quản lý, kỹ thuật cần thiết để bảo vệ.",
       "targets": [
         {
           "doc_code": "91/2025/QH15",
@@ -1318,7 +1318,7 @@
       "zone": 3,
       "requires_abstention": false,
       "question": "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 21, 22 VBHN 39/VBHN-VPQH: quyền yêu cầu sửa thông tin cá nhân sai trên mạng và trách nhiệm xử lý được mô tả thế nào?",
-      "expected_answer": "Chủ thể có quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa/kiểm tra/đính chính/hủy bỏ; đơn vị phải xử lý và không sử dụng/cung cấp thông tin liên quan cho đến khi đính chính.",
+      "expected_answer": "Theo Luật 91/2025/QH15 (Điều 4): chủ thể dữ liệu có quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu cá nhân. Theo VBHN 39/VBHN-VPQH (Điều 21 khoản 2 điểm d, Điều 22 khoản 1): cá nhân có quyền yêu cầu tổ chức, cá nhân lưu trữ kiểm tra, đính chính hoặc hủy bỏ thông tin trên môi trường mạng; đơn vị lưu trữ phải tiến hành ngay các biện pháp cần thiết khi nhận được yêu cầu và không được cung cấp hoặc sử dụng thông tin liên quan cho đến khi thông tin đó được đính chính lại.",
       "targets": [
         {
           "doc_code": "91/2025/QH15",
@@ -1641,13 +1641,6 @@
           "end": 9865
         },
         {
-          "doc_code": "20/2023/QH15",
-          "article": "Điều 12",
-          "vbpl_id": "165913",
-          "start": 9866,
-          "end": 10217
-        },
-        {
           "doc_code": "137/2024/NĐ-CP",
           "article": "Điều 5",
           "vbpl_id": "171147",
@@ -1670,6 +1663,13 @@
         }
       ],
       "context_targets": [
+        {
+          "doc_code": "20/2023/QH15",
+          "article": "Điều 12",
+          "vbpl_id": "165913",
+          "start": 9866,
+          "end": 10217
+        },
         {
           "doc_code": "137/2024/NĐ-CP",
           "article": "Điều 22",
@@ -1792,13 +1792,6 @@
       "time_scope": "Mốc 01/07/2026 theo Điều 44 bản nguồn; không kết luận hiệu lực hiện hành độc lập.",
       "direct_targets": [
         {
-          "doc_code": "24/2018/QH14",
-          "article": "Điều 43",
-          "vbpl_id": "132957",
-          "start": 61420,
-          "end": 61482
-        },
-        {
           "doc_code": "116/2025/QH15",
           "article": "Điều 44",
           "vbpl_id": "187039",
@@ -1820,7 +1813,15 @@
           "end": 85938
         }
       ],
-      "context_targets": [],
+      "context_targets": [
+        {
+          "doc_code": "24/2018/QH14",
+          "article": "Điều 43",
+          "vbpl_id": "132957",
+          "start": 61420,
+          "end": 61482
+        }
+      ],
       "v1_3_standardization_note": "Ghi nhận xung đột metadata 24/2018 (Còn HL) vs Điều 44(2) Luật 116/2025 (hết HL từ 01/07/2026)."
     },
     {
