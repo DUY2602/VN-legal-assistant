@@ -202,11 +202,30 @@ def _expand_neo4j_supersedes_pack12(
         return ranked
     seen = {(str(r.get("vbpl_id") or ""), str(r.get("article_number") or ""), int(r.get("chunk_index") or -1)) for r in ranked}
     extra: list[dict[str, Any]] = []
-    cues = ("hiệu lực", "chuyển tiếp", "hết hiệu lực", "bãi bỏ", "thay thế", "tổ chức thực hiện", "nộp cho cơ quan nhà nước có thẩm quyền trước ngày")
+    cues = (
+        "hiệu lực thi hành",
+        "quy định chuyển tiếp",
+        "điều khoản chuyển tiếp",
+        "có hiệu lực kể từ",
+        "thay thế thông tư",
+        "bãi bỏ",
+        "trước ngày thông tư này có hiệu lực",
+        "nộp cho cơ quan nhà nước có thẩm quyền trước ngày",
+    )
     for vid in rel_docs:
         if vid in top_docs:
             continue
         try:
+            doc_meta = (
+                client.table("vbpl_documents")
+                .select("so_ky_hieu,title")
+                .eq("vbpl_id", vid)
+                .limit(1)
+                .execute()
+                .data
+                or []
+            )
+            so_ky_hieu = doc_meta[0].get("so_ky_hieu") if doc_meta else None
             rows = (
                 client.table("vbpl_document_chunks")
                 .select("vbpl_id,article_number,content,chunk_index")
@@ -217,9 +236,16 @@ def _expand_neo4j_supersedes_pack12(
                 .data
                 or []
             )
+            import re
             for row in rows:
                 txt = (row.get("content") or "").lower()
                 if any(kw in txt for kw in cues):
+                    if not row.get("article_number"):
+                        m_art = re.search(r"Điều\s+(\d+[a-z]?)", row.get("content") or "", re.I)
+                        if m_art:
+                            row["article_number"] = m_art.group(1)
+                    if so_ky_hieu and not row.get("so_ky_hieu"):
+                        row["so_ky_hieu"] = so_ky_hieu
                     key = (str(row.get("vbpl_id") or ""), str(row.get("article_number") or ""), int(row.get("chunk_index") or -1))
                     if key not in seen:
                         seen.add(key)
@@ -343,8 +369,7 @@ def search_vbpl_chunks(
             response = client.rpc("search_vbpl_chunks", params).execute()
             ranked = rerank_vbpl_rows(response.data or [], query_text or "", use_reranker=use_reranker)
             k_lim = min(max(int(top_k), 1), 100)
-            out = _expand_indoc_pack12(client, ranked, query_text or "", top_k=k_lim)
-            return _expand_neo4j_supersedes_pack12(client, out, top_k=k_lim)
+            return _expand_indoc_pack12(client, ranked, query_text or "", top_k=k_lim)
         except Exception:
             if attempt < len(RETRY_DELAYS):
                 time.sleep(RETRY_DELAYS[attempt])
