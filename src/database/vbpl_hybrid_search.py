@@ -387,7 +387,8 @@ def search_vbpl_chunks_with_gate(
         known_document_ids=known_document_ids,
     )
     if not decision["abstained"]:
-        decision["results"] = decision["results"][:min(max(int(top_k), 1), 100)]
+        k_out = min(max(int(top_k), 1), 100)
+        decision["results"] = _expand_neo4j_supersedes_pack12(client, decision["results"][:k_out], top_k=k_out)
     r_status = get_reranker_status()
     decision["reranker_status"] = r_status
     decision["reranker_warning"] = r_status.get("warning")
