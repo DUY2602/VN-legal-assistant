@@ -200,16 +200,30 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
     max_blocks = 4 if is_eff else 3
     seen: set[tuple[str, str]] = set()
     blocks = []
+    old_sym = pack[0].get("so_ky_hieu") if pack else None
+    new_sym = None
     for item in pack:
         key = (str(item.get("vbpl_id") or item.get("so_ky_hieu") or ""), _resolve_article_label(item))
         if key in seen:
             continue
         seen.add(key)
-        body = _truncate_sentences(item.get("content") or "", 280)
+        raw_content = item.get("content") or ""
+        if item.get("char_start") is not None and item.get("article_number"):
+            m_h = re.search(rf"(?:^|\n)\s*Điều\s+{re.escape(str(item['article_number']))}\b", raw_content, re.I)
+            if m_h:
+                raw_content = raw_content[m_h.start():].lstrip()
+            if not new_sym and item.get("so_ky_hieu") and item.get("so_ky_hieu") != old_sym:
+                new_sym = item.get("so_ky_hieu")
+        body = _truncate_sentences(raw_content, 280)
         blocks.append(f"{len(blocks) + 1}. {body}\n   {_format_source_line(item)}")
         if len(blocks) >= max_blocks:
             break
-    return "\n\n".join(blocks) if blocks else "Không tìm thấy căn cứ phù hợp."
+    if not blocks:
+        return "Không tìm thấy căn cứ phù hợp."
+    out = "\n\n".join(blocks)
+    if is_eff and old_sym and new_sym:
+        out = f"Văn bản *{old_sym}* đã hết hiệu lực / được thay thế bởi *{new_sym}*:\n\n{out}"
+    return out
 
 
 def create_app() -> App:

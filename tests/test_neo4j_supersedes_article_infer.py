@@ -42,12 +42,14 @@ def test_is_effectiveness_query_and_slack_supersedes():
         "pack12": [
             {"vbpl_id": "old", "so_ky_hieu": "08/2023/TT-BVHTTDL", "article_number": "4", "content": "Điều 4. Hiệu lực thi hành."},
             {"vbpl_id": "old", "so_ky_hieu": "08/2023/TT-BVHTTDL", "article_number": None, "content": "Phần đầu văn bản."},
-            {"vbpl_id": "new", "so_ky_hieu": "08/2026/TT-BVHTTDL", "article_number": "4", "char_start": 4789, "content": "Điều 4. Hiệu lực thi hành."},
+            {"vbpl_id": "new", "so_ky_hieu": "08/2026/TT-BVHTTDL", "article_number": "4", "char_start": 4789, "content": "a) Mẫu số 01: Giấy chứng nhận.\nĐiều 4. Hiệu lực thi hành\nThông tư này có hiệu lực từ ngày 01/07/2026."},
             {"vbpl_id": "new", "so_ky_hieu": "08/2026/TT-BVHTTDL", "article_number": "5", "char_start": 5453, "content": "1. Trường hợp hồ sơ..."},
         ],
     }
     reply = format_slack_reply(res, "Thông tư 08/2023/TT-BVHTTDL còn hiệu lực không?")
     assert "08/2026/TT-BVHTTDL" in reply
+    assert "hết hiệu lực" in reply.lower() or "thay thế" in reply.lower()
+    assert "Điều 4. Hiệu lực thi hành" in reply
     assert "Điều 4" in reply and "Điều 5" in reply
 
 
