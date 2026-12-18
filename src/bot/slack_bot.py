@@ -196,6 +196,8 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
         header = f"Văn bản mới nhất hiện có trong kho liên quan tới câu hỏi là *{best_m.get('title')}* (*{best_m.get('so_ky_hieu')}*, ban hành {ngay}, trạng thái: {tt}):"
         return f"{header}\n\n{body}\n\n{_format_source_line(best_it)}"
 
+    is_eff = any(k in (query_text or "").lower() for k in ("hiệu lực", "hết hiệu lực", "còn hiệu lực", "thay thế", "bãi bỏ", "chuyển tiếp"))
+    max_blocks = 4 if is_eff else 3
     seen: set[tuple[str, str]] = set()
     blocks = []
     for item in pack:
@@ -205,7 +207,7 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
         seen.add(key)
         body = _truncate_sentences(item.get("content") or "", 280)
         blocks.append(f"{len(blocks) + 1}. {body}\n   {_format_source_line(item)}")
-        if len(blocks) >= 3:
+        if len(blocks) >= max_blocks:
             break
     return "\n\n".join(blocks) if blocks else "Không tìm thấy căn cứ phù hợp."
 

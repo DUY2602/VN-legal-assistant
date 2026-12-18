@@ -27,3 +27,25 @@ def test_infer_article_mid_chunk_effectiveness_heading():
     assert art == "4"
     assert start == fulltext.find("Điều 4. Hiệu lực thi hành")
     assert end == fulltext.find(chunk) + len(chunk)
+
+
+def test_is_effectiveness_query_and_slack_supersedes():
+    from src.database.vbpl_hybrid_search import _is_effectiveness_query
+    from src.bot.slack_bot import format_slack_reply
+
+    assert _is_effectiveness_query("Thông tư 08/2023/TT-BVHTTDL còn hiệu lực không?") is True
+    assert _is_effectiveness_query("Quyền tác giả gồm những quyền gì?") is False
+
+    res = {
+        "gate_decision": {"abstained": False},
+        "top5": [{"vbpl_id": "old", "so_ky_hieu": "08/2023/TT-BVHTTDL", "article_number": "4", "content": "Điều 4. Hiệu lực thi hành."}],
+        "pack12": [
+            {"vbpl_id": "old", "so_ky_hieu": "08/2023/TT-BVHTTDL", "article_number": "4", "content": "Điều 4. Hiệu lực thi hành."},
+            {"vbpl_id": "old", "so_ky_hieu": "08/2023/TT-BVHTTDL", "article_number": None, "content": "Phần đầu văn bản."},
+            {"vbpl_id": "new", "so_ky_hieu": "08/2026/TT-BVHTTDL", "article_number": "4", "char_start": 4789, "content": "Điều 4. Hiệu lực thi hành."},
+            {"vbpl_id": "new", "so_ky_hieu": "08/2026/TT-BVHTTDL", "article_number": "5", "char_start": 5453, "content": "1. Trường hợp hồ sơ..."},
+        ],
+    }
+    reply = format_slack_reply(res, "Thông tư 08/2023/TT-BVHTTDL còn hiệu lực không?")
+    assert "08/2026/TT-BVHTTDL" in reply
+    assert "Điều 4" in reply and "Điều 5" in reply

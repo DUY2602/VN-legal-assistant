@@ -217,14 +217,21 @@ def _infer_article_and_span(
     return (m.group(1) if m else None), None, None
 
 
+def _is_effectiveness_query(query_text: str) -> bool:
+    """Return True if query asks about validity, superseding, repeal, or transitional rules."""
+    q = (query_text or "").lower()
+    return any(k in q for k in ("hiệu lực", "hết hiệu lực", "còn hiệu lực", "thay thế", "bãi bỏ", "chuyển tiếp"))
+
+
 def _expand_neo4j_supersedes_pack12(
     client: Any,
     ranked: list[dict[str, Any]],
     top_k: int,
+    query_text: str = "",
 ) -> list[dict[str, Any]]:
     """Opt-in (ENABLE_NEO4J_GRAPH=1): pull effectiveness/transitional articles of superseding docs into Pack-12."""
     import os
-    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1" or not ranked or top_k < 10:
+    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1" or not ranked or top_k < 10 or not _is_effectiveness_query(query_text):
         return ranked
     top_docs = list(dict.fromkeys(str(r.get("vbpl_id")) for r in ranked[:5] if r.get("vbpl_id")))
     rel_docs = _get_neo4j_superseding_docs(top_docs, limit=3)
@@ -454,7 +461,7 @@ def search_vbpl_chunks_with_gate(
     )
     if not decision["abstained"]:
         k_out = min(max(int(top_k), 1), 100)
-        decision["results"] = _expand_neo4j_supersedes_pack12(client, decision["results"][:k_out], top_k=k_out)
+        decision["results"] = _expand_neo4j_supersedes_pack12(client, decision["results"][:k_out], top_k=k_out, query_text=query_text or "")
     r_status = get_reranker_status()
     decision["reranker_status"] = r_status
     decision["reranker_warning"] = r_status.get("warning")
