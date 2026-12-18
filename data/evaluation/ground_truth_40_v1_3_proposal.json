@@ -1,5 +1,5 @@
 {
-  "version": "v1.3-proposal",
+  "version": "v1.3",
   "base_version": "v1.2",
   "questions": [
     {
@@ -359,7 +359,7 @@
       "zone": 1,
       "requires_abstention": false,
       "question": "Theo Điều 4 và 5 bản Thông tư 08/2026 trong snapshot, Thông tư 08/2023 được quy định hết hiệu lực từ ngày nào? Hồ sơ nộp trước ngày 22/04/2026 được xử lý ra sao?",
-      "expected_answer": "Không. Thông tư 08/2023 hết hiệu lực từ 22/04/2026; hồ sơ nộp trước ngày hiệu lực tiếp tục xử lý theo văn bản có hiệu lực tại thời điểm nộp.",
+      "expected_answer": "Thông tư 08/2023 hết hiệu lực từ 22/04/2026; hồ sơ nộp trước ngày hiệu lực tiếp tục xử lý theo văn bản có hiệu lực tại thời điểm nộp.",
       "targets": [
         {
           "doc_code": "08/2023/TT-BVHTTDL",
@@ -422,20 +422,21 @@
         },
         {
           "doc_code": "08/2026/TT-BVHTTDL",
-          "article": "Đầu văn bản",
-          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
-          "start": 143,
-          "end": 175
-        },
-        {
-          "doc_code": "08/2026/TT-BVHTTDL",
           "article": "Điều 5",
           "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
           "start": 5453,
           "end": 5718
         }
       ],
-      "context_targets": [],
+      "context_targets": [
+        {
+          "doc_code": "08/2026/TT-BVHTTDL",
+          "article": "Đầu văn bản",
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "start": 143,
+          "end": 175
+        }
+      ],
       "v1_3_standardization_note": "Bỏ 'Không.' mở đầu; đối soát metadata 08/2023 (hết HL một phần) vs Điều 4(2) 08/2026 (hết HL toàn bộ từ 22/04/2026)."
     },
     {
@@ -720,7 +721,9 @@
           "vbpl_id": "165913",
           "start": 6958,
           "end": 7171
-        },
+        }
+      ],
+      "context_targets": [
         {
           "doc_code": "20/2023/QH15",
           "article": "Điều 9",
@@ -736,7 +739,6 @@
           "end": 53209
         }
       ],
-      "context_targets": [],
       "v1_3_standardization_note": "Thống nhất điều kiện công chứng/chứng thực là ý phụ theo tình huống."
     },
     {
@@ -1060,7 +1062,7 @@
       "zone": 3,
       "requires_abstention": false,
       "question": "Khách hàng có quyền yêu cầu xóa hoặc hạn chế xử lý dữ liệu cá nhân không?",
-      "expected_answer": "Có quyền yêu cầu cung cấp, xóa, hạn chế xử lý và gửi yêu cầu phản đối.",
+      "expected_answer": "Chủ thể dữ liệu cá nhân có quyền yêu cầu cung cấp, xóa, hạn chế xử lý và gửi yêu cầu phản đối (điểm d khoản 1 Điều 4 Luật 91/2025/QH15); tuy nhiên quyền xóa không phải là quyền tuyệt đối trong mọi trường hợp.",
       "targets": [
         {
           "doc_code": "91/2025/QH15",
@@ -1103,7 +1105,7 @@
       "zone": 3,
       "requires_abstention": false,
       "question": "Thông điệp dữ liệu muốn có giá trị như bản gốc phải đáp ứng điều kiện nào?",
-      "expected_answer": "Toàn vẹn từ khi khởi tạo lần đầu dưới dạng hoàn chỉnh; truy cập và sử dụng được dưới dạng hoàn chỉnh.",
+      "expected_answer": "Thông điệp dữ liệu phải bảo đảm toàn vẹn từ khi khởi tạo lần đầu dưới dạng hoàn chỉnh (trừ những thay đổi về hình thức phát sinh trong quá trình gửi, lưu trữ hoặc hiển thị) và có thể truy cập, sử dụng được dưới dạng hoàn chỉnh (Điều 10 Luật 20/2023/QH15).",
       "targets": [
         {
           "doc_code": "20/2023/QH15",
@@ -1297,7 +1299,9 @@
           "vbpl_id": "165770",
           "start": 20662,
           "end": 20801
-        },
+        }
+      ],
+      "context_targets": [
         {
           "doc_code": "91/2025/QH15",
           "article": "Điều 38",
@@ -1306,7 +1310,6 @@
           "end": 50759
         }
       ],
-      "context_targets": [],
       "v1_3_standardization_note": "Tách riêng 91/2025 Điều 3(2-4) và VBHN 39 Điều 21(2)(a-c); ghi rõ VBHN 39 trạng thái Chưa xác định."
     },
     {
@@ -1368,7 +1371,9 @@
           "vbpl_id": "165770",
           "start": 20802,
           "end": 21057
-        },
+        }
+      ],
+      "context_targets": [
         {
           "doc_code": "91/2025/QH15",
           "article": "Điều 38",
@@ -1377,7 +1382,6 @@
           "end": 50759
         }
       ],
-      "context_targets": [],
       "v1_3_standardization_note": "Tách riêng quyền chỉnh sửa (91/2025 Điều 4) và trách nhiệm xử lý ngay (VBHN 39 Điều 21-22); không kết luận hiệu lực đồng thời."
     },
     {
@@ -1663,7 +1667,9 @@
           "vbpl_id": "171147",
           "start": 5908,
           "end": 6196
-        },
+        }
+      ],
+      "context_targets": [
         {
           "doc_code": "137/2024/NĐ-CP",
           "article": "Điều 22",
@@ -1686,7 +1692,6 @@
           "end": 6499
         }
       ],
-      "context_targets": [],
       "v1_3_standardization_note": "Chuẩn hóa nhãn Điều 12 khoản 2 điểm c [9713:9865]; phân loại chứng thư & QR là ý tùy chọn/bổ sung."
     },
     {
@@ -1734,7 +1739,9 @@
           "vbpl_id": "180306",
           "start": 56919,
           "end": 57116
-        },
+        }
+      ],
+      "context_targets": [
         {
           "doc_code": "53/2022/NĐ-CP",
           "article": "Điều 27",
@@ -1743,7 +1750,6 @@
           "end": 57431
         }
       ],
-      "context_targets": [],
       "v1_3_standardization_note": "Tách direct_targets (24/2018 Điều 26, 53/2022 Điều 27 khoản 1) và context_targets (53/2022 Điều 27 khoản 2 chi nhánh)."
     },
     {
