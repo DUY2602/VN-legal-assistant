@@ -482,6 +482,7 @@ def main() -> None:
             "false_refusal": gate_stats["false_refusal"],
             "answerable_total": gate_stats["answerable_total"],
             "gate_accuracy": gate_acc,
+            "per_q_gate": gate_stats["per_q_gate"],
         },
         "summary": summary,
         "failed_combined": failed_combined,

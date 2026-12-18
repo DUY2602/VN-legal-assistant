@@ -132,7 +132,7 @@ def rerank_vbpl_rows(
 def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = False) -> list[str]:
     """Query Neo4j cloud for related document IDs (opt-in via ENABLE_NEO4J_GRAPH=1 or force=True)."""
     import os
-    if not force and os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1":
+    if not force and os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1":
         return []
     uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
     user = os.getenv("NEO4J_USERNAME", "")
@@ -161,7 +161,7 @@ def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = F
 def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
     """Query Neo4j for newer documents that supersede any document in vbpl_ids."""
     import os
-    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1":
+    if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1":
         return []
     uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
     user = os.getenv("NEO4J_USERNAME", "")
@@ -231,7 +231,7 @@ def _expand_neo4j_supersedes_pack12(
 ) -> list[dict[str, Any]]:
     """Opt-in (ENABLE_NEO4J_GRAPH=1): pull effectiveness/transitional articles of superseding docs into Pack-12."""
     import os
-    if os.getenv("ENABLE_NEO4J_GRAPH", "0") != "1" or not ranked or top_k < 10 or not _is_effectiveness_query(query_text):
+    if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1" or not ranked or top_k < 10 or not _is_effectiveness_query(query_text):
         return ranked
     top_docs = list(dict.fromkeys(str(r.get("vbpl_id")) for r in ranked[:5] if r.get("vbpl_id")))
     rel_docs = _get_neo4j_superseding_docs(top_docs, limit=3)
