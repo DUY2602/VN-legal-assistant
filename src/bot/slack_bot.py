@@ -6,6 +6,7 @@ import re
 import subprocess
 import sys
 import time
+from collections import OrderedDict
 from pathlib import Path
 from typing import Any
 
@@ -245,19 +246,90 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
     return out
 
 
-def _format_timing_log(ack_ms: float, search_ms: float, fmt_ms: float, update_ms: float, total_ms: float) -> str:
+def _format_timing_log(
+    ack_ms: float,
+    search_ms: float,
+    fmt_ms: float,
+    update_ms: float,
+    total_ms: float,
+    cache_status: str = "MISS",
+) -> str:
     return (
-        f"[SlackBot] Timing: ack_ms={ack_ms:.1f} search_ms={search_ms:.1f} "
+        f"[SlackBot] Timing: cache={cache_status} ack_ms={ack_ms:.1f} search_ms={search_ms:.1f} "
         f"fmt_ms={fmt_ms:.1f} update_ms={update_ms:.1f} total_ms={total_ms:.1f}"
     )
 
 
-def reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
-    """Post 'searching...' ack in parallel with handle_query; fall back to postMessage if ack fails."""
+CACHE_TTL_S = 300.0
+CACHE_MAX_SIZE = 128
+_REPLY_CACHE: OrderedDict[tuple[str, str, str], tuple[float, list[str]]] = OrderedDict()
+
+
+def clear_reply_cache() -> None:
+    """Clear the short-lived SlackBot reply cache (used in tests or after corpus updates)."""
+    _REPLY_CACHE.clear()
+
+
+def _make_cache_key(text: str, scope: str = "default") -> tuple[str, str, str]:
+    cleaned = _MENTION_RE.sub("", text or "")
+    norm = re.sub(r"\s+", " ", cleaned.lower()).strip()
+    corpus_ver = os.getenv("CORPUS_VERSION", "v1")
+    return (norm, scope, corpus_ver)
+
+
+def _get_cached_parts(key: tuple[str, str, str]) -> list[str] | None:
+    entry = _REPLY_CACHE.get(key)
+    if entry is None:
+        return None
+    expires_at, parts = entry
+    if time.monotonic() >= expires_at:
+        _REPLY_CACHE.pop(key, None)
+        return None
+    _REPLY_CACHE.move_to_end(key)
+    return parts
+
+
+def _set_cached_parts(key: tuple[str, str, str], parts: list[str]) -> None:
+    _REPLY_CACHE[key] = (time.monotonic() + CACHE_TTL_S, parts)
+    _REPLY_CACHE.move_to_end(key)
+    while len(_REPLY_CACHE) > CACHE_MAX_SIZE:
+        _REPLY_CACHE.popitem(last=False)
+
+
+def reply_with_ack(
+    client: Any,
+    channel: str,
+    text: str,
+    thread_ts: str | None = None,
+    scope: str = "default",
+) -> None:
+    """Post 'searching...' ack in parallel with handle_query; cache normalized replies briefly."""
     from concurrent.futures import ThreadPoolExecutor
 
     t0 = time.perf_counter()
     ack_ms = 0.0
+    key = _make_cache_key(text, scope=scope)
+    cached = _get_cached_parts(key)
+
+    if cached is not None:
+        tu0 = time.perf_counter()
+        posted = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=cached[0])
+        reply_thread = thread_ts or (posted.get("ts") if isinstance(posted, dict) else None)
+        for extra in cached[1:]:
+            client.chat_postMessage(channel=channel, thread_ts=reply_thread, text=extra)
+        t4 = time.perf_counter()
+        print(
+            _format_timing_log(
+                ack_ms=0.0,
+                search_ms=0.0,
+                fmt_ms=0.0,
+                update_ms=(t4 - tu0) * 1000,
+                total_ms=(t4 - t0) * 1000,
+                cache_status="HIT",
+            ),
+            flush=True,
+        )
+        return
 
     def _send_ack() -> dict[str, Any] | None:
         nonlocal ack_ms
@@ -278,6 +350,7 @@ def reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None =
         tf0 = time.perf_counter()
         parts = _split_slack_messages(format_slack_reply(res))
         fmt_ms = (time.perf_counter() - tf0) * 1000
+        _set_cached_parts(key, parts)
         ack = ack_fut.result()
 
     tu0 = time.perf_counter()
@@ -297,6 +370,7 @@ def reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None =
             fmt_ms=fmt_ms,
             update_ms=(t4 - tu0) * 1000,
             total_ms=(t4 - t0) * 1000,
+            cache_status="MISS",
         ),
         flush=True,
     )
