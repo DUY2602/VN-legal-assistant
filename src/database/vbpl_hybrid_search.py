@@ -168,23 +168,33 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
     pwd = os.getenv("NEO4J_PASSWORD", "")
     if not (uri and user and pwd and vbpl_ids):
         return []
-    try:
-        from neo4j import GraphDatabase
-        driver = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=3.0)
-        with driver.session(database=os.getenv("NEO4J_DATABASE", "neo4j")) as s:
-            rows = s.run(
-                """
-                MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
-                WHERE old_doc.vbpl_id IN $ids
-                RETURN DISTINCT new_doc.vbpl_id AS vid LIMIT $lim
-                """,
-                ids=vbpl_ids, lim=limit,
-            )
-            out = [str(r["vid"]) for r in rows if r.get("vid")]
-        driver.close()
-        return out
-    except Exception:
-        return []
+    import time
+    from neo4j import GraphDatabase
+    db = os.getenv("NEO4J_DATABASE", "neo4j")
+    for attempt in range(2):
+        driver = None
+        try:
+            driver = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=8.0)
+            with driver.session(database=db) as s:
+                rows = s.run(
+                    """
+                    MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
+                    WHERE old_doc.vbpl_id IN $ids
+                    RETURN DISTINCT new_doc.vbpl_id AS vid LIMIT $lim
+                    """,
+                    ids=vbpl_ids, lim=limit,
+                )
+                return [str(r["vid"]) for r in rows if r.get("vid")]
+        except Exception:
+            if attempt == 0:
+                time.sleep(0.3)
+        finally:
+            if driver is not None:
+                try:
+                    driver.close()
+                except Exception:
+                    pass
+    return []
 
 
 def _infer_article_and_span(
