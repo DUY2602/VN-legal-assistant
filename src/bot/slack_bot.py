@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -67,6 +68,23 @@ def _truncate_sentences(text: str, limit: int) -> str:
     if last_dot > limit // 3:
         return sub[: last_dot + 1].strip()
     return _truncate_words(clean, limit)
+
+
+def get_startup_info() -> dict[str, str]:
+    """Return non-secret runtime metadata for startup diagnostics."""
+    def _git(args: list[str]) -> str:
+        try:
+            out = subprocess.check_output(["git", *args], cwd=ROOT, text=True, stderr=subprocess.DEVNULL)
+            return out.strip()
+        except Exception:
+            return "unknown"
+
+    return {
+        "cwd": str(ROOT),
+        "branch": _git(["branch", "--show-current"]),
+        "commit": _git(["rev-parse", "--short", "HEAD"]),
+        "enable_neo4j_graph": os.getenv("ENABLE_NEO4J_GRAPH", "1"),
+    }
 
 
 def warm_up() -> float:
@@ -196,7 +214,7 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
         header = f"Văn bản mới nhất hiện có trong kho liên quan tới câu hỏi là *{best_m.get('title')}* (*{best_m.get('so_ky_hieu')}*, ban hành {ngay}, trạng thái: {tt}):"
         return f"{header}\n\n{body}\n\n{_format_source_line(best_it)}"
 
-    is_eff = any(k in (query_text or "").lower() for k in ("hiệu lực", "hết hiệu lực", "còn hiệu lực", "thay thế", "bãi bỏ", "chuyển tiếp"))
+    is_eff = any(k in q.lower() for k in ("hiệu lực", "hết hiệu lực", "còn hiệu lực", "thay thế", "bãi bỏ", "chuyển tiếp"))
     max_blocks = 4 if is_eff else 3
     seen: set[tuple[str, str]] = set()
     blocks = []
@@ -251,6 +269,12 @@ def create_app() -> App:
 
 
 def main() -> None:
+    info = get_startup_info()
+    print(
+        f"[SlackBot] Startup: cwd={info['cwd']} branch={info['branch']} "
+        f"commit={info['commit']} ENABLE_NEO4J_GRAPH={info['enable_neo4j_graph']}",
+        flush=True,
+    )
     warm_up()
     app = create_app()
     handler = SocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])
