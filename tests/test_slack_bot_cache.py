@@ -59,6 +59,42 @@ def test_cache_miss_on_different_query(monkeypatch) -> None:
     assert len(calls) == 2
 
 
+def test_default_cache_ttl_is_one_hour() -> None:
+    assert sb.CACHE_TTL_S == 3600.0
+    assert sb.CACHE_MAX_SIZE == 128
+
+
+def test_cache_skips_abstained_responses(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def fake_abstain(t: str):
+        calls.append(t)
+        return {"query": t, "gate_decision": {"abstained": True}, "pack12": []}
+
+    monkeypatch.setattr(sb, "handle_query", fake_abstain)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    assert len(calls) == 2
+
+
+def test_cache_skips_errors(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def boom(t: str):
+        calls.append(t)
+        raise RuntimeError("boom")
+
+    monkeypatch.setattr(sb, "handle_query", boom)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    assert len(calls) == 2
+
+
+
 def test_cache_expires_after_ttl(monkeypatch) -> None:
     sb.clear_reply_cache()
     monkeypatch.setattr(sb, "CACHE_TTL_S", 0.05)
@@ -71,6 +107,42 @@ def test_cache_expires_after_ttl(monkeypatch) -> None:
     sb.reply_with_ack(c, "C1", "Điều 3 91/2025/QH15")
 
     assert len(calls) == 2
+
+
+def test_default_cache_ttl_is_one_hour() -> None:
+    assert sb.CACHE_TTL_S == 3600.0
+    assert sb.CACHE_MAX_SIZE == 128
+
+
+def test_cache_skips_abstained_responses(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def fake_abstain(t: str):
+        calls.append(t)
+        return {"query": t, "gate_decision": {"abstained": True}, "pack12": []}
+
+    monkeypatch.setattr(sb, "handle_query", fake_abstain)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    assert len(calls) == 2
+
+
+def test_cache_skips_errors(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def boom(t: str):
+        calls.append(t)
+        raise RuntimeError("boom")
+
+    monkeypatch.setattr(sb, "handle_query", boom)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    assert len(calls) == 2
+
 
 
 def test_cache_invalidates_on_corpus_version_change(monkeypatch) -> None:
@@ -87,6 +159,42 @@ def test_cache_invalidates_on_corpus_version_change(monkeypatch) -> None:
     assert len(calls) == 2
 
 
+def test_default_cache_ttl_is_one_hour() -> None:
+    assert sb.CACHE_TTL_S == 3600.0
+    assert sb.CACHE_MAX_SIZE == 128
+
+
+def test_cache_skips_abstained_responses(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def fake_abstain(t: str):
+        calls.append(t)
+        return {"query": t, "gate_decision": {"abstained": True}, "pack12": []}
+
+    monkeypatch.setattr(sb, "handle_query", fake_abstain)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    assert len(calls) == 2
+
+
+def test_cache_skips_errors(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def boom(t: str):
+        calls.append(t)
+        raise RuntimeError("boom")
+
+    monkeypatch.setattr(sb, "handle_query", boom)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    assert len(calls) == 2
+
+
+
 def test_cache_isolates_by_scope(monkeypatch) -> None:
     sb.clear_reply_cache()
     calls = []
@@ -97,3 +205,39 @@ def test_cache_isolates_by_scope(monkeypatch) -> None:
     sb.reply_with_ack(c, "C1", "Điều 3 91/2025/QH15", scope="internal")
 
     assert len(calls) == 2
+
+
+def test_default_cache_ttl_is_one_hour() -> None:
+    assert sb.CACHE_TTL_S == 3600.0
+    assert sb.CACHE_MAX_SIZE == 128
+
+
+def test_cache_skips_abstained_responses(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def fake_abstain(t: str):
+        calls.append(t)
+        return {"query": t, "gate_decision": {"abstained": True}, "pack12": []}
+
+    monkeypatch.setattr(sb, "handle_query", fake_abstain)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    sb.reply_with_ack(c, "C1", "dự án Apollo bí mật")
+    assert len(calls) == 2
+
+
+def test_cache_skips_errors(monkeypatch) -> None:
+    sb.clear_reply_cache()
+    calls = []
+
+    def boom(t: str):
+        calls.append(t)
+        raise RuntimeError("boom")
+
+    monkeypatch.setattr(sb, "handle_query", boom)
+    c = _DummyClient()
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    sb.reply_with_ack(c, "C1", "câu hỏi lỗi")
+    assert len(calls) == 2
+

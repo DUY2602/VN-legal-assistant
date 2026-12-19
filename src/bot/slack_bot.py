@@ -260,7 +260,7 @@ def _format_timing_log(
     )
 
 
-CACHE_TTL_S = 300.0
+CACHE_TTL_S = float(os.getenv("CACHE_TTL_S", "3600"))
 CACHE_MAX_SIZE = 128
 _REPLY_CACHE: OrderedDict[tuple[str, str, str], tuple[float, list[str]]] = OrderedDict()
 
@@ -367,7 +367,9 @@ def reply_with_ack(
             parts = ["Kho dữ liệu đang phản hồi chậm hoặc tạm quá tải, bạn vui lòng hỏi lại sau vài giây nhé."]
         else:
             parts = _split_slack_messages(format_slack_reply(res))
-            _set_cached_parts(key, parts)
+            gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
+            if not gate.get("abstained"):
+                _set_cached_parts(key, parts)
         fmt_ms = (time.perf_counter() - tf0) * 1000
         ack = ack_fut.result()
 
