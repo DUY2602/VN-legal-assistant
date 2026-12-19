@@ -270,12 +270,15 @@ def create_app() -> App:
 
 
 def main() -> None:
+    from src.database.vbpl_hybrid_search import check_neo4j_health
     info = get_startup_info()
     print(
         f"[SlackBot] Startup: cwd={info['cwd']} branch={info['branch']} "
         f"commit={info['commit']} ENABLE_NEO4J_GRAPH={info['enable_neo4j_graph']}",
         flush=True,
     )
+    nh = check_neo4j_health()
+    print(f"[SlackBot] Neo4j health: status={nh['status']} timeout={nh['connect_timeout_s']}s cooldown={nh['cooldown_s']}s", flush=True)
     warm_up()
     app = create_app()
     handler = SocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])

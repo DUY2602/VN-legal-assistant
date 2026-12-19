@@ -159,64 +159,155 @@ def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = F
 
 
 _NEO4J_DRIVER = None
+_SUPABASE_FALLBACK_CLIENT = None
+NEO4J_CONNECT_TIMEOUT_S = 1.5
+NEO4J_TX_RETRY_MAX_S = 1.5
+NEO4J_CB_COOLDOWN_S = 120.0
+_NEO4J_CB_OPEN_UNTIL = 0.0
+_NEO4J_STATUS = "unknown"
+_NEO4J_LAST_ERROR = ""
 
 
-def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
-    """Query Neo4j for newer documents that supersede any document in vbpl_ids."""
+def reset_neo4j_state() -> None:
+    """Reset cached Neo4j driver and circuit-breaker state (used in tests)."""
+    global _NEO4J_DRIVER, _NEO4J_CB_OPEN_UNTIL, _NEO4J_STATUS, _NEO4J_LAST_ERROR
+    if _NEO4J_DRIVER is not None:
+        try:
+            _NEO4J_DRIVER.close()
+        except Exception:
+            pass
+    _NEO4J_DRIVER = None
+    _NEO4J_CB_OPEN_UNTIL = 0.0
+    _NEO4J_STATUS = "unknown"
+    _NEO4J_LAST_ERROR = ""
+
+
+def get_neo4j_health() -> dict[str, Any]:
+    """Return current non-secret Neo4j health / circuit-breaker state."""
+    return {
+        "status": _NEO4J_STATUS,
+        "last_error": _NEO4J_LAST_ERROR,
+        "open_until": _NEO4J_CB_OPEN_UNTIL,
+        "connect_timeout_s": NEO4J_CONNECT_TIMEOUT_S,
+        "tx_retry_max_s": NEO4J_TX_RETRY_MAX_S,
+        "cooldown_s": NEO4J_CB_COOLDOWN_S,
+    }
+
+
+def _neo4j_query_superseding(vbpl_ids: list[str], limit: int = 3) -> list[str]:
+    """Run a single tight-budget Cypher query for incoming supersedes edges."""
     global _NEO4J_DRIVER
     import os
-    import time
-    if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1":
-        return []
+    from neo4j import GraphDatabase
+
     uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
     user = os.getenv("NEO4J_USERNAME", "")
     pwd = os.getenv("NEO4J_PASSWORD", "")
-    if not (uri and user and pwd and vbpl_ids):
-        return []
-    from neo4j import GraphDatabase
+    if not (uri and user and pwd):
+        raise RuntimeError("Neo4j credentials not configured")
     db = os.getenv("NEO4J_DATABASE", "neo4j")
-    for attempt in range(2):
-        try:
-            if _NEO4J_DRIVER is None:
-                _NEO4J_DRIVER = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=4.0)
-            with _NEO4J_DRIVER.session(database=db) as s:
-                rows = s.run(
-                    """
-                    MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
-                    WHERE old_doc.vbpl_id IN $ids
-                    RETURN DISTINCT new_doc.vbpl_id AS vid LIMIT $lim
-                    """,
-                    ids=vbpl_ids, lim=limit,
-                )
-                return [str(r["vid"]) for r in rows if r.get("vid")]
-        except Exception:
-            if _NEO4J_DRIVER is not None:
-                try:
-                    _NEO4J_DRIVER.close()
-                except Exception:
-                    pass
-                _NEO4J_DRIVER = None
-            if attempt == 0:
-                time.sleep(0.2)
-    # Fallback to Supabase vbpl_graph_relations if Neo4j Aura routing is intermittently unavailable
+    if _NEO4J_DRIVER is None:
+        _NEO4J_DRIVER = GraphDatabase.driver(
+            uri,
+            auth=(user, pwd),
+            connection_timeout=NEO4J_CONNECT_TIMEOUT_S,
+            max_transaction_retry_time=NEO4J_TX_RETRY_MAX_S,
+            connection_acquisition_timeout=NEO4J_CONNECT_TIMEOUT_S,
+        )
+    with _NEO4J_DRIVER.session(database=db) as s:
+        rows = s.run(
+            """
+            MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
+            WHERE old_doc.vbpl_id IN $ids
+            RETURN DISTINCT new_doc.vbpl_id AS vid LIMIT $lim
+            """,
+            ids=vbpl_ids, lim=limit,
+        )
+        return [str(r["vid"]) for r in rows if r.get("vid")]
+
+
+def _supabase_query_superseding(vbpl_ids: list[str], limit: int = 3) -> list[str]:
+    """Fallback lookup from Supabase vbpl_graph_relations (source of truth)."""
+    global _SUPABASE_FALLBACK_CLIENT
+    import os
+    if not vbpl_ids:
+        return []
     try:
         sb_url = os.getenv("SUPABASE_URL", "")
         sb_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
-        if sb_url and sb_key:
+        if not (sb_url and sb_key):
+            return []
+        if _SUPABASE_FALLBACK_CLIENT is None:
             from supabase import create_client
-            sb = create_client(sb_url, sb_key)
-            resp = (
-                sb.table("vbpl_graph_relations")
-                .select("source_vbpl_id")
-                .eq("relation_type", "supersedes")
-                .in_("target_vbpl_id", vbpl_ids)
-                .limit(limit)
-                .execute()
-            )
-            return list(dict.fromkeys(str(r["source_vbpl_id"]) for r in (resp.data or []) if r.get("source_vbpl_id")))
+            _SUPABASE_FALLBACK_CLIENT = create_client(sb_url, sb_key)
+        resp = (
+            _SUPABASE_FALLBACK_CLIENT.table("vbpl_graph_relations")
+            .select("source_vbpl_id")
+            .eq("relation_type", "supersedes")
+            .in_("target_vbpl_id", vbpl_ids)
+            .limit(limit)
+            .execute()
+        )
+        return list(dict.fromkeys(str(r["source_vbpl_id"]) for r in (resp.data or []) if r.get("source_vbpl_id")))
     except Exception:
-        pass
-    return []
+        return []
+
+
+def check_neo4j_health() -> dict[str, Any]:
+    """Probe Neo4j once at startup with tight timeout; open circuit-breaker on failure."""
+    global _NEO4J_DRIVER, _NEO4J_CB_OPEN_UNTIL, _NEO4J_STATUS, _NEO4J_LAST_ERROR
+    import os
+    import time
+    if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1":
+        _NEO4J_STATUS = "disabled"
+        _NEO4J_LAST_ERROR = ""
+        return get_neo4j_health()
+    try:
+        _neo4j_query_superseding(["__healthcheck__"], 1)
+        _NEO4J_STATUS = "healthy"
+        _NEO4J_LAST_ERROR = ""
+        _NEO4J_CB_OPEN_UNTIL = 0.0
+    except Exception as exc:
+        if _NEO4J_DRIVER is not None:
+            try:
+                _NEO4J_DRIVER.close()
+            except Exception:
+                pass
+            _NEO4J_DRIVER = None
+        _NEO4J_STATUS = "open"
+        _NEO4J_LAST_ERROR = str(exc)[:160]
+        _NEO4J_CB_OPEN_UNTIL = time.monotonic() + NEO4J_CB_COOLDOWN_S
+    return get_neo4j_health()
+
+
+def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
+    """Query Neo4j for newer documents that supersede vbpl_ids with circuit-breaker + Supabase fallback."""
+    global _NEO4J_DRIVER, _NEO4J_CB_OPEN_UNTIL, _NEO4J_STATUS, _NEO4J_LAST_ERROR
+    import os
+    import time
+    if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1" or not vbpl_ids:
+        return []
+    now = time.monotonic()
+    if now < _NEO4J_CB_OPEN_UNTIL:
+        return _supabase_query_superseding(vbpl_ids, limit)
+    try:
+        out = _neo4j_query_superseding(vbpl_ids, limit)
+        _NEO4J_STATUS = "healthy"
+        _NEO4J_LAST_ERROR = ""
+        _NEO4J_CB_OPEN_UNTIL = 0.0
+        return out
+    except Exception as exc:
+        if _NEO4J_DRIVER is not None:
+            try:
+                _NEO4J_DRIVER.close()
+            except Exception:
+                pass
+            _NEO4J_DRIVER = None
+        _NEO4J_STATUS = "open"
+        _NEO4J_LAST_ERROR = str(exc)[:160]
+        _NEO4J_CB_OPEN_UNTIL = now + NEO4J_CB_COOLDOWN_S
+        print(f"[Neo4j] Circuit-breaker OPEN ({NEO4J_CB_COOLDOWN_S}s): {_NEO4J_LAST_ERROR}; using Supabase fallback", flush=True)
+        return _supabase_query_superseding(vbpl_ids, limit)
 
 
 def _infer_article_and_span(
