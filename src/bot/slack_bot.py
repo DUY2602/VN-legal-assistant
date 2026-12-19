@@ -252,41 +252,68 @@ def _format_timing_log(ack_ms: float, search_ms: float, fmt_ms: float, update_ms
     )
 
 
+def reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
+    """Post 'searching...' ack in parallel with handle_query; fall back to postMessage if ack fails."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    t0 = time.perf_counter()
+    ack_ms = 0.0
+
+    def _send_ack() -> dict[str, Any] | None:
+        nonlocal ack_ms
+        ta = time.perf_counter()
+        try:
+            return client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
+        except Exception as exc:
+            print(f"[SlackBot] Ack failed ({exc}); will post final reply directly", flush=True)
+            return None
+        finally:
+            ack_ms = (time.perf_counter() - ta) * 1000
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        ack_fut = pool.submit(_send_ack)
+        ts0 = time.perf_counter()
+        res = handle_query(text)
+        search_ms = (time.perf_counter() - ts0) * 1000
+        tf0 = time.perf_counter()
+        parts = _split_slack_messages(format_slack_reply(res))
+        fmt_ms = (time.perf_counter() - tf0) * 1000
+        ack = ack_fut.result()
+
+    tu0 = time.perf_counter()
+    if ack and ack.get("ts"):
+        client.chat_update(channel=channel, ts=ack["ts"], text=parts[0])
+        reply_thread = thread_ts or ack["ts"]
+    else:
+        posted = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=parts[0])
+        reply_thread = thread_ts or (posted.get("ts") if isinstance(posted, dict) else None)
+    for extra in parts[1:]:
+        client.chat_postMessage(channel=channel, thread_ts=reply_thread, text=extra)
+    t4 = time.perf_counter()
+    print(
+        _format_timing_log(
+            ack_ms=ack_ms,
+            search_ms=search_ms,
+            fmt_ms=fmt_ms,
+            update_ms=(t4 - tu0) * 1000,
+            total_ms=(t4 - t0) * 1000,
+        ),
+        flush=True,
+    )
+
+
 def create_app() -> App:
     app = App(token=os.environ["SLACK_BOT_TOKEN"])
 
-    def _reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
-        t0 = time.perf_counter()
-        ack = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
-        t1 = time.perf_counter()
-        res = handle_query(text)
-        t2 = time.perf_counter()
-        parts = _split_slack_messages(format_slack_reply(res))
-        t3 = time.perf_counter()
-        client.chat_update(channel=channel, ts=ack["ts"], text=parts[0])
-        for extra in parts[1:]:
-            client.chat_postMessage(channel=channel, thread_ts=thread_ts or ack["ts"], text=extra)
-        t4 = time.perf_counter()
-        print(
-            _format_timing_log(
-                ack_ms=(t1 - t0) * 1000,
-                search_ms=(t2 - t1) * 1000,
-                fmt_ms=(t3 - t2) * 1000,
-                update_ms=(t4 - t3) * 1000,
-                total_ms=(t4 - t0) * 1000,
-            ),
-            flush=True,
-        )
-
     @app.event("app_mention")
     def on_mention(event: dict[str, Any], client: Any) -> None:
-        _reply_with_ack(client, event["channel"], event.get("text", ""), event.get("thread_ts") or event["ts"])
+        reply_with_ack(client, event["channel"], event.get("text", ""), event.get("thread_ts") or event["ts"])
 
     @app.event("message")
     def on_dm(event: dict[str, Any], client: Any) -> None:
         if event.get("channel_type") != "im" or event.get("bot_id"):
             return
-        _reply_with_ack(client, event["channel"], event.get("text", ""))
+        reply_with_ack(client, event["channel"], event.get("text", ""))
 
     return app
 
