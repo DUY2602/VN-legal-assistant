@@ -345,12 +345,30 @@ def reply_with_ack(
     with ThreadPoolExecutor(max_workers=1) as pool:
         ack_fut = pool.submit(_send_ack)
         ts0 = time.perf_counter()
-        res = handle_query(text)
+        res = None
+        last_err: Exception | None = None
+        for attempt in range(2):
+            try:
+                res = handle_query(text)
+                last_err = None
+                break
+            except Exception as exc:
+                last_err = exc
+                err_s = str(exc).lower()
+                if attempt == 0 and ("57014" in err_s or "statement timeout" in err_s or "timed out" in err_s):
+                    print(f"[SlackBot] Search timeout, retrying once: {exc}", flush=True)
+                    time.sleep(0.3)
+                    continue
+                break
         search_ms = (time.perf_counter() - ts0) * 1000
         tf0 = time.perf_counter()
-        parts = _split_slack_messages(format_slack_reply(res))
+        if last_err is not None or res is None:
+            print(f"[SlackBot] Search failed: {last_err}", flush=True)
+            parts = ["Kho dữ liệu đang phản hồi chậm hoặc tạm quá tải, bạn vui lòng hỏi lại sau vài giây nhé."]
+        else:
+            parts = _split_slack_messages(format_slack_reply(res))
+            _set_cached_parts(key, parts)
         fmt_ms = (time.perf_counter() - tf0) * 1000
-        _set_cached_parts(key, parts)
         ack = ack_fut.result()
 
     tu0 = time.perf_counter()
