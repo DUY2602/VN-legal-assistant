@@ -158,9 +158,14 @@ def _get_neo4j_related_docs(vbpl_ids: list[str], limit: int = 3, force: bool = F
         return []
 
 
+_NEO4J_DRIVER = None
+
+
 def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str]:
     """Query Neo4j for newer documents that supersede any document in vbpl_ids."""
+    global _NEO4J_DRIVER
     import os
+    import time
     if os.getenv("ENABLE_NEO4J_GRAPH", "1") != "1":
         return []
     uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
@@ -168,14 +173,13 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
     pwd = os.getenv("NEO4J_PASSWORD", "")
     if not (uri and user and pwd and vbpl_ids):
         return []
-    import time
     from neo4j import GraphDatabase
     db = os.getenv("NEO4J_DATABASE", "neo4j")
     for attempt in range(2):
-        driver = None
         try:
-            driver = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=8.0)
-            with driver.session(database=db) as s:
+            if _NEO4J_DRIVER is None:
+                _NEO4J_DRIVER = GraphDatabase.driver(uri, auth=(user, pwd), connection_timeout=4.0)
+            with _NEO4J_DRIVER.session(database=db) as s:
                 rows = s.run(
                     """
                     MATCH (new_doc:Document)-[e:RELATES_TO {relation_type: 'supersedes'}]->(old_doc:Document)
@@ -186,14 +190,14 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
                 )
                 return [str(r["vid"]) for r in rows if r.get("vid")]
         except Exception:
-            if attempt == 0:
-                time.sleep(0.3)
-        finally:
-            if driver is not None:
+            if _NEO4J_DRIVER is not None:
                 try:
-                    driver.close()
+                    _NEO4J_DRIVER.close()
                 except Exception:
                     pass
+                _NEO4J_DRIVER = None
+            if attempt == 0:
+                time.sleep(0.2)
     return []
 
 
