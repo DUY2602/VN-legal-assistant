@@ -18,6 +18,7 @@ from src.database.vbpl_abstention import assess_hybrid_evidence
 RETRY_DELAYS = (0.5, 1.5, 3.0)
 RERANKER_ROOT = Path(__file__).resolve().parents[3] / "VN-legal-models" / "BAAI-bge-reranker-v2-m3"
 _RERANKER_CACHE: tuple[Any, Any] | None = None
+_RERANKER_MODE: str = "unavailable"
 
 STOPWORDS = set("""va và của là những nào như thế theo trong về với cho một các
 được quy định điều khoản bộ luật nghị định thông tư văn bản ở tại đối
@@ -28,24 +29,42 @@ def get_reranker_status() -> dict[str, Any]:
     tok, mod = _get_reranker()
     available = tok is not None and mod is not None
     warning = None if available else f"Missing reranker model at {RERANKER_ROOT}; falling back to RRF + lexical score."
-    return {"available": available, "model_path": str(RERANKER_ROOT), "warning": warning}
+    return {"available": available, "mode": _RERANKER_MODE if available else "unavailable", "model_path": str(RERANKER_ROOT), "warning": warning}
 
 
 def _get_reranker() -> tuple[Any, Any]:
-    global _RERANKER_CACHE
+    global _RERANKER_CACHE, _RERANKER_MODE
     if _RERANKER_CACHE is not None:
         return _RERANKER_CACHE
     if not RERANKER_ROOT.exists():
         _RERANKER_CACHE = (None, None)
+        _RERANKER_MODE = "unavailable"
         return _RERANKER_CACHE
     try:
+        import os
+        import torch
         from transformers import AutoModelForSequenceClassification, AutoTokenizer
         tok = AutoTokenizer.from_pretrained(str(RERANKER_ROOT))
         mod = AutoModelForSequenceClassification.from_pretrained(str(RERANKER_ROOT))
         mod.eval()
+        if os.getenv("ENABLE_RERANKER_INT8", "1") == "1":
+            try:
+                with warnings.catch_warnings():
+                    warnings.simplefilter("ignore", DeprecationWarning)
+                    mod = torch.ao.quantization.quantize_dynamic(mod, {torch.nn.Linear}, dtype=torch.qint8)
+                mod.eval()
+                _RERANKER_MODE = "int8"
+                print("[Reranker] mode=int8 (dynamic quantization)", flush=True)
+            except Exception as exc:
+                _RERANKER_MODE = "fp32"
+                print(f"[Reranker] mode=fp32 (INT8 fallback: {exc})", flush=True)
+        else:
+            _RERANKER_MODE = "fp32"
+            print("[Reranker] mode=fp32 (ENABLE_RERANKER_INT8=0)", flush=True)
         _RERANKER_CACHE = (tok, mod)
     except Exception:
         _RERANKER_CACHE = (None, None)
+        _RERANKER_MODE = "unavailable"
     return _RERANKER_CACHE
 
 
