@@ -198,6 +198,24 @@ def _get_neo4j_superseding_docs(vbpl_ids: list[str], limit: int = 3) -> list[str
                 _NEO4J_DRIVER = None
             if attempt == 0:
                 time.sleep(0.2)
+    # Fallback to Supabase vbpl_graph_relations if Neo4j Aura routing is intermittently unavailable
+    try:
+        sb_url = os.getenv("SUPABASE_URL", "")
+        sb_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+        if sb_url and sb_key:
+            from supabase import create_client
+            sb = create_client(sb_url, sb_key)
+            resp = (
+                sb.table("vbpl_graph_relations")
+                .select("source_vbpl_id")
+                .eq("relation_type", "supersedes")
+                .in_("target_vbpl_id", vbpl_ids)
+                .limit(limit)
+                .execute()
+            )
+            return list(dict.fromkeys(str(r["source_vbpl_id"]) for r in (resp.data or []) if r.get("source_vbpl_id")))
+    except Exception:
+        pass
     return []
 
 
