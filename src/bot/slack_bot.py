@@ -245,16 +245,38 @@ def format_slack_reply(res: dict[str, Any], query_text: str | None = None) -> st
     return out
 
 
+def _format_timing_log(ack_ms: float, search_ms: float, fmt_ms: float, update_ms: float, total_ms: float) -> str:
+    return (
+        f"[SlackBot] Timing: ack_ms={ack_ms:.1f} search_ms={search_ms:.1f} "
+        f"fmt_ms={fmt_ms:.1f} update_ms={update_ms:.1f} total_ms={total_ms:.1f}"
+    )
+
+
 def create_app() -> App:
     app = App(token=os.environ["SLACK_BOT_TOKEN"])
 
     def _reply_with_ack(client: Any, channel: str, text: str, thread_ts: str | None = None) -> None:
+        t0 = time.perf_counter()
         ack = client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
+        t1 = time.perf_counter()
         res = handle_query(text)
+        t2 = time.perf_counter()
         parts = _split_slack_messages(format_slack_reply(res))
+        t3 = time.perf_counter()
         client.chat_update(channel=channel, ts=ack["ts"], text=parts[0])
         for extra in parts[1:]:
             client.chat_postMessage(channel=channel, thread_ts=thread_ts or ack["ts"], text=extra)
+        t4 = time.perf_counter()
+        print(
+            _format_timing_log(
+                ack_ms=(t1 - t0) * 1000,
+                search_ms=(t2 - t1) * 1000,
+                fmt_ms=(t3 - t2) * 1000,
+                update_ms=(t4 - t3) * 1000,
+                total_ms=(t4 - t0) * 1000,
+            ),
+            flush=True,
+        )
 
     @app.event("app_mention")
     def on_mention(event: dict[str, Any], client: Any) -> None:
