@@ -66,7 +66,8 @@ def _truncate_sentences(text: str, limit: int) -> str:
     sub = clean[:limit]
     last_dot = max(sub.rfind(". "), sub.rfind(".; "))
     if last_dot > limit // 3:
-        return sub[: last_dot + 1].strip()
+        out = sub[: last_dot + 1].strip()
+        return re.sub(r"\s+(?:\d{1,3}\.|[a-zđ]\))$", "", out, flags=re.I).strip()
     return _truncate_words(clean, limit)
 
 

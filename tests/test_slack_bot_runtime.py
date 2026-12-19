@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.bot.slack_bot import format_slack_reply, get_startup_info
+from src.bot.slack_bot import _truncate_sentences, format_slack_reply, get_startup_info
 
 
 def _sample_eff_result() -> dict:
@@ -71,3 +71,14 @@ def test_get_startup_info_has_no_secrets() -> None:
     assert "PASSWORD" not in joined
     assert "SERVICE_ROLE" not in joined
     assert info["enable_neo4j_graph"] == os.getenv("ENABLE_NEO4J_GRAPH", "1")
+
+
+def test_truncate_sentences_strips_dangling_clause_number() -> None:
+    text = (
+        "Điều 4. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 7 năm 2023. "
+        "2. Thông tư này thay thế các quy định trước đây không còn phù hợp."
+    )
+    out = _truncate_sentences(text, 100)
+    assert out.endswith("năm 2023.")
+    assert not out.endswith("2.")
+
