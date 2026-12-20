@@ -466,8 +466,22 @@ def reply_with_ack(
         finally:
             ack_ms = (time.perf_counter() - ta) * 1000
 
-    with ThreadPoolExecutor(max_workers=1) as pool:
+    q_pre = _MENTION_RE.sub("", text or "").strip()
+    sub_queries = split_query_subintents(q_pre) if (llm_enabled and not _ART_RE.search(q_pre)) else []
+
+    def _fetch_sub(sq: str) -> list[dict[str, Any]]:
+        try:
+            sr = handle_query(sq, top_k=6)
+            sg = sr.get("gate_decision") if isinstance(sr.get("gate_decision"), dict) else sr
+            if not sg.get("abstained"):
+                return list(sr.get("pack12") or sr.get("top5") or [])
+        except Exception as exc:
+            print(f"[SlackBot] Sub-intent search skipped ({sq}): {exc}", flush=True)
+        return []
+
+    with ThreadPoolExecutor(max_workers=1 + min(3, len(sub_queries))) as pool:
         ack_fut = pool.submit(_send_ack)
+        sub_futs = [pool.submit(_fetch_sub, sq) for sq in sub_queries]
         ts0 = time.perf_counter()
         res = None
         last_err: Exception | None = None
@@ -495,22 +509,8 @@ def reply_with_ack(
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                sub_queries = split_query_subintents(q_clean)
-                if sub_queries:
-                    sub_packs: list[list[dict[str, Any]]] = []
-                    def _fetch_sub(sq: str) -> list[dict[str, Any]]:
-                        try:
-                            sr = handle_query(sq, top_k=6)
-                            sg = sr.get("gate_decision") if isinstance(sr.get("gate_decision"), dict) else sr
-                            if not sg.get("abstained"):
-                                return list(sr.get("pack12") or sr.get("top5") or [])
-                        except Exception as exc:
-                            print(f"[SlackBot] Sub-intent search skipped ({sq}): {exc}", flush=True)
-                        return []
-                    with ThreadPoolExecutor(max_workers=min(3, len(sub_queries))) as sub_pool:
-                        for sp in sub_pool.map(_fetch_sub, sub_queries):
-                            if sp:
-                                sub_packs.append(sp)
+                if sub_futs:
+                    sub_packs = [sp for f in sub_futs if (sp := f.result())]
                     top_pack = merge_subintent_packs(sub_packs + [pack], limit=5) if sub_packs else []
                 else:
                     top_pack = []
