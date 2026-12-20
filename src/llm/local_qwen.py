@@ -53,11 +53,11 @@ def strip_thinking(text: str) -> str:
         "Căn cứ gián tiếp:",
         "Căn cứ không có:",
         "Lời giải thích:",
+        "Trích dẫn:",
     ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
-    cleaned = re.sub(r"\n\s*\*?Trích dẫn:?\*?\s*\n.*$", "", cleaned, flags=re.S | re.I)
     cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = cleaned.replace("TUÂN THỤ", "TUÂN THỦ")
