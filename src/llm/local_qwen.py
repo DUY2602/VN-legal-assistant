@@ -84,11 +84,28 @@ def strip_thinking(text: str) -> str:
         seen_norm.add(norm)
         lines.append(ln)
     out = "\n".join(lines).strip()
+    out = re.sub(r"\n+(\*\d+\.)", r"\n\n\1", out)
+    out = re.sub(r"\n+(\*Nguồn:\*)", r"\n\n\1", out)
+    out = re.sub(r"\n{3,}", "\n\n", out)
     if out and out[-1] not in ".!?:":
         last_end = max(out.rfind("."), out.rfind("!"), out.rfind("?"))
         if last_end != -1:
             out = out[: last_end + 1].strip()
     return out
+
+
+def extract_body_citations(body_text: str) -> list[tuple[str, str]]:
+    """Return unique (doc_code, article_num) pairs, supporting grouped 'Điều 4, 13, ...'."""
+    pattern = r"Điều\s+(\d+(?:\s*,\s*\d+)*)\s*,\s*([0-9]+/[0-9]{4}/[A-ZĐa-zđ0-9\-]+)"
+    seen: set[tuple[str, str]] = set()
+    results: list[tuple[str, str]] = []
+    for articles_str, doc_code in re.findall(pattern, str(body_text or "")):
+        for art in re.findall(r"\d+", articles_str):
+            key = (doc_code.strip().lower(), art.strip())
+            if key not in seen:
+                seen.add(key)
+                results.append((doc_code.strip(), art.strip()))
+    return results
 
 
 def has_required_citation(text: str, evidences: list[str] | None = None) -> bool:
@@ -109,8 +126,10 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "KHÔNG dùng `**` hay `###` hay code block. Chỉ dùng `*in đậm*` (luôn đóng dấu `*` cùng dòng).\n"
         "Bố cục:\n"
         "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép).\n"
-        "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...*.\n"
-        "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể kèm (Điều X, số hiệu).\n\n"
+        "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...* (chèn 1 dòng trống trước mỗi nhóm).\n"
+        "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể từng ý trong câu hỏi, không lặp mở đầu, bỏ ý chung chung.\n"
+        "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
+        "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về [ý còn thiếu].'\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"

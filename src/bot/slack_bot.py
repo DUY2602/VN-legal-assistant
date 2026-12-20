@@ -27,6 +27,7 @@ from src.llm.local_qwen import (  # noqa: E402
     LLAMA_SERVER_BIN,
     MODEL_PATH,
     ensure_server_started,
+    extract_body_citations,
     synthesize_answer,
 )
 
@@ -316,8 +317,15 @@ def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5, ans
     seen: set[tuple[str, str]] = set()
     selected = items
     if answer_text:
+        cited_pairs = {(doc.lower(), art) for doc, art in extract_body_citations(answer_text)}
         ans_low = answer_text.lower()
-        used = [it for it in items if _resolve_article_label(it).lower() in ans_low]
+        used = []
+        for it in items:
+            sym = str(it.get("so_ky_hieu") or "").strip().lower()
+            art_label = _resolve_article_label(it)
+            art_num = re.sub(r"^\s*Điều\s+", "", art_label, flags=re.I).strip()
+            if (sym, art_num) in cited_pairs or art_label.lower() in ans_low:
+                used.append(it)
         if used:
             selected = used
     lines: list[str] = []
