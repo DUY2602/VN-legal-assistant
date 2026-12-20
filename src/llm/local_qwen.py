@@ -21,7 +21,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "n_ctx": int(os.getenv("QWEN_N_CTX", "2048")),
     "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "20")),
     "temperature": 0.0,
-    "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "45")),
+    "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "120")),
 }
 
 _THINK_RE = re.compile(r"<think>.*?</think>", flags=re.S | re.I)
@@ -54,10 +54,19 @@ def strip_thinking(text: str) -> str:
         "Căn cứ không có:",
         "Lời giải thích:",
         "Trích dẫn:",
+        "Có thể bạn quan tâm:",
+        "Okay, let's see",
+        "Let's break this down",
+        "First, I need to",
+        "Wait, E",
     ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
+    m_think_line = re.search(r"(?im)^(?:Okay,\s*let's|Let's see|First,\s*I need to|Wait,\s*E\d+)", cleaned)
+    if m_think_line:
+        cleaned = cleaned[: m_think_line.start()]
+    cleaned = re.sub(r"([.!?])\s+(\*?\d+\.\s+(?=[A-ZÀ-Ỹ]))", r"\1\n\n\2", cleaned)
     cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = cleaned.replace("\ufffd", "")

@@ -40,6 +40,7 @@ _LATEST_RE = re.compile(r"\b(mới nhất|moi nhat|hiện hành|hien hanh|mới 
 _YEAR_RE = re.compile(r"/(\d{4})/")
 VIEWER_BASE_URL = os.getenv("VIEWER_BASE_URL", "http://localhost:5174").rstrip("/")
 _DOC_META_CACHE: dict[str, dict[str, Any]] | None = None
+_LLM_LOCK = threading.Lock()
 
 
 def _get_doc_meta(vbpl_ids: list[str]) -> dict[str, dict[str, Any]]:
@@ -520,7 +521,8 @@ def reply_with_ack(
                     for i, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()
-                syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
+                with _LLM_LOCK:
+                    syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
                     expanded_text, used_items = expand_evidence_tags(syn["text"], ev_map)

@@ -38,3 +38,24 @@ def test_expand_evidence_tags_returns_empty_used_when_no_tags() -> None:
     expanded, used = expand_evidence_tags(text, EV_MAP)
     assert "(Điều 14, 91/2025/QH15)" in expanded
     assert used == []
+
+
+def test_strip_thinking_cuts_english_leaks_and_filler() -> None:
+    raw = (
+        "Doanh nghiệp cần bảo vệ dữ liệu [E1].\n"
+        "Okay, let's see what else I should add.\n"
+        "Có thể bạn quan tâm: thêm nội dung."
+    )
+    cleaned = strip_thinking(raw)
+    assert "Okay, let's see" not in cleaned
+    assert "Có thể bạn quan tâm" not in cleaned
+    assert "[E1]" in cleaned
+
+
+def test_strip_thinking_splits_inline_numbered_items() -> None:
+    raw = "Doanh nghiệp phải bảo vệ dữ liệu cá nhân. 1. Áp dụng mã hóa [E1]. 2. Xây dựng quy trình [E2]."
+    cleaned = strip_thinking(raw)
+    assert "1. Áp dụng mã hóa" in cleaned
+    assert "2. Xây dựng quy trình" in cleaned
+    assert "\n1. Áp dụng" in cleaned
+    assert "\n2. Xây dựng" in cleaned
