@@ -13,15 +13,15 @@ from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
 LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
-MAX_ALLOWED_TOKENS = 280
+MAX_ALLOWED_TOKENS = 512
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
     "max_tokens": MAX_ALLOWED_TOKENS,
-    "n_ctx": int(os.getenv("QWEN_N_CTX", "1024")),
+    "n_ctx": int(os.getenv("QWEN_N_CTX", "2048")),
     "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "20")),
     "temperature": 0.0,
-    "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "30")),
+    "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "45")),
 }
 
 _THINK_RE = re.compile(r"<think>.*?</think>", flags=re.S | re.I)
@@ -88,9 +88,15 @@ def strip_thinking(text: str) -> str:
     out = re.sub(r"\n+(\*Nguồn:\*)", r"\n\n\1", out)
     out = re.sub(r"\n{3,}", "\n\n", out)
     if out and out[-1] not in ".!?:":
-        last_end = max(out.rfind("."), out.rfind("!"), out.rfind("?"))
-        if last_end != -1:
-            out = out[: last_end + 1].strip()
+        parts = out.splitlines()
+        if re.match(r"^\*\d+\.", parts[-1].strip()):
+            parts.pop()
+        out = "\n".join(parts).strip()
+        if out and out[-1] not in ".!?:":
+            matches = list(re.finditer(r"(?<!\d)[.!?](?=\s|$)", out))
+            if matches:
+                out = out[: matches[-1].end()].strip()
+    out = re.sub(r"\n+\*\d+\.\s*\*?\s*$", "", out).strip()
     return out
 
 

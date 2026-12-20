@@ -324,7 +324,8 @@ def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5, ans
             sym = str(it.get("so_ky_hieu") or "").strip().lower()
             art_label = _resolve_article_label(it)
             art_num = re.sub(r"^\s*Điều\s+", "", art_label, flags=re.I).strip()
-            if (sym, art_num) in cited_pairs or art_label.lower() in ans_low:
+            art_hit = bool(re.search(rf"\b{re.escape(art_label.lower())}\b", ans_low))
+            if (sym, art_num) in cited_pairs or art_hit:
                 used.append(it)
         if used:
             selected = used
