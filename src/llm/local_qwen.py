@@ -25,7 +25,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
 }
 
 _THINK_RE = re.compile(r"<think>.*?</think>", flags=re.S | re.I)
-_CITATION_RE = re.compile(r"(?:điều\s+\d+[a-z]?|\d{1,4}/\d{4}/[A-ZĐ0-9-]+)", flags=re.I)
+_CITATION_RE = re.compile(r"(?:\[E\d+\]|điều\s+\d+[a-z]?|\d{1,4}/\d{4}/[A-ZĐ0-9-]+)", flags=re.I)
 
 _SERVER_LOCK = threading.Lock()
 _SERVER_PROC: subprocess.Popen[bytes] | None = None
@@ -62,8 +62,7 @@ def strip_thinking(text: str) -> str:
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = cleaned.replace("\ufffd", "")
     cleaned = cleaned.replace("TUÂN THỤ", "TUÂN THỦ")
-    cleaned = cleaned.replace("Bộ luật số 91/2025/QH15", "Luật số 91/2025/QH15")
-    cleaned = cleaned.replace("Bộ luật 91/2025/QH15", "Luật 91/2025/QH15")
+    cleaned = cleaned.replace("Bộ luật hiện hành", "Pháp luật hiện hành")
     cleaned = re.sub(r"\[(?!E\d+\])|(?<!\[E\d)(?<!\[E\d\d)\]", "", cleaned)
     cleaned = re.sub(r"^#{1,4}\s*(.+)$", r"*\1*", cleaned, flags=re.M)
     cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
