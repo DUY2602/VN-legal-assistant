@@ -28,7 +28,7 @@ def test_default_config_matches_20_gpu_layers_1024_ctx_no_think() -> None:
     assert DEFAULT_CONFIG["enable_thinking"] is False
     assert DEFAULT_CONFIG["n_ctx"] == 2048
     assert DEFAULT_CONFIG["n_gpu_layers"] == 20
-    assert DEFAULT_CONFIG["max_tokens"] == 512
+    assert DEFAULT_CONFIG["max_tokens"] == 380
 
 
 def test_strip_thinking_preserves_bullet_newlines() -> None:

@@ -13,7 +13,7 @@ from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
 LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
-MAX_ALLOWED_TOKENS = 512
+MAX_ALLOWED_TOKENS = 380
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,

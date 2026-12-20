@@ -522,7 +522,7 @@ def reply_with_ack(
                 )
                 ev_map = {f"E{i}": it for i, it in enumerate(top_pack, 1)}
                 evidences = [
-                    f"[E{i}] {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {extract_relevant_snippet(it.get('content') or '', q_clean, max_chars=350)}"
+                    f"[E{i}] {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {extract_relevant_snippet(it.get('content') or '', q_clean, max_chars=270)}"
                     for i, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()
