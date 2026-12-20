@@ -131,7 +131,7 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "CẤM: KHÔNG in 'MỞ ĐẦU', 'THÂN BÀI', 'KẾT LUẬN', 'Lời giải thích:', 'Nhãn ý chính', 'Tiêu đề ngắn'. "
         "KHÔNG dùng `**` hay `###` hay code block. Chỉ dùng `*in đậm*` (luôn đóng dấu `*` cùng dòng).\n"
         "Bố cục:\n"
-        "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép).\n"
+        "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép, KHÔNG liệt kê trước tên các mục 1., 2., 3.).\n"
         "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...* (chèn 1 dòng trống trước mỗi nhóm).\n"
         "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể từng ý trong câu hỏi, không lặp mở đầu, bỏ ý chung chung.\n"
         "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
