@@ -52,6 +52,7 @@ def strip_thinking(text: str) -> str:
         "Căn cứ trực tiếp:",
         "Căn cứ gián tiếp:",
         "Căn cứ không có:",
+        "Lời giải thích:",
     ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
@@ -63,12 +64,20 @@ def strip_thinking(text: str) -> str:
     cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
     cleaned = re.sub(r"^\s*[-*_]{3,}\s*$", "", cleaned, flags=re.M)
     cleaned = re.sub(r"([:.;!?])\s+-\s+", r"\1\n- ", cleaned)
+    cleaned = re.sub(r"^\s*-\s+", "• ", cleaned, flags=re.M)
     raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
     seen_norm: set[str] = set()
     lines: list[str] = []
+    group_num = 0
     for ln in raw_lines:
         if not ln:
             continue
+        if ln.startswith("*") and ln.count("*") % 2 == 1:
+            ln = ln + "*"
+        m_grp = re.match(r"^\*\d+\.\s*(.+?)\*$", ln)
+        if m_grp:
+            group_num += 1
+            ln = f"*{group_num}. {m_grp.group(1).strip()}*"
         norm = re.sub(r"\W+", " ", ln.lower()).strip()
         if norm in seen_norm:
             continue
@@ -95,15 +104,13 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
-        "Bạn là trợ lý pháp lý công nghệ Việt Nam. Chỉ dựa trên bằng chứng dưới đây.\n"
-        "CẤM TUYỆT ĐỐI: KHÔNG in 'MỞ ĐẦU', 'THÂN BÀI', 'KẾT LUẬN', 'Nhãn ý chính', 'Tiêu đề ngắn'. "
-        "KHÔNG dùng code block (```), KHÔNG lặp câu mở đầu, KHÔNG chào hỏi, KHÔNG bịa nguồn ngoài.\n"
-        "Trả lời theo mẫu:\n"
-        "1-2 câu kết luận thẳng, không ngoặc kép.\n"
-        "*1. Biện pháp kỹ thuật*\n"
-        "- *Bảo mật khi lưu trữ:* Hành động cụ thể doanh nghiệp phải làm (Điều X, số hiệu).\n"
-        "*2. Nghĩa vụ tuân thủ*\n"
-        "- *Quản trị dữ liệu:* Hành động cụ thể kèm thời hạn nếu có (Điều Y, số hiệu).\n\n"
+        "Bạn là trợ lý pháp lý công nghệ trên Slack. Chỉ dựa trên bằng chứng dưới đây, không suy diễn thời hạn ngoài bằng chứng.\n"
+        "CẤM: KHÔNG in 'MỞ ĐẦU', 'THÂN BÀI', 'KẾT LUẬN', 'Lời giải thích:', 'Nhãn ý chính', 'Tiêu đề ngắn'. "
+        "KHÔNG dùng `**` hay `###` hay code block. Chỉ dùng `*in đậm*` (luôn đóng dấu `*` cùng dòng).\n"
+        "Bố cục:\n"
+        "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép).\n"
+        "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...*.\n"
+        "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể kèm (Điều X, số hiệu).\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"

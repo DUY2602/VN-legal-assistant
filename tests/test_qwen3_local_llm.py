@@ -41,8 +41,8 @@ def test_strip_thinking_preserves_bullet_newlines() -> None:
     cleaned = strip_thinking(raw)
     lines = cleaned.splitlines()
     assert len(lines) == 3
-    assert lines[1].startswith("- ")
-    assert lines[2].startswith("- ")
+    assert lines[1].startswith("• ")
+    assert lines[2].startswith("• ")
     assert "<think>" not in cleaned
 
 
@@ -66,7 +66,7 @@ def test_strip_thinking_removes_answer_labels_and_repeats() -> None:
     assert cleaned.startswith("Có, doanh nghiệp phải áp dụng")
     lines = cleaned.splitlines()
     assert len(lines) == 2
-    assert lines[1].startswith("- Bảo mật dữ liệu")
+    assert lines[1].startswith("• Bảo mật dữ liệu")
 
 
 def test_strip_thinking_strips_can_cu_truc_tiep_prefix() -> None:
@@ -107,8 +107,8 @@ def test_strip_thinking_splits_inline_bullets_and_dedupes() -> None:
     lines = cleaned.splitlines()
     assert len(lines) == 3
     assert lines[0] == "Doanh nghiệp cần đáp ứng các yêu cầu sau:"
-    assert lines[1] == "- Bảo mật dữ liệu khi lưu trữ (Điều 7)."
-    assert lines[2] == "- Thông báo sự cố lộ lọt dữ liệu (Điều 23)."
+    assert lines[1] == "• Bảo mật dữ liệu khi lưu trữ (Điều 7)."
+    assert lines[2] == "• Thông báo sự cố lộ lọt dữ liệu (Điều 23)."
 
 
 def test_has_required_citation() -> None:
@@ -208,6 +208,22 @@ def test_format_sources_block_filters_only_cited_articles() -> None:
     assert "Điều 9" in block
     assert "Điều 12" not in block
     assert "Điều 23" not in block
+
+
+def test_strip_thinking_closes_unpaired_asterisk_renumbers_groups_and_cuts_explanation() -> None:
+    raw = (
+        "*1. Quyền truy cập*\n"
+        "- *Cung cấp thông tin:* Nêu rõ cách xử lý (Điều 4, 91/2025/QH15).\n"
+        "*1. Chỉnh sửa dữ liệu\n"
+        "- *Cập nhật dữ liệu:* Cho phép sửa (Điều 13, 91/2025/QH15).\n"
+        "Lời giải thích:\n"
+        "- Lặp lại Điều 4."
+    )
+    cleaned = strip_thinking(raw)
+    assert "*1. Quyền truy cập*" in cleaned
+    assert "*2. Chỉnh sửa dữ liệu*" in cleaned
+    assert "Lời giải thích" not in cleaned
+    assert "Lặp lại Điều 4" not in cleaned
 
 
 def test_synthesize_strips_thinking_and_requires_citation() -> None:
