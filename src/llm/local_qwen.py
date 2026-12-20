@@ -64,7 +64,7 @@ def strip_thinking(text: str) -> str:
     cleaned = cleaned.replace("TUÂN THỤ", "TUÂN THỦ")
     cleaned = cleaned.replace("Bộ luật số 91/2025/QH15", "Luật số 91/2025/QH15")
     cleaned = cleaned.replace("Bộ luật 91/2025/QH15", "Luật 91/2025/QH15")
-    cleaned = re.sub(r"[\[\]]", "", cleaned)
+    cleaned = re.sub(r"\[(?!E\d+\])|(?<!\[E\d)(?<!\[E\d\d)\]", "", cleaned)
     cleaned = re.sub(r"^#{1,4}\s*(.+)$", r"*\1*", cleaned, flags=re.M)
     cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
     cleaned = re.sub(r"^\s*[-*_]{3,}\s*$", "", cleaned, flags=re.M)
@@ -125,6 +125,29 @@ def strip_thinking(text: str) -> str:
     return out
 
 
+def expand_evidence_tags(text: str, ev_map: dict[str, dict[str, Any]]) -> tuple[str, list[dict[str, Any]]]:
+    """Expand valid [E#] tags into (Điều X, doc_code), drop unknown [E#], and return deduplicated used items."""
+    used_items: list[dict[str, Any]] = []
+    seen_tags: set[str] = set()
+
+    def _repl(match: re.Match[str]) -> str:
+        tag = f"E{match.group(1)}"
+        item = ev_map.get(tag)
+        if not item:
+            return ""
+        sym = str(item.get("so_ky_hieu") or "").strip()
+        art = str(item.get("article_number") or "").strip()
+        art_label = f"Điều {art}" if art and art.lower() not in ("đầu văn bản", "0", "none") else "Đầu văn bản"
+        if tag not in seen_tags:
+            seen_tags.add(tag)
+            used_items.append(item)
+        return f"({art_label}, {sym})" if sym else f"({art_label})"
+
+    expanded = re.sub(r"\[E(\d+)\]", _repl, str(text or ""))
+    expanded = re.sub(r"[ \t]{2,}", " ", expanded).strip()
+    return expanded, used_items
+
+
 def extract_body_citations(body_text: str) -> list[tuple[str, str]]:
     """Return unique (doc_code, article_num) pairs, supporting grouped 'Điều 4, 13, ...'."""
     pattern = r"Điều\s+(\d+(?:\s*,\s*\d+)*)\s*,\s*([0-9]+/[0-9]{4}/[A-ZĐa-zđ0-9\-]+)"
@@ -159,7 +182,7 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép, KHÔNG liệt kê trước tên các mục 1., 2., 3.).\n"
         "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...* (chèn 1 dòng trống trước mỗi nhóm).\n"
         "Dưới mỗi nhóm: tối đa 2 bullet mỗi nhóm, gộp các quyền/nghĩa vụ cùng 1 điều luật vào chung 1 dòng ngắn (• *Hành động ngắn 2-5 từ:* ...).\n"
-        "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
+        "Ghi nhãn nguồn tương ứng [E1], [E2]... cuối mỗi bullet thay vì tự gõ số hiệu.\n"
         "Mỗi điều luật chỉ dẫn 1 lần ở đúng mục tương ứng, mỗi bullet 1 câu ngắn.\n"
         "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về ý còn thiếu.'\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"

@@ -28,6 +28,7 @@ from src.llm.local_qwen import (  # noqa: E402
     LLAMA_SERVER_BIN,
     MODEL_PATH,
     ensure_server_started,
+    expand_evidence_tags,
     extract_body_citations,
     synthesize_answer,
 )
@@ -513,16 +514,21 @@ def reply_with_ack(
                     f"[SlackBot] sub_queries={sub_queries} top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
                     flush=True,
                 )
+                ev_map = {f"E{i}": it for i, it in enumerate(top_pack, 1)}
                 evidences = [
-                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {extract_relevant_snippet(it.get('content') or '', q_clean, max_chars=350)}"
-                    for idx, it in enumerate(top_pack, 1)
+                    f"[E{i}] {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {extract_relevant_snippet(it.get('content') or '', q_clean, max_chars=350)}"
+                    for i, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()
                 syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
-                    sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=syn["text"])
-                    parts = _split_slack_messages(f"{syn['text']}\n\n{sources_block}")
+                    expanded_text, used_items = expand_evidence_tags(syn["text"], ev_map)
+                    if used_items:
+                        sources_block = _format_sources_block(used_items, max_sources=5)
+                    else:
+                        sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=expanded_text)
+                    parts = _split_slack_messages(f"{expanded_text}\n\n{sources_block}")
                     _set_cached_parts(key, parts)
                 else:
                     reason = syn.get("reason") or "không rõ nguyên nhân"
