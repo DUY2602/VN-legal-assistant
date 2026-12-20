@@ -445,16 +445,26 @@ def reply_with_ack(
             q_clean = str(res.get("query") or text)
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
-                pack = res.get("pack12") or res.get("top5") or []
+                pack = list(res.get("pack12") or res.get("top5") or [])
+                def _doc_year(item: dict[str, Any]) -> int:
+                    m = _YEAR_RE.search(str(item.get("so_ky_hieu") or ""))
+                    return int(m.group(1)) if m else 0
+                # General recency preference: surface newer legal instruments ahead of older generic ones
+                ranked_pack = sorted(
+                    enumerate(pack),
+                    key=lambda pair: (_doc_year(pair[1]), -pair[0]),
+                    reverse=True,
+                )
+                top_pack = [it for _, it in ranked_pack[:5]]
                 evidences = [
-                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 180)}"
-                    for idx, it in enumerate(pack[:3], 1)
+                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 200)}"
+                    for idx, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()
                 syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
-                    sources_block = _format_sources_block(pack[:5], max_sources=5, answer_text=syn["text"])
+                    sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=syn["text"])
                     parts = _split_slack_messages(f"{syn['text']}\n\n{sources_block}")
                     _set_cached_parts(key, parts)
                 else:

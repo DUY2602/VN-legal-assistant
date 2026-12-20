@@ -135,6 +135,7 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...* (chèn 1 dòng trống trước mỗi nhóm).\n"
         "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể từng ý trong câu hỏi, không lặp mở đầu, bỏ ý chung chung.\n"
         "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
+        "Mỗi điều luật chỉ dẫn 1 lần ở đúng mục tương ứng, mỗi bullet 1 câu ngắn.\n"
         "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về [ý còn thiếu].'\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
