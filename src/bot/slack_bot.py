@@ -432,8 +432,8 @@ def reply_with_ack(
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = res.get("pack12") or res.get("top5") or []
                 evidences = [
-                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 220)}"
-                    for idx, it in enumerate(pack[:5], 1)
+                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 180)}"
+                    for idx, it in enumerate(pack[:3], 1)
                 ]
                 tl0 = time.perf_counter()
                 syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)

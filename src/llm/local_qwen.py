@@ -13,7 +13,7 @@ from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
 LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
-MAX_ALLOWED_TOKENS = 380
+MAX_ALLOWED_TOKENS = 280
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
@@ -90,13 +90,10 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
-        "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
-        "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức hoặc nguồn ngoài bằng chứng. "
-        "Trình bày ngắn gọn, dễ đọc theo đúng thứ tự sau:\n"
-        "- Dòng 1: một câu trả lời thẳng vào câu hỏi (không mở đầu bằng 'Answer:', 'Trả lời:', 'Căn cứ trực tiếp:' hay 'Có, theo').\n"
-        "- Chia thành 2-3 nhóm đánh số, mỗi nhóm có tên in đậm thật (ví dụ: *1. Biện pháp kỹ thuật*).\n"
-        "- Dưới mỗi nhóm: mỗi ý là một dòng riêng bắt đầu bằng '- ', đặt tên tiêu đề thật của ý đó in đậm rồi giải thích ngắn gọn và ghi trích dẫn đầy đủ gồm điều khoản cùng số hiệu văn bản ngay sau ý (ví dụ: - *Bảo mật khi lưu trữ:* Mô tả ngắn (Điều 9, 356/2025/NĐ-CP).).\n"
-        "- Không lặp lại ý, không thêm mục Căn cứ trực tiếp/gián tiếp/không có. Kết thúc trọn câu.\n\n"
+        "Chỉ dùng bằng chứng dưới đây, không tự thêm kiến thức ngoài. "
+        "Dòng 1: trả lời thẳng vào câu hỏi. "
+        "Tiếp theo: chia nhóm in đậm (vd: *1. Biện pháp kỹ thuật*), mỗi ý 1 dòng bắt đầu '- *Tiêu đề thật:* mô tả ngắn (Điều X, số hiệu).'. "
+        "Không lặp ý, không thêm mục Căn cứ thừa.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
