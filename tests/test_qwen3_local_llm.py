@@ -143,6 +143,8 @@ def test_build_prompt_includes_all_evidences_and_strict_grounding() -> None:
     assert "Điều 9" in p
     assert "Điều 5" in p
     assert "bằng chứng" in p.lower()
+    assert "*1. Tên nhóm*" in p
+    assert "*Tiêu đề ngắn:*" in p
 
 
 def test_synthesize_strips_thinking_and_requires_citation() -> None:

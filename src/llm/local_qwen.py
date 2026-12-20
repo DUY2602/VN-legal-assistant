@@ -76,17 +76,18 @@ def has_required_citation(text: str, evidences: list[str] | None = None) -> bool
 
 
 def build_prompt(question: str, evidences: list[str], enable_thinking: bool = False) -> str:
-    """Build a strictly grounded Vietnamese legal prompt reading all provided evidences."""
+    """Build a strictly grounded Vietnamese legal prompt matching clean grouped Slack layout."""
     ev_block = "\n".join(evidences)
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
         "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
-        "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức ngoài bằng chứng. "
-        "Câu đầu tiên trả lời thẳng vào câu hỏi bằng lời dễ hiểu (chỉ dùng Có/Không khi câu hỏi hỏi Có/Không; "
-        "không mở đầu bằng 'Answer:', 'Trả lời:', 'Căn cứ trực tiếp:' hay 'Có, theo'). "
-        "Sau đó trình bày mỗi ý hoặc điều kiện thành một gạch đầu dòng riêng bắt đầu ở đầu dòng mới ('- ...'), "
-        "không lặp lại ý, ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý. Kết thúc trọn câu.\n\n"
+        "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức hoặc nguồn ngoài bằng chứng. "
+        "Trình bày theo đúng bố cục sau (ngắn gọn, dễ đọc):\n"
+        "- Dòng 1: một câu trả lời thẳng vào câu hỏi (không mở đầu bằng 'Answer:', 'Trả lời:', 'Căn cứ trực tiếp:' hay 'Có, theo').\n"
+        "- Tiếp theo: chia thành 2-3 nhóm đánh số nếu có nhiều ý (ví dụ: *1. Tên nhóm*, *2. Tên nhóm*).\n"
+        "- Dưới mỗi nhóm: mỗi ý là một dòng riêng bắt đầu bằng '- *Tiêu đề ngắn:* giải thích ngắn gọn (Điều X, số hiệu).', không lặp lại ý.\n"
+        "- Có thể thêm 1 dòng nghiêng '_Lưu ý: ..._' nếu bằng chứng có ngoại lệ rõ ràng. Kết thúc trọn câu.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
