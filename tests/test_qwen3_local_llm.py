@@ -75,6 +75,27 @@ def test_strip_thinking_strips_can_cu_truc_tiep_prefix() -> None:
     assert cleaned.startswith("Có, cần lập hồ sơ")
 
 
+def test_strip_thinking_trims_incomplete_trailing_sentence() -> None:
+    raw = (
+        "Doanh nghiệp phải bảo vệ dữ liệu cá nhân theo các biện pháp sau:\n"
+        "- Bảo mật khi lưu trữ (Điều 9).\n"
+        "- Ngăn chặn truy cập trái phép và phải thực hiện thêm việc kiểm"
+    )
+    cleaned = strip_thinking(raw)
+    assert cleaned.endswith("(Điều 9).")
+    assert "việc kiểm" not in cleaned
+
+
+def test_stop_sequences_are_newline_anchored() -> None:
+    import inspect
+    import src.llm.local_qwen as lq
+
+    src = inspect.getsource(lq._call_llama_server)
+    assert '"Câu hỏi:"' not in src.replace('"\\nCâu hỏi:"', "")
+    assert '"Answer:"' not in src.replace('"\\nAnswer:"', "")
+    assert '"Question:"' not in src.replace('"\\nQuestion:"', "")
+
+
 def test_has_required_citation() -> None:
     assert has_required_citation("Doanh nghiệp phải bảo mật theo Điều 32.", EVIDENCES) is True
     assert has_required_citation("Áp dụng theo 356/2025/NĐ-CP.", EVIDENCES) is True

@@ -49,7 +49,12 @@ def strip_thinking(text: str) -> str:
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
-    return "\n".join(ln for ln in lines if ln).strip()
+    out = "\n".join(ln for ln in lines if ln).strip()
+    if out and out[-1] not in ".!?:":
+        last_end = max(out.rfind("."), out.rfind("!"), out.rfind("?"))
+        if last_end != -1:
+            out = out[: last_end + 1].strip()
+    return out
 
 
 def has_required_citation(text: str, evidences: list[str] | None = None) -> bool:
@@ -139,7 +144,7 @@ def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
         "n_predict": max_tokens,
         "temperature": 0.0,
         "stream": False,
-        "stop": ["\nCâu hỏi:", "Câu hỏi:", "\nTrả lời:", "\nAnswer:", "Answer:", "\nQuestion:", "Question:"],
+        "stop": ["\nCâu hỏi:", "\nTrả lời:", "\nAnswer:", "\nQuestion:"],
     }
     req = urllib.request.Request(
         f"{base_url}/completion",
