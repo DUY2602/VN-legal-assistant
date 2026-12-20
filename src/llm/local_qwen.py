@@ -60,7 +60,11 @@ def strip_thinking(text: str) -> str:
             cleaned = cleaned[:m_idx]
     cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
+    cleaned = cleaned.replace("\ufffd", "")
     cleaned = cleaned.replace("TUÂN THỤ", "TUÂN THỦ")
+    cleaned = cleaned.replace("Bộ luật số 91/2025/QH15", "Luật số 91/2025/QH15")
+    cleaned = cleaned.replace("Bộ luật 91/2025/QH15", "Luật 91/2025/QH15")
+    cleaned = re.sub(r"[\[\]]", "", cleaned)
     cleaned = re.sub(r"^#{1,4}\s*(.+)$", r"*\1*", cleaned, flags=re.M)
     cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
     cleaned = re.sub(r"^\s*[-*_]{3,}\s*$", "", cleaned, flags=re.M)
@@ -157,7 +161,7 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "Dưới mỗi nhóm: tối đa 2 bullet mỗi nhóm, gộp các quyền/nghĩa vụ cùng 1 điều luật vào chung 1 dòng ngắn (• *Hành động ngắn 2-5 từ:* ...).\n"
         "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
         "Mỗi điều luật chỉ dẫn 1 lần ở đúng mục tương ứng, mỗi bullet 1 câu ngắn.\n"
-        "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về [ý còn thiếu].'\n\n"
+        "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về ý còn thiếu.'\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
