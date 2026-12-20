@@ -143,8 +143,25 @@ def test_build_prompt_includes_all_evidences_and_strict_grounding() -> None:
     assert "Điều 9" in p
     assert "Điều 5" in p
     assert "bằng chứng" in p.lower()
-    assert "*1. Tên nhóm*" in p
-    assert "*Tiêu đề ngắn:*" in p
+    assert "*1. Tên nhóm*" not in p
+    assert "*Tiêu đề ngắn:*" not in p
+
+
+def test_strip_thinking_removes_trailing_can_cu_sections_and_placeholder() -> None:
+    raw = (
+        "Doanh nghiệp cần kết hợp các biện pháp kỹ thuật và quản trị.\n"
+        "*1. Bảo vệ khi lưu trữ*\n"
+        "- *Tiêu đề ngắn:* Áp dụng mã hóa (Điều 9, 356/2025/NĐ-CP).\n"
+        "Căn cứ trực tiếp: Điều 9\n"
+        "Căn cứ gián tiếp: không\n"
+        "Căn cứ không có: không"
+    )
+    cleaned = strip_thinking(raw)
+    assert "Tiêu đề ngắn" not in cleaned
+    assert "Căn cứ trực tiếp" not in cleaned
+    assert "Căn cứ gián tiếp" not in cleaned
+    assert "Căn cứ không có" not in cleaned
+    assert "Điều 9, 356/2025/NĐ-CP" in cleaned
 
 
 def test_synthesize_strips_thinking_and_requires_citation() -> None:

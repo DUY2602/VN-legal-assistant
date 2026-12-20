@@ -44,10 +44,19 @@ def strip_thinking(text: str) -> str:
         cleaned.lstrip(),
         flags=re.I,
     )
-    for marker in ("Câu hỏi:", "Trả lời:", "Answer:", "Question:"):
+    for marker in (
+        "Câu hỏi:",
+        "Trả lời:",
+        "Answer:",
+        "Question:",
+        "Căn cứ trực tiếp:",
+        "Căn cứ gián tiếp:",
+        "Căn cứ không có:",
+    ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
+    cleaned = re.sub(r"\*?\s*Tiêu đề ngắn\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = re.sub(r"([:.;!?])\s+-\s+", r"\1\n- ", cleaned)
     raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
     seen_norm: set[str] = set()
@@ -83,11 +92,11 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         f"{think_flag}"
         "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
         "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức hoặc nguồn ngoài bằng chứng. "
-        "Trình bày theo đúng bố cục sau (ngắn gọn, dễ đọc):\n"
+        "Trình bày ngắn gọn, dễ đọc theo đúng thứ tự sau:\n"
         "- Dòng 1: một câu trả lời thẳng vào câu hỏi (không mở đầu bằng 'Answer:', 'Trả lời:', 'Căn cứ trực tiếp:' hay 'Có, theo').\n"
-        "- Tiếp theo: chia thành 2-3 nhóm đánh số nếu có nhiều ý (ví dụ: *1. Tên nhóm*, *2. Tên nhóm*).\n"
-        "- Dưới mỗi nhóm: mỗi ý là một dòng riêng bắt đầu bằng '- *Tiêu đề ngắn:* giải thích ngắn gọn (Điều X, số hiệu).', không lặp lại ý.\n"
-        "- Có thể thêm 1 dòng nghiêng '_Lưu ý: ..._' nếu bằng chứng có ngoại lệ rõ ràng. Kết thúc trọn câu.\n\n"
+        "- Chia thành 2-3 nhóm đánh số, mỗi nhóm có tên in đậm thật (ví dụ: *1. Biện pháp kỹ thuật*).\n"
+        "- Dưới mỗi nhóm: mỗi ý là một dòng riêng bắt đầu bằng '- ', đặt tên tiêu đề thật của ý đó in đậm rồi giải thích ngắn gọn và ghi trích dẫn đầy đủ gồm điều khoản cùng số hiệu văn bản ngay sau ý (ví dụ: - *Bảo mật khi lưu trữ:* Mô tả ngắn (Điều 9, 356/2025/NĐ-CP).).\n"
+        "- Không lặp lại ý, không thêm mục Căn cứ trực tiếp/gián tiếp/không có. Kết thúc trọn câu.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
