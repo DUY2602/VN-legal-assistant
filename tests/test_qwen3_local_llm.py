@@ -54,6 +54,27 @@ def test_strip_thinking_removes_blocks_and_leaked_turns() -> None:
     assert "Câu hỏi:" not in strip_thinking("Theo Điều 12. Câu hỏi: lặp lại? Trả lời: abc")
 
 
+def test_strip_thinking_removes_answer_labels_and_repeats() -> None:
+    raw = (
+        "Answer: Có, doanh nghiệp phải áp dụng các biện pháp sau:\n"
+        "- Bảo mật dữ liệu khi lưu trữ (Điều 9).\n"
+        "Answer: Lặp lại lần hai...\n"
+        "Answer: Lặp lại lần ba..."
+    )
+    cleaned = strip_thinking(raw)
+    assert "Answer" not in cleaned
+    assert cleaned.startswith("Có, doanh nghiệp phải áp dụng")
+    lines = cleaned.splitlines()
+    assert len(lines) == 2
+    assert lines[1].startswith("- Bảo mật dữ liệu")
+
+
+def test_strip_thinking_strips_can_cu_truc_tiep_prefix() -> None:
+    cleaned = strip_thinking("Căn cứ trực tiếp: Có, cần lập hồ sơ (Điều 25).")
+    assert not cleaned.startswith("Căn cứ trực tiếp")
+    assert cleaned.startswith("Có, cần lập hồ sơ")
+
+
 def test_has_required_citation() -> None:
     assert has_required_citation("Doanh nghiệp phải bảo mật theo Điều 32.", EVIDENCES) is True
     assert has_required_citation("Áp dụng theo 356/2025/NĐ-CP.", EVIDENCES) is True

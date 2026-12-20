@@ -33,12 +33,18 @@ _SERVER_PORT = int(os.getenv("QWEN_SERVER_PORT", "18089"))
 
 
 def strip_thinking(text: str) -> str:
-    """Remove closed <think>...</think> blocks, unclosed <think> tails, and leaked prompt turns."""
+    """Remove <think> blocks, leading labels (Answer/Trả lời/Căn cứ trực tiếp), and leaked repeats."""
     cleaned = _THINK_RE.sub("", str(text or ""))
     idx = cleaned.lower().find("<think>")
     if idx != -1:
         cleaned = cleaned[:idx]
-    for marker in ("Câu hỏi:", "Trả lời:"):
+    cleaned = re.sub(
+        r"^(?:\s*(?:Answer|Trả lời|Căn cứ trực tiếp)\s*:\s*)+",
+        "",
+        cleaned.lstrip(),
+        flags=re.I,
+    )
+    for marker in ("Câu hỏi:", "Trả lời:", "Answer:", "Question:"):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
@@ -133,7 +139,7 @@ def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
         "n_predict": max_tokens,
         "temperature": 0.0,
         "stream": False,
-        "stop": ["\nCâu hỏi:", "Câu hỏi:", "\nTrả lời:"],
+        "stop": ["\nCâu hỏi:", "Câu hỏi:", "\nTrả lời:", "\nAnswer:", "Answer:", "\nQuestion:", "Question:"],
     }
     req = urllib.request.Request(
         f"{base_url}/completion",
