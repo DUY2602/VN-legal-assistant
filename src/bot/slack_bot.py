@@ -363,6 +363,52 @@ def _get_free_vram_mb() -> str:
         return "unknown"
 
 
+_ACTION_LIST_RE = re.compile(
+    r"(?:yêu cầu|quyền|nghĩa vụ|biện pháp|khi|trong việc)\s+([^?.!]+?\s+(?:hoặc|và|hay)\s+[^?.!]+?)(?:\s+dữ liệu cá nhân|\s+thông tin|\s+của|\?|$)",
+    flags=re.I,
+)
+
+
+def split_query_subintents(query: str, max_subintents: int = 3) -> list[str]:
+    """Generically split multi-action questions (e.g. 'truy cập, chỉnh sửa hoặc xóa ...') into focused sub-queries."""
+    cleaned = _MENTION_RE.sub("", str(query or "")).strip(" \"'“”?.!")
+    m = _ACTION_LIST_RE.search(cleaned)
+    if not m:
+        return []
+    raw_list = m.group(1)
+    if "," not in raw_list and not re.search(r"\b(?:hoặc|hay)\b", raw_list, flags=re.I):
+        return []
+    parts = [p.strip(" ,") for p in re.split(r",|\b(?:hoặc|và|hay)\b", raw_list, flags=re.I) if p.strip(" ,")]
+    if len(parts) < 2:
+        return []
+    suffix = "dữ liệu cá nhân" if "dữ liệu cá nhân" in cleaned.lower() else ""
+    out: list[str] = []
+    for p in parts[:max_subintents]:
+        q_sub = f"{p} {suffix}".strip() if suffix and suffix not in p.lower() else p
+        out.append(q_sub)
+    return out
+
+
+def merge_subintent_packs(packs: list[list[dict[str, Any]]], limit: int = 5) -> list[dict[str, Any]]:
+    """Round-robin merge multiple sub-intent result packs, deduplicating by (so_ky_hieu, article_label)."""
+    seen: set[tuple[str, str]] = set()
+    merged: list[dict[str, Any]] = []
+    max_len = max((len(p) for p in packs), default=0)
+    for idx in range(max_len):
+        for p in packs:
+            if idx >= len(p):
+                continue
+            it = p[idx]
+            key = (str(it.get("so_ky_hieu") or "").strip(), _resolve_article_label(it))
+            if key in seen:
+                continue
+            seen.add(key)
+            merged.append(it)
+            if len(merged) >= limit:
+                return merged
+    return merged
+
+
 def reply_with_ack(
     client: Any,
     channel: str,
@@ -446,18 +492,24 @@ def reply_with_ack(
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                seen_art: set[tuple[str, str]] = set()
-                top_pack: list[dict[str, Any]] = []
-                for it in pack:
-                    key_art = (str(it.get("so_ky_hieu") or "").strip(), _resolve_article_label(it))
-                    if key_art in seen_art:
-                        continue
-                    seen_art.add(key_art)
-                    top_pack.append(it)
-                    if len(top_pack) >= 5:
-                        break
+                sub_queries = split_query_subintents(q_clean)
+                if sub_queries:
+                    sub_packs: list[list[dict[str, Any]]] = []
+                    for sq in sub_queries:
+                        try:
+                            sr = handle_query(sq, top_k=6)
+                            sg = sr.get("gate_decision") if isinstance(sr.get("gate_decision"), dict) else sr
+                            if not sg.get("abstained"):
+                                sub_packs.append(list(sr.get("pack12") or sr.get("top5") or []))
+                        except Exception as exc:
+                            print(f"[SlackBot] Sub-intent search skipped ({sq}): {exc}", flush=True)
+                    top_pack = merge_subintent_packs(sub_packs + [pack], limit=5) if sub_packs else []
+                else:
+                    top_pack = []
+                if not top_pack:
+                    top_pack = merge_subintent_packs([pack], limit=5)
                 print(
-                    f"[SlackBot] top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
+                    f"[SlackBot] sub_queries={sub_queries} top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
                     flush=True,
                 )
                 evidences = [

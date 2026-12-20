@@ -39,7 +39,7 @@ def strip_thinking(text: str) -> str:
     if idx != -1:
         cleaned = cleaned[:idx]
     cleaned = re.sub(
-        r"^(?:\s*(?:Answer|Trả lời|Căn cứ trực tiếp)\s*:\s*)+",
+        r"^(?:\s*(?:Answer|Câu trả lời|Trả lời|Căn cứ trực tiếp)\s*:\s*)+",
         "",
         cleaned.lstrip(),
         flags=re.I,
@@ -226,6 +226,7 @@ def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
         "prompt": prompt,
         "n_predict": max_tokens,
         "temperature": 0.0,
+        "repeat_penalty": 1.1,
         "stream": False,
         "stop": ["\nCâu hỏi:", "\nTrả lời:", "\nAnswer:", "\nQuestion:"],
     }
