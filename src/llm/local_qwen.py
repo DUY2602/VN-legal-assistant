@@ -114,6 +114,10 @@ def strip_thinking(text: str) -> str:
             if matches:
                 out = out[: matches[-1].end()].strip()
     out = re.sub(r"\n+\*\d+\.\s*\*?\s*$", "", out).strip()
+    parts = out.split("\n\n", 1)
+    if len(parts) == 2 and parts[1].lstrip().startswith("*1."):
+        parts[0] = re.sub(r"\s*\*\d+\..*$", "", parts[0]).strip()
+        out = f"{parts[0]}\n\n{parts[1]}"
     return out
 
 
