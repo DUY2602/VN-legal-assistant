@@ -91,3 +91,11 @@ def test_split_inline_numbered_sections_negative_cases() -> None:
     )
     out = _split_inline_numbered_sections(raw)
     assert out == raw
+
+
+def test_split_inline_numbered_sections_after_evidence_tag() -> None:
+    from src.llm.local_qwen import _split_inline_numbered_sections
+
+    raw = "• Thực hiện thông báo [E1] 2. Quy định về trách nhiệm [E2]"
+    out = _split_inline_numbered_sections(raw)
+    assert "\n\n2. Quy định về trách nhiệm [E2]" in out

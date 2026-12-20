@@ -48,7 +48,7 @@ def _split_inline_numbered_sections(text: str) -> str:
         return f"\n\n{match.group(1)}"
 
     body = re.sub(
-        r"(?<=[.)!?])[ \t]+(\*{0,2}\d{1,2}\.[ \t]+(?=[A-ZÀ-ỸĐ]))",
+        r"(?<=[.)!?\]])[ \t]+(\*{0,2}\d{1,2}\.[ \t]+(?=[A-ZÀ-ỸĐ]))",
         _repl,
         body,
     )
