@@ -312,6 +312,42 @@ def _set_cached_parts(key: tuple[str, str, str], parts: list[str]) -> None:
         _REPLY_CACHE.popitem(last=False)
 
 
+def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5) -> str:
+    seen: set[tuple[str, str]] = set()
+    lines: list[str] = []
+    for it in items:
+        key = (str(it.get("vbpl_id") or it.get("so_ky_hieu") or ""), _resolve_article_label(it))
+        if key in seen:
+            continue
+        seen.add(key)
+        sym = it.get("so_ky_hieu") or ""
+        art_label = _resolve_article_label(it)
+        vid = it.get("vbpl_id") or ""
+        s_ch = it.get("source_start_char")
+        e_ch = it.get("source_end_char")
+        link = (
+            f" (<{VIEWER_BASE_URL}/source.html?id={vid}&start={s_ch}&end={e_ch}|Mở bản lưu>)"
+            if vid and s_ch is not None and e_ch is not None
+            else ""
+        )
+        lines.append(f"{len(lines) + 1}. *{sym} · {art_label}*{link}")
+        if len(lines) >= max_sources:
+            break
+    return "*Nguồn:*\n" + "\n".join(lines) if lines else "*Nguồn:* (không có)"
+
+
+def _get_free_vram_mb() -> str:
+    try:
+        out = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
+            text=True,
+            stderr=subprocess.DEVNULL,
+        ).strip()
+        return out.splitlines()[0].strip()
+    except Exception:
+        return "unknown"
+
+
 def reply_with_ack(
     client: Any,
     channel: str,
@@ -319,13 +355,15 @@ def reply_with_ack(
     thread_ts: str | None = None,
     scope: str = "default",
 ) -> None:
-    """Post 'searching...' ack in parallel with handle_query; cache normalized replies briefly."""
+    """Post 'searching & synthesizing...' ack, then send answer-first reply with Nguồn below."""
     from concurrent.futures import ThreadPoolExecutor
 
     t0 = time.perf_counter()
     ack_ms = 0.0
+    llm_ms = 0.0
     key = _make_cache_key(text, scope=scope)
     cached = _get_cached_parts(key)
+    llm_enabled = os.getenv("ENABLE_LOCAL_LLM", "0") == "1"
 
     if cached is not None:
         tu0 = time.perf_counter()
@@ -347,11 +385,17 @@ def reply_with_ack(
         )
         return
 
+    ack_text = (
+        "Đang tìm trong kho tri thức và tổng hợp câu trả lời..."
+        if llm_enabled
+        else "Đang tìm trong kho tri thức..."
+    )
+
     def _send_ack() -> dict[str, Any] | None:
         nonlocal ack_ms
         ta = time.perf_counter()
         try:
-            return client.chat_postMessage(channel=channel, thread_ts=thread_ts, text="Đang tìm trong kho tri thức...")
+            return client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=ack_text)
         except Exception as exc:
             print(f"[SlackBot] Ack failed ({exc}); will post final reply directly", flush=True)
             return None
@@ -382,10 +426,32 @@ def reply_with_ack(
             print(f"[SlackBot] Search failed: {last_err}", flush=True)
             parts = ["Kho dữ liệu đang phản hồi chậm hoặc tạm quá tải, bạn vui lòng hỏi lại sau vài giây nhé."]
         else:
-            parts = _split_slack_messages(format_slack_reply(res))
             gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
-            if not gate.get("abstained"):
-                _set_cached_parts(key, parts)
+            q_clean = str(res.get("query") or text)
+            is_specific_art = bool(_ART_RE.search(q_clean))
+            if llm_enabled and not gate.get("abstained") and not is_specific_art:
+                pack = res.get("pack12") or res.get("top5") or []
+                evidences = [
+                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 220)}"
+                    for idx, it in enumerate(pack[:5], 1)
+                ]
+                tl0 = time.perf_counter()
+                syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
+                llm_ms = (time.perf_counter() - tl0) * 1000
+                if not syn.get("used_fallback") and syn.get("text"):
+                    sources_block = _format_sources_block(pack[:5], max_sources=5)
+                    parts = _split_slack_messages(f"{syn['text']}\n\n{sources_block}")
+                    _set_cached_parts(key, parts)
+                else:
+                    reason = syn.get("reason") or "không rõ nguyên nhân"
+                    fallback_body = format_slack_reply(res)
+                    parts = _split_slack_messages(
+                        f"_Phần tổng hợp nhanh tạm không chạy được ({reason}). Dưới đây là các căn cứ tìm được:_\n\n{fallback_body}"
+                    )
+            else:
+                parts = _split_slack_messages(format_slack_reply(res))
+                if not gate.get("abstained"):
+                    _set_cached_parts(key, parts)
         fmt_ms = (time.perf_counter() - tf0) * 1000
         ack = ack_fut.result()
 
@@ -399,57 +465,12 @@ def reply_with_ack(
     for extra in parts[1:]:
         client.chat_postMessage(channel=channel, thread_ts=reply_thread, text=extra)
     t4 = time.perf_counter()
+    free_vram = _get_free_vram_mb() if llm_enabled else "n/a"
     print(
-        _format_timing_log(
-            ack_ms=ack_ms,
-            search_ms=search_ms,
-            fmt_ms=fmt_ms,
-            update_ms=(t4 - tu0) * 1000,
-            total_ms=(t4 - t0) * 1000,
-            cache_status="MISS",
-        ),
+        f"{_format_timing_log(ack_ms=ack_ms, search_ms=search_ms, fmt_ms=fmt_ms, update_ms=(t4 - tu0) * 1000, total_ms=(t4 - t0) * 1000, cache_status='MISS')} "
+        f"llm_ms={llm_ms:.1f} free_vram_mb={free_vram}",
         flush=True,
     )
-
-    if (
-        os.getenv("ENABLE_LOCAL_LLM", "0") == "1"
-        and last_err is None
-        and res is not None
-    ):
-        gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
-        if not gate.get("abstained"):
-            pack = (res.get("pack12") or res.get("top5") or [])[:3]
-            evidences = [
-                f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 260)}"
-                for idx, it in enumerate(pack, 1)
-            ]
-            q_clean = str(res.get("query") or text)
-            phase1_text = parts[0]
-            target_ts = ack["ts"] if (ack and ack.get("ts")) else None
-
-            def _run_phase2() -> None:
-                tp0 = time.perf_counter()
-                syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
-                p2_ms = (time.perf_counter() - tp0) * 1000
-                if not syn.get("used_fallback") and syn.get("text"):
-                    appendix = f"\n\n*Tóm tắt nhanh:* {syn['text']}"
-                else:
-                    reason = syn.get("reason") or "không rõ nguyên nhân"
-                    appendix = f"\n\n_Phần tổng hợp nhanh tạm không chạy được ({reason}). Vui lòng tham khảo các căn cứ bên trên._"
-                try:
-                    if target_ts:
-                        client.chat_update(channel=channel, ts=target_ts, text=phase1_text + appendix)
-                    else:
-                        client.chat_postMessage(channel=channel, thread_ts=reply_thread, text=appendix.strip())
-                except Exception as exc:
-                    print(f"[SlackBot] Phase 2 update failed: {exc}", flush=True)
-                print(
-                    f"[SlackBot] Phase2: used_fallback={syn.get('used_fallback')} phase2_ms={p2_ms:.1f} total_2phase_ms={(time.perf_counter() - t0) * 1000:.1f}",
-                    flush=True,
-                )
-
-            print(f"[SlackBot] Phase2: started channel={channel} target_ts={target_ts or reply_thread}", flush=True)
-            threading.Thread(target=_run_phase2, daemon=True).start()
 
 
 def create_app() -> App:

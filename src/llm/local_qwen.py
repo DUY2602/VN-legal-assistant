@@ -13,13 +13,13 @@ from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
 LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
-MAX_ALLOWED_TOKENS = 120
+MAX_ALLOWED_TOKENS = 220
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
     "max_tokens": MAX_ALLOWED_TOKENS,
     "n_ctx": int(os.getenv("QWEN_N_CTX", "1024")),
-    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "28")),
+    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "20")),
     "temperature": 0.0,
     "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "30")),
 }
@@ -53,13 +53,14 @@ def has_required_citation(text: str, evidences: list[str] | None = None) -> bool
 
 
 def build_prompt(question: str, evidences: list[str], enable_thinking: bool = False) -> str:
-    """Build a concise Vietnamese legal RAG prompt with up to 3 short evidences."""
-    ev_block = "\n".join(evidences[:3])
+    """Build a strictly grounded Vietnamese legal prompt reading all provided evidences."""
+    ev_block = "\n".join(evidences)
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
-        "Bạn là trợ lý pháp lý Việt Nam. Chỉ dựa trên các bằng chứng sau để trả lời ngắn gọn, chính xác, "
-        "không tự thêm kiến thức ngoài bằng chứng. Mọi ý chính phải trích dẫn số Điều hoặc số hiệu văn bản.\n\n"
+        "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
+        "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức ngoài bằng chứng. "
+        "Trả lời thẳng, dễ hiểu vào câu hỏi, ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý chính.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
@@ -161,7 +162,7 @@ def synthesize_answer(
         }
 
     capped_tokens = max(1, min(int(max_tokens), MAX_ALLOWED_TOKENS))
-    prompt = build_prompt(question, evidences[:3], enable_thinking=enable_thinking)
+    prompt = build_prompt(question, evidences, enable_thinking=enable_thinking)
     eff_timeout = DEFAULT_CONFIG["timeout_s"] if timeout_s is None else timeout_s
 
     try:
