@@ -59,3 +59,11 @@ def test_strip_thinking_splits_inline_numbered_items() -> None:
     assert "2. Xây dựng quy trình" in cleaned
     assert "\n1. Áp dụng" in cleaned
     assert "\n2. Xây dựng" in cleaned
+
+
+def test_strip_thinking_splits_inline_bullet_and_bold_section() -> None:
+    raw = "Mở đầu ngắn gọn. *1. Bảo mật dữ liệu* • Áp dụng mã hóa [E1]. • Phân quyền truy cập [E2]. *2. Thời hạn phản hồi* • Phản hồi trong 20 ngày [E2]."
+    cleaned = strip_thinking(raw)
+    assert "\n• Áp dụng mã hóa" in cleaned
+    assert "\n• Phân quyền truy cập" in cleaned
+    assert "\n\n*2. Thời hạn phản hồi*" in cleaned

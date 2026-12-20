@@ -66,7 +66,8 @@ def strip_thinking(text: str) -> str:
     m_think_line = re.search(r"(?im)^(?:Okay,\s*let's|Let's see|First,\s*I need to|Wait,\s*E\d+)", cleaned)
     if m_think_line:
         cleaned = cleaned[: m_think_line.start()]
-    cleaned = re.sub(r"([.!?])\s+(\*?\d+\.\s+(?=[A-ZÀ-Ỹ]))", r"\1\n\n\2", cleaned)
+    cleaned = re.sub(r"(?<=[.)!?])\s+(\*?\d+\.\s+(?=[A-ZÀ-Ỹ]))", r"\n\n\1", cleaned)
+    cleaned = re.sub(r"(?<!\n)\s+•\s+", "\n• ", cleaned)
     cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = cleaned.replace("\ufffd", "")

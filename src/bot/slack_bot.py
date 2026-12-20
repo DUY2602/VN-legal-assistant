@@ -553,7 +553,13 @@ def reply_with_ack(
                 if sub_queries:
                     res, pre_top_pack = _run_batch_multi_search(q_pre, sub_queries)
                 else:
+                    tq_s0 = time.perf_counter()
                     res = handle_query(text)
+                    n_rows = len(res.get("pack12") or res.get("top5") or [])
+                    print(
+                        f"[SlackBot] rpc_single attempt={attempt + 1} retry={attempt > 0} ms={(time.perf_counter() - tq_s0) * 1000:.1f} rows={n_rows}",
+                        flush=True,
+                    )
                 last_err = None
                 break
             except Exception as exc:
