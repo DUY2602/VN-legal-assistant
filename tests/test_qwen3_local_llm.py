@@ -390,5 +390,5 @@ def test_startup_info_reports_llm_config_without_secrets(monkeypatch) -> None:
     info = sb.get_startup_info()
     assert info["enable_local_llm"] == "1"
     assert info["n_gpu_layers"] == "20"
-    assert info["n_ctx"] == "1024"
+    assert info["n_ctx"] == "2048"
     assert "xoxb-secret" not in str(info)
