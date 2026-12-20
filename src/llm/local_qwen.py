@@ -66,27 +66,36 @@ def strip_thinking(text: str) -> str:
     cleaned = re.sub(r"([:.;!?])\s+-\s+", r"\1\n- ", cleaned)
     cleaned = re.sub(r"^\s*-\s+", "• ", cleaned, flags=re.M)
     raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
-    seen_norm: set[str] = set()
-    pre_lines: list[str] = []
+    raw_clean: list[str] = []
     for ln in raw_lines:
         if not ln:
             continue
         if ln.startswith("*") and ln.count("*") % 2 == 1:
             ln = ln + "*"
+        raw_clean.append(ln)
+    # Step 1: drop *N. ...* headings without an immediately following "• " bullet
+    with_body: list[str] = []
+    for i, ln in enumerate(raw_clean):
+        if re.match(r"^\*\d+\.\s+.+\*$", ln):
+            has_body = (i + 1 < len(raw_clean)) and raw_clean[i + 1].startswith("• ")
+            if not has_body:
+                continue
+        with_body.append(ln)
+    # Step 2: deduplicate by normalized text
+    seen_norm: set[str] = set()
+    deduped: list[str] = []
+    for ln in with_body:
         norm = re.sub(r"\W+", " ", ln.lower()).strip()
         if norm in seen_norm:
             continue
         seen_norm.add(norm)
-        pre_lines.append(ln)
-    # Keep *N. ...* headings ONLY when immediately followed by a bullet "• "
+        deduped.append(ln)
+    # Step 3: renumber headings sequentially 1, 2, 3...
     lines: list[str] = []
     group_num = 0
-    for i, ln in enumerate(pre_lines):
+    for ln in deduped:
         m_grp = re.match(r"^\*\d+\.\s*(.+?)\*$", ln)
         if m_grp:
-            has_body = (i + 1 < len(pre_lines)) and pre_lines[i + 1].startswith("• ")
-            if not has_body:
-                continue
             group_num += 1
             ln = f"*{group_num}. {m_grp.group(1).strip()}*"
         lines.append(ln)

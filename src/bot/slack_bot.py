@@ -446,18 +446,22 @@ def reply_with_ack(
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                def _doc_year(item: dict[str, Any]) -> int:
-                    m = _YEAR_RE.search(str(item.get("so_ky_hieu") or ""))
-                    return int(m.group(1)) if m else 0
-                # General recency preference: surface newer legal instruments ahead of older generic ones
-                ranked_pack = sorted(
-                    enumerate(pack),
-                    key=lambda pair: (_doc_year(pair[1]), -pair[0]),
-                    reverse=True,
+                seen_art: set[tuple[str, str]] = set()
+                top_pack: list[dict[str, Any]] = []
+                for it in pack:
+                    key_art = (str(it.get("so_ky_hieu") or "").strip(), _resolve_article_label(it))
+                    if key_art in seen_art:
+                        continue
+                    seen_art.add(key_art)
+                    top_pack.append(it)
+                    if len(top_pack) >= 5:
+                        break
+                print(
+                    f"[SlackBot] top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
+                    flush=True,
                 )
-                top_pack = [it for _, it in ranked_pack[:5]]
                 evidences = [
-                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 200)}"
+                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 350)}"
                     for idx, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()
