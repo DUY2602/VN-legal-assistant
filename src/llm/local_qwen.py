@@ -53,6 +53,7 @@ def strip_thinking(text: str) -> str:
         "Căn cứ gián tiếp:",
         "Căn cứ không có:",
         "Lời giải thích:",
+        "Trích dẫn:",
     ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:
@@ -149,7 +150,7 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         "Bố cục:\n"
         "1-2 câu mở đầu trả lời thẳng câu hỏi (không ngoặc kép, KHÔNG liệt kê trước tên các mục 1., 2., 3.).\n"
         "Chia 2-3 nhóm tự đặt tên BÁM SÁT CÂU HỎI, đánh số tăng dần: *1. ...*, *2. ...* (chèn 1 dòng trống trước mỗi nhóm).\n"
-        "Dưới mỗi nhóm là các dòng: • *Hành động ngắn 2-5 từ:* giải thích cụ thể từng ý trong câu hỏi, không lặp mở đầu, bỏ ý chung chung.\n"
+        "Dưới mỗi nhóm: tối đa 2 bullet mỗi nhóm, gộp các quyền/nghĩa vụ cùng 1 điều luật vào chung 1 dòng ngắn (• *Hành động ngắn 2-5 từ:* ...).\n"
         "Ghi từng trích dẫn riêng lẻ dạng (Điều 4, 91/2025/QH15), không viết gộp (Điều 4, 13, 91/2025/QH15).\n"
         "Mỗi điều luật chỉ dẫn 1 lần ở đúng mục tương ứng, mỗi bullet 1 câu ngắn.\n"
         "Nếu thiếu quy định cho một ý, ghi rõ: 'Ngữ cảnh hiện chưa nêu chi tiết về [ý còn thiếu].'\n\n"
