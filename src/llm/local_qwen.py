@@ -1,19 +1,51 @@
-"""Wrapper for local Qwen3-4B Q4_K_M GGUF via llama-cpp-python with safe fallback."""
+"""Wrapper for local Qwen3-4B Q4_K_M GGUF (llama.cpp b5300 CUDA or llama-cpp-python) with safe fallback."""
 from __future__ import annotations
 
+import json
 import os
+import re
+import subprocess
+import threading
+import time
+import urllib.request
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
+LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
+MAX_ALLOWED_TOKENS = 120
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
-    "max_tokens": 120,
-    "n_ctx": 2048,
-    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "0")),
+    "max_tokens": MAX_ALLOWED_TOKENS,
+    "n_ctx": int(os.getenv("QWEN_N_CTX", "1024")),
+    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "20")),
     "temperature": 0.0,
+    "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "30")),
 }
+
+_THINK_RE = re.compile(r"<think>.*?</think>", flags=re.S | re.I)
+_CITATION_RE = re.compile(r"(?:điều\s+\d+[a-z]?|\d{1,4}/\d{4}/[A-ZĐ0-9-]+)", flags=re.I)
+
+_SERVER_LOCK = threading.Lock()
+_SERVER_PROC: subprocess.Popen[bytes] | None = None
+_SERVER_PORT = int(os.getenv("QWEN_SERVER_PORT", "18089"))
+
+
+def strip_thinking(text: str) -> str:
+    """Remove closed <think>...</think> blocks and any unclosed <think> tail."""
+    cleaned = _THINK_RE.sub("", str(text or ""))
+    idx = cleaned.lower().find("<think>")
+    if idx != -1:
+        cleaned = cleaned[:idx]
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def has_required_citation(text: str, evidences: list[str] | None = None) -> bool:
+    """Return True if the synthesized answer contains at least one legal citation."""
+    if not text:
+        return False
+    return bool(_CITATION_RE.search(text))
 
 
 def build_prompt(question: str, evidences: list[str], enable_thinking: bool = False) -> str:
@@ -23,11 +55,124 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
     return (
         f"{think_flag}"
         "Bạn là trợ lý pháp lý Việt Nam. Chỉ dựa trên các bằng chứng sau để trả lời ngắn gọn, chính xác, "
-        "không suy đoán ngoài bằng chứng.\n\n"
+        "không tự thêm kiến thức ngoài bằng chứng. Mọi ý chính phải trích dẫn số Điều hoặc số hiệu văn bản.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
     )
+
+
+def _wait_server_ready(port: int, timeout_s: float = 60.0) -> bool:
+    t0 = time.perf_counter()
+    while time.perf_counter() - t0 < timeout_s:
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=2) as r:
+                if r.status == 200:
+                    return True
+        except Exception:
+            time.sleep(0.3)
+    return False
+
+
+def ensure_server_started(
+    model_path: Path | None = None,
+    n_ctx: int | None = None,
+    n_gpu_layers: int | None = None,
+) -> str | None:
+    """Start llama-server once at startup (singleton) and return its base URL, or None if unavailable."""
+    env_url = os.getenv("QWEN_SERVER_URL", "").strip()
+    if env_url:
+        return env_url.rstrip("/")
+
+    global _SERVER_PROC
+    mp = model_path or MODEL_PATH
+    if not mp.exists() or not LLAMA_SERVER_BIN.exists():
+        return None
+
+    with _SERVER_LOCK:
+        if _SERVER_PROC is not None and _SERVER_PROC.poll() is None:
+            return f"http://127.0.0.1:{_SERVER_PORT}"
+        ctx = n_ctx or DEFAULT_CONFIG["n_ctx"]
+        ngl = DEFAULT_CONFIG["n_gpu_layers"] if n_gpu_layers is None else n_gpu_layers
+        _SERVER_PROC = subprocess.Popen(
+            [
+                str(LLAMA_SERVER_BIN),
+                "-m", str(mp),
+                "-c", str(ctx),
+                "-ngl", str(ngl),
+                "--port", str(_SERVER_PORT),
+                "--host", "127.0.0.1",
+            ],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        if _wait_server_ready(_SERVER_PORT):
+            return f"http://127.0.0.1:{_SERVER_PORT}"
+        try:
+            _SERVER_PROC.terminate()
+        except Exception:
+            pass
+        _SERVER_PROC = None
+        return None
+
+
+def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
+    base_url = ensure_server_started()
+    if not base_url:
+        raise RuntimeError("llama-server unavailable")
+    payload = {
+        "prompt": prompt,
+        "n_predict": max_tokens,
+        "temperature": 0.0,
+        "stream": False,
+    }
+    req = urllib.request.Request(
+        f"{base_url}/completion",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    return str(data.get("content") or "")
+
+
+def synthesize_answer(
+    question: str,
+    evidences: list[str],
+    *,
+    abstained: bool = False,
+    enable_thinking: bool = False,
+    max_tokens: int = MAX_ALLOWED_TOKENS,
+    timeout_s: float | None = None,
+    caller: Callable[[str, int], str] | None = None,
+) -> dict[str, Any]:
+    """Synthesize a grounded, cited answer (<= 120 tokens, thinking stripped) or fail safely."""
+    if abstained or not evidences:
+        return {
+            "skipped": True,
+            "used_fallback": True,
+            "text": "",
+            "reason": "abstention_gate_triggered" if abstained else "no_evidences",
+        }
+
+    capped_tokens = max(1, min(int(max_tokens), MAX_ALLOWED_TOKENS))
+    prompt = build_prompt(question, evidences[:3], enable_thinking=enable_thinking)
+    eff_timeout = DEFAULT_CONFIG["timeout_s"] if timeout_s is None else timeout_s
+
+    try:
+        if caller is not None:
+            raw = caller(prompt, capped_tokens)
+        else:
+            raw = _call_llama_server(prompt, capped_tokens, eff_timeout)
+    except Exception as exc:
+        return {"skipped": False, "used_fallback": True, "text": "", "reason": f"LLM error: {exc}"}
+
+    cleaned = strip_thinking(raw)
+    if not cleaned:
+        return {"skipped": False, "used_fallback": True, "text": "", "reason": "Empty LLM output after stripping thinking"}
+    if not has_required_citation(cleaned, evidences):
+        return {"skipped": False, "used_fallback": True, "text": "", "reason": "Missing required legal citation"}
+    return {"skipped": False, "used_fallback": False, "text": cleaned, "reason": None}
 
 
 def generate_with_fallback(
@@ -36,24 +181,20 @@ def generate_with_fallback(
     fallback_text: str,
     model_path: Path | None = None,
     enable_thinking: bool = False,
-    max_tokens: int = 120,
-    n_ctx: int = 2048,
+    max_tokens: int = MAX_ALLOWED_TOKENS,
+    n_ctx: int = 1024,
 ) -> dict[str, Any]:
     """Generate a grounded answer with Qwen3-4B GGUF, or fall back to evidence listing on error."""
     mp = model_path or MODEL_PATH
     if not mp.exists():
         return {"used_fallback": True, "text": fallback_text, "reason": f"Missing model file: {mp}"}
-    try:
-        from llama_cpp import Llama
-    except Exception as exc:
-        return {"used_fallback": True, "text": fallback_text, "reason": f"llama_cpp unavailable: {exc}"}
-    try:
-        llm = Llama(model_path=str(mp), n_ctx=n_ctx, n_gpu_layers=DEFAULT_CONFIG["n_gpu_layers"], verbose=False)
-        prompt = build_prompt(question, evidences, enable_thinking=enable_thinking)
-        out = llm(prompt, max_tokens=max_tokens, temperature=0.0, echo=False)
-        text = str(out["choices"][0]["text"] or "").strip()
-        if not text:
-            return {"used_fallback": True, "text": fallback_text, "reason": "Empty LLM output"}
-        return {"used_fallback": False, "text": text, "reason": None}
-    except Exception as exc:
-        return {"used_fallback": True, "text": fallback_text, "reason": f"LLM error: {exc}"}
+    res = synthesize_answer(
+        question=question,
+        evidences=evidences,
+        abstained=False,
+        enable_thinking=enable_thinking,
+        max_tokens=max_tokens,
+    )
+    if res["used_fallback"]:
+        return {"used_fallback": True, "text": fallback_text, "reason": res["reason"]}
+    return {"used_fallback": False, "text": res["text"], "reason": None}

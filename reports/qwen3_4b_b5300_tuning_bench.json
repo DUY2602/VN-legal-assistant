@@ -1,0 +1,135 @@
+{
+  "runtime": "ggml-org/llama.cpp b5300 (CUDA 12.4, RTX 2050 4GB)",
+  "model": "Qwen3-4B-Q4_K_M.gguf",
+  "n_ctx": 1024,
+  "configs_tested": [
+    20,
+    24,
+    28
+  ],
+  "results": [
+    {
+      "n_ctx": 1024,
+      "n_gpu_layers": 20,
+      "load_ms": 4784.7,
+      "vram_mb": {
+        "used_mb": 3073,
+        "free_mb": 890,
+        "total_mb": 4096
+      },
+      "avg_ttft_ms": 257.4,
+      "avg_tok_per_s": 18.38,
+      "avg_phase2_ms": 6808.4,
+      "phase1_est_ms": 7600.0,
+      "total_2phase_est_ms": 14408.4,
+      "runs": [
+        {
+          "wall_ms": 6916.6,
+          "ttft_ms": 457.6,
+          "gen_ms": 6429.5,
+          "tok_per_s": 18.66,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 14516.6,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 1
+        },
+        {
+          "wall_ms": 6700.1,
+          "ttft_ms": 57.2,
+          "gen_ms": 6630.3,
+          "tok_per_s": 18.1,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 14300.1,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 2
+        }
+      ]
+    },
+    {
+      "n_ctx": 1024,
+      "n_gpu_layers": 24,
+      "load_ms": 2583.2,
+      "vram_mb": {
+        "used_mb": 3273,
+        "free_mb": 690,
+        "total_mb": 4096
+      },
+      "avg_ttft_ms": 242.1,
+      "avg_tok_per_s": 18.66,
+      "avg_phase2_ms": 6721.2,
+      "phase1_est_ms": 7600.0,
+      "total_2phase_est_ms": 14321.2,
+      "runs": [
+        {
+          "wall_ms": 6454.6,
+          "ttft_ms": 430.5,
+          "gen_ms": 6009.1,
+          "tok_per_s": 19.97,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 14054.6,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 1
+        },
+        {
+          "wall_ms": 6987.8,
+          "ttft_ms": 53.6,
+          "gen_ms": 6915.6,
+          "tok_per_s": 17.35,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 14587.8,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 2
+        }
+      ]
+    },
+    {
+      "n_ctx": 1024,
+      "n_gpu_layers": 28,
+      "load_ms": 2014.1,
+      "vram_mb": {
+        "used_mb": 3576,
+        "free_mb": 387,
+        "total_mb": 4096
+      },
+      "avg_ttft_ms": 207.8,
+      "avg_tok_per_s": 20.92,
+      "avg_phase2_ms": 5948.5,
+      "phase1_est_ms": 7600.0,
+      "total_2phase_est_ms": 13548.5,
+      "runs": [
+        {
+          "wall_ms": 6120.9,
+          "ttft_ms": 360.9,
+          "gen_ms": 5756.8,
+          "tok_per_s": 20.85,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 13720.9,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 1
+        },
+        {
+          "wall_ms": 5776.2,
+          "ttft_ms": 54.7,
+          "gen_ms": 5718.4,
+          "tok_per_s": 20.99,
+          "gen_tokens": 120,
+          "prompt_tokens": 238,
+          "has_citation": true,
+          "total_2phase_est_ms": 13376.2,
+          "preview": "Trả lời: Doanh nghiệp phần mềm phải áp dụng biện pháp kỹ thuật và tổ chức để ngăn chặn truy cập trái",
+          "run": 2
+        }
+      ]
+    }
+  ]
+}

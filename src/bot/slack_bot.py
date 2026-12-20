@@ -5,6 +5,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 from collections import OrderedDict
 from pathlib import Path
@@ -21,6 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import run_live_search  # noqa: E402
+from src.llm.local_qwen import ensure_server_started, synthesize_answer  # noqa: E402
 
 _MENTION_RE = re.compile(r"<@[A-Z0-9]+>\s*")
 _ART_RE = re.compile(r"\b(?:điều|dieu|article)\s+(\d+[a-z]?)\b", re.I)
@@ -395,6 +397,45 @@ def reply_with_ack(
         flush=True,
     )
 
+    if (
+        os.getenv("ENABLE_LOCAL_LLM", "0") == "1"
+        and last_err is None
+        and res is not None
+    ):
+        gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
+        if not gate.get("abstained"):
+            pack = (res.get("pack12") or res.get("top5") or [])[:3]
+            evidences = [
+                f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 260)}"
+                for idx, it in enumerate(pack, 1)
+            ]
+            q_clean = str(res.get("query") or text)
+            phase1_text = parts[0]
+            target_ts = ack["ts"] if (ack and ack.get("ts")) else None
+
+            def _run_phase2() -> None:
+                tp0 = time.perf_counter()
+                syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
+                p2_ms = (time.perf_counter() - tp0) * 1000
+                if not syn.get("used_fallback") and syn.get("text"):
+                    appendix = f"\n\n*Tóm tắt nhanh:* {syn['text']}"
+                else:
+                    reason = syn.get("reason") or "không rõ nguyên nhân"
+                    appendix = f"\n\n_Phần tổng hợp nhanh tạm không chạy được ({reason}). Vui lòng tham khảo các căn cứ bên trên._"
+                try:
+                    if target_ts:
+                        client.chat_update(channel=channel, ts=target_ts, text=phase1_text + appendix)
+                    else:
+                        client.chat_postMessage(channel=channel, thread_ts=reply_thread, text=appendix.strip())
+                except Exception as exc:
+                    print(f"[SlackBot] Phase 2 update failed: {exc}", flush=True)
+                print(
+                    f"[SlackBot] Phase2: used_fallback={syn.get('used_fallback')} phase2_ms={p2_ms:.1f} total_2phase_ms={(time.perf_counter() - t0) * 1000:.1f}",
+                    flush=True,
+                )
+
+            threading.Thread(target=_run_phase2, daemon=True).start()
+
 
 def create_app() -> App:
     app = App(token=os.environ["SLACK_BOT_TOKEN"])
@@ -423,6 +464,9 @@ def main() -> None:
     nh = check_neo4j_health()
     print(f"[SlackBot] Neo4j health: status={nh['status']} timeout={nh['connect_timeout_s']}s cooldown={nh['cooldown_s']}s", flush=True)
     warm_up()
+    if os.getenv("ENABLE_LOCAL_LLM", "0") == "1":
+        url = ensure_server_started()
+        print(f"[SlackBot] Local Qwen3 server ready: {url}", flush=True)
     app = create_app()
     handler = SocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])
     handler.start()
