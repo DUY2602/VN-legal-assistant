@@ -498,14 +498,19 @@ def reply_with_ack(
                 sub_queries = split_query_subintents(q_clean)
                 if sub_queries:
                     sub_packs: list[list[dict[str, Any]]] = []
-                    for sq in sub_queries:
+                    def _fetch_sub(sq: str) -> list[dict[str, Any]]:
                         try:
                             sr = handle_query(sq, top_k=6)
                             sg = sr.get("gate_decision") if isinstance(sr.get("gate_decision"), dict) else sr
                             if not sg.get("abstained"):
-                                sub_packs.append(list(sr.get("pack12") or sr.get("top5") or []))
+                                return list(sr.get("pack12") or sr.get("top5") or [])
                         except Exception as exc:
                             print(f"[SlackBot] Sub-intent search skipped ({sq}): {exc}", flush=True)
+                        return []
+                    with ThreadPoolExecutor(max_workers=min(3, len(sub_queries))) as sub_pool:
+                        for sp in sub_pool.map(_fetch_sub, sub_queries):
+                            if sp:
+                                sub_packs.append(sp)
                     top_pack = merge_subintent_packs(sub_packs + [pack], limit=5) if sub_packs else []
                 else:
                     top_pack = []
