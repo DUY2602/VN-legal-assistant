@@ -57,6 +57,9 @@ def strip_thinking(text: str) -> str:
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
     cleaned = re.sub(r"\*?\s*Tiêu đề ngắn\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"^#{1,4}\s*(.+)$", r"*\1*", cleaned, flags=re.M)
+    cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
+    cleaned = re.sub(r"^\s*[-*_]{3,}\s*$", "", cleaned, flags=re.M)
     cleaned = re.sub(r"([:.;!?])\s+-\s+", r"\1\n- ", cleaned)
     raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
     seen_norm: set[str] = set()
@@ -90,10 +93,12 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
-        "Chỉ dùng bằng chứng dưới đây, không tự thêm kiến thức ngoài. "
-        "Dòng 1: trả lời thẳng vào câu hỏi. "
-        "Tiếp theo: chia nhóm in đậm (vd: *1. Biện pháp kỹ thuật*), mỗi ý 1 dòng bắt đầu '- *Tiêu đề thật:* mô tả ngắn (Điều X, số hiệu).'. "
-        "Không lặp ý, không thêm mục Căn cứ thừa.\n\n"
+        "Chỉ dùng bằng chứng dưới đây, không chào hỏi, không bịa kiến thức hay nguồn ngoài. "
+        "1. Mở đầu 1-2 câu trả lời thẳng kèm khung pháp lý. "
+        "2. Chia 2-3 mục `*1. ...*`, `*2. ...*`. "
+        "3. Mỗi ý 1 dòng `- *Nhãn 2-6 từ:* giải thích gọn kèm số liệu và (Điều X, số hiệu).`. "
+        "4. Dùng backtick cho thuật ngữ kỹ thuật ngắn; không emoji, không `---`, không lặp ý, không mục Căn cứ thừa. "
+        "5. Nếu có ngoại lệ rõ, thêm 1 dòng `_Lưu ý: ..._` ở cuối.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"

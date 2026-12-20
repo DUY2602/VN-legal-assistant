@@ -164,6 +164,22 @@ def test_strip_thinking_removes_trailing_can_cu_sections_and_placeholder() -> No
     assert "Điều 9, 356/2025/NĐ-CP" in cleaned
 
 
+def test_strip_thinking_converts_markdown_headings_and_bold_to_slack_mrkdwn() -> None:
+    raw = (
+        "Doanh nghiệp cần áp dụng đồng bộ các biện pháp.\n"
+        "### 1. Trong lưu trữ\n"
+        "- **Mã hóa dữ liệu:** Bảo vệ bằng `AES-GCM` (Điều 9, 356/2025/NĐ-CP).\n"
+        "---"
+    )
+    cleaned = strip_thinking(raw)
+    assert "###" not in cleaned
+    assert "**" not in cleaned
+    assert "---" not in cleaned
+    assert "*1. Trong lưu trữ*" in cleaned
+    assert "*Mã hóa dữ liệu:*" in cleaned
+    assert "`AES-GCM`" in cleaned
+
+
 def test_synthesize_strips_thinking_and_requires_citation() -> None:
     def good_caller(prompt: str, max_tokens: int) -> str:
         return "<think>nháp</think>Doanh nghiệp cần bảo mật theo Điều 32 (356/2025/NĐ-CP)."
