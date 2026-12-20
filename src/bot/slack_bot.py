@@ -483,15 +483,18 @@ def reply_with_ack(
         def _rpc_only(pair: tuple[str, list[float], int]) -> list[dict[str, Any]]:
             nonlocal rpc_errors
             qt, vec, tk = pair
+            tq0 = time.perf_counter()
             try:
                 r = sb.rpc(
                     "search_vbpl_chunks",
                     {"query_text": qt, "query_embedding": vec, "match_count": tk},
                 ).execute()
-                return list(r.data or [])
+                rows = list(r.data or [])
+                print(f"[SlackBot] rpc_item k={tk} ms={(time.perf_counter() - tq0) * 1000:.1f} rows={len(rows)} q={qt[:50]}", flush=True)
+                return rows
             except Exception as exc:
                 rpc_errors += 1
-                print(f"[SlackBot] RPC skipped ({qt}): {exc}", flush=True)
+                print(f"[SlackBot] RPC skipped ms={(time.perf_counter() - tq0) * 1000:.1f} ({qt}): {exc}", flush=True)
                 return []
 
         t_r0 = time.perf_counter()
