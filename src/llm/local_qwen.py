@@ -13,7 +13,7 @@ from typing import Any, Callable
 
 MODEL_PATH = Path(__file__).resolve().parents[3] / "VN-legal-models" / "Qwen3-4B-Q4_K_M.gguf"
 LLAMA_SERVER_BIN = Path(__file__).resolve().parents[3] / "VN-legal-models" / "llama-cpp" / "llama-server.exe"
-MAX_ALLOWED_TOKENS = 220
+MAX_ALLOWED_TOKENS = 380
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
@@ -42,7 +42,8 @@ def strip_thinking(text: str) -> str:
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
-    return re.sub(r"\s+", " ", cleaned).strip()
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
+    return "\n".join(ln for ln in lines if ln).strip()
 
 
 def has_required_citation(text: str, evidences: list[str] | None = None) -> bool:
@@ -60,7 +61,9 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         f"{think_flag}"
         "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
         "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức ngoài bằng chứng. "
-        "Trả lời thẳng, dễ hiểu vào câu hỏi, ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý chính.\n\n"
+        "Câu đầu tiên trả lời thẳng (Có/Không và điều kiện chính), không mở đầu bằng 'Căn cứ trực tiếp:'. "
+        "Sau đó trình bày mỗi ý hoặc điều kiện thành một gạch đầu dòng riêng ('- ...'), "
+        "ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý. Kết thúc trọn câu.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"
@@ -139,6 +142,13 @@ def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
     )
     with urllib.request.urlopen(req, timeout=timeout_s) as resp:
         data = json.loads(resp.read().decode("utf-8"))
+    prompt_tok = int(data.get("tokens_evaluated", 0))
+    gen_tok = int(data.get("tokens_predicted", 0))
+    truncated = bool(data.get("truncated") or data.get("stop_type") == "limit")
+    print(
+        f"[LocalQwen] prompt_tokens={prompt_tok} gen_tokens={gen_tok} truncated={truncated} stop_type={data.get('stop_type')}",
+        flush=True,
+    )
     return str(data.get("content") or "")
 
 

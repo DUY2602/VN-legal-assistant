@@ -28,7 +28,22 @@ def test_default_config_matches_20_gpu_layers_1024_ctx_no_think() -> None:
     assert DEFAULT_CONFIG["enable_thinking"] is False
     assert DEFAULT_CONFIG["n_ctx"] == 1024
     assert DEFAULT_CONFIG["n_gpu_layers"] == 20
-    assert DEFAULT_CONFIG["max_tokens"] <= 220
+    assert 320 <= DEFAULT_CONFIG["max_tokens"] <= 420
+
+
+def test_strip_thinking_preserves_bullet_newlines() -> None:
+    raw = (
+        "<think>suy nghĩ nội bộ</think>"
+        "Có, doanh nghiệp được phép nhưng phải đáp ứng các điều kiện sau:\n"
+        "- Lập hồ sơ đánh giá tác động (Điều 25).\n"
+        "- Bảo đảm an ninh mạng khi truyền tải (Điều 9)."
+    )
+    cleaned = strip_thinking(raw)
+    lines = cleaned.splitlines()
+    assert len(lines) == 3
+    assert lines[1].startswith("- ")
+    assert lines[2].startswith("- ")
+    assert "<think>" not in cleaned
 
 
 def test_strip_thinking_removes_blocks_and_leaked_turns() -> None:
