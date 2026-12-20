@@ -67,3 +67,27 @@ def test_strip_thinking_splits_inline_bullet_and_bold_section() -> None:
     assert "\n• Áp dụng mã hóa" in cleaned
     assert "\n• Phân quyền truy cập" in cleaned
     assert "\n\n*2. Thời hạn phản hồi*" in cleaned
+
+
+def test_split_inline_numbered_sections_positive_and_idempotent() -> None:
+    from src.llm.local_qwen import _split_inline_numbered_sections
+
+    raw = "Xử lý xong (Điều 5). 2. Đảm bảo an toàn. *3. Ứng phó sự cố* **4. Lưu trữ hồ sơ**"
+    once = _split_inline_numbered_sections(raw)
+    twice = _split_inline_numbered_sections(once)
+    assert once == twice
+    assert "\n\n2. Đảm bảo an toàn." in once
+    assert "\n\n*3. Ứng phó sự cố*" in once
+    assert "\n\n**4. Lưu trữ hồ sơ**" in once
+
+
+def test_split_inline_numbered_sections_negative_cases() -> None:
+    from src.llm.local_qwen import _split_inline_numbered_sections
+
+    raw = (
+        "Áp dụng Điều 2. Quy định chung. Xem Khoản 1. Yêu cầu. "
+        "Phiên bản 2.0 và Năm 2025. Tiếp theo.\n"
+        "*Nguồn:*\n1. 91/2025/QH15 · Điều 4\n2. 356/2025/NĐ-CP · Điều 5"
+    )
+    out = _split_inline_numbered_sections(raw)
+    assert out == raw

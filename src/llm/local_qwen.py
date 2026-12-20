@@ -32,6 +32,30 @@ _SERVER_PROC: subprocess.Popen[bytes] | None = None
 _SERVER_PORT = int(os.getenv("QWEN_SERVER_PORT", "18089"))
 
 
+_LEGAL_REF_PREV_RE = re.compile(r"\b(?:điều|khoản|mục|điểm|chương|phần|số)\s*$", flags=re.I)
+
+
+def _split_inline_numbered_sections(text: str) -> str:
+    """Split inline numbered headings onto new paragraphs before Nguồn:, avoiding legal refs/decimals/years."""
+    src = str(text or "")
+    m_src = re.search(r"(?:^|\n)\s*\*?Nguồn:?\*?", src)
+    body, tail = (src[: m_src.start()], src[m_src.start():]) if m_src else (src, "")
+
+    def _repl(match: re.Match[str]) -> str:
+        prefix = body[: match.start()].rstrip(" \t")
+        if _LEGAL_REF_PREV_RE.search(prefix):
+            return match.group(0)
+        return f"\n\n{match.group(1)}"
+
+    body = re.sub(
+        r"(?<=[.)!?])[ \t]+(\*{0,2}\d{1,2}\.[ \t]+(?=[A-ZÀ-ỸĐ]))",
+        _repl,
+        body,
+    )
+    body = re.sub(r"\n{3,}", "\n\n", body)
+    return body + tail
+
+
 def strip_thinking(text: str) -> str:
     """Remove <think> blocks, leading labels (Answer/Trả lời/Căn cứ trực tiếp), and leaked repeats."""
     cleaned = _THINK_RE.sub("", str(text or ""))
@@ -66,8 +90,8 @@ def strip_thinking(text: str) -> str:
     m_think_line = re.search(r"(?im)^(?:Okay,\s*let's|Let's see|First,\s*I need to|Wait,\s*E\d+)", cleaned)
     if m_think_line:
         cleaned = cleaned[: m_think_line.start()]
-    cleaned = re.sub(r"(?<=[.)!?])\s+(\*?\d+\.\s+(?=[A-ZÀ-Ỹ]))", r"\n\n\1", cleaned)
     cleaned = re.sub(r"(?<!\n)\s+•\s+", "\n• ", cleaned)
+    cleaned = _split_inline_numbered_sections(cleaned)
     cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
     cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
     cleaned = cleaned.replace("\ufffd", "")
