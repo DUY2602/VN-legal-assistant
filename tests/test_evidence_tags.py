@@ -72,7 +72,7 @@ def test_strip_thinking_splits_inline_bullet_and_bold_section() -> None:
 def test_split_inline_numbered_sections_positive_and_idempotent() -> None:
     from src.llm.local_qwen import _split_inline_numbered_sections
 
-    raw = "Xử lý xong (Điều 5). 2. Đảm bảo an toàn. *3. Ứng phó sự cố* **4. Lưu trữ hồ sơ**"
+    raw = "Xử lý xong (Điều 5). 2. Đảm bảo an toàn. *3. Ứng phó sự cố*. **4. Lưu trữ hồ sơ**"
     once = _split_inline_numbered_sections(raw)
     twice = _split_inline_numbered_sections(once)
     assert once == twice
