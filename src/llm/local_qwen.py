@@ -199,20 +199,36 @@ def synthesize_answer(
     prompt = build_prompt(question, evidences, enable_thinking=enable_thinking)
     eff_timeout = DEFAULT_CONFIG["timeout_s"] if timeout_s is None else timeout_s
 
-    try:
-        if caller is not None:
-            raw = caller(prompt, capped_tokens)
-        else:
-            raw = _call_llama_server(prompt, capped_tokens, eff_timeout)
-    except Exception as exc:
-        return {"skipped": False, "used_fallback": True, "text": "", "reason": f"LLM error: {exc}"}
+    attempt_prompts = [
+        prompt,
+        prompt + "\nLƯU Ý BẮT BUỘC: Câu trả lời trước thiếu trích dẫn pháp lý. Hãy viết lại và ghi rõ '(Điều X, số hiệu)' ngay sau mỗi ý chính.",
+    ]
+    retries = 0
+    last_reason = "Missing required legal citation"
 
-    cleaned = strip_thinking(raw)
-    if not cleaned:
-        return {"skipped": False, "used_fallback": True, "text": "", "reason": "Empty LLM output after stripping thinking"}
-    if not has_required_citation(cleaned, evidences):
-        return {"skipped": False, "used_fallback": True, "text": "", "reason": "Missing required legal citation"}
-    return {"skipped": False, "used_fallback": False, "text": cleaned, "reason": None}
+    for idx, cur_prompt in enumerate(attempt_prompts):
+        retries = idx
+        t0 = time.perf_counter()
+        try:
+            raw = caller(cur_prompt, capped_tokens) if caller is not None else _call_llama_server(cur_prompt, capped_tokens, eff_timeout)
+        except Exception as exc:
+            dt_ms = round((time.perf_counter() - t0) * 1000, 1)
+            print(f"[LocalQwen] attempt={idx + 1} error_ms={dt_ms} reason={exc}", flush=True)
+            return {"skipped": False, "used_fallback": True, "text": "", "reason": f"LLM error: {exc}", "retries": retries}
+
+        dt_ms = round((time.perf_counter() - t0) * 1000, 1)
+        cleaned = strip_thinking(raw)
+        if not cleaned:
+            last_reason = "Empty LLM output after stripping thinking"
+            print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason}", flush=True)
+            continue
+        if has_required_citation(cleaned, evidences):
+            print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} accepted=True retries={retries}", flush=True)
+            return {"skipped": False, "used_fallback": False, "text": cleaned, "reason": None, "retries": retries}
+        last_reason = "Missing required legal citation"
+        print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason}", flush=True)
+
+    return {"skipped": False, "used_fallback": True, "text": "", "reason": last_reason, "retries": retries}
 
 
 def generate_with_fallback(

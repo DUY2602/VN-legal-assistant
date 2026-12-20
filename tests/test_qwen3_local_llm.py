@@ -158,7 +158,26 @@ def test_synthesize_strips_thinking_and_requires_citation() -> None:
 
     bad = synthesize_answer("Hỏi?", EVIDENCES, abstained=False, caller=lambda p, m: "Không có trích dẫn nào.")
     assert bad["used_fallback"] is True
+    assert bad["retries"] == 1
     assert "citation" in (bad["reason"] or "").lower()
+
+
+def test_synthesize_retries_once_when_first_attempt_lacks_citation() -> None:
+    calls = 0
+
+    def retry_caller(prompt: str, max_tokens: int) -> str:
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            return "Doanh nghiệp cần bảo mật dữ liệu cá nhân."
+        assert "bắt buộc" in prompt.lower() or "điều" in prompt.lower()
+        return "Doanh nghiệp cần bảo mật dữ liệu cá nhân (Điều 32, 356/2025/NĐ-CP)."
+
+    res = synthesize_answer("Hỏi?", EVIDENCES, abstained=False, caller=retry_caller)
+    assert calls == 2
+    assert res["retries"] == 1
+    assert res["used_fallback"] is False
+    assert "Điều 32" in res["text"]
 
 
 def test_synthesize_falls_back_on_llm_error_or_timeout() -> None:
