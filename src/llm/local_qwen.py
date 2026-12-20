@@ -227,7 +227,7 @@ def _call_llama_server(prompt: str, max_tokens: int, timeout_s: float) -> str:
         "n_predict": max_tokens,
         "temperature": 0.0,
         "stream": False,
-        "stop": ["\nCâu hỏi:", "\nTrả lời:", "\nAnswer:", "\nQuestion:"],
+        "stop": ["\nCâu hỏi:", "\nAnswer:", "\nQuestion:"],
     }
     req = urllib.request.Request(
         f"{base_url}/completion",
@@ -290,7 +290,7 @@ def synthesize_answer(
         cleaned = strip_thinking(raw)
         if not cleaned:
             last_reason = "Empty LLM output after stripping thinking"
-            print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason}", flush=True)
+            print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason} raw_preview={raw[:160]!r}", flush=True)
             continue
         if has_required_citation(cleaned, evidences):
             print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} accepted=True retries={retries}", flush=True)
