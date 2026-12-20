@@ -480,7 +480,9 @@ def reply_with_ack(
 
         rpc_errors = 0
 
-        def _rpc_only(pair: tuple[str, list[float], int]) -> list[dict[str, Any]]:
+        failed_jobs: list[tuple[str, list[float], int]] = []
+
+        def _rpc_only(pair: tuple[str, list[float], int], track_timeout: bool = True) -> list[dict[str, Any]]:
             nonlocal rpc_errors
             qt, vec, tk = pair
             tq0 = time.perf_counter()
@@ -494,13 +496,20 @@ def reply_with_ack(
                 return rows
             except Exception as exc:
                 rpc_errors += 1
+                if track_timeout and "57014" in str(exc):
+                    failed_jobs.append(pair)
                 print(f"[SlackBot] RPC skipped ms={(time.perf_counter() - tq0) * 1000:.1f} ({qt}): {exc}", flush=True)
                 return []
 
         t_r0 = time.perf_counter()
         rpc_jobs = [(main_q, embs[0], 12)] + [(sq, embs[i + 1], 6) for i, sq in enumerate(subs)]
-        with ThreadPoolExecutor(max_workers=1) as rpc_pool:
+        with ThreadPoolExecutor(max_workers=2) as rpc_pool:
             rpc_results = list(rpc_pool.map(_rpc_only, rpc_jobs))
+        if failed_jobs:
+            print(f"[SlackBot] Retrying {len(failed_jobs)} timed-out RPC(s) sequentially", flush=True)
+            for idx, job in enumerate(rpc_jobs):
+                if job in failed_jobs and not rpc_results[idx]:
+                    rpc_results[idx] = _rpc_only(job, track_timeout=False)
         rpc_ms = (time.perf_counter() - t_r0) * 1000
 
         main_rows = rpc_results[0]
