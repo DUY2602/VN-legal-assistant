@@ -180,6 +180,36 @@ def test_strip_thinking_converts_markdown_headings_and_bold_to_slack_mrkdwn() ->
     assert "`AES-GCM`" in cleaned
 
 
+def test_strip_thinking_removes_meta_labels_and_fixes_typo() -> None:
+    raw = (
+        "1. MỞ ĐẦU\n"
+        "Doanh nghiệp cần bảo vệ dữ liệu cá nhân.\n"
+        "2. THÂN BÀI\n"
+        "*2. NGHĨA VỤ TUÂN THỤ*\n"
+        "- *Nhãn ý chính:* Bảo mật khi lưu trữ (Điều 9, 356/2025/NĐ-CP)."
+    )
+    cleaned = strip_thinking(raw)
+    assert "MỞ ĐẦU" not in cleaned
+    assert "THÂN BÀI" not in cleaned
+    assert "Nhãn ý chính" not in cleaned
+    assert "TUÂN THỤ" not in cleaned
+    assert "TUÂN THỦ" in cleaned
+
+
+def test_format_sources_block_filters_only_cited_articles() -> None:
+    import src.bot.slack_bot as sb
+
+    items = [
+        {"vbpl_id": "1", "so_ky_hieu": "356/2025/NĐ-CP", "article_number": "9"},
+        {"vbpl_id": "2", "so_ky_hieu": "356/2025/NĐ-CP", "article_number": "12"},
+        {"vbpl_id": "3", "so_ky_hieu": "356/2025/NĐ-CP", "article_number": "23"},
+    ]
+    block = sb._format_sources_block(items, answer_text="Bảo mật khi lưu trữ (Điều 9, 356/2025/NĐ-CP).")
+    assert "Điều 9" in block
+    assert "Điều 12" not in block
+    assert "Điều 23" not in block
+
+
 def test_synthesize_strips_thinking_and_requires_citation() -> None:
     def good_caller(prompt: str, max_tokens: int) -> str:
         return "<think>nháp</think>Doanh nghiệp cần bảo mật theo Điều 32 (356/2025/NĐ-CP)."

@@ -56,7 +56,9 @@ def strip_thinking(text: str) -> str:
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
-    cleaned = re.sub(r"\*?\s*Tiêu đề ngắn\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"^\s*(?:\d+\.\s*)?\*?(?:MỞ ĐẦU|THÂN BÀI|KẾT LUẬN)\*?\s*:?\s*$", "", cleaned, flags=re.M | re.I)
+    cleaned = re.sub(r"\*?\s*(?:Tiêu đề ngắn|Nhãn ý chính)\s*:?\s*\*?\s*", "", cleaned, flags=re.I)
+    cleaned = cleaned.replace("TUÂN THỤ", "TUÂN THỦ")
     cleaned = re.sub(r"^#{1,4}\s*(.+)$", r"*\1*", cleaned, flags=re.M)
     cleaned = re.sub(r"\*\*(.+?)\*\*", r"*\1*", cleaned)
     cleaned = re.sub(r"^\s*[-*_]{3,}\s*$", "", cleaned, flags=re.M)
@@ -93,12 +95,15 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
     think_flag = "" if enable_thinking else "/no_think\n"
     return (
         f"{think_flag}"
-        "Chỉ dùng bằng chứng dưới đây, không chào hỏi, không dùng code block (```), không bịa kiến thức hay nguồn ngoài.\n"
-        "Trả lời theo đúng bố cục 4 phần sau:\n"
-        "1. Mở đầu 1-2 câu trả lời thẳng kèm khung pháp lý.\n"
-        "2. Chia thân bài thành 2-3 mục in đậm: *1. Biện pháp kỹ thuật*, *2. Nghĩa vụ tuân thủ*.\n"
-        "3. Dưới mỗi mục, mỗi ý một dòng riêng bắt đầu bằng dấu gạch đầu dòng: - *Nhãn ý chính:* giải thích súc tích 1-2 câu kèm (Điều X, số hiệu).\n"
-        "4. Nếu có ngoại lệ rõ, thêm 1 dòng in nghiêng cuối thân bài: _Lưu ý: ..._\n\n"
+        "Bạn là trợ lý pháp lý công nghệ Việt Nam. Chỉ dựa trên bằng chứng dưới đây.\n"
+        "CẤM TUYỆT ĐỐI: KHÔNG in 'MỞ ĐẦU', 'THÂN BÀI', 'KẾT LUẬN', 'Nhãn ý chính', 'Tiêu đề ngắn'. "
+        "KHÔNG dùng code block (```), KHÔNG lặp câu mở đầu, KHÔNG chào hỏi, KHÔNG bịa nguồn ngoài.\n"
+        "Trả lời theo mẫu:\n"
+        "1-2 câu kết luận thẳng, không ngoặc kép.\n"
+        "*1. Biện pháp kỹ thuật*\n"
+        "- *Bảo mật khi lưu trữ:* Hành động cụ thể doanh nghiệp phải làm (Điều X, số hiệu).\n"
+        "*2. Nghĩa vụ tuân thủ*\n"
+        "- *Quản trị dữ liệu:* Hành động cụ thể kèm thời hạn nếu có (Điều Y, số hiệu).\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"

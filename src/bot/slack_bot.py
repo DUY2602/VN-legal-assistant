@@ -312,10 +312,16 @@ def _set_cached_parts(key: tuple[str, str, str], parts: list[str]) -> None:
         _REPLY_CACHE.popitem(last=False)
 
 
-def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5) -> str:
+def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5, answer_text: str | None = None) -> str:
     seen: set[tuple[str, str]] = set()
+    selected = items
+    if answer_text:
+        ans_low = answer_text.lower()
+        used = [it for it in items if _resolve_article_label(it).lower() in ans_low]
+        if used:
+            selected = used
     lines: list[str] = []
-    for it in items:
+    for it in selected:
         key = (str(it.get("vbpl_id") or it.get("so_ky_hieu") or ""), _resolve_article_label(it))
         if key in seen:
             continue
@@ -439,7 +445,7 @@ def reply_with_ack(
                 syn = synthesize_answer(question=q_clean, evidences=evidences, abstained=False)
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
-                    sources_block = _format_sources_block(pack[:5], max_sources=5)
+                    sources_block = _format_sources_block(pack[:5], max_sources=5, answer_text=syn["text"])
                     parts = _split_slack_messages(f"{syn['text']}\n\n{sources_block}")
                     _set_cached_parts(key, parts)
                 else:
