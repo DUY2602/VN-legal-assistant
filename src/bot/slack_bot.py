@@ -22,6 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import run_live_search  # noqa: E402
+from src.database.vbpl_hybrid_search import extract_relevant_snippet  # noqa: E402
 from src.llm.local_qwen import (  # noqa: E402
     DEFAULT_CONFIG as LLM_DEFAULT_CONFIG,
     LLAMA_SERVER_BIN,
@@ -513,7 +514,7 @@ def reply_with_ack(
                     flush=True,
                 )
                 evidences = [
-                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {_truncate_sentences(it.get('content') or '', 350)}"
+                    f"{idx}. {_resolve_article_label(it)} ({it.get('so_ky_hieu') or ''}): {extract_relevant_snippet(it.get('content') or '', q_clean, max_chars=350)}"
                     for idx, it in enumerate(top_pack, 1)
                 ]
                 tl0 = time.perf_counter()

@@ -91,6 +91,57 @@ def has_intro_scope_cue(query_text: str) -> bool:
     return any(cue in q for cue in ("pham vi", "dieu chinh", "doi tuong ap dung", "giai thich tu ngu"))
 
 
+_SNIPPET_STOPWORDS = frozenset(
+    "la cua va cac mot nhung cho voi trong khi thi ma de co duoc phai khong nhu theo tu tai den tren nay do hoac hay".split()
+)
+_DEADLINE_BONUS_RE = re.compile(r"\b(?:\d+\s*)?(?:ngày làm việc|ngày|giờ|tháng|năm|đồng|%)\b", flags=re.I)
+
+
+def _fold_vi(text: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFD", str(text or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return s.replace("đ", "d")
+
+
+def extract_relevant_snippet(content: str, query: str, max_chars: int = 350) -> str:
+    """Select highest-overlap sentences/clauses (with small deadline/numeric bonus) in reading order."""
+    raw = re.sub(r"\s+", " ", str(content or "")).strip()
+    if not raw or len(raw) <= max_chars:
+        return raw
+    q_toks = {t for t in re.findall(r"[a-z0-9]+", _fold_vi(query)) if len(t) > 1 and t not in _SNIPPET_STOPWORDS}
+    if not q_toks:
+        return raw[:max_chars].rsplit(" ", 1)[0].strip() if " " in raw[:max_chars] else raw[:max_chars]
+    clauses = [c.strip() for c in re.split(r"(?<=[.;!])\s+|\n+", raw) if c.strip()]
+    if not clauses:
+        return raw[:max_chars].rsplit(" ", 1)[0].strip()
+    scored: list[tuple[float, int, str]] = []
+    for idx, cl in enumerate(clauses):
+        c_toks = {t for t in re.findall(r"[a-z0-9]+", _fold_vi(cl)) if len(t) > 1 and t not in _SNIPPET_STOPWORDS}
+        overlap = len(q_toks & c_toks)
+        bonus = 0.5 if overlap > 0 and _DEADLINE_BONUS_RE.search(cl) else 0.0
+        scored.append((overlap + bonus, idx, cl))
+    if max((s for s, _, _ in scored), default=0.0) <= 0.0:
+        return raw[:max_chars].rsplit(" ", 1)[0].strip() if " " in raw[:max_chars] else raw[:max_chars]
+    chosen_idxs: list[int] = []
+    total_len = 0
+    for score, idx, cl in sorted(scored, key=lambda x: (-x[0], x[1])):
+        if score <= 0.0:
+            break
+        add_len = len(cl) + (1 if chosen_idxs else 0)
+        if chosen_idxs and total_len + add_len > max_chars:
+            continue
+        chosen_idxs.append(idx)
+        total_len += add_len
+        if total_len >= max_chars:
+            break
+    chosen_idxs.sort()
+    snippet = " ".join(clauses[i] for i in chosen_idxs).strip()
+    if len(snippet) > max_chars:
+        snippet = snippet[:max_chars].rsplit(" ", 1)[0].strip() if " " in snippet[:max_chars] else snippet[:max_chars]
+    return snippet
+
+
 def rerank_vbpl_rows(
     rows: list[dict[str, Any]],
     query_text: str,
@@ -139,7 +190,10 @@ def rerank_vbpl_rows(
         return ordered
     import torch
     cands = ordered[:15]
-    pairs = [(query_text, f"{r.get('heading_path') or r.get('label') or ''} {str(r.get('content') or '')[:400]}") for r in cands]
+    pairs = [
+        (query_text, f"{r.get('heading_path') or r.get('label') or ''} {extract_relevant_snippet(str(r.get('content') or ''), query_text, max_chars=450)}")
+        for r in cands
+    ]
     with torch.no_grad():
         enc = tok(pairs, padding=True, truncation=True, max_length=256, return_tensors="pt")
         logits = mod(**enc).logits.view(-1).tolist()
