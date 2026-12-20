@@ -29,3 +29,6 @@ data/raw_archive/
 
 # Generated Stage 4 per-document checkpoint cache (rebuildable from manifests)
 /reports/stage4_work/
+
+# Local GGUF LLM models (kept outside Git)
+*.gguf
