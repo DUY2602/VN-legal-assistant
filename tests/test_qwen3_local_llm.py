@@ -177,3 +177,29 @@ def test_slack_phase1_does_not_wait_for_llm(monkeypatch) -> None:
     assert llm_started.wait(timeout=1.0), "Phase 2 background synthesis never started"
     llm_release.set()
     time.sleep(0.1)
+
+
+def test_strip_thinking_cuts_leaked_followup_question() -> None:
+    raw = (
+        "Doanh nghiệp phải áp dụng biện pháp kỹ thuật (Điều 12). "
+        "Câu hỏi: Doanh nghiệp có trách nhiệm gì? Trả lời: Lặp lại..."
+    )
+    cleaned = strip_thinking(raw)
+    assert "Câu hỏi:" not in cleaned
+    assert "Điều 12" in cleaned
+
+
+def test_startup_info_reports_llm_config_without_secrets(monkeypatch) -> None:
+    import src.bot.slack_bot as sb
+
+    monkeypatch.setenv("ENABLE_LOCAL_LLM", "1")
+    monkeypatch.setenv("SLACK_BOT_TOKEN", "xoxb-secret-should-not-appear")
+    info = sb.get_startup_info()
+    assert info["enable_local_llm"] == "1"
+    assert "model_exists" in info
+    assert "server_bin_exists" in info
+    assert "n_ctx" in info
+    assert "n_gpu_layers" in info
+    assert "max_tokens" in info
+    assert "xoxb-secret" not in str(info)
+

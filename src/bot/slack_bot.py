@@ -22,7 +22,13 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import run_live_search  # noqa: E402
-from src.llm.local_qwen import ensure_server_started, synthesize_answer  # noqa: E402
+from src.llm.local_qwen import (  # noqa: E402
+    DEFAULT_CONFIG as LLM_DEFAULT_CONFIG,
+    LLAMA_SERVER_BIN,
+    MODEL_PATH,
+    ensure_server_started,
+    synthesize_answer,
+)
 
 _MENTION_RE = re.compile(r"<@[A-Z0-9]+>\s*")
 _ART_RE = re.compile(r"\b(?:điều|dieu|article)\s+(\d+[a-z]?)\b", re.I)
@@ -88,6 +94,14 @@ def get_startup_info() -> dict[str, str]:
         "branch": _git(["branch", "--show-current"]),
         "commit": _git(["rev-parse", "--short", "HEAD"]),
         "enable_neo4j_graph": os.getenv("ENABLE_NEO4J_GRAPH", "1"),
+        "enable_local_llm": os.getenv("ENABLE_LOCAL_LLM", "0"),
+        "model_path": str(MODEL_PATH),
+        "model_exists": str(MODEL_PATH.exists()),
+        "server_bin": str(LLAMA_SERVER_BIN),
+        "server_bin_exists": str(LLAMA_SERVER_BIN.exists()),
+        "n_ctx": str(LLM_DEFAULT_CONFIG["n_ctx"]),
+        "n_gpu_layers": str(LLM_DEFAULT_CONFIG["n_gpu_layers"]),
+        "max_tokens": str(LLM_DEFAULT_CONFIG["max_tokens"]),
     }
 
 
@@ -434,6 +448,7 @@ def reply_with_ack(
                     flush=True,
                 )
 
+            print(f"[SlackBot] Phase2: started channel={channel} target_ts={target_ts or reply_thread}", flush=True)
             threading.Thread(target=_run_phase2, daemon=True).start()
 
 
@@ -458,15 +473,28 @@ def main() -> None:
     info = get_startup_info()
     print(
         f"[SlackBot] Startup: cwd={info['cwd']} branch={info['branch']} "
-        f"commit={info['commit']} ENABLE_NEO4J_GRAPH={info['enable_neo4j_graph']}",
+        f"commit={info['commit']} ENABLE_NEO4J_GRAPH={info['enable_neo4j_graph']} "
+        f"ENABLE_LOCAL_LLM={info['enable_local_llm']} model_exists={info['model_exists']} "
+        f"server_bin_exists={info['server_bin_exists']} n_ctx={info['n_ctx']} "
+        f"n_gpu_layers={info['n_gpu_layers']} max_tokens={info['max_tokens']}",
         flush=True,
     )
     nh = check_neo4j_health()
     print(f"[SlackBot] Neo4j health: status={nh['status']} timeout={nh['connect_timeout_s']}s cooldown={nh['cooldown_s']}s", flush=True)
     warm_up()
-    if os.getenv("ENABLE_LOCAL_LLM", "0") == "1":
+    if info["enable_local_llm"] == "1":
         url = ensure_server_started()
-        print(f"[SlackBot] Local Qwen3 server ready: {url}", flush=True)
+        if url:
+            print(f"[SlackBot] Local Qwen3 server ready: {url}", flush=True)
+        else:
+            print(
+                f"[SlackBot] Local Qwen3 server FAILED to start "
+                f"(model={info['model_path']} exists={info['model_exists']}, "
+                f"bin={info['server_bin']} exists={info['server_bin_exists']})",
+                flush=True,
+            )
+    else:
+        print("[SlackBot] Local Qwen3 disabled (ENABLE_LOCAL_LLM != 1)", flush=True)
     app = create_app()
     handler = SocketModeHandler(app, os.environ["SLACK_APP_TOKEN"])
     handler.start()
