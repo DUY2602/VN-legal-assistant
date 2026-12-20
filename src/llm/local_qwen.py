@@ -67,21 +67,28 @@ def strip_thinking(text: str) -> str:
     cleaned = re.sub(r"^\s*-\s+", "• ", cleaned, flags=re.M)
     raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
     seen_norm: set[str] = set()
-    lines: list[str] = []
-    group_num = 0
+    pre_lines: list[str] = []
     for ln in raw_lines:
         if not ln:
             continue
         if ln.startswith("*") and ln.count("*") % 2 == 1:
             ln = ln + "*"
-        m_grp = re.match(r"^\*\d+\.\s*(.+?)\*$", ln)
-        if m_grp:
-            group_num += 1
-            ln = f"*{group_num}. {m_grp.group(1).strip()}*"
         norm = re.sub(r"\W+", " ", ln.lower()).strip()
         if norm in seen_norm:
             continue
         seen_norm.add(norm)
+        pre_lines.append(ln)
+    # Keep *N. ...* headings ONLY when immediately followed by a bullet "• "
+    lines: list[str] = []
+    group_num = 0
+    for i, ln in enumerate(pre_lines):
+        m_grp = re.match(r"^\*\d+\.\s*(.+?)\*$", ln)
+        if m_grp:
+            has_body = (i + 1 < len(pre_lines)) and pre_lines[i + 1].startswith("• ")
+            if not has_body:
+                continue
+            group_num += 1
+            ln = f"*{group_num}. {m_grp.group(1).strip()}*"
         lines.append(ln)
     out = "\n".join(lines).strip()
     out = re.sub(r"\n+(\*\d+\.)", r"\n\n\1", out)
