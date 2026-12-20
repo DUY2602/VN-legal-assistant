@@ -78,7 +78,10 @@ def run_live_search(
     load_dotenv(ROOT / ".env")
     sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
     reranker_status = get_reranker_status()
+    te0 = time.perf_counter()
     emb = encode_query(query)
+    embed_ms = round((time.perf_counter() - te0) * 1000.0, 1)
+    ts0 = time.perf_counter()
     decision = search_vbpl_chunks_with_gate(
         sb,
         query,
@@ -88,7 +91,9 @@ def run_live_search(
         domain=domain,
         effective_status=effective_status,
     )
+    search_gate_ms = round((time.perf_counter() - ts0) * 1000.0, 1)
     results = decision.get("results") or []
+    total_ms = round((time.perf_counter() - t0) * 1000.0, 1)
     return {
         "query": query,
         "top5": results[:5],
@@ -100,7 +105,12 @@ def run_live_search(
             "confidence": decision.get("confidence"),
             "reason": decision.get("reason"),
         },
-        "latency_ms": round((time.perf_counter() - t0) * 1000.0, 1),
+        "stage_timings": {
+            "embed_ms": embed_ms,
+            "search_gate_ms": search_gate_ms,
+            "total_ms": total_ms,
+        },
+        "latency_ms": total_ms,
     }
 
 

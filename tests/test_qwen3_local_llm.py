@@ -203,3 +203,27 @@ def test_startup_info_reports_llm_config_without_secrets(monkeypatch) -> None:
     assert "max_tokens" in info
     assert "xoxb-secret" not in str(info)
 
+
+def test_default_ngl_is_28_for_faster_phase2() -> None:
+    assert DEFAULT_CONFIG["n_gpu_layers"] == 28
+    assert DEFAULT_CONFIG["n_ctx"] == 1024
+    assert DEFAULT_CONFIG["max_tokens"] <= 120
+
+
+def test_live_search_returns_stage_timings(monkeypatch) -> None:
+    import scripts.live_search_api as lsa
+
+    monkeypatch.setattr(lsa, "create_client", lambda url, key: object())
+    monkeypatch.setattr(lsa, "get_reranker_status", lambda: {"enabled": True})
+    monkeypatch.setattr(lsa, "encode_query", lambda q: [0.1, 0.2])
+    monkeypatch.setattr(
+        lsa,
+        "search_vbpl_chunks_with_gate",
+        lambda *a, **kw: {"abstained": False, "results": []},
+    )
+    out = lsa.run_live_search("test query")
+    st = out.get("stage_timings")
+    assert isinstance(st, dict)
+    assert "embed_ms" in st and "search_gate_ms" in st and "total_ms" in st
+
+

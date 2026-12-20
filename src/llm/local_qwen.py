@@ -19,7 +19,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "enable_thinking": False,
     "max_tokens": MAX_ALLOWED_TOKENS,
     "n_ctx": int(os.getenv("QWEN_N_CTX", "1024")),
-    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "20")),
+    "n_gpu_layers": int(os.getenv("QWEN_N_GPU_LAYERS", "28")),
     "temperature": 0.0,
     "timeout_s": float(os.getenv("QWEN_TIMEOUT_S", "30")),
 }
