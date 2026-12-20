@@ -44,6 +44,7 @@ def strip_thinking(text: str) -> str:
         cleaned.lstrip(),
         flags=re.I,
     )
+    cleaned = re.sub(r"^(?:[\s\.…]+)", "", cleaned)
     for marker in (
         "Câu hỏi:",
         "Trả lời:",
@@ -52,6 +53,9 @@ def strip_thinking(text: str) -> str:
         "Căn cứ trực tiếp:",
         "Căn cứ gián tiếp:",
         "Căn cứ không có:",
+        "Okay, let's",
+        "Okay,",
+        "Let's see",
     ):
         m_idx = cleaned.find(marker)
         if m_idx != -1:

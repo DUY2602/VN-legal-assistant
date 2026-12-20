@@ -180,6 +180,34 @@ def test_strip_thinking_converts_markdown_headings_and_bold_to_slack_mrkdwn() ->
     assert "`AES-GCM`" in cleaned
 
 
+def test_strip_thinking_removes_leading_ellipsis_and_okay_lets_see() -> None:
+    raw = (
+        "... Doanh nghiệp cần áp dụng các biện pháp bảo mật sau:\n"
+        "- *Bảo mật:* Mã hóa dữ liệu (Điều 9, 356/2025/NĐ-CP).\n"
+        "Okay, let's see if I should add anything else."
+    )
+    cleaned = strip_thinking(raw)
+    assert not cleaned.startswith("...")
+    assert cleaned.startswith("Doanh nghiệp cần")
+    assert "okay" not in cleaned.lower()
+    assert "let's see" not in cleaned.lower()
+
+
+def test_format_sources_block_keeps_only_used_sources() -> None:
+    import src.bot.slack_bot as sb
+
+    items = [
+        {"vbpl_id": "1", "so_ky_hieu": "356/2025/NĐ-CP", "article_number": "9"},
+        {"vbpl_id": "2", "so_ky_hieu": "999/2020/NĐ-CP", "article_number": "99"},
+    ]
+    block = sb._format_sources_block(
+        items,
+        answer_text="Doanh nghiệp cần bảo mật khi lưu trữ (Điều 9, 356/2025/NĐ-CP).",
+    )
+    assert "356/2025/NĐ-CP" in block
+    assert "999/2020/NĐ-CP" not in block
+
+
 def test_synthesize_strips_thinking_and_requires_citation() -> None:
     def good_caller(prompt: str, max_tokens: int) -> str:
         return "<think>nháp</think>Doanh nghiệp cần bảo mật theo Điều 32 (356/2025/NĐ-CP)."
