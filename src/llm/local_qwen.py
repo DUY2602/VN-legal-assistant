@@ -332,7 +332,7 @@ def synthesize_answer(
             print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} accepted=True retries={retries}", flush=True)
             return {"skipped": False, "used_fallback": False, "text": cleaned, "reason": None, "retries": retries}
         last_reason = "Missing required legal citation"
-        print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason}", flush=True)
+        print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason} raw_preview={raw[:160]!r}", flush=True)
 
     return {"skipped": False, "used_fallback": True, "text": "", "reason": last_reason, "retries": retries}
 

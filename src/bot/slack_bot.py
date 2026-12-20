@@ -380,7 +380,7 @@ def split_query_subintents(query: str, max_subintents: int = 3) -> list[str]:
     if not m:
         return []
     raw_list = m.group(1)
-    if "," not in raw_list and not re.search(r"\b(?:hoặc|hay)\b", raw_list, flags=re.I):
+    if "," not in raw_list:
         return []
     parts = [p.strip(" ,") for p in re.split(r",|\b(?:hoặc|và|hay)\b", raw_list, flags=re.I) if p.strip(" ,")]
     if len(parts) < 2:
@@ -499,7 +499,7 @@ def reply_with_ack(
 
         t_r0 = time.perf_counter()
         rpc_jobs = [(main_q, embs[0], 12)] + [(sq, embs[i + 1], 6) for i, sq in enumerate(subs)]
-        with ThreadPoolExecutor(max_workers=2) as rpc_pool:
+        with ThreadPoolExecutor(max_workers=1) as rpc_pool:
             rpc_results = list(rpc_pool.map(_rpc_only, rpc_jobs))
         rpc_ms = (time.perf_counter() - t_r0) * 1000
 
