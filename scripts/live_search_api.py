@@ -51,19 +51,30 @@ def _get_encoder() -> tuple[Tokenizer, ort.InferenceSession, set[str]]:
 
 
 def encode_query(text: str) -> list[float]:
+    return encode_queries_batch([text])[0]
+
+
+def encode_queries_batch(texts: list[str]) -> list[list[float]]:
+    """Encode one or more queries in a single ONNX forward pass (avoids CPU thread contention)."""
+    if not texts:
+        return []
     tok, sess, in_names = _get_encoder()
-    enc = tok.encode(text)
-    ids = np.array([enc.ids], dtype=np.int64)
-    mask = np.array([enc.attention_mask], dtype=np.int64)
+    encs = [tok.encode(t) for t in texts]
+    max_len = max(len(e.ids) for e in encs)
+    ids = np.array([e.ids + [0] * (max_len - len(e.ids)) for e in encs], dtype=np.int64)
+    mask = np.array([e.attention_mask + [0] * (max_len - len(e.attention_mask)) for e in encs], dtype=np.int64)
     feeds: dict[str, Any] = {"input_ids": ids, "attention_mask": mask}
     if "token_type_ids" in in_names:
         feeds["token_type_ids"] = np.zeros_like(ids)
     out = sess.run(None, feeds)[0]
-    vec = out[0, 0] if out.ndim == 3 else out[0]
-    norm = float(np.linalg.norm(vec))
-    if norm > 0:
-        vec = vec / norm
-    return vec.astype(float).tolist()
+    vecs: list[list[float]] = []
+    for i in range(len(texts)):
+        vec = out[i, 0] if out.ndim == 3 else out[i]
+        norm = float(np.linalg.norm(vec))
+        if norm > 0:
+            vec = vec / norm
+        vecs.append(vec.astype(float).tolist())
+    return vecs
 
 
 def run_live_search(

@@ -21,8 +21,9 @@ load_dotenv(ROOT / ".env")
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.live_search_api import run_live_search  # noqa: E402
-from src.database.vbpl_hybrid_search import extract_relevant_snippet  # noqa: E402
+from scripts.live_search_api import encode_queries_batch, run_live_search  # noqa: E402
+from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
+from src.database.vbpl_hybrid_search import extract_relevant_snippet, rerank_vbpl_rows  # noqa: E402
 from src.llm.local_qwen import (  # noqa: E402
     DEFAULT_CONFIG as LLM_DEFAULT_CONFIG,
     LLAMA_SERVER_BIN,
@@ -469,25 +470,69 @@ def reply_with_ack(
     q_pre = _MENTION_RE.sub("", text or "").strip()
     sub_queries = split_query_subintents(q_pre) if (llm_enabled and not _ART_RE.search(q_pre)) else []
 
-    def _fetch_sub(sq: str) -> list[dict[str, Any]]:
-        try:
-            sr = handle_query(sq, top_k=6)
-            sg = sr.get("gate_decision") if isinstance(sr.get("gate_decision"), dict) else sr
-            if not sg.get("abstained"):
-                return list(sr.get("pack12") or sr.get("top5") or [])
-        except Exception as exc:
-            print(f"[SlackBot] Sub-intent search skipped ({sq}): {exc}", flush=True)
-        return []
+    def _run_batch_multi_search(main_q: str, subs: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+        """Encode main+sub queries in 1 ONNX batch, call Supabase RPC in parallel, rerank ONCE."""
+        t_b0 = time.perf_counter()
+        all_qs = [main_q] + subs
+        embs = encode_queries_batch(all_qs)
+        enc_ms = (time.perf_counter() - t_b0) * 1000
+        sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
 
-    with ThreadPoolExecutor(max_workers=1 + min(3, len(sub_queries))) as pool:
+        def _rpc_only(pair: tuple[str, list[float], int]) -> list[dict[str, Any]]:
+            qt, vec, tk = pair
+            try:
+                r = sb.rpc(
+                    "search_vbpl_chunks",
+                    {"query_text": qt, "query_embedding": vec, "match_count": tk},
+                ).execute()
+                return list(r.data or [])
+            except Exception as exc:
+                print(f"[SlackBot] RPC skipped ({qt}): {exc}", flush=True)
+                return []
+
+        t_r0 = time.perf_counter()
+        rpc_jobs = [(main_q, embs[0], 12)] + [(sq, embs[i + 1], 6) for i, sq in enumerate(subs)]
+        with ThreadPoolExecutor(max_workers=len(rpc_jobs)) as rpc_pool:
+            rpc_results = list(rpc_pool.map(_rpc_only, rpc_jobs))
+        rpc_ms = (time.perf_counter() - t_r0) * 1000
+
+        main_rows = rpc_results[0]
+        sub_packs = [rows for rows in rpc_results[1:] if rows]
+        merged = merge_subintent_packs(sub_packs + [main_rows], limit=12)
+
+        t_rk0 = time.perf_counter()
+        reranked = rerank_vbpl_rows(merged, main_q) if merged else []
+        rerank_ms = (time.perf_counter() - t_rk0) * 1000
+
+        print(
+            f"[SlackBot] batch_search enc_ms={enc_ms:.1f} rpc_ms={rpc_ms:.1f} rerank_ms={rerank_ms:.1f} merged={len(merged)}",
+            flush=True,
+        )
+        decision = assess_hybrid_evidence(main_q, reranked, corpus_as_of="2026-12-13")
+        res_obj: dict[str, Any] = {
+            "query": main_q,
+            "top5": reranked[:5],
+            "pack12": reranked[:12],
+            "gate_decision": {
+                "abstained": bool(decision.get("abstained")),
+                "confidence": decision.get("confidence"),
+                "reason": decision.get("reason"),
+            },
+        }
+        return res_obj, reranked[:5]
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
         ack_fut = pool.submit(_send_ack)
-        sub_futs = [pool.submit(_fetch_sub, sq) for sq in sub_queries]
         ts0 = time.perf_counter()
         res = None
+        pre_top_pack: list[dict[str, Any]] | None = None
         last_err: Exception | None = None
         for attempt in range(2):
             try:
-                res = handle_query(text)
+                if sub_queries:
+                    res, pre_top_pack = _run_batch_multi_search(q_pre, sub_queries)
+                else:
+                    res = handle_query(text)
                 last_err = None
                 break
             except Exception as exc:
@@ -509,13 +554,7 @@ def reply_with_ack(
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                if sub_futs:
-                    sub_packs = [sp for f in sub_futs if (sp := f.result())]
-                    top_pack = merge_subintent_packs(sub_packs + [pack], limit=5) if sub_packs else []
-                else:
-                    top_pack = []
-                if not top_pack:
-                    top_pack = merge_subintent_packs([pack], limit=5)
+                top_pack = pre_top_pack if pre_top_pack else merge_subintent_packs([pack], limit=5)
                 print(
                     f"[SlackBot] sub_queries={sub_queries} top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
                     flush=True,
