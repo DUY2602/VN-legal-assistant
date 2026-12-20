@@ -27,7 +27,7 @@ EVIDENCES = [
 def test_default_config_matches_20_gpu_layers_1024_ctx_no_think() -> None:
     assert DEFAULT_CONFIG["enable_thinking"] is False
     assert DEFAULT_CONFIG["n_ctx"] == 2048
-    assert DEFAULT_CONFIG["n_gpu_layers"] == 20
+    assert DEFAULT_CONFIG["n_gpu_layers"] == 24
     assert DEFAULT_CONFIG["max_tokens"] == 380
 
 
@@ -389,6 +389,6 @@ def test_startup_info_reports_llm_config_without_secrets(monkeypatch) -> None:
     monkeypatch.setenv("SLACK_BOT_TOKEN", "xoxb-secret-should-not-appear")
     info = sb.get_startup_info()
     assert info["enable_local_llm"] == "1"
-    assert info["n_gpu_layers"] == "20"
+    assert info["n_gpu_layers"] == "24"
     assert info["n_ctx"] == "2048"
     assert "xoxb-secret" not in str(info)
