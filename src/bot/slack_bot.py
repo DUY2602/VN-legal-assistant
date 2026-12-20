@@ -478,7 +478,10 @@ def reply_with_ack(
         enc_ms = (time.perf_counter() - t_b0) * 1000
         sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
 
+        rpc_errors = 0
+
         def _rpc_only(pair: tuple[str, list[float], int]) -> list[dict[str, Any]]:
+            nonlocal rpc_errors
             qt, vec, tk = pair
             try:
                 r = sb.rpc(
@@ -487,18 +490,24 @@ def reply_with_ack(
                 ).execute()
                 return list(r.data or [])
             except Exception as exc:
+                rpc_errors += 1
                 print(f"[SlackBot] RPC skipped ({qt}): {exc}", flush=True)
                 return []
 
         t_r0 = time.perf_counter()
         rpc_jobs = [(main_q, embs[0], 12)] + [(sq, embs[i + 1], 6) for i, sq in enumerate(subs)]
-        with ThreadPoolExecutor(max_workers=len(rpc_jobs)) as rpc_pool:
+        with ThreadPoolExecutor(max_workers=2) as rpc_pool:
             rpc_results = list(rpc_pool.map(_rpc_only, rpc_jobs))
         rpc_ms = (time.perf_counter() - t_r0) * 1000
 
         main_rows = rpc_results[0]
         sub_packs = [rows for rows in rpc_results[1:] if rows]
         merged = merge_subintent_packs(sub_packs + [main_rows], limit=12)
+
+        if rpc_errors > 0 and not merged:
+            print("[SlackBot] All RPCs failed/timed out; retrying main query once", flush=True)
+            main_rows = _rpc_only((main_q, embs[0], 12))
+            merged = merge_subintent_packs([main_rows], limit=12)
 
         t_rk0 = time.perf_counter()
         reranked = rerank_vbpl_rows(merged, main_q) if merged else []
