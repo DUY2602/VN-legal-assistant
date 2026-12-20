@@ -48,8 +48,19 @@ def strip_thinking(text: str) -> str:
         m_idx = cleaned.find(marker)
         if m_idx != -1:
             cleaned = cleaned[:m_idx]
-    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
-    out = "\n".join(ln for ln in lines if ln).strip()
+    cleaned = re.sub(r"([:.;!?])\s+-\s+", r"\1\n- ", cleaned)
+    raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
+    seen_norm: set[str] = set()
+    lines: list[str] = []
+    for ln in raw_lines:
+        if not ln:
+            continue
+        norm = re.sub(r"\W+", " ", ln.lower()).strip()
+        if norm in seen_norm:
+            continue
+        seen_norm.add(norm)
+        lines.append(ln)
+    out = "\n".join(lines).strip()
     if out and out[-1] not in ".!?:":
         last_end = max(out.rfind("."), out.rfind("!"), out.rfind("?"))
         if last_end != -1:
@@ -72,9 +83,10 @@ def build_prompt(question: str, evidences: list[str], enable_thinking: bool = Fa
         f"{think_flag}"
         "Bạn là trợ lý pháp lý Việt Nam. Đọc toàn bộ bằng chứng dưới đây, chỉ giữ ý có căn cứ trực tiếp, "
         "bỏ mọi ý không kiểm chứng được và không tự thêm kiến thức ngoài bằng chứng. "
-        "Câu đầu tiên trả lời thẳng (Có/Không và điều kiện chính), không mở đầu bằng 'Căn cứ trực tiếp:'. "
-        "Sau đó trình bày mỗi ý hoặc điều kiện thành một gạch đầu dòng riêng ('- ...'), "
-        "ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý. Kết thúc trọn câu.\n\n"
+        "Câu đầu tiên trả lời thẳng vào câu hỏi bằng lời dễ hiểu (chỉ dùng Có/Không khi câu hỏi hỏi Có/Không; "
+        "không mở đầu bằng 'Answer:', 'Trả lời:', 'Căn cứ trực tiếp:' hay 'Có, theo'). "
+        "Sau đó trình bày mỗi ý hoặc điều kiện thành một gạch đầu dòng riêng bắt đầu ở đầu dòng mới ('- ...'), "
+        "không lặp lại ý, ghi trích dẫn số Điều hoặc số hiệu văn bản ngay sau mỗi ý. Kết thúc trọn câu.\n\n"
         f"Bằng chứng:\n{ev_block}\n\n"
         f"Câu hỏi: {question}\n"
         "Trả lời:"

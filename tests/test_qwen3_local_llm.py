@@ -96,6 +96,21 @@ def test_stop_sequences_are_newline_anchored() -> None:
     assert '"Question:"' not in src.replace('"\\nQuestion:"', "")
 
 
+def test_strip_thinking_splits_inline_bullets_and_dedupes() -> None:
+    raw = (
+        "Doanh nghiệp cần đáp ứng các yêu cầu sau: "
+        "- Bảo mật dữ liệu khi lưu trữ (Điều 7). "
+        "- Bảo mật dữ liệu khi lưu trữ (Điều 7). "
+        "- Thông báo sự cố lộ lọt dữ liệu (Điều 23)."
+    )
+    cleaned = strip_thinking(raw)
+    lines = cleaned.splitlines()
+    assert len(lines) == 3
+    assert lines[0] == "Doanh nghiệp cần đáp ứng các yêu cầu sau:"
+    assert lines[1] == "- Bảo mật dữ liệu khi lưu trữ (Điều 7)."
+    assert lines[2] == "- Thông báo sự cố lộ lọt dữ liệu (Điều 23)."
+
+
 def test_has_required_citation() -> None:
     assert has_required_citation("Doanh nghiệp phải bảo mật theo Điều 32.", EVIDENCES) is True
     assert has_required_citation("Áp dụng theo 356/2025/NĐ-CP.", EVIDENCES) is True
