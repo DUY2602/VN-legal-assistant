@@ -4,6 +4,13 @@
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  [role="button"] {
+    cursor: pointer;
+  }
 }
 
 .no-scrollbar {
