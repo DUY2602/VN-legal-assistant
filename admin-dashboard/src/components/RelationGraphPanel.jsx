@@ -50,6 +50,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
   const [relQuery, setRelQuery] = useState('');
   const [expandedGroups, setExpandedGroups] = useState({});
   const [relPage, setRelPage] = useState(1);
+  const [activeTreeNode, setActiveTreeNode] = useState(null);
   const REL_PAGE_SIZE = 10;
 
   useEffect(() => {
@@ -179,27 +180,61 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
             <div className="space-y-3">
               <div className="overflow-x-auto rounded-lg border border-slate-100 bg-slate-50">
                 <svg viewBox={`0 0 460 ${svgH}`} className="w-full min-w-[360px]" aria-label="Cây quan hệ 3 tầng theo loại quan hệ">
-                  {placedBranches.map((br) => (
-                    <g key={`br-${br.label}`}>
+                  {placedBranches.map((br) => {
+                    const hasActive = Boolean(activeTreeNode);
+                    const brActive = activeTreeNode && activeTreeNode.label === br.label;
+                    const brDim = hasActive && !brActive;
+                    return (
+                    <g
+                      key={`br-${br.label}`}
+                      className="transition-opacity duration-200 motion-reduce:transition-none"
+                      style={{ opacity: brDim ? 0.25 : 1 }}
+                    >
                       <path
                         d={`M 92 ${rootY} C 145 ${rootY}, 145 ${br.y}, 196 ${br.y}`}
                         fill="none"
-                        stroke="#6366f1"
-                        strokeWidth="1.6"
+                        stroke={brActive ? '#312e81' : '#6366f1'}
+                        strokeWidth={brActive ? 2.6 : 1.6}
+                        className="transition-all duration-200 motion-reduce:transition-none"
                       />
                       {br.leaves.map((lf) => {
                         const target = (graph.nodes || []).find((n) => n.id === lf.target) || {};
-                        const isHl = hoveredId && hoveredId === lf.target;
+                        const lfActive =
+                          (hoveredId && hoveredId === lf.target) ||
+                          (activeTreeNode?.kind === 'branch' && activeTreeNode.label === br.label) ||
+                          (activeTreeNode?.kind === 'leaf' && activeTreeNode.label === br.label && activeTreeNode.target === lf.target);
+                        const lfDim = hasActive && !lfActive;
                         return (
-                          <g key={`lf-${br.label}-${lf.target}`}>
+                          <g
+                            key={`lf-${br.label}-${lf.target}`}
+                            className="transition-opacity duration-200 motion-reduce:transition-none"
+                            style={{ opacity: lfDim ? 0.25 : 1 }}
+                          >
                             <path
                               d={`M 268 ${br.y} C 304 ${br.y}, 304 ${lf.y}, 334 ${lf.y}`}
                               fill="none"
-                              stroke={isHl ? '#4338ca' : '#94a3b8'}
-                              strokeWidth={isHl ? 2.2 : 1.3}
+                              stroke={lfActive ? '#312e81' : '#94a3b8'}
+                              strokeWidth={lfActive ? 2.4 : 1.3}
+                              className="transition-all duration-200 motion-reduce:transition-none"
                             />
                             <g
-                              className="cursor-pointer"
+                              role="button"
+                              tabIndex={0}
+                              className="cursor-pointer outline-none"
+                              onMouseEnter={() => setActiveTreeNode({ kind: 'leaf', label: br.label, target: lf.target })}
+                              onMouseLeave={() => setActiveTreeNode(null)}
+                              onFocus={() => setActiveTreeNode({ kind: 'leaf', label: br.label, target: lf.target })}
+                              onBlur={() => setActiveTreeNode(null)}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault();
+                                  if ((graph.edges || []).length > 8) {
+                                    setExpandedGroups((prev) => ({ ...prev, [lf.target]: true }));
+                                  } else {
+                                    onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
+                                  }
+                                }
+                              }}
                               onClick={() => {
                                 if ((graph.edges || []).length > 8) {
                                   setExpandedGroups((prev) => ({ ...prev, [lf.target]: true }));
@@ -215,15 +250,15 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                                 width="118"
                                 height="22"
                                 rx="11"
-                                fill={isHl ? '#4f46e5' : '#ffffff'}
-                                stroke="#6366f1"
-                                strokeWidth="1.2"
+                                fill={lfActive ? '#4f46e5' : '#ffffff'}
+                                stroke={lfActive ? '#312e81' : '#6366f1'}
+                                strokeWidth={lfActive ? 1.8 : 1.2}
                               />
                               <text
                                 x="393"
                                 y={lf.y + 3.5}
                                 textAnchor="middle"
-                                fill={isHl ? '#ffffff' : '#1e1b4b'}
+                                fill={lfActive ? '#ffffff' : '#1e1b4b'}
                                 fontSize="8"
                                 fontWeight="600"
                               >
@@ -233,12 +268,31 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                           </g>
                         );
                       })}
-                      <rect x="196" y={br.y - 11} width="72" height="22" rx="11" fill="#eef2ff" stroke="#6366f1" strokeWidth="1.2" />
-                      <text x="232" y={br.y + 3.5} textAnchor="middle" fill="#312e81" fontSize="8" fontWeight="700">
-                        {br.label}
-                      </text>
+                      <g
+                        tabIndex={0}
+                        className="cursor-pointer outline-none"
+                        onMouseEnter={() => setActiveTreeNode({ kind: 'branch', label: br.label })}
+                        onMouseLeave={() => setActiveTreeNode(null)}
+                        onFocus={() => setActiveTreeNode({ kind: 'branch', label: br.label })}
+                        onBlur={() => setActiveTreeNode(null)}
+                      >
+                        <rect
+                          x="196"
+                          y={br.y - 11}
+                          width="72"
+                          height="22"
+                          rx="11"
+                          fill={brActive ? '#4f46e5' : '#eef2ff'}
+                          stroke={brActive ? '#312e81' : '#6366f1'}
+                          strokeWidth={brActive ? 1.8 : 1.2}
+                        />
+                        <text x="232" y={br.y + 3.5} textAnchor="middle" fill={brActive ? '#ffffff' : '#312e81'} fontSize="8" fontWeight="700">
+                          {br.label}
+                        </text>
+                      </g>
                     </g>
-                  ))}
+                    );
+                  })}
                   <rect x="8" y={rootY - 14} width="84" height="28" rx="14" fill="#312e81">
                     <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
                   </rect>
