@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { GitFork, AlertCircle, Loader2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { GitFork, AlertCircle, Loader2, ChevronDown, ChevronRight, Search } from 'lucide-react';
 import { fetchDocumentGraph } from '../services/adminApi';
 
 const REL_LABEL_VI = {
@@ -50,6 +50,27 @@ function groupEdgesByTarget(edges = []) {
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
   const [graph, setGraph] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [relQuery, setRelQuery] = useState('');
+  const [expandedGroups, setExpandedGroups] = useState({});
+  const [relPage, setRelPage] = useState(1);
+  const REL_PAGE_SIZE = 10;
+
+  useEffect(() => {
+    setRelQuery('');
+    setExpandedGroups({});
+    setRelPage(1);
+  }, [selectedDoc?.id]);
+
+  const filteredEdges = useMemo(() => {
+    const edges = graph?.edges || [];
+    const q = relQuery.trim().toLowerCase();
+    if (!q) return edges;
+    return edges.filter((edge) => {
+      const target = (graph?.nodes || []).find((n) => n.id === edge.target) || {};
+      const hay = `${target.docNo || edge.target} ${target.title || ''} ${formatRelVi(edge.type)}`.toLowerCase();
+      return hay.includes(q);
+    });
+  }, [graph, relQuery]);
 
   useEffect(() => {
     if (!selectedDoc?.id) {
@@ -207,6 +228,111 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   {selectedDoc.docNo || ''}
                 </text>
               </svg>
+              {(graph.edges || []).length > 8 ? (() => {
+                const groupsMap = new Map();
+                for (const edge of filteredEdges) {
+                  if (!groupsMap.has(edge.target)) {
+                    groupsMap.set(edge.target, []);
+                  }
+                  groupsMap.get(edge.target).push(edge);
+                }
+                const allGroups = Array.from(groupsMap.entries());
+                const totalPages = Math.max(1, Math.ceil(allGroups.length / REL_PAGE_SIZE));
+                const safePage = Math.min(relPage, totalPages);
+                const pageGroups = allGroups.slice((safePage - 1) * REL_PAGE_SIZE, safePage * REL_PAGE_SIZE);
+                return (
+                  <div className="space-y-2">
+                    <div className="relative">
+                      <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+                      <input
+                        type="text"
+                        value={relQuery}
+                        onChange={(e) => {
+                          setRelQuery(e.target.value);
+                          setRelPage(1);
+                        }}
+                        placeholder="Tìm trong danh sách quan hệ..."
+                        className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pr-3 pl-8 text-xs text-slate-800 placeholder:text-slate-400 focus:border-indigo-400 focus:outline-none"
+                      />
+                    </div>
+                    <p className="text-[11px] text-slate-500">
+                      {filteredEdges.length} chi tiết quan hệ · {allGroups.length} văn bản liên quan (bấm nhóm để mở rộng)
+                    </p>
+                    {pageGroups.map(([targetId, edges]) => {
+                      const target = (graph.nodes || []).find((n) => n.id === targetId) || {};
+                      const isOpen = Boolean(expandedGroups[targetId]);
+                      const isHighlighted = hoveredId && hoveredId === targetId;
+                      return (
+                        <div
+                          key={targetId}
+                          className={`overflow-hidden rounded-lg border text-xs ${
+                            isHighlighted ? 'border-indigo-400 ring-1 ring-indigo-300' : 'border-slate-200'
+                          }`}
+                        >
+                          <button
+                            type="button"
+                            onClick={() => setExpandedGroups((prev) => ({ ...prev, [targetId]: !prev[targetId] }))}
+                            className="flex w-full items-center justify-between gap-2 bg-slate-50 px-3 py-2 text-left hover:bg-indigo-50/60"
+                          >
+                            <div className="flex min-w-0 items-center gap-1.5">
+                              {isOpen ? (
+                                <ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-500" />
+                              ) : (
+                                <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-500" />
+                              )}
+                              <div className="min-w-0">
+                                <p className="font-semibold text-indigo-900">{target.docNo || targetId}</p>
+                                <p className="truncate text-[11px] text-slate-500">{target.title || ''}</p>
+                              </div>
+                            </div>
+                            <span className="shrink-0 rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-semibold text-indigo-800">
+                              {edges.length} chi tiết
+                            </span>
+                          </button>
+                          {isOpen && (
+                            <div className="divide-y divide-slate-100 bg-white">
+                              {edges.map((edge, idx) => (
+                                <button
+                                  key={`${targetId}-${edge.type}-${idx}`}
+                                  type="button"
+                                  onClick={() => onSelectDoc?.({ id: targetId, docNo: target.docNo || targetId, title: target.title || '', type: target.type || '' })}
+                                  className="flex w-full items-center justify-between gap-2 px-4 py-1.5 text-left text-[11px] hover:bg-indigo-50"
+                                >
+                                  <span className="text-slate-600">{formatRelVi(edge.type)}</span>
+                                  <span className="font-medium text-indigo-700">Mở văn bản →</span>
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                    {totalPages > 1 && (
+                      <div className="flex items-center justify-between pt-1 text-[11px] text-slate-500">
+                        <span>Trang {safePage} / {totalPages}</span>
+                        <div className="flex gap-1.5">
+                          <button
+                            type="button"
+                            disabled={safePage <= 1}
+                            onClick={() => setRelPage((p) => Math.max(1, p - 1))}
+                            className="rounded border border-slate-200 px-2 py-0.5 disabled:opacity-40"
+                          >
+                            Trước
+                          </button>
+                          <button
+                            type="button"
+                            disabled={safePage >= totalPages}
+                            onClick={() => setRelPage((p) => Math.min(totalPages, p + 1))}
+                            className="rounded border border-slate-200 px-2 py-0.5 disabled:opacity-40"
+                          >
+                            Sau
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })() : (
               <div className="space-y-2">
                 {graph.edges.map((edge, idx) => {
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
@@ -234,6 +360,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   );
                 })}
               </div>
+              )}
             </div>
             );
           })()}
