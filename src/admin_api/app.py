@@ -136,7 +136,7 @@ def _get_neo4j_driver() -> Any:
 
 
 def _query_neo4j_relation_counts(doc_ids: list[str]) -> dict[str, int]:
-    """Count distinct 1-hop Document RELATES_TO edges per vbpl_id in Neo4j."""
+    """Count distinct 1-hop related Document nodes per vbpl_id in Neo4j."""
     if not doc_ids:
         return {}
     _uri, _user, _pwd, database = _get_neo4j_config()
@@ -146,7 +146,7 @@ def _query_neo4j_relation_counts(doc_ids: list[str]) -> dict[str, int]:
             session.run(
                 "MATCH (d:Document)-[r:RELATES_TO]-(n:Document) "
                 "WHERE d.vbpl_id IN $ids "
-                "RETURN d.vbpl_id AS vid, count(DISTINCT r) AS cnt",
+                "RETURN d.vbpl_id AS vid, count(DISTINCT n) AS cnt",
                 ids=doc_ids,
             )
         )

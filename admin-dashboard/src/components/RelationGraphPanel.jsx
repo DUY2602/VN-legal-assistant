@@ -35,22 +35,13 @@ function groupEdgesByTarget(edges = []) {
   const map = new Map();
   for (const e of edges) {
     if (!e?.target) continue;
-    const prev = map.get(e.target) || { target: e.target, counts: new Map(), count: 0 };
     const lbl = formatRelVi(e.type);
-    prev.counts.set(lbl, (prev.counts.get(lbl) || 0) + 1);
+    const key = `${e.target}::${lbl}`;
+    const prev = map.get(key) || { key, target: e.target, label: lbl, count: 0 };
     prev.count += 1;
-    map.set(e.target, prev);
+    map.set(key, prev);
   }
-  return Array.from(map.values()).map((g) => {
-    const entries = Array.from(g.counts.entries());
-    const label =
-      entries.length === 1
-        ? g.count > 1
-          ? `${entries[0][0]}: ${g.count} văn bản`
-          : entries[0][0]
-        : entries.map(([k, v]) => `${k}: ${v}`).join(' · ');
-    return { target: g.target, label, count: g.count };
-  });
+  return Array.from(map.values());
 }
 
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
@@ -268,7 +259,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       />
                     </div>
                     <p className="text-[11px] text-slate-500">
-                      {filteredEdges.length} văn bản quan hệ · {allGroups.length} văn bản liên quan (bấm nhóm để mở rộng)
+                      {filteredEdges.length} chi tiết quan hệ · {allGroups.length} văn bản liên quan (bấm nhóm để mở rộng)
                     </p>
                     {pageGroups.map(([targetId, edges]) => {
                       const target = (graph.nodes || []).find((n) => n.id === targetId) || {};
@@ -298,7 +289,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                               </div>
                             </div>
                             <span className="shrink-0 rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-semibold text-indigo-800">
-                              {edges.length} văn bản
+                              {edges.length} chi tiết
                             </span>
                           </button>
                           {isOpen && (
