@@ -87,13 +87,13 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   };
 
   const handleSoftDelete = async (doc) => {
-    if (!window.confirm(`Gỡ mềm văn bản ${doc.docNo}? Bạn vẫn có thể khôi phục sau.`)) return;
+    if (!window.confirm(`Ẩn văn bản ${doc.docNo}? Bạn vẫn có thể khôi phục sau.`)) return;
     try {
       const res = await deleteDocument(doc.id);
-      onNotify?.(`Đã gỡ mềm ${doc.docNo} (khôi phục được, kb_v=${res?.cache_invalidation?.kb_version ?? '-'})`, 'success');
+      onNotify?.(`Đã ẩn ${doc.docNo} (khôi phục được, kb_v=${res?.cache_invalidation?.kb_version ?? '-'})`, 'success');
       loadDocs();
     } catch (err) {
-      onNotify?.(`Không thể gỡ mềm: ${err.message}`, 'error');
+      onNotify?.(`Không thể ẩn văn bản: ${err.message}`, 'error');
     }
   };
 
@@ -118,7 +118,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
               onChange={(e) => setIncludeDeleted(e.target.checked)}
               className="rounded border-slate-300 text-indigo-700"
             />
-            Hiện văn bản đã gỡ mềm
+            Hiện văn bản đã ẩn
           </label>
           <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
             <input
@@ -221,7 +221,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                       )}
                       {doc.isDeleted && (
                         <span className="rounded-full border border-rose-200 bg-rose-50 px-2 py-0.5 text-[11px] font-medium text-rose-700">
-                          Đã gỡ mềm
+                          Đã ẩn
                         </span>
                       )}
                     </div>
@@ -285,7 +285,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                           e.stopPropagation();
                           handleSoftDelete(doc);
                         }}
-                        title="Gỡ mềm"
+                        title="Ẩn văn bản"
                         className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
                       >
                         <Trash2 className="h-4 w-4" />

@@ -2,6 +2,21 @@ import { useEffect, useState } from 'react';
 import { GitFork, AlertCircle, Loader2 } from 'lucide-react';
 import { fetchDocumentGraph } from '../services/adminApi';
 
+const REL_LABEL_VI = {
+  guides: 'Hướng dẫn',
+  amends: 'Sửa đổi',
+  supersedes: 'Thay thế',
+  replaces: 'Thay thế',
+  references: 'Tham chiếu',
+  cites: 'Tham chiếu',
+  relates_to: 'Liên quan',
+};
+
+function formatRelVi(raw) {
+  const key = String(raw || '').trim().toLowerCase();
+  return REL_LABEL_VI[key] || raw || 'Liên quan';
+}
+
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
   const [graph, setGraph] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -75,52 +90,58 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
           {(graph.edges || []).length === 0 ? (
             <div className="flex flex-col items-center py-6">
               <svg viewBox="0 0 260 120" className="h-28 w-full max-w-xs" aria-label="Đồ thị chỉ có một văn bản">
-                <circle cx="130" cy="60" r="24" fill="#312e81" />
-                <text x="130" y="64" textAnchor="middle" fill="#ffffff" fontSize="9" fontWeight="700">
-                  {(selectedDoc.docNo || '').slice(0, 14)}
+                <circle cx="130" cy="50" r="14" fill="#312e81">
+                  <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
+                </circle>
+                <text x="130" y="80" textAnchor="middle" fill="#1e1b4b" fontSize="9.5" fontWeight="700">
+                  {selectedDoc.docNo || ''}
                 </text>
               </svg>
               <p className="text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
             </div>
           ) : (
             <div className="space-y-3">
-              <svg viewBox="0 0 360 220" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
+              <svg viewBox="0 0 380 240" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
                 {graph.edges.slice(0, 8).map((edge, idx, arr) => {
                   const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
-                  const rx = 180 + Math.cos(angle) * 120;
-                  const ry = 110 + Math.sin(angle) * 76;
-                  const cx = (180 + rx) / 2 - Math.sin(angle) * 18;
-                  const cy = (110 + ry) / 2 + Math.cos(angle) * 18;
-                  const lx = (180 + 2 * cx + rx) / 4;
-                  const ly = (110 + 2 * cy + ry) / 4;
+                  const rx = 190 + Math.cos(angle) * 124;
+                  const ry = 114 + Math.sin(angle) * 76;
+                  const cx = (190 + rx) / 2 - Math.sin(angle) * 18;
+                  const cy = (114 + ry) / 2 + Math.cos(angle) * 18;
+                  const lx = (190 + 2 * cx + rx) / 4;
+                  const ly = (114 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
+                  const label = formatRelVi(edge.type);
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
                       <path
-                        d={`M 180 110 Q ${cx} ${cy} ${rx} ${ry}`}
+                        d={`M 190 114 Q ${cx} ${cy} ${rx} ${ry}`}
                         fill="none"
                         stroke={isHl ? '#4338ca' : '#94a3b8'}
                         strokeWidth={isHl ? 2.5 : 1.5}
                       />
-                      <text x={lx} y={ly - 3} textAnchor="middle" fill="#64748b" fontSize="6.5" fontWeight="600">
-                        {edge.type}
+                      <text x={lx} y={ly - 4} textAnchor="middle" fill="#475569" fontSize="7.5" fontWeight="600">
+                        {label}
                       </text>
                       <g
                         className="cursor-pointer"
                         onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
                       >
-                        <circle cx={rx} cy={ry} r="18" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="1.5" />
-                        <text x={rx} y={ry + 3} textAnchor="middle" fill={isHl ? '#ffffff' : '#1e1b4b'} fontSize="7.5" fontWeight="600">
-                          {(target.docNo || edge.target).slice(0, 10)}
+                        <title>{target.docNo || edge.target}{target.title ? ` — ${target.title}` : ''} ({label})</title>
+                        <circle cx={rx} cy={ry} r="10" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="2" />
+                        <text x={rx} y={ry + 21} textAnchor="middle" fill="#1e1b4b" fontSize="8" fontWeight="600">
+                          {target.docNo || edge.target}
                         </text>
                       </g>
                     </g>
                   );
                 })}
-                <circle cx="180" cy="110" r="24" fill="#312e81" />
-                <text x="180" y="113" textAnchor="middle" fill="#ffffff" fontSize="8" fontWeight="700">
-                  {(selectedDoc.docNo || '').slice(0, 12)}
+                <circle cx="190" cy="114" r="14" fill="#312e81">
+                  <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
+                </circle>
+                <text x="190" y="140" textAnchor="middle" fill="#1e1b4b" fontSize="8.5" fontWeight="700">
+                  {selectedDoc.docNo || ''}
                 </text>
               </svg>
               <div className="space-y-2">
@@ -142,8 +163,8 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                     <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
                     <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
                   </div>
-                  <span className="shrink-0 rounded bg-white px-2 py-0.5 font-mono text-[10px] font-semibold text-indigo-700">
-                    {edge.type}
+                  <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
+                    {formatRelVi(edge.type)}
                   </span>
                 </button>
               );
