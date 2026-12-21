@@ -46,7 +46,7 @@ function groupEdgesByTarget(edges = []) {
     const label =
       entries.length === 1
         ? g.count > 1
-          ? `${entries[0][0]}: ${g.count} chi tiết`
+          ? `${entries[0][0]}: ${g.count} văn bản`
           : entries[0][0]
         : entries.map(([k, v]) => `${k}: ${v}`).join(' · ');
     return { target: g.target, label, count: g.count };
