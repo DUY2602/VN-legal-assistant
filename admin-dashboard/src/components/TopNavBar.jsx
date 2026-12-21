@@ -12,7 +12,7 @@ import AdminProfileMenu from './AdminProfileMenu';
 import {
   TOP_NAV_ITEMS,
   getSearchConfigForTab,
-  isNavCollapsed,
+  nextNavCollapsed,
   SHARED_DOC_STYLES,
 } from './navConfig';
 
@@ -41,7 +41,7 @@ export default function TopNavBar({
   const btnRefs = useRef({});
 
   useEffect(() => {
-    const onScroll = () => setCollapsed(isNavCollapsed(window.scrollY));
+    const onScroll = () => setCollapsed((prev) => nextNavCollapsed(window.scrollY, prev));
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -73,8 +73,8 @@ export default function TopNavBar({
 
   return (
     <header
-      className={`sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs transition-all duration-300 motion-reduce:transition-none ${
-        collapsed ? 'h-16 shadow-sm' : 'h-20'
+      className={`sticky top-0 z-30 h-20 border-b border-slate-200 bg-white/95 backdrop-blur-xs transition-shadow duration-200 motion-reduce:transition-none ${
+        collapsed ? 'shadow-sm' : ''
       }`}
     >
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">

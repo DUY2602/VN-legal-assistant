@@ -1,4 +1,12 @@
 export const NAV_COLLAPSE_THRESHOLD = 80;
+export const NAV_COLLAPSE_ENTER = 100;
+export const NAV_COLLAPSE_EXIT = 40;
+
+export function nextNavCollapsed(scrollY, currentlyCollapsed) {
+  const y = Number(scrollY) || 0;
+  if (currentlyCollapsed) return y > NAV_COLLAPSE_EXIT;
+  return y > NAV_COLLAPSE_ENTER;
+}
 
 export const TOP_NAV_ITEMS = [
   { id: 'overview', label: 'Tổng quan', icon: 'LayoutDashboard' },

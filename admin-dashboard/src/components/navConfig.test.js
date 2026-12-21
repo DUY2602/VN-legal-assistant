@@ -4,6 +4,7 @@ import {
   TOP_NAV_ITEMS,
   getSearchConfigForTab,
   isNavCollapsed,
+  nextNavCollapsed,
   SHARED_DOC_STYLES,
 } from './navConfig.js';
 
@@ -26,6 +27,14 @@ test('isNavCollapsed returns true only after scrolling past threshold', () => {
   assert.equal(isNavCollapsed(80), false);
   assert.equal(isNavCollapsed(81), true);
   assert.equal(isNavCollapsed(200), true);
+});
+
+test('nextNavCollapsed uses hysteresis band to prevent sticky-header flicker', () => {
+  assert.equal(nextNavCollapsed(90, false), false);
+  assert.equal(nextNavCollapsed(101, false), true);
+  assert.equal(nextNavCollapsed(80, true), true);
+  assert.equal(nextNavCollapsed(41, true), true);
+  assert.equal(nextNavCollapsed(40, true), false);
 });
 
 test('getSearchConfigForTab returns context-aware fields per tab', () => {
