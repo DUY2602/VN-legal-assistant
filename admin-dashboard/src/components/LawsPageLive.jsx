@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
-import { GitFork, Trash2, AlertCircle, Plus, Pencil, RotateCcw } from 'lucide-react';
+import { GitFork, Trash2, AlertCircle, Plus, Pencil, RotateCcw, Eye } from 'lucide-react';
 import SearchFilterBar from './SearchFilterBar';
 import RelationGraphPanel from './RelationGraphPanel';
 import DocumentFormModal from './DocumentFormModal';
+import DocumentViewerModal from './DocumentViewerModal';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
 export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNotify }) {
@@ -27,6 +28,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   const [hoveredId, setHoveredId] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [editingDoc, setEditingDoc] = useState(null);
+  const [viewingDoc, setViewingDoc] = useState(null);
   const [submitting, setSubmitting] = useState(false);
 
   const loadDocs = useCallback(async () => {
@@ -189,7 +191,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                 tabIndex={0}
                 onMouseEnter={() => setHoveredId(doc.id)}
                 onMouseLeave={() => setHoveredId(null)}
-                onClick={() => setSelectedDoc(doc)}
+                onClick={() => {
+                  setSelectedDoc(doc);
+                  if (viewMode === 'list') setViewingDoc(doc);
+                }}
                 className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                   selectedDoc?.id === doc.id ? 'border-indigo-400 ring-1 ring-indigo-200' : 'border-slate-200'
                 } ${doc.isDeleted ? 'opacity-65' : ''}`}
@@ -225,6 +230,18 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                   </div>
 
                   <div className="flex shrink-0 items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedDoc(doc);
+                        setViewingDoc(doc);
+                      }}
+                      title="Xem toàn văn"
+                      className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                    >
+                      <Eye className="h-4 w-4" />
+                    </button>
                     <button
                       type="button"
                       onClick={(e) => {
@@ -318,6 +335,12 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
           </div>
         </div>
       )}
+
+      <DocumentViewerModal
+        open={Boolean(viewingDoc)}
+        doc={viewingDoc}
+        onClose={() => setViewingDoc(null)}
+      />
 
       <DocumentFormModal
         open={modalOpen}
