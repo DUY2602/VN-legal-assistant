@@ -406,6 +406,20 @@ def sanitize_html(raw: str) -> str:
     return parser.get_html()
 
 
+def html_to_plain_text(sanitized_html: str) -> str:
+    """Convert sanitized HTML to clean plain text for fulltext search, hashing, chunking, and embedding."""
+    txt = re.sub(r"<br\s*/?>|</p>|</div>|</li>|</h[1-4]>", "\n", sanitized_html or "", flags=re.IGNORECASE)
+    txt = re.sub(r"<[^>]+>", "", txt)
+    txt = (
+        txt.replace("&nbsp;", " ")
+        .replace("&lt;", "<")
+        .replace("&gt;", ">")
+        .replace("&amp;", "&")
+    )
+    lines = [" ".join(ln.split()) for ln in txt.splitlines()]
+    return "\n".join(ln for ln in lines if ln).strip()
+
+
 class ContentUpdate(BaseModel):
     content: str = Field(..., min_length=0)
     summary: Optional[str] = "Chỉnh sửa nội dung"
@@ -567,7 +581,8 @@ def create_admin_app() -> FastAPI:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
         doc = docs[0]
         clean = sanitize_html(payload.content)
-        sha = hashlib.sha256(clean.encode("utf-8")).hexdigest()
+        plain = html_to_plain_text(clean)
+        sha = hashlib.sha256(plain.encode("utf-8")).hexdigest()
         _record_version_snapshot(
             doc_id,
             "edit_content",
@@ -577,10 +592,11 @@ def create_admin_app() -> FastAPI:
                 "summary": payload.summary or "Chỉnh sửa nội dung",
                 "sha256": sha,
                 "content": clean,
+                "plain_text": plain,
             },
         )
         sb.table("vbpl_document_fulltexts").update(
-            {"normalized_text": clean, "normalized_sha256": sha}
+            {"normalized_text": plain, "normalized_sha256": sha}
         ).eq("vbpl_id", doc_id).execute()
         neo = _sync_neo4j_node(doc_id, doc, delete=False)
         sig = bump_kb_version(doc_id)
@@ -594,6 +610,7 @@ def create_admin_app() -> FastAPI:
             "version_recorded": True,
             "sha256": sha,
             "content": clean,
+            "plain_text": plain,
             "supabase": True,
             "neo4j": neo,
             "reindex_status": "queued",

@@ -356,4 +356,8 @@ def test_sanitize_html_and_versioned_content_update(monkeypatch, tmp_path: Path)
     assert body["version_recorded"] is True
     assert body["reindex_status"] == "queued"
     assert "<script" not in body["content"].lower()
+    assert "<b>" not in body["plain_text"].lower()
+    assert "<i>" not in body["plain_text"].lower()
+    assert "Điều 1" in body["plain_text"]
+    assert "nghiêng" in body["plain_text"]
     assert body["cache_invalidation"]["kb_version"] == 1
