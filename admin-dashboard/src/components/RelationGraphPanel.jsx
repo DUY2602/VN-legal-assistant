@@ -148,89 +148,105 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
               <p className="text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
             </div>
           ) : (() => {
-            const grouped = groupEdgesByTarget(graph.edges);
+            const relTreeMap = new Map();
+            for (const e of graph.edges || []) {
+              if (!e?.target) continue;
+              const lbl = formatRelVi(e.type);
+              if (!relTreeMap.has(lbl)) relTreeMap.set(lbl, new Map());
+              const docMap = relTreeMap.get(lbl);
+              docMap.set(e.target, (docMap.get(e.target) || 0) + 1);
+            }
+            const relBranches = Array.from(relTreeMap.entries()).map(([label, docMap]) => ({
+              label,
+              docs: Array.from(docMap.entries()).map(([target, count]) => ({ target, count })),
+            }));
+            const totalLeaves = relBranches.reduce((s, b) => s + Math.max(1, b.docs.length), 0);
+            const svgH = Math.max(200, totalLeaves * 38 + 32);
+            let leafCursor = 0;
+            const rootY = svgH / 2;
+            const placedBranches = relBranches.map((b) => {
+              const leaves = b.docs.slice(0, 12).map((d) => {
+                const ly = 24 + leafCursor * 38;
+                leafCursor += 1;
+                return { ...d, y: ly };
+              });
+              const by = leaves.length
+                ? (leaves[0].y + leaves[leaves.length - 1].y) / 2
+                : rootY;
+              return { label: b.label, y: by, leaves };
+            });
             return (
             <div className="space-y-3">
-              <svg viewBox="0 0 420 260" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
-                {grouped.slice(0, 8).map((edge, idx, arr) => {
-                  const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
-                  const rx = 210 + Math.cos(angle) * 140;
-                  const ry = 124 + Math.sin(angle) * 86;
-                  const cx = (210 + rx) / 2 - Math.sin(angle) * 20;
-                  const cy = (124 + ry) / 2 + Math.cos(angle) * 20;
-                  const lx = (210 + 2 * cx + rx) / 4;
-                  const ly = (124 + 2 * cy + ry) / 4;
-                  const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
-                  const isHl = hoveredId && hoveredId === edge.target;
-                  const label = edge.label;
-                  return (
-                    <g key={`svg-${edge.target}-${idx}`}>
+              <div className="overflow-x-auto rounded-lg border border-slate-100 bg-slate-50">
+                <svg viewBox={`0 0 460 ${svgH}`} className="w-full min-w-[360px]" aria-label="Cây quan hệ 3 tầng theo loại quan hệ">
+                  {placedBranches.map((br) => (
+                    <g key={`br-${br.label}`}>
                       <path
-                        d={`M 210 124 Q ${cx} ${cy} ${rx} ${ry}`}
+                        d={`M 92 ${rootY} C 145 ${rootY}, 145 ${br.y}, 196 ${br.y}`}
                         fill="none"
-                        stroke={isHl ? '#4338ca' : '#94a3b8'}
-                        strokeWidth={isHl ? 2.5 : 1.5}
+                        stroke="#6366f1"
+                        strokeWidth="1.6"
                       />
-                      <text
-                        x={lx}
-                        y={ly}
-                        textAnchor="middle"
-                        fill="#334155"
-                        fontSize="7.5"
-                        fontWeight="600"
-                        paintOrder="stroke"
-                        stroke="#f8fafc"
-                        strokeWidth="4"
-                        strokeLinejoin="round"
-                      >
-                        {label}
+                      {br.leaves.map((lf) => {
+                        const target = (graph.nodes || []).find((n) => n.id === lf.target) || {};
+                        const isHl = hoveredId && hoveredId === lf.target;
+                        return (
+                          <g key={`lf-${br.label}-${lf.target}`}>
+                            <path
+                              d={`M 268 ${br.y} C 304 ${br.y}, 304 ${lf.y}, 334 ${lf.y}`}
+                              fill="none"
+                              stroke={isHl ? '#4338ca' : '#94a3b8'}
+                              strokeWidth={isHl ? 2.2 : 1.3}
+                            />
+                            <g
+                              className="cursor-pointer"
+                              onClick={() => {
+                                if ((graph.edges || []).length > 8) {
+                                  setExpandedGroups((prev) => ({ ...prev, [lf.target]: true }));
+                                } else {
+                                  onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
+                                }
+                              }}
+                            >
+                              <title>{target.docNo || lf.target}{target.title ? ` — ${target.title}` : ''} ({br.label}: {lf.count} chi tiết)</title>
+                              <rect
+                                x="334"
+                                y={lf.y - 11}
+                                width="118"
+                                height="22"
+                                rx="11"
+                                fill={isHl ? '#4f46e5' : '#ffffff'}
+                                stroke="#6366f1"
+                                strokeWidth="1.2"
+                              />
+                              <text
+                                x="393"
+                                y={lf.y + 3.5}
+                                textAnchor="middle"
+                                fill={isHl ? '#ffffff' : '#1e1b4b'}
+                                fontSize="8"
+                                fontWeight="600"
+                              >
+                                {(target.docNo || lf.target).slice(0, 18)}
+                              </text>
+                            </g>
+                          </g>
+                        );
+                      })}
+                      <rect x="196" y={br.y - 11} width="72" height="22" rx="11" fill="#eef2ff" stroke="#6366f1" strokeWidth="1.2" />
+                      <text x="232" y={br.y + 3.5} textAnchor="middle" fill="#312e81" fontSize="8" fontWeight="700">
+                        {br.label}
                       </text>
-                      <g
-                        className="cursor-pointer"
-                        onClick={() => {
-                          if ((graph.edges || []).length > 8) {
-                            setExpandedGroups((prev) => ({ ...prev, [edge.target]: true }));
-                          } else {
-                            onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' });
-                          }
-                        }}
-                      >
-                        <title>{target.docNo || edge.target}{target.title ? ` — ${target.title}` : ''} ({label})</title>
-                        <circle cx={rx} cy={ry} r="10" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="2" />
-                        <text
-                          x={rx}
-                          y={ry + 22}
-                          textAnchor="middle"
-                          fill="#1e1b4b"
-                          fontSize="8"
-                          fontWeight="600"
-                          paintOrder="stroke"
-                          stroke="#f8fafc"
-                          strokeWidth="3"
-                        >
-                          {target.docNo || edge.target}
-                        </text>
-                      </g>
                     </g>
-                  );
-                })}
-                <circle cx="210" cy="124" r="14" fill="#312e81">
-                  <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
-                </circle>
-                <text
-                  x="210"
-                  y="150"
-                  textAnchor="middle"
-                  fill="#1e1b4b"
-                  fontSize="8.5"
-                  fontWeight="700"
-                  paintOrder="stroke"
-                  stroke="#f8fafc"
-                  strokeWidth="3"
-                >
-                  {selectedDoc.docNo || ''}
-                </text>
-              </svg>
+                  ))}
+                  <rect x="8" y={rootY - 14} width="84" height="28" rx="14" fill="#312e81">
+                    <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
+                  </rect>
+                  <text x="50" y={rootY + 3.5} textAnchor="middle" fill="#ffffff" fontSize="8" fontWeight="700">
+                    {(selectedDoc.docNo || '').slice(0, 14)}
+                  </text>
+                </svg>
+              </div>
               {(graph.edges || []).length > 8 ? (() => {
                 const groupsMap = new Map();
                 for (const edge of filteredEdges) {
