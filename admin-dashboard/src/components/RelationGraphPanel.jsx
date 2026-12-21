@@ -66,6 +66,12 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId }) {
 
       {!loading && graph?.available && (
         <div className="mt-4 space-y-2">
+          {graph.fallback && (
+            <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-[11px] text-amber-800">
+              <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600" />
+              <span>Đang dùng dữ liệu quan hệ dự phòng từ Supabase (Neo4j tạm lỗi: {graph.reason || 'offline'}).</span>
+            </div>
+          )}
           {(graph.edges || []).length === 0 ? (
             <p className="py-6 text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
           ) : (

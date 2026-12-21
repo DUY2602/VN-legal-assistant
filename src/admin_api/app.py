@@ -107,17 +107,114 @@ def _get_supabase():
     return create_client(url, key)
 
 
+_ADMIN_NEO4J_DRIVER: Any = None
+
+
+def _get_neo4j_config() -> tuple[str, str, str, str]:
+    """Return (uri, user, password, database) matching SlackBot's working Neo4j config."""
+    uri = os.getenv("NEO4J_URI", "").replace("neo4j+s://", "neo4j+ssc://")
+    user = os.getenv("NEO4J_USERNAME") or os.getenv("NEO4J_USER", "neo4j")
+    password = os.getenv("NEO4J_PASSWORD", "")
+    database = os.getenv("NEO4J_DATABASE", "neo4j")
+    return uri, user, password, database
+
+
+def _get_neo4j_driver() -> Any:
+    global _ADMIN_NEO4J_DRIVER
+    uri, user, password, _db = _get_neo4j_config()
+    if not (uri and user and password):
+        raise RuntimeError("neo4j_not_configured")
+    if _ADMIN_NEO4J_DRIVER is None:
+        from neo4j import GraphDatabase
+        _ADMIN_NEO4J_DRIVER = GraphDatabase.driver(
+            uri,
+            auth=(user, password),
+            connection_timeout=2.0,
+            max_transaction_retry_time=2.0,
+        )
+    return _ADMIN_NEO4J_DRIVER
+
+
+def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
+    """Query 1-hop relations from Neo4j using the shared driver and configured database."""
+    _uri, _user, _pwd, database = _get_neo4j_config()
+    driver = _get_neo4j_driver()
+    with driver.session(database=database) as session:
+        recs = list(
+            session.run(
+                "MATCH (d:LegalDocument {vbpl_id: $vid})-[r]-(n) "
+                "RETURN d.vbpl_id AS src, type(r) AS rel, n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 30",
+                vid=doc_id,
+            )
+        )
+    nodes = {doc_id: {"id": doc_id}}
+    edges = []
+    for rec in recs:
+        dst = str(rec["dst"] or "")
+        if dst:
+            nodes[dst] = {"id": dst, "docNo": rec["dst_sym"] or "", "title": rec["dst_title"] or ""}
+            edges.append({"source": doc_id, "target": dst, "type": rec["rel"]})
+    return {"nodes": list(nodes.values()), "edges": edges}
+
+
+def _supabase_fallback_graph(sb: Any, doc_id: str) -> dict[str, Any]:
+    """Fallback 1-hop relation lookup from Supabase vbpl_graph_relations."""
+    out_rows = (
+        sb.table("vbpl_graph_relations")
+        .select("source_vbpl_id, target_vbpl_id, relation_type")
+        .eq("source_vbpl_id", doc_id)
+        .limit(30)
+        .execute()
+    ).data or []
+    in_rows = (
+        sb.table("vbpl_graph_relations")
+        .select("source_vbpl_id, target_vbpl_id, relation_type")
+        .eq("target_vbpl_id", doc_id)
+        .limit(30)
+        .execute()
+    ).data or []
+    all_rows = out_rows + in_rows
+    peer_ids: list[str] = []
+    edges: list[dict[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for r in all_rows:
+        src = str(r.get("source_vbpl_id") or "")
+        dst = str(r.get("target_vbpl_id") or "")
+        rel = str(r.get("relation_type") or "RELATED")
+        peer = dst if src == doc_id else src
+        if not peer or (peer, rel) in seen:
+            continue
+        seen.add((peer, rel))
+        peer_ids.append(peer)
+        edges.append({"source": doc_id, "target": peer, "type": rel})
+
+    peer_meta: dict[str, dict[str, Any]] = {}
+    if peer_ids:
+        meta_rows = (
+            sb.table("vbpl_documents")
+            .select("vbpl_id, so_ky_hieu, title")
+            .in_("vbpl_id", peer_ids)
+            .limit(60)
+            .execute()
+        ).data or []
+        for m in meta_rows:
+            peer_meta[str(m.get("vbpl_id"))] = m
+
+    nodes = {doc_id: {"id": doc_id}}
+    for pid in peer_ids:
+        m = peer_meta.get(pid, {})
+        nodes[pid] = {"id": pid, "docNo": m.get("so_ky_hieu") or pid, "title": m.get("title") or ""}
+    return {"nodes": list(nodes.values()), "edges": edges}
+
+
 def _sync_neo4j_node(doc_id: str, doc: Optional[dict[str, Any]], delete: bool = False) -> dict[str, Any]:
     """Best-effort single-node sync to Neo4j. Never fails the request if Neo4j is offline."""
-    uri = os.getenv("NEO4J_URI", "")
-    user = os.getenv("NEO4J_USER", "neo4j")
-    password = os.getenv("NEO4J_PASSWORD", "")
+    uri, user, password, database = _get_neo4j_config()
     if not uri or not password:
         return {"available": False, "synced": False, "reason": "neo4j_not_configured"}
     try:
-        from neo4j import GraphDatabase
-        with GraphDatabase.driver(uri, auth=(user, password), connection_timeout=2.0) as driver:
-            with driver.session() as session:
+        driver = _get_neo4j_driver()
+        with driver.session(database=database) as session:
                 if delete:
                     session.run(
                         "MATCH (d:LegalDocument {vbpl_id: $vid}) SET d.removed = true",
@@ -330,32 +427,47 @@ def create_admin_app() -> FastAPI:
 
     @app.get("/api/admin/documents/{doc_id}/graph")
     def get_document_graph(doc_id: str) -> dict[str, Any]:
-        uri = os.getenv("NEO4J_URI", "")
-        user = os.getenv("NEO4J_USER", "neo4j")
-        password = os.getenv("NEO4J_PASSWORD", "")
-        if not uri or not password:
-            return {"available": False, "nodes": [], "edges": [], "reason": "neo4j_not_configured"}
+        sb = _get_supabase()
+        exists = (
+            sb.table("vbpl_documents")
+            .select("vbpl_id")
+            .eq("vbpl_id", doc_id)
+            .limit(1)
+            .execute()
+        ).data or []
+        if not exists:
+            raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
         try:
-            from neo4j import GraphDatabase
-            with GraphDatabase.driver(uri, auth=(user, password), connection_timeout=2.0) as driver:
-                with driver.session() as session:
-                    recs = list(
-                        session.run(
-                            "MATCH (d:LegalDocument {vbpl_id: $vid})-[r]-(n) "
-                            "RETURN d.vbpl_id AS src, type(r) AS rel, n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 30",
-                            vid=doc_id,
-                        )
-                    )
-            nodes = {doc_id: {"id": doc_id}}
-            edges = []
-            for rec in recs:
-                dst = str(rec["dst"] or "")
-                if dst:
-                    nodes[dst] = {"id": dst, "docNo": rec["dst_sym"] or "", "title": rec["dst_title"] or ""}
-                    edges.append({"source": doc_id, "target": dst, "type": rec["rel"]})
-            return {"available": True, "nodes": list(nodes.values()), "edges": edges}
+            data = _query_neo4j_graph(doc_id)
+            return {
+                "available": True,
+                "source": "neo4j",
+                "fallback": False,
+                "nodes": data["nodes"],
+                "edges": data["edges"],
+            }
         except Exception as exc:
-            return {"available": False, "nodes": [], "edges": [], "reason": str(exc)}
+            reason = str(exc)[:160]
+            print(f"[AdminAPI] Neo4j graph unavailable for {doc_id}: {reason}; using Supabase fallback", flush=True)
+            try:
+                fb = _supabase_fallback_graph(sb, doc_id)
+                return {
+                    "available": True,
+                    "source": "supabase_fallback",
+                    "fallback": True,
+                    "reason": reason,
+                    "nodes": fb["nodes"],
+                    "edges": fb["edges"],
+                }
+            except Exception as fb_exc:
+                return {
+                    "available": False,
+                    "source": "none",
+                    "fallback": False,
+                    "nodes": [],
+                    "edges": [],
+                    "reason": f"{reason} | fallback_err={str(fb_exc)[:120]}",
+                }
 
     @app.post("/api/admin/documents", status_code=201, dependencies=[Depends(require_admin_token)])
     def create_document(payload: DocumentCreate) -> dict[str, Any]:

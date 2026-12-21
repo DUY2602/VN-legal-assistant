@@ -30,6 +30,11 @@ class _FakeQuery:
         self._rows = [r for r in self._rows if str(r.get(field)) == str(val)]
         return self
 
+    def in_(self, field: str, vals: list[Any]) -> "_FakeQuery":
+        s = {str(v) for v in vals}
+        self._rows = [r for r in self._rows if str(r.get(field)) in s]
+        return self
+
     def limit(self, n: int) -> "_FakeQuery":
         self._rows = self._rows[:n]
         return self
@@ -193,3 +198,68 @@ def test_reindex_worker_completed_and_failed_states(tmp_path: Path) -> None:
     bad = process_reindex_job("187276", "Nội dung lỗi.", embed_fn=_boom, path=jp)
     assert bad["status"] == "failed"
     assert "embed service down" in (bad["error"] or "")
+
+
+def test_graph_neo4j_success_fallback_empty_and_not_found(monkeypatch) -> None:
+    from src.admin_api import app as admin_app
+
+    docs = [
+        {"vbpl_id": "179252", "so_ky_hieu": "91/2025/QH15", "title": "Luật Bảo vệ dữ liệu cá nhân", "doc_type": "Luật"},
+        {"vbpl_id": "187276", "so_ky_hieu": "356/2025/NĐ-CP", "title": "Nghị định hướng dẫn", "doc_type": "Nghị định"},
+        {"vbpl_id": "999999", "so_ky_hieu": "01/2025/TT-BCT", "title": "Thông tư độc lập", "doc_type": "Thông tư"},
+    ]
+    rels = [
+        {"source_vbpl_id": "187276", "target_vbpl_id": "179252", "relation_type": "guides"},
+    ]
+
+    class _GraphFakeSB:
+        def table(self, name: str) -> _FakeQuery:
+            if name == "vbpl_documents":
+                return _FakeQuery(docs)
+            if name == "vbpl_graph_relations":
+                return _FakeQuery(rels)
+            return _FakeQuery([])
+
+    monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _GraphFakeSB())
+    client = TestClient(create_admin_app())
+
+    # 1. Neo4j success
+    monkeypatch.setattr(
+        admin_app,
+        "_query_neo4j_graph",
+        lambda doc_id: {
+            "nodes": [{"id": "179252"}, {"id": "187276", "docNo": "356/2025/NĐ-CP", "title": "Nghị định hướng dẫn"}],
+            "edges": [{"source": "179252", "target": "187276", "type": "guides"}],
+        },
+    )
+    r_ok = client.get("/api/admin/documents/179252/graph")
+    assert r_ok.status_code == 200
+    body = r_ok.json()
+    assert body["available"] is True
+    assert body["source"] == "neo4j"
+    assert body["fallback"] is False
+    assert len(body["edges"]) == 1
+
+    # 2. Neo4j failure -> Supabase fallback
+    def _neo_down(_doc_id: str):
+        raise RuntimeError("Unable to retrieve routing information")
+
+    monkeypatch.setattr(admin_app, "_query_neo4j_graph", _neo_down)
+    r_fb = client.get("/api/admin/documents/179252/graph")
+    assert r_fb.status_code == 200
+    fb = r_fb.json()
+    assert fb["available"] is True
+    assert fb["source"] == "supabase_fallback"
+    assert fb["fallback"] is True
+    assert "routing" in (fb.get("reason") or "")
+    assert len(fb["edges"]) == 1
+    assert fb["edges"][0]["target"] == "187276"
+
+    # 3. Document with no relations
+    r_empty = client.get("/api/admin/documents/999999/graph")
+    assert r_empty.status_code == 200
+    assert r_empty.json()["edges"] == []
+
+    # 4. Non-existent document
+    r_404 = client.get("/api/admin/documents/does-not-exist/graph")
+    assert r_404.status_code == 404
