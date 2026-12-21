@@ -208,30 +208,31 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                 </text>
               </svg>
               <div className="space-y-2">
-                {grouped.map((edge, idx) => {
-              const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
-              const isHighlighted = hoveredId && hoveredId === edge.target;
-              return (
-                <button
-                  type="button"
-                  key={`${edge.target}-${idx}`}
-                  onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
-                  className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 ${
-                    isHighlighted
-                      ? 'border-indigo-400 bg-indigo-50 ring-1 ring-indigo-300'
-                      : 'border-slate-100 bg-slate-50'
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
-                    <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
-                  </div>
-                  <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
-                    {edge.count > 1 ? `${edge.label} (×${edge.count})` : edge.label}
-                  </span>
-                </button>
-              );
-            })}
+                {graph.edges.map((edge, idx) => {
+                  const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
+                  const isHighlighted = hoveredId && hoveredId === edge.target;
+                  const label = formatRelVi(edge.type);
+                  return (
+                    <button
+                      type="button"
+                      key={`${edge.target}-${edge.type}-${idx}`}
+                      onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
+                      className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 ${
+                        isHighlighted
+                          ? 'border-indigo-400 bg-indigo-50 ring-1 ring-indigo-300'
+                          : 'border-slate-100 bg-slate-50'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
+                        <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
+                      </div>
+                      <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
+                        {label}
+                      </span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
             );
