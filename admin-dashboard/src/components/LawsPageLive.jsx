@@ -25,6 +25,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   const [error, setError] = useState(null);
 
   const [selectedDoc, setSelectedDoc] = useState(null);
+  const [docHistory, setDocHistory] = useState([]);
   const [hoveredId, setHoveredId] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [editingDoc, setEditingDoc] = useState(null);
@@ -308,7 +309,20 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
             <RelationGraphPanel
               selectedDoc={selectedDoc}
               hoveredId={hoveredId}
+              canGoBack={docHistory.length > 0}
+              onBack={() => {
+                setDocHistory((prev) => {
+                  if (!prev.length) return prev;
+                  const next = prev[prev.length - 1];
+                  setSelectedDoc(next);
+                  return prev.slice(0, -1);
+                });
+              }}
               onSelectDoc={(targetDoc) => {
+                if (!targetDoc?.id || targetDoc.id === selectedDoc?.id) return;
+                if (selectedDoc?.id) {
+                  setDocHistory((prev) => [...prev, selectedDoc]);
+                }
                 setSelectedDoc(targetDoc);
               }}
             />

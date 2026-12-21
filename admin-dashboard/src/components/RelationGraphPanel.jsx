@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { GitFork, AlertCircle, Loader2, ChevronDown, ChevronRight, Search } from 'lucide-react';
+import { GitFork, AlertCircle, Loader2, ChevronDown, ChevronRight, Search, ArrowLeft } from 'lucide-react';
 import { fetchDocumentGraph } from '../services/adminApi';
 
 const REL_LABEL_VI = {
@@ -44,7 +44,7 @@ function groupEdgesByTarget(edges = []) {
   return Array.from(map.values());
 }
 
-export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
+export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc, canGoBack = false, onBack }) {
   const [graph, setGraph] = useState(null);
   const [loading, setLoading] = useState(false);
   const [relQuery, setRelQuery] = useState('');
@@ -57,6 +57,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
     setRelQuery('');
     setExpandedGroups({});
     setRelPage(1);
+    setActiveTreeNode(null);
   }, [selectedDoc?.id]);
 
   const filteredEdges = useMemo(() => {
@@ -105,9 +106,19 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
   return (
     <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
       <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-        <div>
+        <div className="min-w-0">
+          {canGoBack && (
+            <button
+              type="button"
+              onClick={onBack}
+              className="mb-1 inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium text-indigo-700 hover:bg-indigo-50"
+            >
+              <ArrowLeft className="h-3 w-3" />
+              Quay lại
+            </button>
+          )}
           <p className="text-xs font-medium text-slate-500">Đồ thị quan hệ 1 bước (Neo4j)</p>
-          <h3 className="text-sm font-bold text-indigo-900">{selectedDoc.docNo}</h3>
+          <h3 className="truncate text-sm font-bold text-indigo-900">{selectedDoc.docNo}</h3>
         </div>
         <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
           {selectedDoc.type}
@@ -224,19 +235,11 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                               onKeyDown={(e) => {
                                 if (e.key === 'Enter' || e.key === ' ') {
                                   e.preventDefault();
-                                  if ((graph.edges || []).length > 8) {
-                                    setExpandedGroups((prev) => ({ ...prev, [lf.target]: true }));
-                                  } else {
-                                    onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
-                                  }
+                                  onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
                                 }
                               }}
                               onClick={() => {
-                                if ((graph.edges || []).length > 8) {
-                                  setExpandedGroups((prev) => ({ ...prev, [lf.target]: true }));
-                                } else {
-                                  onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
-                                }
+                                onSelectDoc?.({ id: lf.target, docNo: target.docNo || lf.target, title: target.title || '', type: target.type || '' });
                               }}
                             >
                               <title>{target.docNo || lf.target}{target.title ? ` — ${target.title}` : ''} ({br.label}: {lf.count} chi tiết)</title>
