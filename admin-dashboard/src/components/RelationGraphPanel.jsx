@@ -7,14 +7,20 @@ const REL_LABEL_VI = {
   huong_dan: 'Hướng dẫn',
   amends: 'Sửa đổi',
   sua_doi: 'Sửa đổi',
+  modifies: 'Sửa đổi',
   supersedes: 'Thay thế',
   thay_the: 'Thay thế',
   replaces: 'Thay thế',
   references: 'Tham chiếu',
+  refers_to: 'Tham chiếu',
+  'refers to': 'Tham chiếu',
+  'refer to': 'Tham chiếu',
   tham_chieu: 'Tham chiếu',
   dan_chieu: 'Dẫn chiếu',
   cites: 'Tham chiếu',
+  implements: 'Triển khai',
   repeals: 'Bãi bỏ',
+  abolishes: 'Bãi bỏ',
   bai_bo: 'Bãi bỏ',
   relates_to: 'Liên quan',
   lien_quan: 'Liên quan',
@@ -23,6 +29,22 @@ const REL_LABEL_VI = {
 function formatRelVi(raw) {
   const key = String(raw || '').trim().toLowerCase();
   return REL_LABEL_VI[key] || String(raw || 'Liên quan').replace(/_/g, ' ');
+}
+
+function groupEdgesByTarget(edges = []) {
+  const map = new Map();
+  for (const e of edges) {
+    if (!e?.target) continue;
+    const prev = map.get(e.target) || { target: e.target, labels: new Set(), count: 0 };
+    prev.labels.add(formatRelVi(e.type));
+    prev.count += 1;
+    map.set(e.target, prev);
+  }
+  return Array.from(map.values()).map((g) => ({
+    target: g.target,
+    label: Array.from(g.labels).join(', '),
+    count: g.count,
+  }));
 }
 
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
@@ -107,10 +129,12 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
               </svg>
               <p className="text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
             </div>
-          ) : (
+          ) : (() => {
+            const grouped = groupEdgesByTarget(graph.edges);
+            return (
             <div className="space-y-3">
               <svg viewBox="0 0 420 260" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
-                {graph.edges.slice(0, 8).map((edge, idx, arr) => {
+                {grouped.slice(0, 8).map((edge, idx, arr) => {
                   const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
                   const rx = 210 + Math.cos(angle) * 140;
                   const ry = 124 + Math.sin(angle) * 86;
@@ -120,7 +144,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   const ly = (124 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
-                  const label = formatRelVi(edge.type);
+                  const label = edge.count > 1 ? `${edge.label} (×${edge.count})` : edge.label;
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
                       <path
@@ -184,13 +208,13 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                 </text>
               </svg>
               <div className="space-y-2">
-                {graph.edges.map((edge, idx) => {
+                {grouped.map((edge, idx) => {
               const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
               const isHighlighted = hoveredId && hoveredId === edge.target;
               return (
                 <button
                   type="button"
-                  key={`${edge.target}-${edge.type}-${idx}`}
+                  key={`${edge.target}-${idx}`}
                   onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
                   className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 ${
                     isHighlighted
@@ -203,14 +227,15 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                     <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
                   </div>
                   <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
-                    {formatRelVi(edge.type)}
+                    {edge.count > 1 ? `${edge.label} (×${edge.count})` : edge.label}
                   </span>
                 </button>
               );
             })}
               </div>
             </div>
-          )}
+            );
+          })()}
         </div>
       )}
     </div>
