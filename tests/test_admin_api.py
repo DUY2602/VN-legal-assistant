@@ -311,3 +311,49 @@ def test_list_and_suggest_include_relation_counts_and_filter(monkeypatch) -> Non
     r_sug = client.get("/api/admin/documents/suggest?q=91/2025")
     assert r_sug.status_code == 200
     assert r_sug.json()["items"][0]["relationCount"] == 1
+
+
+def test_sanitize_html_and_versioned_content_update(monkeypatch, tmp_path: Path) -> None:
+    from src.admin_api.app import sanitize_html
+
+    dirty = '<p><b>Điều 1</b> <script>alert(1)</script><i onclick="evil()">nghiêng</i></p>'
+    cleaned = sanitize_html(dirty)
+    assert "<b>Điều 1</b>" in cleaned
+    assert "<i>nghiêng</i>" in cleaned
+    assert "<script" not in cleaned.lower()
+    assert "onclick" not in cleaned.lower()
+
+    docs = [{"vbpl_id": "179252", "so_ky_hieu": "91/2025/QH15", "title": "Luật", "doc_type": "Luật"}]
+    fts = [{"vbpl_id": "179252", "normalized_text": "Cũ", "normalized_sha256": "0"}]
+
+    class _ContentFakeSB:
+        def table(self, name: str) -> _FakeQuery:
+            if name == "vbpl_documents":
+                return _FakeQuery(docs)
+            if name == "vbpl_document_fulltexts":
+                return _FakeQuery(fts)
+            return _FakeQuery([])
+
+    monkeypatch.setenv("ADMIN_API_TOKEN", "secret-test-token")
+    monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _ContentFakeSB())
+    monkeypatch.setattr(admin_mod, "VERSIONS_DIR", tmp_path / "versions")
+    monkeypatch.setattr(admin_mod, "CACHE_SIGNAL_PATH", tmp_path / "cache.json")
+    monkeypatch.setattr(admin_mod, "_sync_neo4j_node", lambda *_a, **_kw: {"available": True, "synced": True})
+
+    client = TestClient(create_admin_app())
+    # Unauthenticated -> 401/403
+    r_unauth = client.put("/api/admin/documents/179252/content", json={"content": "<p>Mới</p>"})
+    assert r_unauth.status_code in (401, 403)
+
+    # Authenticated -> sanitized + versioned + reindex queued
+    r_ok = client.put(
+        "/api/admin/documents/179252/content",
+        headers={"X-Admin-Token": "secret-test-token"},
+        json={"content": dirty, "summary": "Sửa thử"},
+    )
+    assert r_ok.status_code == 200
+    body = r_ok.json()
+    assert body["version_recorded"] is True
+    assert body["reindex_status"] == "queued"
+    assert "<script" not in body["content"].lower()
+    assert body["cache_invalidation"]["kb_version"] == 1

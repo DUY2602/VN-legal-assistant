@@ -360,6 +360,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
         open={Boolean(viewingDoc)}
         doc={viewingDoc}
         onClose={() => setViewingDoc(null)}
+        onNotify={onNotify}
       />
 
       <DocumentFormModal

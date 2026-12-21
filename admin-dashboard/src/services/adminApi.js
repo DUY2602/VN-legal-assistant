@@ -78,3 +78,7 @@ export function deleteDocument(id, opts) {
 export function restoreDocument(id, opts) {
   return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/restore`, { ...opts, method: 'POST' })
 }
+
+export function updateDocumentContent(id, payload, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/content`, { ...opts, method: 'PUT', body: payload })
+}

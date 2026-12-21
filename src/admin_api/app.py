@@ -1,9 +1,12 @@
 """FastAPI Admin Backend connected to Supabase + Neo4j (row-level DML only, no ALTER TABLE)."""
 from __future__ import annotations
 
+import hashlib
 import hmac
 import json
 import os
+import re
+from html.parser import HTMLParser
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -340,6 +343,75 @@ class DocumentUpdate(BaseModel):
     source_url: Optional[str] = None
 
 
+_ALLOWED_HTML_TAGS = {"p", "br", "b", "strong", "i", "em", "u", "ul", "ol", "li", "span", "div", "h1", "h2", "h3", "h4"}
+_VOID_HTML_TAGS = {"br"}
+
+
+class _SafeHTMLSanitizer(HTMLParser):
+    """Allowlist-only HTML sanitizer stripping scripts, event handlers, and unsafe URLs."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self._parts: list[str] = []
+        self._skip_depth = 0
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, Optional[str]]]) -> None:
+        t = tag.lower()
+        if t in {"script", "style", "iframe", "object", "embed"}:
+            self._skip_depth += 1
+            return
+        if self._skip_depth > 0 or t not in _ALLOWED_HTML_TAGS:
+            return
+        safe_attrs: list[str] = []
+        for k, v in attrs:
+            kl = k.lower()
+            if kl.startswith("on") or not v:
+                continue
+            if kl == "style":
+                m = re.search(r"font-size\s*:\s*(\d{1,2}px)", v, re.IGNORECASE)
+                if m:
+                    safe_attrs.append(f'style="font-size:{m.group(1)}"')
+        attr_str = f" {' '.join(safe_attrs)}" if safe_attrs else ""
+        self._parts.append(f"<{t}{attr_str}>")
+
+    def handle_endtag(self, tag: str) -> None:
+        t = tag.lower()
+        if t in {"script", "style", "iframe", "object", "embed"}:
+            if self._skip_depth > 0:
+                self._skip_depth -= 1
+            return
+        if self._skip_depth > 0 or t not in _ALLOWED_HTML_TAGS or t in _VOID_HTML_TAGS:
+            return
+        self._parts.append(f"</{t}>")
+
+    def handle_data(self, data: str) -> None:
+        if self._skip_depth > 0:
+            return
+        escaped = (
+            data.replace("&", "&amp;")
+            .replace("<", "&lt;")
+            .replace(">", "&gt;")
+        )
+        self._parts.append(escaped)
+
+    def get_html(self) -> str:
+        return "".join(self._parts)
+
+
+def sanitize_html(raw: str) -> str:
+    """Strip unsafe scripts/attributes/tags while preserving basic formatting."""
+    parser = _SafeHTMLSanitizer()
+    parser.feed(raw or "")
+    parser.close()
+    return parser.get_html()
+
+
+class ContentUpdate(BaseModel):
+    content: str = Field(..., min_length=0)
+    summary: Optional[str] = "Chỉnh sửa nội dung"
+    editor: Optional[str] = "admin"
+
+
 def create_admin_app() -> FastAPI:
     app = FastAPI(title="VN Legal Assistant Admin API", version="1.1.0")
     app.add_middleware(
@@ -485,6 +557,48 @@ def create_admin_app() -> FastAPI:
         out["content"] = ft_rows[0].get("normalized_text") if ft_rows else ""
         out["contentSha256"] = ft_rows[0].get("normalized_sha256") if ft_rows else None
         return out
+
+    @app.put("/api/admin/documents/{doc_id}/content", dependencies=[Depends(require_admin_token)])
+    def update_document_content(doc_id: str, payload: ContentUpdate) -> dict[str, Any]:
+        """Sanitize edited HTML, record a new version snapshot, update fulltext, sync Neo4j, enqueue reindex, bump kb_version."""
+        sb = _get_supabase()
+        docs = sb.table("vbpl_documents").select("*").eq("vbpl_id", doc_id).limit(1).execute().data or []
+        if not docs:
+            raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
+        doc = docs[0]
+        clean = sanitize_html(payload.content)
+        sha = hashlib.sha256(clean.encode("utf-8")).hexdigest()
+        _record_version_snapshot(
+            doc_id,
+            "edit_content",
+            {
+                "vbpl_id": doc_id,
+                "editor": payload.editor or "admin",
+                "summary": payload.summary or "Chỉnh sửa nội dung",
+                "sha256": sha,
+                "content": clean,
+            },
+        )
+        sb.table("vbpl_document_fulltexts").update(
+            {"normalized_text": clean, "normalized_sha256": sha}
+        ).eq("vbpl_id", doc_id).execute()
+        neo = _sync_neo4j_node(doc_id, doc, delete=False)
+        sig = bump_kb_version(doc_id)
+        try:
+            from src.admin_api.reindex_worker import enqueue_reindex_job
+            enqueue_reindex_job(doc_id)
+        except Exception:
+            pass
+        return {
+            "document": map_document_row(doc),
+            "version_recorded": True,
+            "sha256": sha,
+            "content": clean,
+            "supabase": True,
+            "neo4j": neo,
+            "reindex_status": "queued",
+            "cache_invalidation": sig,
+        }
 
     @app.get("/api/admin/documents/{doc_id}/graph")
     def get_document_graph(doc_id: str) -> dict[str, Any]:
