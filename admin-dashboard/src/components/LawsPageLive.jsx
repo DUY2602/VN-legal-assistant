@@ -96,10 +96,11 @@ export default function LawsPageLive({ typeOptions = [], onNotify }) {
             items.map((doc) => (
               <div
                 key={doc.id}
+                tabIndex={0}
                 onMouseEnter={() => setHoveredId(doc.id)}
                 onMouseLeave={() => setHoveredId(null)}
                 onClick={() => setSelectedDoc(doc)}
-                className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 ${
+                className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                   selectedDoc?.id === doc.id ? 'border-indigo-400 ring-1 ring-indigo-200' : 'border-slate-200'
                 }`}
               >
@@ -118,7 +119,7 @@ export default function LawsPageLive({ typeOptions = [], onNotify }) {
                     {doc.agency && <p className="mt-1 text-[11px] text-slate-400">{doc.agency}</p>}
                   </div>
 
-                  <div className="flex shrink-0 items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100">
+                  <div className="flex shrink-0 items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100">
                     <button
                       type="button"
                       onClick={(e) => {
