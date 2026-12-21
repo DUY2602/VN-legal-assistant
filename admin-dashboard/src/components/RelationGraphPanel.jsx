@@ -4,17 +4,25 @@ import { fetchDocumentGraph } from '../services/adminApi';
 
 const REL_LABEL_VI = {
   guides: 'Hướng dẫn',
+  huong_dan: 'Hướng dẫn',
   amends: 'Sửa đổi',
+  sua_doi: 'Sửa đổi',
   supersedes: 'Thay thế',
+  thay_the: 'Thay thế',
   replaces: 'Thay thế',
   references: 'Tham chiếu',
+  tham_chieu: 'Tham chiếu',
+  dan_chieu: 'Dẫn chiếu',
   cites: 'Tham chiếu',
+  repeals: 'Bãi bỏ',
+  bai_bo: 'Bãi bỏ',
   relates_to: 'Liên quan',
+  lien_quan: 'Liên quan',
 };
 
 function formatRelVi(raw) {
   const key = String(raw || '').trim().toLowerCase();
-  return REL_LABEL_VI[key] || raw || 'Liên quan';
+  return REL_LABEL_VI[key] || String(raw || 'Liên quan').replace(/_/g, ' ');
 }
 
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
@@ -101,27 +109,38 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
             </div>
           ) : (
             <div className="space-y-3">
-              <svg viewBox="0 0 380 240" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
+              <svg viewBox="0 0 420 260" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
                 {graph.edges.slice(0, 8).map((edge, idx, arr) => {
                   const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
-                  const rx = 190 + Math.cos(angle) * 124;
-                  const ry = 114 + Math.sin(angle) * 76;
-                  const cx = (190 + rx) / 2 - Math.sin(angle) * 18;
-                  const cy = (114 + ry) / 2 + Math.cos(angle) * 18;
-                  const lx = (190 + 2 * cx + rx) / 4;
-                  const ly = (114 + 2 * cy + ry) / 4;
+                  const rx = 210 + Math.cos(angle) * 140;
+                  const ry = 124 + Math.sin(angle) * 86;
+                  const cx = (210 + rx) / 2 - Math.sin(angle) * 20;
+                  const cy = (124 + ry) / 2 + Math.cos(angle) * 20;
+                  const lx = (210 + 2 * cx + rx) / 4;
+                  const ly = (124 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
                   const label = formatRelVi(edge.type);
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
                       <path
-                        d={`M 190 114 Q ${cx} ${cy} ${rx} ${ry}`}
+                        d={`M 210 124 Q ${cx} ${cy} ${rx} ${ry}`}
                         fill="none"
                         stroke={isHl ? '#4338ca' : '#94a3b8'}
                         strokeWidth={isHl ? 2.5 : 1.5}
                       />
-                      <text x={lx} y={ly - 4} textAnchor="middle" fill="#475569" fontSize="7.5" fontWeight="600">
+                      <text
+                        x={lx}
+                        y={ly}
+                        textAnchor="middle"
+                        fill="#334155"
+                        fontSize="7.5"
+                        fontWeight="600"
+                        paintOrder="stroke"
+                        stroke="#f8fafc"
+                        strokeWidth="4"
+                        strokeLinejoin="round"
+                      >
                         {label}
                       </text>
                       <g
@@ -130,17 +149,37 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       >
                         <title>{target.docNo || edge.target}{target.title ? ` — ${target.title}` : ''} ({label})</title>
                         <circle cx={rx} cy={ry} r="10" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="2" />
-                        <text x={rx} y={ry + 21} textAnchor="middle" fill="#1e1b4b" fontSize="8" fontWeight="600">
+                        <text
+                          x={rx}
+                          y={ry + 22}
+                          textAnchor="middle"
+                          fill="#1e1b4b"
+                          fontSize="8"
+                          fontWeight="600"
+                          paintOrder="stroke"
+                          stroke="#f8fafc"
+                          strokeWidth="3"
+                        >
                           {target.docNo || edge.target}
                         </text>
                       </g>
                     </g>
                   );
                 })}
-                <circle cx="190" cy="114" r="14" fill="#312e81">
+                <circle cx="210" cy="124" r="14" fill="#312e81">
                   <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
                 </circle>
-                <text x="190" y="140" textAnchor="middle" fill="#1e1b4b" fontSize="8.5" fontWeight="700">
+                <text
+                  x="210"
+                  y="150"
+                  textAnchor="middle"
+                  fill="#1e1b4b"
+                  fontSize="8.5"
+                  fontWeight="700"
+                  paintOrder="stroke"
+                  stroke="#f8fafc"
+                  strokeWidth="3"
+                >
                   {selectedDoc.docNo || ''}
                 </text>
               </svg>
