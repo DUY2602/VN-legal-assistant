@@ -13,6 +13,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   const [status, setStatus] = useState('');
   const [type, setType] = useState('');
   const [includeDeleted, setIncludeDeleted] = useState(false);
+  const [hasRelationsOnly, setHasRelationsOnly] = useState(false);
   const [viewMode, setViewMode] = useState('list');
 
   const [items, setItems] = useState([]);
@@ -30,7 +31,15 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
     setLoading(true);
     setError(null);
     try {
-      const res = await fetchDocuments({ q: query, status, type, include_deleted: includeDeleted, page: 1, page_size: 50 });
+      const res = await fetchDocuments({
+        q: query,
+        status,
+        type,
+        include_deleted: includeDeleted,
+        has_relations: hasRelationsOnly,
+        page: 1,
+        page_size: 50,
+      });
       setItems(res.items || []);
       setTotal(res.total ?? 0);
     } catch (err) {
@@ -40,7 +49,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
     } finally {
       setLoading(false);
     }
-  }, [query, status, type, includeDeleted]);
+  }, [query, status, type, includeDeleted, hasRelationsOnly]);
 
   useEffect(() => {
     const t = setTimeout(loadDocs, 150);
@@ -93,15 +102,26 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
-          <input
-            type="checkbox"
-            checked={includeDeleted}
-            onChange={(e) => setIncludeDeleted(e.target.checked)}
-            className="rounded border-slate-300 text-indigo-700"
-          />
-          Hiện văn bản đã gỡ mềm
-        </label>
+        <div className="flex flex-wrap items-center gap-4">
+          <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
+            <input
+              type="checkbox"
+              checked={includeDeleted}
+              onChange={(e) => setIncludeDeleted(e.target.checked)}
+              className="rounded border-slate-300 text-indigo-700"
+            />
+            Hiện văn bản đã gỡ mềm
+          </label>
+          <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
+            <input
+              type="checkbox"
+              checked={hasRelationsOnly}
+              onChange={(e) => setHasRelationsOnly(e.target.checked)}
+              className="rounded border-slate-300 text-indigo-700"
+            />
+            Chỉ hiện văn bản có quan hệ
+          </label>
+        </div>
         <button
           type="button"
           onClick={() => {
@@ -178,6 +198,16 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                       <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-700">
                         {doc.status}
                       </span>
+                      {(doc.relationCount || 0) > 0 ? (
+                        <span className="inline-flex items-center gap-1 rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700">
+                          <GitFork className="h-3 w-3" />
+                          {doc.relationCount} quan hệ
+                        </span>
+                      ) : (
+                        <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-500">
+                          Chưa có quan hệ
+                        </span>
+                      )}
                       {doc.isDeleted && (
                         <span className="rounded-full border border-rose-200 bg-rose-50 px-2 py-0.5 text-[11px] font-medium text-rose-700">
                           Đã gỡ mềm
@@ -246,7 +276,13 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
 
         {viewMode === 'graph' && (
           <div className="lg:sticky lg:top-36 lg:self-start">
-            <RelationGraphPanel selectedDoc={selectedDoc} hoveredId={hoveredId} />
+            <RelationGraphPanel
+              selectedDoc={selectedDoc}
+              hoveredId={hoveredId}
+              onSelectDoc={(targetDoc) => {
+                setSelectedDoc(targetDoc);
+              }}
+            />
           </div>
         )}
       </div>

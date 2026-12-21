@@ -263,3 +263,51 @@ def test_graph_neo4j_success_fallback_empty_and_not_found(monkeypatch) -> None:
     # 4. Non-existent document
     r_404 = client.get("/api/admin/documents/does-not-exist/graph")
     assert r_404.status_code == 404
+
+
+def test_list_and_suggest_include_relation_counts_and_filter(monkeypatch) -> None:
+    from src.admin_api import app as admin_app
+
+    docs = [
+        {"vbpl_id": "179252", "so_ky_hieu": "91/2025/QH15", "title": "Luật Bảo vệ dữ liệu cá nhân", "doc_type": "Luật"},
+        {"vbpl_id": "187276", "so_ky_hieu": "356/2025/NĐ-CP", "title": "Nghị định hướng dẫn", "doc_type": "Nghị định"},
+        {"vbpl_id": "999999", "so_ky_hieu": "01/2025/TT-BCT", "title": "Thông tư độc lập", "doc_type": "Thông tư"},
+    ]
+    rels = [
+        {"source_vbpl_id": "187276", "target_vbpl_id": "179252", "relation_type": "guides"},
+    ]
+
+    class _RelFakeSB:
+        def table(self, name: str) -> _FakeQuery:
+            if name == "vbpl_documents":
+                return _FakeQuery(docs)
+            if name == "vbpl_graph_relations":
+                return _FakeQuery(rels)
+            return _FakeQuery([])
+
+    monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _RelFakeSB())
+    client = TestClient(create_admin_app())
+
+    # Neo4j error -> fallback to Supabase relation counts
+    monkeypatch.setattr(admin_app, "_query_neo4j_relation_counts", lambda _ids: (_ for _ in ()).throw(RuntimeError("neo4j down")))
+
+    r_all = client.get("/api/admin/documents?page_size=10")
+    assert r_all.status_code == 200
+    body = r_all.json()
+    assert body["relationSource"] == "supabase_fallback"
+    assert body["relationFallback"] is True
+    by_id = {it["id"]: it["relationCount"] for it in body["items"]}
+    assert by_id["179252"] == 1
+    assert by_id["187276"] == 1
+    assert by_id["999999"] == 0
+
+    # Filter has_relations=true
+    r_only = client.get("/api/admin/documents?has_relations=true")
+    assert r_only.status_code == 200
+    ids_only = {it["id"] for it in r_only.json()["items"]}
+    assert ids_only == {"179252", "187276"}
+
+    # Suggest also includes relationCount
+    r_sug = client.get("/api/admin/documents/suggest?q=91/2025")
+    assert r_sug.status_code == 200
+    assert r_sug.json()["items"][0]["relationCount"] == 1

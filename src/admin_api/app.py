@@ -135,6 +135,52 @@ def _get_neo4j_driver() -> Any:
     return _ADMIN_NEO4J_DRIVER
 
 
+def _query_neo4j_relation_counts(doc_ids: list[str]) -> dict[str, int]:
+    """Count distinct 1-hop relations per vbpl_id in Neo4j."""
+    if not doc_ids:
+        return {}
+    _uri, _user, _pwd, database = _get_neo4j_config()
+    driver = _get_neo4j_driver()
+    with driver.session(database=database) as session:
+        recs = list(
+            session.run(
+                "MATCH (d:LegalDocument)-[r]-(n) "
+                "WHERE d.vbpl_id IN $ids "
+                "RETURN d.vbpl_id AS vid, count(DISTINCT r) AS cnt",
+                ids=doc_ids,
+            )
+        )
+    return {str(r["vid"]): int(r["cnt"] or 0) for r in recs if r.get("vid") is not None}
+
+
+def _get_relation_counts(sb: Any, doc_ids: list[str]) -> tuple[dict[str, int], str, bool]:
+    """Return (counts_by_id, source, fallback) preferring Neo4j with Supabase fallback."""
+    if not doc_ids:
+        return {}, "neo4j", False
+    try:
+        counts = _query_neo4j_relation_counts(doc_ids)
+        return {did: counts.get(did, 0) for did in doc_ids}, "neo4j", False
+    except Exception as exc:
+        print(f"[AdminAPI] Neo4j relation count unavailable: {str(exc)[:120]}; using Supabase fallback", flush=True)
+        id_set = set(doc_ids)
+        counts = {did: 0 for did in doc_ids}
+        rows = (
+            sb.table("vbpl_graph_relations")
+            .select("source_vbpl_id, target_vbpl_id")
+            .execute()
+            .data
+            or []
+        )
+        for r in rows:
+            s = str(r.get("source_vbpl_id") or "")
+            t = str(r.get("target_vbpl_id") or "")
+            if s in id_set:
+                counts[s] = counts.get(s, 0) + 1
+            if t in id_set and t != s:
+                counts[t] = counts.get(t, 0) + 1
+        return counts, "supabase_fallback", True
+
+
 def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
     """Query 1-hop relations from Neo4j using the shared driver and configured database."""
     _uri, _user, _pwd, database = _get_neo4j_config()
@@ -359,7 +405,11 @@ def create_admin_app() -> FastAPI:
             .data
             or []
         )
-        return {"items": suggest_documents_from_rows(rows, q=q, limit=limit)}
+        items = suggest_documents_from_rows(rows, q=q, limit=limit)
+        counts, rel_src, rel_fb = _get_relation_counts(sb, [it["id"] for it in items])
+        for it in items:
+            it["relationCount"] = counts.get(it["id"], 0)
+        return {"items": items, "relationSource": rel_src, "relationFallback": rel_fb}
 
     @app.get("/api/admin/documents")
     def list_documents(
@@ -368,6 +418,7 @@ def create_admin_app() -> FastAPI:
         status: str = "",
         agency: str = "",
         include_deleted: bool = False,
+        has_relations: bool = False,
         page: int = Query(1, ge=1),
         page_size: int = Query(25, ge=1, le=100),
     ) -> dict[str, Any]:
@@ -396,6 +447,11 @@ def create_admin_app() -> FastAPI:
             if qf and qf not in fold_vi(f"{r.get('so_ky_hieu') or ''} {r.get('title') or ''}"):
                 continue
             filtered.append(map_document_row(r))
+        counts, rel_src, rel_fb = _get_relation_counts(sb, [it["id"] for it in filtered])
+        for it in filtered:
+            it["relationCount"] = counts.get(it["id"], 0)
+        if has_relations:
+            filtered = [it for it in filtered if it.get("relationCount", 0) > 0]
         total = len(filtered)
         start = (page - 1) * page_size
         return {
@@ -403,6 +459,8 @@ def create_admin_app() -> FastAPI:
             "total": total,
             "page": page,
             "page_size": page_size,
+            "relationSource": rel_src,
+            "relationFallback": rel_fb,
         }
 
     @app.get("/api/admin/documents/{doc_id}")

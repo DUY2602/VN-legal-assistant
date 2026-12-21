@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { GitFork, AlertCircle, Loader2 } from 'lucide-react';
 import { fetchDocumentGraph } from '../services/adminApi';
 
-export default function RelationGraphPanel({ selectedDoc, hoveredId }) {
+export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
   const [graph, setGraph] = useState(null);
   const [loading, setLoading] = useState(false);
 
@@ -79,22 +79,24 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId }) {
               const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
               const isHighlighted = hoveredId && hoveredId === edge.target;
               return (
-                <div
+                <button
+                  type="button"
                   key={`${edge.target}-${edge.type}-${idx}`}
-                  className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-colors ${
+                  onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
+                  className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 ${
                     isHighlighted
                       ? 'border-indigo-400 bg-indigo-50 ring-1 ring-indigo-300'
                       : 'border-slate-100 bg-slate-50'
                   }`}
                 >
                   <div className="min-w-0">
-                    <p className="font-semibold text-slate-900">{target.docNo || edge.target}</p>
-                    <p className="truncate text-slate-500">{target.title || ''}</p>
+                    <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
+                    <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
                   </div>
                   <span className="shrink-0 rounded bg-white px-2 py-0.5 font-mono text-[10px] font-semibold text-indigo-700">
                     {edge.type}
                   </span>
-                </div>
+                </button>
               );
             })
           )}
