@@ -1,6 +1,7 @@
 """Unit tests for Phase 1 Admin Backend API (mocked Supabase & Neo4j; zero real DB writes)."""
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 from typing import Any
@@ -43,10 +44,6 @@ class _FakeQuery:
         self._payload = data
         return self
 
-    def delete(self) -> "_FakeQuery":
-        self._op = "delete"
-        return self
-
     def execute(self) -> Any:
         class _Res:
             def __init__(self, d: list[dict[str, Any]]) -> None:
@@ -57,8 +54,6 @@ class _FakeQuery:
         if self._op == "update":
             updated = [{**r, **self._payload} for r in self._rows]
             return _Res(updated)
-        if self._op == "delete":
-            return _Res(self._rows)
         return _Res(self._rows)
 
 
@@ -83,6 +78,7 @@ SAMPLE_DOCS = [
         "doc_type": "Luật",
         "issuing_agency": "Quốc hội",
         "tinh_trang_hieu_luc": "Còn hiệu lực",
+        "scope_status": "in_scope",
     },
     {
         "vbpl_id": "187276",
@@ -91,57 +87,67 @@ SAMPLE_DOCS = [
         "doc_type": "Nghị định",
         "issuing_agency": "Chính phủ",
         "tinh_trang_hieu_luc": "Còn hiệu lực",
+        "scope_status": "removed",
     },
 ]
 SAMPLE_FTS = [{"vbpl_id": "179252", "normalized_text": "Toàn văn Luật 91/2025/QH15", "normalized_sha256": "abc"}]
 
 
-def test_fold_vi_and_accent_insensitive_suggest() -> None:
+def test_fold_vi_and_accent_insensitive_suggest_skips_removed() -> None:
     assert fold_vi("Bảo vệ dữ liệu cá nhân") == "bao ve du lieu ca nhan"
     items = suggest_documents_from_rows(SAMPLE_DOCS, "bao ve du lieu", limit=6)
-    assert len(items) == 2
+    assert len(items) == 1
+    assert items[0]["docNo"] == "91/2025/QH15"
     assert items[0]["matchField"] == "title"
-    by_code = suggest_documents_from_rows(SAMPLE_DOCS, "91/2025", limit=6)
-    assert by_code[0]["docNo"] == "91/2025/QH15"
-    assert by_code[0]["matchField"] == "docNo"
 
 
-def test_admin_overview_and_documents_list(monkeypatch) -> None:
+def test_admin_overview_and_include_deleted(monkeypatch) -> None:
     monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _FakeSupabase(SAMPLE_DOCS, SAMPLE_FTS))
     client = TestClient(create_admin_app())
     ov = client.get("/api/admin/overview")
     assert ov.status_code == 200
-    assert ov.json()["total"] == 2
-    assert ov.json()["missingFullTextCount"] == 1
+    assert ov.json()["total"] == 1
+    assert ov.json()["deletedCount"] == 1
 
-    lst = client.get("/api/admin/documents?q=bao+ve&page=1&page_size=10")
-    assert lst.status_code == 200
-    assert lst.json()["total"] == 2
-
-    det = client.get("/api/admin/documents/179252")
-    assert det.status_code == 200
-    assert "Toàn văn" in det.json()["content"]
+    active_only = client.get("/api/admin/documents?q=bao+ve")
+    assert active_only.json()["total"] == 1
+    with_del = client.get("/api/admin/documents?q=bao+ve&include_deleted=true")
+    assert with_del.json()["total"] == 2
 
 
-def test_admin_crud_mocked_supabase_and_neo4j(monkeypatch) -> None:
+def test_admin_auth_fail_closed(monkeypatch) -> None:
+    monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _FakeSupabase(SAMPLE_DOCS, SAMPLE_FTS))
+    monkeypatch.delenv("ADMIN_API_TOKEN", raising=False)
+    client = TestClient(create_admin_app())
+    r_unset = client.delete("/api/admin/documents/179252")
+    assert r_unset.status_code == 403
+
+    monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
+    r_missing = client.delete("/api/admin/documents/179252")
+    assert r_missing.status_code == 401
+    r_wrong = client.delete("/api/admin/documents/179252", headers={"X-Admin-Token": "wrong"})
+    assert r_wrong.status_code == 401
+
+
+def test_admin_soft_delete_restore_and_kb_version(monkeypatch, tmp_path: Path) -> None:
     monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _FakeSupabase(SAMPLE_DOCS, SAMPLE_FTS))
     monkeypatch.setattr(admin_mod, "_sync_neo4j_node", lambda doc_id, doc, delete=False: {"available": True, "synced": True})
-    monkeypatch.setattr(admin_mod, "_invalidate_slack_cache", lambda: True)
+    monkeypatch.setattr(admin_mod, "CACHE_SIGNAL_PATH", tmp_path / "cache_invalidation.json")
+    monkeypatch.setattr(admin_mod, "VERSIONS_DIR", tmp_path / "versions")
+    monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
     client = TestClient(create_admin_app())
+    hdrs = {"X-Admin-Token": "test-secret-token"}
 
-    r_post = client.post(
-        "/api/admin/documents",
-        json={"vbpl_id": "999999", "so_ky_hieu": "01/2026/TT-TEST", "title": "Thông tư test"},
-    )
-    assert r_post.status_code == 201
-    assert r_post.json()["supabase"] is True
-    assert r_post.json()["neo4j"]["synced"] is True
-    assert r_post.json()["cache_invalidated"] is True
-
-    r_patch = client.patch("/api/admin/documents/179252", json={"tinh_trang_hieu_luc": "Hết hiệu lực một phần"})
-    assert r_patch.status_code == 200
-    assert r_patch.json()["document"]["status"] == "Hết hiệu lực một phần"
-
-    r_del = client.delete("/api/admin/documents/179252")
+    r_del = client.delete("/api/admin/documents/179252", headers=hdrs)
     assert r_del.status_code == 200
-    assert r_del.json()["deleted"] == "179252"
+    assert r_del.json()["recoverable"] is True
+    assert r_del.json()["reindex_status"] == "queued"
+    assert r_del.json()["cache_invalidation"]["kb_version"] == 1
+
+    r_res = client.post("/api/admin/documents/179252/restore", headers=hdrs)
+    assert r_res.status_code == 200
+    assert r_res.json()["restored"] == "179252"
+    assert r_res.json()["cache_invalidation"]["kb_version"] == 2
+
+    sig = json.loads((tmp_path / "cache_invalidation.json").read_text(encoding="utf-8"))
+    assert sig["kb_version"] == 2

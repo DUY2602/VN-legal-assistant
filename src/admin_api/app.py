@@ -1,19 +1,24 @@
 """FastAPI Admin Backend connected to Supabase + Neo4j (row-level DML only, no ALTER TABLE)."""
 from __future__ import annotations
 
+import hmac
+import json
 import os
-import re
 import unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
+
+CACHE_SIGNAL_PATH = ROOT / "data" / "cache_invalidation.json"
+VERSIONS_DIR = ROOT / "data" / "admin_versions"
 
 
 def fold_vi(text: str) -> str:
@@ -25,6 +30,7 @@ def fold_vi(text: str) -> str:
 
 def map_document_row(row: dict[str, Any]) -> dict[str, Any]:
     """Normalize a vbpl_documents row to the Admin Dashboard contract."""
+    scope = str(row.get("scope_status") or "in_scope")
     return {
         "id": str(row.get("vbpl_id") or ""),
         "docNo": row.get("so_ky_hieu") or "",
@@ -37,8 +43,59 @@ def map_document_row(row: dict[str, Any]) -> dict[str, Any]:
         "issuedDate": row.get("ngay_ban_hanh") or "",
         "effectiveDate": row.get("ngay_co_hieu_luc") or "",
         "sourceUrl": row.get("source_url") or "",
-        "scopeStatus": row.get("scope_status") or "",
+        "scopeStatus": scope,
+        "isDeleted": scope == "removed",
     }
+
+
+def require_admin_token(
+    x_admin_token: Optional[str] = Header(default=None),
+    authorization: Optional[str] = Header(default=None),
+) -> None:
+    """Fail-closed server-side auth for all write endpoints using constant-time comparison."""
+    expected = os.getenv("ADMIN_API_TOKEN", "").strip()
+    if not expected:
+        raise HTTPException(status_code=403, detail="ADMIN_API_TOKEN is not configured (fail-closed)")
+    provided = (x_admin_token or "").strip()
+    if not provided and authorization and authorization.lower().startswith("bearer "):
+        provided = authorization[7:].strip()
+    if not provided or not hmac.compare_digest(provided, expected):
+        raise HTTPException(status_code=401, detail="Invalid or missing admin token")
+
+
+def bump_kb_version(doc_id: str) -> dict[str, Any]:
+    """Atomically increment data/cache_invalidation.json so SlackBot invalidates stale cache."""
+    CACHE_SIGNAL_PATH.parent.mkdir(parents=True, exist_ok=True)
+    cur_ver = 0
+    if CACHE_SIGNAL_PATH.exists():
+        try:
+            cur = json.loads(CACHE_SIGNAL_PATH.read_text(encoding="utf-8"))
+            cur_ver = int(cur.get("kb_version", 0))
+        except Exception:
+            cur_ver = 0
+    payload = {
+        "kb_version": cur_ver + 1,
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "doc_id": str(doc_id),
+    }
+    tmp = CACHE_SIGNAL_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(CACHE_SIGNAL_PATH)
+    return payload
+
+
+def _record_version_snapshot(doc_id: str, action: str, snapshot: dict[str, Any]) -> None:
+    """Append local JSONL version record (no ALTER TABLE)."""
+    VERSIONS_DIR.mkdir(parents=True, exist_ok=True)
+    entry = {
+        "ts": datetime.now(timezone.utc).isoformat(),
+        "action": action,
+        "reindex_status": "queued",
+        "snapshot": snapshot,
+    }
+    path = VERSIONS_DIR / f"{doc_id}.jsonl"
+    with path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
 
 def _get_supabase():
@@ -63,14 +120,14 @@ def _sync_neo4j_node(doc_id: str, doc: Optional[dict[str, Any]], delete: bool = 
             with driver.session() as session:
                 if delete:
                     session.run(
-                        "MATCH (d:LegalDocument {vbpl_id: $vid}) DETACH DELETE d",
+                        "MATCH (d:LegalDocument {vbpl_id: $vid}) SET d.removed = true",
                         vid=doc_id,
                     )
                 else:
                     session.run(
                         "MERGE (d:LegalDocument {vbpl_id: $vid}) "
                         "SET d.so_ky_hieu = $sym, d.title = $title, d.doc_type = $dtype, "
-                        "d.issuing_agency = $agency, d.tinh_trang_hieu_luc = $status",
+                        "d.issuing_agency = $agency, d.tinh_trang_hieu_luc = $status, d.removed = false",
                         vid=doc_id,
                         sym=(doc or {}).get("so_ky_hieu") or "",
                         title=(doc or {}).get("title") or "",
@@ -83,23 +140,15 @@ def _sync_neo4j_node(doc_id: str, doc: Optional[dict[str, Any]], delete: bool = 
         return {"available": False, "synced": False, "reason": str(exc)}
 
 
-def _invalidate_slack_cache() -> bool:
-    """Best-effort SlackBot reply cache clear without altering SlackBot behavior."""
-    try:
-        from src.bot.slack_bot import clear_reply_cache
-        clear_reply_cache()
-        return True
-    except Exception:
-        return False
-
-
 def suggest_documents_from_rows(rows: list[dict[str, Any]], q: str, limit: int = 6) -> list[dict[str, Any]]:
-    """Accent-insensitive prefix/substring typeahead matcher over document rows."""
+    """Accent-insensitive prefix/substring typeahead matcher over active document rows."""
     q_fold = fold_vi(q).strip()
     if not q_fold:
         return []
     scored: list[tuple[int, dict[str, Any]]] = []
     for row in rows:
+        if str(row.get("scope_status") or "in_scope") == "removed":
+            continue
         doc_no = str(row.get("so_ky_hieu") or "")
         title = str(row.get("title") or "")
         dn_fold = fold_vi(doc_no)
@@ -146,7 +195,7 @@ class DocumentUpdate(BaseModel):
 
 
 def create_admin_app() -> FastAPI:
-    app = FastAPI(title="VN Legal Assistant Admin API", version="1.0.0")
+    app = FastAPI(title="VN Legal Assistant Admin API", version="1.1.0")
     app.add_middleware(
         CORSMiddleware,
         allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
@@ -160,7 +209,7 @@ def create_admin_app() -> FastAPI:
         sb = _get_supabase()
         docs = (
             sb.table("vbpl_documents")
-            .select("vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc")
+            .select("vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc,scope_status")
             .execute()
             .data
             or []
@@ -173,8 +222,14 @@ def create_admin_app() -> FastAPI:
         by_type: dict[str, int] = {}
         active = 0
         expired = 0
+        deleted_count = 0
+        active_docs = 0
         missing_ft: list[dict[str, Any]] = []
         for d in docs:
+            if str(d.get("scope_status") or "in_scope") == "removed":
+                deleted_count += 1
+                continue
+            active_docs += 1
             t = d.get("doc_type") or "Khác"
             by_type[t] = by_type.get(t, 0) + 1
             st = str(d.get("tinh_trang_hieu_luc") or "").lower()
@@ -185,10 +240,11 @@ def create_admin_app() -> FastAPI:
             if str(d.get("vbpl_id")) not in ft_ids:
                 missing_ft.append(map_document_row(d))
         return {
-            "total": len(docs),
+            "total": active_docs,
             "active": active,
             "expired": expired,
-            "unknown": len(docs) - active - expired,
+            "unknown": active_docs - active - expired,
+            "deletedCount": deleted_count,
             "byType": by_type,
             "missingFullTextCount": len(missing_ft),
             "errorFiles": missing_ft[:50],
@@ -201,7 +257,7 @@ def create_admin_app() -> FastAPI:
         sb = _get_supabase()
         rows = (
             sb.table("vbpl_documents")
-            .select("vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc")
+            .select("vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc,scope_status")
             .execute()
             .data
             or []
@@ -214,6 +270,7 @@ def create_admin_app() -> FastAPI:
         type: str = "",
         status: str = "",
         agency: str = "",
+        include_deleted: bool = False,
         page: int = Query(1, ge=1),
         page_size: int = Query(25, ge=1, le=100),
     ) -> dict[str, Any]:
@@ -231,6 +288,8 @@ def create_admin_app() -> FastAPI:
         af = agency.strip().lower()
         filtered = []
         for r in rows:
+            if not include_deleted and str(r.get("scope_status") or "in_scope") == "removed":
+                continue
             if tf and tf != "all" and str(r.get("doc_type") or "").lower() != tf:
                 continue
             if sf and sf != "all" and sf not in str(r.get("tinh_trang_hieu_luc") or "").lower():
@@ -298,17 +357,25 @@ def create_admin_app() -> FastAPI:
         except Exception as exc:
             return {"available": False, "nodes": [], "edges": [], "reason": str(exc)}
 
-    @app.post("/api/admin/documents", status_code=201)
+    @app.post("/api/admin/documents", status_code=201, dependencies=[Depends(require_admin_token)])
     def create_document(payload: DocumentCreate) -> dict[str, Any]:
         sb = _get_supabase()
         data = {k: v for k, v in payload.model_dump().items() if v is not None}
+        data["scope_status"] = "in_scope"
         res = sb.table("vbpl_documents").insert(data).execute()
         row = res.data[0] if res.data else data
+        _record_version_snapshot(payload.vbpl_id, "create", row)
         neo = _sync_neo4j_node(payload.vbpl_id, row, delete=False)
-        cache_ok = _invalidate_slack_cache()
-        return {"document": map_document_row(row), "supabase": True, "neo4j": neo, "cache_invalidated": cache_ok}
+        sig = bump_kb_version(payload.vbpl_id)
+        return {
+            "document": map_document_row(row),
+            "supabase": True,
+            "neo4j": neo,
+            "reindex_status": "queued",
+            "cache_invalidation": sig,
+        }
 
-    @app.patch("/api/admin/documents/{doc_id}")
+    @app.patch("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
     def update_document(doc_id: str, payload: DocumentUpdate) -> dict[str, Any]:
         sb = _get_supabase()
         updates = {k: v for k, v in payload.model_dump().items() if v is not None}
@@ -318,19 +385,55 @@ def create_admin_app() -> FastAPI:
         if not res.data:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
         row = res.data[0]
+        _record_version_snapshot(doc_id, "update", row)
         neo = _sync_neo4j_node(doc_id, row, delete=False)
-        cache_ok = _invalidate_slack_cache()
-        return {"document": map_document_row(row), "supabase": True, "neo4j": neo, "cache_invalidated": cache_ok}
+        sig = bump_kb_version(doc_id)
+        return {
+            "document": map_document_row(row),
+            "supabase": True,
+            "neo4j": neo,
+            "reindex_status": "queued",
+            "cache_invalidation": sig,
+        }
 
-    @app.delete("/api/admin/documents/{doc_id}")
-    def delete_document(doc_id: str) -> dict[str, Any]:
+    @app.delete("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
+    def soft_delete_document(doc_id: str) -> dict[str, Any]:
+        """Soft-delete via scope_status='removed' (never hard-deletes rows or alters schema)."""
         sb = _get_supabase()
-        res = sb.table("vbpl_documents").delete().eq("vbpl_id", doc_id).execute()
+        res = sb.table("vbpl_documents").update({"scope_status": "removed"}).eq("vbpl_id", doc_id).execute()
         if not res.data:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
+        _record_version_snapshot(doc_id, "soft_delete", res.data[0])
         neo = _sync_neo4j_node(doc_id, None, delete=True)
-        cache_ok = _invalidate_slack_cache()
-        return {"deleted": doc_id, "supabase": True, "neo4j": neo, "cache_invalidated": cache_ok}
+        sig = bump_kb_version(doc_id)
+        return {
+            "deleted": doc_id,
+            "recoverable": True,
+            "supabase": True,
+            "neo4j": neo,
+            "reindex_status": "queued",
+            "cache_invalidation": sig,
+        }
+
+    @app.post("/api/admin/documents/{doc_id}/restore", dependencies=[Depends(require_admin_token)])
+    def restore_document(doc_id: str) -> dict[str, Any]:
+        """Restore a soft-deleted document (scope_status='in_scope') and re-sync Neo4j."""
+        sb = _get_supabase()
+        res = sb.table("vbpl_documents").update({"scope_status": "in_scope"}).eq("vbpl_id", doc_id).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
+        row = res.data[0]
+        _record_version_snapshot(doc_id, "restore", row)
+        neo = _sync_neo4j_node(doc_id, row, delete=False)
+        sig = bump_kb_version(doc_id)
+        return {
+            "restored": doc_id,
+            "document": map_document_row(row),
+            "supabase": True,
+            "neo4j": neo,
+            "reindex_status": "queued",
+            "cache_invalidation": sig,
+        }
 
     return app
 

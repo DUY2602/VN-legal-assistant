@@ -11,10 +11,14 @@ async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOU
   if (signal) {
     signal.addEventListener('abort', () => controller.abort(), { once: true })
   }
+  const token = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem('admin_api_token') : ''
+  const headers = {}
+  if (body) headers['Content-Type'] = 'application/json'
+  if (token) headers['X-Admin-Token'] = token
   try {
     const res = await fetch(path, {
       method,
-      headers: body ? { 'Content-Type': 'application/json' } : undefined,
+      headers: Object.keys(headers).length ? headers : undefined,
       body: body ? JSON.stringify(body) : undefined,
       signal: controller.signal,
     })
@@ -67,4 +71,8 @@ export function updateDocument(id, payload, opts) {
 
 export function deleteDocument(id, opts) {
   return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}
+
+export function restoreDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/restore`, { ...opts, method: 'POST' })
 }
