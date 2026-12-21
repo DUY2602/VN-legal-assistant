@@ -268,7 +268,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       />
                     </div>
                     <p className="text-[11px] text-slate-500">
-                      {filteredEdges.length} chi tiết quan hệ · {allGroups.length} văn bản liên quan (bấm nhóm để mở rộng)
+                      {filteredEdges.length} văn bản quan hệ · {allGroups.length} văn bản liên quan (bấm nhóm để mở rộng)
                     </p>
                     {pageGroups.map(([targetId, edges]) => {
                       const target = (graph.nodes || []).find((n) => n.id === targetId) || {};
@@ -298,7 +298,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                               </div>
                             </div>
                             <span className="shrink-0 rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-semibold text-indigo-800">
-                              {edges.length} chi tiết
+                              {edges.length} văn bản
                             </span>
                           </button>
                           {isOpen && (
