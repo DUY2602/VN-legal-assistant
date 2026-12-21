@@ -136,7 +136,7 @@ def _get_neo4j_driver() -> Any:
 
 
 def _query_neo4j_relation_counts(doc_ids: list[str]) -> dict[str, int]:
-    """Count distinct 1-hop relations per vbpl_id in Neo4j."""
+    """Count distinct 1-hop Document RELATES_TO edges per vbpl_id in Neo4j."""
     if not doc_ids:
         return {}
     _uri, _user, _pwd, database = _get_neo4j_config()
@@ -144,7 +144,7 @@ def _query_neo4j_relation_counts(doc_ids: list[str]) -> dict[str, int]:
     with driver.session(database=database) as session:
         recs = list(
             session.run(
-                "MATCH (d:LegalDocument)-[r]-(n) "
+                "MATCH (d:Document)-[r:RELATES_TO]-(n:Document) "
                 "WHERE d.vbpl_id IN $ids "
                 "RETURN d.vbpl_id AS vid, count(DISTINCT r) AS cnt",
                 ids=doc_ids,
@@ -182,14 +182,15 @@ def _get_relation_counts(sb: Any, doc_ids: list[str]) -> tuple[dict[str, int], s
 
 
 def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
-    """Query 1-hop relations from Neo4j using the shared driver and configured database."""
+    """Query 1-hop Document relations from Neo4j using the shared driver and configured database."""
     _uri, _user, _pwd, database = _get_neo4j_config()
     driver = _get_neo4j_driver()
     with driver.session(database=database) as session:
         recs = list(
             session.run(
-                "MATCH (d:LegalDocument {vbpl_id: $vid})-[r]-(n) "
-                "RETURN d.vbpl_id AS src, type(r) AS rel, n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 30",
+                "MATCH (d:Document {vbpl_id: $vid})-[r:RELATES_TO]-(n:Document) "
+                "RETURN d.vbpl_id AS src, coalesce(r.relation_type, type(r)) AS rel, "
+                "n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 30",
                 vid=doc_id,
             )
         )
@@ -263,12 +264,12 @@ def _sync_neo4j_node(doc_id: str, doc: Optional[dict[str, Any]], delete: bool = 
         with driver.session(database=database) as session:
                 if delete:
                     session.run(
-                        "MATCH (d:LegalDocument {vbpl_id: $vid}) SET d.removed = true",
+                        "MATCH (d:Document {vbpl_id: $vid}) SET d.removed = true",
                         vid=doc_id,
                     )
                 else:
                     session.run(
-                        "MERGE (d:LegalDocument {vbpl_id: $vid}) "
+                        "MERGE (d:Document {vbpl_id: $vid}) "
                         "SET d.so_ky_hieu = $sym, d.title = $title, d.doc_type = $dtype, "
                         "d.issuing_agency = $agency, d.tinh_trang_hieu_luc = $status, d.removed = false",
                         vid=doc_id,
