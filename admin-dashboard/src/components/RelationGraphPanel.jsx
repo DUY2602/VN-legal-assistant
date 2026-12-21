@@ -89,11 +89,23 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
                   const rx = 180 + Math.cos(angle) * 120;
                   const ry = 110 + Math.sin(angle) * 76;
+                  const cx = (180 + rx) / 2 - Math.sin(angle) * 18;
+                  const cy = (110 + ry) / 2 + Math.cos(angle) * 18;
+                  const lx = (180 + 2 * cx + rx) / 4;
+                  const ly = (110 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
-                      <line x1="180" y1="110" x2={rx} y2={ry} stroke={isHl ? '#4338ca' : '#94a3b8'} strokeWidth={isHl ? 2.5 : 1.5} />
+                      <path
+                        d={`M 180 110 Q ${cx} ${cy} ${rx} ${ry}`}
+                        fill="none"
+                        stroke={isHl ? '#4338ca' : '#94a3b8'}
+                        strokeWidth={isHl ? 2.5 : 1.5}
+                      />
+                      <text x={lx} y={ly - 3} textAnchor="middle" fill="#64748b" fontSize="6.5" fontWeight="600">
+                        {edge.type}
+                      </text>
                       <g
                         className="cursor-pointer"
                         onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}

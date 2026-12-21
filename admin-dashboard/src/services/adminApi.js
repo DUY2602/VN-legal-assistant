@@ -41,12 +41,14 @@ export function suggestDocuments(q, limit = 6, opts) {
   return apiFetch(`/api/admin/documents/suggest?${params}`, opts)
 }
 
-export function fetchDocuments({ q = '', type = '', status = '', agency = '', page = 1, page_size = 25 } = {}, opts) {
+export function fetchDocuments({ q = '', type = '', status = '', agency = '', include_deleted = false, has_relations = false, page = 1, page_size = 25 } = {}, opts) {
   const params = new URLSearchParams({
     q,
     type,
     status,
     agency,
+    include_deleted: String(Boolean(include_deleted)),
+    has_relations: String(Boolean(has_relations)),
     page: String(page),
     page_size: String(page_size),
   })
