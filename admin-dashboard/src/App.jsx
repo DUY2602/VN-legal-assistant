@@ -2,7 +2,7 @@ import { useState, useCallback, useEffect, useRef } from 'react';
 import { Menu, AlertCircle, Loader2, RefreshCw } from 'lucide-react';
 import Sidebar from './components/Sidebar';
 import OverviewPage from './components/OverviewPage';
-import LawsPage from './components/LawsPage';
+import LawsPageLive from './components/LawsPageLive';
 import PoliciesPage from './components/PoliciesPage';
 import ErrorDocsPage from './components/ErrorDocsPage';
 import EmployeesPage from './components/EmployeesPage';
@@ -165,7 +165,10 @@ export default function App() {
               />
             )}
             {activeTab === 'laws' && (
-              <LawsPage laws={laws} setLaws={setLaws} onNotify={notify} />
+              <LawsPageLive
+                typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
+                onNotify={notify}
+              />
             )}
             {activeTab === 'policies' && (
               <PoliciesPage

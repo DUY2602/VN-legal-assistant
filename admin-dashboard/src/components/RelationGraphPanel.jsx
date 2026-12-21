@@ -1,0 +1,99 @@
+import { useEffect, useState } from 'react';
+import { GitFork, AlertCircle, Loader2 } from 'lucide-react';
+import { fetchDocumentGraph } from '../services/adminApi';
+
+export default function RelationGraphPanel({ selectedDoc, hoveredId }) {
+  const [graph, setGraph] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    if (!selectedDoc?.id) {
+      setGraph(null);
+      return;
+    }
+    let cancelled = false;
+    setLoading(true);
+    fetchDocumentGraph(selectedDoc.id)
+      .then((res) => {
+        if (!cancelled) setGraph(res);
+      })
+      .catch((err) => {
+        if (!cancelled) setGraph({ available: false, nodes: [], edges: [], reason: err.message });
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedDoc?.id]);
+
+  if (!selectedDoc) {
+    return (
+      <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center">
+        <GitFork className="h-8 w-8 text-slate-300" />
+        <p className="mt-2 text-sm font-medium text-slate-700">Chọn một văn bản để xem quan hệ 1 bước</p>
+        <p className="mt-1 text-xs text-slate-500">Bấm &quot;Xem quan hệ&quot; trên bất kỳ thẻ văn bản nào.</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <p className="text-xs font-medium text-slate-500">Đồ thị quan hệ 1 bước (Neo4j)</p>
+          <h3 className="text-sm font-bold text-indigo-900">{selectedDoc.docNo}</h3>
+        </div>
+        <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
+          {selectedDoc.type}
+        </span>
+      </div>
+
+      {loading && (
+        <div className="flex items-center gap-2 py-8 text-xs text-slate-500">
+          <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
+          Đang tải quan hệ từ Neo4j...
+        </div>
+      )}
+
+      {!loading && graph && !graph.available && (
+        <div className="mt-4 flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs text-amber-800">
+          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+          <span>Không kết nối được đồ thị Neo4j ({graph.reason || 'offline'}). Trang danh sách vẫn hoạt động bình thường.</span>
+        </div>
+      )}
+
+      {!loading && graph?.available && (
+        <div className="mt-4 space-y-2">
+          {(graph.edges || []).length === 0 ? (
+            <p className="py-6 text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
+          ) : (
+            graph.edges.map((edge, idx) => {
+              const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
+              const isHighlighted = hoveredId && hoveredId === edge.target;
+              return (
+                <div
+                  key={`${edge.target}-${edge.type}-${idx}`}
+                  className={`flex items-center justify-between gap-3 rounded-lg border px-3 py-2 text-xs transition-colors ${
+                    isHighlighted
+                      ? 'border-indigo-400 bg-indigo-50 ring-1 ring-indigo-300'
+                      : 'border-slate-100 bg-slate-50'
+                  }`}
+                >
+                  <div className="min-w-0">
+                    <p className="font-semibold text-slate-900">{target.docNo || edge.target}</p>
+                    <p className="truncate text-slate-500">{target.title || ''}</p>
+                  </div>
+                  <span className="shrink-0 rounded bg-white px-2 py-0.5 font-mono text-[10px] font-semibold text-indigo-700">
+                    {edge.type}
+                  </span>
+                </div>
+              );
+            })
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
