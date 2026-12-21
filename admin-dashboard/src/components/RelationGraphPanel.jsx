@@ -35,16 +35,22 @@ function groupEdgesByTarget(edges = []) {
   const map = new Map();
   for (const e of edges) {
     if (!e?.target) continue;
-    const prev = map.get(e.target) || { target: e.target, labels: new Set(), count: 0 };
-    prev.labels.add(formatRelVi(e.type));
+    const prev = map.get(e.target) || { target: e.target, counts: new Map(), count: 0 };
+    const lbl = formatRelVi(e.type);
+    prev.counts.set(lbl, (prev.counts.get(lbl) || 0) + 1);
     prev.count += 1;
     map.set(e.target, prev);
   }
-  return Array.from(map.values()).map((g) => ({
-    target: g.target,
-    label: Array.from(g.labels).join(', '),
-    count: g.count,
-  }));
+  return Array.from(map.values()).map((g) => {
+    const entries = Array.from(g.counts.entries());
+    const label =
+      entries.length === 1
+        ? g.count > 1
+          ? `${entries[0][0]}: ${g.count} chi tiết`
+          : entries[0][0]
+        : entries.map(([k, v]) => `${k}: ${v}`).join(' · ');
+    return { target: g.target, label, count: g.count };
+  });
 }
 
 export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc }) {
@@ -165,7 +171,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   const ly = (124 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
-                  const label = edge.count > 1 ? `${edge.count} chi tiết` : edge.label;
+                  const label = edge.label;
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
                       <path
