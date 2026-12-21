@@ -14,6 +14,8 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
   const [type, setType] = useState('');
   const [includeDeleted, setIncludeDeleted] = useState(false);
   const [hasRelationsOnly, setHasRelationsOnly] = useState(false);
+  const [page, setPage] = useState(1);
+  const PAGE_SIZE = 25;
   const [viewMode, setViewMode] = useState('list');
 
   const [items, setItems] = useState([]);
@@ -37,8 +39,8 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
         type,
         include_deleted: includeDeleted,
         has_relations: hasRelationsOnly,
-        page: 1,
-        page_size: 50,
+        page,
+        page_size: PAGE_SIZE,
       });
       setItems(res.items || []);
       setTotal(res.total ?? 0);
@@ -49,6 +51,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
     } finally {
       setLoading(false);
     }
+  }, [query, status, type, includeDeleted, hasRelationsOnly, page]);
+
+  useEffect(() => {
+    setPage(1);
   }, [query, status, type, includeDeleted, hasRelationsOnly]);
 
   useEffect(() => {
@@ -286,6 +292,32 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
           </div>
         )}
       </div>
+
+      {!loading && total > PAGE_SIZE && (
+        <div className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs text-slate-600">
+          <span className="tabular-nums">
+            Trang <strong>{page}</strong> / <strong>{Math.max(1, Math.ceil(total / PAGE_SIZE))}</strong> · Tổng <strong>{total}</strong> văn bản
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled={page <= 1}
+              onClick={() => setPage((p) => Math.max(1, p - 1))}
+              className="rounded-lg border border-slate-200 px-3 py-1 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Trước
+            </button>
+            <button
+              type="button"
+              disabled={page >= Math.ceil(total / PAGE_SIZE)}
+              onClick={() => setPage((p) => p + 1)}
+              className="rounded-lg border border-slate-200 px-3 py-1 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Sau
+            </button>
+          </div>
+        </div>
+      )}
 
       <DocumentFormModal
         open={modalOpen}

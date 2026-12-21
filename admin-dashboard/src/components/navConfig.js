@@ -55,9 +55,9 @@ export function isNavCollapsed(scrollY) {
 }
 
 export const SHARED_DOC_STYLES = {
-  navTrack: 'relative flex min-w-0 flex-nowrap items-center gap-1 overflow-x-auto no-scrollbar sm:gap-2',
+  navTrack: 'relative flex min-w-0 flex-nowrap items-center gap-0.5 overflow-x-auto no-scrollbar sm:gap-1',
   navItem:
-    'group relative inline-flex shrink-0 flex-col items-center gap-1 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-medium transition-colors duration-200 hover:text-slate-900 active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100 sm:flex-row sm:gap-2 sm:px-3.5 sm:text-sm',
+    'group relative inline-flex shrink-0 flex-col items-center gap-0.5 whitespace-nowrap rounded-lg px-2 py-1.5 text-[11px] font-medium transition-colors duration-200 hover:text-slate-900 active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100 sm:flex-row sm:gap-1.5 sm:px-2.5 sm:text-[13px]',
   underline:
     'pointer-events-none absolute bottom-0 h-0.5 rounded-full bg-indigo-900 transition-all duration-300 ease-out motion-reduce:transition-none',
   card: 'group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400',

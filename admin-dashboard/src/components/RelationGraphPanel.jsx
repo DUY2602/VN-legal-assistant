@@ -73,9 +73,46 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
             </div>
           )}
           {(graph.edges || []).length === 0 ? (
-            <p className="py-6 text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
+            <div className="flex flex-col items-center py-6">
+              <svg viewBox="0 0 260 120" className="h-28 w-full max-w-xs" aria-label="Đồ thị chỉ có một văn bản">
+                <circle cx="130" cy="60" r="24" fill="#312e81" />
+                <text x="130" y="64" textAnchor="middle" fill="#ffffff" fontSize="9" fontWeight="700">
+                  {(selectedDoc.docNo || '').slice(0, 14)}
+                </text>
+              </svg>
+              <p className="text-center text-xs text-slate-500">Chưa có quan hệ 1 bước nào cho văn bản này.</p>
+            </div>
           ) : (
-            graph.edges.map((edge, idx) => {
+            <div className="space-y-3">
+              <svg viewBox="0 0 360 220" className="w-full rounded-lg border border-slate-100 bg-slate-50" aria-label="Sơ đồ nhánh quan hệ 1 bước">
+                {graph.edges.slice(0, 8).map((edge, idx, arr) => {
+                  const angle = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
+                  const rx = 180 + Math.cos(angle) * 120;
+                  const ry = 110 + Math.sin(angle) * 76;
+                  const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
+                  const isHl = hoveredId && hoveredId === edge.target;
+                  return (
+                    <g key={`svg-${edge.target}-${idx}`}>
+                      <line x1="180" y1="110" x2={rx} y2={ry} stroke={isHl ? '#4338ca' : '#94a3b8'} strokeWidth={isHl ? 2.5 : 1.5} />
+                      <g
+                        className="cursor-pointer"
+                        onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
+                      >
+                        <circle cx={rx} cy={ry} r="18" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="1.5" />
+                        <text x={rx} y={ry + 3} textAnchor="middle" fill={isHl ? '#ffffff' : '#1e1b4b'} fontSize="7.5" fontWeight="600">
+                          {(target.docNo || edge.target).slice(0, 10)}
+                        </text>
+                      </g>
+                    </g>
+                  );
+                })}
+                <circle cx="180" cy="110" r="24" fill="#312e81" />
+                <text x="180" y="113" textAnchor="middle" fill="#ffffff" fontSize="8" fontWeight="700">
+                  {(selectedDoc.docNo || '').slice(0, 12)}
+                </text>
+              </svg>
+              <div className="space-y-2">
+                {graph.edges.map((edge, idx) => {
               const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
               const isHighlighted = hoveredId && hoveredId === edge.target;
               return (
@@ -98,7 +135,9 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   </span>
                 </button>
               );
-            })
+            })}
+              </div>
+            </div>
           )}
         </div>
       )}

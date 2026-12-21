@@ -146,7 +146,7 @@ export default function SearchFilterBar({
             }}
             onChange={(e) => onQueryChange(e.target.value)}
             placeholder="Tìm số hiệu hoặc từ khóa (có/không dấu)..."
-            className="w-full rounded-full bg-transparent py-2 pr-24 pl-4 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none"
+            className="w-full rounded-full bg-transparent py-2 pr-28 pl-4 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none"
           />
           {query && (
             <button
@@ -157,7 +157,7 @@ export default function SearchFilterBar({
                 setSugOpen(false);
               }}
               aria-label="Xóa tìm kiếm"
-              className="absolute top-1/2 right-16 -translate-y-1/2 rounded-full p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700"
+              className="absolute top-1/2 right-20 -translate-y-1/2 rounded-full p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700"
             >
               <X className="h-3.5 w-3.5" />
             </button>
@@ -279,7 +279,7 @@ export default function SearchFilterBar({
               }`}
             >
               <GitFork className="h-3.5 w-3.5" />
-              Đồ thị
+              Quan hệ
             </button>
           </div>
         </div>
