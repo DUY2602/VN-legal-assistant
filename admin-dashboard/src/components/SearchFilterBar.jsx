@@ -258,7 +258,7 @@ export default function SearchFilterBar({
 
         <div className="flex items-center justify-between gap-2 lg:justify-end">
           <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-800 tabular-nums">
-            {loading ? '...' : `${totalCount} văn bản`}
+            {loading ? '...' : `Tìm thấy ${totalCount} văn bản`}
           </span>
           <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5">
             <button
