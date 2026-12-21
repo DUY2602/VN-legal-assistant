@@ -165,7 +165,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                   const ly = (124 + 2 * cy + ry) / 4;
                   const target = (graph.nodes || []).find((n) => n.id === edge.target) || {};
                   const isHl = hoveredId && hoveredId === edge.target;
-                  const label = edge.count > 1 ? `${edge.label} (×${edge.count})` : edge.label;
+                  const label = edge.count > 1 ? `${edge.count} chi tiết` : edge.label;
                   return (
                     <g key={`svg-${edge.target}-${idx}`}>
                       <path
@@ -190,7 +190,13 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       </text>
                       <g
                         className="cursor-pointer"
-                        onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
+                        onClick={() => {
+                          if ((graph.edges || []).length > 8) {
+                            setExpandedGroups((prev) => ({ ...prev, [edge.target]: true }));
+                          } else {
+                            onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' });
+                          }
+                        }}
                       >
                         <title>{target.docNo || edge.target}{target.title ? ` — ${target.title}` : ''} ({label})</title>
                         <circle cx={rx} cy={ry} r="10" fill={isHl ? '#4f46e5' : '#ffffff'} stroke="#6366f1" strokeWidth="2" />

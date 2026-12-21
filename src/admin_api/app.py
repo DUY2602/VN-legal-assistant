@@ -190,7 +190,7 @@ def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
             session.run(
                 "MATCH (d:Document {vbpl_id: $vid})-[r:RELATES_TO]-(n:Document) "
                 "RETURN d.vbpl_id AS src, coalesce(r.relation_type, type(r)) AS rel, "
-                "n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 30",
+                "n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 500",
                 vid=doc_id,
             )
         )
