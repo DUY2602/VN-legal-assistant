@@ -187,8 +187,6 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                     return (
                     <g
                       key={`br-${br.label}`}
-                      className="transition-opacity duration-200 motion-reduce:transition-none"
-                      style={{ opacity: brDim ? 0.25 : 1 }}
                     >
                       <path
                         d={`M 92 ${rootY} C 145 ${rootY}, 145 ${br.y}, 196 ${br.y}`}
@@ -207,8 +205,6 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                         return (
                           <g
                             key={`lf-${br.label}-${lf.target}`}
-                            className="transition-opacity duration-200 motion-reduce:transition-none"
-                            style={{ opacity: lfDim ? 0.25 : 1 }}
                           >
                             <path
                               d={`M 268 ${br.y} C 304 ${br.y}, 304 ${lf.y}, 334 ${lf.y}`}
