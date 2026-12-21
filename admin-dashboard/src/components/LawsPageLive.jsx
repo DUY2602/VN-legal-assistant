@@ -169,7 +169,13 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
       )}
 
       <div className={viewMode === 'graph' ? 'grid grid-cols-1 gap-4 lg:grid-cols-2' : ''}>
-        <div className="space-y-2.5">
+        <div
+          className={
+            viewMode === 'graph'
+              ? 'space-y-2.5 lg:max-h-[calc(100vh-14rem)] lg:overflow-y-auto lg:overscroll-contain lg:pr-1'
+              : 'space-y-2.5'
+          }
+        >
           {loading && (
             <div className="space-y-2.5">
               {[1, 2, 3].map((k) => (
@@ -298,7 +304,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
         </div>
 
         {viewMode === 'graph' && (
-          <div className="lg:sticky lg:top-36 lg:self-start">
+          <div className="lg:sticky lg:top-36 lg:max-h-[calc(100vh-14rem)] lg:self-start lg:overflow-y-auto lg:overscroll-contain">
             <RelationGraphPanel
               selectedDoc={selectedDoc}
               hoveredId={hoveredId}
