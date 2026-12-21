@@ -283,7 +283,20 @@ def _format_timing_log(
 
 CACHE_TTL_S = float(os.getenv("CACHE_TTL_S", "3600"))
 CACHE_MAX_SIZE = 128
+CACHE_SIGNAL_PATH = ROOT / "data" / "cache_invalidation.json"
+_LAST_KB_VERSION = 0
 _REPLY_CACHE: OrderedDict[tuple[str, str, str], tuple[float, list[str]]] = OrderedDict()
+
+
+def get_kb_version() -> int:
+    """Read cross-process kb_version bumped by Admin API (returns 0 if absent/unreadable)."""
+    if not CACHE_SIGNAL_PATH.exists():
+        return 0
+    try:
+        import json as _json
+        return int(_json.loads(CACHE_SIGNAL_PATH.read_text(encoding="utf-8")).get("kb_version", 0))
+    except Exception:
+        return 0
 
 
 def clear_reply_cache() -> None:
@@ -299,6 +312,12 @@ def _make_cache_key(text: str, scope: str = "default") -> tuple[str, str, str]:
 
 
 def _get_cached_parts(key: tuple[str, str, str]) -> list[str] | None:
+    global _LAST_KB_VERSION
+    cur_ver = get_kb_version()
+    if cur_ver != _LAST_KB_VERSION:
+        _LAST_KB_VERSION = cur_ver
+        _REPLY_CACHE.clear()
+        return None
     entry = _REPLY_CACHE.get(key)
     if entry is None:
         return None

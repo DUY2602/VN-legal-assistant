@@ -151,3 +151,45 @@ def test_admin_soft_delete_restore_and_kb_version(monkeypatch, tmp_path: Path) -
 
     sig = json.loads((tmp_path / "cache_invalidation.json").read_text(encoding="utf-8"))
     assert sig["kb_version"] == 2
+
+
+def test_slack_cache_bypasses_and_clears_on_kb_version_change(monkeypatch, tmp_path: Path) -> None:
+    import src.bot.slack_bot as sb
+
+    sig_path = tmp_path / "cache_invalidation.json"
+    sig_path.write_text(json.dumps({"kb_version": 1}), encoding="utf-8")
+    monkeypatch.setattr(sb, "CACHE_SIGNAL_PATH", sig_path)
+    monkeypatch.setattr(sb, "_LAST_KB_VERSION", 1)
+    sb.clear_reply_cache()
+    key = sb._make_cache_key("quyền tác giả")
+    sb._set_cached_parts(key, ["cũ"])
+    assert sb._get_cached_parts(key) == ["cũ"]
+
+    # Admin API bumps kb_version in another process
+    sig_path.write_text(json.dumps({"kb_version": 2}), encoding="utf-8")
+    assert sb._get_cached_parts(key) is None
+
+
+def test_reindex_worker_completed_and_failed_states(tmp_path: Path) -> None:
+    from src.admin_api.reindex_worker import enqueue_reindex_job, get_reindex_job, process_reindex_job
+
+    jp = tmp_path / "jobs.json"
+    q = enqueue_reindex_job("179252", path=jp)
+    assert q["status"] == "queued"
+
+    ok = process_reindex_job(
+        "179252",
+        "Nội dung mẫu Điều 1.",
+        embed_fn=lambda chunks: [[0.1, 0.2] for _ in chunks],
+        path=jp,
+    )
+    assert ok["status"] == "completed"
+    assert ok["chunks"] == 1
+    assert get_reindex_job("179252", path=jp)["status"] == "completed"
+
+    def _boom(chunks: list[str]) -> list[list[float]]:
+        raise RuntimeError("embed service down")
+
+    bad = process_reindex_job("187276", "Nội dung lỗi.", embed_fn=_boom, path=jp)
+    assert bad["status"] == "failed"
+    assert "embed service down" in (bad["error"] or "")
