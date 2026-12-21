@@ -1,0 +1,70 @@
+/**
+ * Admin Dashboard API service wrapping FastAPI /api/admin/* endpoints.
+ * No Supabase or Neo4j secrets ever live in the frontend.
+ */
+
+const DEFAULT_TIMEOUT_MS = 15000
+
+async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOUT_MS, signal } = {}) {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  if (signal) {
+    signal.addEventListener('abort', () => controller.abort(), { once: true })
+  }
+  try {
+    const res = await fetch(path, {
+      method,
+      headers: body ? { 'Content-Type': 'application/json' } : undefined,
+      body: body ? JSON.stringify(body) : undefined,
+      signal: controller.signal,
+    })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok) {
+      throw new Error(data.detail || `API error ${res.status}`)
+    }
+    return data
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+export function fetchOverview(opts) {
+  return apiFetch('/api/admin/overview', opts)
+}
+
+export function suggestDocuments(q, limit = 6, opts) {
+  const params = new URLSearchParams({ q: q || '', limit: String(limit) })
+  return apiFetch(`/api/admin/documents/suggest?${params}`, opts)
+}
+
+export function fetchDocuments({ q = '', type = '', status = '', agency = '', page = 1, page_size = 25 } = {}, opts) {
+  const params = new URLSearchParams({
+    q,
+    type,
+    status,
+    agency,
+    page: String(page),
+    page_size: String(page_size),
+  })
+  return apiFetch(`/api/admin/documents?${params}`, opts)
+}
+
+export function fetchDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, opts)
+}
+
+export function fetchDocumentGraph(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/graph`, opts)
+}
+
+export function createDocument(payload, opts) {
+  return apiFetch('/api/admin/documents', { ...opts, method: 'POST', body: payload })
+}
+
+export function updateDocument(id, payload, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, { ...opts, method: 'PATCH', body: payload })
+}
+
+export function deleteDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}
