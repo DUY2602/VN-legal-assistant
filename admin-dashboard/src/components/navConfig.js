@@ -33,7 +33,7 @@ export const SEARCH_CONFIG_BY_TAB = {
   policies: {
     mode: 'policies',
     connected: false,
-    placeholder: 'Tìm mã hoặc tiêu đề chính sách (dữ liệu mẫu)...',
+    placeholder: 'Tìm mã POL hoặc tên chính sách...',
     filters: ['category', 'status'],
     notice: 'Chưa kết nối dữ liệu thật — đang hiển thị dữ liệu mẫu cục bộ.',
   },

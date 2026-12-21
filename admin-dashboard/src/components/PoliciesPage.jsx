@@ -165,99 +165,89 @@ export default function PoliciesPage({ policies, setPolicies, onNotify }) {
         </button>
       </div>
 
-      {/* Table */}
-      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm">
-            <thead className="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-600">
-              <tr>
-                <th className="px-4 py-3">Mã</th>
-                <th className="px-4 py-3">Tên chính sách</th>
-                <th className="px-4 py-3">Danh mục</th>
-                <th className="px-4 py-3">Phiên bản</th>
-                <th className="px-4 py-3">Ngày hiệu lực</th>
-                <th className="px-4 py-3">Trạng thái</th>
-                <th className="px-4 py-3 text-right">Thao tác</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {paginated.length === 0 ? (
-                <tr>
-                  <td colSpan={7} className="px-4 py-10 text-center text-sm text-slate-500">
-                    Không tìm thấy chính sách nào phù hợp.
-                  </td>
-                </tr>
-              ) : (
-                paginated.map((item) => (
-                  <tr key={item.id} className="hover:bg-slate-50/70">
-                    <td className="px-4 py-3 font-semibold whitespace-nowrap text-indigo-900 tabular-nums">
-                      {item.code}
-                    </td>
-                    <td className="max-w-md px-4 py-3">
-                      <p className="line-clamp-2 font-medium text-slate-900">
-                        {item.title}
-                      </p>
-                      <p className="mt-0.5 text-xs text-slate-500">
-                        Phạm vi: {item.jurisdiction}
-                      </p>
-                    </td>
-                    <td className="px-4 py-3 whitespace-nowrap text-slate-600">
+      {/* Synchronized Card List */}
+      <div className="space-y-2.5">
+        {paginated.length === 0 ? (
+          <div className="rounded-xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center text-sm text-slate-500">
+            Không tìm thấy chính sách nào phù hợp.
+          </div>
+        ) : (
+          paginated.map((item) => (
+            <div
+              key={item.id}
+              tabIndex={0}
+              onClick={() => openView(item)}
+              className="group cursor-pointer rounded-xl border border-slate-200 bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+            >
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-sm font-bold text-indigo-900 tabular-nums">{item.code}</span>
+                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
                       {item.category}
-                    </td>
-                    <td className="px-4 py-3 whitespace-nowrap text-slate-600 tabular-nums">
+                    </span>
+                    <span
+                      className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                        POLICY_STATUS_STYLE[item.status] || POLICY_STATUS_STYLE.Draft
+                      }`}
+                    >
+                      {item.status}
+                    </span>
+                    <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-500 tabular-nums">
                       v{item.version}
-                    </td>
-                    <td className="px-4 py-3 whitespace-nowrap text-slate-600 tabular-nums">
-                      {item.effectiveDate}
-                    </td>
-                    <td className="px-4 py-3 whitespace-nowrap">
-                      <span
-                        className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium ${
-                          POLICY_STATUS_STYLE[item.status] || POLICY_STATUS_STYLE.Draft
-                        }`}
-                      >
-                        {item.status}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 text-right whitespace-nowrap">
-                      <div className="inline-flex items-center gap-1">
-                        <button
-                          type="button"
-                          onClick={() => openView(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-indigo-700"
-                          title="Xem chi tiết"
-                        >
-                          <Eye className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => openEdit(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-indigo-700"
-                          title="Chỉnh sửa"
-                        >
-                          <Pencil className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => openDelete(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-600"
-                          title="Xóa"
-                        >
-                          <Trash2 className="h-4 w-4" />
-                        </button>
-                      </div>
-                    </td>
-                  </tr>
-                ))
-              )}
-            </tbody>
-          </table>
-        </div>
+                    </span>
+                  </div>
+                  <p className="mt-1 line-clamp-2 text-xs text-slate-700">{item.title}</p>
+                  <p className="mt-1 text-[11px] text-slate-400 tabular-nums">
+                    Phạm vi: {item.jurisdiction} · Hiệu lực: {item.effectiveDate}
+                  </p>
+                </div>
 
-        {/* Pagination */}
-        <div className="flex items-center justify-between border-t border-slate-200 bg-slate-50/60 px-4 py-3 text-xs text-slate-600">
-          <span className="tabular-nums">
-            Hiển thị {filtered.length === 0 ? 0 : (safePage - 1) * PAGE_SIZE + 1}–
+                <div className="flex shrink-0 items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100">
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      openView(item);
+                    }}
+                    className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                    title="Xem chi tiết"
+                  >
+                    <Eye className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      openEdit(item);
+                    }}
+                    className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                    title="Chỉnh sửa"
+                  >
+                    <Pencil className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      openDelete(item);
+                    }}
+                    className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
+                    title="Xóa"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          ))
+        )}
+      </div>
+
+      {/* Pagination */}
+      <div className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs text-slate-600">
+        <span className="tabular-nums">
+          Hiển thị {filtered.length === 0 ? 0 : (safePage - 1) * PAGE_SIZE + 1}–
             {Math.min(safePage * PAGE_SIZE, filtered.length)} trên tổng{' '}
             <strong className="text-slate-900">{filtered.length}</strong> chính sách
           </span>
@@ -284,7 +274,6 @@ export default function PoliciesPage({ policies, setPolicies, onNotify }) {
               <ChevronRight className="h-3.5 w-3.5" />
             </button>
           </div>
-        </div>
       </div>
 
       {/* Add / Edit Modal */}
