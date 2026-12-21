@@ -190,6 +190,7 @@ def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
             session.run(
                 "MATCH (d:Document {vbpl_id: $vid})-[r:RELATES_TO]-(n:Document) "
                 "RETURN d.vbpl_id AS src, coalesce(r.relation_type, type(r)) AS rel, "
+                "r.evidence_text AS evidence, "
                 "n.vbpl_id AS dst, n.so_ky_hieu AS dst_sym, n.title AS dst_title LIMIT 500",
                 vid=doc_id,
             )
@@ -200,7 +201,8 @@ def _query_neo4j_graph(doc_id: str) -> dict[str, Any]:
         dst = str(rec["dst"] or "")
         if dst:
             nodes[dst] = {"id": dst, "docNo": rec["dst_sym"] or "", "title": rec["dst_title"] or ""}
-            edges.append({"source": doc_id, "target": dst, "type": rec["rel"]})
+            ev = " ".join(str(rec.get("evidence") or "").split())[:220]
+            edges.append({"source": doc_id, "target": dst, "type": rec["rel"], "evidence": ev})
     return {"nodes": list(nodes.values()), "edges": edges}
 
 

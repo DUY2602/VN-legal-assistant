@@ -304,8 +304,13 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                                   onClick={() => onSelectDoc?.({ id: targetId, docNo: target.docNo || targetId, title: target.title || '', type: target.type || '' })}
                                   className="flex w-full items-center justify-between gap-2 px-4 py-1.5 text-left text-[11px] hover:bg-indigo-50"
                                 >
-                                  <span className="text-slate-600">{formatRelVi(edge.type)}</span>
-                                  <span className="font-medium text-indigo-700">Mở văn bản →</span>
+                                  <div className="min-w-0">
+                                    <span className="font-medium text-indigo-800">{formatRelVi(edge.type)}</span>
+                                    <p className="mt-0.5 line-clamp-2 text-[10px] text-slate-500">
+                                      {edge.evidence || 'Chưa xác định điều khoản'}
+                                    </p>
+                                  </div>
+                                  <span className="shrink-0 font-medium text-indigo-700">Mở văn bản →</span>
                                 </button>
                               ))}
                             </div>
@@ -357,7 +362,9 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                     >
                       <div className="min-w-0">
                         <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
-                        <p className="truncate text-slate-500">{target.title || 'Bấm để xem văn bản liên quan'}</p>
+                        <p className="line-clamp-2 text-slate-500">
+                          {edge.evidence || target.title || 'Chưa xác định điều khoản'}
+                        </p>
                       </div>
                       <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
                         {label}
