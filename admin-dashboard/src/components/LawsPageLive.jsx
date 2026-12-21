@@ -5,8 +5,11 @@ import RelationGraphPanel from './RelationGraphPanel';
 import DocumentFormModal from './DocumentFormModal';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
-export default function LawsPageLive({ typeOptions = [], onNotify }) {
-  const [query, setQuery] = useState('');
+export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNotify }) {
+  const [query, setQuery] = useState(initialQuery);
+  useEffect(() => {
+    if (initialQuery) setQuery(initialQuery);
+  }, [initialQuery]);
   const [status, setStatus] = useState('');
   const [type, setType] = useState('');
   const [includeDeleted, setIncludeDeleted] = useState(false);

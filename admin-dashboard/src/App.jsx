@@ -1,6 +1,7 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
-import { Menu, AlertCircle, Loader2, RefreshCw } from 'lucide-react';
-import Sidebar from './components/Sidebar';
+import { AlertCircle, Loader2, Info } from 'lucide-react';
+import TopNavBar from './components/TopNavBar';
+import { getSearchConfigForTab, SHARED_DOC_STYLES } from './components/navConfig';
 import OverviewPage from './components/OverviewPage';
 import LawsPageLive from './components/LawsPageLive';
 import PoliciesPage from './components/PoliciesPage';
@@ -36,7 +37,7 @@ const PAGE_META = {
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('overview');
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const [globalQuery, setGlobalQuery] = useState('');
 
   const [overview, setOverview] = useState(null);
   const [laws, setLaws] = useState([]);
@@ -86,13 +87,14 @@ export default function App() {
   }, [loadLiveData]);
 
   const meta = PAGE_META[activeTab];
+  const searchCfg = getSearchConfigForTab(activeTab);
   const errorCount = overview
     ? (overview.missingFullTextCount || 0) + (overview.expired || 0)
     : 0;
 
   return (
-    <div className="flex min-h-screen bg-slate-50 text-slate-900">
-      <Sidebar
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+      <TopNavBar
         activeTab={activeTab}
         onSelectTab={setActiveTab}
         counts={{
@@ -102,100 +104,85 @@ export default function App() {
           employees: employees.length,
         }}
         apiConnected={!apiError && !loading}
-        mobileOpen={mobileOpen}
-        onCloseMobile={() => setMobileOpen(false)}
+        loading={loading}
+        onRefresh={loadLiveData}
+        onNotify={notify}
+        onGlobalSearch={(q) => {
+          setGlobalQuery(q);
+          setActiveTab('laws');
+        }}
       />
 
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-20 flex h-16 items-center justify-between border-b border-slate-200 bg-white/95 px-4 backdrop-blur-xs sm:px-6">
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => setMobileOpen(true)}
-              className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 lg:hidden"
-              aria-label="Mở menu"
-            >
-              <Menu className="h-5 w-5" />
-            </button>
-            <div>
-              <h1 className="text-base font-bold text-slate-900 sm:text-lg">
-                {meta.title}
-              </h1>
-              <p className="hidden text-xs text-slate-500 sm:block">
-                {meta.subtitle}
-              </p>
+      <main className="flex-1 p-4 sm:p-6">
+        <div className="mx-auto max-w-7xl space-y-4">
+          <div>
+            <h1 className="text-lg font-bold text-slate-900 sm:text-xl">
+              {meta.title}
+            </h1>
+            <p className="text-xs text-slate-500 sm:text-sm">
+              {meta.subtitle}
+            </p>
+          </div>
+          {!searchCfg.connected && searchCfg.notice && (
+            <div className={SHARED_DOC_STYLES.noticeBanner}>
+              <Info className="h-4 w-4 shrink-0 text-amber-600" />
+              <span>{searchCfg.notice}</span>
             </div>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={loadLiveData}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
-            >
-              <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
-              Làm mới
-            </button>
-            <AdminProfileMenu onNotify={notify} />
-          </div>
-        </header>
-
-        <main className="flex-1 p-4 sm:p-6">
-          <div className="mx-auto max-w-7xl">
-            {loading && (
-              <div className="mb-4 flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm text-slate-600">
-                <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
-                Đang tải dữ liệu thật từ Supabase...
-              </div>
-            )}
-            {apiError && (
-              <div className="mb-4 flex items-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
-                <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
-                <span>Không tải được dữ liệu thật: {apiError}</span>
-              </div>
-            )}
-            {activeTab === 'overview' && (
-              <OverviewPage
-                overview={overview}
-                laws={laws}
-                policies={policies}
-                employees={employees}
-                errorFiles={errorFiles}
-                onNavigate={setActiveTab}
-              />
-            )}
-            {activeTab === 'laws' && (
-              <LawsPageLive
-                typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
-                onNotify={notify}
-              />
-            )}
-            {activeTab === 'policies' && (
-              <PoliciesPage
-                policies={policies}
-                setPolicies={setPolicies}
-                onNotify={notify}
-              />
-            )}
-            {activeTab === 'errors' && (
-              <ErrorDocsPage
-                errorFiles={errorFiles}
-                setErrorFiles={setErrorFiles}
-                laws={laws}
-                policies={policies}
-                onNotify={notify}
-              />
-            )}
-            {activeTab === 'employees' && (
-              <EmployeesPage
-                employees={employees}
-                setEmployees={setEmployees}
-                onNotify={notify}
-              />
-            )}
-          </div>
-        </main>
-      </div>
+          )}
+          {loading && (
+            <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm text-slate-600">
+              <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
+              Đang tải dữ liệu thật từ Supabase...
+            </div>
+          )}
+          {apiError && (
+            <div className="flex items-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
+              <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
+              <span>Không tải được dữ liệu thật: {apiError}</span>
+            </div>
+          )}
+          {activeTab === 'overview' && (
+            <OverviewPage
+              overview={overview}
+              laws={laws}
+              policies={policies}
+              employees={employees}
+              errorFiles={errorFiles}
+              onNavigate={setActiveTab}
+            />
+          )}
+          {activeTab === 'laws' && (
+            <LawsPageLive
+              initialQuery={globalQuery}
+              typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
+              onNotify={notify}
+            />
+          )}
+          {activeTab === 'policies' && (
+            <PoliciesPage
+              policies={policies}
+              setPolicies={setPolicies}
+              onNotify={notify}
+            />
+          )}
+          {activeTab === 'errors' && (
+            <ErrorDocsPage
+              errorFiles={errorFiles}
+              setErrorFiles={setErrorFiles}
+              laws={laws}
+              policies={policies}
+              onNotify={notify}
+            />
+          )}
+          {activeTab === 'employees' && (
+            <EmployeesPage
+              employees={employees}
+              setEmployees={setEmployees}
+              onNotify={notify}
+            />
+          )}
+        </div>
+      </main>
 
       <Toast toast={toast} onClose={() => setToast(null)} />
     </div>
