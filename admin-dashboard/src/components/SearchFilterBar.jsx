@@ -66,6 +66,7 @@ export default function SearchFilterBar({
   const [isCompact, setIsCompact] = useState(false);
   const abortRef = useRef(null);
   const boxRef = useRef(null);
+  const suppressNextSugRef = useRef(false);
 
   useEffect(() => {
     const onScroll = () => setIsCompact(window.scrollY > 80);
@@ -83,6 +84,13 @@ export default function SearchFilterBar({
 
   useEffect(() => {
     const q = query.trim();
+    if (suppressNextSugRef.current) {
+      suppressNextSugRef.current = false;
+      if (abortRef.current) abortRef.current.abort();
+      setSugOpen(false);
+      setSugLoading(false);
+      return;
+    }
     if (!q) {
       if (abortRef.current) abortRef.current.abort();
       setSuggestions([]);
@@ -133,6 +141,9 @@ export default function SearchFilterBar({
               if (query.trim()) setSugOpen(true);
             }}
             onBlur={() => setInputFocused(false)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') setSugOpen(false);
+            }}
             onChange={(e) => onQueryChange(e.target.value)}
             placeholder="Tìm số hiệu hoặc từ khóa (có/không dấu)..."
             className="w-full rounded-full bg-transparent py-2 pr-24 pl-4 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none"
@@ -190,7 +201,10 @@ export default function SearchFilterBar({
                     key={s.id}
                     type="button"
                     onClick={() => {
+                      suppressNextSugRef.current = true;
+                      if (abortRef.current) abortRef.current.abort();
                       setSugOpen(false);
+                      setSuggestions([]);
                       onSelectSuggestion?.(s);
                     }}
                     className="flex w-full items-start justify-between gap-3 border-b border-slate-100 px-3 py-2 text-left text-xs last:border-b-0 hover:bg-indigo-50"
