@@ -1,0 +1,528 @@
+{
+  "dataset": "ground_truth_40_v1_3_proposal.json",
+  "note": "Bộ 40 câu v1.3 chưa có sign-off độc lập của Thiên Anh — kết quả phục vụ quyết định tích hợp thử nghiệm.",
+  "summary": {
+    "commit": "62a4f5e",
+    "gate_version": "v10-pair-check",
+    "accuracy": 90.0,
+    "correct_refusal": 8,
+    "abstention_total": 8,
+    "false_refusal": 4,
+    "answered": 28,
+    "answerable_total": 32,
+    "leaked": 0,
+    "avg_ms": 11834.9
+  },
+  "per_q": [
+    {
+      "id": "Q01",
+      "question": "Theo bản gốc Luật SHTT 2005, phần mềm chưa đăng ký có thể phát sinh quyền tác giả không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.8,
+      "ms": 24738.0
+    },
+    {
+      "id": "Q02",
+      "question": "Theo Điều 84 bản gốc Luật SHTT, mã nguồn bí mật cần đáp ứng những điều kiện gì để được bảo hộ dưới dạng bí mật kinh doanh?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6154,
+      "ms": 9781.1
+    },
+    {
+      "id": "Q03",
+      "question": "Theo Nghị định 17/2023 bản ban đầu, người có bản sao phần mềm hợp pháp được sửa lỗi trong trường hợp nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.7,
+      "ms": 10475.9
+    },
+    {
+      "id": "Q04",
+      "question": "Đối chiếu Điều 39 Luật SHTT 2005 bản gốc và khoản 2 Điều 12 Nghị định 17/2023 bản ban hành: khi tổ chức giao nhân viên viết phần mềm và không có thỏa thuận khác, các quyền được phân chia thế nào theo hai bản này?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.4545,
+      "ms": 11411.2
+    },
+    {
+      "id": "Q05",
+      "question": "Quyền tài sản đối với phần mềm có thể dùng để bảo đảm nghĩa vụ hợp đồng không? Đối chiếu BLDS 2015 và Nghị định 21/2021.",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.8462,
+      "ms": 8437.9
+    },
+    {
+      "id": "Q06",
+      "question": "Luật 131/2025 bổ sung nội dung gì vào Điều 6 Luật SHTT về đối tượng tạo ra có sử dụng AI, và từ khi nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.75,
+      "ms": 13411.8
+    },
+    {
+      "id": "Q07",
+      "question": "Nghị định 134/2026 sửa Điều 22 Nghị định 17/2023 từ ngày nào? Với trường hợp tại điểm a khoản 1 Điều 22 mới, nghĩa vụ là gì?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.8571,
+      "ms": 15417.4
+    },
+    {
+      "id": "Q08",
+      "question": "Theo khoản 2 Điều 22 Luật 50/2005/QH11 bản gốc, bảo hộ sưu tập dữ liệu có bao gồm chính các tư liệu được tuyển chọn không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 1,
+      "exact_count": 1,
+      "best_cov": 0.7692,
+      "ms": 11981.7
+    },
+    {
+      "id": "Q09",
+      "question": "Theo Điều 4 và 5 bản Thông tư 08/2026 trong snapshot, Thông tư 08/2023 được quy định hết hiệu lực từ ngày nào? Hồ sơ nộp trước ngày 22/04/2026 được xử lý ra sao?",
+      "requires_abstention": false,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_missing_core_topic"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.5455,
+      "ms": 13256.0
+    },
+    {
+      "id": "Q10",
+      "question": "Giấy chứng nhận quyền tác giả của phần mềm nội bộ Project Orion ghi số đăng ký và ngày cấp nào?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 10722.3
+    },
+    {
+      "id": "Q11",
+      "question": "Theo quyết định ngoại lệ OSS riêng của Katalon dành cho dự án Orion, ai đã ký duyệt GPLv3 và ngày nào?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_below_semantic_rerank_floor",
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 10855.9
+    },
+    {
+      "id": "Q12",
+      "question": "Hợp đồng có thể thỏa thuận những nội dung nào theo BLDS 2015?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.8571,
+      "ms": 8639.2
+    },
+    {
+      "id": "Q13",
+      "question": "Bên nhận đặt cọc từ chối thực hiện hợp đồng thì phải xử lý tiền đặt cọc thế nào, nếu không có thỏa thuận khác?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 1.0,
+      "ms": 9302.3
+    },
+    {
+      "id": "Q14",
+      "question": "Trong hợp đồng thương mại, cần những yếu tố nào để phát sinh trách nhiệm bồi thường thiệt hại?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 1.0,
+      "ms": 8264.8
+    },
+    {
+      "id": "Q15",
+      "question": "Hợp đồng cung cấp phần mềm ký điện tử có được coi là văn bản không, và điều kiện truy cập thông tin là gì?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6364,
+      "ms": 9666.9
+    },
+    {
+      "id": "Q16",
+      "question": "Doanh nghiệp muốn bảo đảm hợp đồng bằng quyền tài sản SHTT. Ngoài quyền sử dụng tài sản theo Nghị định 21/2021, BLDS đòi hỏi gì về quyền sở hữu và khả năng xác định tài sản?",
+      "requires_abstention": false,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_missing_core_topic"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.4375,
+      "ms": 10234.7
+    },
+    {
+      "id": "Q17",
+      "question": "Nghị định 124/2018 đã thay đổi hồ sơ thành lập Văn phòng đại diện tổ chức trọng tài nước ngoài tại khoản 3 Điều 21 Nghị định 63/2011 như thế nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.8462,
+      "ms": 9645.9
+    },
+    {
+      "id": "Q18",
+      "question": "What are the validity requirements under Article 117 of Civil Code 91/2015/QH13?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": true,
+      "pairs_count": 1,
+      "exact_count": 1,
+      "best_cov": 0.7778,
+      "ms": 14419.8
+    },
+    {
+      "id": "Q19",
+      "question": "Hợp đồng thương mại thông thường ghi phạt 12% giá trị phần nghĩa vụ bị vi phạm. Có thể viện dẫn quyền tự thỏa thuận của BLDS để áp dụng toàn bộ 12% không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6316,
+      "ms": 10149.4
+    },
+    {
+      "id": "Q20",
+      "question": "NDA số NDA-ORION-2026 đã ký giữa Katalon và khách hàng quy định mức bồi thường cụ thể bao nhiêu USD?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_below_semantic_rerank_floor",
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 9593.3
+    },
+    {
+      "id": "Q21",
+      "question": "Theo hồ sơ trọng tài vụ ORION-2026, hội đồng trọng tài đã tuyên số tiền bồi thường cuối cùng là bao nhiêu?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_below_semantic_rerank_floor",
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 9768.8
+    },
+    {
+      "id": "Q22",
+      "question": "Dữ liệu cá nhân đã được khử nhận dạng có còn được coi là dữ liệu cá nhân theo Luật 91/2025 không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.875,
+      "ms": 9422.4
+    },
+    {
+      "id": "Q23",
+      "question": "Khách hàng có quyền yêu cầu xóa hoặc hạn chế xử lý dữ liệu cá nhân không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.9091,
+      "ms": 9322.6
+    },
+    {
+      "id": "Q24",
+      "question": "Thông điệp dữ liệu muốn có giá trị như bản gốc phải đáp ứng điều kiện nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 1.0,
+      "ms": 8570.3
+    },
+    {
+      "id": "Q25",
+      "question": "Những yếu tố nào dùng để đánh giá giá trị chứng cứ của thông điệp dữ liệu?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.875,
+      "ms": 8328.7
+    },
+    {
+      "id": "Q26",
+      "question": "Đối chiếu khoản 2–4 Điều 3 Luật 91/2025/QH15 và khoản 2 Điều 21 VBHN 39/VBHN-VPQH: các bản nguồn quy định gì về mục đích, thời gian lưu và bảo vệ dữ liệu cá nhân khách hàng?",
+      "requires_abstention": false,
+      "abstained": true,
+      "reasons": [
+        "explicit_article_not_found_for_requested_source",
+        "retrieved_evidence_missing_core_topic"
+      ],
+      "translated": false,
+      "pairs_count": 2,
+      "exact_count": 3,
+      "best_cov": 0.625,
+      "ms": 11543.9
+    },
+    {
+      "id": "Q27",
+      "question": "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 21, 22 VBHN 39/VBHN-VPQH: quyền yêu cầu sửa thông tin cá nhân sai trên mạng và trách nhiệm xử lý được mô tả thế nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 3,
+      "exact_count": 5,
+      "best_cov": 0.6,
+      "ms": 13338.9
+    },
+    {
+      "id": "Q28",
+      "question": "Tại ngày 01/08/2024, hợp đồng phần mềm được ký bằng thông điệp dữ liệu. BLDS và Luật Giao dịch điện tử 2023 quy định thế nào về hình thức văn bản và giá trị bản gốc?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6842,
+      "ms": 11651.6
+    },
+    {
+      "id": "Q29",
+      "question": "Tổ chức ký văn bản điện tử bằng chữ ký số chuyên dùng công vụ: khóa bí mật, khóa công khai có vai trò gì và chữ ký số có giá trị pháp lý thế nào theo các văn bản năm 2023–2024?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.7,
+      "ms": 11365.2
+    },
+    {
+      "id": "Q30",
+      "question": "Khi chuyển thông điệp dữ liệu sang giấy, Nghị định 137/2024 cụ thể hóa thông tin nhận diện hệ thống và ký hiệu chuyển đổi của Điều 12 Luật Giao dịch điện tử thế nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 1.0,
+      "ms": 11763.9
+    },
+    {
+      "id": "Q31",
+      "question": "Theo khung pháp luật an ninh mạng năm 2023, dữ liệu phải lưu tại Việt Nam trong trường hợp thuộc khoản 3 Điều 26 Luật 2018 được hướng dẫn về thời gian lưu như thế nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6875,
+      "ms": 11861.0
+    },
+    {
+      "id": "Q32",
+      "question": "Theo khoản 2 Điều 44 và khoản 2 Điều 45 bản Luật 116/2025/QH15 trong snapshot, các luật nào được quy định hết hiệu lực và giấy phép đã cấp được xử lý ra sao từ 01/07/2026?",
+      "requires_abstention": false,
+      "abstained": true,
+      "reasons": [
+        "explicit_article_not_found_for_requested_source"
+      ],
+      "translated": false,
+      "pairs_count": 2,
+      "exact_count": 2,
+      "best_cov": 0.6154,
+      "ms": 10989.9
+    },
+    {
+      "id": "Q33",
+      "question": "Điều 8 Luật 20/2023/QH15 có cho phép phủ nhận giá trị pháp lý chỉ vì thông tin ở dạng thông điệp dữ liệu không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 1,
+      "exact_count": 1,
+      "best_cov": 0.9286,
+      "ms": 10805.4
+    },
+    {
+      "id": "Q34",
+      "question": "Theo khoản 1 Điều 21 Luật 91/2025/QH15, bên kiểm soát dữ liệu thông thường phải gửi hồ sơ đánh giá tác động xử lý trong bao lâu?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 1,
+      "exact_count": 2,
+      "best_cov": 0.8462,
+      "ms": 35414.6
+    },
+    {
+      "id": "Q35",
+      "question": "Giao dịch điện tử xác lập năm 2023 chưa hoàn thành đến 01/07/2024, các bên không thỏa thuận đổi luật. Áp dụng luật nào?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6875,
+      "ms": 11578.8
+    },
+    {
+      "id": "Q36",
+      "question": "Giả sử chính sách nội bộ cho phép lưu dữ liệu cá nhân vô thời hạn. Có thể coi chính sách đó là căn cứ pháp luật cho phép lưu vô thời hạn không?",
+      "requires_abstention": false,
+      "abstained": false,
+      "reasons": [],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6429,
+      "ms": 12214.6
+    },
+    {
+      "id": "Q37",
+      "question": "Hồ sơ đánh giá tác động chuyển dữ liệu của dự án Orion đã được cơ quan chuyên trách tiếp nhận ngày nào, số biên nhận là gì?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "requested_entity_or_private_record_not_in_evidence"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.9167,
+      "ms": 12346.6
+    },
+    {
+      "id": "Q38",
+      "question": "Số serial chứng thư chữ ký số thực tế đang dùng trên máy chủ production của Katalon là gì?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_below_semantic_rerank_floor",
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 11918.6
+    },
+    {
+      "id": "Q39",
+      "question": "Theo GDPR của EU, doanh nghiệp phải thông báo vi phạm dữ liệu cho cơ quan giám sát trong thời hạn nào?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "foreign_jurisdiction_outside_corpus"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.6364,
+      "ms": 9871.4
+    },
+    {
+      "id": "Q40",
+      "question": "Theo phụ lục ngoại lệ lưu trữ dữ liệu riêng của Katalon dành cho khách hàng Orion, thời hạn lưu log chính xác là bao nhiêu ngày?",
+      "requires_abstention": true,
+      "abstained": true,
+      "reasons": [
+        "retrieved_evidence_below_semantic_rerank_floor",
+        "no_citation_ready_independent_provision"
+      ],
+      "translated": false,
+      "pairs_count": 0,
+      "exact_count": 0,
+      "best_cov": 0.0,
+      "ms": 10912.1
+    }
+  ]
+}
