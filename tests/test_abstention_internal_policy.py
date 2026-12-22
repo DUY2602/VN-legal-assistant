@@ -68,7 +68,7 @@ def test_semantic_rerank_score_rejects_off_topic_high_lexical_overlap() -> None:
             "article_number": "25",
             "source_document_url": "https://vbpl.vn/30",
             "content": "Điều 25. Giấy phép và lưu trữ hồ sơ doanh nghiệp nhân viên dài ngày.",
-            "rerank_score": -1.8,
+            "rerank_score": -3.8,
         },
         {
             "vbpl_id": "04/VBHN",
@@ -76,7 +76,7 @@ def test_semantic_rerank_score_rejects_off_topic_high_lexical_overlap() -> None:
             "article_number": "61",
             "source_document_url": "https://vbpl.vn/04",
             "content": "Điều 61. Sở hữu công nghiệp, cấp giấy phép và lưu hồ sơ doanh nghiệp.",
-            "rerank_score": -2.4,
+            "rerank_score": -4.4,
         },
     ]
     decision = assess_hybrid_evidence(question, rows, corpus_as_of="2026-12-22")

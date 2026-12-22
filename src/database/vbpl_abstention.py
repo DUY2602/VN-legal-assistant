@@ -13,9 +13,9 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v3-rerank-attached"
-MIN_ANCHOR_COVERAGE = 0.50
-MIN_RERANK_SCORE = 0.0
+GATE_VERSION = "v4-rerank-m3"
+MIN_ANCHOR_COVERAGE = 0.40
+MIN_RERANK_SCORE = -3.0
 MIN_INDEPENDENT_PROVISIONS = 1
 _STOPWORDS = set("""theo van vbpl so dieu khoan quy dinh tai nao duoc nhung gi khi muon can doc doi chieu hoi ve luat nghi dinh thong tu bo cua va cho trong voi tren den cac mot vao nhu co de biet ca tra cuu xem neu thi la viec phai hoac truong hop moi hoat dong""".split())
 _FOREIGN_SCOPE = re.compile(r"\b(dmca|hoa ky|united states|u s law|luat my)\b", re.I)
