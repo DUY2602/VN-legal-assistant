@@ -83,3 +83,29 @@ def test_semantic_rerank_score_rejects_off_topic_high_lexical_overlap() -> None:
     assert decision["abstained"] is True
     assert "retrieved_evidence_below_semantic_rerank_floor" in decision["reason_codes"]
     assert decision["results"] == []
+
+
+def test_labor_record_retention_abstains_when_core_topic_missing() -> None:
+    question = "Doanh nghiệp phải lưu trữ hồ sơ lao động của nhân viên trong bao lâu?"
+    rows = [
+        {
+            "vbpl_id": "53/2022",
+            "so_ky_hieu": "53/2022/NĐ-CP",
+            "article_number": "27",
+            "source_document_url": "https://vbpl.vn/53",
+            "content": "Điều 27. Doanh nghiệp phải lưu trữ dữ liệu an ninh mạng trong thời gian tối thiểu 24 tháng.",
+            "rerank_score": -0.5,
+        },
+        {
+            "vbpl_id": "91/2025",
+            "so_ky_hieu": "91/2025/QH15",
+            "article_number": "25",
+            "source_document_url": "https://vbpl.vn/91",
+            "content": "Điều 25. Xử lý dữ liệu cá nhân của người lao động khi chấm dứt hợp đồng.",
+            "rerank_score": -0.8,
+        },
+    ]
+    decision = assess_hybrid_evidence(question, rows, corpus_as_of="2026-12-22")
+    assert decision["abstained"] is True
+    assert "retrieved_evidence_missing_core_topic" in decision["reason_codes"]
+    assert decision["results"] == []

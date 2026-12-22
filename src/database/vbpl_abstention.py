@@ -13,10 +13,17 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v6-rerank-m3-ab"
+GATE_VERSION = "v7-core-topic"
 MIN_ANCHOR_COVERAGE = 0.40
 MIN_RERANK_SCORE = -3.0
 MIN_INDEPENDENT_PROVISIONS = 1
+_GENERIC_ADMIN_WORDS = {
+    "doanh", "nghiep", "cong", "nhan", "vien", "nguoi", "dung",
+    "luu", "tru", "bao", "lau", "thoi", "han", "gian", "ngay",
+    "thang", "nam", "lam", "xem", "xin", "hoi", "muc", "quy",
+    "dinh", "truong", "hop", "theo", "phap", "luat", "viec",
+    "thuc", "hien", "duoc", "phai", "can", "nhu", "nao", "khi",
+}
 _STOPWORDS = set("""theo van vbpl so dieu khoan quy dinh tai nao duoc nhung gi khi muon can doc doi chieu hoi ve luat nghi dinh thong tu bo cua va cho trong voi tren den cac mot vao nhu co de biet ca tra cuu xem neu thi la viec phai hoac truong hop moi hoat dong""".split())
 _FOREIGN_SCOPE = re.compile(r"\b(dmca|hoa ky|united states|u s law|luat my)\b", re.I)
 _VBPL_ID = re.compile(r"\bvbpl\s+(?:id|so)\s+([0-9a-f-]{4,})\b", re.I)
@@ -240,6 +247,22 @@ def assess_hybrid_evidence(
         reasons.append("no_citation_ready_independent_provision")
     if usable and coverage < MIN_ANCHOR_COVERAGE:
         reasons.append("retrieved_evidence_below_anchor_coverage_floor")
+
+    q_topic_all = {
+        t for t in re.findall(r"[a-z0-9]{2,}", q_fold)
+        if t not in _STOPWORDS and t not in _GENERIC_ADMIN_WORDS
+    }
+    if usable and len(q_topic_all) >= 2:
+        min_topic_hits = max(2, int(len(q_topic_all) * 0.75 + 0.999))
+        best_topic_hits = max(
+            len(q_topic_all & {
+                t for t in re.findall(r"[a-z0-9]{2,}", _fold(" ".join(str(row.get(k) or "") for k in ("content", "title", "so_ky_hieu"))))
+                if t not in _STOPWORDS and t not in _GENERIC_ADMIN_WORDS
+            })
+            for row in usable
+        )
+        if best_topic_hits < min_topic_hits:
+            reasons.append("retrieved_evidence_missing_core_topic")
 
     reasons = list(dict.fromkeys(reasons))
     abstained = bool(reasons)
