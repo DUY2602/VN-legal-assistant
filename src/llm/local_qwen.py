@@ -197,10 +197,10 @@ def extract_body_citations(body_text: str) -> list[tuple[str, str]]:
 
 
 def has_required_citation(text: str, evidences: list[str] | None = None) -> bool:
-    """Return True if the synthesized answer contains at least one legal citation."""
+    """Return True if the synthesized answer contains at least one legal citation or [E#] tag."""
     if not text:
         return False
-    return bool(_CITATION_RE.search(text))
+    return bool(_CITATION_RE.search(text) or re.search(r"\[E\d+\]|\(E\d+\)", text))
 
 
 def build_prompt(question: str, evidences: list[str], enable_thinking: bool = False) -> str:
