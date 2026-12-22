@@ -25,7 +25,23 @@ _GENERIC_ADMIN_WORDS = {
     "thuc", "hien", "duoc", "phai", "can", "nhu", "nao", "khi",
 }
 _STOPWORDS = set("""theo van vbpl so dieu khoan quy dinh tai nao duoc nhung gi khi muon can doc doi chieu hoi ve luat nghi dinh thong tu bo cua va cho trong voi tren den cac mot vao nhu co de biet ca tra cuu xem neu thi la viec phai hoac truong hop moi hoat dong""".split())
-_FOREIGN_SCOPE = re.compile(r"\b(dmca|hoa ky|united states|u s law|luat my)\b", re.I)
+_FOREIGN_SCOPE = re.compile(
+    r"\b(dmca|gdpr|ccpa|cpra|hipaa|pipeda|eu|european union|lien minh chau au|chau au|"
+    r"hoa ky|united states|u s law|us law|luat my|uk law|luat anh|luat nhat|luat trung quoc)\b",
+    re.I,
+)
+
+
+def is_english_query(text: str) -> bool:
+    """Return True if a query is predominantly English (no Vietnamese diacritics + English function words)."""
+    s = str(text or "").strip()
+    if not s:
+        return False
+    has_vi_diacritic = bool(re.search(r"[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]", s, re.I))
+    if has_vi_diacritic:
+        return False
+    en_markers = re.findall(r"\b(what|when|where|which|who|how|under|are|the|for|with|from|does|must|can|about|article|section|law|rights|requirements)\b", s, re.I)
+    return len(en_markers) >= 2
 _VBPL_ID = re.compile(r"\bvbpl\s+(?:id|so)\s+([0-9a-f-]{4,})\b", re.I)
 _SOURCE_REF = re.compile(
     r"\bvbpl\s+(?:id|so)\s+([0-9a-f-]{4,})\b|\b(\d{1,4}/\d{4}/[a-zđ0-9-]+)\b", re.I

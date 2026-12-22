@@ -109,3 +109,20 @@ def test_labor_record_retention_abstains_when_core_topic_missing() -> None:
     assert decision["abstained"] is True
     assert "retrieved_evidence_missing_core_topic" in decision["reason_codes"]
     assert decision["results"] == []
+
+
+def test_foreign_scope_expanded_positive_and_negative() -> None:
+    from src.database.vbpl_abstention import _FOREIGN_SCOPE, _fold, is_english_query
+
+    assert _FOREIGN_SCOPE.search(_fold("Theo GDPR của EU, doanh nghiệp phải báo vi phạm trong 72 giờ?"))
+    assert _FOREIGN_SCOPE.search(_fold("Luật CCPA và HIPAA quy định gì?"))
+    assert _FOREIGN_SCOPE.search(_fold("Liên minh châu Âu quy định gì về dữ liệu?"))
+    # Negative: valid Vietnamese query without foreign jurisdiction
+    assert not _FOREIGN_SCOPE.search(_fold("Doanh nghiệp Việt Nam phải xóa dữ liệu cá nhân khi nào?"))
+    assert not _FOREIGN_SCOPE.search(_fold("Người lao động được yêu cầu xem dữ liệu cá nhân không?"))
+
+    # English query detector (general, no hardcoded Civil Code / Q18)
+    assert is_english_query("What are the validity requirements under Article 117 of Civil Code?") is True
+    assert is_english_query("When must a company delete personal data of employees?") is True
+    assert is_english_query("Doanh nghiệp phải xóa dữ liệu cá nhân khi nào?") is False
+    assert is_english_query("Nghi dinh 356/2025/ND-CP quy dinh gi?") is False
