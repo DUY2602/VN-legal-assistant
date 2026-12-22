@@ -98,3 +98,29 @@ def test_multi_doc_pair_verification_passes_when_all_present_and_abstains_when_o
     dec_miss = assess_hybrid_evidence(q_miss, [row_a, row_b], corpus_as_of="2026-12-22")
     assert dec_miss["abstained"] is True
     assert "explicit_article_not_found_for_requested_source" in dec_miss["reason_codes"]
+
+
+def test_multi_pair_comparison_bypasses_single_article_fastpath_and_keeps_both() -> None:
+    from src.bot.slack_bot import build_pair_prioritized_pack, is_single_article_fastpath
+
+    q_cmp = "So sánh Điều 38 của 91/2025/QH15 và Điều 5 của 356/2025/NĐ-CP về việc xóa dữ liệu cá nhân."
+    pairs_cmp = extract_doc_article_pairs(q_cmp)
+    assert len(pairs_cmp) == 2
+    assert is_single_article_fastpath(q_cmp, pairs_cmp) is False
+
+    q_single = "Điều 38 của 91/2025/QH15 quy định gì?"
+    pairs_single = extract_doc_article_pairs(q_single)
+    assert len(pairs_single) == 1
+    assert is_single_article_fastpath(q_single, pairs_single) is True
+
+    pack = [
+        {"chunk_id": "noise1", "so_ky_hieu": "10/2024/NĐ-CP", "article_number": "1", "content": "noise"},
+        {"chunk_id": "noise2", "so_ky_hieu": "11/2024/NĐ-CP", "article_number": "2", "content": "noise"},
+        {"chunk_id": "noise3", "so_ky_hieu": "12/2024/NĐ-CP", "article_number": "3", "content": "noise"},
+        {"chunk_id": "a38", "so_ky_hieu": "91/2025/QH15", "article_number": "38", "content": "Xóa dữ liệu."},
+        {"chunk_id": "b5", "so_ky_hieu": "356/2025/NĐ-CP", "article_number": "5", "content": "Phản hồi 02 ngày."},
+    ]
+    top_pack = build_pair_prioritized_pack(pack, pairs_cmp, limit=5)
+    top_ids = {r["chunk_id"] for r in top_pack}
+    assert "a38" in top_ids and "b5" in top_ids
+    assert [r["chunk_id"] for r in top_pack[:2]] == ["a38", "b5"]

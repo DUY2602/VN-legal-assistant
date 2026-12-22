@@ -42,6 +42,7 @@ from src.llm.local_qwen import (  # noqa: E402
 
 _MENTION_RE = re.compile(r"<@[A-Z0-9]+>\s*")
 _ART_RE = re.compile(r"\b(?:điều|dieu|article)\s+(\d+[a-z]?)\b", re.I)
+_COMPARE_RE = re.compile(r"\b(so sánh|so sanh|đối chiếu|doi chieu|khác nhau|khac nhau|compare|difference|versus|vs\.?)\b", re.I)
 _SYM_RE = re.compile(r"\b(\d{1,4}/\d{4}/[A-ZĐ0-9-]+)\b", re.I)
 _LATEST_RE = re.compile(r"\b(mới nhất|moi nhat|hiện hành|hien hanh|mới ban hành|moi ban hanh)\b", re.I)
 _YEAR_RE = re.compile(r"/(\d{4})/")
@@ -89,6 +90,54 @@ def _truncate_sentences(text: str, limit: int) -> str:
         out = sub[: last_dot + 1].strip()
         return re.sub(r"\s+(?:\d{1,3}\.|[a-zđ]\))$", "", out, flags=re.I).strip()
     return _truncate_words(clean, limit)
+
+
+def is_single_article_fastpath(question: str, pairs: list[tuple[str, str]] | None = None) -> bool:
+    """Only use the 1-article verbatim fast-path for a single non-comparison (doc, article) query."""
+    q = str(question or "")
+    doc_pairs = extract_doc_article_pairs(q) if pairs is None else pairs
+    if len(doc_pairs) >= 2 or _COMPARE_RE.search(q):
+        return False
+    return bool(_ART_RE.search(q))
+
+
+def build_pair_prioritized_pack(
+    pack: list[dict[str, Any]],
+    pairs: list[tuple[str, str]],
+    limit: int = 5,
+) -> list[dict[str, Any]]:
+    """Keep at least one matching chunk for every requested (so_ky_hieu, article_number) pair first."""
+    if not pairs:
+        return pack[:limit]
+    target_limit = max(limit, len(pairs))
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    def _row_key(row: dict[str, Any]) -> str:
+        cid = str(row.get("chunk_id") or "")
+        return cid if cid else f"{row.get('vbpl_id')}|{row.get('so_ky_hieu')}|{row.get('article_number')}|{row.get('clause_number') or ''}"
+
+    for doc_code, art_num in pairs:
+        dc = doc_code.lower()
+        an = str(art_num).lower()
+        for row in pack:
+            r_doc = str(row.get("so_ky_hieu") or "").lower()
+            r_art = str(row.get("article_number") or "").lower()
+            if dc in r_doc and r_art == an:
+                k = _row_key(row)
+                if k not in seen:
+                    seen.add(k)
+                    out.append(row)
+                    break
+
+    for row in pack:
+        if len(out) >= target_limit:
+            break
+        k = _row_key(row)
+        if k not in seen:
+            seen.add(k)
+            out.append(row)
+    return out[:target_limit]
 
 
 def get_startup_info() -> dict[str, str]:
@@ -621,11 +670,16 @@ def reply_with_ack(
         else:
             gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
             q_clean = str(res.get("query") or text)
-            is_specific_art = bool(_ART_RE.search(q_clean))
+            q_pairs = extract_doc_article_pairs(q_clean)
+            is_multi_pair_or_cmp = len(q_pairs) >= 2 or bool(_COMPARE_RE.search(q_clean))
+            is_specific_art = is_single_article_fastpath(q_clean, q_pairs)
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                ev_limit = 5 if sub_queries else 3
-                top_pack = (pre_top_pack if pre_top_pack else merge_subintent_packs([pack], limit=ev_limit))[:ev_limit]
+                ev_limit = max(5, len(q_pairs)) if (sub_queries or is_multi_pair_or_cmp) else 3
+                if is_multi_pair_or_cmp and q_pairs:
+                    top_pack = build_pair_prioritized_pack(pack, q_pairs, limit=ev_limit)
+                else:
+                    top_pack = (pre_top_pack if pre_top_pack else merge_subintent_packs([pack], limit=ev_limit))[:ev_limit]
                 print(
                     f"[SlackBot] sub_queries={sub_queries} top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
                     flush=True,
