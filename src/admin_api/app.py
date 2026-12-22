@@ -552,7 +552,7 @@ def create_admin_app() -> FastAPI:
             "relationFallback": rel_fb,
         }
 
-    @app.get("/api/admin/documents/{doc_id}")
+    @app.get("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
     def get_document(doc_id: str) -> dict[str, Any]:
         sb = _get_supabase()
         rows = sb.table("vbpl_documents").select("*").eq("vbpl_id", doc_id).limit(1).execute().data or []
@@ -665,7 +665,7 @@ def create_admin_app() -> FastAPI:
     def create_document(payload: DocumentCreate) -> dict[str, Any]:
         sb = _get_supabase()
         data = {k: v for k, v in payload.model_dump().items() if v is not None}
-        data["scope_status"] = "in_scope"
+        data["scope_status"] = "pending_verification"
         res = sb.table("vbpl_documents").insert(data).execute()
         row = res.data[0] if res.data else data
         _record_version_snapshot(payload.vbpl_id, "create", row)
@@ -721,9 +721,9 @@ def create_admin_app() -> FastAPI:
 
     @app.post("/api/admin/documents/{doc_id}/restore", dependencies=[Depends(require_admin_token)])
     def restore_document(doc_id: str) -> dict[str, Any]:
-        """Restore a soft-deleted document (scope_status='in_scope') and re-sync Neo4j."""
+        """Restore a soft-deleted document as pending_verification until re-verified and re-indexed."""
         sb = _get_supabase()
-        res = sb.table("vbpl_documents").update({"scope_status": "in_scope"}).eq("vbpl_id", doc_id).execute()
+        res = sb.table("vbpl_documents").update({"scope_status": "pending_verification"}).eq("vbpl_id", doc_id).execute()
         if not res.data:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
         row = res.data[0]

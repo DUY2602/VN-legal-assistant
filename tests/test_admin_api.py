@@ -361,3 +361,39 @@ def test_sanitize_html_and_versioned_content_update(monkeypatch, tmp_path: Path)
     assert "Điều 1" in body["plain_text"]
     assert "nghiêng" in body["plain_text"]
     assert body["cache_invalidation"]["kb_version"] == 1
+
+
+def test_fulltext_auth_and_pending_verification_gate(monkeypatch, tmp_path: Path) -> None:
+    docs = [{"vbpl_id": "179252", "so_ky_hieu": "91/2025/QH15", "title": "Luật", "doc_type": "Luật", "scope_status": "in_scope"}]
+
+    class _GateFakeSB:
+        def table(self, name: str) -> _FakeQuery:
+            if name == "vbpl_documents":
+                return _FakeQuery(docs)
+            return _FakeQuery([])
+
+    monkeypatch.setenv("ADMIN_API_TOKEN", "secret-gate-token")
+    monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _GateFakeSB())
+    monkeypatch.setattr(admin_mod, "VERSIONS_DIR", tmp_path / "versions")
+    monkeypatch.setattr(admin_mod, "CACHE_SIGNAL_PATH", tmp_path / "cache.json")
+    monkeypatch.setattr(admin_mod, "_sync_neo4j_node", lambda *_a, **_kw: {"available": True, "synced": True})
+
+    client = TestClient(create_admin_app())
+    # 1. GET fulltext requires admin auth
+    assert client.get("/api/admin/documents/179252").status_code in (401, 403)
+    assert client.get("/api/admin/documents/179252", headers={"X-Admin-Token": "wrong"}).status_code in (401, 403)
+    assert client.get("/api/admin/documents/179252", headers={"X-Admin-Token": "secret-gate-token"}).status_code == 200
+
+    # 2. Newly created doc starts in pending_verification (not in_scope)
+    r_create = client.post(
+        "/api/admin/documents",
+        headers={"X-Admin-Token": "secret-gate-token"},
+        json={"vbpl_id": "test-gate-01", "so_ky_hieu": "TEST-01", "title": "Văn bản thử"},
+    )
+    assert r_create.status_code == 201
+    assert r_create.json()["document"]["scopeStatus"] == "pending_verification"
+
+    # 3. Restored doc also enters pending_verification until re-verified
+    r_res = client.post("/api/admin/documents/179252/restore", headers={"X-Admin-Token": "secret-gate-token"})
+    assert r_res.status_code == 200
+    assert r_res.json()["document"]["scopeStatus"] == "pending_verification"
