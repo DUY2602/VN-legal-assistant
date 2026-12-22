@@ -13,7 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v8-core-topic-50-top3"
+GATE_VERSION = "v9-core-topic-60-top3"
 MIN_ANCHOR_COVERAGE = 0.40
 MIN_RERANK_SCORE = -3.0
 MIN_INDEPENDENT_PROVISIONS = 1
@@ -253,7 +253,7 @@ def assess_hybrid_evidence(
         if t not in _STOPWORDS and t not in _GENERIC_ADMIN_WORDS
     }
     if usable and len(q_topic_all) >= 2:
-        min_topic_hits = max(2, int(len(q_topic_all) * 0.50 + 0.999))
+        min_topic_hits = max(2, int(len(q_topic_all) * 0.60 + 0.999))
         top3_toks: set[str] = set()
         for row in usable[:3]:
             top3_toks |= {
