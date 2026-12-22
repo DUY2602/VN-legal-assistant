@@ -32,7 +32,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
 
-BENCHMARK_PATH = Path(os.environ.get("BENCHMARK_PATH", str(ROOT / "data/evaluation/ground_truth_40_v1_2.json")))
+BENCHMARK_PATH = Path(os.environ.get("BENCHMARK_PATH", str(ROOT / "data/evaluation/ground_truth_40_v1_3_proposal.json")))
 ABBR_MAP_PATH = ROOT / "data/metadata/legal_abbreviation_map.json"
 REPORT_PATH = ROOT / "reports/benchmark40_retrieval_eval.json"
 PACK_SIZE = int(os.environ.get("PACK_SIZE", "12"))
