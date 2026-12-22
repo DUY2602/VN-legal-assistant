@@ -13,6 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
+GATE_VERSION = "v2-rerank0"
 MIN_ANCHOR_COVERAGE = 0.50
 MIN_RERANK_SCORE = 0.0
 MIN_INDEPENDENT_PROVISIONS = 1
@@ -256,6 +257,12 @@ def assess_hybrid_evidence(
     else:
         kept_results = []
 
+    print(
+        f"[AbstentionGate] ver={GATE_VERSION} best_cov={coverage:.3f} floor={MIN_ANCHOR_COVERAGE} "
+        f"has_rerank={has_rerank} abstained={abstained} kept={len(kept_results)}/{len(candidates)} "
+        f"reasons={reasons}",
+        flush=True,
+    )
     return {
         "status": "insufficient_basis" if abstained else "supported_candidates",
         "abstained": abstained,

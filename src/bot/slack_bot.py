@@ -308,7 +308,8 @@ def _make_cache_key(text: str, scope: str = "default") -> tuple[str, str, str]:
     cleaned = _MENTION_RE.sub("", text or "")
     norm = re.sub(r"\s+", " ", cleaned.lower()).strip()
     corpus_ver = os.getenv("CORPUS_VERSION", "v1")
-    return (norm, scope, corpus_ver)
+    from src.database.vbpl_abstention import GATE_VERSION
+    return (norm, scope, f"{corpus_ver}:{GATE_VERSION}")
 
 
 def _get_cached_parts(key: tuple[str, str, str]) -> list[str] | None:
