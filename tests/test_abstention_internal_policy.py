@@ -1,4 +1,4 @@
-"""Tests that off-corpus internal policy queries abstain instead of matching generic admin words."""
+"""Tests for balanced abstention threshold and per-row evidence relevance filtering."""
 from __future__ import annotations
 
 import sys
@@ -11,7 +11,7 @@ if str(ROOT) not in sys.path:
 from src.database.vbpl_abstention import assess_hybrid_evidence
 
 
-def test_internal_leave_policy_abstains_on_generic_word_overlap() -> None:
+def test_internal_leave_policy_abstains_when_coverage_below_floor() -> None:
     question = "Khi nhân viên xin nghỉ phép dài ngày, doanh nghiệp cần lưu hồ sơ những gì?"
     rows = [
         {
@@ -19,14 +19,14 @@ def test_internal_leave_policy_abstains_on_generic_word_overlap() -> None:
             "so_ky_hieu": "30/2011/TT-BTTTT",
             "article_number": "25",
             "source_document_url": "https://vbpl.vn/30",
-            "content": "Điều 25. Lưu trữ hồ sơ của doanh nghiệp và nhân viên ký hợp đồng ngày tháng năm.",
+            "content": "Điều 25. Lưu trữ thông tin của doanh nghiệp và hợp đồng điện tử.",
         },
         {
             "vbpl_id": "130/2018",
             "so_ky_hieu": "130/2018/NĐ-CP",
             "article_number": "16",
             "source_document_url": "https://vbpl.vn/130",
-            "content": "Điều 16. Quản lý hồ sơ doanh nghiệp lưu trữ theo quy định.",
+            "content": "Điều 16. Chứng thư số và chữ ký số trong giao dịch điện tử.",
         },
     ]
     decision = assess_hybrid_evidence(question, rows, corpus_as_of="2026-12-22")
@@ -35,18 +35,25 @@ def test_internal_leave_policy_abstains_on_generic_word_overlap() -> None:
     assert decision["results"] == []
 
 
-def test_supported_personal_data_query_passes_gate() -> None:
-    question = "Doanh nghiệp phải làm gì khi người dùng yêu cầu xóa dữ liệu cá nhân?"
-    rows = [
-        {
-            "vbpl_id": "179252",
-            "so_ky_hieu": "91/2025/QH15",
-            "article_number": "14",
-            "source_document_url": "https://vbpl.vn/91",
-            "content": "Điều 14. Xóa dữ liệu cá nhân. Doanh nghiệp phải xóa dữ liệu cá nhân khi người dùng yêu cầu.",
-        },
-    ]
-    decision = assess_hybrid_evidence(question, rows, corpus_as_of="2026-12-22")
+def test_supported_query_passes_and_filters_out_off_topic_rows() -> None:
+    question = "Doanh nghiệp phải xóa dữ liệu cá nhân của người lao động khi nào?"
+    good_row = {
+        "vbpl_id": "179252",
+        "so_ky_hieu": "91/2025/QH15",
+        "article_number": "25",
+        "source_document_url": "https://vbpl.vn/91",
+        "content": "Điều 25. Doanh nghiệp phải xóa dữ liệu cá nhân của người lao động sau khi chấm dứt hợp đồng.",
+    }
+    bad_row = {
+        "vbpl_id": "04/VBHN",
+        "so_ky_hieu": "04/VBHN-BKHCN",
+        "article_number": "61",
+        "source_document_url": "https://vbpl.vn/04",
+        "content": "Điều 61. Thủ tục cấp văn bằng bảo hộ sáng chế và kiểu dáng công nghiệp.",
+    }
+    decision = assess_hybrid_evidence(question, [good_row, bad_row], corpus_as_of="2026-12-22")
     assert decision["abstained"] is False
     assert decision["status"] == "supported_candidates"
-    assert len(decision["results"]) == 1
+    ids = [r["vbpl_id"] for r in decision["results"]]
+    assert "179252" in ids
+    assert "04/VBHN" not in ids

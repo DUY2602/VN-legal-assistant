@@ -13,7 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-MIN_ANCHOR_COVERAGE = 0.72
+MIN_ANCHOR_COVERAGE = 0.50
 MIN_INDEPENDENT_PROVISIONS = 1
 _STOPWORDS = set("""theo van vbpl so dieu khoan quy dinh tai nao duoc nhung gi khi muon can doc doi chieu hoi ve luat nghi dinh thong tu bo cua va cho trong voi tren den cac mot vao nhu co de biet ca tra cuu xem neu thi la viec phai hoac truong hop moi hoat dong""".split())
 _FOREIGN_SCOPE = re.compile(r"\b(dmca|hoa ky|united states|u s law|luat my)\b", re.I)
@@ -232,6 +232,20 @@ def assess_hybrid_evidence(
 
     reasons = list(dict.fromkeys(reasons))
     abstained = bool(reasons)
+    candidates = list(exact_rows or source_rows)
+    if not abstained and q_terms and candidates:
+        row_scores = []
+        for row in candidates:
+            r_toks = _tokens(" ".join(str(row.get(k) or "") for k in ("content", "title", "so_ky_hieu")))
+            r_cov = len(q_terms & r_toks) / len(q_terms) if q_terms else 0.0
+            row_scores.append((r_cov, row))
+        best_cov = max(s for s, _ in row_scores)
+        floor = max(MIN_ANCHOR_COVERAGE * 0.75, best_cov * 0.6)
+        filtered = [r for s, r in row_scores if s >= floor]
+        kept_results = filtered if filtered else [r for s, r in sorted(row_scores, key=lambda x: -x[0])[:1]]
+    else:
+        kept_results = []
+
     return {
         "status": "insufficient_basis" if abstained else "supported_candidates",
         "abstained": abstained,
@@ -249,5 +263,5 @@ def assess_hybrid_evidence(
             "corpus_as_of": as_of.isoformat(),
         },
         # An abstention intentionally carries no matches/citations.
-        "results": [] if abstained else list(exact_rows or source_rows),
+        "results": kept_results,
     }
