@@ -13,7 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v7-core-topic"
+GATE_VERSION = "v8-core-topic-50-top3"
 MIN_ANCHOR_COVERAGE = 0.40
 MIN_RERANK_SCORE = -3.0
 MIN_INDEPENDENT_PROVISIONS = 1
@@ -253,15 +253,14 @@ def assess_hybrid_evidence(
         if t not in _STOPWORDS and t not in _GENERIC_ADMIN_WORDS
     }
     if usable and len(q_topic_all) >= 2:
-        min_topic_hits = max(2, int(len(q_topic_all) * 0.75 + 0.999))
-        best_topic_hits = max(
-            len(q_topic_all & {
+        min_topic_hits = max(2, int(len(q_topic_all) * 0.50 + 0.999))
+        top3_toks: set[str] = set()
+        for row in usable[:3]:
+            top3_toks |= {
                 t for t in re.findall(r"[a-z0-9]{2,}", _fold(" ".join(str(row.get(k) or "") for k in ("content", "title", "so_ky_hieu"))))
                 if t not in _STOPWORDS and t not in _GENERIC_ADMIN_WORDS
-            })
-            for row in usable
-        )
-        if best_topic_hits < min_topic_hits:
+            }
+        if len(q_topic_all & top3_toks) < min_topic_hits:
             reasons.append("retrieved_evidence_missing_core_topic")
 
     reasons = list(dict.fromkeys(reasons))
