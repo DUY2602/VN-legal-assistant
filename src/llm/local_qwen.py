@@ -164,7 +164,8 @@ def expand_evidence_tags(text: str, ev_map: dict[str, dict[str, Any]]) -> tuple[
     seen_tags: set[str] = set()
 
     def _repl(match: re.Match[str]) -> str:
-        tag = f"E{match.group(1)}"
+        num = next(g for g in match.groups() if g is not None)
+        tag = f"E{num}"
         item = ev_map.get(tag)
         if not item:
             return ""
@@ -176,7 +177,7 @@ def expand_evidence_tags(text: str, ev_map: dict[str, dict[str, Any]]) -> tuple[
             used_items.append(item)
         return f"({art_label}, {sym})" if sym else f"({art_label})"
 
-    expanded = re.sub(r"\[E(\d+)\]", _repl, str(text or ""))
+    expanded = re.sub(r"\[E(\d+)\]|\(E(\d+)\)|\bE(\d+)\b", _repl, str(text or ""))
     expanded = re.sub(r"[ \t]{2,}", " ", expanded).strip()
     return expanded, used_items
 
