@@ -377,6 +377,18 @@ def main() -> None:
         h, raw_rows, h_retries, h_timeout = run_hybrid(eq)
         embed_rpc_ms = round((time.perf_counter() - t_h0) * 1000, 1)
 
+        if reranker_mod is not None and raw_rows:
+            import torch
+            _cands = raw_rows[:15]
+            _pairs = [
+                (q["question"], str(r.get("content") or "")[:450])
+                for r in _cands
+            ]
+            with torch.no_grad():
+                _enc = reranker_tok(_pairs, padding=True, truncation=True, max_length=256, return_tensors="pt")
+                _logits = reranker_mod(**_enc).logits.view(-1).tolist()
+            for _r, _lg in zip(_cands, _logits):
+                _r["rerank_score"] = float(_lg)
         gate_dec = assess_hybrid_evidence(q["question"], raw_rows, corpus_as_of="2026-12-13")
         abstained = bool(gate_dec.get("abstained"))
         if q["requires_abstention"]:
