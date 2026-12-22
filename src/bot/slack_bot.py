@@ -601,7 +601,8 @@ def reply_with_ack(
             is_specific_art = bool(_ART_RE.search(q_clean))
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
-                top_pack = pre_top_pack if pre_top_pack else merge_subintent_packs([pack], limit=5)
+                ev_limit = 5 if sub_queries else 3
+                top_pack = (pre_top_pack if pre_top_pack else merge_subintent_packs([pack], limit=ev_limit))[:ev_limit]
                 print(
                     f"[SlackBot] sub_queries={sub_queries} top_pack={[(str(it.get('so_ky_hieu') or ''), _resolve_article_label(it)) for it in top_pack]}",
                     flush=True,
