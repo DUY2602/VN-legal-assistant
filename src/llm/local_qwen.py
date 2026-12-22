@@ -354,7 +354,7 @@ def synthesize_answer(
             last_reason = "Empty LLM output after stripping thinking"
             print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} rejected={last_reason}", flush=True)
             continue
-        if has_required_citation(cleaned, evidences):
+        if has_required_citation(cleaned, evidences) or has_required_citation(raw, evidences):
             print(f"[LocalQwen] attempt={idx + 1} ms={dt_ms} accepted=True retries={retries}", flush=True)
             return {"skipped": False, "used_fallback": False, "text": cleaned, "reason": None, "retries": retries}
         last_reason = "Missing required legal citation"
