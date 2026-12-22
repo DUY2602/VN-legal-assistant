@@ -22,7 +22,13 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import encode_queries_batch, run_live_search  # noqa: E402
-from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
+from src.database.query_helpers import (  # noqa: E402
+    extract_doc_article_pairs,
+    fetch_exact_doc_article_chunks,
+    merge_exact_chunks,
+    translate_en_to_vi_local,
+)
+from src.database.vbpl_abstention import assess_hybrid_evidence, is_english_query  # noqa: E402
 from src.database.vbpl_hybrid_search import extract_relevant_snippet, rerank_vbpl_rows  # noqa: E402
 from src.llm.local_qwen import (  # noqa: E402
     DEFAULT_CONFIG as LLM_DEFAULT_CONFIG,
@@ -488,7 +494,15 @@ def reply_with_ack(
             ack_ms = (time.perf_counter() - ta) * 1000
 
     q_pre = _MENTION_RE.sub("", text or "").strip()
-    sub_queries = split_query_subintents(q_pre) if (llm_enabled and not _ART_RE.search(q_pre)) else []
+    q_search = q_pre
+    was_translated = False
+    if llm_enabled and is_english_query(q_pre):
+        with _LLM_LOCK:
+            q_search, was_translated = translate_en_to_vi_local(q_pre)
+        if was_translated:
+            print(f"[SlackBot] translated_en_vi={q_search!r}", flush=True)
+    exact_pairs = extract_doc_article_pairs(q_search)
+    sub_queries = split_query_subintents(q_search) if (llm_enabled and not _ART_RE.search(q_search)) else []
 
     def _run_batch_multi_search(main_q: str, subs: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
         """Encode main+sub queries in 1 ONNX batch, call Supabase RPC in parallel, rerank ONCE."""
@@ -541,6 +555,15 @@ def reply_with_ack(
             main_rows = _rpc_only((main_q, embs[0], 12))
             merged = merge_subintent_packs([main_rows], limit=12)
 
+        if exact_pairs:
+            exact_rows = fetch_exact_doc_article_chunks(sb, exact_pairs)
+            if exact_rows:
+                merged = merge_exact_chunks(merged, exact_rows)
+                print(
+                    f"[SlackBot] exact_pair_lookup pairs={exact_pairs} fetched={len(exact_rows)} merged={len(merged)}",
+                    flush=True,
+                )
+
         t_rk0 = time.perf_counter()
         reranked = rerank_vbpl_rows(merged, main_q) if merged else []
         rerank_ms = (time.perf_counter() - t_rk0) * 1000
@@ -570,8 +593,8 @@ def reply_with_ack(
         last_err: Exception | None = None
         for attempt in range(2):
             try:
-                if sub_queries:
-                    res, pre_top_pack = _run_batch_multi_search(q_pre, sub_queries)
+                if sub_queries or exact_pairs or was_translated:
+                    res, pre_top_pack = _run_batch_multi_search(q_search, sub_queries)
                 else:
                     tq_s0 = time.perf_counter()
                     res = handle_query(text)
