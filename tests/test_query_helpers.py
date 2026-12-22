@@ -1,0 +1,73 @@
+"""Unit tests for generic (doc_code, article) extraction, dedup merge, and EN->VI translation."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from src.database.query_helpers import (
+    extract_doc_article_pairs,
+    merge_exact_chunks,
+    preserves_codes_and_articles,
+    translate_en_to_vi_local,
+)
+from src.database.vbpl_abstention import assess_hybrid_evidence
+
+
+def test_extract_multi_doc_multi_article_pairs() -> None:
+    q = "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 21, 22 VBHN 39/VBHN-VPQH"
+    pairs = extract_doc_article_pairs(q)
+    assert ("91/2025/QH15", "4") in pairs
+    assert ("39/VBHN-VPQH", "21") in pairs
+    assert ("39/VBHN-VPQH", "22") in pairs
+
+
+def test_merge_exact_chunks_deduplicates_by_chunk_id() -> None:
+    base = [{"chunk_id": "c1", "content": "old"}, {"chunk_id": "c2", "content": "keep"}]
+    exact = [{"chunk_id": "c1", "content": "exact"}, {"chunk_id": "c3", "content": "new"}]
+    merged = merge_exact_chunks(base, exact)
+    ids = [r["chunk_id"] for r in merged]
+    assert ids == ["c1", "c3", "c2"]
+
+
+def test_missing_article_still_abstains_strictly() -> None:
+    q = "Theo Điều 999 Luật 91/2025/QH15 quy định gì về dữ liệu cá nhân?"
+    rows = [
+        {
+            "vbpl_id": "179252",
+            "so_ky_hieu": "91/2025/QH15",
+            "article_number": "4",
+            "source_document_url": "https://vbpl.vn/91",
+            "content": "Điều 4. Quyền và nghĩa vụ về dữ liệu cá nhân.",
+            "rerank_score": 1.2,
+        }
+    ]
+    dec = assess_hybrid_evidence(q, rows, corpus_as_of="2026-12-22")
+    assert dec["abstained"] is True
+    assert "explicit_article_not_found_for_requested_source" in dec["reason_codes"]
+
+
+def test_en_to_vi_preserves_codes_and_falls_back_on_error() -> None:
+    q_vi = "Doanh nghiệp phải xóa dữ liệu cá nhân khi nào?"
+    out_vi, flag_vi = translate_en_to_vi_local(q_vi, llm_fn=lambda _p: "SHOULD NOT CALL")
+    assert (out_vi, flag_vi) == (q_vi, False)
+
+    q_en = "What are the validity requirements under Article 117 of Law 91/2015/QH13?"
+    assert preserves_codes_and_articles(q_en, "Điều kiện có hiệu lực theo Điều 117 Luật 91/2015/QH13 là gì?") is True
+    assert preserves_codes_and_articles(q_en, "Điều kiện có hiệu lực là gì?") is False
+
+    out_ok, flag_ok = translate_en_to_vi_local(
+        q_en,
+        llm_fn=lambda _p: "Điều kiện có hiệu lực theo Điều 117 Luật 91/2015/QH13 là gì?",
+    )
+    assert flag_ok is True
+    assert "91/2015/QH13" in out_ok and "Điều 117" in out_ok
+
+    def _boom(_p: str) -> str:
+        raise RuntimeError("llm down")
+
+    out_fb, flag_fb = translate_en_to_vi_local(q_en, llm_fn=_boom)
+    assert (out_fb, flag_fb) == (q_en, False)
