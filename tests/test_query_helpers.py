@@ -71,3 +71,30 @@ def test_en_to_vi_preserves_codes_and_falls_back_on_error() -> None:
 
     out_fb, flag_fb = translate_en_to_vi_local(q_en, llm_fn=_boom)
     assert (out_fb, flag_fb) == (q_en, False)
+
+
+def test_multi_doc_pair_verification_passes_when_all_present_and_abstains_when_one_missing() -> None:
+    q = "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 21 VBHN 39/VBHN-VPQH về dữ liệu cá nhân."
+    row_a = {
+        "vbpl_id": "179252",
+        "so_ky_hieu": "91/2025/QH15",
+        "article_number": "4",
+        "source_document_url": "https://vbpl.vn/91",
+        "content": "Điều 4. Quyền của chủ thể dữ liệu cá nhân đối chiếu VBHN.",
+        "rerank_score": 1.0,
+    }
+    row_b = {
+        "vbpl_id": "39vbhn",
+        "so_ky_hieu": "39/VBHN-VPQH",
+        "article_number": "21",
+        "source_document_url": "https://vbpl.vn/39",
+        "content": "Điều 21. Thu thập và xử lý dữ liệu cá nhân.",
+        "rerank_score": 0.9,
+    }
+    dec_ok = assess_hybrid_evidence(q, [row_a, row_b], corpus_as_of="2026-12-22")
+    assert "explicit_article_not_found_for_requested_source" not in dec_ok["reason_codes"]
+
+    q_miss = "Đối chiếu Điều 4 Luật 91/2025/QH15 và Điều 999 VBHN 39/VBHN-VPQH về dữ liệu cá nhân."
+    dec_miss = assess_hybrid_evidence(q_miss, [row_a, row_b], corpus_as_of="2026-12-22")
+    assert dec_miss["abstained"] is True
+    assert "explicit_article_not_found_for_requested_source" in dec_miss["reason_codes"]

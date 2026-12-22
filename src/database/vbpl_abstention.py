@@ -13,7 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v9-core-topic-60-top3"
+GATE_VERSION = "v10-pair-check"
 MIN_ANCHOR_COVERAGE = 0.40
 MIN_RERANK_SCORE = -3.0
 MIN_INDEPENDENT_PROVISIONS = 1
@@ -237,12 +237,26 @@ def assess_hybrid_evidence(
                 reasons.append("explicit_source_not_in_official_corpus")
         if not exact_rows and not reasons:
             reasons.append("primary_explicit_source_not_found_in_retrieved_evidence")
-        articles = _ARTICLE.findall(q_fold)
-        if articles and exact_rows and not any(
-            _fold(str(row.get("article_number") or "")) == articles[-1]
-            for row in exact_rows
-        ):
-            reasons.append("explicit_article_not_found_for_requested_source")
+        from src.database.query_helpers import extract_doc_article_pairs
+        doc_art_pairs = extract_doc_article_pairs(question)
+        if doc_art_pairs:
+            missing_pair = any(
+                not any(
+                    _fold(dc) in _source_identity(row)
+                    and _fold(str(row.get("article_number") or "")) == _fold(an)
+                    for row in source_rows
+                )
+                for dc, an in doc_art_pairs
+            )
+            if missing_pair:
+                reasons.append("explicit_article_not_found_for_requested_source")
+        else:
+            articles = _ARTICLE.findall(q_fold)
+            if articles and exact_rows and not any(
+                _fold(str(row.get("article_number") or "")) == articles[-1]
+                for row in exact_rows
+            ):
+                reasons.append("explicit_article_not_found_for_requested_source")
 
     if usable:
         private_entities = _extract_named_private_entities(question)
