@@ -57,3 +57,29 @@ def test_supported_query_passes_and_filters_out_off_topic_rows() -> None:
     ids = [r["vbpl_id"] for r in decision["results"]]
     assert "179252" in ids
     assert "04/VBHN" not in ids
+
+
+def test_semantic_rerank_score_rejects_off_topic_high_lexical_overlap() -> None:
+    question = "Khi nhân viên xin nghỉ phép dài ngày, doanh nghiệp cần lưu hồ sơ những gì?"
+    rows = [
+        {
+            "vbpl_id": "30/2011",
+            "so_ky_hieu": "30/2011/TT-BTTTT",
+            "article_number": "25",
+            "source_document_url": "https://vbpl.vn/30",
+            "content": "Điều 25. Giấy phép và lưu trữ hồ sơ doanh nghiệp nhân viên dài ngày.",
+            "rerank_score": -1.8,
+        },
+        {
+            "vbpl_id": "04/VBHN",
+            "so_ky_hieu": "04/VBHN-BKHCN",
+            "article_number": "61",
+            "source_document_url": "https://vbpl.vn/04",
+            "content": "Điều 61. Sở hữu công nghiệp, cấp giấy phép và lưu hồ sơ doanh nghiệp.",
+            "rerank_score": -2.4,
+        },
+    ]
+    decision = assess_hybrid_evidence(question, rows, corpus_as_of="2026-12-22")
+    assert decision["abstained"] is True
+    assert "retrieved_evidence_below_semantic_rerank_floor" in decision["reason_codes"]
+    assert decision["results"] == []

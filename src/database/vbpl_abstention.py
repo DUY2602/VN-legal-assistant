@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any, Sequence
 
 MIN_ANCHOR_COVERAGE = 0.50
+MIN_RERANK_SCORE = 0.0
 MIN_INDEPENDENT_PROVISIONS = 1
 _STOPWORDS = set("""theo van vbpl so dieu khoan quy dinh tai nao duoc nhung gi khi muon can doc doi chieu hoi ve luat nghi dinh thong tu bo cua va cho trong voi tren den cac mot vao nhu co de biet ca tra cuu xem neu thi la viec phai hoac truong hop moi hoat dong""".split())
 _FOREIGN_SCOPE = re.compile(r"\b(dmca|hoa ky|united states|u s law|luat my)\b", re.I)
@@ -172,6 +173,15 @@ def assess_hybrid_evidence(
     reasons: list[str] = []
     q_fold = _fold(question)
     source_rows = list(rows)
+    has_rerank = any(isinstance(r.get("rerank_score"), (int, float)) for r in source_rows)
+    if has_rerank:
+        sem_rows = [
+            r for r in source_rows
+            if isinstance(r.get("rerank_score"), (int, float)) and float(r["rerank_score"]) >= MIN_RERANK_SCORE
+        ]
+        if not sem_rows:
+            reasons.append("retrieved_evidence_below_semantic_rerank_floor")
+        source_rows = sem_rows
     usable = [row for row in source_rows if _citation_ready(row)]
     provisions = {
         (str(row.get("vbpl_id")), str(row.get("article_number")), str(row.get("clause_number") or ""))
