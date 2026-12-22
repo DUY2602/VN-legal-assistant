@@ -197,7 +197,11 @@ def rerank_vbpl_rows(
     with torch.no_grad():
         enc = tok(pairs, padding=True, truncation=True, max_length=256, return_tensors="pt")
         logits = mod(**enc).logits.view(-1).tolist()
-    blended = [(0.70 * (1.0 / (1.0 + math.exp(-float(lg)))) + 0.30 * (1.0 - i / len(cands)), i, r) for i, (r, lg) in enumerate(zip(cands, logits))]
+    blended = []
+    for i, (r, lg) in enumerate(zip(cands, logits)):
+        score = float(lg)
+        r["rerank_score"] = score
+        blended.append((0.70 * (1.0 / (1.0 + math.exp(-score))) + 0.30 * (1.0 - i / len(cands)), i, r))
     blended.sort(key=lambda x: (x[0], -x[1]), reverse=True)
     return [r for _, _, r in blended] + ordered[len(cands):]
 

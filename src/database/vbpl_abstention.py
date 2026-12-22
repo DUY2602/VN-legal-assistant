@@ -13,7 +13,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Sequence
 
-GATE_VERSION = "v2-rerank0"
+GATE_VERSION = "v3-rerank-attached"
 MIN_ANCHOR_COVERAGE = 0.50
 MIN_RERANK_SCORE = 0.0
 MIN_INDEPENDENT_PROVISIONS = 1
