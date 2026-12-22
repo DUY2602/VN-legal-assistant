@@ -617,10 +617,9 @@ def reply_with_ack(
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
                     expanded_text, used_items = expand_evidence_tags(syn["text"], ev_map)
-                    if used_items:
+                    sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=expanded_text)
+                    if not sources_block and used_items:
                         sources_block = _format_sources_block(used_items, max_sources=5)
-                    else:
-                        sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=expanded_text)
                     parts = _split_slack_messages(f"{expanded_text}\n\n{sources_block}")
                     _set_cached_parts(key, parts)
                 else:
