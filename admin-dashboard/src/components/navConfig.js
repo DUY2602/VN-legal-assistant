@@ -40,17 +40,17 @@ export const SEARCH_CONFIG_BY_TAB = {
   },
   policies: {
     mode: 'policies',
-    connected: false,
+    connected: true,
     placeholder: 'Tìm mã POL hoặc tên chính sách...',
     filters: ['category', 'status'],
-    notice: 'Chưa kết nối dữ liệu thật — đang hiển thị dữ liệu mẫu cục bộ.',
+    notice: '',
   },
   employees: {
     mode: 'employees',
-    connected: false,
-    placeholder: 'Tìm nhân sự (dữ liệu mẫu)...',
+    connected: true,
+    placeholder: 'Tìm mã NV, họ tên hoặc email...',
     filters: ['department', 'role'],
-    notice: 'Chưa kết nối dữ liệu thật — đang hiển thị dữ liệu mẫu cục bộ.',
+    notice: '',
   },
 };
 

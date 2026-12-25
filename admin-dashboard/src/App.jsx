@@ -9,8 +9,7 @@ import ErrorDocsPage from './components/ErrorDocsPage';
 import EmployeesPage from './components/EmployeesPage';
 import AdminProfileMenu from './components/AdminProfileMenu';
 import Toast from './components/Toast';
-import { fetchOverview, fetchDocuments } from './services/adminApi';
-import { INITIAL_POLICIES, INITIAL_EMPLOYEES } from './data/dashboardData';
+import { fetchOverview, fetchDocuments, fetchPolicies, fetchEmployees } from './services/adminApi';
 
 const PAGE_META = {
   overview: {
@@ -42,8 +41,8 @@ export default function App() {
   const [overview, setOverview] = useState(null);
   const [laws, setLaws] = useState([]);
   const [lawsTotal, setLawsTotal] = useState(0);
-  const [policies, setPolicies] = useState(INITIAL_POLICIES);
-  const [employees, setEmployees] = useState(INITIAL_EMPLOYEES);
+  const [policies, setPolicies] = useState([]);
+  const [employees, setEmployees] = useState([]);
   const [errorFiles, setErrorFiles] = useState([]);
 
   const [loading, setLoading] = useState(true);
@@ -63,18 +62,24 @@ export default function App() {
     setLoading(true);
     setApiError(null);
     try {
-      const [ov, docsRes] = await Promise.all([
+      const [ov, docsRes, polRes, empRes] = await Promise.all([
         fetchOverview(),
         fetchDocuments({ page: 1, page_size: 100 }),
+        fetchPolicies({ include_deleted: false }),
+        fetchEmployees({ include_inactive: true }),
       ]);
       setOverview(ov);
       setLaws(docsRes.items || []);
       setLawsTotal(docsRes.total ?? (docsRes.items || []).length);
+      setPolicies(polRes.items || []);
+      setEmployees(empRes.items || []);
       setErrorFiles(ov.errorFiles || []);
     } catch (err) {
       setOverview(null);
       setLaws([]);
       setLawsTotal(0);
+      setPolicies([]);
+      setEmployees([]);
       setErrorFiles([]);
       setApiError(err.message || 'Không kết nối được tới Admin API (cổng 8000).');
     } finally {

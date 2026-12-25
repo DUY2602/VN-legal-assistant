@@ -51,12 +51,12 @@ test('getSearchConfigForTab returns context-aware fields per tab', () => {
   assert.deepEqual(errors.filters, ['errorType', 'resolutionStatus']);
 
   const policies = getSearchConfigForTab('policies');
-  assert.equal(policies.connected, false);
-  assert.match(policies.notice, /Chưa kết nối/i);
+  assert.equal(policies.connected, true);
+  assert.equal(policies.notice, '');
 
   const employees = getSearchConfigForTab('employees');
-  assert.equal(employees.connected, false);
-  assert.match(employees.notice, /Chưa kết nối/i);
+  assert.equal(employees.connected, true);
+  assert.equal(employees.notice, '');
 });
 
 test('SHARED_DOC_STYLES exposes synchronized tokens and motion-reduce nav classes', () => {

@@ -426,6 +426,119 @@ class ContentUpdate(BaseModel):
     editor: Optional[str] = "admin"
 
 
+def map_policy_row(row: dict[str, Any]) -> dict[str, Any]:
+    scope = str(row.get("scope_status") or "in_scope")
+    return {
+        "id": str(row.get("id") or row.get("code") or ""),
+        "code": row.get("code") or "",
+        "title": row.get("title") or "",
+        "category": row.get("category") or "General People Policies",
+        "version": row.get("version") or "1.0",
+        "jurisdiction": row.get("jurisdiction") or "Toàn công ty",
+        "effectiveDate": str(row.get("effective_date") or ""),
+        "status": row.get("status") or "Draft",
+        "fileName": row.get("file_name") or "",
+        "content": row.get("content_html") or "",
+        "contentText": row.get("content_text") or "",
+        "contentSha256": row.get("content_sha256"),
+        "scopeStatus": scope,
+        "isDeleted": scope == "removed",
+        "createdAt": row.get("created_at") or "",
+        "updatedAt": row.get("updated_at") or "",
+    }
+
+
+def map_employee_row(row: dict[str, Any]) -> dict[str, Any]:
+    active = bool(row.get("is_active", True))
+    return {
+        "id": str(row.get("id") or row.get("code") or ""),
+        "empCode": row.get("code") or "",
+        "name": row.get("full_name") or "",
+        "email": row.get("email") or "",
+        "role": row.get("role") or "Viewer",
+        "accessLevel": row.get("access_level") or "Viewer",
+        "department": row.get("department") or "",
+        "isActive": active,
+        "status": "Active" if active else "Inactive",
+        "createdAt": row.get("created_at") or "",
+        "updatedAt": row.get("updated_at") or "",
+    }
+
+
+def _insert_edit_version_row(
+    sb: Any,
+    doc_id: str,
+    content_html: str,
+    content_text: str,
+    sha256: str,
+    summary: str,
+    edited_by: str,
+) -> Optional[dict[str, Any]]:
+    """Insert a new immutable row into public.vbpl_document_edit_versions (next version_number)."""
+    existing = (
+        sb.table("vbpl_document_edit_versions")
+        .select("version_number")
+        .eq("vbpl_id", doc_id)
+        .order("version_number", desc=True)
+        .limit(1)
+        .execute()
+        .data
+        or []
+    )
+    next_ver = (int(existing[0]["version_number"]) + 1) if existing else 1
+    row = {
+        "vbpl_id": doc_id,
+        "version_number": next_ver,
+        "content_html": content_html,
+        "content_text": content_text,
+        "content_sha256": sha256,
+        "summary": summary or "Chỉnh sửa nội dung",
+        "edited_by": edited_by or "admin",
+    }
+    res = sb.table("vbpl_document_edit_versions").insert(row).execute()
+    return res.data[0] if res.data else row
+
+
+class PolicyCreate(BaseModel):
+    code: str = Field(..., min_length=1)
+    title: str = Field(..., min_length=1)
+    category: str = "General People Policies"
+    version: str = "1.0"
+    jurisdiction: str = "Toàn công ty"
+    effectiveDate: Optional[str] = None
+    status: str = "Draft"
+    content: str = ""
+
+
+class PolicyUpdate(BaseModel):
+    title: Optional[str] = None
+    category: Optional[str] = None
+    version: Optional[str] = None
+    jurisdiction: Optional[str] = None
+    effectiveDate: Optional[str] = None
+    status: Optional[str] = None
+    content: Optional[str] = None
+
+
+class EmployeeCreate(BaseModel):
+    empCode: str = Field(..., min_length=1)
+    name: str = Field(..., min_length=1)
+    email: str = Field(..., min_length=3)
+    role: str = "Viewer"
+    accessLevel: str = "Viewer"
+    department: str = ""
+    status: str = "Active"
+
+
+class EmployeeUpdate(BaseModel):
+    name: Optional[str] = None
+    email: Optional[str] = None
+    role: Optional[str] = None
+    accessLevel: Optional[str] = None
+    department: Optional[str] = None
+    status: Optional[str] = None
+
+
 def create_admin_app() -> FastAPI:
     app = FastAPI(title="VN Legal Assistant Admin API", version="1.1.0")
     app.add_middleware(
@@ -471,6 +584,23 @@ def create_admin_app() -> FastAPI:
                 active += 1
             if str(d.get("vbpl_id")) not in ft_ids:
                 missing_ft.append(map_document_row(d))
+        policies_count = 0
+        policies_approved = 0
+        employees_count = 0
+        employees_active = 0
+        try:
+            p_rows = sb.table("internal_policies").select("status,scope_status").execute().data or []
+            active_p = [r for r in p_rows if str(r.get("scope_status") or "in_scope") != "removed"]
+            policies_count = len(active_p)
+            policies_approved = sum(1 for r in active_p if str(r.get("status") or "").lower() == "approved")
+        except Exception:
+            pass
+        try:
+            e_rows = sb.table("admin_employees").select("is_active").execute().data or []
+            employees_count = len(e_rows)
+            employees_active = sum(1 for r in e_rows if bool(r.get("is_active", True)))
+        except Exception:
+            pass
         return {
             "total": active_docs,
             "active": active,
@@ -480,6 +610,10 @@ def create_admin_app() -> FastAPI:
             "byType": by_type,
             "missingFullTextCount": len(missing_ft),
             "errorFiles": missing_ft[:50],
+            "policiesCount": policies_count,
+            "policiesApproved": policies_approved,
+            "employeesCount": employees_count,
+            "employeesActive": employees_active,
         }
 
     @app.get("/api/admin/documents/suggest")
@@ -595,6 +729,19 @@ def create_admin_app() -> FastAPI:
                 "plain_text": plain,
             },
         )
+        version_row = None
+        try:
+            version_row = _insert_edit_version_row(
+                sb,
+                doc_id=doc_id,
+                content_html=clean,
+                content_text=plain,
+                sha256=sha,
+                summary=payload.summary or "Chỉnh sửa nội dung",
+                edited_by=payload.editor or "admin",
+            )
+        except Exception:
+            version_row = None
         sb.table("vbpl_document_fulltexts").update(
             {"normalized_text": plain, "normalized_sha256": sha}
         ).eq("vbpl_id", doc_id).execute()
@@ -608,6 +755,7 @@ def create_admin_app() -> FastAPI:
         return {
             "document": map_document_row(doc),
             "version_recorded": True,
+            "version": version_row,
             "sha256": sha,
             "content": clean,
             "plain_text": plain,
@@ -616,6 +764,20 @@ def create_admin_app() -> FastAPI:
             "reindex_status": "queued",
             "cache_invalidation": sig,
         }
+
+    @app.get("/api/admin/documents/{doc_id}/versions")
+    def list_document_versions(doc_id: str) -> dict[str, Any]:
+        sb = _get_supabase()
+        rows = (
+            sb.table("vbpl_document_edit_versions")
+            .select("id,vbpl_id,version_number,content_sha256,summary,edited_by,created_at")
+            .eq("vbpl_id", doc_id)
+            .order("version_number", desc=True)
+            .execute()
+            .data
+            or []
+        )
+        return {"items": rows, "total": len(rows)}
 
     @app.get("/api/admin/documents/{doc_id}/graph")
     def get_document_graph(doc_id: str) -> dict[str, Any]:
@@ -738,6 +900,197 @@ def create_admin_app() -> FastAPI:
             "reindex_status": "queued",
             "cache_invalidation": sig,
         }
+
+    # ------------------------------------------------------------------
+    # Internal Policies (public.internal_policies)
+    # ------------------------------------------------------------------
+    @app.get("/api/admin/policies")
+    def list_policies(
+        q: str = "",
+        category: str = "",
+        status: str = "",
+        include_deleted: bool = False,
+    ) -> dict[str, Any]:
+        sb = _get_supabase()
+        rows = sb.table("internal_policies").select("*").order("code").execute().data or []
+        qf = fold_vi(q).strip()
+        cf = category.strip().lower()
+        sf = status.strip().lower()
+        items = []
+        for r in rows:
+            scope = str(r.get("scope_status") or "in_scope")
+            if not include_deleted and scope == "removed":
+                continue
+            if cf and cf != "all" and str(r.get("category") or "").lower() != cf:
+                continue
+            if sf and sf != "all" and str(r.get("status") or "").lower() != sf:
+                continue
+            if qf and qf not in fold_vi(f"{r.get('code') or ''} {r.get('title') or ''} {r.get('category') or ''}"):
+                continue
+            items.append(map_policy_row(r))
+        return {"items": items, "total": len(items)}
+
+    @app.get("/api/admin/policies/{policy_id}")
+    def get_policy(policy_id: str) -> dict[str, Any]:
+        sb = _get_supabase()
+        col = "id" if policy_id.isdigit() else "code"
+        rows = sb.table("internal_policies").select("*").eq(col, int(policy_id) if col == "id" else policy_id).limit(1).execute().data or []
+        if not rows:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        return map_policy_row(rows[0])
+
+    @app.post("/api/admin/policies", dependencies=[Depends(require_admin_token)])
+    def create_policy(payload: PolicyCreate) -> dict[str, Any]:
+        sb = _get_supabase()
+        clean = sanitize_html(payload.content)
+        plain = html_to_plain_text(clean)
+        sha = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else None
+        row = {
+            "code": payload.code.strip(),
+            "title": payload.title.strip(),
+            "category": payload.category.strip(),
+            "version": payload.version.strip(),
+            "jurisdiction": payload.jurisdiction.strip(),
+            "effective_date": payload.effectiveDate or None,
+            "status": payload.status if payload.status in ("Draft", "In Review", "Approved", "Archived") else "Draft",
+            "content_html": clean,
+            "content_text": plain,
+            "content_sha256": sha,
+            "scope_status": "in_scope",
+        }
+        res = sb.table("internal_policies").insert(row).execute()
+        return {"policy": map_policy_row(res.data[0] if res.data else row)}
+
+    @app.patch("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
+    def update_policy(policy_id: str, payload: PolicyUpdate) -> dict[str, Any]:
+        sb = _get_supabase()
+        col = "id" if policy_id.isdigit() else "code"
+        key_val: Any = int(policy_id) if col == "id" else policy_id
+        updates: dict[str, Any] = {}
+        if payload.title is not None:
+            updates["title"] = payload.title.strip()
+        if payload.category is not None:
+            updates["category"] = payload.category.strip()
+        if payload.version is not None:
+            updates["version"] = payload.version.strip()
+        if payload.jurisdiction is not None:
+            updates["jurisdiction"] = payload.jurisdiction.strip()
+        if payload.effectiveDate is not None:
+            updates["effective_date"] = payload.effectiveDate or None
+        if payload.status is not None and payload.status in ("Draft", "In Review", "Approved", "Archived"):
+            updates["status"] = payload.status
+        if payload.content is not None:
+            clean = sanitize_html(payload.content)
+            plain = html_to_plain_text(clean)
+            updates["content_html"] = clean
+            updates["content_text"] = plain
+            updates["content_sha256"] = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else None
+        if not updates:
+            raise HTTPException(status_code=400, detail="No valid fields to update")
+        res = sb.table("internal_policies").update(updates).eq(col, key_val).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        return {"policy": map_policy_row(res.data[0])}
+
+    @app.delete("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
+    def delete_policy(policy_id: str) -> dict[str, Any]:
+        """Soft-delete policy by setting scope_status='removed'."""
+        sb = _get_supabase()
+        col = "id" if policy_id.isdigit() else "code"
+        key_val: Any = int(policy_id) if col == "id" else policy_id
+        res = sb.table("internal_policies").update({"scope_status": "removed"}).eq(col, key_val).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(res.data[0])}
+
+    @app.post("/api/admin/policies/{policy_id}/restore", dependencies=[Depends(require_admin_token)])
+    def restore_policy(policy_id: str) -> dict[str, Any]:
+        sb = _get_supabase()
+        col = "id" if policy_id.isdigit() else "code"
+        key_val: Any = int(policy_id) if col == "id" else policy_id
+        res = sb.table("internal_policies").update({"scope_status": "in_scope"}).eq(col, key_val).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        return {"restored": policy_id, "policy": map_policy_row(res.data[0])}
+
+    # ------------------------------------------------------------------
+    # Admin Employees (public.admin_employees — no passwords stored)
+    # ------------------------------------------------------------------
+    @app.get("/api/admin/employees")
+    def list_employees(
+        q: str = "",
+        department: str = "",
+        role: str = "",
+        include_inactive: bool = True,
+    ) -> dict[str, Any]:
+        sb = _get_supabase()
+        rows = sb.table("admin_employees").select("*").order("code").execute().data or []
+        qf = fold_vi(q).strip()
+        df = department.strip().lower()
+        rf = role.strip().lower()
+        items = []
+        for r in rows:
+            if not include_inactive and not bool(r.get("is_active", True)):
+                continue
+            if df and df != "all" and str(r.get("department") or "").lower() != df:
+                continue
+            if rf and rf != "all" and rf not in str(r.get("role") or "").lower():
+                continue
+            if qf and qf not in fold_vi(f"{r.get('code') or ''} {r.get('full_name') or ''} {r.get('email') or ''}"):
+                continue
+            items.append(map_employee_row(r))
+        return {"items": items, "total": len(items)}
+
+    @app.post("/api/admin/employees", dependencies=[Depends(require_admin_token)])
+    def create_employee(payload: EmployeeCreate) -> dict[str, Any]:
+        sb = _get_supabase()
+        row = {
+            "code": payload.empCode.strip(),
+            "full_name": payload.name.strip(),
+            "email": payload.email.strip().lower(),
+            "role": payload.role.strip(),
+            "access_level": payload.accessLevel if payload.accessLevel in ("Admin", "Editor", "Viewer") else "Viewer",
+            "department": payload.department.strip(),
+            "is_active": payload.status.strip().lower() == "active",
+        }
+        res = sb.table("admin_employees").insert(row).execute()
+        return {"employee": map_employee_row(res.data[0] if res.data else row)}
+
+    @app.patch("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
+    def update_employee(emp_id: str, payload: EmployeeUpdate) -> dict[str, Any]:
+        sb = _get_supabase()
+        col = "id" if emp_id.isdigit() else "code"
+        key_val: Any = int(emp_id) if col == "id" else emp_id
+        updates: dict[str, Any] = {}
+        if payload.name is not None:
+            updates["full_name"] = payload.name.strip()
+        if payload.email is not None:
+            updates["email"] = payload.email.strip().lower()
+        if payload.role is not None:
+            updates["role"] = payload.role.strip()
+        if payload.accessLevel is not None and payload.accessLevel in ("Admin", "Editor", "Viewer"):
+            updates["access_level"] = payload.accessLevel
+        if payload.department is not None:
+            updates["department"] = payload.department.strip()
+        if payload.status is not None:
+            updates["is_active"] = payload.status.strip().lower() == "active"
+        if not updates:
+            raise HTTPException(status_code=400, detail="No valid fields to update")
+        res = sb.table("admin_employees").update(updates).eq(col, key_val).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
+        return {"employee": map_employee_row(res.data[0])}
+
+    @app.delete("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
+    def deactivate_employee(emp_id: str) -> dict[str, Any]:
+        """Soft-deactivate employee (is_active=false); never hard-delete."""
+        sb = _get_supabase()
+        col = "id" if emp_id.isdigit() else "code"
+        key_val: Any = int(emp_id) if col == "id" else emp_id
+        res = sb.table("admin_employees").update({"is_active": False}).eq(col, key_val).execute()
+        if not res.data:
+            raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
+        return {"deactivated": emp_id, "employee": map_employee_row(res.data[0])}
 
     return app
 
