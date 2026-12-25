@@ -92,6 +92,42 @@ def _truncate_sentences(text: str, limit: int) -> str:
     return _truncate_words(clean, limit)
 
 
+_DUP_PAREN_CIT_RE = re.compile(r"(\([^()\n]+\))(?:\s*[,;]\s*|\s+)\1(?=$|[\s.,;:!?])")
+_STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*)\*(?!\*)[ \t]+")
+_META_MISSING_LINE_RE = re.compile(
+    r"(?im)^[ \t]*(?:[•\-]\s*)?ngữ cảnh hiện chưa nêu chi tiết về ý còn thiếu[.!…\s]*$"
+)
+
+
+def _polish_answer_body(text: str) -> str:
+    """Pure, idempotent cosmetic cleanup for answer body BEFORE the Nguồn: block."""
+    out = str(text or "")
+    if not out.strip():
+        return out
+
+    # 1. Collapse adjacent identical parenthetical citations: (A), (A) -> (A)
+    while True:
+        new_out = _DUP_PAREN_CIT_RE.sub(r"\1", out)
+        if new_out == out:
+            break
+        out = new_out
+
+    # 2. Drop single stray leading '*' on a line; keep '**bold**' and '•' bullets intact.
+    out = _STRAY_LEADING_STAR_RE.sub(r"\1", out)
+
+    # 3. Drop standalone meta line only when substantive answer content remains.
+    lines = out.splitlines()
+    kept = [ln for ln in lines if not _META_MISSING_LINE_RE.match(ln)]
+    if len(kept) < len(lines):
+        remaining = "\n".join(ln for ln in kept if ln.strip()).strip()
+        if len(remaining) >= 15:
+            out = "\n".join(kept)
+
+    # Normalize excess blank lines left behind.
+    out = re.sub(r"\n{3,}", "\n\n", out).strip()
+    return out
+
+
 def is_single_article_fastpath(question: str, pairs: list[tuple[str, str]] | None = None) -> bool:
     """Only use the 1-article verbatim fast-path for a single non-comparison (doc, article) query."""
     q = str(question or "")
@@ -695,6 +731,7 @@ def reply_with_ack(
                 llm_ms = (time.perf_counter() - tl0) * 1000
                 if not syn.get("used_fallback") and syn.get("text"):
                     expanded_text, used_items = expand_evidence_tags(syn["text"], ev_map)
+                    expanded_text = _polish_answer_body(expanded_text)
                     sources_block = _format_sources_block(top_pack, max_sources=5, answer_text=expanded_text)
                     if not sources_block and used_items:
                         sources_block = _format_sources_block(used_items, max_sources=5)
