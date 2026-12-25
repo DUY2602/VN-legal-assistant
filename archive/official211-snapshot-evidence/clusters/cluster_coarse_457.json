@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_457",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biện pháp khắc phục hậu quả buộc thay đổi thông tin tên miền “.vn”",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Biện pháp khắc phục hậu quả buộc thay đổi thông tin tên miền “.vn”; thuộc văn bản về Trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu… (14/2016/TTLT-BTTTT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "7fb349f8-dad9-51f3-938d-520a914db937",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1315,
+      "span_end_char": 1466
+    },
+    {
+      "node_id": "2ca86815-15cf-5569-895c-bc5f02ec8d1d",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 5",
+      "span_start_char": 3760,
+      "span_end_char": 4319
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "7fb349f8-dad9-51f3-938d-520a914db937",
+      "node_label": "Điều 1",
+      "chunk_id": "7fb349f8-dad9-51f3-938d-520a914db937",
+      "evidence_start": 1315,
+      "evidence_end": 1535,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư liên tịch này hướng dẫn trình tự, thủ tục thay đổi, trả lại, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ.\nĐiều 2. Đối tượng áp dụng\nThông tư liên tịch này được áp dụng đối với",
+      "evidence_sha256": "01756b05b71a5d4deac705b464624eca730601e30241e1668c78cadd1616beb0"
+    },
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "2ca86815-15cf-5569-895c-bc5f02ec8d1d",
+      "node_label": "Điều 5",
+      "chunk_id": "2ca86815-15cf-5569-895c-bc5f02ec8d1d",
+      "evidence_start": 3760,
+      "evidence_end": 3980,
+      "evidence_text": "Điều 5. Biện pháp khắc phục hậu quả buộc thay đổi thông tin tên miền “.vn”\nNgười có thẩm quyền xử phạt vi phạm hành chính áp dụng biện pháp khắc phục hậu quả buộc thay đổi thông tin tên miền trong trường hợp trang thông ",
+      "evidence_sha256": "6a43f56847220b01506e79c5e3f0a97619730ec56f7fa651c056907a03fc3bd6"
+    }
+  ],
+  "source_topic_name": "Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ — Chương I · Điều 1",
+  "topic_keywords": [
+    "Biện pháp khắc phục hậu quả buộc thay đổi thông tin tên miền “.vn”",
+    "Thông tư liên tịch số 14/2016/TTLT-BTTTT-BKHCN Hướng dẫn trình tự, thủ tục thay đổi, thu hồi tên miền vi phạm pháp luật về sở hữu trí tuệ — Chương I · Điều 1"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "cluster_id": "cluster_coarse_047",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ",
+  "naming_reason": "Chủ đề thông tin; tiêu đề thành viên: PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ (Ban hành kèm theo Thông tư số 18/2024 /TT-BTTTT ngày 30 tháng 12 năm 2024 của Bộ trưởng Bộ Thông tin và Truyền thông); văn bản nguồn 130/2018/NĐ-CP; 53/2022/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "1. Bản quyền / SHTT / phần mềm"
+  ],
+  "member_count": 18,
+  "member_articles": [
+    {
+      "node_id": "fa1bd03d-115f-595f-ac12-872d35685a15",
+      "vbpl_id": "42802",
+      "so_ky_hieu": "20/2014/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 7252,
+      "span_end_char": 8011
+    },
+    {
+      "node_id": "20f648f8-234f-5a11-9cb9-c2f10ec6db1b",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 28",
+      "span_start_char": 28152,
+      "span_end_char": 29213
+    },
+    {
+      "node_id": "a5ec69f2-c047-5905-8c49-4b34f7f71fe1",
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 4497,
+      "span_end_char": 11932
+    },
+    {
+      "node_id": "50a9df70-fc15-5ccb-8a51-4f36e3d4f478",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "PHỤ LỤC SỐ",
+      "span_start_char": 18847,
+      "span_end_char": 21980
+    },
+    {
+      "node_id": "a6ffaeea-750a-5c3f-856f-062394230f2d",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 6918,
+      "span_end_char": 10312
+    },
+    {
+      "node_id": "ebe5b402-fb2c-5eb5-abbd-a500b63a0aa3",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 14996,
+      "span_end_char": 17870
+    },
+    {
+      "node_id": "dee04d66-0b8a-5f2f-8a66-b2dc5b34532c",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 27988
+    },
+    {
+      "node_id": "8ace9b5f-436a-5bdb-9928-4458c8c9889d",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 13750
+    },
+    {
+      "node_id": "9ba41762-f403-5e0e-9208-156549913d79",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 31722,
+      "span_end_char": 34829
+    },
+    {
+      "node_id": "96afb84a-37d2-55e5-bd03-89abfaa52cd3",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 50415,
+      "span_end_char": 54047
+    },
+    {
+      "node_id": "f5e0e15f-84b2-5e63-8141-8e38c5865e59",
+      "vbpl_id": "137479",
+      "so_ky_hieu": "11/2018/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 9111
+    },
+    {
+      "node_id": "1bb8bebf-2af3-5f76-b874-128087c8bb00",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 20137,
+      "span_end_char": 22409
+    },
+    {
+      "node_id": "033762ee-d36a-5d0e-a679-94bf418f3c17",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 28434,
+      "span_end_char": 29661
+    },
+    {
+      "node_id": "4aea5920-75d4-578a-81de-cc67c2f8d5fc",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 29661,
+      "span_end_char": 30530
+    },
+    {
+      "node_id": "4a187134-60c2-56c9-b241-492dcdbe503b",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 34364,
+      "span_end_char": 35861
+    },
+    {
+      "node_id": "237ede20-252d-5edc-9a0b-684a0edd1dc1",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1504,
+      "span_end_char": 1850
+    },
+    {
+      "node_id": "18d2a733-dbb8-5775-9d10-6be0f6dd407a",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 16546
+    },
+    {
+      "node_id": "f3ee2975-9c31-5889-9c76-29d43bdf2ade",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 5",
+      "span_start_char": 7449,
+      "span_end_char": 11622
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 51
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 45
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 31
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "437c0873-a5b2-5e56-a86c-7917bafe684b",
+      "canonical_name": "Giao dịch điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "node_id": "18d2a733-dbb8-5775-9d10-6be0f6dd407a",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "6ae54a5e-143c-5374-9a6b-1afd7d70b73f",
+      "evidence_start": 249,
+      "evidence_end": 305,
+      "evidence_text": "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006",
+      "evidence_sha256": "c4d1fe452174213a76d8e4ad7bfb9bb8ffae252f63ca7a5b27a17b0dea3ae5ce"
+    },
+    {
+      "vbpl_id": "170010",
+      "so_ky_hieu": "11/2024/TT-BTTTT",
+      "node_id": "a5ec69f2-c047-5905-8c49-4b34f7f71fe1",
+      "node_label": "Điều 2",
+      "chunk_id": "25d51fb4-885f-5756-b6bd-ce51ce0993c1",
+      "evidence_start": 4505,
+      "evidence_end": 4528,
+      "evidence_text": "Sửa đổi, bổ sung Điều 1",
+      "evidence_sha256": "bc6aeedb2e4a504bde1fb84ab18d919b8af3d887475545d9f672627df5752cef"
+    },
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "dee04d66-0b8a-5f2f-8a66-b2dc5b34532c",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "bdd0821a-7650-544b-952f-3f0cbc181d27",
+      "evidence_start": 318,
+      "evidence_end": 374,
+      "evidence_text": "Căn cứ Luật công nghệ thông tin ngày 29 tháng 6 năm 2006",
+      "evidence_sha256": "8ec5a9693f217b2a6ef462c858b45480ed87d6337eb2e3a21de8abfdf70a921f"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "thông tin · Bộ Thông tin và Truyền thông",
+  "topic_keywords": [
+    "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ",
+    "thông tin · Bộ Thông tin và Truyền thông",
+    "Bộ Thông tin và Truyền thông",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "phần mềm",
+    "Giao dịch điện tử",
+    "Ủy ban nhân dân"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "cluster_id": "cluster_coarse_170",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tạm đình chỉ xét xử phúc thẩm vụ án",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tạm đình chỉ xét xử phúc thẩm vụ án; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "a867f06d-dbb1-5e80-a916-223a3d047993",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 286",
+      "span_start_char": 275192,
+      "span_end_char": 276182
+    },
+    {
+      "node_id": "889cc3fe-81a7-55be-8722-51914eeff8e1",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 287",
+      "span_start_char": 276182,
+      "span_end_char": 276760
+    },
+    {
+      "node_id": "2366c4ed-9de4-562b-9061-c3ddae0f81ff",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 288",
+      "span_start_char": 276760,
+      "span_end_char": 277219
+    },
+    {
+      "node_id": "2dfff44f-3888-5ffc-ba05-ca2e935c0fe6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 289",
+      "span_start_char": 277219,
+      "span_end_char": 278796
+    },
+    {
+      "node_id": "cb5c46a7-6dd2-56a8-a496-d59ba8083bfb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 291",
+      "span_start_char": 279433,
+      "span_end_char": 279687
+    },
+    {
+      "node_id": "a89ef75a-ea84-5709-bbd9-7f6f974a9abb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 292",
+      "span_start_char": 279687,
+      "span_end_char": 280038
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1df6f39c-fa4d-5017-bd8f-afd52fe45b3b",
+      "canonical_name": "Trong thời hạn 01 tháng, kể từ ngày có quyết định đưa vụ án ra",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "234eea14-7483-528f-bce7-2dd8acb27e7f",
+      "canonical_name": "Trong thời hạn 02 tháng, kể từ ngày thụ lý vụ án, tuỳ từng trườ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e8dea2cd-2838-52c2-9146-2ed84730b4fb",
+      "canonical_name": "không được quá 01 tháng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "a867f06d-dbb1-5e80-a916-223a3d047993",
+      "node_label": "Điều 286",
+      "chunk_id": "902bbde9-752e-5b32-8f01-48312031d03a",
+      "evidence_start": 275686,
+      "evidence_end": 275748,
+      "evidence_text": "Trong thời hạn 01 tháng, kể từ ngày có quyết định đưa vụ án ra",
+      "evidence_sha256": "994787421f626e44467cc172f94a833ff21cbf02594046d8bf78cae8e4116be3"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "889cc3fe-81a7-55be-8722-51914eeff8e1",
+      "node_label": "Điều 287",
+      "chunk_id": "6a6ef295-13d2-5367-ae44-f666091564b7",
+      "evidence_start": 276717,
+      "evidence_end": 276742,
+      "evidence_text": "theo quy định tại Điều 96",
+      "evidence_sha256": "1061a862b11dd3bfea3134a6202ffbcf56eff7f031679da75d17667bfaba8c89"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "2366c4ed-9de4-562b-9061-c3ddae0f81ff",
+      "node_label": "Điều 288",
+      "chunk_id": "2366c4ed-9de4-562b-9061-c3ddae0f81ff",
+      "evidence_start": 276760,
+      "evidence_end": 276980,
+      "evidence_text": "Điều 288. Tạm đình chỉ xét xử phúc thẩm vụ án\n1. Trường hợp tòa án cấp phúc thẩm ra quyết định tạm đình chỉ xét xử phúc thẩm vụ án thì hậu quả của việc tạm đình chỉ xét xử phúc thẩm và việc tiếp tục xét xử phúc thẩm được",
+      "evidence_sha256": "fa7fa4d538bbc6ec0e582a216dc1d549893b3141cc1921c3b36ddb42a3fdbab5"
+    }
+  ],
+  "source_topic_name": "xét xử phúc · Trong thời hạn 01 tháng, kể từ ngày có quyết định đưa vụ án ra",
+  "topic_keywords": [
+    "Tạm đình chỉ xét xử phúc thẩm vụ án",
+    "xét xử phúc · Trong thời hạn 01 tháng, kể từ ngày có quyết định đưa vụ án ra",
+    "Trong thời hạn 01 tháng, kể từ ngày có quyết định đưa vụ án ra",
+    "Trong thời hạn 02 tháng, kể từ ngày thụ lý vụ án, tuỳ từng trườ",
+    "không được quá 01 tháng"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "cluster_id": "cluster_coarse_065",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thực hiện nghĩa vụ tài sản do người chết để lại",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thực hiện nghĩa vụ tài sản do người chết để lại; thuộc văn bản về Dân sự số 91/2015/qh13 (91/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 13,
+  "member_articles": [
+    {
+      "node_id": "9790a40e-4a9a-56fa-a104-766aefe8dbb3",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 609",
+      "span_start_char": 323173,
+      "span_end_char": 323429
+    },
+    {
+      "node_id": "b903182f-888a-5bba-bd08-d72344fa7d2f",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 610",
+      "span_start_char": 323429,
+      "span_end_char": 323608
+    },
+    {
+      "node_id": "8fa8db87-6c8d-5bb0-bcfe-110521dfe4be",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 611",
+      "span_start_char": 323608,
+      "span_end_char": 324036
+    },
+    {
+      "node_id": "02e5d3b5-98b9-5661-a5e5-74b494e840b9",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 612",
+      "span_start_char": 324036,
+      "span_end_char": 324162
+    },
+    {
+      "node_id": "0f5816ac-d122-5f6f-946c-75bcb8526ded",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 613",
+      "span_start_char": 324162,
+      "span_end_char": 324463
+    },
+    {
+      "node_id": "e5d69510-d4c8-5dec-92cd-aee4f00d7c75",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 614",
+      "span_start_char": 324463,
+      "span_end_char": 324630
+    },
+    {
+      "node_id": "5f1c3bca-87a5-568a-bc54-f56ded5d62fa",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 615",
+      "span_start_char": 324630,
+      "span_end_char": 325402
+    },
+    {
+      "node_id": "de1471c4-5322-58cc-b986-a5fb4fe656a3",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 616",
+      "span_start_char": 325402,
+      "span_end_char": 325973
+    },
+    {
+      "node_id": "63b97539-07ff-59a1-8ca4-3a5bdcd1591e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 618",
+      "span_start_char": 327079,
+      "span_end_char": 327916
+    },
+    {
+      "node_id": "ab456450-7e5c-5f8a-b463-7f7b8cbccc5a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 619",
+      "span_start_char": 327916,
+      "span_end_char": 328396
+    },
+    {
+      "node_id": "cfd6aea9-3e20-5610-b895-dccb81a38069",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 620",
+      "span_start_char": 328396,
+      "span_end_char": 328825
+    },
+    {
+      "node_id": "d17dcf31-5ddd-54bb-b0c6-17e2486bfbf5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 622",
+      "span_start_char": 329751,
+      "span_end_char": 330036
+    },
+    {
+      "node_id": "7ac79544-9b98-5934-882d-f2afbac90a79",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 623",
+      "span_start_char": 330036,
+      "span_end_char": 330827
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "6dd8f116-5130-5f83-a185-3706b27345d2",
+      "canonical_name": "có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ t",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6e91afc3-1030-59a2-94d8-1948db6701cb",
+      "canonical_name": "trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối v",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f472bb3e-8dd5-54da-8c0d-d4efa7396dc4",
+      "canonical_name": "có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "5f1c3bca-87a5-568a-bc54-f56ded5d62fa",
+      "node_label": "Điều 615",
+      "chunk_id": "bc581fd6-89df-547a-b251-8a2fd5e37b62",
+      "evidence_start": 325232,
+      "evidence_end": 325400,
+      "evidence_text": ".\n4. Trường hợp người thừa kế không phải là cá nhân hưởng di sản theo di chúc thì cũng phải thực hiện nghĩa vụ tài sản do người chết để lại như người thừa kế là cá nhân",
+      "evidence_sha256": "b26e6a4b561c36c0fbe8aec6fe7f22cd57c04af733b1afd1a2d3efd11b77f987"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "cfd6aea9-3e20-5610-b895-dccb81a38069",
+      "node_label": "Điều 620",
+      "chunk_id": "d0f08fa0-c9ca-555b-b3d6-fe8931be09fe",
+      "evidence_start": 328473,
+      "evidence_end": 328563,
+      "evidence_text": "trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối v",
+      "evidence_sha256": "d9d897af56163551786b0a5c7d6871700ecc7561b708e67fc199cc10cd3e45d7"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "63b97539-07ff-59a1-8ca4-3a5bdcd1591e",
+      "node_label": "Điều 618",
+      "chunk_id": "65333266-e2cc-54fe-ac8a-96fe2b1789e0",
+      "evidence_start": 327472,
+      "evidence_end": 327501,
+      "evidence_text": "quy định tại khoản 2 Điều 616",
+      "evidence_sha256": "4a775cde6dcf3bd3107b8057542df800e59febcf632cf16a87792d6a46728435"
+    }
+  ],
+  "source_topic_name": "thừa kế · có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ t",
+  "topic_keywords": [
+    "Thực hiện nghĩa vụ tài sản do người chết để lại",
+    "thừa kế · có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ t",
+    "có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ t",
+    "trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối v",
+    "có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực"
+  ]
+}

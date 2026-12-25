@@ -1,0 +1,77 @@
+{
+  "id": "106467",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "106467",
+    "Số ký hiệu": "15/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 15/VBHN-BCT Quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2014-04-26 00:00:00",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/106467",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/106467/20261210T135405+0700/106467.html",
+      "format": "html",
+      "size_bytes": 85682,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "522ee51d24798bda055d2c0f5911ecdf852ef5b9e799a2b080b33549973cfe3b"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:55:40+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:55:40+07:00",
+  "previous_raw_sha256": "522ee51d24798bda055d2c0f5911ecdf852ef5b9e799a2b080b33549973cfe3b",
+  "diff_status": "unchanged",
+  "diff_summary": "OCR source review only; existing raw source archive remains unchanged.",
+  "scope_status": "in_scope",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "OCR not attempted after the preceding source HTTP 404; prior official attachment attempt for ID 106467 records HTTP 404.",
+  "issues": [
+    "scanned_pdf_or_attachment_needs_ocr",
+    "OCR not attempted after the preceding source HTTP 404; prior official attachment attempt for ID 106467 records HTTP 404."
+  ],
+  "version_created_at": "2026-12-11T10:05:42+07:00",
+  "prior_manifest_path": "data/crawl_manifests/106467/20261210T135405+0700/manifest.json",
+  "ocr_attempt": {
+    "status": "not_attempted_after_batch_stop",
+    "attempted_at": "2026-12-11T10:05:42+07:00",
+    "http_status": null,
+    "pdf_sha256": null,
+    "note": "Batch stopped after ID 106559 returned HTTP 404; prior acquisition manifest records HTTP 404 for this ID attachment."
+  }
+}

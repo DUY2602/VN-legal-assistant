@@ -1,0 +1,73 @@
+{
+  "cluster_id": "cluster_coarse_462",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của nhà đăng ký tên miền “.vn” đang quản lý tên miền",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của nhà đăng ký tên miền “.vn” đang quản lý tên miền; văn bản nguồn: 14/2016/TTLT-BTTTT-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "58dffd02-3474-5ed3-8113-3e69d89cac8b",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 11",
+      "span_start_char": 9557,
+      "span_end_char": 10089
+    },
+    {
+      "node_id": "57349a16-7617-53b0-a3f9-e8c6a70f34fa",
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "label": "Điều 14",
+      "span_start_char": 11288,
+      "span_end_char": 11810
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "7501f90e-b5e3-5a98-8aed-fff543fd750e",
+      "canonical_name": "trong thời hạn 03 ngày làm việc, kể từ khi hoàn tất việc thu hồi tên mi",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "29ce75f8-6b64-54c8-9325-6b4ca13b186e",
+      "canonical_name": "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản thông báo",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "57349a16-7617-53b0-a3f9-e8c6a70f34fa",
+      "node_label": "Điều 14",
+      "chunk_id": "8ded14c9-9aee-5e95-9a55-ded5ec9c8d30",
+      "evidence_start": 11735,
+      "evidence_end": 11806,
+      "evidence_text": "trong thời hạn 03 ngày làm việc, kể từ khi hoàn tất việc thu hồi tên mi",
+      "evidence_sha256": "bc759fdd0dd2f4f0307ca85f0c80fddf64d9b2b91d5196c9073e4e35d92e335b"
+    },
+    {
+      "vbpl_id": "113462",
+      "so_ky_hieu": "14/2016/TTLT-BTTTT-BKHCN",
+      "node_id": "58dffd02-3474-5ed3-8113-3e69d89cac8b",
+      "node_label": "Điều 11",
+      "chunk_id": "58dffd02-3474-5ed3-8113-3e69d89cac8b",
+      "evidence_start": 9557,
+      "evidence_end": 9777,
+      "evidence_text": "Điều 11. Phối hợp xử lý vi phạm\nTrong quá trình xử lý vi phạm, cơ quan có thẩm quyền xử lý vi phạm xem xét, gửi văn bản đề nghị Bộ Thông tin và Truyền thông (cơ quan quản lý tên miền “.vn”) phối hợp, cho ý kiến chuyên mô",
+      "evidence_sha256": "3f97092862084a6b215dee221f3edee1bbe0fd9b298a5c509baf02d3d640629c"
+    }
+  ],
+  "source_topic_name": "tên miền · trong thời hạn 03 ngày làm việc, kể từ khi hoàn tất việc thu hồi tên mi",
+  "topic_keywords": [
+    "Trách nhiệm của nhà đăng ký tên miền “.vn” đang quản lý tên miền",
+    "tên miền · trong thời hạn 03 ngày làm việc, kể từ khi hoàn tất việc thu hồi tên mi",
+    "trong thời hạn 03 ngày làm việc, kể từ khi hoàn tất việc thu hồi tên mi",
+    "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được văn bản thông báo"
+  ]
+}

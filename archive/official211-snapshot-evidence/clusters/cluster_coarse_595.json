@@ -1,0 +1,81 @@
+{
+  "cluster_id": "cluster_coarse_595",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Tiêu chuẩn giám định viên",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tiêu chuẩn giám định viên; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "7cca1d41-eb51-59c7-a9b0-93a05c91bab2",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 257",
+      "span_start_char": 140383,
+      "span_end_char": 140878
+    },
+    {
+      "node_id": "cc2d2acd-1010-593c-95dd-424f3b17d36a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 259",
+      "span_start_char": 141132,
+      "span_end_char": 141687
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "471f1da6-ce9a-5ef5-9ce5-b8754a665cb6",
+      "canonical_name": "thương nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "bcc8f7b8-9438-5899-bd5c-4dbee679c337",
+      "canonical_name": "trong trường hợp pháp luật quy định phải có chứng chỉ chuyên môn",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "7cca1d41-eb51-59c7-a9b0-93a05c91bab2",
+      "node_label": "Điều 257",
+      "chunk_id": "c52ad0f1-d496-553f-a81e-e0a99a573c9b",
+      "evidence_start": 140627,
+      "evidence_end": 140653,
+      "evidence_text": "theo quy định tại Điều 259",
+      "evidence_sha256": "149e31aa2d45f118b4c78fee54625ab39a507eceb61f7d28963f484bb84a5f3b"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "cc2d2acd-1010-593c-95dd-424f3b17d36a",
+      "node_label": "Điều 259",
+      "chunk_id": "41d561df-33d8-5109-ae5a-30d3390a06d1",
+      "evidence_start": 141351,
+      "evidence_end": 141415,
+      "evidence_text": "trong trường hợp pháp luật quy định phải có chứng chỉ chuyên môn",
+      "evidence_sha256": "72aef5070fe297a6d449598b805e4a86015ec7731b2de6058d25cb347d02a3cd"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "giám định · Doanh nghiệp · Điều 257",
+  "topic_keywords": [
+    "Tiêu chuẩn giám định viên",
+    "giám định · Doanh nghiệp · Điều 257",
+    "Doanh nghiệp",
+    "thương nhân",
+    "trong trường hợp pháp luật quy định phải có chứng chỉ chuyên môn"
+  ]
+}

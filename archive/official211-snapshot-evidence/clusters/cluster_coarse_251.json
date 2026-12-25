@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_251",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chính sách của nhà nước đối với quan hệ dân sự",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chính sách của Nhà nước đối với quan hệ dân sự; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "afd691d6-77d6-5568-8bc1-e72c7ddb85d9",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 1",
+      "span_start_char": 294,
+      "span_end_char": 628
+    },
+    {
+      "node_id": "2ab7fe93-88aa-5e9e-bb10-ce8126199870",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 2",
+      "span_start_char": 628,
+      "span_end_char": 1018
+    },
+    {
+      "node_id": "64aab0f9-a344-57eb-947e-ad90156f1a22",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 6",
+      "span_start_char": 3089,
+      "span_end_char": 3566
+    },
+    {
+      "node_id": "4677d428-789c-53d4-8a45-ad303094750b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 7",
+      "span_start_char": 3566,
+      "span_end_char": 4060
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "7d0e17e5-9041-5cd2-8a61-12bf3ec16601",
+      "canonical_name": "trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "2ab7fe93-88aa-5e9e-bb10-ce8126199870",
+      "node_label": "Điều 2",
+      "chunk_id": "7a07f64c-a3b7-5cc6-8723-7d4382f3044b",
+      "evidence_start": 887,
+      "evidence_end": 979,
+      "evidence_text": "trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đ",
+      "evidence_sha256": "889de17602884a6da0202569be53ac865a4aad63525e46113665d5aa25576b4b"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "64aab0f9-a344-57eb-947e-ad90156f1a22",
+      "node_label": "Điều 6",
+      "chunk_id": "963c43b0-eeb9-5118-9e0e-85be1ec6a94f",
+      "evidence_start": 3508,
+      "evidence_end": 3527,
+      "evidence_text": "quy định tại Điều 3",
+      "evidence_sha256": "dc10a6cbc0e63b6885c100e40ed1657badf26756883aba46cc31b95d864dc728"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "afd691d6-77d6-5568-8bc1-e72c7ddb85d9",
+      "node_label": "Điều 1",
+      "chunk_id": "afd691d6-77d6-5568-8bc1-e72c7ddb85d9",
+      "evidence_start": 294,
+      "evidence_end": 514,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nBộ luật này quy định địa vị pháp lý, chuẩn mực pháp lý về cách ứng xử của cá nhân, pháp nhân; quyền, nghĩa vụ về nhân thân và tài sản của cá nhân, pháp nhân trong các quan hệ được hình thành tr",
+      "evidence_sha256": "afda53ba0afbda193e6fef86d14456dbfc57eef15d6d7cf79e3d5a287256f8b9"
+    }
+  ],
+  "source_topic_name": "dân sự · trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đ",
+  "topic_keywords": [
+    "Chính sách của nhà nước đối với quan hệ dân sự",
+    "dân sự · trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đ",
+    "trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đ"
+  ]
+}

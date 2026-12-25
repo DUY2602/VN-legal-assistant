@@ -1,0 +1,73 @@
+{
+  "id": "154197",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "154197",
+    "Số ký hiệu": "01/VBHN-BKHCN",
+    "Tên văn bản": "Văn bản hợp nhất số 01/VBHN-BKHCN Quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/154197",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/154197/01%20VBHN-BKHCN%20N%C4%90%2099.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/154197/20261210T131133+0700/154197.html",
+      "format": "html",
+      "size_bytes": 86008,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "22d73f97cfdb831ca48c56a5429e6ebe43d20bae70253f60f7bba942076857b4"
+    },
+    {
+      "path": "../VN-legal-raw-archive/154197/20261210T131133+0700/01 VBHN-BKHCN NĐ 99.pdf",
+      "format": "pdf",
+      "size_bytes": 11510118,
+      "page_count": 43,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "2cfc0b632aa6ca8e3bbc917eb3a371dbe1c17588e42ce360d2e44763e6b68ee9"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:11:44+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:10:18+07:00",
+  "previous_raw_sha256": "9c615bbfcfc659c22816216aeea265e36d0d5cf7bcb3b8f53dc8cc171f3fc7ad",
+  "diff_status": "not_applicable",
+  "diff_summary": "Attached PDF has no extractable text layer (scanned PDF needs OCR)",
+  "scope_status": "in_scope",
+  "crawl_status": "empty_source",
+  "review_status": "pending_review",
+  "in_pilot_index": false,
+  "failure_reason": "Attached PDF has no extractable text layer (scanned PDF needs OCR)",
+  "issues": [
+    "scanned_pdf_needs_ocr"
+  ]
+}

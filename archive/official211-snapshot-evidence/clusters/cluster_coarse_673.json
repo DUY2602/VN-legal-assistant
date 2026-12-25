@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_673",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của tổ chức cung cấp dịch vụ tin cậy",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trách nhiệm của tổ chức cung cấp dịch vụ tin cậy; thuộc văn bản về Giao dịch điện tử số 20/2023/qh15 (20/2023/QH15).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "13752e0f-4ea5-5fc0-8a68-090c1dce49c2",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 30",
+      "span_start_char": 30052,
+      "span_end_char": 31210
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "13752e0f-4ea5-5fc0-8a68-090c1dce49c2",
+      "node_label": "Điều 30",
+      "chunk_id": "13752e0f-4ea5-5fc0-8a68-090c1dce49c2",
+      "evidence_start": 30052,
+      "evidence_end": 30272,
+      "evidence_text": "Điều 30. Trách nhiệm của tổ chức cung cấp dịch vụ tin cậy\n1. Công bố công khai quy trình đăng ký sử dụng dịch vụ, biểu mẫu và chi phí liên quan.\n2. Bảo đảm kênh tiếp nhận thông tin và cung cấp dịch vụ liên tục 24 giờ tro",
+      "evidence_sha256": "12da0cdbc7cab8fb96e9c941e877c81ae562118bf44a08d6d52d9425271ea4d9"
+    }
+  ],
+  "source_topic_name": "Luật Giao dịch điện tử số 20/2023/QH15 — Chương III · Điều 30",
+  "topic_keywords": [
+    "Trách nhiệm của tổ chức cung cấp dịch vụ tin cậy",
+    "Luật Giao dịch điện tử số 20/2023/QH15 — Chương III · Điều 30"
+  ]
+}

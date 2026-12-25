@@ -1,0 +1,76 @@
+{
+  "id": "172299",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "172299",
+    "Số ký hiệu": "10/VBHN-BTTTT",
+    "Tên văn bản": "Văn bản hợp nhất số 10/VBHN-BTTTT Thông tư ban hành danh mục sản phẩm phần mềm và phần cứng, điện tử",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Ngày ban hành": "2024-10-21",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/172299",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/172299/tvVanBanGoc_10VBHN_0001.PDF/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/172299/20261210T142958+0700/172299.html",
+      "format": "html",
+      "size_bytes": 85897,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "88d5def9d7d78c2bd04abfecb9f4eda83d9271ab1727fd9935f3179b75952eac"
+    },
+    {
+      "path": "../VN-legal-raw-archive/172299/20261210T142958+0700/tvVanBanGoc_10VBHN_0001.PDF",
+      "format": "pdf",
+      "size_bytes": 9965918,
+      "page_count": 21,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "8d164127407337a6f2af680a5b22b7370369280586ec69366809af5a5a86ade7"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:30:03+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "not_applicable",
+  "diff_summary": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "scope_status": "in_scope",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "issues": [
+    "scanned_pdf_or_attachment_needs_ocr"
+  ]
+}

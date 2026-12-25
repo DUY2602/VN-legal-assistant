@@ -1,0 +1,612 @@
+{
+  "method": "local shadow RRF: 0.70/(60+semantic_rank) + 0.30/(60+keyword_rank); keyword score approximates PostgreSQL simple-config ts_rank_cd",
+  "eligible_versions": 211,
+  "eligible_chunks": 10118,
+  "questions": 10,
+  "hit_at_5": 9,
+  "hit_at_5_rate": 0.9,
+  "rpc_installed": false,
+  "cases": [
+    {
+      "id": "Q01",
+      "question": "Thời hạn khiếu nại trong mua bán hàng hóa khi bên vi phạm nghĩa vụ hợp đồng là bao lâu?",
+      "expected_vbpl_id": "26117",
+      "expected_article_number": "318",
+      "expected_clause_number": "1–3",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "26117",
+          "article_number": "318",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương VII",
+            "MỤC 2",
+            "Điều 318. Thời hạn khiếu nại"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117"
+        },
+        {
+          "vbpl_id": "15694",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694"
+        },
+        {
+          "vbpl_id": "26117",
+          "article_number": "40",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương II",
+            "MỤC 2",
+            "Điều 40. Trách nhiệm đối với hàng hóa không phù hợp với hợp đồng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117"
+        },
+        {
+          "vbpl_id": "26117",
+          "article_number": "296",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương VII",
+            "MỤC 1",
+            "Điều 296. Kéo dài thời hạn, từ chối thực hiện hợp đồng trong trường hợp bất khả kháng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117"
+        },
+        {
+          "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+          "article_number": "18",
+          "clause_number": "2",
+          "heading_path": [
+            "Chương III TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN",
+            "Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/914f2b30-7ab5-11f1-9e84-897d9939f4f2"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?",
+      "expected_vbpl_id": "95942",
+      "expected_article_number": "524",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "95942",
+          "article_number": "524",
+          "clause_number": "1–5",
+          "heading_path": [
+            "Chương XVI",
+            "Mục 10",
+            "Điều 524. Nghĩa vụ của bên vận chuyển"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942"
+        },
+        {
+          "vbpl_id": "95942",
+          "article_number": "525",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương XVI",
+            "Mục 10",
+            "Điều 525. Quyền của bên vận chuyển"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942"
+        },
+        {
+          "vbpl_id": "95942",
+          "article_number": "526",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương XVI",
+            "Mục 10",
+            "Điều 526. Nghĩa vụ của hành khách"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942"
+        },
+        {
+          "vbpl_id": "95942",
+          "article_number": "527",
+          "clause_number": "1–6",
+          "heading_path": [
+            "Chương XVI",
+            "Mục 10",
+            "Điều 527. Quyền của hành khách"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942"
+        },
+        {
+          "vbpl_id": "95942",
+          "article_number": "528",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương XVI",
+            "Mục 10",
+            "Điều 528. Trách nhiệm bồi thường thiệt hại"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/95942"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "Quyền tác giả đối với chương trình máy tính được quy định như thế nào?",
+      "expected_vbpl_id": "160235",
+      "expected_article_number": "12",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "160235",
+          "article_number": "12",
+          "clause_number": "1–4",
+          "heading_path": [
+            "Chương II QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Mục 1 QUYỀN TÁC GIẢ",
+            "Điều 12. Quyền tác giả đối với chương trình máy tính"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235"
+        },
+        {
+          "vbpl_id": "14633",
+          "article_number": null,
+          "clause_number": "1",
+          "heading_path": [
+            "chương trình máy tính"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633"
+        },
+        {
+          "vbpl_id": "157722",
+          "article_number": "21",
+          "clause_number": "6–7",
+          "heading_path": [
+            "Điều 21. Quyền tác giả đối với tác phẩm điện ảnh, tác phẩm sân khấu"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/157722"
+        },
+        {
+          "vbpl_id": "14633",
+          "article_number": null,
+          "clause_number": "1",
+          "heading_path": [
+            "chương trình máy tính"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/14633"
+        },
+        {
+          "vbpl_id": "16748",
+          "article_number": "22",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương II",
+            "Mục 1",
+            "Điều 22. Quyền tác giả đối với chương trình máy tính, sưu tập dữ liệu"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "Tờ khai đề nghị cấp giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào?",
+      "expected_vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "expected_heading_contains": "Mẫu số 03",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 03. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37"
+        },
+        {
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "article_number": "3",
+          "clause_number": "1",
+          "heading_path": [
+            "Điều 3. Các mẫu văn bản ban hành kèm theo Thông tư"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37"
+        },
+        {
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 02. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm mỹ thuật ứng dụng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37"
+        },
+        {
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 08. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với tác phẩm kiến trúc, bản họa đồ, sơ đồ, bản đồ, bản vẽ liên quan đến địa hình, kiến trúc, công trình khoa học"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37"
+        },
+        {
+          "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 07. Tờ khai đề nghị cấp Giấy chứng nhận đăng ký quyền tác giả đối với sách giáo khoa, giáo trình"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/5f3b1630-58ec-11f1-baf0-b7b2f44c4f37"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "Giấy phép cấp cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?",
+      "expected_vbpl_id": "134267",
+      "expected_article_number": "12",
+      "hit_at_5": false,
+      "rank": null,
+      "miss_reason": "Gold văn bản có trong top 5 nhưng điều khoản gold không vào top 5; các đoạn xếp trước/đi kèm: 134267 Điều 17 khoản 1–3; 134267 Điều — khoản —; 134267 Điều 18 khoản 1–2; 26001 Điều 1 khoản 1–6; 134267 Điều 22 khoản 1–2.",
+      "top_results": [
+        {
+          "vbpl_id": "134267",
+          "article_number": "17",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương III",
+            "Mục 1",
+            "Điều 17. Tạm đình chỉ giấy phép, tạm dừng cấp chứng thư số"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267"
+        },
+        {
+          "vbpl_id": "134267",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 05"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267"
+        },
+        {
+          "vbpl_id": "134267",
+          "article_number": "18",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương III",
+            "Mục 1",
+            "Điều 18. Thu hồi giấy phép"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267"
+        },
+        {
+          "vbpl_id": "26001",
+          "article_number": "1",
+          "clause_number": "1–6",
+          "heading_path": [
+            "Chương I",
+            "Điều 1. Phạm vi điều chỉnh"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001"
+        },
+        {
+          "vbpl_id": "134267",
+          "article_number": "22",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương III",
+            "Mục 1",
+            "Điều 22. Thẩm tra và cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "Trong thời hạn bao nhiêu ngày làm việc hồ sơ cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng được thẩm tra?",
+      "expected_vbpl_id": "134267",
+      "expected_article_number": "22",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "134267",
+          "article_number": "22",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương III",
+            "Mục 1",
+            "Điều 22. Thẩm tra và cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/134267"
+        },
+        {
+          "vbpl_id": "26001",
+          "article_number": "10",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương II",
+            "Mục 2. QUY TRÌNH THỦ TỤC",
+            "Điều 10. Thủ tục cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001"
+        },
+        {
+          "vbpl_id": "26527",
+          "article_number": "1",
+          "clause_number": "4",
+          "heading_path": [
+            "Điều 1 . Sửa đổi, bổ sung khoản 4 và khoản 5 Điều 1; khoản 1 và khoản 2 Điều 6; Điều 8; khoản 1 Điều 10; Điều 11; Điều 12; Điều 13 của Thông tư số 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số."
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26527"
+        },
+        {
+          "vbpl_id": "26001",
+          "article_number": "8",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương II",
+            "Mục 2. QUY TRÌNH THỦ TỤC",
+            "Điều 8. Thủ tục cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26001"
+        },
+        {
+          "vbpl_id": "168208",
+          "article_number": "11",
+          "clause_number": "2–3",
+          "heading_path": [
+            "Chương II",
+            "Điều 11. Hồ sơ, trình tự, thủ tục cấp chứng thư chữ ký số chuyên dùng công vụ"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/168208"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "Các bộ ngành và địa phương lập kế hoạch, dự trù kinh phí đào tạo chương trình mục tiêu công nghệ thông tin thế nào?",
+      "expected_vbpl_id": "30948",
+      "expected_clause_number": "2",
+      "hit_at_5": true,
+      "rank": 2,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "107727",
+          "article_number": null,
+          "clause_number": "2",
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727"
+        },
+        {
+          "vbpl_id": "30948",
+          "article_number": null,
+          "clause_number": "2",
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/30948"
+        },
+        {
+          "vbpl_id": "8588",
+          "article_number": null,
+          "clause_number": "5",
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588"
+        },
+        {
+          "vbpl_id": "8588",
+          "article_number": null,
+          "clause_number": "2",
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/8588"
+        },
+        {
+          "vbpl_id": "107727",
+          "article_number": null,
+          "clause_number": "5",
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/107727"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "Luật Chuyển giao công nghệ quy định những hình thức chuyển giao nào?",
+      "expected_vbpl_id": "123514",
+      "expected_article_number": "5",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "123514",
+          "article_number": "5",
+          "clause_number": "1–4",
+          "heading_path": [
+            "Chương I",
+            "Điều 5. Hình thức chuyển giao công nghệ"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514"
+        },
+        {
+          "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 4.1 …./2026/TT-BKHCN"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54"
+        },
+        {
+          "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 5.6 ……/2026/TT-BKHCN"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54"
+        },
+        {
+          "vbpl_id": "123514",
+          "article_number": "52",
+          "clause_number": "1–4",
+          "heading_path": [
+            "Chương IV",
+            "Mục 4",
+            "Điều 52. Chuyển giao công nghệ trong nông nghiệp"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/123514"
+        },
+        {
+          "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [
+            "Mẫu số 4.3 …/2026/TT-BKHCN"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/1a902710-b179-11f1-ba0a-b9e37e0b9d54"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "Các hành vi chiếm đoạt quyền tác giả và mạo danh tác giả được quy định thế nào?",
+      "expected_vbpl_id": "16748",
+      "expected_article_number": "28",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "16748",
+          "article_number": "28",
+          "clause_number": "1–9",
+          "heading_path": [
+            "Chương II",
+            "Mục 1",
+            "Điều 28. Hành vi xâm phạm quyền tác giả"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/16748"
+        },
+        {
+          "vbpl_id": "160235",
+          "article_number": "66",
+          "clause_number": "1",
+          "heading_path": [
+            "Chương VI BẢO VỆ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Mục 2 TRANH CHẤP VỀ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN XÁC ĐỊNH HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Điều 66. Xác định yếu tố xâm phạm quyền tác giả"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235"
+        },
+        {
+          "vbpl_id": "185823",
+          "article_number": "7",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương II",
+            "Mục 1. HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Điều 7. Hành vi xâm phạm quyền đặt tên, quyền đứng tên trên tác phẩm, nêu tên thật hoặc bút danh tác giả khi tác phẩm được công bố, sử dụng"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/185823"
+        },
+        {
+          "vbpl_id": "41624",
+          "article_number": "7",
+          "clause_number": "1–2",
+          "heading_path": [
+            "Chương II",
+            "Mục 1",
+            "Điều 7. Yếu tố xâm phạm quyền tác giả, quyền liên quan"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/41624"
+        },
+        {
+          "vbpl_id": "160235",
+          "article_number": "64",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương VI BẢO VỆ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Mục 2 TRANH CHẤP VỀ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN XÁC ĐỊNH HÀNH VI XÂM PHẠM QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN",
+            "Điều 64. Căn cứ xác định hành vi xâm phạm quyền tác giả, quyền liên quan"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/160235"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "Thời hạn khiếu nại với vi phạm nghĩa vụ thanh toán và các hành vi thương mại khác là bao lâu?",
+      "expected_vbpl_id": "15694",
+      "hit_at_5": true,
+      "rank": 1,
+      "miss_reason": null,
+      "top_results": [
+        {
+          "vbpl_id": "15694",
+          "article_number": null,
+          "clause_number": null,
+          "heading_path": [],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/15694"
+        },
+        {
+          "vbpl_id": "26117",
+          "article_number": "318",
+          "clause_number": "1–3",
+          "heading_path": [
+            "Chương VII",
+            "MỤC 2",
+            "Điều 318. Thời hạn khiếu nại"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/26117"
+        },
+        {
+          "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+          "article_number": "18",
+          "clause_number": "2",
+          "heading_path": [
+            "Chương III TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN",
+            "Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/chi-tiet/914f2b30-7ab5-11f1-9e84-897d9939f4f2"
+        },
+        {
+          "vbpl_id": "128988",
+          "article_number": "119",
+          "clause_number": "20",
+          "heading_path": [
+            "Chương I",
+            "mục tương ứng với từng tổ chức dịch vụ đại diện sở hữu công nghiệp, cụ thể là:",
+            "Điều 119 của Luật Sở hữu trí tuệ."
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/128988"
+        },
+        {
+          "vbpl_id": "133401",
+          "article_number": "77",
+          "clause_number": "1–4",
+          "heading_path": [
+            "Chương VIII",
+            "Mục 4",
+            "Điều 77. Khiếu nại vụ việc cạnh tranh"
+          ],
+          "source_document_url": "https://vbpl.vn/van-ban/noi-dung/133401"
+        }
+      ]
+    }
+  ]
+}

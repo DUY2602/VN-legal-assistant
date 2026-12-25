@@ -1,0 +1,202 @@
+{
+  "cluster_id": "cluster_coarse_056",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hàng hóa và bị cấm khác theo quy định của pháp luật",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hàng hóa; bị cấm khác theo quy định của pháp luật. Văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 15,
+  "member_articles": [
+    {
+      "node_id": "5fc65c57-a4b3-5800-af7b-92350b0028eb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 24",
+      "span_start_char": 15519,
+      "span_end_char": 15805
+    },
+    {
+      "node_id": "6d67a5b6-9a03-5e1a-b25a-f9e126db8976",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 27",
+      "span_start_char": 16997,
+      "span_end_char": 17308
+    },
+    {
+      "node_id": "dfc5a1d6-dffc-5128-9fea-3efc82161171",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 31",
+      "span_start_char": 19744,
+      "span_end_char": 20015
+    },
+    {
+      "node_id": "fc62fa93-4e16-5790-97a5-9c26320e801f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 38",
+      "span_start_char": 23734,
+      "span_end_char": 23925
+    },
+    {
+      "node_id": "62733411-3adb-5ee8-bbd7-06d3ddf1b919",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 48",
+      "span_start_char": 30176,
+      "span_end_char": 30512
+    },
+    {
+      "node_id": "3bf71ebd-ea0b-50c5-9676-8f96374bbad7",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 52",
+      "span_start_char": 32127,
+      "span_end_char": 32527
+    },
+    {
+      "node_id": "e0e34e28-54d9-5d9a-a705-816eaa39c448",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 53",
+      "span_start_char": 32527,
+      "span_end_char": 32693
+    },
+    {
+      "node_id": "77abd358-2ce3-504e-b996-4a7b1c3289d2",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 56",
+      "span_start_char": 33506,
+      "span_end_char": 33634
+    },
+    {
+      "node_id": "d0192696-1b43-55c6-b8e3-47216b9081b5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 57",
+      "span_start_char": 33634,
+      "span_end_char": 34087
+    },
+    {
+      "node_id": "f0e97a06-96db-5ead-a292-aee463d94edb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 58",
+      "span_start_char": 34087,
+      "span_end_char": 34443
+    },
+    {
+      "node_id": "987b3fd2-e5a3-5a24-928b-8547fd42d50c",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 60",
+      "span_start_char": 34916,
+      "span_end_char": 35204
+    },
+    {
+      "node_id": "9f454de6-eabe-58a2-9abe-50cb2c6fe5b9",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 62",
+      "span_start_char": 35855,
+      "span_end_char": 36070
+    },
+    {
+      "node_id": "2a0f4532-fa70-5f5f-bd7b-65398aafdea5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 68",
+      "span_start_char": 39971,
+      "span_end_char": 40116
+    },
+    {
+      "node_id": "ae69715a-9db3-5335-b267-8f85f628d274",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 71",
+      "span_start_char": 41576,
+      "span_end_char": 42391
+    },
+    {
+      "node_id": "8aa2c842-b2d5-5699-8042-019183dfe9ab",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 73",
+      "span_start_char": 43006,
+      "span_end_char": 43214
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "0035e5a2-8876-527f-8178-28234059ad79",
+      "canonical_name": "bị cấm khác theo quy định của pháp luật",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "db607c95-883a-5a89-89a2-17f212dee2e3",
+      "canonical_name": "bị cấm trong hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "16f469c5-d8aa-571e-aafb-67aafed87e19",
+      "canonical_name": "không được phép môi giới, mua bán hàng hóa qua Sở giao dịch hàng hoá",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "469e46e2-e825-5496-aee8-5661c0f3d214",
+      "canonical_name": "không được thực hiện các hành vi sau đây",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "ae69715a-9db3-5335-b267-8f85f628d274",
+      "node_label": "Điều 71",
+      "chunk_id": "a8900908-3e25-5c1d-b557-45222733fdd8",
+      "evidence_start": 42350,
+      "evidence_end": 42389,
+      "evidence_text": "bị cấm khác theo quy định của pháp luật",
+      "evidence_sha256": "2d90b9678bc5dc57299384f2e0bc89e9fc3522f9c292a76e7881e36fa11beb7d"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "5fc65c57-a4b3-5800-af7b-92350b0028eb",
+      "node_label": "Điều 24",
+      "chunk_id": "5fc65c57-a4b3-5800-af7b-92350b0028eb",
+      "evidence_start": 15519,
+      "evidence_end": 15739,
+      "evidence_text": "Điều 24. Hình thức hợp đồng mua bán hàng hoá\n1. Hợp đồng mua bán hàng hoá được thể hiện bằng lời nói, bằng văn bản hoặc được xác lập bằng hành vi cụ thể.\n2. Đối với các loại hợp đồng mua bán hàng hoá mà pháp luật quy địn",
+      "evidence_sha256": "2416c40b2f46dc14abdf8189153c50d4d0d85538032ed43c10ec7e1dda6e836d"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "6d67a5b6-9a03-5e1a-b25a-f9e126db8976",
+      "node_label": "Điều 27",
+      "chunk_id": "6d67a5b6-9a03-5e1a-b25a-f9e126db8976",
+      "evidence_start": 16997,
+      "evidence_end": 17217,
+      "evidence_text": "Điều 27. Mua bán hàng hóa quốc tế\n1. Mua bán hàng hóa quốc tế được thực hiện dưới các hình thức xuất khẩu, nhập khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập và chuyển khẩu.\n2. Mua bán hàng hóa quốc tế phải được thực hiện",
+      "evidence_sha256": "a109b2f79cfd63206b6045832ad8cd546ed473fcfaa987791252a5813498667e"
+    }
+  ],
+  "source_topic_name": "hàng hóa · bị cấm khác theo quy định của pháp luật",
+  "topic_keywords": [
+    "Hàng hóa và bị cấm khác theo quy định của pháp luật",
+    "hàng hóa · bị cấm khác theo quy định của pháp luật",
+    "bị cấm khác theo quy định của pháp luật",
+    "bị cấm trong hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa",
+    "không được phép môi giới, mua bán hàng hóa qua Sở giao dịch hàng hoá",
+    "không được thực hiện các hành vi sau đây"
+  ]
+}

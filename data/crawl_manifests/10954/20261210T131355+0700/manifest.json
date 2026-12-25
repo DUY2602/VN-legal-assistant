@@ -1,0 +1,71 @@
+{
+  "id": "10954",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "10954",
+    "Số ký hiệu": "68-TT-LB",
+    "Tên văn bản": "Thông tư liên tịch số 68-TT-LB Quy định việc thu nộp, sử dụng, quản lý \"Phí dịch vụ hợp đồng kinh tế đối ngoại\" đối với các cơ quan thương vụ, các đoàn đại diện thương mại Việt Nam tại nước ngoài",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/10954",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/10954",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/10954/20261210T131355+0700/10954.html",
+      "format": "html",
+      "size_bytes": 103403,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "626127c8a2f22091027f2b3d5a0005ff5f184674255e516b35fb61c877e23708"
+    },
+    {
+      "path": "../VN-legal-raw-archive/10954/20261210T131355+0700/10954_api.html",
+      "format": "html",
+      "size_bytes": 12453,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "cb19956ea6ae9986cb11f5050dc0faa2abdeb8bf53258e47b1ca48fc807a74ca"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:14:25+07:00",
+  "extracted_at": "2026-12-10T13:14:25+07:00",
+  "reviewed_at": "2026-12-10T13:14:25+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "4df311cf56e0f8e9b6f9f8d9ed3c3b35eed75e3de86a6da6ce899754e60342e9",
+  "normalized_sha256": "f2f8f149c2501c5a33b9c4755714e837a7aa854804ff81543e20b5456a93c642",
+  "extracted_char_count": 3819,
+  "normalized_char_count": 3792,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 3,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:13:56+07:00",
+  "previous_raw_sha256": "e2c8b32fac6d09b7a3245d593de19e3038fb7721dddf49bad9c028a772ed3a6c",
+  "diff_status": "unchanged",
+  "diff_summary": "normalized_sha256 không đổi so với phiên bản 2026-12-10T13:13:56+07:00 (raw_sha256 khác do token động trên HTML)",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_567",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Vi phạm và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: vi phạm; Doanh nghiệp. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "eb7784bb-af9f-5af1-bbc0-d7e10293ee73",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 110",
+      "span_start_char": 94481,
+      "span_end_char": 96496
+    },
+    {
+      "node_id": "ea6b2bf7-1fae-5a33-bc44-d8f0fd0d4228",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 112",
+      "span_start_char": 97743,
+      "span_end_char": 99608
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "5c52937b-2b92-597b-b3bf-9a91946c4a3f",
+      "canonical_name": "Phạt tiền",
+      "entity_type": "penalty",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f0d2017e-b7ca-534f-8919-fc05e6907e41",
+      "canonical_name": "tước quyền sử dụng giấy phép, chứng chỉ hành nghề",
+      "entity_type": "penalty",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "eb7784bb-af9f-5af1-bbc0-d7e10293ee73",
+      "node_label": "Điều 110",
+      "chunk_id": "2b897bb5-75f2-5ad9-9925-cbe95d4e40da",
+      "evidence_start": 94443,
+      "evidence_end": 94480,
+      "evidence_text": "XỬ LÝ VI PHẠM PHÁP LUẬT VỀ CẠNH TRANH",
+      "evidence_sha256": "85ceef38bf80bae239d3b8d3975be25832e43a1445eaec12d34a9f1d43f7a3bd"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "ea6b2bf7-1fae-5a33-bc44-d8f0fd0d4228",
+      "node_label": "Điều 112",
+      "chunk_id": "ce6a4533-cf6b-5e22-b19b-48596a8c51c5",
+      "evidence_start": 97916,
+      "evidence_end": 97936,
+      "evidence_text": "quy định tại Điều 12",
+      "evidence_sha256": "f9906f3c4c63ed2ae6441b5fbfad2eef899e3de630c3a211375dabcf0fcf572d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "vi phạm · Doanh nghiệp",
+  "topic_keywords": [
+    "Vi phạm và doanh nghiệp",
+    "vi phạm · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Phạt tiền",
+    "CHÍNH PHỦ",
+    "Giấy chứng nhận đăng ký",
+    "bồi thường thiệt hại",
+    "tước quyền sử dụng giấy phép, chứng chỉ hành nghề"
+  ]
+}

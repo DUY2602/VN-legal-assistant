@@ -1,0 +1,112 @@
+{
+  "dry_run": true,
+  "total_relations": 9646,
+  "counts": {
+    "mapped_both": 668,
+    "source_only": 8969,
+    "ambiguous": 9
+  },
+  "random_samples_mapped_both": [
+    {
+      "relation_id": "6363e2d2-bd1c-538c-b88a-91b08ae3de28",
+      "relation_type": "refers_to",
+      "source_vbpl_id": "168852",
+      "source_skh": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "target_vbpl_id": "26150",
+      "target_skh": "06/2011/TT-BTTTT",
+      "evidence_text": "theo quy định tại Thông tư số 06/2011/TT-BTTTT"
+    },
+    {
+      "relation_id": "017b8643-e38f-5b63-8d6d-be316e5f6496",
+      "relation_type": "amends",
+      "source_vbpl_id": "160235",
+      "source_skh": "17/2023/NĐ-CP",
+      "target_vbpl_id": "41624",
+      "target_skh": "105/2006/NĐ-CP",
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 105/2006/NĐ-CP"
+    },
+    {
+      "relation_id": "9c77e614-2089-5118-bd5b-5a5762c9073a",
+      "relation_type": "refers_to",
+      "source_vbpl_id": "186984",
+      "source_skh": "06/2026/TT-BTC",
+      "target_vbpl_id": "164372",
+      "target_skh": "65/2023/NĐ-CP",
+      "evidence_text": "theo quy định tại khoản 3 Điều 103 Nghị định số 65/2023/NĐ-CP"
+    },
+    {
+      "relation_id": "9604b7ec-1561-5092-a0f7-df48e38ce934",
+      "relation_type": "refers_to",
+      "source_vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "source_skh": "04/VBHN-BKHCN",
+      "target_vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "target_skh": "100/2026/NĐ-CP",
+      "evidence_text": "theo quy định tại khoản 1 Điều 6 của Nghị định số 100/2026/NĐ-CP"
+    },
+    {
+      "relation_id": "3e12de93-6842-5c30-bf66-db8df6a3f7cf",
+      "relation_type": "refers_to",
+      "source_vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "source_skh": "04/VBHN-BKHCN",
+      "target_vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "target_skh": "100/2026/NĐ-CP",
+      "evidence_text": "theo quy định tại khoản 3 Điều 3 của Nghị định số 100/2026/NĐ-CP"
+    }
+  ],
+  "ambiguous_cases_sample": [
+    {
+      "relation_id": "972da73a-7d31-5962-8bb6-45494f99b04b",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015"
+    },
+    {
+      "relation_id": "072503f4-96dd-5e4c-a139-4c96f10c589a",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015"
+    },
+    {
+      "relation_id": "9226c25a-fe78-5ebf-9278-3226e4e8fa66",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "xử phạt vi phạm hành chính"
+    },
+    {
+      "relation_id": "6d62c16b-54c6-5327-b1d5-23212478abd4",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "xử phạt vi phạm hành chính"
+    },
+    {
+      "relation_id": "d1c19dc1-c4ae-54b0-b1a1-3806c93ab813",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001"
+    },
+    {
+      "relation_id": "438f2bde-a980-5e48-801a-942ec18136c0",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006"
+    },
+    {
+      "relation_id": "9525d63c-b72e-5d76-a6fd-15f194b98a24",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "xử lý vi phạm hành chính"
+    },
+    {
+      "relation_id": "173fe022-b8a4-5dbb-b31e-099dd16bb9e9",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006"
+    },
+    {
+      "relation_id": "bf980d1a-a714-531e-be4e-a2fa19746e14",
+      "src_cands": 2,
+      "tgt_cands": 0,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001"
+    }
+  ]
+}

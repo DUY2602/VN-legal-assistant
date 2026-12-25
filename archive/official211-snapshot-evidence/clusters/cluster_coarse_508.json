@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_508",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đăng ký hoạt động của trung tâm trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đăng ký hoạt động của Trung tâm trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "5a9814eb-1b7e-5d20-84b6-8add31d5b6a5",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 23",
+      "span_start_char": 16736,
+      "span_end_char": 17000
+    },
+    {
+      "node_id": "ce638ff5-a1d1-591f-b438-6ad75b5814a8",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 25",
+      "span_start_char": 17824,
+      "span_end_char": 18280
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "5a9814eb-1b7e-5d20-84b6-8add31d5b6a5",
+      "node_label": "Điều 23",
+      "chunk_id": "5a9814eb-1b7e-5d20-84b6-8add31d5b6a5",
+      "evidence_start": 16736,
+      "evidence_end": 16956,
+      "evidence_text": "Điều 23. Chức năng của Trung tâm trọng tài\nTrung tâm trọng tài có chức năng tổ chức, điều phối hoạt động giải quyết tranh chấp bằng Trọng tài quy chế và hỗ trợ Trọng tài viên về các mặt hành chính, văn phòng và các trợ g",
+      "evidence_sha256": "ba9b14ef2bdc9ab7a29eb17aac389922d96324dedfe2f8a524ecc8f589bb2177"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "ce638ff5-a1d1-591f-b438-6ad75b5814a8",
+      "node_label": "Điều 25",
+      "chunk_id": "ce638ff5-a1d1-591f-b438-6ad75b5814a8",
+      "evidence_start": 17824,
+      "evidence_end": 18044,
+      "evidence_text": "Điều 25. Đăng ký hoạt động của Trung tâm trọng tài\nTrong thời hạn 30 ngày, kể từ ngày nhận được Giấy phép thành lập, Trung tâm trọng tài phải đăng ký hoạt động tại Sở Tư pháp tỉnh, thành phố trực thuộc trung ương nơi Tru",
+      "evidence_sha256": "50362cc9dd140b36cd397bb1a4ba50fba6570df1b3855d548df7988a0a8ec2ed"
+    }
+  ],
+  "source_topic_name": "tâm trọng tài · Điều 23",
+  "topic_keywords": [
+    "Đăng ký hoạt động của trung tâm trọng tài",
+    "tâm trọng tài · Điều 23"
+  ]
+}

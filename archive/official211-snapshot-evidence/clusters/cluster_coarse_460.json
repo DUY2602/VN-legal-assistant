@@ -1,0 +1,66 @@
+{
+  "cluster_id": "cluster_coarse_460",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ký hợp đồng thực hiện nhiệm vụ",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Ký hợp đồng thực hiện nhiệm vụ; thuộc văn bản về Quản lý chương trình phát triển tài sản trí tuệ đến năm 2030 (03/2021/TT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "5b819c88-0cee-5e37-996a-093e01c6660e",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 28",
+      "span_start_char": 29993,
+      "span_end_char": 30248
+    },
+    {
+      "node_id": "65b692f1-65f8-5ce7-8133-bda31b461ec3",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 31",
+      "span_start_char": 33886,
+      "span_end_char": 34826
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d6f270b1-2d3b-5c37-8eaf-18baaeb1a599",
+      "canonical_name": "trong trường hợp có quyết định của cơ quan có thẩm quyền về việc hợp nhất, sáp nhập, chia, t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "65b692f1-65f8-5ce7-8133-bda31b461ec3",
+      "node_label": "Điều 31",
+      "chunk_id": "7ba99d43-8911-5954-829d-bc81f6b5d4db",
+      "evidence_start": 34197,
+      "evidence_end": 34231,
+      "evidence_text": "quy định tại điểm a khoản 1 Điều 6",
+      "evidence_sha256": "27709e210887b2b61317f40ef7fa5020a3a045643c03015435687cfad06c18cb"
+    },
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "5b819c88-0cee-5e37-996a-093e01c6660e",
+      "node_label": "Điều 28",
+      "chunk_id": "5b819c88-0cee-5e37-996a-093e01c6660e",
+      "evidence_start": 29993,
+      "evidence_end": 30213,
+      "evidence_text": "Điều 28. Ký hợp đồng thực hiện nhiệm vụ\nCăn cứ Quyết định phê duyệt của Bộ trưởng Bộ Khoa học và Công nghệ, Cục Sở hữu trí tuệ ký hợp đồng thực hiện nhiệm vụ với tổ chức chủ trì và chủ nhiệm nhiệm vụ theo biểu mẫu B11-HĐ",
+      "evidence_sha256": "97739fe1e79f1b8af6ff2b0b6e61da6202f9fe7ac1c2b915737479ba6094276e"
+    }
+  ],
+  "source_topic_name": "Thông tư số 03/2021/TT-BKHCN Quy định quản lý Chương trình phát triển tài sản trí tuệ đến năm 2030 — Chương V · trong trường hợp có quyết định của cơ quan có thẩm quyền về việc hợp nhất, sáp nhập, chia, t",
+  "topic_keywords": [
+    "Ký hợp đồng thực hiện nhiệm vụ",
+    "Thông tư số 03/2021/TT-BKHCN Quy định quản lý Chương trình phát triển tài sản trí tuệ đến năm 2030 — Chương V · trong trường hợp có quyết định của cơ quan có thẩm quyền về việc hợp nhất, sáp nhập, chia, t",
+    "trong trường hợp có quyết định của cơ quan có thẩm quyền về việc hợp nhất, sáp nhập, chia, t"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_384",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về hữu trí tuệ số 07/2022/qh15 — 07/2022/qh15, điều 31",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 07/2022/QH15; 02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP; đối chiếu tiêu đề thành viên: Quyền của tổ chức phát sóng. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 07/2022/QH15, Điều 31.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "3e97445c-29ea-5ea5-86dd-3f41c61ac4d8",
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "label": "Điều 31",
+      "span_start_char": 28626,
+      "span_end_char": 30498
+    },
+    {
+      "node_id": "c8727029-2b0d-5d96-a172-49f5688e8a31",
+      "vbpl_id": "11691",
+      "so_ky_hieu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 7558
+    },
+    {
+      "node_id": "e9875d34-f7d1-51d8-8843-a1b57940d8ad",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 31",
+      "span_start_char": 30098,
+      "span_end_char": 30596
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 18
+    },
+    {
+      "entity_id": "e8cd1f5e-32d4-5b24-aae0-5ab4af3130a3",
+      "canonical_name": "tác phẩm",
+      "entity_type": "object",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "150011f3-4301-52f2-a9f2-4c21ee8c184d",
+      "canonical_name": "tổ chức phát sóng",
+      "entity_type": "subject",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "cbdadadc-4153-5d32-9205-388f70444093",
+      "canonical_name": "kiểu dáng công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "5ae9eae0-7601-5239-ad1b-c6455de23939",
+      "canonical_name": "QUYỀN LIÊN QUAN",
+      "entity_type": "object",
+      "count_in_cluster": 7
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "11691",
+      "so_ky_hieu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+      "node_id": "c8727029-2b0d-5d96-a172-49f5688e8a31",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "94247aae-f067-5992-bab0-e2a61be29ced",
+      "evidence_start": 946,
+      "evidence_end": 974,
+      "evidence_text": "QUY ĐỊNH TẠI KHOẢN 4 ĐIỀU 25",
+      "evidence_sha256": "1544059859691a39d9171655e58e2ea3775df6534f5a51f827652b3280903bb5"
+    },
+    {
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "node_id": "3e97445c-29ea-5ea5-86dd-3f41c61ac4d8",
+      "node_label": "Điều 31",
+      "chunk_id": "fe7eb6b3-c8bd-59d1-bb69-bcd9b6fc09e3",
+      "evidence_start": 29661,
+      "evidence_end": 29753,
+      "evidence_text": "trong trường hợp pháp luật không quy định, trừ trường hợp quy định tại khoản 3 Điều này, các",
+      "evidence_sha256": "9f48d53b9e2aeeb3ce8b6debc0c0feef3034c7a8dd78b048c64b9f3bc93d8000"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "e9875d34-f7d1-51d8-8843-a1b57940d8ad",
+      "node_label": "Điều 31",
+      "chunk_id": "358cbc5d-5da6-5e7a-984e-05c17d31eaa6",
+      "evidence_start": 30117,
+      "evidence_end": 30134,
+      "evidence_text": "tổ chức phát sóng",
+      "evidence_sha256": "02cd9233b65644acd72a2524a7fc32929c279ad42ed8b7d04d412dfd78e6714b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "dân tối cao · TÁC GIẢ",
+  "topic_keywords": [
+    "Sửa đổi quy định về hữu trí tuệ số 07/2022/qh15 — 07/2022/qh15, điều 31",
+    "dân tối cao · TÁC GIẢ",
+    "TÁC GIẢ",
+    "tác phẩm",
+    "tổ chức phát sóng",
+    "kiểu dáng công nghiệp",
+    "sáng chế",
+    "QUYỀN LIÊN QUAN"
+  ]
+}

@@ -1,0 +1,262 @@
+import { useEffect, useRef, useState } from 'react';
+import {
+  Loader2,
+  AlertCircle,
+  FileText,
+  Bold,
+  Italic,
+  Underline,
+  List,
+  Undo2,
+  Redo2,
+  Save,
+  Pencil,
+  Eye,
+} from 'lucide-react';
+import Modal from './Modal';
+import { fetchDocument, updateDocumentContent } from '../services/adminApi';
+
+export default function DocumentViewerModal({ open, doc, onClose, onNotify }) {
+  const [detail, setDetail] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(null);
+
+  const [mode, setMode] = useState('view');
+  const [summary, setSummary] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [dirty, setDirty] = useState(false);
+  const [fontSize, setFontSize] = useState('14px');
+  const editorRef = useRef(null);
+
+  useEffect(() => {
+    if (!open || !doc?.id) {
+      setDetail(null);
+      setError(null);
+      setMode('view');
+      setDirty(false);
+      setSummary('');
+      return;
+    }
+    let cancelled = false;
+    setLoading(true);
+    setError(null);
+    setMode('view');
+    setDirty(false);
+    fetchDocument(doc.id)
+      .then((res) => {
+        if (!cancelled) setDetail(res);
+      })
+      .catch((err) => {
+        if (!cancelled) setError(err.message || 'Không tải được toàn văn văn bản.');
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [open, doc?.id]);
+
+  useEffect(() => {
+    if (mode === 'edit' && editorRef.current && detail) {
+      editorRef.current.textContent = detail.content || '';
+      setDirty(false);
+    }
+  }, [mode, detail]);
+
+  const handleClose = () => {
+    if (dirty && !window.confirm('Nội dung chưa được lưu. Bạn có chắc muốn đóng không?')) {
+      return;
+    }
+    setDirty(false);
+    onClose?.();
+  };
+
+  const execCmd = (cmd, val = null) => {
+    editorRef.current?.focus();
+    document.execCommand(cmd, false, val);
+    setDirty(true);
+  };
+
+  const handleSave = async () => {
+    if (!doc?.id || !editorRef.current) return;
+    setSaving(true);
+    try {
+      const res = await updateDocumentContent(doc.id, {
+        content: editorRef.current.innerHTML,
+        summary: summary.trim() || 'Chỉnh sửa nội dung',
+      });
+      setDetail((prev) => ({ ...(prev || {}), content: res.content, contentSha256: res.sha256 }));
+      setDirty(false);
+      setMode('view');
+      const neoMsg = res?.neo4j?.synced ? 'Neo4j OK' : 'Neo4j bỏ qua';
+      const kbv = res?.cache_invalidation?.kb_version ?? '-';
+      onNotify?.(
+        `Đã lưu phiên bản mới cho ${doc.docNo} (${neoMsg}, reindex=${res.reindex_status}, kb_v=${kbv})`,
+        res?.neo4j?.synced ? 'success' : 'warning'
+      );
+    } catch (err) {
+      onNotify?.(`Lưu nội dung thất bại: ${err.message}`, 'error');
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const d = detail || doc || {};
+
+  return (
+    <Modal
+      open={open}
+      onClose={handleClose}
+      title={d.docNo ? `Toàn văn: ${d.docNo}` : 'Xem toàn văn văn bản'}
+      maxWidth="max-w-3xl"
+    >
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            {d.type && (
+              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-medium text-slate-700">
+                {d.type}
+              </span>
+            )}
+            {d.status && (
+              <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-medium text-emerald-700">
+                {d.status}
+              </span>
+            )}
+            {d.agency && <span className="text-slate-500">· {d.agency}</span>}
+          </div>
+
+          <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => {
+                if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
+                setDirty(false);
+                setMode('view');
+              }}
+              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
+                mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              }`}
+            >
+              <Eye className="h-3.5 w-3.5" />
+              Xem
+            </button>
+            <button
+              type="button"
+              onClick={() => setMode('edit')}
+              disabled={loading || Boolean(error)}
+              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium disabled:opacity-40 ${
+                mode === 'edit' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              }`}
+            >
+              <Pencil className="h-3.5 w-3.5" />
+              Chỉnh sửa
+            </button>
+          </div>
+        </div>
+
+        {d.title && <h4 className="text-sm font-semibold text-slate-900">{d.title}</h4>}
+
+        {mode === 'edit' && (
+          <div className="flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">
+            <button type="button" onClick={() => execCmd('bold')} title="In đậm" className="rounded p-1.5 hover:bg-white">
+              <Bold className="h-3.5 w-3.5" />
+            </button>
+            <button type="button" onClick={() => execCmd('italic')} title="In nghiêng" className="rounded p-1.5 hover:bg-white">
+              <Italic className="h-3.5 w-3.5" />
+            </button>
+            <button type="button" onClick={() => execCmd('underline')} title="Gạch chân" className="rounded p-1.5 hover:bg-white">
+              <Underline className="h-3.5 w-3.5" />
+            </button>
+            <button type="button" onClick={() => execCmd('insertUnorderedList')} title="Danh sách" className="rounded p-1.5 hover:bg-white">
+              <List className="h-3.5 w-3.5" />
+            </button>
+            <select
+              value={fontSize}
+              onChange={(e) => {
+                setFontSize(e.target.value);
+                if (editorRef.current) editorRef.current.style.fontSize = e.target.value;
+              }}
+              aria-label="Cỡ chữ"
+              className="mx-1 rounded border border-slate-200 bg-white px-2 py-0.5 text-xs"
+            >
+              <option value="12px">12px</option>
+              <option value="14px">14px</option>
+              <option value="16px">16px</option>
+              <option value="18px">18px</option>
+              <option value="20px">20px</option>
+            </select>
+            <button type="button" onClick={() => execCmd('undo')} title="Hoàn tác" className="rounded p-1.5 hover:bg-white">
+              <Undo2 className="h-3.5 w-3.5" />
+            </button>
+            <button type="button" onClick={() => execCmd('redo')} title="Làm lại" className="rounded p-1.5 hover:bg-white">
+              <Redo2 className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
+
+        <div className="max-h-[55vh] overflow-y-auto rounded-lg border border-slate-200 bg-slate-50 p-4">
+          {loading && (
+            <div className="flex items-center gap-2 py-8 text-xs text-slate-500">
+              <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
+              Đang tải toàn văn từ Supabase...
+            </div>
+          )}
+
+          {!loading && error && (
+            <div className="flex items-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2.5 text-xs text-rose-800">
+              <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
+              <span>{error}</span>
+            </div>
+          )}
+
+          {!loading && !error && mode === 'view' && !detail?.content && (
+            <div className="flex flex-col items-center gap-1 py-8 text-center text-xs text-slate-500">
+              <FileText className="h-6 w-6 text-slate-300" />
+              <span>Văn bản này chưa có toàn văn trong kho dữ liệu.</span>
+            </div>
+          )}
+
+          {!loading && !error && mode === 'view' && detail?.content && (
+            <pre className="whitespace-pre-wrap break-words font-sans text-xs leading-relaxed text-slate-800">
+              {detail.content}
+            </pre>
+          )}
+
+          {!loading && !error && mode === 'edit' && (
+            <div
+              ref={editorRef}
+              contentEditable
+              suppressContentEditableWarning
+              onInput={() => setDirty(true)}
+              style={{ fontSize }}
+              className="min-h-[260px] rounded bg-white p-3 leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-300"
+            />
+          )}
+        </div>
+
+        {mode === 'edit' && (
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <input
+              type="text"
+              value={summary}
+              onChange={(e) => setSummary(e.target.value)}
+              placeholder="Tóm tắt thay đổi (lưu kèm phiên bản mới)..."
+              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-400 focus:outline-none"
+            />
+            <button
+              type="button"
+              disabled={saving}
+              onClick={handleSave}
+              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-indigo-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-indigo-800 disabled:opacity-50"
+            >
+              {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Save className="h-3.5 w-3.5" />}
+              Lưu phiên bản mới
+            </button>
+          </div>
+        )}
+      </div>
+    </Modal>
+  );
+}

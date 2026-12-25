@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01",
+    "question": "Thời hạn khiếu nại trong mua bán hàng hóa khi bên vi phạm nghĩa vụ hợp đồng là bao lâu?",
+    "expected_vbpl_id": "26117",
+    "expected_article_number": "318",
+    "expected_clause_number": "1–3"
+  },
+  {
+    "id": "Q02",
+    "question": "Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?",
+    "expected_vbpl_id": "95942",
+    "expected_article_number": "524"
+  },
+  {
+    "id": "Q03",
+    "question": "Quyền tác giả đối với chương trình máy tính được quy định như thế nào?",
+    "expected_vbpl_id": "160235",
+    "expected_article_number": "12"
+  },
+  {
+    "id": "Q04",
+    "question": "Tờ khai đề nghị cấp giấy chứng nhận đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào?",
+    "expected_vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+    "expected_heading_contains": "Mẫu số 03"
+  },
+  {
+    "id": "Q05",
+    "question": "Giấy phép cấp cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?",
+    "expected_vbpl_id": "134267",
+    "expected_article_number": "12"
+  },
+  {
+    "id": "Q06",
+    "question": "Trong thời hạn bao nhiêu ngày làm việc hồ sơ cấp chứng thư số cho tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng được thẩm tra?",
+    "expected_vbpl_id": "134267",
+    "expected_article_number": "22"
+  },
+  {
+    "id": "Q07",
+    "question": "Các bộ ngành và địa phương lập kế hoạch, dự trù kinh phí đào tạo chương trình mục tiêu công nghệ thông tin thế nào?",
+    "expected_vbpl_id": "30948",
+    "expected_clause_number": "2"
+  },
+  {
+    "id": "Q08",
+    "question": "Luật Chuyển giao công nghệ quy định những hình thức chuyển giao nào?",
+    "expected_vbpl_id": "123514",
+    "expected_article_number": "5"
+  },
+  {
+    "id": "Q09",
+    "question": "Các hành vi chiếm đoạt quyền tác giả và mạo danh tác giả được quy định thế nào?",
+    "expected_vbpl_id": "16748",
+    "expected_article_number": "28"
+  },
+  {
+    "id": "Q10",
+    "question": "Thời hạn khiếu nại với vi phạm nghĩa vụ thanh toán và các hành vi thương mại khác là bao lâu?",
+    "expected_vbpl_id": "15694"
+  }
+]

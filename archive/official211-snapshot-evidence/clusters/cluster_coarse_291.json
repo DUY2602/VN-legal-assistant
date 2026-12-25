@@ -1,0 +1,115 @@
+{
+  "cluster_id": "cluster_coarse_291",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Xây dựng cơ sở dữ liệu quốc gia",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xây dựng cơ sở dữ liệu quốc gia; văn bản nguồn: 64/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "a0983671-86e8-5168-9afa-d7a011824654",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 9799,
+      "span_end_char": 10541
+    },
+    {
+      "node_id": "b2158265-6661-5785-a1d7-e9af6285b91a",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 10541,
+      "span_end_char": 11325
+    },
+    {
+      "node_id": "fae815ad-a309-5179-ab56-a88080e80c3d",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 11325,
+      "span_end_char": 12500
+    },
+    {
+      "node_id": "542e8337-de6e-592d-83f0-ee3252135bf4",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 13380,
+      "span_end_char": 14644
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 28
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "fae815ad-a309-5179-ab56-a88080e80c3d",
+      "node_label": "Điều 13",
+      "chunk_id": "8d250243-4d67-52ad-b350-5ff94342674a",
+      "evidence_start": 12403,
+      "evidence_end": 12412,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "b2158265-6661-5785-a1d7-e9af6285b91a",
+      "node_label": "Điều 12",
+      "chunk_id": "0c3efc3e-6b7b-541e-a648-5084d6962e6e",
+      "evidence_start": 10617,
+      "evidence_end": 10626,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "a0983671-86e8-5168-9afa-d7a011824654",
+      "node_label": "Điều 11",
+      "chunk_id": "e042b573-a8fe-5218-aaff-7e7bd898156f",
+      "evidence_start": 10163,
+      "evidence_end": 10172,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ sở dữ · dữ liệu · Điều 11",
+  "topic_keywords": [
+    "Xây dựng cơ sở dữ liệu quốc gia",
+    "cơ sở dữ · dữ liệu · Điều 11",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "Ủy ban nhân dân",
+    "Thông tin điện tử"
+  ]
+}

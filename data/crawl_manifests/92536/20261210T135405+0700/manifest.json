@@ -1,0 +1,77 @@
+{
+  "id": "92536",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "92536",
+    "Số ký hiệu": "02/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 02/VBHN-BCT Về việc ban hành Danh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2015-09-27 00:00:00",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/92536",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/92536/02.VBHN.BCT.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/92536/20261210T135405+0700/92536.html",
+      "format": "html",
+      "size_bytes": 86750,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ecd1e9f80e6beda42a06765ed69920ecc4312e845bca90f934aefc8e9e59e837"
+    },
+    {
+      "path": "../VN-legal-raw-archive/92536/20261210T135405+0700/02.VBHN.BCT.pdf",
+      "format": "pdf",
+      "size_bytes": 676644,
+      "page_count": 6,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "aafdb208e4f7fc99723b7f3a6924934c317cd5f3bf930d8d5acfbf75fe870568"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:55:22+07:00",
+  "extracted_at": "2026-12-10T13:55:22+07:00",
+  "reviewed_at": "2026-12-10T13:55:22+07:00",
+  "extraction_method": "vbpl_attached_pdf_pymupdf",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "a0df444c42d99775ac29664a63bbe6f8105d45247a591a9fe90ab3fa70448067",
+  "normalized_sha256": "b22fa16b5fa5de5a55b8f596fca0e70d246cd8909ac4173a2eb3d56a243bf635",
+  "extracted_char_count": 9662,
+  "normalized_char_count": 9223,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 6,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [
+      "dup:2",
+      "dup:4"
+    ],
+    "num_clauses": 2,
+    "num_points": 2,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

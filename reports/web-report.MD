@@ -144,3 +144,43 @@ Khi đăng nhập vào Admin Dashboard, **Admin làm được các việc sau**:
 | Thời gian build production | **4.85s** | Log `npm run build` (`✓ built in 4.85s`, `exit code 0`) | 2026-12-06 |
 | Kích thước bundle JS (production) | **426.34 kB** (gzip: `100.54 kB`) | Log `npm run build` (`dist/assets/index-DfoPtI-B.js`) | 2026-12-06 |
 | Kích thước bundle CSS (production) | **26.00 kB** (gzip: `5.72 kB`) | Log `npm run build` (`dist/assets/index-DSEfFfAj.css`) | 2026-12-06 |
+
+---
+
+## 7. Kiểm Thử Chức Năng (Expected vs Actual)
+
+Kiểm thử tự động được viết tại `admin-dashboard/tests/dashboard.test.mjs` và chạy bằng lệnh:
+
+```powershell
+node --test admin-dashboard/tests/dashboard.test.mjs
+```
+
+### Bảng kết quả Expected vs Actual (đo ngày `2026-12-06`)
+
+| Test Case | Mục tiêu kiểm tra | Expected (Mong đợi) | Actual (Thực tế đo được) | Kết quả |
+| :--- | :--- | :--- | :--- | :--- |
+| **TC-01** | Tổng số tài liệu & Số tài liệu đang hiệu lực / đã duyệt | `totalDocs = 245` (`195 + 50`), `approvedPolicies = 50`, `activeLaws > 0` | `totalDocs = 245`, `activeLaws = 131`, `approvedPolicies = 50`, `sum = 181` | **PASS** |
+| **TC-02** | Số tài liệu lỗi & tài liệu cần kiểm tra | `missingFiles = 16`, `issueLaws = 195 - activeLaws`, `issuePolicies = 0` | `missingFiles = 16`, `issueLaws = 64`, `issuePolicies = 0`, `total = 80` | **PASS** |
+| **TC-03** | Phân loại văn bản & danh mục chính sách bảo toàn tổng số | `sum(lawTypes) = 195`, `sum(policyCategories) = 50` | `lawTypes = 8 (sum = 195)`, `policyCategories = 10 (sum = 50)` | **PASS** |
+| **TC-04** | Đầy đủ chẩn đoán & trích xuất gốc cho 16 file lỗi | `16/16` bản ghi có đủ `docNo`, `errorType`, `reason`, `violation`, `remediation`, `sourceFile`, `rawExcerpt` | `16/16` bản ghi đạt đầy đủ các trường bắt buộc | **PASS** |
+| **TC-05** | Phân trang bảng dữ liệu (`PAGE_SIZE = 15`) | `lawPages = 13`, `policyPages = 4` | `lawPages = 13`, `policyPages = 4` | **PASS** |
+
+### Test Output thực tế
+
+```text
+  [TC-01] totalDocs=245, activeLaws=131, approvedPolicies=50, sum=181
+  [TC-02] missingFiles=16, issueLaws=64, issuePolicies=0, total=80
+  [TC-03] lawTypes=8 (sum=195), policyCategories=10 (sum=50)
+  [TC-04] verified=16/16 error files with full diagnostics & rawExcerpt
+  [TC-05] lawPages=13, policyPages=4
+✔ TC-01: Tổng số tài liệu và số tài liệu đang hiệu lực / đã duyệt (1.8833ms)
+✔ TC-02: Số tài liệu lỗi và tài liệu cần kiểm tra (0.2575ms)
+✔ TC-03: Phân loại văn bản pháp luật và danh mục chính sách bảo toàn tổng số (0.4197ms)
+✔ TC-04: Tất cả 16 file lỗi có đủ chẩn đoán và trích xuất gốc (0.2756ms)
+✔ TC-05: Phân trang bảng dữ liệu (PAGE_SIZE = 15) (0.1851ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ duration_ms 150.2532
+```

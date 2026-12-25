@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_496",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thẩm quyền lập biên bản vi phạm hành chính",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thẩm quyền lập biên bản vi phạm hành chính; văn bản nguồn: 341/2025/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "8a01aaff-a9e5-515f-b556-1db40df8820b",
+      "vbpl_id": "185823",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 15038,
+      "span_end_char": 16148
+    },
+    {
+      "node_id": "1968d6f1-2344-5fbd-ad3f-07d444ebb77b",
+      "vbpl_id": "185823",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "label": "Điều 50",
+      "span_start_char": 110974,
+      "span_end_char": 111572
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "185823",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "node_id": "8a01aaff-a9e5-515f-b556-1db40df8820b",
+      "node_label": "Điều 6",
+      "chunk_id": "8a01aaff-a9e5-515f-b556-1db40df8820b",
+      "evidence_start": 15038,
+      "evidence_end": 15258,
+      "evidence_text": "Điều 6. Hành vi vi phạm hành chính đã kết thúc, hành vi vi phạm hành chính đang được thực hiện và việc xử lý vi phạm hành chính đối với trường hợp vi phạm hành chính nhiều lần\n1. Hành vi vi phạm hành chính về quyền tác g",
+      "evidence_sha256": "9722214facfff1fe5f5784c8c0c4dfad9f0a10dcc45407c9ec4497beb8a433cc"
+    },
+    {
+      "vbpl_id": "185823",
+      "so_ky_hieu": "341/2025/NĐ-CP",
+      "node_id": "1968d6f1-2344-5fbd-ad3f-07d444ebb77b",
+      "node_label": "Điều 50",
+      "chunk_id": "1968d6f1-2344-5fbd-ad3f-07d444ebb77b",
+      "evidence_start": 110974,
+      "evidence_end": 111194,
+      "evidence_text": "Điều 50. Thẩm quyền lập biên bản vi phạm hành chính\nCác chức danh có thẩm quyền xử phạt quy định tại các Điều 52, 53, 54, 55, 56, 57, 58 và 59 của Nghị định này; công chức, viên chức ngành văn hóa, thể thao và du lịch; n",
+      "evidence_sha256": "558ea8d20649336e3d0705e8c2a2ad80a09562629708b2cfbec3ac176cc100e0"
+    }
+  ],
+  "source_topic_name": "vi phạm hành · Điều 6",
+  "topic_keywords": [
+    "Thẩm quyền lập biên bản vi phạm hành chính",
+    "vi phạm hành · Điều 6"
+  ]
+}

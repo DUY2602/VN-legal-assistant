@@ -1,0 +1,248 @@
+{
+  "cluster_id": "cluster_coarse_043",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Việc giải thích, hướng dẫn bổ sung thông tư liên tịch",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Việc giải thích, hướng dẫn bổ sung Thông tư liên tịch; thuộc văn bản về Điều 92 bộ luật tố tụng dân sự đã được sửa đổi, bổ sung theo luật sửa… (02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 19,
+  "member_articles": [
+    {
+      "node_id": "6084a31b-b914-5e89-bade-cc24e5aa98b8",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 1",
+      "span_start_char": 1591,
+      "span_end_char": 1980
+    },
+    {
+      "node_id": "a03168ef-f5fe-5a14-97c9-54db38fefee3",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 2",
+      "span_start_char": 1980,
+      "span_end_char": 3046
+    },
+    {
+      "node_id": "114d7d34-977e-56c7-b4f2-6affc0fa5740",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 4",
+      "span_start_char": 3493,
+      "span_end_char": 3887
+    },
+    {
+      "node_id": "a6c9c8bc-8091-5abc-9486-31f05f2120a6",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 5",
+      "span_start_char": 3887,
+      "span_end_char": 5331
+    },
+    {
+      "node_id": "2b43ec3b-278b-55ce-86ba-d1cf5af43b9d",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 6",
+      "span_start_char": 5331,
+      "span_end_char": 6574
+    },
+    {
+      "node_id": "253cca56-fa51-5156-8199-01b5b293c94e",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 7",
+      "span_start_char": 6574,
+      "span_end_char": 7051
+    },
+    {
+      "node_id": "1dcb8c77-4a8f-5894-b7b2-50910dd18a1b",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 9",
+      "span_start_char": 9438,
+      "span_end_char": 9853
+    },
+    {
+      "node_id": "a998b4cc-33a0-5e41-805b-870801a31260",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 10",
+      "span_start_char": 9853,
+      "span_end_char": 11129
+    },
+    {
+      "node_id": "698de0ef-7032-569e-8ccb-3cfa9ae4f44e",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 11",
+      "span_start_char": 11129,
+      "span_end_char": 12291
+    },
+    {
+      "node_id": "152a87a7-475e-5180-8e05-8b61ff2bcdd7",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 12",
+      "span_start_char": 12291,
+      "span_end_char": 13375
+    },
+    {
+      "node_id": "d32baf64-fb59-5b10-bb72-0ce5f20eb711",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 13",
+      "span_start_char": 13375,
+      "span_end_char": 13789
+    },
+    {
+      "node_id": "3dfb94dd-aa74-5a25-b815-685b34db7549",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 14",
+      "span_start_char": 13789,
+      "span_end_char": 14148
+    },
+    {
+      "node_id": "e361ce3c-8c75-55df-8e95-cdec1cfd7f38",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 15",
+      "span_start_char": 14148,
+      "span_end_char": 15841
+    },
+    {
+      "node_id": "3da257e0-c3c0-570c-b382-42938563c2ac",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 16",
+      "span_start_char": 15841,
+      "span_end_char": 16814
+    },
+    {
+      "node_id": "8f4ba4d6-b53d-5c4d-8db0-cf55eb4292fa",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 17",
+      "span_start_char": 16814,
+      "span_end_char": 19136
+    },
+    {
+      "node_id": "92321650-312b-5856-b05a-2acc5ddfebec",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 18",
+      "span_start_char": 19136,
+      "span_end_char": 20079
+    },
+    {
+      "node_id": "57b0bc1b-065a-53aa-b779-096fc9ddc626",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 19",
+      "span_start_char": 20079,
+      "span_end_char": 20387
+    },
+    {
+      "node_id": "a3eaf682-23db-560e-8603-bb47da55da4e",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 20",
+      "span_start_char": 20387,
+      "span_end_char": 20742
+    },
+    {
+      "node_id": "cd5c14ce-654a-5ff5-9901-097de65d7b03",
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "label": "Điều 21",
+      "span_start_char": 20742,
+      "span_end_char": 21378
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "71761810-1911-5388-92c9-2f0b66cbb31b",
+      "canonical_name": "không được vi phạm hướng dẫn tại các khoản 2, 3, 4 Điều 2 của Thông tư liên tịch",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "36fc6744-2f88-50b7-a4b8-6079665cc3a4",
+      "canonical_name": "trừ trường hợp các bên thoả thuận với nhau hoặc với tổ chức thẩm định giá theo mức giá thấ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2f361b6a-39c0-59a4-9922-315e9bb75198",
+      "canonical_name": "Trong trường hợp có đương sự không đồng ý về tổ chức thẩm định giá, thì các đương sự có quyề",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ba10da74-07a9-5ff9-9dd9-eb5d0ef96803",
+      "canonical_name": "có quyền yêu cầu Toà án định giá tài sản theo quy định tại khoản 1 Điều 7 của Thông",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f69e52dd-29fe-59f9-b14a-2c390a130167",
+      "canonical_name": "Trong trường hợp tổ chức thẩm định giá từ chối thẩm định giá tài sản thì Tòa án thông báo ch",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9fd05c0d-bf79-5baa-b2fa-39e9b27e8157",
+      "canonical_name": "có quyền gửi đơn hoặc trực tiếp đến Tòa án yêu cầu thay đổi thành viên Hội đồng định",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "node_id": "a6c9c8bc-8091-5abc-9486-31f05f2120a6",
+      "node_label": "Điều 5",
+      "chunk_id": "f73a6298-1787-5238-b108-2743f36fcfad",
+      "evidence_start": 4849,
+      "evidence_end": 4881,
+      "evidence_text": "theo quy định tại khoản 1 Điều 7",
+      "evidence_sha256": "cc1d98b75504681c66c5a3cb519574d7c6896971df50ef9b379c0003708def1a"
+    },
+    {
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "node_id": "2b43ec3b-278b-55ce-86ba-d1cf5af43b9d",
+      "node_label": "Điều 6",
+      "chunk_id": "0325f05b-c7b9-5855-8cf7-8b68c3220857",
+      "evidence_start": 5557,
+      "evidence_end": 5581,
+      "evidence_text": "theo quy định tại Điều 5",
+      "evidence_sha256": "59b198d5e95a5971e886a8864f8af9e491803716fc931c60f1f0398764634442"
+    },
+    {
+      "vbpl_id": "36685",
+      "so_ky_hieu": "02/2014/TTLT-TANDTC-VKSNDTC-BTP-BTC",
+      "node_id": "8f4ba4d6-b53d-5c4d-8db0-cf55eb4292fa",
+      "node_label": "Điều 17",
+      "chunk_id": "1ff729c0-b3db-5f08-8503-483cc5aaca29",
+      "evidence_start": 17196,
+      "evidence_end": 17276,
+      "evidence_text": "không được vi phạm hướng dẫn tại các khoản 2, 3, 4 Điều 2 của Thông tư liên tịch",
+      "evidence_sha256": "95ce6ae2c8345a0ca1df62d795c7e26e4fed2ead6710c73f84321e3cbbd8afd1"
+    }
+  ],
+  "source_topic_name": "định giá · không được vi phạm hướng dẫn tại các khoản 2, 3, 4 Điều 2 của Thông tư liên tịch",
+  "topic_keywords": [
+    "Việc giải thích, hướng dẫn bổ sung thông tư liên tịch",
+    "định giá · không được vi phạm hướng dẫn tại các khoản 2, 3, 4 Điều 2 của Thông tư liên tịch",
+    "không được vi phạm hướng dẫn tại các khoản 2, 3, 4 Điều 2 của Thông tư liên tịch",
+    "trừ trường hợp các bên thoả thuận với nhau hoặc với tổ chức thẩm định giá theo mức giá thấ",
+    "Trong trường hợp có đương sự không đồng ý về tổ chức thẩm định giá, thì các đương sự có quyề",
+    "có quyền yêu cầu Toà án định giá tài sản theo quy định tại khoản 1 Điều 7 của Thông",
+    "Trong trường hợp tổ chức thẩm định giá từ chối thẩm định giá tài sản thì Tòa án thông báo ch",
+    "có quyền gửi đơn hoặc trực tiếp đến Tòa án yêu cầu thay đổi thành viên Hội đồng định"
+  ]
+}

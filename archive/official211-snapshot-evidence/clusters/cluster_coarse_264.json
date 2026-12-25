@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_264",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đội ngũ cán bộ triển khai tập huấn qua mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đội ngũ cán bộ triển khai tập huấn qua mạng; văn bản nguồn: 21/2017/TT-BGDĐT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "5f0ac225-b615-55e5-b5a6-7c871903aa91",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 4",
+      "span_start_char": 4644,
+      "span_end_char": 5201
+    },
+    {
+      "node_id": "f70779fc-7055-5081-8419-57c925a7e368",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 5",
+      "span_start_char": 5201,
+      "span_end_char": 6520
+    },
+    {
+      "node_id": "34e7486f-d9b8-56fc-9d19-7100fb9ee016",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 6",
+      "span_start_char": 6520,
+      "span_end_char": 7023
+    },
+    {
+      "node_id": "ed120e76-6657-528b-a6eb-3c308e320c99",
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "label": "Điều 8",
+      "span_start_char": 7257,
+      "span_end_char": 8872
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "5f0ac225-b615-55e5-b5a6-7c871903aa91",
+      "node_label": "Điều 4",
+      "chunk_id": "5f0ac225-b615-55e5-b5a6-7c871903aa91",
+      "evidence_start": 4644,
+      "evidence_end": 4864,
+      "evidence_text": "Điều 4. Điều kiện ứng dụng công nghệ thông tin tổ chức tập huấn qua mạng\nĐể tổ chức tập huấn qua mạng, đơn vị chủ trì tập huấn cần đảm bảo các yêu cầu sau đây:\n1. Có hệ thống quản lý học tập qua mạng đáp ứng các yêu cầu ",
+      "evidence_sha256": "17ff3a196aea9c853648e5a75cb5cb105fa03a07112ec47b1be51f2481dadeed"
+    },
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "f70779fc-7055-5081-8419-57c925a7e368",
+      "node_label": "Điều 5",
+      "chunk_id": "f70779fc-7055-5081-8419-57c925a7e368",
+      "evidence_start": 5201,
+      "evidence_end": 5421,
+      "evidence_text": "Điều 5. Hệ thống quản lý học tập qua mạng\n1. Hệ thống quản lý học tập qua mạng bao gồm các chức năng sau đây:\na) Quản lý các khóa học, cho phép tổ chức lưu trữ và phân phối các nội dung học tập tới người học;\nb) Cho phép",
+      "evidence_sha256": "24f40a294eac2ce5cad5026eead19a4b86cf0d850af7fdbd2ef52a6c2cb6eb40"
+    },
+    {
+      "vbpl_id": "128331",
+      "so_ky_hieu": "21/2017/TT-BGDĐT",
+      "node_id": "34e7486f-d9b8-56fc-9d19-7100fb9ee016",
+      "node_label": "Điều 6",
+      "chunk_id": "34e7486f-d9b8-56fc-9d19-7100fb9ee016",
+      "evidence_start": 6520,
+      "evidence_end": 6740,
+      "evidence_text": "Điều 6. Cơ sở hạ tầng công nghệ thông tin\n1. Hạ tầng công nghệ thông tin phục vụ tập huấn qua mạng gồm hệ thống máy chủ và hạ tầng kết nối mạng Internet phải có đủ năng lực phục vụ, băng thông truyền tải, đáp ứng nhu cầu",
+      "evidence_sha256": "f18eb2bb5d265e50ba6eba5a153b52fd6cc1066ed7ea4ec4d23c3008998170fa"
+    }
+  ],
+  "source_topic_name": "qua mạng · Điều 4",
+  "topic_keywords": [
+    "Đội ngũ cán bộ triển khai tập huấn qua mạng",
+    "qua mạng · Điều 4"
+  ]
+}

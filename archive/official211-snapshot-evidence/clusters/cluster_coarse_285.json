@@ -1,0 +1,128 @@
+{
+  "cluster_id": "cluster_coarse_285",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thủ tục phúc thẩm rút gọn đối với bản án, quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục phúc thẩm rút gọn đối với bản án, quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "b0e1e535-4ae4-5150-9ad1-c946a1a94d14",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 296",
+      "span_start_char": 281021,
+      "span_end_char": 282698
+    },
+    {
+      "node_id": "d6696d3e-5d04-5986-9a70-4578547a6e79",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 320",
+      "span_start_char": 302514,
+      "span_end_char": 304106
+    },
+    {
+      "node_id": "db9307b5-8f29-5c4e-be5e-6977a8dff06e",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 323",
+      "span_start_char": 305171,
+      "span_end_char": 306475
+    },
+    {
+      "node_id": "7e64516c-b007-52c7-a767-b2c8a41a7029",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 324",
+      "span_start_char": 306475,
+      "span_end_char": 308516
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "bab28782-6b86-5f3d-8fee-0b380efbd334",
+      "canonical_name": "trừ trường hợp Viện kiểm sát có kháng nghị phúc thẩm",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "32cbb47a-a632-5085-8a8a-323da72f2bdd",
+      "canonical_name": "Trong trường hợp này, thời hạn chuẩn bị xét xử vụ án được tính theo quy định tại khoản 4 Điề",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "9abe2459-e24b-5733-a862-c1153fed6925",
+      "canonical_name": "có quyền đề nghị Tòa án xét xử vắng mặt",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1262083a-416b-50c3-bf76-46540aefb693",
+      "canonical_name": "trừ trường hợp người đó đề nghị xét xử vắng mặt thì Tòa án tiến hành phiên tòa phúc thẩm x",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "bd1324ac-eab1-5e43-a117-f7a62143dec0",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan đến việc kháng cáo, kháng nghị và những người tham",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c606e232-5961-5221-9f54-830a6bfdde8b",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan đến việc kháng cáo, kháng nghị, người bảo vệ quyền",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "d6696d3e-5d04-5986-9a70-4578547a6e79",
+      "node_label": "Điều 320",
+      "chunk_id": "a8fbe23d-14fb-5a62-8cc6-2aaafb258e1d",
+      "evidence_start": 303007,
+      "evidence_end": 303033,
+      "evidence_text": "theo quy định tại Điều 239",
+      "evidence_sha256": "02ed9829d9a6826da5bb618db5e34c1885bb70b66ed75294dc42ae514c543858"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "b0e1e535-4ae4-5150-9ad1-c946a1a94d14",
+      "node_label": "Điều 296",
+      "chunk_id": "37598437-0e62-51ab-88cb-5a1e3909b904",
+      "evidence_start": 282654,
+      "evidence_end": 282680,
+      "evidence_text": "theo quy định tại Điều 233",
+      "evidence_sha256": "d65c5b3d499c0f2c7edf114ae26cdaf83b30822d394bd3c5815cdbed39ab4775"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "db9307b5-8f29-5c4e-be5e-6977a8dff06e",
+      "node_label": "Điều 323",
+      "chunk_id": "64cd560b-d411-5100-9239-d74cdac07120",
+      "evidence_start": 305584,
+      "evidence_end": 305613,
+      "evidence_text": "quy định tại khoản 1 Điều 290",
+      "evidence_sha256": "91ca20af08b627f19533e546abc4b40de6923c7f335375b6be136d3e3e698979"
+    }
+  ],
+  "source_topic_name": "thủ tục · trừ trường hợp Viện kiểm sát có kháng nghị phúc thẩm",
+  "topic_keywords": [
+    "Thủ tục phúc thẩm rút gọn đối với bản án, quyết định của Tòa án cấp sơ thẩm bị kháng cáo, kháng nghị",
+    "thủ tục · trừ trường hợp Viện kiểm sát có kháng nghị phúc thẩm",
+    "trừ trường hợp Viện kiểm sát có kháng nghị phúc thẩm",
+    "Trong trường hợp này, thời hạn chuẩn bị xét xử vụ án được tính theo quy định tại khoản 4 Điề",
+    "có quyền đề nghị Tòa án xét xử vắng mặt",
+    "trừ trường hợp người đó đề nghị xét xử vắng mặt thì Tòa án tiến hành phiên tòa phúc thẩm x",
+    "có quyền lợi, nghĩa vụ liên quan đến việc kháng cáo, kháng nghị và những người tham",
+    "có quyền lợi, nghĩa vụ liên quan đến việc kháng cáo, kháng nghị, người bảo vệ quyền"
+  ]
+}

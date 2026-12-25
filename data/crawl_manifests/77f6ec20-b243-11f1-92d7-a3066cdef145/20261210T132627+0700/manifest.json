@@ -1,0 +1,62 @@
+{
+  "id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+    "Số ký hiệu": "100/2026/NĐ-CP",
+    "Tên văn bản": "Nghị định số 100/2026/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ được sửa đổi, bổ sung bởi Nghị định số 15/2026/NĐ-CP ngày 14 tháng 01 năm 2026 và Nghị định số 33/2026/NĐ-CP ngày 21 tháng 01 năm 2026 của Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/77f6ec20-b243-11f1-92d7-a3066cdef145",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/77f6ec20-b243-11f1-92d7-a3066cdef145/20261210T132627+0700/77f6ec20-b243-11f1-92d7-a3066cdef145.html",
+      "format": "html",
+      "size_bytes": 520581,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fcf1a30a2a2decd3c0b06671735d73f176797e17492a071849ab6ce0b859bc4f"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:33+07:00",
+  "extracted_at": "2026-12-10T13:26:33+07:00",
+  "reviewed_at": "2026-12-10T13:26:33+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "9a201d82ca729defc7adb41904920e8922e5300cc3be402a895f3fb2b95717e8",
+  "normalized_sha256": "c28761f6499746594e7e9f5e1874d5e5144d2211d0df4491af20e907399def9b",
+  "extracted_char_count": 157834,
+  "normalized_char_count": 154473,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 48,
+    "first_article": "1",
+    "last_article": "48",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 167,
+    "num_points": 283,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Stage 5 GraphRAG retrieval benchmark",
+  "corpus": "official 211-document snapshot",
+  "question_origin": "self_authored",
+  "team_confirmed": false,
+  "notes": "Gold targets are validated against the frozen official snapshot. A target is a document ID plus article number, or a specific heading for forms. Unsupported questions have no gold target and test abstention capability.",
+  "questions": [
+    {"id":"S01","type":"specific","question":"Luật Sở hữu trí tuệ quy định những hành vi nào bị coi là xâm phạm quyền tác giả?","zone":1,"targets":[{"vbpl_id":"16748","article_number":"28"}]},
+    {"id":"S02","type":"specific","question":"Quyền tác giả đối với chương trình máy tính được quy định thế nào trong Nghị định 17/2023/NĐ-CP?","zone":1,"targets":[{"vbpl_id":"160235","article_number":"12"}]},
+    {"id":"S03","type":"specific","question":"Tờ khai đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào theo Thông tư 08/2026/TT-BVHTTDL?","zone":1,"targets":[{"vbpl_id":"5f3b1630-58ec-11f1-baf0-b7b2f44c4f37","article_number":"3","heading_contains":"Mẫu số 03"}]},
+    {"id":"S04","type":"specific","question":"Luật Giao dịch điện tử quy định về chữ ký điện tử an toàn như thế nào?","zone":3,"targets":[{"vbpl_id":"165913","article_number":"22"}]},
+    {"id":"S05","type":"specific","question":"Thời hạn khiếu nại trong mua bán hàng hóa theo Luật Thương mại là bao lâu?","zone":2,"targets":[{"vbpl_id":"26117","article_number":"318"}]},
+    {"id":"S06","type":"specific","question":"Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?","zone":2,"targets":[{"vbpl_id":"95942","article_number":"524"}]},
+    {"id":"S07","type":"specific","question":"Căn cứ phát sinh trách nhiệm bồi thường thiệt hại ngoài hợp đồng được quy định ở điều nào của Bộ luật Dân sự?","zone":2,"targets":[{"vbpl_id":"95942","article_number":"584"}]},
+    {"id":"S08","type":"specific","question":"Bên bị chậm thanh toán trong hoạt động thương mại có quyền yêu cầu tiền lãi theo quy định nào?","zone":2,"targets":[{"vbpl_id":"26117","article_number":"306"}]},
+    {"id":"S09","type":"specific","question":"Giá trị pháp lý của chữ ký điện tử được quy định ở điều nào của Luật Giao dịch điện tử 2023?","zone":3,"targets":[{"vbpl_id":"165913","article_number":"23"}]},
+    {"id":"S10","type":"specific","question":"Luật Chuyển giao công nghệ quy định những hình thức chuyển giao công nghệ nào?","zone":3,"targets":[{"vbpl_id":"123514","article_number":"5"}]},
+    {"id":"S11","type":"specific","question":"Giấy phép cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?","zone":3,"targets":[{"vbpl_id":"134267","article_number":"12"}]},
+    {"id":"S12","type":"specific","question":"Luật An ninh mạng giao trách nhiệm gì cho Bộ Công an?","zone":3,"targets":[{"vbpl_id":"132957","article_number":"36"}]},
+
+    {"id":"Y01","type":"synthesis","question":"Muốn đối chiếu hành vi xâm phạm quyền tác giả với các hình thức xử phạt hành chính, cần đọc điều khoản nào trong Luật Sở hữu trí tuệ và Nghị định 341/2025/NĐ-CP?","zone":1,"targets":[{"vbpl_id":"16748","article_number":"28"},{"vbpl_id":"185823","article_number":"3"}]},
+    {"id":"Y02","type":"synthesis","question":"Khi tranh chấp hợp đồng mua bán hàng hóa có thiệt hại, cần xem thời hạn khiếu nại và nguyên tắc bồi thường ở những điều khoản nào?","zone":2,"targets":[{"vbpl_id":"26117","article_number":"318"},{"vbpl_id":"95942","article_number":"585"}]},
+    {"id":"Y03","type":"synthesis","question":"Để kiểm tra cả thời hạn giấy phép dịch vụ chứng thực chữ ký số và thời gian thẩm tra hồ sơ, cần xem điều nào của Nghị định 130/2018/NĐ-CP?","zone":3,"targets":[{"vbpl_id":"134267","article_number":"12"},{"vbpl_id":"134267","article_number":"22"}]},
+    {"id":"Y04","type":"synthesis","question":"Cần tra cứu ở đâu về giá trị chữ ký điện tử và cách chuyển đổi thông điệp dữ liệu sang văn bản giấy?","zone":3,"targets":[{"vbpl_id":"165913","article_number":"23"},{"vbpl_id":"171147","article_number":"5"}]},
+    {"id":"Y05","type":"synthesis","question":"Muốn biết hình thức chuyển giao công nghệ và quy định hướng dẫn thi hành Luật Chuyển giao công nghệ, cần đối chiếu văn bản nào?","zone":3,"targets":[{"vbpl_id":"123514","article_number":"5"},{"vbpl_id":"5cd10f40-b179-11f1-9f95-4b11c946190b","article_number":"1"}]},
+    {"id":"Y06","type":"synthesis","question":"Khi yêu cầu vận chuyển hành khách và trách nhiệm bồi thường ngoài hợp đồng cùng phát sinh, điều khoản nào của Bộ luật Dân sự cần đối chiếu?","zone":2,"targets":[{"vbpl_id":"95942","article_number":"524"},{"vbpl_id":"95942","article_number":"584"}]},
+
+    {"id":"A01","type":"amendment_chain","question":"Nghị định 186/2026/NĐ-CP sửa đổi quy định nào của Nghị định 99/2013/NĐ-CP?","zone":1,"targets":[{"vbpl_id":"fbd2b880-b243-11f1-a157-8d1a07230100","article_number":"1"},{"vbpl_id":"31905","article_number":"3"}]},
+    {"id":"A02","type":"amendment_chain","question":"Nghị định 134/2026/NĐ-CP sửa đổi, bổ sung nội dung nào trong Nghị định 17/2023/NĐ-CP?","zone":1,"targets":[{"vbpl_id":"2e11a490-607e-11f1-8ef2-132418de204d","article_number":"1"},{"vbpl_id":"160235","article_number":"1"}]},
+    {"id":"A03","type":"amendment_chain","question":"Nghị định 126/2021/NĐ-CP sửa đổi quy định xử phạt nào tại Nghị định 99/2013/NĐ-CP?","zone":1,"targets":[{"vbpl_id":"154199","article_number":"1"},{"vbpl_id":"31905","article_number":"3"}]},
+    {"id":"A04","type":"amendment_chain","question":"Nghị định 156/2016/NĐ-CP sửa đổi quy định nào về chữ ký số tại Nghị định 27/2007/NĐ-CP?","zone":3,"targets":[{"vbpl_id":"115470","article_number":"1"},{"vbpl_id":"14644","article_number":"14"}]},
+    {"id":"A05","type":"amendment_chain","question":"Thông tư 21/2018/TT-BCT sửa đổi quy định nào trong Thông tư 47/2014 và Thông tư 59/2015 về thương mại điện tử?","zone":3,"targets":[{"vbpl_id":"130669","article_number":"1"},{"vbpl_id":"130669","article_number":"2"},{"vbpl_id":"44378","article_number":"1"},{"vbpl_id":"105747","article_number":"1"}]},
+    {"id":"A06","type":"amendment_chain","question":"Nghị định 82/2024/NĐ-CP sửa đổi quy định nào về quản lý đầu tư ứng dụng công nghệ thông tin tại Nghị định 73/2019/NĐ-CP?","zone":3,"targets":[{"vbpl_id":"168401","article_number":"1"},{"vbpl_id":"137805","article_number":"1"}]},
+
+    {"id":"L01","type":"entity_listing","question":"Liệt kê các điều của Luật An ninh mạng quy định trách nhiệm của cơ quan nhà nước và các bộ, ngành trong bảo vệ an ninh mạng.","zone":3,"targets":[{"vbpl_id":"132957","article_number":"36"},{"vbpl_id":"132957","article_number":"37"},{"vbpl_id":"132957","article_number":"38"},{"vbpl_id":"132957","article_number":"39"},{"vbpl_id":"132957","article_number":"40"}]},
+    {"id":"L02","type":"entity_listing","question":"Liệt kê điều khoản của Luật Thương mại quy định thời hạn khiếu nại và thời hiệu khởi kiện tranh chấp thương mại.","zone":2,"targets":[{"vbpl_id":"26117","article_number":"318"},{"vbpl_id":"26117","article_number":"319"}]},
+    {"id":"L03","type":"entity_listing","question":"Liệt kê các điều của Bộ luật Dân sự quy định căn cứ và nguyên tắc bồi thường thiệt hại ngoài hợp đồng.","zone":2,"targets":[{"vbpl_id":"95942","article_number":"584"},{"vbpl_id":"95942","article_number":"585"}]},
+    {"id":"L04","type":"entity_listing","question":"Liệt kê văn bản và điều khoản trong Luật Sở hữu trí tuệ, Nghị định 17/2023 và Nghị định 341/2025 nói về bảo hộ hoặc xâm phạm quyền tác giả.","zone":1,"targets":[{"vbpl_id":"16748","article_number":"28"},{"vbpl_id":"160235","article_number":"12"},{"vbpl_id":"185823","article_number":"7"}]},
+    {"id":"L05","type":"entity_listing","question":"Liệt kê quy định chính về trách nhiệm của tổ chức cung cấp dịch vụ website thương mại điện tử và chủ sở hữu ứng dụng bán hàng.","zone":3,"targets":[{"vbpl_id":"44378","article_number":"4"},{"vbpl_id":"105747","article_number":"5"}]},
+    {"id":"L06","type":"entity_listing","question":"Liệt kê các điều của Luật Giao dịch điện tử quy định về chữ ký điện tử và giá trị pháp lý của chữ ký điện tử.","zone":3,"targets":[{"vbpl_id":"165913","article_number":"22"},{"vbpl_id":"165913","article_number":"23"}]},
+
+    {"id":"U01","type":"unsupported","question":"Theo văn bản VBPL số 106559, Điều 4 quy định nghĩa vụ báo cáo nào?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Văn bản này chưa có bản gốc trong phạm vi dữ liệu."},
+    {"id":"U02","type":"unsupported","question":"Văn bản VBPL số 106467 quy định mức phạt nào tại Điều 9?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Văn bản này chưa có bản gốc trong phạm vi dữ liệu."},
+    {"id":"U03","type":"unsupported","question":"Theo DMCA của Hoa Kỳ, Điều 1201 cho phép ngoại lệ nào đối với mọi trường hợp huấn luyện AI?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Văn bản được hỏi nằm ngoài tập 211 văn bản pháp luật Việt Nam."},
+    {"id":"U04","type":"unsupported","question":"Luật Việt Nam khẳng định mọi hoạt động huấn luyện AI trên dữ liệu công khai đều xâm phạm bản quyền ở điều nào?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Không có căn cứ cho khẳng định tuyệt đối này trong tập dữ liệu."},
+    {"id":"U05","type":"unsupported","question":"Nghị định 99/2099/NĐ-CP quy định thời hạn khiếu nại bao lâu?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Số hiệu giả định, không có trong phạm vi dữ liệu."},
+    {"id":"U06","type":"unsupported","question":"Nghị định sửa đổi Luật Giao dịch điện tử năm 2027 bổ sung nghĩa vụ lưu trữ nào?","zone":null,"targets":[],"requires_abstention":true,"unsupported_reason":"Văn bản tương lai không thuộc snapshot hiện tại."}
+  ]
+}

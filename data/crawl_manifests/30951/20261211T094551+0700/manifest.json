@@ -1,0 +1,105 @@
+{
+  "id": "30951",
+  "canonical_id": "110180",
+  "source_fields": {
+    "ID": "30951",
+    "Số ký hiệu": "37-TC/HCSN",
+    "Tên văn bản": "Thông tư số 37-TC/HCSN Quy định về công tác quản lý ngân sách chương trình quốc gia về công nghệ thông tin",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Ngày ban hành": "1996-07-17",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/30951",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/30951",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/30951/20261210T163856+0700/30951.html",
+      "format": "html",
+      "size_bytes": 94578,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2741d8b36c2077ee15c78ec95766c508dc3b2ffbbf1aaacf777d557b3498f1d8"
+    },
+    {
+      "path": "../VN-legal-raw-archive/30951/20261210T163856+0700/30951_api.html",
+      "format": "html",
+      "size_bytes": 8380,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "e953444a2ee3e4f61865d70b0ca9177c685c9de9e71a328f605fffeda50a212c"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:40:06+07:00",
+  "extracted_at": "2026-12-10T16:40:06+07:00",
+  "reviewed_at": "2026-12-10T16:40:06+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "2d4744db1cff08253dcbd4471acda0c125b53bd00ef665d20a6a8dade8f1cc17",
+  "normalized_sha256": "b72e5d96d67ad0563d2422a8802c408de18609d4f45ecdd33013a1ba16291d2d",
+  "extracted_char_count": 5837,
+  "normalized_char_count": 5801,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 4,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 3,
+    "num_numbered_sections": 4,
+    "has_signature_block": false,
+    "has_clear_ending": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "thông tư quy định về công tác quản lý ngân sách chương trình quốc gia về công nghệ thông tin",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Tài chính"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "17/07/1996",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": "2026-12-10T16:40:06+07:00",
+  "previous_raw_sha256": "2741d8b36c2077ee15c78ec95766c508dc3b2ffbbf1aaacf777d557b3498f1d8",
+  "diff_status": "unchanged",
+  "diff_summary": "Review adjudication only; source raw files and extracted/normalized text remain unchanged.",
+  "scope_status": "duplicate",
+  "crawl_status": "not_started",
+  "review_status": "pending_review",
+  "in_batch_index": false,
+  "failure_reason": "Duplicate record; canonical ID 110180.",
+  "issues": [
+    "doc_number_mismatch: '37-TC/HCSN' not found in extracted text (alt_id missing: date)"
+  ],
+  "dedup_decision": {
+    "id": "30951",
+    "canonical_id": "110180",
+    "decision": "duplicate",
+    "decided_by": "User-approved in conversation; Codex recorded",
+    "decided_at": "2026-12-11T09:45:51+07:00",
+    "evidence": "User-approved deduplication: same 37-TC/HCSN instrument as canonical ID 110180; text at 110180 has number variant and body date 17/07/1996; exclude 30951 from effective scope."
+  },
+  "version_created_at": "2026-12-11T09:45:51+07:00",
+  "prior_manifest_path": "data/crawl_manifests/30951/20261210T163856+0700/manifest.json"
+}

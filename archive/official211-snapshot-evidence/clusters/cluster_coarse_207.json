@@ -1,0 +1,108 @@
+{
+  "cluster_id": "cluster_coarse_207",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Áp dụng pháp luật nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Áp dụng pháp luật nước ngoài; văn bản nguồn: 60-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "e841f678-4e07-5c4b-bf6a-74682aa6c439",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 1",
+      "span_start_char": 501,
+      "span_end_char": 1286
+    },
+    {
+      "node_id": "a293ed13-a746-583d-b0ee-56ee64c91b49",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 2",
+      "span_start_char": 1286,
+      "span_end_char": 1624
+    },
+    {
+      "node_id": "ca5d4044-73ef-5591-9498-b660a7612643",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 3",
+      "span_start_char": 1624,
+      "span_end_char": 1922
+    },
+    {
+      "node_id": "9dec1d7c-74da-5048-a6ad-95b99522ee20",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 4",
+      "span_start_char": 1922,
+      "span_end_char": 2528
+    },
+    {
+      "node_id": "dc673c4e-a1d0-5baf-8670-e8b618d913ab",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 5",
+      "span_start_char": 2528,
+      "span_end_char": 3550
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "eed12841-e805-5edd-b6bc-8d40b3c87975",
+      "canonical_name": "Trong trường hợp việc áp dụng hoặc hậu quả của việc áp dụng pháp luật nước ngoài trái với cá",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4c73f48d-0a6d-5d68-9ef8-5615d810a4c5",
+      "canonical_name": "Trong trường hợp áp dụng pháp luật nước ngoài theo quy định tại Khoản 1 của Điều này mà pháp",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "dc673c4e-a1d0-5baf-8670-e8b618d913ab",
+      "node_label": "Điều 5",
+      "chunk_id": "63faf34c-2508-5500-9993-3bbf861cf3b8",
+      "evidence_start": 3010,
+      "evidence_end": 3102,
+      "evidence_text": "Trong trường hợp việc áp dụng hoặc hậu quả của việc áp dụng pháp luật nước ngoài trái với cá",
+      "evidence_sha256": "f3e21fd82c652fc9fcca670ed582931e21c86d83acb9dde3e6c1ec3a2254d939"
+    },
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "e841f678-4e07-5c4b-bf6a-74682aa6c439",
+      "node_label": "Điều 1",
+      "chunk_id": "e841f678-4e07-5c4b-bf6a-74682aa6c439",
+      "evidence_start": 501,
+      "evidence_end": 721,
+      "evidence_text": "Điều 1.- Phạm vi điều chỉnh của Nghị định\nNghị định này hướng dẫn việc áp dụng pháp luật đối với quan hệ dân sự có yếu tố nước ngoài được quy định trong Bộ Luật dân sự của nước Cộng hoà xã hội chủ nghĩa Việt Nam (sau đây",
+      "evidence_sha256": "e4082b95362ad39a0d5f85a0e138d21c1d2a17d817fbc13dbad8636e1ba992b8"
+    },
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "a293ed13-a746-583d-b0ee-56ee64c91b49",
+      "node_label": "Điều 2",
+      "chunk_id": "a293ed13-a746-583d-b0ee-56ee64c91b49",
+      "evidence_start": 1286,
+      "evidence_end": 1506,
+      "evidence_text": "Điều 2.- Áp dụng pháp luật dân sự Việt Nam\nCác quy định của pháp luật dân sự Việt Nam được áp dụng đối với quan hệ dân sự có yếu tố nước ngoài, trừ trường hợp áp dụng điều ước quốc tế theo quy định tại Điều 3, áp dụng tậ",
+      "evidence_sha256": "6a88ca7c7f0bb6c56cec962366c9854d95aed39f53e64b9bc6e0086bbaed34a6"
+    }
+  ],
+  "source_topic_name": "áp dụng · Trong trường hợp việc áp dụng hoặc hậu quả của việc áp dụng pháp luật nước ngoài trái với cá",
+  "topic_keywords": [
+    "Áp dụng pháp luật nước ngoài",
+    "áp dụng · Trong trường hợp việc áp dụng hoặc hậu quả của việc áp dụng pháp luật nước ngoài trái với cá",
+    "Trong trường hợp việc áp dụng hoặc hậu quả của việc áp dụng pháp luật nước ngoài trái với cá",
+    "Trong trường hợp áp dụng pháp luật nước ngoài theo quy định tại Khoản 1 của Điều này mà pháp"
+  ]
+}

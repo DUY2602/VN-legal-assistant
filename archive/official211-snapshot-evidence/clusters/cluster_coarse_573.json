@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_573",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và thời điểm gửi, nhận văn bản điện tử",
+  "naming_reason": "Chủ đề Doanh nghiệp; tiêu đề thành viên: Thời điểm gửi, nhận văn bản điện tử; văn bản nguồn 64/2007/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4fe1b925-3080-5175-a56c-d6900b4d1d48",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 36",
+      "span_start_char": 28011,
+      "span_end_char": 28458
+    },
+    {
+      "node_id": "f8aedb83-8e7a-58a0-8a25-06ceb9674a7c",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 43",
+      "span_start_char": 33374,
+      "span_end_char": 34923
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "23cc4eae-c5a3-5360-94c1-9353ade08dcc",
+      "canonical_name": "Trong trường hợp khẩn cấp có thể gây sự cố nghiêm trọng hay khủng bố mạng, các cơ quan chức",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5699070c-d587-5f2f-a3ff-b8695877aeb2",
+      "canonical_name": "có nghĩa vụ cung cấp thông tin và tạo điều kiện cho các cơ quan chức năng nghiên cứu, đ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1712b2ec-837f-5843-9513-7239f3eaf2ca",
+      "canonical_name": "có trách nhiệm thông báo danh sách các nguồn tấn công trên mạng Internet, nguy cơ và nguồn",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5b2f3f9a-6b8e-58b9-b26f-f20de5c5f7e9",
+      "canonical_name": "có quyền tổ chức ngăn chặn các nguồn tấn công trước khi có thông báo, sau đó lập biê",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "f8aedb83-8e7a-58a0-8a25-06ceb9674a7c",
+      "node_label": "Điều 43",
+      "chunk_id": "6a66a3db-c8bc-59c3-8d9f-fdd54a98f2ec",
+      "evidence_start": 34477,
+      "evidence_end": 34568,
+      "evidence_text": "Trong trường hợp khẩn cấp có thể gây sự cố nghiêm trọng hay khủng bố mạng, các cơ quan chức",
+      "evidence_sha256": "84a61907dbe2c2e5d2fd93d06e5e0dac32006c04516dd589cdbd2ce3292ce0ab"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "4fe1b925-3080-5175-a56c-d6900b4d1d48",
+      "node_label": "Điều 36",
+      "chunk_id": "178e8ca0-f7a5-5a8a-b8d5-e009195d3dc6",
+      "evidence_start": 28243,
+      "evidence_end": 28252,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "Doanh nghiệp · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Doanh nghiệp và thời điểm gửi, nhận văn bản điện tử",
+    "Doanh nghiệp · CHÍNH PHỦ",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Trong trường hợp khẩn cấp có thể gây sự cố nghiêm trọng hay khủng bố mạng, các cơ quan chức",
+    "có nghĩa vụ cung cấp thông tin và tạo điều kiện cho các cơ quan chức năng nghiên cứu, đ",
+    "có trách nhiệm thông báo danh sách các nguồn tấn công trên mạng Internet, nguy cơ và nguồn",
+    "có quyền tổ chức ngăn chặn các nguồn tấn công trước khi có thông báo, sau đó lập biê"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "cluster_id": "cluster_coarse_136",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Cơ sở dữ và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cơ sở dữ; dữ liệu. Văn bản nguồn: 117/2026/TT-BCA.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "72308ae7-c0ec-56d5-b80b-d6351ec1a3de",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 9",
+      "span_start_char": 21948,
+      "span_end_char": 23023
+    },
+    {
+      "node_id": "04a58fdc-e2dd-52fa-83ba-1a9c4d8279f2",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 10",
+      "span_start_char": 23023,
+      "span_end_char": 23714
+    },
+    {
+      "node_id": "8ef9adec-99ac-5bf3-ab65-ab4763d93ec3",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 11",
+      "span_start_char": 23714,
+      "span_end_char": 27801
+    },
+    {
+      "node_id": "d0884711-cb5e-5576-9b14-0e4c7afd0e33",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 12",
+      "span_start_char": 27801,
+      "span_end_char": 29487
+    },
+    {
+      "node_id": "512f8ee5-ce10-5f83-9878-16d914bf06fd",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 13",
+      "span_start_char": 29487,
+      "span_end_char": 30352
+    },
+    {
+      "node_id": "6f85a584-b0c3-5fd1-84cb-8ed5b1cc1df9",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 14",
+      "span_start_char": 30352,
+      "span_end_char": 32096
+    },
+    {
+      "node_id": "ac1a8b2e-efe0-5703-ae63-b63aea76ec45",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 15",
+      "span_start_char": 32096,
+      "span_end_char": 36799
+    },
+    {
+      "node_id": "278c2e30-c8b7-5aad-a135-e8b0483459f9",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 16",
+      "span_start_char": 36799,
+      "span_end_char": 38306
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 86
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "a2b9f009-a52f-58f2-b3a2-0c5a3a3883c0",
+      "canonical_name": "có trách nhiệm thông báo, kiến nghị cơ quan quản lý Cơ sở dữ liệu quốc gia về dân cư thuộc",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "69b07cea-a9ee-5074-8211-b9273945d732",
+      "canonical_name": "Trong thời hạn 02 ngày làm việc kể từ ngày nhận được văn bản đề nghị, c",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ef76fb36-885d-50ea-ba65-a2bd8a6e0e5b",
+      "canonical_name": "trong trường hợp thật sự cần thiết, phục vụ trực tiếp cho mục đích xác thực danh tính, giải",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "ac1a8b2e-efe0-5703-ae63-b63aea76ec45",
+      "node_label": "Điều 15",
+      "chunk_id": "ca91d171-2aee-58e7-b7bc-5515bfdaa63d",
+      "evidence_start": 34956,
+      "evidence_end": 34981,
+      "evidence_text": "theo quy định tại Điều 11",
+      "evidence_sha256": "3b09769cf8beebb3a6f2060f8809a06da8da3540f29617aa3fb8a9b592de8d72"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "8ef9adec-99ac-5bf3-ab65-ab4763d93ec3",
+      "node_label": "Điều 11",
+      "chunk_id": "4faa0ee5-9560-5649-84e1-80eaa50b898b",
+      "evidence_start": 25783,
+      "evidence_end": 25808,
+      "evidence_text": "theo quy định tại Điều 11",
+      "evidence_sha256": "3b09769cf8beebb3a6f2060f8809a06da8da3540f29617aa3fb8a9b592de8d72"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "d0884711-cb5e-5576-9b14-0e4c7afd0e33",
+      "node_label": "Điều 12",
+      "chunk_id": "fc7839a5-b498-5637-9229-87e78054afa4",
+      "evidence_start": 28617,
+      "evidence_end": 28688,
+      "evidence_text": "Trong thời hạn 02 ngày làm việc kể từ ngày nhận được văn bản đề nghị, c",
+      "evidence_sha256": "ac8f57caae499a406c4c4b4875b06268e5777fecd39d40067c3d8ea59f0029c5"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ sở dữ · dữ liệu",
+  "topic_keywords": [
+    "Cơ sở dữ và dữ liệu",
+    "cơ sở dữ · dữ liệu",
+    "dữ liệu",
+    "phần mềm",
+    "CHÍNH PHỦ",
+    "có trách nhiệm thông báo, kiến nghị cơ quan quản lý Cơ sở dữ liệu quốc gia về dân cư thuộc",
+    "Trong thời hạn 02 ngày làm việc kể từ ngày nhận được văn bản đề nghị, c",
+    "trong trường hợp thật sự cần thiết, phục vụ trực tiếp cho mục đích xác thực danh tính, giải"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cluster_id": "cluster_coarse_272",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về hữu trí tuệ số 07/2022/qh15 — 07/2022/qh15, điều 26, 165, 191",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 07/2022/QH15; 73/2019/NĐ-CP; đối chiếu tiêu đề thành viên: Đại diện quyền đối với giống cây trồng. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 07/2022/QH15, Điều 26, 165, 191.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [
+    "3. Công nghệ / giao dịch điện tử / dữ liệu"
+  ],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "3714f8f5-7688-5057-8c2d-af58b1bf1fad",
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "label": "Điều 165",
+      "span_start_char": 111282,
+      "span_end_char": 120180
+    },
+    {
+      "node_id": "f118e864-3a62-52fb-a7b3-a4ef8265f730",
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "label": "Điều 191a",
+      "span_start_char": 120180,
+      "span_end_char": 122336
+    },
+    {
+      "node_id": "320920c7-4931-514c-807a-294d977e7efe",
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "label": "Điều 191b",
+      "span_start_char": 122336,
+      "span_end_char": 128446
+    },
+    {
+      "node_id": "6f00b2c6-720e-5793-b083-fe47e751b8ab",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 36487,
+      "span_end_char": 37814
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 17
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "5ae9eae0-7601-5239-ad1b-c6455de23939",
+      "canonical_name": "QUYỀN LIÊN QUAN",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "e8cd1f5e-32d4-5b24-aae0-5ab4af3130a3",
+      "canonical_name": "tác phẩm",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1ca63a2-41ec-5d13-8f60-74b9f9daded1",
+      "canonical_name": "bản ghi âm, ghi hình",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "node_id": "320920c7-4931-514c-807a-294d977e7efe",
+      "node_label": "Điều 191b",
+      "chunk_id": "a05a5249-744a-5406-b577-75ca4a3f4b2d",
+      "evidence_start": 122879,
+      "evidence_end": 122914,
+      "evidence_text": "theo quy định tại khoản 1 Điều 191a",
+      "evidence_sha256": "26556b9dc1d7686836fd33206275b7c1ebd829b459bea62bdf74e658fe94f9b9"
+    },
+    {
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "node_id": "3714f8f5-7688-5057-8c2d-af58b1bf1fad",
+      "node_label": "Điều 165",
+      "chunk_id": "b3fa9a36-be01-5230-bd55-c128464176f4",
+      "evidence_start": 111624,
+      "evidence_end": 111650,
+      "evidence_text": "theo quy định tại Điều 157",
+      "evidence_sha256": "2597828d090c4dcc25edb2e0e98daa742e994ae9d86263edea33b164711adc74"
+    },
+    {
+      "vbpl_id": "157722",
+      "so_ky_hieu": "07/2022/QH15",
+      "node_id": "f118e864-3a62-52fb-a7b3-a4ef8265f730",
+      "node_label": "Điều 191a",
+      "chunk_id": "a16ef2d4-a728-5a1c-943b-026d8d1fbfd9",
+      "evidence_start": 120541,
+      "evidence_end": 120567,
+      "evidence_text": "theo quy định tại Điều 191",
+      "evidence_sha256": "545f13827f670894da69d106fc34d40778fb1a131d3b82f44e1025d089163a1b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "giống cây trồng · TÁC GIẢ",
+  "topic_keywords": [
+    "Sửa đổi quy định về hữu trí tuệ số 07/2022/qh15 — 07/2022/qh15, điều 26, 165, 191",
+    "giống cây trồng · TÁC GIẢ",
+    "TÁC GIẢ",
+    "quyền sử dụng",
+    "CHÍNH PHỦ",
+    "QUYỀN LIÊN QUAN",
+    "tác phẩm",
+    "bản ghi âm, ghi hình"
+  ]
+}

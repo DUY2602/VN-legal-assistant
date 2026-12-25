@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_509",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tổ chức thu phí",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Tổ chức thu phí; thuộc văn bản về Mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng ký quyền tác giả… (211/2016/TT-BTC).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "64fcc45d-2d5d-5155-b8ea-20325a5947f4",
+      "vbpl_id": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "label": "Điều 2",
+      "span_start_char": 1390,
+      "span_end_char": 1593
+    },
+    {
+      "node_id": "c15f015a-aead-5bbc-8fe1-47df2cbd86f8",
+      "vbpl_id": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "label": "Điều 3",
+      "span_start_char": 1593,
+      "span_end_char": 1704
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "node_id": "64fcc45d-2d5d-5155-b8ea-20325a5947f4",
+      "node_label": "Điều 2",
+      "chunk_id": "64fcc45d-2d5d-5155-b8ea-20325a5947f4",
+      "evidence_start": 1390,
+      "evidence_end": 1610,
+      "evidence_text": "Điều 2. Người nộp phí\nTổ chức, cá nhân khi nộp hồ sơ đề nghị cấp giấy chứng nhận đăng ký quyền tác giả và giấy chứng nhận đăng ký quyền liên quan đến tác giả phải nộp phí theo quy định tại Thông tư này.\nĐiều 3. Tổ chức t",
+      "evidence_sha256": "7c793220ccf0bebf86fa9542953423b11ca50b0f5e14d160d3f85d5b5a200057"
+    },
+    {
+      "vbpl_id": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "node_id": "c15f015a-aead-5bbc-8fe1-47df2cbd86f8",
+      "node_label": "Điều 3",
+      "chunk_id": "c15f015a-aead-5bbc-8fe1-47df2cbd86f8",
+      "evidence_start": 1593,
+      "evidence_end": 1813,
+      "evidence_text": "Điều 3. Tổ chức thu phí\nCục Bản quyền tác giả (trực thuộc Bộ Văn hóa, Thể thao và Du lịch) là tổ chức thu phí.\nĐiều 4. Mức thu phí\n1. Mức thu phí được quy định như sau:\nStt\nLoại hình tác phẩm\nMức thu (đồng/Giấy chứng nhậ",
+      "evidence_sha256": "4da29bc8d0db1ad80a0b244fa56b9f27b7539a11060bf34964461f80abe784c2"
+    }
+  ],
+  "source_topic_name": "Thông tư số 211/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng ký quyền tác giả, quyền liên quan đến tác giả — Nội dung cùng văn bản · Điều 2",
+  "topic_keywords": [
+    "Tổ chức thu phí",
+    "Thông tư số 211/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng ký quyền tác giả, quyền liên quan đến tác giả — Nội dung cùng văn bản · Điều 2"
+  ]
+}

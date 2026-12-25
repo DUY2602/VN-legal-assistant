@@ -1,0 +1,62 @@
+{
+  "id": "164372",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "164372",
+    "Số ký hiệu": "65/2023/NĐ-CP",
+    "Tên văn bản": "Nghị định số 65/2023/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/164372",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/164372/20261210T132627+0700/164372.html",
+      "format": "html",
+      "size_bytes": 736413,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b37d150e019aebe4d396356516ef7fa213b05c7b2d71ddd61e45abebfdb27d56"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:51+07:00",
+  "extracted_at": "2026-12-10T13:26:51+07:00",
+  "reviewed_at": "2026-12-10T13:26:51+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "802c9783679bbaaf7feeb7bd3fa6334309559a28c2918cd63917e827bbc079a5",
+  "normalized_sha256": "fb9433a1cdff18784cf5b6b6f4d9b90a720ed5091f07fcea7e32de6dfeda01d4",
+  "extracted_char_count": 293944,
+  "normalized_char_count": 292304,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 12,
+    "num_articles_main": 125,
+    "first_article": "1",
+    "last_article": "125",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 430,
+    "num_points": 526,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

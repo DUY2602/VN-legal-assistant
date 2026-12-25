@@ -1,0 +1,145 @@
+{
+  "cluster_id": "cluster_coarse_137",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hội, hiệp hội về công nghệ thông tin",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hội, hiệp hội về công nghệ thông tin; văn bản nguồn: 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "e68c6fd5-deca-50fe-9275-48b833f2baf4",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 1",
+      "span_start_char": 868,
+      "span_end_char": 1674
+    },
+    {
+      "node_id": "1b0f3e57-d7ae-5bfb-a240-7d334d346704",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 2",
+      "span_start_char": 1674,
+      "span_end_char": 1856
+    },
+    {
+      "node_id": "b6fdc76e-cb71-5fb4-a606-8b9c1b19843b",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 3",
+      "span_start_char": 1856,
+      "span_end_char": 2306
+    },
+    {
+      "node_id": "26e8259b-64e5-5543-b9d5-6125cf007578",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 5",
+      "span_start_char": 5311,
+      "span_end_char": 6665
+    },
+    {
+      "node_id": "6c63e497-300b-5596-8f0a-8da3aafe666b",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 8",
+      "span_start_char": 8594,
+      "span_end_char": 9974
+    },
+    {
+      "node_id": "33e984c6-30e5-5858-a8c6-8173a1fd0b51",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 11",
+      "span_start_char": 12436,
+      "span_end_char": 12756
+    },
+    {
+      "node_id": "86582ebc-1751-51c9-902a-8020b54f0737",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 12",
+      "span_start_char": 12756,
+      "span_end_char": 14032
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "9624ef54-743f-5248-bec1-8b0ac501196b",
+      "canonical_name": "trong trường hợp bị từ chối việc khôi phục thông tin hoặc khôi phục khả",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9db8618c-476e-5f11-bf41-b1316f5203de",
+      "canonical_name": "trong trường hợp nội dung thông tin đó không vi",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a82749ae-3651-515a-aac4-b39a3521434f",
+      "canonical_name": "không được bảo đảm",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "325fc992-7287-5acd-a9c6-ed16c120474d",
+      "canonical_name": "có quyền từ chối nhận thông tin trên môi trường mạng",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "232362eb-b543-58f7-92cf-2e4b806a7b94",
+      "canonical_name": "có trách nhiệm bảo vệ quyền và lợi",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "6c63e497-300b-5596-8f0a-8da3aafe666b",
+      "node_label": "Điều 8",
+      "chunk_id": "5eb4c01f-79dd-54f1-a09c-c401881a3ec0",
+      "evidence_start": 8870,
+      "evidence_end": 8898,
+      "evidence_text": "quy định tại khoản 2 Điều 12",
+      "evidence_sha256": "3b57a9f3f45e182cccc127972f6316026ded150a9c4b82d9d2eed60fe4711cc1"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "33e984c6-30e5-5858-a8c6-8173a1fd0b51",
+      "node_label": "Điều 11",
+      "chunk_id": "45793780-6998-5cbc-9504-460526ae8308",
+      "evidence_start": 12522,
+      "evidence_end": 12556,
+      "evidence_text": "có trách nhiệm bảo vệ quyền và lợi",
+      "evidence_sha256": "2f5e781c46088740b8ab623b85420fcfb7442d3070056ed7faccc429560e0522"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "e68c6fd5-deca-50fe-9275-48b833f2baf4",
+      "node_label": "Điều 1",
+      "chunk_id": "e68c6fd5-deca-50fe-9275-48b833f2baf4",
+      "evidence_start": 868,
+      "evidence_end": 1088,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định về hoạt động ứng dụng và phát triển công nghệ thông tin,\ncác biện pháp bảo đảm ứng dụng và phát triển công nghệ thông tin, quyền và\nnghĩa vụ của cơ quan, tổ chức, cá nhân (sau",
+      "evidence_sha256": "f74267d3dfa2d5a35f94cda4a5ecb7511d680232f084d16ac68edca1a3330d7c"
+    }
+  ],
+  "source_topic_name": "công nghệ · trong trường hợp bị từ chối việc khôi phục thông tin hoặc khôi phục khả",
+  "topic_keywords": [
+    "Hội, hiệp hội về công nghệ thông tin",
+    "công nghệ · trong trường hợp bị từ chối việc khôi phục thông tin hoặc khôi phục khả",
+    "trong trường hợp bị từ chối việc khôi phục thông tin hoặc khôi phục khả",
+    "trong trường hợp nội dung thông tin đó không vi",
+    "không được bảo đảm",
+    "có quyền từ chối nhận thông tin trên môi trường mạng",
+    "có trách nhiệm bảo vệ quyền và lợi"
+  ]
+}

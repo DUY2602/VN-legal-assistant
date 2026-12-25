@@ -1,0 +1,243 @@
+{
+  "cluster_id": "cluster_coarse_039",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Dịch vụ và bị cấm trong hoạt động khuyến mại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: dịch vụ; bị cấm trong hoạt động khuyến mại. Văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 21,
+  "member_articles": [
+    {
+      "node_id": "4004b3c1-9f25-5929-8250-590a1c9909a5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 89",
+      "span_start_char": 51201,
+      "span_end_char": 51404
+    },
+    {
+      "node_id": "6bd0b772-4b90-5755-ae8b-aabda4418601",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 90",
+      "span_start_char": 51404,
+      "span_end_char": 51554
+    },
+    {
+      "node_id": "6c16a05d-ed49-5ec0-8308-9e7da035688a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 98",
+      "span_start_char": 57612,
+      "span_end_char": 58219
+    },
+    {
+      "node_id": "9aa0ff50-9be0-5174-b76c-e499e428f936",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 99",
+      "span_start_char": 58219,
+      "span_end_char": 58546
+    },
+    {
+      "node_id": "f5a79f15-0815-59c0-9e5a-4fa518564601",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 100",
+      "span_start_char": 58546,
+      "span_end_char": 59817
+    },
+    {
+      "node_id": "d2a234ce-6c5e-50f9-9ee2-f1ffbc5fc8c0",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 102",
+      "span_start_char": 60316,
+      "span_end_char": 60498
+    },
+    {
+      "node_id": "d1623783-3610-5b88-a3f2-5ed03a5bcee2",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 104",
+      "span_start_char": 61340,
+      "span_end_char": 61531
+    },
+    {
+      "node_id": "7da9b9a3-43d9-5d76-b9e0-1081d657cd5b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 105",
+      "span_start_char": 61531,
+      "span_end_char": 61749
+    },
+    {
+      "node_id": "3a8c3a3c-cdc4-561a-89eb-8d078ffecba7",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 106",
+      "span_start_char": 61749,
+      "span_end_char": 62212
+    },
+    {
+      "node_id": "23cdeb67-1a00-5596-968f-7f0e2e624bc0",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 107",
+      "span_start_char": 62212,
+      "span_end_char": 62872
+    },
+    {
+      "node_id": "1eb9abe6-4be7-54e6-9bd9-d01f7c4988d8",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 108",
+      "span_start_char": 62872,
+      "span_end_char": 63072
+    },
+    {
+      "node_id": "4e3db467-abf3-5e78-8436-42e600e6a91f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 110",
+      "span_start_char": 64483,
+      "span_end_char": 64654
+    },
+    {
+      "node_id": "50220263-a2e2-5e9f-b31d-a6b6daa3aca3",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 115",
+      "span_start_char": 66329,
+      "span_end_char": 66473
+    },
+    {
+      "node_id": "1b784871-6606-5b61-8181-55633df8a84b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 117",
+      "span_start_char": 66894,
+      "span_end_char": 67143
+    },
+    {
+      "node_id": "b79b31e0-fa6c-544a-a440-e78c7e1aa682",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 119",
+      "span_start_char": 68255,
+      "span_end_char": 68521
+    },
+    {
+      "node_id": "6a5525d7-3aea-5b8a-b964-66079431eba4",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 120",
+      "span_start_char": 68521,
+      "span_end_char": 68958
+    },
+    {
+      "node_id": "ce938d7f-8ff3-53d1-a756-a33495a4db6f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 121",
+      "span_start_char": 68958,
+      "span_end_char": 69267
+    },
+    {
+      "node_id": "adf812d7-feae-5d42-9cb6-ff787fce2ac4",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 122",
+      "span_start_char": 69267,
+      "span_end_char": 69989
+    },
+    {
+      "node_id": "b08860a7-6b1e-5643-8a5e-19819523a9dc",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 124",
+      "span_start_char": 70952,
+      "span_end_char": 71161
+    },
+    {
+      "node_id": "78d39509-a9fd-5656-adb8-5b8c40140439",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 129",
+      "span_start_char": 73322,
+      "span_end_char": 73649
+    },
+    {
+      "node_id": "47da7a6d-8c6a-5481-bba5-fef686ad0766",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 140",
+      "span_start_char": 81340,
+      "span_end_char": 82051
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3b9cd6d4-9aef-54fb-9a81-343310c6c7f3",
+      "canonical_name": "được phép lưu thông, dịch vụ chưa được phép cung ứng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "b4e4d948-b26d-51a1-a05a-78c3929406d2",
+      "canonical_name": "bị cấm trong hoạt động khuyến mại",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a76dc682-f1d0-5247-ae2b-d147ccdbb4d9",
+      "canonical_name": "được phép nhập khẩu vào Việt Nam",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "f5a79f15-0815-59c0-9e5a-4fa518564601",
+      "node_label": "Điều 100",
+      "chunk_id": "9a13442b-5f04-5990-b5d8-d366c9fec1e6",
+      "evidence_start": 59769,
+      "evidence_end": 59802,
+      "evidence_text": "theo quy định tại khoản 4 Điều 94",
+      "evidence_sha256": "e64d997e6bd926d666aff348aef7d0cb816b2083989c3b037c3494dc12ce47ce"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "6c16a05d-ed49-5ec0-8308-9e7da035688a",
+      "node_label": "Điều 98",
+      "chunk_id": "39a5b578-99ad-525f-b010-7bde0f6a45e0",
+      "evidence_start": 57679,
+      "evidence_end": 57704,
+      "evidence_text": "theo quy định tại Điều 97",
+      "evidence_sha256": "c10487280ef56cfcef4e73f6adf2be5e6d239aa09e8c8f3c224a762039d0668f"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "adf812d7-feae-5d42-9cb6-ff787fce2ac4",
+      "node_label": "Điều 122",
+      "chunk_id": "cb5e1360-a89e-50e7-b167-9cda18d9fc91",
+      "evidence_start": 69456,
+      "evidence_end": 69477,
+      "evidence_text": "quy định tại Điều 121",
+      "evidence_sha256": "8abd530a1607eac626f4c7b17e6732bd8cf149ac58fcf61ef2ded3c568bb5f67"
+    }
+  ],
+  "source_topic_name": "dịch vụ · bị cấm trong hoạt động khuyến mại",
+  "topic_keywords": [
+    "Dịch vụ và bị cấm trong hoạt động khuyến mại",
+    "dịch vụ · bị cấm trong hoạt động khuyến mại",
+    "được phép lưu thông, dịch vụ chưa được phép cung ứng",
+    "bị cấm trong hoạt động khuyến mại",
+    "được phép nhập khẩu vào Việt Nam"
+  ]
+}

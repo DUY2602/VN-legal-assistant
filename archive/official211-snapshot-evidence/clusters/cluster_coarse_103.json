@@ -1,0 +1,140 @@
+{
+  "cluster_id": "cluster_coarse_103",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kế hoạch và thời hạn kiểm tra, nghiệm thu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Kế hoạch và thời hạn kiểm tra, nghiệm thu; văn bản nguồn: 58/2015/TT-BTNMT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "b545196f-4945-5715-b4d8-912b929acc49",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 1",
+      "span_start_char": 18869,
+      "span_end_char": 19651
+    },
+    {
+      "node_id": "23a5bb6a-e575-54ed-8527-5e5a1332df32",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 12",
+      "span_start_char": 19651,
+      "span_end_char": 20108
+    },
+    {
+      "node_id": "4db27015-d3ef-510b-8443-c80fc29f991d",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 13",
+      "span_start_char": 20108,
+      "span_end_char": 20803
+    },
+    {
+      "node_id": "3b40d476-29b3-51ef-806d-c2ba4006ed7d",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 16",
+      "span_start_char": 24143,
+      "span_end_char": 24579
+    },
+    {
+      "node_id": "be972005-6072-59ef-bcb5-e6df3bd9c39a",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 19",
+      "span_start_char": 39832,
+      "span_end_char": 41302
+    },
+    {
+      "node_id": "ebb43d73-4319-511c-9688-3746a372940a",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 20",
+      "span_start_char": 41302,
+      "span_end_char": 41636
+    },
+    {
+      "node_id": "c47d6474-8ba1-5339-8786-5106168b8215",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 21",
+      "span_start_char": 41636,
+      "span_end_char": 42913
+    },
+    {
+      "node_id": "febc2231-5d83-55cf-b859-57a97a2c1e4e",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 22",
+      "span_start_char": 42913,
+      "span_end_char": 43530
+    },
+    {
+      "node_id": "30443749-7201-58db-a826-0cc561a8a9f3",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 23",
+      "span_start_char": 43530,
+      "span_end_char": 44326
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "316980ba-840d-5f5f-99bf-693b1205e98e",
+      "canonical_name": "Trong trường hợp vì các lý do bất khả kháng cần điều chỉnh kế hoạch kiểm tra nghiệm thu, đơn",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "81e5a7a5-e204-55be-8a23-67be6612a10e",
+      "canonical_name": "Trong trường hợp cần nghiệm thu theo công đoạn đã hoàn thành của một hoặc một số phần của hạ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "node_id": "be972005-6072-59ef-bcb5-e6df3bd9c39a",
+      "node_label": "Điều 19",
+      "chunk_id": "1ce76e17-112f-53c7-9678-71bc8418002d",
+      "evidence_start": 40546,
+      "evidence_end": 40638,
+      "evidence_text": "Trong trường hợp vì các lý do bất khả kháng cần điều chỉnh kế hoạch kiểm tra nghiệm thu, đơn",
+      "evidence_sha256": "6509bfb40626d6fee4009938129b4c7e0db83682a4f6a22a1bdaa2dbdbd6664a"
+    },
+    {
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "node_id": "30443749-7201-58db-a826-0cc561a8a9f3",
+      "node_label": "Điều 23",
+      "chunk_id": "990fd5c8-b739-5309-81bc-a0f46a641b14",
+      "evidence_start": 43813,
+      "evidence_end": 43905,
+      "evidence_text": "Trong trường hợp cần nghiệm thu theo công đoạn đã hoàn thành của một hoặc một số phần của hạ",
+      "evidence_sha256": "cac6e6e591515cbb0c4460f0523c97ad7640d51dbc840c601716e04fa92bbdf0"
+    },
+    {
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "node_id": "b545196f-4945-5715-b4d8-912b929acc49",
+      "node_label": "Điều 1",
+      "chunk_id": "b545196f-4945-5715-b4d8-912b929acc49",
+      "evidence_start": 18869,
+      "evidence_end": 19089,
+      "evidence_text": "Điều 1. Phạm vi, yêu cầu kiểm tra, nghiệm thu\n1. Phạm vi\nCông tác kiểm tra, nghiệm thu dự án ứng dụng công nghệ thông tin được tiến hành trong suốt giai đoạn thực hiện dự án và dựa trên kết quả đạt được.\n2. Yêu cầu\na) Bả",
+      "evidence_sha256": "1670aeb6ffb61ff5cd72ec132317e29b1f3025ee4998585fd00c03757984a579"
+    }
+  ],
+  "source_topic_name": "nghiệm thu · Trong trường hợp vì các lý do bất khả kháng cần điều chỉnh kế hoạch kiểm tra nghiệm thu, đơn",
+  "topic_keywords": [
+    "Kế hoạch và thời hạn kiểm tra, nghiệm thu",
+    "nghiệm thu · Trong trường hợp vì các lý do bất khả kháng cần điều chỉnh kế hoạch kiểm tra nghiệm thu, đơn",
+    "Trong trường hợp vì các lý do bất khả kháng cần điều chỉnh kế hoạch kiểm tra nghiệm thu, đơn",
+    "Trong trường hợp cần nghiệm thu theo công đoạn đã hoàn thành của một hoặc một số phần của hạ"
+  ]
+}

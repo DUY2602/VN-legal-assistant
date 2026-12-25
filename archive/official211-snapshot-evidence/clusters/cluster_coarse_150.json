@@ -1,0 +1,132 @@
+{
+  "cluster_id": "cluster_coarse_150",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Đầu tư vốn nhà nước để thành lập doanh nghiệp do nhà nước nắm giữ 100% vốn điều lệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đầu tư vốn nhà nước để thành lập doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ; văn bản nguồn: 60/VBHN-VPQH.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "b0df6c8a-65f6-5c3e-90e5-4472dc20c9fc",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 10",
+      "span_start_char": 7721,
+      "span_end_char": 8305
+    },
+    {
+      "node_id": "f51f9c0a-3385-54d4-86cd-327553e690ae",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 11",
+      "span_start_char": 8305,
+      "span_end_char": 8637
+    },
+    {
+      "node_id": "d8840e37-af8b-52a3-b5b0-ae09071d8fec",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 12",
+      "span_start_char": 8637,
+      "span_end_char": 9679
+    },
+    {
+      "node_id": "a3074589-0e44-50ce-91d0-73f0180a8674",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 13",
+      "span_start_char": 9679,
+      "span_end_char": 10549
+    },
+    {
+      "node_id": "8218fac8-da9d-5c2f-b26a-7b5ba16b32d0",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 15",
+      "span_start_char": 11175,
+      "span_end_char": 12016
+    },
+    {
+      "node_id": "496ffc82-b5d6-5c2a-9e57-412c5a52133a",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 16",
+      "span_start_char": 12016,
+      "span_end_char": 12651
+    },
+    {
+      "node_id": "ad7bcd33-42be-538c-8a90-ea3530243c33",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 17",
+      "span_start_char": 12651,
+      "span_end_char": 14093
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 34
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "d8840e37-af8b-52a3-b5b0-ae09071d8fec",
+      "node_label": "Điều 12",
+      "chunk_id": "ce86570c-5f94-59b7-ae8c-3aa29956896b",
+      "evidence_start": 9627,
+      "evidence_end": 9636,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "a3074589-0e44-50ce-91d0-73f0180a8674",
+      "node_label": "Điều 13",
+      "chunk_id": "8a302980-dc0a-5fbe-8ce0-12b546e0b94b",
+      "evidence_start": 9849,
+      "evidence_end": 9877,
+      "evidence_text": "quy định tại khoản 1 Điều 12",
+      "evidence_sha256": "5dedb84d826f02a14f25759eeedd79c467597b23528ae7094a72d1ff23298034"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "ad7bcd33-42be-538c-8a90-ea3530243c33",
+      "node_label": "Điều 17",
+      "chunk_id": "b85885a4-2d35-5eee-bb2a-9f7f4c7da68f",
+      "evidence_start": 12816,
+      "evidence_end": 12844,
+      "evidence_text": "quy định tại khoản 1 Điều 16",
+      "evidence_sha256": "0181fde0b9027e9ac4efe1d4519a3df580d6e222e471a245a7413b384c72f776"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhà nước · Doanh nghiệp · Điều 10",
+  "topic_keywords": [
+    "Đầu tư vốn nhà nước để thành lập doanh nghiệp do nhà nước nắm giữ 100% vốn điều lệ",
+    "nhà nước · Doanh nghiệp · Điều 10",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Quốc hội"
+  ]
+}

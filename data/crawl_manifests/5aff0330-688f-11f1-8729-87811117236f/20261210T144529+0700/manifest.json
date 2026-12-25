@@ -1,0 +1,72 @@
+{
+  "id": "5aff0330-688f-11f1-8729-87811117236f",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "5aff0330-688f-11f1-8729-87811117236f",
+    "Số ký hiệu": "41/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 41/VBHN-BCT Thông tư quy định về quản lý website thương mại điện tử",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2026-06-04",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/5aff0330-688f-11f1-8729-87811117236f",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/5aff0330-688f-11f1-8729-87811117236f/20261210T144529+0700/5aff0330-688f-11f1-8729-87811117236f.html",
+      "format": "html",
+      "size_bytes": 223229,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fdc23eaf790d70d9f511a00f1614630cf368b3a03c2f287f31c9ba410b941e7c"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:45:53+07:00",
+  "extracted_at": "2026-12-10T14:45:53+07:00",
+  "reviewed_at": "2026-12-10T14:45:53+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "a972984b98a8ce31030fcbdfb526ea5182bccb70aee00d3b47974f2d12d28ad5",
+  "normalized_sha256": "b8313ff3e5570037559c83f27d1835ca1550956b2fed1ce0b71b0a15d6c06d3b",
+  "extracted_char_count": 41541,
+  "normalized_char_count": 41126,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 5,
+    "num_articles_main": 36,
+    "first_article": "1",
+    "last_article": "33",
+    "missing_or_duplicate_articles": [
+      "dup:20",
+      "dup:28",
+      "dup:29"
+    ],
+    "num_clauses": 120,
+    "num_points": 59,
+    "num_appendices": 1,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 120,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

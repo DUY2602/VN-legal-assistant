@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_531",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hiệu lực của nghị định",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Hiệu lực của Nghị định; thuộc văn bản về Một số điều của luật sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và… (105/2006/NĐ-CP).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "3e057a6f-19a1-57d0-9617-82e46b7633fd",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 34097,
+      "span_end_char": 34674
+    },
+    {
+      "node_id": "22236c85-1a66-5fdf-aaeb-ffa83cac4f47",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 62",
+      "span_start_char": 66791,
+      "span_end_char": 67023
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "3e057a6f-19a1-57d0-9617-82e46b7633fd",
+      "node_label": "Điều 25",
+      "chunk_id": "3e057a6f-19a1-57d0-9617-82e46b7633fd",
+      "evidence_start": 34097,
+      "evidence_end": 34317,
+      "evidence_text": "Điều 25. Chứng cứ chứng minh xâm phạm\n1. Các tài liệu, hiện vật sau đây được coi là chứng cứ chứng minh xâm phạm:\na) Bản gốc hoặc bản sao hợp pháp tài liệu mô tả, vật mẫu, hiện vật có liên quan thể hiện đối tượng được bả",
+      "evidence_sha256": "c2fe7d32916163273df3bb51a0348f4e1042233c1c7dec4a42ea43ac310b7edc"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "22236c85-1a66-5fdf-aaeb-ffa83cac4f47",
+      "node_label": "Điều 62",
+      "chunk_id": "22236c85-1a66-5fdf-aaeb-ffa83cac4f47",
+      "evidence_start": 66791,
+      "evidence_end": 67011,
+      "evidence_text": "Điều 62. Hiệu lực của Nghị định\nNghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.\nCác quy định khác trong các văn bản ban hành trước ngày Nghị định này có hiệu lực thi hành trái với Nghị định này ",
+      "evidence_sha256": "55e3c523391ab306b26b9fdc1179875531b7e5b092c68ad79337ece20ea7a01e"
+    }
+  ],
+  "source_topic_name": "Quyết định số 105/2006/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ — Chương III · Điều 25",
+  "topic_keywords": [
+    "Hiệu lực của nghị định",
+    "Quyết định số 105/2006/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về bảo vệ quyền sở hữu trí tuệ và quản lý nhà nước về sở hữu trí tuệ — Chương III · Điều 25"
+  ]
+}

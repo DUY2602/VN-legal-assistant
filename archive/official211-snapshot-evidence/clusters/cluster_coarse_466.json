@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_466",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Các mẫu trong hoạt động đăng ký quyền tác giả, quyền liên quan",
+  "naming_reason": "Rút từ tên văn bản nguồn: Các mẫu trong hoạt động đăng ký quyền tác giả, quyền liên quan (08/2023/TT-BVHTTDL).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9a252b44-b3f7-5d77-bb21-8a7cc84e69e7",
+      "vbpl_id": "160708",
+      "so_ky_hieu": "08/2023/TT-BVHTTDL",
+      "label": "Điều 1",
+      "span_start_char": 1090,
+      "span_end_char": 1305
+    },
+    {
+      "node_id": "75c06ca6-ac8a-5e8e-b1e9-b15c89644f51",
+      "vbpl_id": "160708",
+      "so_ky_hieu": "08/2023/TT-BVHTTDL",
+      "label": "Điều 2",
+      "span_start_char": 1305,
+      "span_end_char": 1449
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160708",
+      "so_ky_hieu": "08/2023/TT-BVHTTDL",
+      "node_id": "9a252b44-b3f7-5d77-bb21-8a7cc84e69e7",
+      "node_label": "Điều 1",
+      "chunk_id": "9a252b44-b3f7-5d77-bb21-8a7cc84e69e7",
+      "evidence_start": 1090,
+      "evidence_end": 1310,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định các mẫu Tờ khai đăng ký quyền tác giả, mẫu Tờ khai đăng ký quyền liên quan, mẫu Giấy chứng nhận đăng ký quyền tác giả và mẫu Giấy chứng nhận đăng ký quyền liên quan.\nĐiều ",
+      "evidence_sha256": "90f7eb2b5e105e020f5a9785ffcc0a2faaca6aef361f8ab0862e4ca2cbcbc0c0"
+    },
+    {
+      "vbpl_id": "160708",
+      "so_ky_hieu": "08/2023/TT-BVHTTDL",
+      "node_id": "75c06ca6-ac8a-5e8e-b1e9-b15c89644f51",
+      "node_label": "Điều 2",
+      "chunk_id": "75c06ca6-ac8a-5e8e-b1e9-b15c89644f51",
+      "evidence_start": 1305,
+      "evidence_end": 1525,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đăng ký quyền tác giả, quyền liên quan.\nĐiều 3. Các mẫu ban hành kèm theo Thông tư\nBan hành kèm theo Thông tư này cá",
+      "evidence_sha256": "6a1fed6baa16876917514e95861e8c2cd57e584210f0172d7913c9c3947f1fa0"
+    }
+  ],
+  "source_topic_name": "Thông tư số 08/2023/TT-BVHTTDL quy định các mẫu trong hoạt động đăng ký quyền tác giả, quyền liên quan — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Các mẫu trong hoạt động đăng ký quyền tác giả, quyền liên quan",
+    "Thông tư số 08/2023/TT-BVHTTDL quy định các mẫu trong hoạt động đăng ký quyền tác giả, quyền liên quan — Nội dung cùng văn bản · Điều 1"
+  ]
+}

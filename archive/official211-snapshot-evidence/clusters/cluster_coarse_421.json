@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_421",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Quyền yêu cầu và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: quyền yêu cầu; người đại diện. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "6967ba78-3420-5439-a02a-7683b7fa67d0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 189",
+      "span_start_char": 173873,
+      "span_end_char": 177724
+    },
+    {
+      "node_id": "05a6ba4f-beaa-514f-bdb4-fea52ffae008",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 200",
+      "span_start_char": 192320,
+      "span_end_char": 193412
+    },
+    {
+      "node_id": "8c6cb718-25a6-5c48-86f7-d8319dd16a93",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 201",
+      "span_start_char": 193412,
+      "span_end_char": 194096
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "2f371a72-3658-5a29-82a2-b6a45b23d46d",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan",
+      "entity_type": "right",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e48ed82c-5ac8-509d-86e7-e76a9e668670",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5a34e26b-dd85-5812-81e7-963d3995abe6",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan là cá nhân hoặc trụ sở của người có quyền lợi, nghĩ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "6967ba78-3420-5439-a02a-7683b7fa67d0",
+      "node_label": "Điều 189",
+      "chunk_id": "ee6c48bc-b850-50c4-aeeb-8344cd2304df",
+      "evidence_start": 175781,
+      "evidence_end": 175892,
+      "evidence_text": "c) Tên, nơi cư trú, làm việc của người khởi kiện là cá nhân hoặc trụ sở của người khởi kiện là cơ quan, tổ chức",
+      "evidence_sha256": "87472d9e6f680b88df5333aa0c75a7a91b86895cc2b071c4e12d31dd924d0b84"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "05a6ba4f-beaa-514f-bdb4-fea52ffae008",
+      "node_label": "Điều 200",
+      "chunk_id": "4561be17-07ba-5d39-a75f-5d52f0b06f01",
+      "evidence_start": 192810,
+      "evidence_end": 192861,
+      "evidence_text": "có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập",
+      "evidence_sha256": "bf773f18c74ede1c3b4c6e97823b14869458df1f200fd7651b6888e85fb3ad3b"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "8c6cb718-25a6-5c48-86f7-d8319dd16a93",
+      "node_label": "Điều 201",
+      "chunk_id": "fdb0462b-00c2-5af4-8868-0f927e8e4f83",
+      "evidence_start": 193454,
+      "evidence_end": 193486,
+      "evidence_text": "có quyền lợi, nghĩa vụ liên quan",
+      "evidence_sha256": "ab8d5a877b66ea617d9960af1a5c6f2612bb55525c2d361a7edde9d19d25f87c"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "quyền yêu cầu · người đại diện",
+  "topic_keywords": [
+    "Quyền yêu cầu và người đại diện",
+    "quyền yêu cầu · người đại diện",
+    "người đại diện",
+    "có quyền lợi, nghĩa vụ liên quan",
+    "Doanh nghiệp",
+    "có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập",
+    "quyền yêu cầu",
+    "có quyền lợi, nghĩa vụ liên quan là cá nhân hoặc trụ sở của người có quyền lợi, nghĩ"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "129313",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "129313",
+    "Số ký hiệu": "02/2018/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 02/2018/TT-BKHCN Quy định chế độ báo cáo thực hiện hợp đồng chuyển giao công nghệ thuộc Danh mục công nghệ hạn chế chuyển giao; mẫu văn bản trong hoạt động cấp Giấy phép chuyển giao công nghệ, đăng ký gia hạn, sửa đổi, bổ sung nội dung chuyển giao công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Đánh giá, thẩm định và giám định công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/129313",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/129313/20261210T132627+0700/129313.html",
+      "format": "html",
+      "size_bytes": 109257,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "759e7c3e54c965b066489537ea91b6b441864eb743f2ea88ea5500e041dbc687"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:11+07:00",
+  "extracted_at": "2026-12-10T13:27:11+07:00",
+  "reviewed_at": "2026-12-10T13:27:11+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "fd73eff726cf9101ba4e327b3c52b1b625bd291a7bc6502ba61ccae94bc7592d",
+  "normalized_sha256": "9840221ce48bae8987c249f38167576a7218491db73359bef693edb81431b25a",
+  "extracted_char_count": 5048,
+  "normalized_char_count": 5004,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 13,
+    "num_points": 11,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,66 @@
+{
+  "cluster_id": "cluster_coarse_597",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Cạnh tranh số 23/2018/qh14",
+  "naming_reason": "Rút từ tên văn bản nguồn: Cạnh tranh số 23/2018/qh14 (23/2018/QH14).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f4955177-a119-5b51-ac6d-5089bf979985",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 116",
+      "span_start_char": 103421,
+      "span_end_char": 104985
+    },
+    {
+      "node_id": "f3165a16-4e16-510c-83da-b35380252487",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 117",
+      "span_start_char": 104985,
+      "span_end_char": 105165
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "86623ab3-917b-5877-9ff4-83a063c1e97b",
+      "canonical_name": "15 ngày kể từ ngày có hiệu lực pháp luật đương sự không tự",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "f4955177-a119-5b51-ac6d-5089bf979985",
+      "node_label": "Điều 116",
+      "chunk_id": "2b53d55c-a666-52fc-8b51-a6a9b1824cfe",
+      "evidence_start": 104802,
+      "evidence_end": 104824,
+      "evidence_text": "Bãi bỏ khoản 6 Điều 19",
+      "evidence_sha256": "899838c2e50989e77d752050496b33ed23797f29a49f0991d5ae80822d837814"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "f3165a16-4e16-510c-83da-b35380252487",
+      "node_label": "Điều 117",
+      "chunk_id": "f3165a16-4e16-510c-83da-b35380252487",
+      "evidence_start": 104985,
+      "evidence_end": 105205,
+      "evidence_text": "Điều 117. Hiệu lực thi hành\n1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2019.\n2. Luật Cạnh tranh số 27/2004/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.\nĐiều 118. Điều khoản chuyển tiếp\nKể từ n",
+      "evidence_sha256": "5f346f31b0d9c94ed21f691a04fb3bb7846ed9588558f173df0770921a877b98"
+    }
+  ],
+  "source_topic_name": "Luật Cạnh tranh số 23/2018/QH14 — Chương X · 15 ngày kể từ ngày có hiệu lực pháp luật đương sự không tự",
+  "topic_keywords": [
+    "Cạnh tranh số 23/2018/qh14",
+    "Luật Cạnh tranh số 23/2018/QH14 — Chương X · 15 ngày kể từ ngày có hiệu lực pháp luật đương sự không tự",
+    "15 ngày kể từ ngày có hiệu lực pháp luật đương sự không tự"
+  ]
+}

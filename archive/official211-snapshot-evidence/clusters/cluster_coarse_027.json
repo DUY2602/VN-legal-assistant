@@ -1,0 +1,356 @@
+{
+  "cluster_id": "cluster_coarse_027",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thi hành và iii. điều khoản thi hành",
+  "naming_reason": "Chủ đề thi hành; tiêu đề thành viên: III. ĐIỀU KHOẢN THI HÀNH; văn bản nguồn 222/2016/TT-BTC; 169/2016/TT-BTC.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "1. Bản quyền / SHTT / phần mềm",
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp"
+  ],
+  "member_count": 32,
+  "member_articles": [
+    {
+      "node_id": "226d1aad-adb8-5681-ac8a-4f5354c30d97",
+      "vbpl_id": "186984",
+      "so_ky_hieu": "06/2026/TT-BTC",
+      "label": "Phụ lục I",
+      "span_start_char": 23277,
+      "span_end_char": 23569
+    },
+    {
+      "node_id": "819df1d3-5459-5902-aee7-b2efd844b8fc",
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "label": "Điều 5",
+      "span_start_char": 2866,
+      "span_end_char": 3521
+    },
+    {
+      "node_id": "cfcf3819-7145-51a0-aa60-da97acbdf951",
+      "vbpl_id": "119147",
+      "so_ky_hieu": "211/2016/TT-BTC",
+      "label": "Điều 7",
+      "span_start_char": 4964,
+      "span_end_char": 6214
+    },
+    {
+      "node_id": "629da9cd-a055-5d8e-b52f-8a1ee19b8cad",
+      "vbpl_id": "118373",
+      "so_ky_hieu": "169/2016/TT-BTC",
+      "label": "Điều 5",
+      "span_start_char": 4093,
+      "span_end_char": 4658
+    },
+    {
+      "node_id": "af0e52d1-7cb2-5e88-b584-b38c688c52ff",
+      "vbpl_id": "118373",
+      "so_ky_hieu": "169/2016/TT-BTC",
+      "label": "Điều 7",
+      "span_start_char": 5980,
+      "span_end_char": 7249
+    },
+    {
+      "node_id": "e9396b31-306e-5467-b238-edec12d831d3",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 20",
+      "span_start_char": 12834,
+      "span_end_char": 13188
+    },
+    {
+      "node_id": "4d2eb8a6-1e1b-52c3-9024-2cca44579d21",
+      "vbpl_id": "10549",
+      "so_ky_hieu": "99/TC-KHCNMT",
+      "label": "Mục IV",
+      "span_start_char": 10819,
+      "span_end_char": 11508
+    },
+    {
+      "node_id": "440b676b-343e-5e96-8dd8-5a8e3b2928f0",
+      "vbpl_id": "179830",
+      "so_ky_hieu": "194/2025/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 48199,
+      "span_end_char": 53558
+    },
+    {
+      "node_id": "cf762b38-3e00-56d0-b2c6-305e0dc678a7",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 51",
+      "span_start_char": 51911,
+      "span_end_char": 53121
+    },
+    {
+      "node_id": "73313a47-751e-5b86-9c69-0a1bc1276bcb",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Điều 1",
+      "span_start_char": 911,
+      "span_end_char": 1404
+    },
+    {
+      "node_id": "5d9b66f7-d7bc-5414-8051-ef16d6aa4c9f",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Điều 5",
+      "span_start_char": 3500,
+      "span_end_char": 4085
+    },
+    {
+      "node_id": "9709adb1-5bea-500f-b372-ea2dbd95fcf0",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Điều 7",
+      "span_start_char": 4888,
+      "span_end_char": 5896
+    },
+    {
+      "node_id": "10cec6b2-7fd7-5667-8637-c1b0597416ca",
+      "vbpl_id": "177575",
+      "so_ky_hieu": "13/2025/TT-BTC",
+      "label": "Điều 5",
+      "span_start_char": 4474,
+      "span_end_char": 5221
+    },
+    {
+      "node_id": "ed005e97-39c2-51ca-b2eb-d8f0f75364ce",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 57650,
+      "span_end_char": 58832
+    },
+    {
+      "node_id": "5225fccd-f15d-5950-acb2-30a7f0608c7e",
+      "vbpl_id": "146441",
+      "so_ky_hieu": "04/2020/TT-BTC",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 1567
+    },
+    {
+      "node_id": "32735766-d8d5-50e7-96e6-d5b6df828210",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 24175,
+      "span_end_char": 38687
+    },
+    {
+      "node_id": "e20d5a3b-b1ef-5c08-b954-c79629601025",
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 24180,
+      "span_end_char": 38690
+    },
+    {
+      "node_id": "658ce7ed-185f-55e0-b501-be0ffc9ec485",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Điều 9",
+      "span_start_char": 23697,
+      "span_end_char": 38211
+    },
+    {
+      "node_id": "e9b19eaf-06ca-5ae0-a749-295e7e623e89",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 17852,
+      "span_end_char": 19186
+    },
+    {
+      "node_id": "aaad7cc0-7ea8-5275-8e19-6d74bf010c9d",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 25730,
+      "span_end_char": 26105
+    },
+    {
+      "node_id": "2d0ced19-68ee-5005-9319-8ebe0dfc1cb4",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 22578,
+      "span_end_char": 23060
+    },
+    {
+      "node_id": "88002189-d419-5d9e-846b-31551888e5f9",
+      "vbpl_id": "14644",
+      "so_ky_hieu": "27/2007/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 3501,
+      "span_end_char": 4433
+    },
+    {
+      "node_id": "8cb6c9a6-9701-53d9-b9f6-5898dd22fc46",
+      "vbpl_id": "8588",
+      "so_ky_hieu": "19/TC-HCSN",
+      "label": "Mục II",
+      "span_start_char": 1285,
+      "span_end_char": 5764
+    },
+    {
+      "node_id": "a5f5eca5-b1a0-5fe0-bb97-8d3114b7c320",
+      "vbpl_id": "8588",
+      "so_ky_hieu": "19/TC-HCSN",
+      "label": "Mục III",
+      "span_start_char": 5764,
+      "span_end_char": 6949
+    },
+    {
+      "node_id": "540f6f0c-7046-533d-8b5e-9f5b9582f694",
+      "vbpl_id": "30948",
+      "so_ky_hieu": "19/1997/TC-HCSN",
+      "label": "Mục II",
+      "span_start_char": 1325,
+      "span_end_char": 5804
+    },
+    {
+      "node_id": "43c1c91f-e77e-54e2-b96d-27c184ba74b7",
+      "vbpl_id": "30948",
+      "so_ky_hieu": "19/1997/TC-HCSN",
+      "label": "Mục III",
+      "span_start_char": 5804,
+      "span_end_char": 6055
+    },
+    {
+      "node_id": "da2133e1-92a8-5ea1-8c46-cc4fecc2c496",
+      "vbpl_id": "107727",
+      "so_ky_hieu": "19-TC/HCSN",
+      "label": "Mục II",
+      "span_start_char": 1180,
+      "span_end_char": 5659
+    },
+    {
+      "node_id": "d3e63b31-1f6c-5870-8b3e-292136e3ec84",
+      "vbpl_id": "107727",
+      "so_ky_hieu": "19-TC/HCSN",
+      "label": "Mục III",
+      "span_start_char": 5659,
+      "span_end_char": 6797
+    },
+    {
+      "node_id": "c19ef9a6-560c-544f-b7f1-3d8b079739e5",
+      "vbpl_id": "9181",
+      "so_ky_hieu": "37/TC-HCSN",
+      "label": "Mục I",
+      "span_start_char": 675,
+      "span_end_char": 1706
+    },
+    {
+      "node_id": "3bf6db7d-ff32-5019-b8f8-2b49d7059e84",
+      "vbpl_id": "9181",
+      "so_ky_hieu": "37/TC-HCSN",
+      "label": "Mục III",
+      "span_start_char": 5742,
+      "span_end_char": 5978
+    },
+    {
+      "node_id": "c17cc459-9353-50e6-87b2-c5cb33b2ca50",
+      "vbpl_id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "label": "Mục I",
+      "span_start_char": 535,
+      "span_end_char": 1566
+    },
+    {
+      "node_id": "568b5804-0573-5933-8205-e96114fe93ae",
+      "vbpl_id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "label": "Mục III",
+      "span_start_char": 5602,
+      "span_end_char": 5816
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "93fd6f2b-1e18-5aa0-8209-4e20f557225f",
+      "canonical_name": "Bộ Tài chính",
+      "entity_type": "authority",
+      "count_in_cluster": 127
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 39
+    },
+    {
+      "entity_id": "e8cd1f5e-32d4-5b24-aae0-5ab4af3130a3",
+      "canonical_name": "tác phẩm",
+      "entity_type": "object",
+      "count_in_cluster": 30
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 29
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 12
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "node_id": "658ce7ed-185f-55e0-b501-be0ffc9ec485",
+      "node_label": "Điều 9",
+      "chunk_id": "af8fc617-adc8-5735-99c2-12a8a97fb1dc",
+      "evidence_start": 24240,
+      "evidence_end": 24286,
+      "evidence_text": "theo quy định tại Thông tư số 21/2010/TT-BTTTT",
+      "evidence_sha256": "1b505efab193908499160f6484d1330906aa9fcb3bab66d3a6d6bb7221c2f187"
+    },
+    {
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "node_id": "32735766-d8d5-50e7-96e6-d5b6df828210",
+      "node_label": "Điều 9",
+      "chunk_id": "2c052f40-5987-5797-a94c-c3b24b7e7f4c",
+      "evidence_start": 24718,
+      "evidence_end": 24764,
+      "evidence_text": "theo quy định tại Thông tư số 21/2010/TT-BTTTT",
+      "evidence_sha256": "1b505efab193908499160f6484d1330906aa9fcb3bab66d3a6d6bb7221c2f187"
+    },
+    {
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "node_id": "e20d5a3b-b1ef-5c08-b954-c79629601025",
+      "node_label": "Điều 9",
+      "chunk_id": "09f69fef-81aa-56bd-b9c3-33ea1236908b",
+      "evidence_start": 24723,
+      "evidence_end": 24769,
+      "evidence_text": "theo quy định tại Thông tư số 21/2010/TT-BTTTT",
+      "evidence_sha256": "1b505efab193908499160f6484d1330906aa9fcb3bab66d3a6d6bb7221c2f187"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "thi hành · Bộ Tài chính",
+  "topic_keywords": [
+    "Thi hành và iii. điều khoản thi hành",
+    "thi hành · Bộ Tài chính",
+    "Bộ Tài chính",
+    "Thông tin điện tử",
+    "tác phẩm",
+    "CHÍNH PHỦ",
+    "phần mềm",
+    "TÁC GIẢ"
+  ]
+}

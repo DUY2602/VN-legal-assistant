@@ -1,0 +1,87 @@
+{
+  "cluster_id": "cluster_coarse_564",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thi hành quyết định xử lý vụ việc cạnh tranh",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thi hành quyết định xử lý vụ việc cạnh tranh; văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "66fdbb78-eb0a-51bf-8d0b-b52b1569ab75",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 114",
+      "span_start_char": 102161,
+      "span_end_char": 102679
+    },
+    {
+      "node_id": "ac752c05-9a75-54db-b224-56238c8feef4",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 115",
+      "span_start_char": 102679,
+      "span_end_char": 103392
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "c9e29019-08a5-5298-a2e1-4a5b8b4aaef5",
+      "canonical_name": "có quyền yêu cầu cơ quan nhà nước có thẩm quyền tổ chức thi hành quyết định",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "88a06c54-c690-5b51-8251-f8b517a5b591",
+      "canonical_name": "15 ngày kể từ ngày quyết định xử lý vụ việc cạnh tranh có",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3c60ad00-f5a3-5005-b154-a7c60c0274fd",
+      "canonical_name": "15 ngày kể từ ngày quyết định giải quyết khiếu nại quyết đ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f298c841-3032-5c0e-a1d2-ac4e01295a86",
+      "canonical_name": "có quyền yêu cầu cơ quan thi hành án dân sự có thẩm quyền tổ chức thi hành quyết địn",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "ac752c05-9a75-54db-b224-56238c8feef4",
+      "node_label": "Điều 115",
+      "chunk_id": "b2023a2d-1831-5499-a06a-2880366d01e4",
+      "evidence_start": 102959,
+      "evidence_end": 102985,
+      "evidence_text": "theo quy định tại Điều 103",
+      "evidence_sha256": "5733f37296f9e101ed056ec1d21a585d63bd3b199561b9c59c8e6ddeed9620c8"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "66fdbb78-eb0a-51bf-8d0b-b52b1569ab75",
+      "node_label": "Điều 114",
+      "chunk_id": "2df877fc-6b59-59f8-8ba3-0512e290ae07",
+      "evidence_start": 102223,
+      "evidence_end": 102280,
+      "evidence_text": "15 ngày kể từ ngày quyết định xử lý vụ việc cạnh tranh có",
+      "evidence_sha256": "6a0d1338fdbb991d5acf055fb7c3124df4d3df75108b09699276ee5c65af4267"
+    }
+  ],
+  "source_topic_name": "quyết định · có quyền yêu cầu cơ quan nhà nước có thẩm quyền tổ chức thi hành quyết định",
+  "topic_keywords": [
+    "Thi hành quyết định xử lý vụ việc cạnh tranh",
+    "quyết định · có quyền yêu cầu cơ quan nhà nước có thẩm quyền tổ chức thi hành quyết định",
+    "có quyền yêu cầu cơ quan nhà nước có thẩm quyền tổ chức thi hành quyết định",
+    "15 ngày kể từ ngày quyết định xử lý vụ việc cạnh tranh có",
+    "15 ngày kể từ ngày quyết định giải quyết khiếu nại quyết đ",
+    "có quyền yêu cầu cơ quan thi hành án dân sự có thẩm quyền tổ chức thi hành quyết địn"
+  ]
+}

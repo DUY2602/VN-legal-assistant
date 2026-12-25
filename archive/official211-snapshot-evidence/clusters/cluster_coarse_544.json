@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_544",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phạm vi điều chỉnh và nhiệm vụ của bộ luật tố tụng dân sự",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Phạm vi điều chỉnh và nhiệm vụ của Bộ luật tố tụng dân sự; thuộc văn bản về Tố tụng dân sự số 92/2015/qh13 (92/2015/QH13).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "73497329-b813-5cde-a140-d7e21ead5fbf",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 1",
+      "span_start_char": 352,
+      "span_end_char": 1893
+    },
+    {
+      "node_id": "2f8c1603-1136-5d1b-992d-2967105bf1e4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 2",
+      "span_start_char": 1893,
+      "span_end_char": 2887
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "73497329-b813-5cde-a140-d7e21ead5fbf",
+      "node_label": "Điều 1",
+      "chunk_id": "73497329-b813-5cde-a140-d7e21ead5fbf",
+      "evidence_start": 352,
+      "evidence_end": 572,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh và nhiệm vụ của Bộ luật tố tụng dân sự\nBộ luật tố tụng dân sự quy định những nguyên tắc cơ bản trong tố tụng dân sự; trình tự, thủ tục khởi kiện để Tòa án nhân dân (sau đây gọi là Tòa án) giải ",
+      "evidence_sha256": "85d4a960c1c1abc1474d17149fefc9ba6bb9af1a60b82217301f0d74a01842f3"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "2f8c1603-1136-5d1b-992d-2967105bf1e4",
+      "node_label": "Điều 2",
+      "chunk_id": "2f8c1603-1136-5d1b-992d-2967105bf1e4",
+      "evidence_start": 1893,
+      "evidence_end": 2113,
+      "evidence_text": "Điều 2. Đối tượng áp dụng và hiệu lực của Bộ luật tố tụng dân sự\n1. Bộ luật tố tụng dân sự được áp dụng đối với mọi hoạt động tố tụng dân sự trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam, bao gồm đất liền, hải đả",
+      "evidence_sha256": "dafc74334f08975a6f929260c2abf59797e01f9e59bb3dec9808fffa0bb6553f"
+    }
+  ],
+  "source_topic_name": "bộ luật tố · Điều 1",
+  "topic_keywords": [
+    "Phạm vi điều chỉnh và nhiệm vụ của bộ luật tố tụng dân sự",
+    "bộ luật tố · Điều 1"
+  ]
+}

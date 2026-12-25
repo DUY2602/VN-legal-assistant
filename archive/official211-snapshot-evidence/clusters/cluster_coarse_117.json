@@ -1,0 +1,153 @@
+{
+  "cluster_id": "cluster_coarse_117",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xác định người bị mất tích hoặc chết",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Xác định người bị mất tích hoặc chết; thuộc văn bản về Các quy định của bộ luật dân sự về quan hệ dân sự có yếu tố nước ngoài (138/2006/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "05dbb2d1-10d9-5711-95f0-1cd5a1967298",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 6158,
+      "span_end_char": 6778
+    },
+    {
+      "node_id": "81243110-2366-5438-9dd9-6afbb7db7338",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 7188,
+      "span_end_char": 7609
+    },
+    {
+      "node_id": "eaf01d7c-f772-5b68-a6a3-8cd873032fb1",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 7609,
+      "span_end_char": 8185
+    },
+    {
+      "node_id": "1bd79355-307f-5a68-9be9-dbfd426479a1",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 8185,
+      "span_end_char": 8811
+    },
+    {
+      "node_id": "988dee06-a415-5e9c-9911-b1d7da3847d9",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 9756,
+      "span_end_char": 10008
+    },
+    {
+      "node_id": "3c029254-1c39-55c3-aa14-a25dc063a4c4",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 19",
+      "span_start_char": 11060,
+      "span_end_char": 11485
+    },
+    {
+      "node_id": "45efebf4-bb82-5a82-ba47-632dcf7c8f53",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 11485,
+      "span_end_char": 12109
+    },
+    {
+      "node_id": "4e89de7a-c21f-5799-820b-25500b5ad5a0",
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 12109,
+      "span_end_char": 12236
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2b134007-e020-5eab-bd68-76786c465dc4",
+      "canonical_name": "Trong trường hợp người bị mất tích hoặc bị coi là chết không có quốc tịch hoặc có hai hay nh",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0e209afc-06ca-50f4-9d50-4e27208f5c28",
+      "canonical_name": "Trong trường hợp người nước ngoài cư trú tại Việt Nam, thì việc xác định người đó mất tích h",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0e7ffa44-dd35-5f82-97df-f4370d1353ed",
+      "canonical_name": "Trong trường hợp xác lập, thực hiện, thay đổi, chấm dứt quyền sở hữu tài sản, nội dung quyền",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3a137673-c0a4-51a2-8ae7-1d8ee94acd65",
+      "canonical_name": "Trong trường hợp người để lại di sản thừa kế không có quốc tịch hoặc có hai hay nhiều quốc t",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c715e9fb-5e29-58d2-86e9-78f4adeec2ba",
+      "canonical_name": "Trong trường hợp người lập di chúc không có quốc tịch hoặc có hai hay nhiều quốc tịch nước n",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "05dbb2d1-10d9-5711-95f0-1cd5a1967298",
+      "node_label": "Điều 9",
+      "chunk_id": "dfbf9b1b-dcef-53b2-9ca4-610dbb14d23e",
+      "evidence_start": 6278,
+      "evidence_end": 6304,
+      "evidence_text": "theo quy định tại Điều 764",
+      "evidence_sha256": "7977af25ce6373b725b48bb93e22026d2e5c5457134e1cefd3fb94e5a887b93d"
+    },
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "eaf01d7c-f772-5b68-a6a3-8cd873032fb1",
+      "node_label": "Điều 12",
+      "chunk_id": "f7c9aed5-9e20-53d1-aa5f-f8728d49479d",
+      "evidence_start": 7719,
+      "evidence_end": 7745,
+      "evidence_text": "theo quy định tại Điều 767",
+      "evidence_sha256": "3bfc57326cc3e67884e4cf465f44cc433ddb7fc614f807164761736f894f061d"
+    },
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "node_id": "81243110-2366-5438-9dd9-6afbb7db7338",
+      "node_label": "Điều 11",
+      "chunk_id": "858376f3-0bdd-5f68-9565-a4a9e4a8a753",
+      "evidence_start": 7273,
+      "evidence_end": 7299,
+      "evidence_text": "theo quy định tại Điều 766",
+      "evidence_sha256": "46e5887e4fa744d840efcfc1ade717e1366e725c219137e1b93301b959c227ef"
+    }
+  ],
+  "source_topic_name": "yếu tố nước · Trong trường hợp người bị mất tích hoặc bị coi là chết không có quốc tịch hoặc có hai hay nh",
+  "topic_keywords": [
+    "Xác định người bị mất tích hoặc chết",
+    "yếu tố nước · Trong trường hợp người bị mất tích hoặc bị coi là chết không có quốc tịch hoặc có hai hay nh",
+    "Trong trường hợp người bị mất tích hoặc bị coi là chết không có quốc tịch hoặc có hai hay nh",
+    "Trong trường hợp người nước ngoài cư trú tại Việt Nam, thì việc xác định người đó mất tích h",
+    "Trong trường hợp xác lập, thực hiện, thay đổi, chấm dứt quyền sở hữu tài sản, nội dung quyền",
+    "Trong trường hợp người để lại di sản thừa kế không có quốc tịch hoặc có hai hay nhiều quốc t",
+    "Trong trường hợp người lập di chúc không có quốc tịch hoặc có hai hay nhiều quốc tịch nước n"
+  ]
+}

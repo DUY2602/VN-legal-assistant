@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_347",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tiêu chuẩn của chuyên gia tư vấn chuyển giao công nghệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tiêu chuẩn của chuyên gia tư vấn chuyển giao công nghệ; văn bản nguồn: 08/2013/TT-BKHCN.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b73f3a9d-c544-5c2e-ae95-1354616c1af0",
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "label": "Điều 5",
+      "span_start_char": 4284,
+      "span_end_char": 4939
+    },
+    {
+      "node_id": "e2b26286-ebb5-56c0-9ab6-0ad9a6f183a3",
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "label": "Điều 6",
+      "span_start_char": 4939,
+      "span_end_char": 5507
+    },
+    {
+      "node_id": "cc7bd795-b22b-558b-a846-c33fd4754756",
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "label": "Điều 7",
+      "span_start_char": 5507,
+      "span_end_char": 6566
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "node_id": "b73f3a9d-c544-5c2e-ae95-1354616c1af0",
+      "node_label": "Điều 5",
+      "chunk_id": "b73f3a9d-c544-5c2e-ae95-1354616c1af0",
+      "evidence_start": 4284,
+      "evidence_end": 4504,
+      "evidence_text": "Điều 5. Phương thức hoạt động của tổ chức tư vấn chuyển giao công nghệ\n1. Hoạt động tư vấn chuyển giao công nghệ được thực hiện thông qua Hợp đồng dịch vụ tư vấn chuyển giao công nghệ giữa tổ chức tư vấn chuyển giao công",
+      "evidence_sha256": "b06aa418161afb966ca2f234de62b119d86ee6865c3eb4b781a440a74ad62557"
+    },
+    {
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "node_id": "e2b26286-ebb5-56c0-9ab6-0ad9a6f183a3",
+      "node_label": "Điều 6",
+      "chunk_id": "e2b26286-ebb5-56c0-9ab6-0ad9a6f183a3",
+      "evidence_start": 4939,
+      "evidence_end": 5159,
+      "evidence_text": "Điều 6. Tiêu chuẩn của chuyên gia tư vấn chuyển giao công nghệ\nChuyên gia tư vấn chuyển giao công nghệ phải đáp ứng các điều kiện sau:\n1. Có trình độ cao đẳng, đại học trở lên và có trình độ chuyên môn phù hợp với lĩnh v",
+      "evidence_sha256": "7fdc0f2fb40c757ecd1cfab4d3679ae2a67c00958022fc300da4958f42700059"
+    },
+    {
+      "vbpl_id": "41219",
+      "so_ky_hieu": "08/2013/TT-BKHCN",
+      "node_id": "cc7bd795-b22b-558b-a846-c33fd4754756",
+      "node_label": "Điều 7",
+      "chunk_id": "cc7bd795-b22b-558b-a846-c33fd4754756",
+      "evidence_start": 5507,
+      "evidence_end": 5727,
+      "evidence_text": "Điều 7. Nội dung hợp đồng dịch vụ tư vấn chuyển giao công nghệ\n1. Hợp đồng dịch vụ tư vấn chuyển giao công nghệ phải được thể hiện bằng hình thức văn bản với các nội dung chính sau:\na) Tên, địa chỉ của cơ quan, tổ chức, ",
+      "evidence_sha256": "726c9742e750e2e1a336e4582f965433659a4fee8ca97910cd4a31ccf0fb6280"
+    }
+  ],
+  "source_topic_name": "tư vấn chuyển · Điều 5",
+  "topic_keywords": [
+    "Tiêu chuẩn của chuyên gia tư vấn chuyển giao công nghệ",
+    "tư vấn chuyển · Điều 5"
+  ]
+}

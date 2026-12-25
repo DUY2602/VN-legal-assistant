@@ -1,0 +1,233 @@
+{
+  "cluster_id": "cluster_coarse_053",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Chế tài và bên vi phạm",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: chế tài; bên vi phạm. Văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 17,
+  "member_articles": [
+    {
+      "node_id": "9c9e4472-3d1f-58e1-868a-f8426a75f34a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 292",
+      "span_start_char": 159336,
+      "span_end_char": 159747
+    },
+    {
+      "node_id": "686c67d5-db76-56dd-bd78-6ab034ce480b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 294",
+      "span_start_char": 160005,
+      "span_end_char": 160547
+    },
+    {
+      "node_id": "980edec8-48ee-5c71-a7fa-62177cefc675",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 295",
+      "span_start_char": 160547,
+      "span_end_char": 161051
+    },
+    {
+      "node_id": "546109e9-f57b-57ed-9715-c581e9c2fe2b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 296",
+      "span_start_char": 161051,
+      "span_end_char": 162442
+    },
+    {
+      "node_id": "9bcdd2a1-c7f2-5cd0-960b-14669e14f46a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 297",
+      "span_start_char": 162442,
+      "span_end_char": 163964
+    },
+    {
+      "node_id": "c6e73c82-014e-5679-8298-501283e68d45",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 299",
+      "span_start_char": 164137,
+      "span_end_char": 164641
+    },
+    {
+      "node_id": "54776ff4-f916-5044-924c-ea7f7528cd29",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 302",
+      "span_start_char": 165132,
+      "span_end_char": 165504
+    },
+    {
+      "node_id": "8bea1e34-4a4b-5da3-aec1-f84750d4a5de",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 303",
+      "span_start_char": 165504,
+      "span_end_char": 165837
+    },
+    {
+      "node_id": "2ab4e69b-d481-50d3-a472-ba2796fcb980",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 307",
+      "span_start_char": 166914,
+      "span_end_char": 167330
+    },
+    {
+      "node_id": "777f0e1e-141f-5fa3-8ffb-7592d3e7e27d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 308",
+      "span_start_char": 167330,
+      "span_end_char": 167717
+    },
+    {
+      "node_id": "b1c0accc-fa78-5976-9191-96b560db339f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 309",
+      "span_start_char": 167717,
+      "span_end_char": 167935
+    },
+    {
+      "node_id": "5aec3d0c-4998-51a0-bcda-0cbef1e791ac",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 310",
+      "span_start_char": 167935,
+      "span_end_char": 168297
+    },
+    {
+      "node_id": "53735f47-ca14-522d-a6c8-ff569771694d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 311",
+      "span_start_char": 168297,
+      "span_end_char": 168707
+    },
+    {
+      "node_id": "59f01232-ff45-5e2f-9e49-6334dd61d0ce",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 312",
+      "span_start_char": 168707,
+      "span_end_char": 169337
+    },
+    {
+      "node_id": "636debef-dc05-5efb-8a63-45ffed4b770c",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 313",
+      "span_start_char": 169337,
+      "span_end_char": 170549
+    },
+    {
+      "node_id": "3ad580c3-d154-56d3-b69c-1405fe136eb1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 314",
+      "span_start_char": 170549,
+      "span_end_char": 171272
+    },
+    {
+      "node_id": "31d4111e-2d1a-52c9-9803-f3126ad00c2e",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 318",
+      "span_start_char": 172365,
+      "span_end_char": 173026
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d72aeaf4-81d6-5b6a-abf0-1b6f09f0c834",
+      "canonical_name": "bên vi phạm",
+      "entity_type": "subject",
+      "count_in_cluster": 23
+    },
+    {
+      "entity_id": "93eccb62-695d-5f90-9e1e-648d6cd288b3",
+      "canonical_name": "bên bị vi phạm",
+      "entity_type": "subject",
+      "count_in_cluster": 17
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "66ed0269-8584-5341-a9a8-2679abf13a3b",
+      "canonical_name": "bên mua",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "516ffa4c-69bd-52bc-9a7f-846d3c440438",
+      "canonical_name": "có quyền yêu cầu bồi thường thiệt hại theo quy định của Luật này",
+      "entity_type": "right",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "156c8767-844f-5abb-ae8d-d3db39d2b563",
+      "canonical_name": "trừ trường hợp Luật này có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "9bcdd2a1-c7f2-5cd0-960b-14669e14f46a",
+      "node_label": "Điều 297",
+      "chunk_id": "835276df-2cf2-59d7-83e7-779acea30112",
+      "evidence_start": 162481,
+      "evidence_end": 162640,
+      "evidence_text": "1. Buộc thực hiện đúng hợp đồng là việc bên bị vi phạm yêu cầu bên vi phạm thực hiện đúng hợp đồng hoặc dùng các biện pháp khác để hợp đồng được thực hiện và b",
+      "evidence_sha256": "c808d242cf6c595b9d3040c7977e2bf3a33ed3fadbad51aabdd0669df670caf1"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "54776ff4-f916-5044-924c-ea7f7528cd29",
+      "node_label": "Điều 302",
+      "chunk_id": "e9e1e3df-9925-5ba3-a2e4-9254b4349f44",
+      "evidence_start": 165163,
+      "evidence_end": 165286,
+      "evidence_text": "1. Bồi thường thiệt hại là việc bên vi phạm bồi thường những tổn thất do hành vi vi phạm hợp đồng gây ra cho bên bị vi phạm",
+      "evidence_sha256": "7c570deef8144393c80fb3fad349cdaa3edfc68d86492f6b2e2b28e9527e29f3"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "2ab4e69b-d481-50d3-a472-ba2796fcb980",
+      "node_label": "Điều 307",
+      "chunk_id": "1c2bdf7a-49f0-515e-a98c-65ec6722de03",
+      "evidence_start": 166969,
+      "evidence_end": 166989,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "chế tài · bên vi phạm",
+  "topic_keywords": [
+    "Chế tài và bên vi phạm",
+    "chế tài · bên vi phạm",
+    "bên vi phạm",
+    "bên bị vi phạm",
+    "bồi thường thiệt hại",
+    "bên mua",
+    "có quyền yêu cầu bồi thường thiệt hại theo quy định của Luật này",
+    "trừ trường hợp Luật này có quy định khác"
+  ]
+}

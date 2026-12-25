@@ -1,0 +1,62 @@
+{
+  "id": "26117",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "26117",
+    "Số ký hiệu": "36/2005/QH11",
+    "Tên văn bản": "Luật Thương mại số 36/2005/QH11",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/26117/20261210T131133+0700/26117.html",
+      "format": "html",
+      "size_bytes": 669297,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "7aea022856a21d5d1613af9477f37eeb86035d633816b64821903159c3568fb8"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:11:40+07:00",
+  "extracted_at": "2026-12-10T13:11:40+07:00",
+  "reviewed_at": "2026-12-10T13:11:40+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "d9d7edbec071fb8387f853b16ff359b220f54e0431e75cfccc355992ed37ab5b",
+  "normalized_sha256": "48fda52d968354b0c0ab6847b9e6b6f838ef0bd3b50d400a05f1bf50045a904b",
+  "extracted_char_count": 177366,
+  "normalized_char_count": 175902,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 9,
+    "num_articles_main": 324,
+    "first_article": "1",
+    "last_article": "324",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 727,
+    "num_points": 174,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:10:13+07:00",
+  "previous_raw_sha256": "4b7ac7672ef31329f9e52da17ad1426c2e5a6efacb291f156dcabd309ec7d881",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T13:10:13+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

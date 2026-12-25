@@ -1,0 +1,62 @@
+{
+  "id": "136337",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "136337",
+    "Số ký hiệu": "45/2015/TT-BTNMT",
+    "Tên văn bản": "Thông tư số 45/2015/TT-BTNMT Ban hành Quy trình và Định mức kinh tế - kỹ thuật chuyển giao công nghệ thông tin ngành tài nguyên và môi trường",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/136337",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/136337/20261210T131324+0700/136337.html",
+      "format": "html",
+      "size_bytes": 3235941,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "42dc2b22c498e0fcde2107332280081f08e54dd50c60e0d59a0a1b6cc545f19d"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:13:32+07:00",
+  "extracted_at": "2026-12-10T13:13:32+07:00",
+  "reviewed_at": "2026-12-10T13:13:32+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "2376aa5cb91a3d544a5a457a45265ea0e6592bcd1b8a7244ba929c2098094091",
+  "normalized_sha256": "6d0c7f2e8b48313838524c98ce9bda9b7745751e1acc9b582c5f271277548d98",
+  "extracted_char_count": 74550,
+  "normalized_char_count": 70722,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 4,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 66,
+    "num_points": 9,
+    "num_appendices": 17,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:11:41+07:00",
+  "previous_raw_sha256": "d519da2c4e4d8723be81ae6d6b51b355ae3f197f61499a9db37f2fcbf4a8378b",
+  "diff_status": "unchanged",
+  "diff_summary": "normalized_sha256 không đổi so với phiên bản 2026-12-10T13:11:41+07:00 (raw_sha256 khác do token động trên HTML)",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

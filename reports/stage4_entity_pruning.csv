@@ -1,0 +1,30 @@
+﻿entity_id,entity_name,entity_type,action,doc_freq,mention_count,relevance_weight,reason
+899408e4-ba8a-5537-abc0-f6555a5d8a57,công nghệ,object,removed,156,8021,0.0,R1_generic_stop_entity: overly broad domain-wide noun (high df/mentions); specific terms like 'hợp đồng chuyển giao công nghệ' preserved (also doc_freq=156/211 >= 148/211)
+a34ca5ca-7c2b-5c16-948b-81cfc9bd4750,"tổ chức, cá nhân",subject,removed,162,2882,0.0,R1_generic_stop_entity: generic catch-all subject placeholder appearing across corpus (also doc_freq=162/211 >= 148/211)
+a3510ef8-4756-58d3-95dc-2c5a51ad6bc6,quyền sở hữu,right,removed,79,2652,0.0,R1_generic_stop_entity: overly broad bare right across >=7/10 docs; specific ownership rights preserved
+921603b4-2099-5d2f-842c-8f29dd04adeb,tài sản,object,removed,63,2334,0.0,R1_generic_stop_entity: mega-hub generic noun with low legal specificity; specific terms like 'tài sản trí tuệ' preserved
+d305368e-646e-5461-aad8-5f821c7fdcf4,cơ quan quản lý nhà nước,authority,removed,68,785,0.0,R1_generic_stop_entity: unnamed placeholder state agency with low legal specificity
+09f1911a-6fe5-5dc0-8c08-78e65ddff73a,cơ quan có thẩm quyền,authority,removed,102,757,0.0,R1_generic_stop_entity: unnamed placeholder authority with low legal specificity
+99a5d7a4-f20f-572f-9498-f1b9cbbdeb10,"cá nhân, tổ chức",subject,removed,45,157,0.0,R1_generic_stop_entity: symmetric variant of generic catch-all subject placeholder
+d921b882-c00f-544e-b917-5971b27fc8ba,trừ trường hợp có thoả thuận khác,condition,removed,4,68,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+9b1cd029-9a9f-5d15-bb47-fea689da1852,trong trường hợp sau đây,condition,removed,13,60,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+fd4e3d13-7efa-56bd-83c3-81807329b0bd,trừ trường hợp pháp luật có quy định khác,condition,removed,14,50,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+9e90e572-d7dc-597e-a0be-aa85cda293e1,trừ trường hợp có thỏa thuận khác,condition,removed,6,45,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+77dfea51-3ad4-503c-8741-2081a14856cd,có trách nhiệm sau đây,obligation,removed,17,44,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+24a1b257-7d40-5e4f-87ce-41cb079cdf40,trừ trường hợp luật có quy định khác,condition,removed,3,14,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+b4dcc430-89eb-579d-be09-6a07d80fcdb8,trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác,condition,removed,2,10,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+ff0d3006-426b-5473-a025-cd96abc8831f,trừ trường hợp luật liên quan có quy định khác,condition,removed,1,9,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+73e7af2b-c879-5843-adad-f815c3e39a42,có nghĩa vụ sau đây,obligation,removed,3,8,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+51515356-97aa-515e-9a2e-4f4ed9b321e4,có quyền sau đây,right,removed,3,8,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+87cfd45a-f2d3-542f-b816-a42732c5c8fc,trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác,condition,removed,1,6,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+284b3044-6e64-503f-9a98-8bd4afcdc456,trừ trường hợp sau đây,condition,removed,2,5,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+30707f00-6147-5c1c-9ec3-087abc642d55,trong trường hợp luật quy định,condition,removed,1,3,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+33210ed9-1f57-5579-a382-ce52adab0bb0,trừ trường hợp có thoả thuận khác hoặc luật có quy định khác,condition,removed,1,3,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+6b4a23fd-6954-5fcb-bff6-e9472eda402f,trừ trường hợp có thoả thuận khác với bên liên quan,condition,removed,1,3,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+08265380-1627-5d52-9ac6-34af80464b21,trừ trường hợp có thỏa thuận khác hoặc luật liên quan có quy định khác,condition,removed,1,3,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+982c7d4f-f741-567f-a50e-f74d902ca6d6,trừ trường hợp có thỏa thuận khác với bên liên quan,condition,removed,1,3,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+fc3fa0cb-5c30-5e29-b6b8-7b9e3322f335,trong trường hợp pháp luật có quy định,condition,removed,2,2,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+45ec4c08-73fe-5450-96d4-4328463c420b,trong trường hợp luật có quy định,condition,removed,1,2,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+66489fee-aefa-59f8-a213-2dabcbff3a18,trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác,condition,removed,1,2,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+49403d17-9fc9-561f-9499-289b11c28ce2,"trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên",condition,removed,1,1,0.0,R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause
+d1334731-4cd3-5f7b-adca-da1af6c305d9,CHÍNH PHỦ,authority,downweighted,200,2572,0.25,D1_high_doc_freq_authority: named authority with doc_freq=200/211 >= 127/211; retained at weight=0.25

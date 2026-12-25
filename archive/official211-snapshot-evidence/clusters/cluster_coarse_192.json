@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_192",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Lấy mẫu giám định sở hữu công nghiệp, quyền đối với giống cây trồng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Lấy mẫu giám định sở hữu công nghiệp, quyền đối với giống cây trồng; văn bản nguồn: 65/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "844b83ae-fea4-5b68-88b2-8fd56d5cfd2c",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 105",
+      "span_start_char": 223656,
+      "span_end_char": 224470
+    },
+    {
+      "node_id": "53c72bd5-eaad-58a5-be16-fb365ae29f8b",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 115",
+      "span_start_char": 279660,
+      "span_end_char": 280683
+    },
+    {
+      "node_id": "3d383be8-90c4-50f9-a627-025530d00fb0",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 118",
+      "span_start_char": 283189,
+      "span_end_char": 283739
+    },
+    {
+      "node_id": "a2f30acc-acb1-507a-816f-6853b1717141",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 122",
+      "span_start_char": 288879,
+      "span_end_char": 289089
+    },
+    {
+      "node_id": "9c14c58f-fbf1-5031-b1e4-d29fcaab2dde",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 125",
+      "span_start_char": 291278,
+      "span_end_char": 292304
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "53c72bd5-eaad-58a5-be16-fb365ae29f8b",
+      "node_label": "Điều 115",
+      "chunk_id": "3ddab13b-29b2-53f8-83ee-8fb61ac118a5",
+      "evidence_start": 280096,
+      "evidence_end": 280122,
+      "evidence_text": "theo quy định tại Điều 120",
+      "evidence_sha256": "f3bbb366fdde689c3a19fae9cc5ea40a33f457ee58e50987b9e68922b4fc3db3"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "3d383be8-90c4-50f9-a627-025530d00fb0",
+      "node_label": "Điều 118",
+      "chunk_id": "1df4bf88-754a-5166-9467-30b3827af688",
+      "evidence_start": 283698,
+      "evidence_end": 283719,
+      "evidence_text": "quy định tại Điều 117",
+      "evidence_sha256": "e558561e2a5d0072043d418254ad89643c55694231876aa5042183ff5317f696"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "844b83ae-fea4-5b68-88b2-8fd56d5cfd2c",
+      "node_label": "Điều 105",
+      "chunk_id": "844b83ae-fea4-5b68-88b2-8fd56d5cfd2c",
+      "evidence_start": 223656,
+      "evidence_end": 223876,
+      "evidence_text": "Điều 105. Hình thức hoạt động giám định của giám định viên sở hữu công nghiệp, quyền đối với giống cây trồng\n1. Giám định viên sở hữu công nghiệp, quyền đối với giống cây trồng có thể hoạt động trong một tổ chức giám địn",
+      "evidence_sha256": "8da28f0609db1d301b74a4f74f0f854958c6732d9f7e165b667292af480cab82"
+    }
+  ],
+  "source_topic_name": "giám định · Điều 105 · Điều 105",
+  "topic_keywords": [
+    "Lấy mẫu giám định sở hữu công nghiệp, quyền đối với giống cây trồng",
+    "giám định · Điều 105 · Điều 105"
+  ]
+}

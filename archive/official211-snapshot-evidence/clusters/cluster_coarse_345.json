@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_345",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Báo cáo hoạt động chứng thực chữ ký số",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Báo cáo hoạt động chứng thực chữ ký số; thuộc văn bản về Chế độ báo cáo về hoạt động chứng thực chữ ký số (17/2014/TT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "dbec31e1-cb9a-5597-bd92-ec25dfea9c02",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 971,
+      "span_end_char": 1070
+    },
+    {
+      "node_id": "5b343462-9c47-589a-b657-ae1595c48e5e",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1070,
+      "span_end_char": 1451
+    },
+    {
+      "node_id": "229e304d-2869-54e3-933c-b4bfa3359c9e",
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 1451,
+      "span_end_char": 1812
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "dbec31e1-cb9a-5597-bd92-ec25dfea9c02",
+      "node_label": "Điều 1",
+      "chunk_id": "dbec31e1-cb9a-5597-bd92-ec25dfea9c02",
+      "evidence_start": 971,
+      "evidence_end": 1191,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định chế độ báo cáo về hoạt động chứng thực chữ ký số.\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ ch",
+      "evidence_sha256": "918ace836109f4c92706cc50d79ecba17ad1fdad39a50e2c5c8dc0b23ec95671"
+    },
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "5b343462-9c47-589a-b657-ae1595c48e5e",
+      "node_label": "Điều 2",
+      "chunk_id": "5b343462-9c47-589a-b657-ae1595c48e5e",
+      "evidence_start": 1070,
+      "evidence_end": 1290,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng, tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+      "evidence_sha256": "5e44f96fc6ab5a223de56d7d6462b2a4aeca22b8001a61cfce544d7079170346"
+    },
+    {
+      "vbpl_id": "38037",
+      "so_ky_hieu": "17/2014/TT-BTTTT",
+      "node_id": "229e304d-2869-54e3-933c-b4bfa3359c9e",
+      "node_label": "Điều 3",
+      "chunk_id": "229e304d-2869-54e3-933c-b4bfa3359c9e",
+      "evidence_start": 1451,
+      "evidence_end": 1671,
+      "evidence_text": "Điều 3. Báo cáo hoạt động chứng thực chữ ký số\n1. Phương thức báo cáo bằng văn bản hoặc gửi thư điện tử. Báo cáo bằng thư điện tử phải có chữ ký số của đại diện theo pháp luật của tổ chức báo cáo. Chữ ký số phải có hiệu ",
+      "evidence_sha256": "22895ffbbf91da602023f5c7df2da62c29e4fd713e89dc70c458525c5f5efdef"
+    }
+  ],
+  "source_topic_name": "Thông tư số 17/2014/TT-BTTTT Quy định chế độ báo cáo về hoạt động chứng thực chữ ký số — Chương I · Điều 1",
+  "topic_keywords": [
+    "Báo cáo hoạt động chứng thực chữ ký số",
+    "Thông tư số 17/2014/TT-BTTTT Quy định chế độ báo cáo về hoạt động chứng thực chữ ký số — Chương I · Điều 1"
+  ]
+}

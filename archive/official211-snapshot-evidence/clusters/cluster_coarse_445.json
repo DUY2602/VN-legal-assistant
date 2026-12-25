@@ -1,0 +1,107 @@
+{
+  "cluster_id": "cluster_coarse_445",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Trách nhiệm, quy trình bảo đảm an ninh mạng hệ thống thông tin và bảo vệ dữ liệu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm, quy trình bảo đảm an ninh mạng hệ thống thông tin và bảo vệ dữ liệu; văn bản nguồn: 117/2026/TT-BCA.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "be88069a-653e-5b38-b8b3-084d6088265b",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 19",
+      "span_start_char": 46921,
+      "span_end_char": 48688
+    },
+    {
+      "node_id": "d74d34ac-ac63-5c6e-a973-8d9730ad3c66",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 20",
+      "span_start_char": 48688,
+      "span_end_char": 50414
+    },
+    {
+      "node_id": "bedb70c8-b5fb-53e4-8ff2-f323e7561c17",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 21",
+      "span_start_char": 50414,
+      "span_end_char": 51795
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 29
+    },
+    {
+      "entity_id": "826fdf39-4dd5-50fe-84ae-d351f5f2fc76",
+      "canonical_name": "trong trường hợp không bảo đảm yêu cầu về bảo mật, an ninh mạng theo quy định của pháp luật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "fa9fc46f-7e2c-5099-8c93-425529776b94",
+      "canonical_name": "không được tự ý mở rộng phạm vi, kết hợp, tổng hợp thông tin ngoài mục đích được",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7db17287-6725-57a1-94c3-5f8f4f4628d7",
+      "canonical_name": "có trách nhiệm tổ chức giám sát thường xuyên hoạt động của hệ thống thông tin",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "be88069a-653e-5b38-b8b3-084d6088265b",
+      "node_label": "Điều 19",
+      "chunk_id": "ed892496-9c1f-50b4-b48a-3f4212bfec42",
+      "evidence_start": 48480,
+      "evidence_end": 48507,
+      "evidence_text": "xử lý vi phạm khi cần thiết",
+      "evidence_sha256": "13fb153382d59fbc7c48d350a335ba0065bace53f5e6c8f9195adef598cbc7ce"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "d74d34ac-ac63-5c6e-a973-8d9730ad3c66",
+      "node_label": "Điều 20",
+      "chunk_id": "89992df6-288c-5f73-a2b4-5dd2ecb4d995",
+      "evidence_start": 48770,
+      "evidence_end": 48777,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "bedb70c8-b5fb-53e4-8ff2-f323e7561c17",
+      "node_label": "Điều 21",
+      "chunk_id": "4335dabe-3239-5b12-b6ea-39bd40637baf",
+      "evidence_start": 50444,
+      "evidence_end": 50482,
+      "evidence_text": "xử lý vi phạm về bảo mật, an ninh mạng",
+      "evidence_sha256": "76843e8cb7beae62ebdab3b0d66564d048d37a853dc048ba4867160da44ca70b"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "an ninh mạng · dữ liệu · Điều 19",
+  "topic_keywords": [
+    "Trách nhiệm, quy trình bảo đảm an ninh mạng hệ thống thông tin và bảo vệ dữ liệu",
+    "an ninh mạng · dữ liệu · Điều 19",
+    "dữ liệu",
+    "trong trường hợp không bảo đảm yêu cầu về bảo mật, an ninh mạng theo quy định của pháp luật",
+    "không được tự ý mở rộng phạm vi, kết hợp, tổng hợp thông tin ngoài mục đích được",
+    "có trách nhiệm tổ chức giám sát thường xuyên hoạt động của hệ thống thông tin"
+  ]
+}

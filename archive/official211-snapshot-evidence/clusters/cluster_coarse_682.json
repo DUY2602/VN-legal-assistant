@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_682",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nguồn vốn và nguyên tắc chi phát triển công nghiệp công nghệ thông tin",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Nguồn vốn và nguyên tắc chi phát triển công nghiệp công nghệ thông tin; thuộc văn bản về Việc quản lý và sử dụng kinh phí chi phát triển công nghiệp công nghệ… (142/2010/TTLT-BTC-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "e517a8e9-fa83-5b8d-bef6-3bf4983885a2",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 2201,
+      "span_end_char": 3673
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "node_id": "e517a8e9-fa83-5b8d-bef6-3bf4983885a2",
+      "node_label": "Điều 2",
+      "chunk_id": "e517a8e9-fa83-5b8d-bef6-3bf4983885a2",
+      "evidence_start": 2201,
+      "evidence_end": 2421,
+      "evidence_text": "Điều 2. Nguồn vốn và nguyên tắc chi phát triển công nghiệp công nghệ thông tin\n1. Nguồn vốn chi phát triển công nghiệp công nghệ thông tin, gồm:\na) Ngân sách nhà nước.\nb) Nguồn viện trợ, nguồn hỗ trợ phát triển chính thứ",
+      "evidence_sha256": "2d6ad8da8989d130db2c5439fbbbfda15ee309c3bb9962ce664c572da95ad3c9"
+    }
+  ],
+  "source_topic_name": "Thông tư liên tịch số 142/2010/TTLT-BTC-BTTTT Hướng dẫn việc quản lý và sử dụng kinh phí chi phát triển công nghiệp công nghệ thông tin — Nội dung cùng văn bản · Điều 2",
+  "topic_keywords": [
+    "Nguồn vốn và nguyên tắc chi phát triển công nghiệp công nghệ thông tin",
+    "Thông tư liên tịch số 142/2010/TTLT-BTC-BTTTT Hướng dẫn việc quản lý và sử dụng kinh phí chi phát triển công nghiệp công nghệ thông tin — Nội dung cùng văn bản · Điều 2"
+  ]
+}

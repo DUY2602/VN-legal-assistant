@@ -1,0 +1,101 @@
+{
+  "cluster_id": "cluster_coarse_159",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Tính đồng nhất của giống cây trồng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Tính đồng nhất của giống cây trồng; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "47fbb916-59bf-5bbc-8769-2b45a9827613",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 157",
+      "span_start_char": 144960,
+      "span_end_char": 145636
+    },
+    {
+      "node_id": "634036f0-399e-5a4c-bd5e-fc64f0f34e77",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 158",
+      "span_start_char": 145636,
+      "span_end_char": 145969
+    },
+    {
+      "node_id": "c8dd2f99-da0e-51f7-92f8-71200f9603e7",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 159",
+      "span_start_char": 145969,
+      "span_end_char": 146510
+    },
+    {
+      "node_id": "d7e282cb-7386-5b33-9f5c-288a65951b37",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 160",
+      "span_start_char": 146510,
+      "span_end_char": 147418
+    },
+    {
+      "node_id": "992b86a6-5f19-50ef-be01-2b5041ef5859",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 161",
+      "span_start_char": 147418,
+      "span_end_char": 147670
+    },
+    {
+      "node_id": "1fa6ca7e-b6e0-5578-b3cb-00b7bc73ae1f",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 162",
+      "span_start_char": 147670,
+      "span_end_char": 147967
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "47fbb916-59bf-5bbc-8769-2b45a9827613",
+      "node_label": "Điều 157",
+      "chunk_id": "47fbb916-59bf-5bbc-8769-2b45a9827613",
+      "evidence_start": 144960,
+      "evidence_end": 145180,
+      "evidence_text": "Điều 157. Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng\n1. Tổ chức, cá nhân được bảo hộ quyền đối với giống cây trồng là tổ chức, cá nhân chọn tạo hoặc phát hiện và phát triển giống cây trồng hoặc đầu tư cho",
+      "evidence_sha256": "db0aedb9a36cb07a3c700a0d60631a3dc5c5bf7ed60889bacc4d424c2d0d2c01"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "634036f0-399e-5a4c-bd5e-fc64f0f34e77",
+      "node_label": "Điều 158",
+      "chunk_id": "634036f0-399e-5a4c-bd5e-fc64f0f34e77",
+      "evidence_start": 145636,
+      "evidence_end": 145856,
+      "evidence_text": "Điều 158. Điều kiện chung đối với giống cây trồng được bảo hộ\nGiống cây trồng được bảo hộ là giống cây trồng được chọn tạo hoặc phát hiện và phát triển, thuộc Danh mục loài cây trồng được Nhà nước bảo hộ do Bộ Nông nghiệ",
+      "evidence_sha256": "4cdeb555d2e205c49abc8c71ed3793fba49479371a990ab3c2d4e84d17042908"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "c8dd2f99-da0e-51f7-92f8-71200f9603e7",
+      "node_label": "Điều 159",
+      "chunk_id": "c8dd2f99-da0e-51f7-92f8-71200f9603e7",
+      "evidence_start": 145969,
+      "evidence_end": 146189,
+      "evidence_text": "Điều 159. Tính mới của giống cây trồng\nGiống cây trồng được coi là có tính mới nếu vật liệu nhân giống hoặc sản phẩm thu hoạch của giống cây trồng đó chưa được người có quyền đăng ký quy định tại Điều 164 của Luật này ho",
+      "evidence_sha256": "cc92850e6aca6dac23a6eb708314710a80acdb938da0e0335d4931b43468a953"
+    }
+  ],
+  "source_topic_name": "giống cây trồng · Điều 157",
+  "topic_keywords": [
+    "Tính đồng nhất của giống cây trồng",
+    "giống cây trồng · Điều 157"
+  ]
+}

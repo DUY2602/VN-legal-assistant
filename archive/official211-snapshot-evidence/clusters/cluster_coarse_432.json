@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_432",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Thủ tục xử lý đơn",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 134/2026/NĐ-CP; 65/2023/NĐ-CP; đối chiếu tiêu đề thành viên: Thủ tục xử lý đơn. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 134/2026/NĐ-CP, Điều 26, 101. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "7ac0a9f6-3029-560a-8e38-75068ae7f777",
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 42133,
+      "span_end_char": 42892
+    },
+    {
+      "node_id": "bb94f5a2-44a3-5713-85e6-392af8a88339",
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "label": "Điều 101",
+      "span_start_char": 217451,
+      "span_end_char": 218694
+    },
+    {
+      "node_id": "06063772-7d3c-5e7c-bff9-022ef5c6a29f",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 101",
+      "span_start_char": 189084,
+      "span_end_char": 190341
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "25b6785b-0061-59a1-ab8e-0747af15cc78",
+      "canonical_name": "người nộp đơn",
+      "entity_type": "subject",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "0f326c5c-7244-5870-8399-9b8a08152ebd",
+      "canonical_name": "Trong trường hợp từ chối, cơ quan hải quan phải trả lời bằng văn bản cho người nộp đơn yêu c",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "39b1847b-0020-5968-a835-36e5ba922c3b",
+      "canonical_name": "trong thời hạn 02 giờ làm việc, kể từ thời điểm tiếp nhận đủ",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "088f229e-85a5-5d8e-98be-558b88cd6a81",
+      "canonical_name": "Trong thời hạn 20 ngày, kể từ ngày tiếp nhận đủ bộ hồ sơ đề ng",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e9fb7a4c-0180-52b0-8561-053a4b258207",
+      "canonical_name": "có trách nhiệm kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm hoặc ra quyết",
+      "entity_type": "obligation",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "2e11a490-607e-11f1-8ef2-132418de204d",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "node_id": "7ac0a9f6-3029-560a-8e38-75068ae7f777",
+      "node_label": "Điều 26",
+      "chunk_id": "7d7884c5-0cae-5b9f-91c2-bf76bb795b4e",
+      "evidence_start": 42187,
+      "evidence_end": 42211,
+      "evidence_text": "Sửa đổi, bổ sung khoản 1",
+      "evidence_sha256": "b0b21278bd5aefc9256ee207a6f5677e64a6a32e5d52041855676a23e4115b0b"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "06063772-7d3c-5e7c-bff9-022ef5c6a29f",
+      "node_label": "Điều 101",
+      "chunk_id": "0a23c315-77c3-5a9c-a368-62969b00144d",
+      "evidence_start": 189535,
+      "evidence_end": 189627,
+      "evidence_text": "Trong trường hợp từ chối, cơ quan hải quan phải trả lời bằng văn bản cho người nộp đơn yêu c",
+      "evidence_sha256": "4da82cd0e296eea0d172f304a1aeb07aa9744082208d747932070d0ac74623ac"
+    },
+    {
+      "vbpl_id": "164372",
+      "so_ky_hieu": "65/2023/NĐ-CP",
+      "node_id": "bb94f5a2-44a3-5713-85e6-392af8a88339",
+      "node_label": "Điều 101",
+      "chunk_id": "332426f8-0df8-56b8-91f7-6f33bb6a3277",
+      "evidence_start": 217902,
+      "evidence_end": 217994,
+      "evidence_text": "Trong trường hợp từ chối, cơ quan hải quan phải trả lời bằng văn bản cho người nộp đơn yêu c",
+      "evidence_sha256": "4da82cd0e296eea0d172f304a1aeb07aa9744082208d747932070d0ac74623ac"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "tục xử lý · người nộp đơn",
+  "topic_keywords": [
+    "Thủ tục xử lý đơn",
+    "tục xử lý · người nộp đơn",
+    "người nộp đơn",
+    "dữ liệu",
+    "Trong trường hợp từ chối, cơ quan hải quan phải trả lời bằng văn bản cho người nộp đơn yêu c",
+    "trong thời hạn 02 giờ làm việc, kể từ thời điểm tiếp nhận đủ",
+    "Trong thời hạn 20 ngày, kể từ ngày tiếp nhận đủ bộ hồ sơ đề ng",
+    "có trách nhiệm kiểm tra, giám sát để phát hiện hàng hóa có dấu hiệu xâm phạm hoặc ra quyết"
+  ]
+}

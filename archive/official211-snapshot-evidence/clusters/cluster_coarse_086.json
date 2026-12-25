@@ -1,0 +1,141 @@
+{
+  "cluster_id": "cluster_coarse_086",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đối tượng không được bảo hộ với danh nghĩa tên thương mại",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đối tượng không được bảo hộ với danh nghĩa tên thương mại; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 10,
+  "member_articles": [
+    {
+      "node_id": "25005589-ff37-514f-b4a7-bf844e1df345",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 61",
+      "span_start_char": 52136,
+      "span_end_char": 52671
+    },
+    {
+      "node_id": "e94ee0f2-3e74-503d-8abf-8f4c18c8a318",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 62",
+      "span_start_char": 52671,
+      "span_end_char": 52935
+    },
+    {
+      "node_id": "c8d4ed14-c14f-5303-bd02-38d10b8f141a",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 66",
+      "span_start_char": 55051,
+      "span_end_char": 55575
+    },
+    {
+      "node_id": "f6d953cd-365a-5786-815f-322b86ab2442",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 67",
+      "span_start_char": 55575,
+      "span_end_char": 55861
+    },
+    {
+      "node_id": "5265d46f-bd9a-5c72-88a2-485c2d1fac61",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 68",
+      "span_start_char": 55908,
+      "span_end_char": 56082
+    },
+    {
+      "node_id": "6789aa8f-143c-5173-b57f-1482201e61c3",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 71",
+      "span_start_char": 56903,
+      "span_end_char": 57686
+    },
+    {
+      "node_id": "b0fbe5e8-de1d-549d-bbdd-a96d5a3c071a",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 76",
+      "span_start_char": 63817,
+      "span_end_char": 64043
+    },
+    {
+      "node_id": "8e944ae3-dea8-595d-a635-05e0cb27815d",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 77",
+      "span_start_char": 64043,
+      "span_end_char": 64380
+    },
+    {
+      "node_id": "89ede033-e7cc-5976-ba26-3dcb64d30a2f",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 83",
+      "span_start_char": 67057,
+      "span_end_char": 67205
+    },
+    {
+      "node_id": "1a6d1a57-5c63-5e78-93c2-0917d610e6da",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 85",
+      "span_start_char": 67732,
+      "span_end_char": 68029
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f1acaeda-41dc-56f9-a446-ce758b578fdf",
+      "canonical_name": "có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người được người đó cho phép",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "6789aa8f-143c-5173-b57f-1482201e61c3",
+      "node_label": "Điều 71",
+      "chunk_id": "6612a19a-d281-5bc1-806e-119c6f82bf58",
+      "evidence_start": 57286,
+      "evidence_end": 57306,
+      "evidence_text": "quy định tại Điều 86",
+      "evidence_sha256": "07371403e06fc248e0b735cb293dbd6e8d340cc09067bc5e6db5fee237296133"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "25005589-ff37-514f-b4a7-bf844e1df345",
+      "node_label": "Điều 61",
+      "chunk_id": "25005589-ff37-514f-b4a7-bf844e1df345",
+      "evidence_start": 52136,
+      "evidence_end": 52356,
+      "evidence_text": "Điều 61. Trình độ sáng tạo của sáng chế\nSáng chế được coi là có trình độ sáng tạo nếu căn cứ vào các giải pháp kỹ thuật đã được bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc dưới bất kỳ hình thức nào k",
+      "evidence_sha256": "413f9594f65aec1b9110d3074902ac6765b7bd3468092a76afdd4f2a4eb18de5"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "e94ee0f2-3e74-503d-8abf-8f4c18c8a318",
+      "node_label": "Điều 62",
+      "chunk_id": "e94ee0f2-3e74-503d-8abf-8f4c18c8a318",
+      "evidence_start": 52671,
+      "evidence_end": 52891,
+      "evidence_text": "Điều 62. Khả năng áp dụng công nghiệp của sáng chế\nSáng chế được coi là có khả năng áp dụng công nghiệp nếu có thể thực hiện được việc chế tạo, sản xuất hàng loạt sản phẩm hoặc áp dụng lặp đi lặp lại quy trình là nội dun",
+      "evidence_sha256": "99cd22635fff37d4ea4a1fa3aa4068423f4bd2819ce859faca5613abc716344a"
+    }
+  ],
+  "source_topic_name": "bảo hộ · có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người được người đó cho phép",
+  "topic_keywords": [
+    "Đối tượng không được bảo hộ với danh nghĩa tên thương mại",
+    "bảo hộ · có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người được người đó cho phép",
+    "có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người được người đó cho phép"
+  ]
+}

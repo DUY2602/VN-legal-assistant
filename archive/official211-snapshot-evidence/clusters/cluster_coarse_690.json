@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_690",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự; thuộc văn bản về Một số điều của luật an ninh mạng thuộc phạm vi quản lý của bộ quốc… (343/2026/NĐ-CP). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "42243a70-30e3-54b1-8f04-60c4f457ac44",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 28",
+      "span_start_char": 36263,
+      "span_end_char": 37260
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "42243a70-30e3-54b1-8f04-60c4f457ac44",
+      "node_label": "Điều 28",
+      "chunk_id": "42243a70-30e3-54b1-8f04-60c4f457ac44",
+      "evidence_start": 36263,
+      "evidence_end": 36483,
+      "evidence_text": "Điều 28. Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự\n1. Doanh nghiệp kinh doanh sản phẩm, dịch vụ an ninh mạng phải có giấy phép kinh doanh sản phẩm, dịch vụ",
+      "evidence_sha256": "84fb3a7d611ff8c3b8a43760be568dc6bb402382a615593635c3fa6537758901"
+    }
+  ],
+  "source_topic_name": "Nghị định số 343/2026/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU CỦA LUẬT AN NINH MẠNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG VÀ NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG — Chương III · Điều 28",
+  "topic_keywords": [
+    "Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự",
+    "Nghị định số 343/2026/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU CỦA LUẬT AN NINH MẠNG THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG VÀ NGĂN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG — Chương III · Điều 28"
+  ]
+}

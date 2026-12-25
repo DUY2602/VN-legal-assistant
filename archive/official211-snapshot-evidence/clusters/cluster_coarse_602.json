@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_602",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
+  "naming_reason": "Chủ đề Doanh nghiệp; tiêu đề thành viên: Xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp; văn bản nguồn 99/2013/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f5bf1941-54fb-5b92-9690-3f054b852c71",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 70528,
+      "span_end_char": 70825
+    },
+    {
+      "node_id": "eadd80d7-2101-57bd-8b96-63625e5b322c",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 71083,
+      "span_end_char": 71883
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1e7537fb-d1ac-58d8-b099-5d97b1ec94f3",
+      "canonical_name": "trong trường hợp tên doanh nghiệp vi phạm pháp luật về sở hữu trí tuệ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "eadd80d7-2101-57bd-8b96-63625e5b322c",
+      "node_label": "Điều 35",
+      "chunk_id": "1ec08820-6340-523f-98f9-448c0ba0fb3c",
+      "evidence_start": 71113,
+      "evidence_end": 71137,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "f5bf1941-54fb-5b92-9690-3f054b852c71",
+      "node_label": "Điều 33",
+      "chunk_id": "06686020-3487-5c29-b7f6-7544fe674a37",
+      "evidence_start": 70704,
+      "evidence_end": 70730,
+      "evidence_text": "xử phạt vi phạm hành chính",
+      "evidence_sha256": "960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "Doanh nghiệp · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Doanh nghiệp và xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
+    "Doanh nghiệp · CHÍNH PHỦ",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Bộ Khoa học và Công nghệ",
+    "Bộ Thông tin và Truyền thông",
+    "Ủy ban nhân dân",
+    "trong trường hợp tên doanh nghiệp vi phạm pháp luật về sở hữu trí tuệ"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "150673",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "150673",
+    "Số ký hiệu": "03/2021/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 03/2021/TT-BKHCN Quy định quản lý Chương trình phát triển tài sản trí tuệ đến năm 2030",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/150673",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/150673/20261210T132627+0700/150673.html",
+      "format": "html",
+      "size_bytes": 204353,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5f0912e85baa814816c14ab0fa8a25c03517b2c9c479d4671af43d6743c5afa4"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:01+07:00",
+  "extracted_at": "2026-12-10T13:27:01+07:00",
+  "reviewed_at": "2026-12-10T13:27:01+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "267aac1060e7f53dcf0500d562260544c25ed6a23feeb5f837878096db8fbb56",
+  "normalized_sha256": "53802253b7d88f9156a8fd14e3940de2897c7c78aa3df77a02f24e84c54f9445",
+  "extracted_char_count": 48672,
+  "normalized_char_count": 48336,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 45,
+    "first_article": "1",
+    "last_article": "45",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 126,
+    "num_points": 69,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

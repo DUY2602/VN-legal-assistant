@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_382",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi xử phạt vi phạm hành chính về sở hữu công nghiệp (186/2026/NĐ-CP, Điều 13, 16)",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 186/2026/NĐ-CP; thành viên gồm Thay thế một số cụm từ của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi, bổ sung bởi Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 và Nghị định số 46/2024/NĐ-CP ngày 04 tháng 5 năm 2024 của Chính phủ trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 186/2026/NĐ-CP, Điều 13, 16. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "51a2c0c8-27e7-51fd-8fcc-866060614f89",
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 19069,
+      "span_end_char": 24086
+    },
+    {
+      "node_id": "daf3e81d-467d-57c1-a474-8960d293f930",
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 25589,
+      "span_end_char": 26652
+    },
+    {
+      "node_id": "88b56802-7fe3-5f7f-ac6f-577641ca473d",
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 1097,
+      "span_end_char": 27624
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 29
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "6fb07e2d-066f-5942-8fe4-3e62cf8aebd6",
+      "canonical_name": "Trong trường hợp cơ quan có thẩm quyền ban hành quyết định khôi phục truy cập đối với tên mi",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "node_id": "88b56802-7fe3-5f7f-ac6f-577641ca473d",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "c76487a4-5b42-56e8-afb7-da84d03c8d04",
+      "evidence_start": 1635,
+      "evidence_end": 1694,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP",
+      "evidence_sha256": "912666efa675654088e2a3027f38dcf5f91f94d27f034a38e674db44ba647e18"
+    },
+    {
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "node_id": "51a2c0c8-27e7-51fd-8fcc-866060614f89",
+      "node_label": "Điều 13",
+      "chunk_id": "405db193-b052-5956-9d25-b0f439f9392d",
+      "evidence_start": 20886,
+      "evidence_end": 20927,
+      "evidence_text": "theo quy định tại điểm c khoản 1 Điều 216",
+      "evidence_sha256": "c58f2f51917791bc6368aaf125c167ace0def9f0ad7d31c5200a095032a8741f"
+    },
+    {
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "node_id": "daf3e81d-467d-57c1-a474-8960d293f930",
+      "node_label": "Điều 16",
+      "chunk_id": "e517d3fc-4b2a-5ebe-8a15-0f70d0454154",
+      "evidence_start": 25700,
+      "evidence_end": 25726,
+      "evidence_text": "xử phạt vi phạm hành chính",
+      "evidence_sha256": "960e71ae2a86049f730532d1e35077a241fd6578951614e8552bf4a03ed17f82"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bổ sung · Doanh nghiệp",
+  "topic_keywords": [
+    "Sửa đổi xử phạt vi phạm hành chính về sở hữu công nghiệp (186/2026/NĐ-CP, Điều 13, 16)",
+    "bổ sung · Doanh nghiệp",
+    "Doanh nghiệp",
+    "quyền sở hữu công nghiệp",
+    "CHÍNH PHỦ",
+    "Bộ Khoa học và Công nghệ",
+    "Quốc hội",
+    "Trong trường hợp cơ quan có thẩm quyền ban hành quyết định khôi phục truy cập đối với tên mi"
+  ]
+}

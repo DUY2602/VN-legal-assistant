@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_459",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nguyên tắc quản lý chương trình",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc quản lý Chương trình; văn bản nguồn: 03/2021/TT-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "d836660b-4351-5118-bb39-55cd2ea16d78",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1905,
+      "span_end_char": 2417
+    },
+    {
+      "node_id": "e94d62a1-7233-5877-925f-ba58bdbf39d0",
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "label": "Điều 7",
+      "span_start_char": 7644,
+      "span_end_char": 8122
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "d836660b-4351-5118-bb39-55cd2ea16d78",
+      "node_label": "Điều 2",
+      "chunk_id": "d836660b-4351-5118-bb39-55cd2ea16d78",
+      "evidence_start": 1905,
+      "evidence_end": 2125,
+      "evidence_text": "Điều 2. Nguyên tắc quản lý Chương trình\n1. Thực hiện theo quy định của Luật Khoa học và công nghệ, Luật Sở hữu trí tuệ và các văn bản quy phạm pháp luật có liên quan.\n2. Việc quản lý Chương trình phải bảo đảm công khai, ",
+      "evidence_sha256": "82ad4cab6b1f8469388364fb9c9727afd7d56ad26adfa83fab3fb760b3701a52"
+    },
+    {
+      "vbpl_id": "150673",
+      "so_ky_hieu": "03/2021/TT-BKHCN",
+      "node_id": "e94d62a1-7233-5877-925f-ba58bdbf39d0",
+      "node_label": "Điều 7",
+      "chunk_id": "e94d62a1-7233-5877-925f-ba58bdbf39d0",
+      "evidence_start": 7644,
+      "evidence_end": 7864,
+      "evidence_text": "Điều 7. Mã số các nhiệm vụ khoa học và công nghệ thuộc Chương trình\nCác nhiệm vụ khoa học và công nghệ thuộc Chương trình được ghi mã số như sau:\nSHTT.TW(B,ĐP).XX-20YY, trong đó:\na) SHTT: Là ký hiệu chung cho nhiệm vụ th",
+      "evidence_sha256": "1dd4befcc9cd9e7767844c8f6e1dc3b6f61586bb2d736eb2e269dc86cb539ee7"
+    }
+  ],
+  "source_topic_name": "chương trình · Điều 2",
+  "topic_keywords": [
+    "Nguyên tắc quản lý chương trình",
+    "chương trình · Điều 2"
+  ]
+}

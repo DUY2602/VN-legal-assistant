@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_228",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Ký điện tử và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: ký điện tử; dữ liệu. Văn bản nguồn: 20/2023/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "82074e2d-bbe9-53d7-a686-8ca7a9c9cd59",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 22",
+      "span_start_char": 20134,
+      "span_end_char": 22357
+    },
+    {
+      "node_id": "e4ac31a6-6fb7-5bd7-ac5e-a0c12943fcfc",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 23",
+      "span_start_char": 22357,
+      "span_end_char": 22899
+    },
+    {
+      "node_id": "9d272dcf-ae82-515f-9420-232a4501b356",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 27",
+      "span_start_char": 27536,
+      "span_end_char": 28130
+    },
+    {
+      "node_id": "ee9f7f1c-2f1b-5f75-a2e8-f3f1a5c0041d",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 31",
+      "span_start_char": 31210,
+      "span_end_char": 31726
+    },
+    {
+      "node_id": "70cc48e0-055c-54e1-904c-4b9f586522b6",
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "label": "Điều 32",
+      "span_start_char": 31726,
+      "span_end_char": 31938
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 24
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "82074e2d-bbe9-53d7-a686-8ca7a9c9cd59",
+      "node_label": "Điều 22",
+      "chunk_id": "529baabb-c0ea-5bef-9631-996927b658fd",
+      "evidence_start": 20805,
+      "evidence_end": 20812,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "70cc48e0-055c-54e1-904c-4b9f586522b6",
+      "node_label": "Điều 32",
+      "chunk_id": "3d07e4c4-5d9b-57cc-9e9a-3d6611bcb72e",
+      "evidence_start": 31765,
+      "evidence_end": 31772,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "165913",
+      "so_ky_hieu": "20/2023/QH15",
+      "node_id": "ee9f7f1c-2f1b-5f75-a2e8-f3f1a5c0041d",
+      "node_label": "Điều 31",
+      "chunk_id": "8fd7504c-5768-5ef8-9729-2ed6a9225980",
+      "evidence_start": 31330,
+      "evidence_end": 31337,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "ký điện tử · dữ liệu",
+  "topic_keywords": [
+    "Ký điện tử và dữ liệu",
+    "ký điện tử · dữ liệu",
+    "dữ liệu"
+  ]
+}

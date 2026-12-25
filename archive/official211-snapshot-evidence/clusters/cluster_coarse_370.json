@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_370",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thời hiệu và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: thời hiệu; người đại diện. Văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b0b08005-4893-5e7d-8766-696c4b68bd4c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 150",
+      "span_start_char": 93356,
+      "span_end_char": 94111
+    },
+    {
+      "node_id": "3646b935-3433-5f45-991b-7d2b53228382",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 154",
+      "span_start_char": 95490,
+      "span_end_char": 95899
+    },
+    {
+      "node_id": "bae33fde-6881-57df-a665-99a64d023f07",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 156",
+      "span_start_char": 96262,
+      "span_end_char": 97704
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+      "canonical_name": "quyền yêu cầu",
+      "entity_type": "right",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "036f8bb9-7090-52dc-aedc-fa06d8242ba6",
+      "canonical_name": "quyền khởi kiện",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "37dfb908-2b7b-5048-b3b1-226ae5758f23",
+      "canonical_name": "có nghĩa vụ dân sự được miễn việc thực hiện nghĩa vụ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3da93d39-8b62-535a-abe7-cd8aeaa393f2",
+      "canonical_name": "có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, t",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "bae33fde-6881-57df-a665-99a64d023f07",
+      "node_label": "Điều 156",
+      "chunk_id": "00cba434-c205-5184-ad4b-719f3ae67d03",
+      "evidence_start": 97555,
+      "evidence_end": 97627,
+      "evidence_text": "a) Người đại diện chết nếu là cá nhân, chấm dứt tồn tại nếu là pháp nhân",
+      "evidence_sha256": "9eaf9a4f530616b16347ded67b2b9c0aca8f94ca7972482a7cfa9d0525b8d8dc"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "b0b08005-4893-5e7d-8766-696c4b68bd4c",
+      "node_label": "Điều 150",
+      "chunk_id": "b2eeb751-746d-57b0-894f-314f2566e5d4",
+      "evidence_start": 93582,
+      "evidence_end": 93634,
+      "evidence_text": "có nghĩa vụ dân sự được miễn việc thực hiện nghĩa vụ",
+      "evidence_sha256": "4de8a81ecd875e412529bb3e6ae29b73391e9e2f65308fba0e9a9751b4835095"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "3646b935-3433-5f45-991b-7d2b53228382",
+      "node_label": "Điều 154",
+      "chunk_id": "56b00662-86ae-5e36-8007-ea785ae04778",
+      "evidence_start": 95643,
+      "evidence_end": 95727,
+      "evidence_text": "có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, t",
+      "evidence_sha256": "ad996b86ac9f64984208e23f9957e1bbe83067cebf747bcd7128b2c16ca4a0e1"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "thời hiệu · người đại diện",
+  "topic_keywords": [
+    "Thời hiệu và người đại diện",
+    "thời hiệu · người đại diện",
+    "người đại diện",
+    "quyền yêu cầu",
+    "quyền khởi kiện",
+    "pháp nhân",
+    "có nghĩa vụ dân sự được miễn việc thực hiện nghĩa vụ",
+    "có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, t"
+  ]
+}

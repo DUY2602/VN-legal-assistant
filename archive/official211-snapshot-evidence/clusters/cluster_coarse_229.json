@@ -1,0 +1,137 @@
+{
+  "cluster_id": "cluster_coarse_229",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Quy trình cập nhật, điều chỉnh thông tin trong Cơ sở dữ liệu quốc gia về dân cư qua kết nối, chia sẻ, đồng bộ dữ liệu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quy trình cập nhật, điều chỉnh thông tin trong Cơ sở dữ liệu quốc gia về dân cư qua kết nối, chia sẻ, đồng bộ dữ liệu; văn bản nguồn: 117/2026/TT-BCA. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "2a1ce20e-050f-5d7e-9310-dc99aa9c16f9",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 4",
+      "span_start_char": 8367,
+      "span_end_char": 10729
+    },
+    {
+      "node_id": "4bd3c590-06b8-520a-9fb2-0d2f32873d3f",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 5",
+      "span_start_char": 10729,
+      "span_end_char": 14074
+    },
+    {
+      "node_id": "99645336-ede6-51e5-bac2-b00011f670df",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 6",
+      "span_start_char": 14074,
+      "span_end_char": 16278
+    },
+    {
+      "node_id": "7b83c172-9a7e-544a-9f8b-7e403b26f75c",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 7",
+      "span_start_char": 16278,
+      "span_end_char": 18648
+    },
+    {
+      "node_id": "71ac83cd-542f-5ce8-af0f-42092d6552ad",
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "label": "Điều 8",
+      "span_start_char": 18648,
+      "span_end_char": 21826
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 55
+    },
+    {
+      "entity_id": "ef870b86-d64b-5780-a9f1-24061b889361",
+      "canonical_name": "Trong thời hạn 01 ngày làm việc kể từ thời điểm nhận được đề xuất của c",
+      "entity_type": "deadline",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "01451529-bf93-50e3-a957-dddcbc732d66",
+      "canonical_name": "được phép thu thập, cập nhật vào Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "47a5e11e-c0c3-50b6-9122-8c9f96ae427a",
+      "canonical_name": "trong trường hợp kiểm tra, xác minh đúng thông tin tính từ thời điểm tiếp nhận nội dung liên",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7d3460c6-a59a-5c29-afb7-97fc7a436aa8",
+      "canonical_name": "Trong thời hạn 01 ngày làm việc kể từ khi tiếp nhận nội dung liên quan",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "4bd3c590-06b8-520a-9fb2-0d2f32873d3f",
+      "node_label": "Điều 5",
+      "chunk_id": "580d64e4-81d5-5904-bc72-a1578fbbc0d4",
+      "evidence_start": 11088,
+      "evidence_end": 11112,
+      "evidence_text": "theo quy định tại Điều 4",
+      "evidence_sha256": "f0935afd89e64c1e2b5123913699266244c8491d69e2e624700d93928174b722"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "2a1ce20e-050f-5d7e-9310-dc99aa9c16f9",
+      "node_label": "Điều 4",
+      "chunk_id": "3752c6fa-dcad-5adb-a1e8-7664cf8f8276",
+      "evidence_start": 8316,
+      "evidence_end": 8323,
+      "evidence_text": "DỮ LIỆU",
+      "evidence_sha256": "7355e94d238b7a8a95cbfa766c72ebb221e4cb1a58b5b3e9fe86628a1010de38"
+    },
+    {
+      "vbpl_id": "6538c270-83f9-11f1-bdde-91b39b676347",
+      "so_ky_hieu": "117/2026/TT-BCA",
+      "node_id": "99645336-ede6-51e5-bac2-b00011f670df",
+      "node_label": "Điều 6",
+      "chunk_id": "99d7bfcb-c9e4-530a-94b9-3798ae97603c",
+      "evidence_start": 14605,
+      "evidence_end": 14676,
+      "evidence_text": "Trong thời hạn 01 ngày làm việc kể từ thời điểm tiếp nhận nguồn dữ liệu",
+      "evidence_sha256": "0f8e31df59d070c259d475b561f4d57017de8fc9124027d41687183f72ff2510"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · dữ liệu · Điều 4",
+  "topic_keywords": [
+    "Quy trình cập nhật, điều chỉnh thông tin trong Cơ sở dữ liệu quốc gia về dân cư qua kết nối, chia sẻ, đồng bộ dữ liệu",
+    "dữ liệu · dữ liệu · Điều 4",
+    "dữ liệu",
+    "Trong thời hạn 01 ngày làm việc kể từ thời điểm nhận được đề xuất của c",
+    "CHÍNH PHỦ",
+    "được phép thu thập, cập nhật vào Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu",
+    "trong trường hợp kiểm tra, xác minh đúng thông tin tính từ thời điểm tiếp nhận nội dung liên",
+    "Trong thời hạn 01 ngày làm việc kể từ khi tiếp nhận nội dung liên quan"
+  ]
+}

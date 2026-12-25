@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_657",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chuyển tiếp — 73/2019/NĐ-CP, điều 60, 63",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quy định chuyển tiếp; thuộc văn bản về Quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách… (73/2019/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 73/2019/NĐ-CP, Điều 60, 63.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "0484f16f-7808-59dd-b615-6bc59bee9da2",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 60",
+      "span_start_char": 85512,
+      "span_end_char": 86264
+    },
+    {
+      "node_id": "69c50a32-2789-53e0-aab6-0b20b858ff08",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 63",
+      "span_start_char": 88801,
+      "span_end_char": 89501
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "0484f16f-7808-59dd-b615-6bc59bee9da2",
+      "node_label": "Điều 60",
+      "chunk_id": "0484f16f-7808-59dd-b615-6bc59bee9da2",
+      "evidence_start": 85512,
+      "evidence_end": 85732,
+      "evidence_text": "Điều 60. Trách nhiệm của các bộ, cơ quan trung ương, địa phương\n1. Hướng dẫn triển khai thực hiện các văn bản quy phạm pháp luật về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước trong p",
+      "evidence_sha256": "2c1de5eee4beec3236e71bb5f9de2a02099ad6102828148ea7136d637b0de42c"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "69c50a32-2789-53e0-aab6-0b20b858ff08",
+      "node_label": "Điều 63",
+      "chunk_id": "69c50a32-2789-53e0-aab6-0b20b858ff08",
+      "evidence_start": 88801,
+      "evidence_end": 89021,
+      "evidence_text": "Điều 63. Quy định chuyển tiếp\n1. Dự án ứng dụng công nghệ thông tin được phê duyệt trước ngày Nghị định này có hiệu lực thi hành và đang thực hiện thì thực hiện theo các quy định về quản lý đầu tư, thuê dịch vụ công nghệ",
+      "evidence_sha256": "2dc7add34b3ae969696ac51de5216c814bfb92564a85b465a76d60a57100b718"
+    }
+  ],
+  "source_topic_name": "Nghị định số 73/2019/NĐ-CP Quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước — Chương IV · Điều 60",
+  "topic_keywords": [
+    "Quy định chuyển tiếp — 73/2019/NĐ-CP, điều 60, 63",
+    "Nghị định số 73/2019/NĐ-CP Quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước — Chương IV · Điều 60"
+  ]
+}

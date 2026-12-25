@@ -1,0 +1,107 @@
+{
+  "id": "172300",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "172300",
+    "Số ký hiệu": "11/VBHN-BTTTT",
+    "Tên văn bản": "Văn bản hợp nhất số 11/VBHN-BTTTT Nghị định quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Ngày ban hành": "2024-10-25",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/172300",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/172300/tvVanBanGoc_M%E1%BB%9Bi.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/172300/20261210T144529+0700/172300.html",
+      "format": "html",
+      "size_bytes": 86864,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1d8efe2a32c4ebc5419d98534762050100ac1a55aa2099afe238189a2414a9f5"
+    },
+    {
+      "path": "../VN-legal-raw-archive/172300/20261210T144529+0700/tvVanBanGoc_Mới.pdf",
+      "format": "pdf",
+      "size_bytes": 6746751,
+      "page_count": 80,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "dc861f14c15ae895f045ede7b55122a3aa8a1f44d7a96f7996c63c1adf84d6cd"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:46:40+07:00",
+  "extracted_at": "2026-12-10T14:46:40+07:00",
+  "reviewed_at": null,
+  "extraction_method": "EasyOCR_1.7.2_from_ocr_metadata",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "653afabc5ecebec78a3f3705a5ad527640fe513ab59672369cae32fe700956de",
+  "normalized_sha256": "653afabc5ecebec78a3f3705a5ad527640fe513ab59672369cae32fe700956de",
+  "extracted_char_count": 173028,
+  "normalized_char_count": 173028,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 3,
+    "num_articles_main": 46,
+    "first_article": "2",
+    "last_article": "1",
+    "missing_or_duplicate_articles": [
+      "dup:5",
+      "dup:17",
+      "dup:3",
+      "dup:3",
+      "dup:2",
+      "dup:3",
+      "dup:1",
+      "miss:7",
+      "miss:13",
+      "miss:14"
+    ],
+    "num_clauses": 255,
+    "num_points": 199,
+    "num_appendices": 10,
+    "num_roman_sections": 5,
+    "num_numbered_sections": 305,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "nghị định quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Thông tin và Truyền thông"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "25/10/2024",
+      "matched_date": "25/10/2024"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "OCR document awaiting independent human review",
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: '11/VBHN-BTTTT' not found; verified via title='nghị định quy định quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước', authority=['Bộ Thông tin và Truyền thông'], date='25/10/2024'",
+    "ocr_unverified: awaiting independent human review of uncertain tokens & numbers"
+  ]
+}

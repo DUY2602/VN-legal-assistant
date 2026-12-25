@@ -1,0 +1,86 @@
+{
+  "id": "19390",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "19390",
+    "Số ký hiệu": "32/2004/QH11",
+    "Tên văn bản": "Nghị quyết số 32/2004/QH11 Về việc thi hành Bộ luật Tố tụng dân sự",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Quốc hội",
+    "Ngày ban hành": "2004-06-15",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/19390",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/19390/20261210T144529+0700/19390.html",
+      "format": "html",
+      "size_bytes": 100862,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d6a4283d23459ab9d9d69443f8df4d92d15c0ee11a134ede212f4a2197da0818"
+    }
+  ],
+  "crawled_at": "2026-12-10T14:45:35+07:00",
+  "extracted_at": "2026-12-10T14:45:35+07:00",
+  "reviewed_at": "2026-12-10T14:45:35+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "63da4eee7d1664e0053b31388283558b4c89927914fa8d23180b36b581c447b2",
+  "normalized_sha256": "ac6ebaf3b321500e8a2410a8c88696ae967d6ae7944434c8e0133e7ece08fe56",
+  "extracted_char_count": 5210,
+  "normalized_char_count": 5187,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 7,
+    "num_points": 2,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 7,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "nghị quyết về việc thi hành bộ luật tố tụng dân sự",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Quốc hội"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "15/06/2004",
+      "matched_date": "ngày 15 tháng 6 năm 2004"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "doc_number_mismatch_alt_id_verified: '32/2004/QH11' not found; verified via title='nghị quyết về việc thi hành bộ luật tố tụng dân sự', authority=['Quốc hội'], date='ngày 15 tháng 6 năm 2004'"
+  ]
+}

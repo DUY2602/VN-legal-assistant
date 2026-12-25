@@ -1,0 +1,169 @@
+{
+  "cluster_id": "cluster_coarse_116",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "An ninh và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: an ninh; dữ liệu. Văn bản nguồn: 343/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 9,
+  "member_articles": [
+    {
+      "node_id": "46101810-c620-501f-af38-a8489c6a1f59",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 17232,
+      "span_end_char": 19342
+    },
+    {
+      "node_id": "c023261a-52a9-5350-9fdc-a3db90da58a3",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 21841,
+      "span_end_char": 23946
+    },
+    {
+      "node_id": "a0b633e2-c2b7-5d8c-8ed5-86d26954f33a",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 23946,
+      "span_end_char": 24345
+    },
+    {
+      "node_id": "bb23d787-10ac-592d-9634-2bec3f52c95d",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 19",
+      "span_start_char": 24345,
+      "span_end_char": 25168
+    },
+    {
+      "node_id": "9fdd88b5-f986-5316-af5d-4610e896ce03",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 25168,
+      "span_end_char": 26506
+    },
+    {
+      "node_id": "9ad517eb-4e47-5b49-8052-8fc65cb76c0c",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 26537,
+      "span_end_char": 27277
+    },
+    {
+      "node_id": "30df0abf-4b1f-5bc0-8d39-1d18648dda03",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 27277,
+      "span_end_char": 28738
+    },
+    {
+      "node_id": "33d02c46-b0be-58df-b6fc-5e2f573fb9bd",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 31369,
+      "span_end_char": 32804
+    },
+    {
+      "node_id": "09ba2653-da04-5d1c-aa8b-dd89c74c0ec5",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 32804,
+      "span_end_char": 33593
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 40
+    },
+    {
+      "entity_id": "b4050ab2-3ab7-5164-859a-3d4450674427",
+      "canonical_name": "trong trường hợp sự cố nghiêm trọng hoặc vượt quá khả năng xử lý",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "205c287d-9ff2-5d06-9658-ed08acb151f0",
+      "canonical_name": "hành vi xâm phạm an ninh mạng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b9c3577d-f032-526a-a837-a4ba305ff7b7",
+      "canonical_name": "trong trường hợp có dấu hiệu của tội phạm và hành vi vi phạm pháp luật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d1808986-2fb6-5e51-900a-5181d72f2bfc",
+      "canonical_name": "có trách nhiệm thực hiện các hoạt động quy định tại khoản 1 Điều này",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "30df0abf-4b1f-5bc0-8d39-1d18648dda03",
+      "node_label": "Điều 22",
+      "chunk_id": "af60a85d-2183-5da1-aa0e-b18925ccaff2",
+      "evidence_start": 27311,
+      "evidence_end": 27318,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    },
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "9ad517eb-4e47-5b49-8052-8fc65cb76c0c",
+      "node_label": "Điều 21",
+      "chunk_id": "792fc1a2-094a-53e6-992b-2a1d75e49bcf",
+      "evidence_start": 26529,
+      "evidence_end": 26536,
+      "evidence_text": "DỮ LIỆU",
+      "evidence_sha256": "7355e94d238b7a8a95cbfa766c72ebb221e4cb1a58b5b3e9fe86628a1010de38"
+    },
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "c023261a-52a9-5350-9fdc-a3db90da58a3",
+      "node_label": "Điều 17",
+      "chunk_id": "578fd669-7b9b-5f48-860d-ad7d9115a28d",
+      "evidence_start": 22378,
+      "evidence_end": 22448,
+      "evidence_text": "trong trường hợp có dấu hiệu của tội phạm và hành vi vi phạm pháp luật",
+      "evidence_sha256": "73447bf983362077411e00aaabdba27440d922e2813d6e3cfed921ed7ebea58f"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "an ninh · dữ liệu",
+  "topic_keywords": [
+    "An ninh và dữ liệu",
+    "an ninh · dữ liệu",
+    "dữ liệu",
+    "trong trường hợp sự cố nghiêm trọng hoặc vượt quá khả năng xử lý",
+    "hành vi xâm phạm an ninh mạng",
+    "trong trường hợp có dấu hiệu của tội phạm và hành vi vi phạm pháp luật",
+    "phần mềm",
+    "có trách nhiệm thực hiện các hoạt động quy định tại khoản 1 Điều này"
+  ]
+}

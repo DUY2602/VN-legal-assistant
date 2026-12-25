@@ -1,0 +1,170 @@
+{
+  "cluster_id": "cluster_coarse_075",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thời hạn hoàn thành dịch vụ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thời hạn hoàn thành dịch vụ; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "d1eb7482-348a-506d-bc87-2b91b6ab446f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 74",
+      "span_start_char": 43302,
+      "span_end_char": 43561
+    },
+    {
+      "node_id": "6da2bf41-67d7-5724-a998-25951dae3025",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 77",
+      "span_start_char": 45430,
+      "span_end_char": 45706
+    },
+    {
+      "node_id": "9949d25a-e5da-53f4-bba2-ec9293b06a0f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 78",
+      "span_start_char": 45765,
+      "span_end_char": 46421
+    },
+    {
+      "node_id": "335e7060-3ea9-595e-92f9-e6c9e8df1952",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 79",
+      "span_start_char": 46421,
+      "span_end_char": 46973
+    },
+    {
+      "node_id": "f6d6422a-d1af-5416-a10f-de1c1c110fa5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 80",
+      "span_start_char": 46973,
+      "span_end_char": 47311
+    },
+    {
+      "node_id": "067fb30a-0788-5f72-89e8-a46505db9fb1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 81",
+      "span_start_char": 47311,
+      "span_end_char": 47909
+    },
+    {
+      "node_id": "22a38c15-142e-5462-89bf-234e03e64e86",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 82",
+      "span_start_char": 47909,
+      "span_end_char": 48643
+    },
+    {
+      "node_id": "48454d64-c66f-5c69-bf8e-52b2b7942729",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 83",
+      "span_start_char": 48643,
+      "span_end_char": 49040
+    },
+    {
+      "node_id": "260f616b-aa7a-5ec6-a702-7ee4cb1f75d9",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 84",
+      "span_start_char": 49040,
+      "span_end_char": 49359
+    },
+    {
+      "node_id": "12517df9-1cfb-5104-bd18-e422f4d14877",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 86",
+      "span_start_char": 50044,
+      "span_end_char": 50451
+    },
+    {
+      "node_id": "632802f9-d826-510e-8ad7-0a5be51436bb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 87",
+      "span_start_char": 50451,
+      "span_end_char": 50652
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f8e57554-e2d8-5c67-832a-86f2deb81ef3",
+      "canonical_name": "trong trường hợp thông tin, tài liệu không đầy đủ, phương tiện không bảo đảm để hoàn thành v",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f636df54-f335-55ea-a427-4a4d94ddf48d",
+      "canonical_name": "Trừ trường hợp có thoả thuận khác, bên cung ứng dịch vụ có các nghĩa vụ sau đây",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "44e879d4-fe82-5815-ba7e-e1b61ff714a8",
+      "canonical_name": "có nghĩa vụ hoàn thành dịch vụ của mình cho đến khi các điều kiện đó được đáp ứng",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a3b7ccf2-cc69-5d6a-b0a7-802d6a98afaf",
+      "canonical_name": "Trừ trường hợp có thoả thuận khác, khách hàng phải chịu những chi phí hợp lý cho việc thực",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "9949d25a-e5da-53f4-bba2-ec9293b06a0f",
+      "node_label": "Điều 78",
+      "chunk_id": "6e971bd3-2524-5907-a3f9-2a7820f4f266",
+      "evidence_start": 46183,
+      "evidence_end": 46275,
+      "evidence_text": "trong trường hợp thông tin, tài liệu không đầy đủ, phương tiện không bảo đảm để hoàn thành v",
+      "evidence_sha256": "327d6709a8d9bb25be5e7f33c0ca950cee2e30348558005411e856c8ecead947"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "22a38c15-142e-5462-89bf-234e03e64e86",
+      "node_label": "Điều 82",
+      "chunk_id": "f4df4bbe-5107-589c-9540-55c288f1f027",
+      "evidence_start": 48560,
+      "evidence_end": 48641,
+      "evidence_text": "có nghĩa vụ hoàn thành dịch vụ của mình cho đến khi các điều kiện đó được đáp ứng",
+      "evidence_sha256": "87a0c58e617490b66dc210e4e551d119d7e9977fb1a2aabe2088df4e30e9a833"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "48454d64-c66f-5c69-bf8e-52b2b7942729",
+      "node_label": "Điều 83",
+      "chunk_id": "f59ed825-e09a-53ff-af90-ed923a9e8f77",
+      "evidence_start": 48911,
+      "evidence_end": 49001,
+      "evidence_text": "Trừ trường hợp có thoả thuận khác, khách hàng phải chịu những chi phí hợp lý cho việc thực",
+      "evidence_sha256": "d52704ff97646a62a5bda752361a6ceb7ac003abaa2c597ba5d140327a8da9f3"
+    }
+  ],
+  "source_topic_name": "dịch vụ · trong trường hợp thông tin, tài liệu không đầy đủ, phương tiện không bảo đảm để hoàn thành v",
+  "topic_keywords": [
+    "Thời hạn hoàn thành dịch vụ",
+    "dịch vụ · trong trường hợp thông tin, tài liệu không đầy đủ, phương tiện không bảo đảm để hoàn thành v",
+    "trong trường hợp thông tin, tài liệu không đầy đủ, phương tiện không bảo đảm để hoàn thành v",
+    "Trừ trường hợp có thoả thuận khác, bên cung ứng dịch vụ có các nghĩa vụ sau đây",
+    "có nghĩa vụ hoàn thành dịch vụ của mình cho đến khi các điều kiện đó được đáp ứng",
+    "Trừ trường hợp có thoả thuận khác, khách hàng phải chịu những chi phí hợp lý cho việc thực"
+  ]
+}

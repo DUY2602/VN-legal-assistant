@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_287",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Cấp chứng thư số sau khi chứng thư số cũ hết hạn hoặc chứng thư số bị thu hồi",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cấp chứng thư số sau khi chứng thư số cũ hết hạn hoặc chứng thư số bị thu hồi; văn bản nguồn: 130/2018/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "6f59e112-d703-5e49-b5e3-d625b3c4ea24",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 57",
+      "span_start_char": 63771,
+      "span_end_char": 64042
+    },
+    {
+      "node_id": "27781b0a-c3dc-5db6-9e56-64b576842124",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 63",
+      "span_start_char": 70397,
+      "span_end_char": 70667
+    },
+    {
+      "node_id": "4a7086fb-ef5c-51e0-8bc4-1fef8f2f4766",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 65",
+      "span_start_char": 72856,
+      "span_end_char": 73331
+    },
+    {
+      "node_id": "650b3096-cd2a-5629-8141-f8eaaccd35ca",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 72",
+      "span_start_char": 80927,
+      "span_end_char": 81251
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "6f59e112-d703-5e49-b5e3-d625b3c4ea24",
+      "node_label": "Điều 57",
+      "chunk_id": "6f59e112-d703-5e49-b5e3-d625b3c4ea24",
+      "evidence_start": 63771,
+      "evidence_end": 63991,
+      "evidence_text": "Điều 57. Sử dụng dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ\nCác loại hình giao dịch điện tử của cơ quan Đảng, Nhà nước nếu áp dụng chữ ký số thì sử dụng dịch vụ chứng thực chữ ký số do tổ chức cung cấp dịch vụ ch",
+      "evidence_sha256": "1b31abd77d80c690d0e151794b7485de437e0df61ef0910a8f97be6bf7d0b028"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "27781b0a-c3dc-5db6-9e56-64b576842124",
+      "node_label": "Điều 63",
+      "chunk_id": "27781b0a-c3dc-5db6-9e56-64b576842124",
+      "evidence_start": 70397,
+      "evidence_end": 70617,
+      "evidence_text": "Điều 63. Điều kiện gia hạn chứng thư số\n1. Chứng thư số chỉ được đề nghị gia hạn 01 lần và phải đảm bảo còn thời hạn sử dụng ít nhất 60 ngày.\n2. Cơ quan, tổ chức, cá nhân phải có văn bản đề nghị, được cơ quan quản lý trự",
+      "evidence_sha256": "1e441cbc989de89fcbb5b5ab82be655edf145874137c4f3e19349d8b780a76c9"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "4a7086fb-ef5c-51e0-8bc4-1fef8f2f4766",
+      "node_label": "Điều 65",
+      "chunk_id": "4a7086fb-ef5c-51e0-8bc4-1fef8f2f4766",
+      "evidence_start": 72856,
+      "evidence_end": 73076,
+      "evidence_text": "Điều 65. Điều kiện thay đổi nội dung thông tin của chứng thư số\n1. Chứng thư số yêu cầu thay đổi nội dung thông tin phải đảm bảo còn thời hạn sử dụng ít nhất 60 ngày và thời hạn của chứng thư số sau khi được thay đổi nội",
+      "evidence_sha256": "fac1c757bda63f05aeee5a27d714a28df3031ce1cde0dc903e01432fa24140e3"
+    }
+  ],
+  "source_topic_name": "chứng thư số · Điều 57",
+  "topic_keywords": [
+    "Cấp chứng thư số sau khi chứng thư số cũ hết hạn hoặc chứng thư số bị thu hồi",
+    "chứng thư số · Điều 57"
+  ]
+}

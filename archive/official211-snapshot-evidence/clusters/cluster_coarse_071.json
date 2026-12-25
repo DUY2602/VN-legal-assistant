@@ -1,0 +1,192 @@
+{
+  "cluster_id": "cluster_coarse_071",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kháng cáo và trong thời hạn 05 ngày làm việc, kể từ ngày",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: kháng cáo; trong thời hạn 05 ngày làm việc, kể từ ngày. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 12,
+  "member_articles": [
+    {
+      "node_id": "85d0d5f4-6333-5eba-b7ec-dc3806e3c817",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 270",
+      "span_start_char": 259756,
+      "span_end_char": 259968
+    },
+    {
+      "node_id": "9989502d-568b-53a8-bcd6-1062faa1bc5a",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 271",
+      "span_start_char": 259968,
+      "span_end_char": 260309
+    },
+    {
+      "node_id": "603fb888-d640-51be-86ce-56b0d16560e2",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 273",
+      "span_start_char": 264480,
+      "span_end_char": 265601
+    },
+    {
+      "node_id": "5992604e-753d-5e08-81c1-720256f53c77",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 275",
+      "span_start_char": 266462,
+      "span_end_char": 267796
+    },
+    {
+      "node_id": "78a90936-edf9-57ab-8deb-aa058345451d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 277",
+      "span_start_char": 269050,
+      "span_end_char": 269586
+    },
+    {
+      "node_id": "5f6bec61-c6ec-57b5-a155-6181d736aa94",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 278",
+      "span_start_char": 269586,
+      "span_end_char": 269905
+    },
+    {
+      "node_id": "ec838190-1adf-5660-9ea6-ff03e0900813",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 279",
+      "span_start_char": 269905,
+      "span_end_char": 270862
+    },
+    {
+      "node_id": "d44b8e23-fafc-524b-a432-0472b23b47e1",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 280",
+      "span_start_char": 270862,
+      "span_end_char": 271686
+    },
+    {
+      "node_id": "ff2b2c73-f84c-5ef2-9532-fe5392c0e7cc",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 281",
+      "span_start_char": 271686,
+      "span_end_char": 272030
+    },
+    {
+      "node_id": "ab935af0-ab61-57b1-a539-3cfa7e53580f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 282",
+      "span_start_char": 272030,
+      "span_end_char": 272553
+    },
+    {
+      "node_id": "031b69a1-12a1-5221-a4e3-83d385601a06",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 283",
+      "span_start_char": 272553,
+      "span_end_char": 272936
+    },
+    {
+      "node_id": "f0921f26-f3bb-5040-b21d-696440b17a11",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 284",
+      "span_start_char": 272936,
+      "span_end_char": 274593
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "abaf6f8f-f4a9-5300-87f0-3516827857fa",
+      "canonical_name": "Trong thời hạn 10 ngày, kể từ ngày nhận được đơn kháng cáo quá",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1a372a38-3e8a-5ffe-83f5-51ff0b214889",
+      "canonical_name": "có quyền gửi văn bản nêu ý kiến của mình về nội dung kháng cáo cho Tòa án cấp phúc t",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b9161a7f-01ac-5653-b73c-540fd0ee0db4",
+      "canonical_name": "có quyền gửi văn bản nêu ý kiến của mình về nội dung kháng nghị cho Tòa án cấp phúc",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "16d017e5-711d-5105-bb97-669330159a31",
+      "canonical_name": "trừ trường hợp pháp luật quy định cho thi hành ngay",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1d40d385-bddd-5f9c-97b9-e2850a98ed95",
+      "canonical_name": "trong thời hạn 05 ngày làm việc, kể từ ngày",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "61e742b6-8b87-58e0-8d8a-806342c9fc76",
+      "canonical_name": "không được vượt quá phạm vi kháng cáo, kháng nghị ban đầu, nếu thời hạn kháng cáo",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "f0921f26-f3bb-5040-b21d-696440b17a11",
+      "node_label": "Điều 284",
+      "chunk_id": "083827d6-e72c-5b08-9ccb-8ac8857199ff",
+      "evidence_start": 273033,
+      "evidence_end": 273059,
+      "evidence_text": "theo quy định tại Điều 273",
+      "evidence_sha256": "d2339f87674d45d6f9cdc6e39efb214cc77be27771520fc6a2b2b969660de77d"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "5992604e-753d-5e08-81c1-720256f53c77",
+      "node_label": "Điều 275",
+      "chunk_id": "ea803f4a-c4d9-5b4f-bcfd-04419327e9fe",
+      "evidence_start": 266545,
+      "evidence_end": 266566,
+      "evidence_text": "quy định tại Điều 273",
+      "evidence_sha256": "583c547f9b676e82c99660c60c56cf91e2a3ba00aacd228a8cd6d78e2d9f872e"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "78a90936-edf9-57ab-8deb-aa058345451d",
+      "node_label": "Điều 277",
+      "chunk_id": "2fc818be-22ac-57f9-a403-8a669d92f5e1",
+      "evidence_start": 269445,
+      "evidence_end": 269529,
+      "evidence_text": "có quyền gửi văn bản nêu ý kiến của mình về nội dung kháng cáo cho Tòa án cấp phúc t",
+      "evidence_sha256": "8bd0694334aebf7d5aaf1f6147103c92f560fed5c139b286c94c412db264ea32"
+    }
+  ],
+  "source_topic_name": "kháng cáo · trong thời hạn 05 ngày làm việc, kể từ ngày",
+  "topic_keywords": [
+    "Kháng cáo và trong thời hạn 05 ngày làm việc, kể từ ngày",
+    "kháng cáo · trong thời hạn 05 ngày làm việc, kể từ ngày",
+    "Trong thời hạn 10 ngày, kể từ ngày nhận được đơn kháng cáo quá",
+    "có quyền gửi văn bản nêu ý kiến của mình về nội dung kháng cáo cho Tòa án cấp phúc t",
+    "có quyền gửi văn bản nêu ý kiến của mình về nội dung kháng nghị cho Tòa án cấp phúc",
+    "trừ trường hợp pháp luật quy định cho thi hành ngay",
+    "trong thời hạn 05 ngày làm việc, kể từ ngày",
+    "không được vượt quá phạm vi kháng cáo, kháng nghị ban đầu, nếu thời hạn kháng cáo"
+  ]
+}

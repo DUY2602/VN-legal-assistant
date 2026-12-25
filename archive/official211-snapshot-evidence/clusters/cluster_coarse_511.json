@@ -1,0 +1,66 @@
+{
+  "cluster_id": "cluster_coarse_511",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+  "naming_reason": "Rút từ tên văn bản nguồn: Hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức… (37/2009/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9cf7db9a-4ff0-5e04-8bc5-96d12943163c",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1432,
+      "span_end_char": 1736
+    },
+    {
+      "node_id": "21256f36-9eee-54e4-b152-2656b3abe20b",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 1432,
+      "span_end_char": 17342
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "e368afe4-fcbd-5503-98c5-45af3270abef",
+      "canonical_name": "có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "node_id": "21256f36-9eee-54e4-b152-2656b3abe20b",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "02899545-44ce-5a88-811e-a3a4c6a56489",
+      "evidence_start": 15941,
+      "evidence_end": 16031,
+      "evidence_text": "có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
+      "evidence_sha256": "a6d2ca631faf4fcc83fc20b7a617e74623f19036b073ae1f2234874932c44499"
+    },
+    {
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "node_id": "9cf7db9a-4ff0-5e04-8bc5-96d12943163c",
+      "node_label": "Điều 2",
+      "chunk_id": "9cf7db9a-4ff0-5e04-8bc5-96d12943163c",
+      "evidence_start": 1432,
+      "evidence_end": 1652,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng; cơ quan, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng; tổ chức cung cấp dịch vụ chứng thực chữ ",
+      "evidence_sha256": "4ae01d87fd713127972b2300090a1a97ae5cd643b47bfe1b35dfa3933a0d8499"
+    }
+  ],
+  "source_topic_name": "tượng áp dụng · có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
+  "topic_keywords": [
+    "Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+    "tượng áp dụng · có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá",
+    "có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận cá"
+  ]
+}

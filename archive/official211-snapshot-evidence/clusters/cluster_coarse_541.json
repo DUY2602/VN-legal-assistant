@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_541",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xử phạt vi phạm trong khoa học, công nghệ và chuyển giao công nghệ (20/2015/TT-BKHCN, Điều 1, 12)",
+  "naming_reason": "Tên rút từ phạm vi điều chỉnh của văn bản thành viên về xử phạt và chuyển giao công nghệ. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 20/2015/TT-BKHCN, Điều 1, 12. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "df2d41e1-0f5e-5f4c-9823-f420e2d137cb",
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1657,
+      "span_end_char": 2051
+    },
+    {
+      "node_id": "ce2c1885-3f0b-5390-837f-657416e2e63e",
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "label": "Điều 12",
+      "span_start_char": 18810,
+      "span_end_char": 19094
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "node_id": "df2d41e1-0f5e-5f4c-9823-f420e2d137cb",
+      "node_label": "Điều 1",
+      "chunk_id": "df2d41e1-0f5e-5f4c-9823-f420e2d137cb",
+      "evidence_start": 1657,
+      "evidence_end": 1877,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định chi tiết và hướng dẫn thi hành Nghị định số 93/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 64/2013/NĐ-CP ngày 27 tháng",
+      "evidence_sha256": "ba40ff6abd4593777a6569a11cd1f788ed168ef35211bb4c90bf58381341de51"
+    },
+    {
+      "vbpl_id": "92839",
+      "so_ky_hieu": "20/2015/TT-BKHCN",
+      "node_id": "ce2c1885-3f0b-5390-837f-657416e2e63e",
+      "node_label": "Điều 12",
+      "chunk_id": "ce2c1885-3f0b-5390-837f-657416e2e63e",
+      "evidence_start": 18810,
+      "evidence_end": 19030,
+      "evidence_text": "Điều 12. Hiệu lực thi hành\n1. Thông tư này có hiệu lực thi hành từ ngày 20 tháng 12 năm 2015.\n2. Quá trình thực hiện, các văn bản quy phạm pháp luật được dẫn chiếu để áp dụng tại Thông tư này được sửa đổi, bổ sung, thay ",
+      "evidence_sha256": "8add55db69e66e8c9dd30289279b3103ad1d5fb83d86d8ac40e692cd3e1a8567"
+    }
+  ],
+  "source_topic_name": "Thông tư số 20/2015/TT-BKHCN Quy định chi tiết và hướng dẫn thi hành Nghị định số 93/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 64/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương I · Điều 1",
+  "topic_keywords": [
+    "Xử phạt vi phạm trong khoa học, công nghệ và chuyển giao công nghệ (20/2015/TT-BKHCN, Điều 1, 12)",
+    "Thông tư số 20/2015/TT-BKHCN Quy định chi tiết và hướng dẫn thi hành Nghị định số 93/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 64/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ — Chương I · Điều 1"
+  ]
+}

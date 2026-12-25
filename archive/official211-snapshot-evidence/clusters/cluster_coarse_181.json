@@ -1,0 +1,145 @@
+{
+  "cluster_id": "cluster_coarse_181",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về sở hữu trí tuệ",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 100/2026/NĐ-CP; thành viên gồm Điều 1 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 100/2026/NĐ-CP, Điều 1, 2, 6, 18. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "6a16fc65-b384-58b6-9178-b0547b8f5ddf",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 1391,
+      "span_end_char": 3492
+    },
+    {
+      "node_id": "606ac7f1-61f9-5311-98ff-3ab64594c2ff",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 3492,
+      "span_end_char": 3818
+    },
+    {
+      "node_id": "3322dbd4-ab7e-5c09-bc7a-cf87727e1640",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 8612,
+      "span_end_char": 9534
+    },
+    {
+      "node_id": "1de54086-ff97-552d-854f-73d3cea3b4c8",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 33808,
+      "span_end_char": 35125
+    },
+    {
+      "node_id": "4e28d46e-da63-572a-b699-8b7662d89544",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 112790,
+      "span_end_char": 114841
+    },
+    {
+      "node_id": "1bd0929e-4178-534c-96bb-126c9fa87b22",
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "label": "Điều 45",
+      "span_start_char": 149382,
+      "span_end_char": 152190
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 19
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "baafcddc-2f0b-5472-9b0c-f745750ad3c2",
+      "canonical_name": "chỉ dẫn địa lý",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "6a16fc65-b384-58b6-9178-b0547b8f5ddf",
+      "node_label": "Điều 1",
+      "chunk_id": "27c6a451-9a2f-5592-b789-f65951b14f1c",
+      "evidence_start": 185,
+      "evidence_end": 244,
+      "evidence_text": "Sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP",
+      "evidence_sha256": "97f32379e2e1a52f7275130fc3f341ef7742e4e8fe99d7f73204f54d0b3ba222"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "3322dbd4-ab7e-5c09-bc7a-cf87727e1640",
+      "node_label": "Điều 6",
+      "chunk_id": "028424a7-1846-5fbd-a76c-8ba6152d7b5a",
+      "evidence_start": 8664,
+      "evidence_end": 8688,
+      "evidence_text": "Sửa đổi, bổ sung khoản 5",
+      "evidence_sha256": "d323b2b7f0b5d2ca28eb2034b85ec284dc2fe9e5c96aa6c9402120901d01495b"
+    },
+    {
+      "vbpl_id": "77f6ec20-b243-11f1-92d7-a3066cdef145",
+      "so_ky_hieu": "100/2026/NĐ-CP",
+      "node_id": "4e28d46e-da63-572a-b699-8b7662d89544",
+      "node_label": "Điều 37",
+      "chunk_id": "81144f02-1312-5098-8a28-e3f21f4d793f",
+      "evidence_start": 112799,
+      "evidence_end": 112823,
+      "evidence_text": "Sửa đổi, bổ sung Điều 97",
+      "evidence_sha256": "55bbb1cba59acfa2bf1c7a0224fdef2db49124c83d26c0f5387db515c8dc44af"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "bổ sung · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Sửa đổi quy định về sở hữu trí tuệ",
+    "bổ sung · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "CHÍNH PHỦ",
+    "nhãn hiệu",
+    "chỉ dẫn địa lý",
+    "sáng chế",
+    "Bộ Khoa học và Công nghệ"
+  ]
+}

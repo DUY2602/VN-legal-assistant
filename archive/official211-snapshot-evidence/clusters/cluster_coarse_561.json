@@ -1,0 +1,74 @@
+{
+  "cluster_id": "cluster_coarse_561",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Tổ chức cá và bồi thường thiệt hại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: tổ chức cá; bồi thường thiệt hại. Văn bản nguồn: 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c5574f85-1a12-5970-8f9b-8192f6105480",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 47",
+      "span_start_char": 59779,
+      "span_end_char": 60960
+    },
+    {
+      "node_id": "6a2ae774-f7ed-599a-a4ae-66193eda5fa6",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 50",
+      "span_start_char": 62762,
+      "span_end_char": 63834
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "a7940ffa-43d4-570f-a3d2-415581c0e089",
+      "canonical_name": "có trách nhiệm hướng dẫn công nghệ nuôi trồng, bảo quản, chế biến cho người sử dụng và phả",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "6a2ae774-f7ed-599a-a4ae-66193eda5fa6",
+      "node_label": "Điều 50",
+      "chunk_id": "06f2b8eb-c146-5300-9ffc-3c8dc69d6061",
+      "evidence_start": 63674,
+      "evidence_end": 63694,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "c5574f85-1a12-5970-8f9b-8192f6105480",
+      "node_label": "Điều 47",
+      "chunk_id": "9ac5025a-58fa-5f07-9a23-4d8d1126e416",
+      "evidence_start": 60090,
+      "evidence_end": 60110,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "tổ chức cá · bồi thường thiệt hại",
+  "topic_keywords": [
+    "Tổ chức cá và bồi thường thiệt hại",
+    "tổ chức cá · bồi thường thiệt hại",
+    "bồi thường thiệt hại",
+    "có trách nhiệm hướng dẫn công nghệ nuôi trồng, bảo quản, chế biến cho người sử dụng và phả"
+  ]
+}

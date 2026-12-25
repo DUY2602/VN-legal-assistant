@@ -1,0 +1,56 @@
+{
+  "id": "26117",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "26117",
+    "Số ký hiệu": "36/2005/QH11",
+    "Tên văn bản": "Luật Thương mại số 36/2005/QH11",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/26117",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/26117/20261210T124933+0700/26117.html",
+      "format": "html",
+      "size_bytes": 669297,
+      "page_count": null,
+      "sha256": "0d5b8a9aceff76f6f35297548dfec5b5e34d0b7b687e2e315be73a0314c0392a"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:39+07:00",
+  "extracted_at": "2026-12-10T12:49:39+07:00",
+  "reviewed_at": "2026-12-10T12:49:39+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "3d60e337345ec927132946b54100c3e623a2044479e3b3904d957ee26e3bdff8",
+  "normalized_sha256": "a4caaa505827bb3f552ab28aefb414ed7859b3d3cbe90412e51fc7b6c11f690e",
+  "extracted_char_count": 177457,
+  "normalized_char_count": 175989,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 9,
+    "num_articles_main": 324,
+    "first_article": "1",
+    "last_article": "324",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 727,
+    "num_points": 174,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

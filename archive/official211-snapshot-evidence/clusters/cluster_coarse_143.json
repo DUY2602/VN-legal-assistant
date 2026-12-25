@@ -1,0 +1,131 @@
+{
+  "cluster_id": "cluster_coarse_143",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Suy đoán về tình trạng và quyền của người chiếm hữu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Suy đoán về tình trạng và quyền của người chiếm hữu; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "bc5359ef-7376-556f-84c0-7a009b70e9d6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 179",
+      "span_start_char": 110305,
+      "span_end_char": 110739
+    },
+    {
+      "node_id": "f74a0257-3c22-5690-bfa4-15483f9d8083",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 180",
+      "span_start_char": 110739,
+      "span_end_char": 110894
+    },
+    {
+      "node_id": "13075be5-888f-5973-86c8-58b13a27d699",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 181",
+      "span_start_char": 110894,
+      "span_end_char": 111070
+    },
+    {
+      "node_id": "ad373808-2011-51a2-becf-0f09d290961b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 182",
+      "span_start_char": 111070,
+      "span_end_char": 111592
+    },
+    {
+      "node_id": "20bdcf36-88f0-589d-a775-a4c887235bf0",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 183",
+      "span_start_char": 111592,
+      "span_end_char": 112005
+    },
+    {
+      "node_id": "2462fcd1-7897-54ea-ba83-1dd91027bffe",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 184",
+      "span_start_char": 112005,
+      "span_end_char": 112584
+    },
+    {
+      "node_id": "f3fccadd-09a6-53eb-a1fe-696f79872c95",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 185",
+      "span_start_char": 112584,
+      "span_end_char": 112981
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "6c6d4f67-5348-5452-9c8d-6f7c034418aa",
+      "canonical_name": "không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu đ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "bf1f079c-4a0b-5ca9-8f52-7663335d4d1a",
+      "canonical_name": "trừ trường hợp quy định tại các điều 228, 229, 230, 231, 232, 233 và 236 của Bộ luật này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "39cf1571-4215-52cf-a251-0b19c06c5071",
+      "canonical_name": "có quyền đối với tài sản",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "bc5359ef-7376-556f-84c0-7a009b70e9d6",
+      "node_label": "Điều 179",
+      "chunk_id": "765b9d53-0e63-5d2b-bf5f-5ae9a1c502fe",
+      "evidence_start": 110335,
+      "evidence_end": 110460,
+      "evidence_text": "1. Chiếm hữu là việc chủ thể nắm giữ, chi phối tài sản một cách trực tiếp hoặc gián tiếp như chủ thể có quyền đối với tài sản",
+      "evidence_sha256": "4f358fed09018d8dac7d19e0d9e93b04d7393390177ab3ecfee2c9c2a998f8ab"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "ad373808-2011-51a2-becf-0f09d290961b",
+      "node_label": "Điều 182",
+      "chunk_id": "135c3730-7258-5883-9529-e5e03344eb47",
+      "evidence_start": 111553,
+      "evidence_end": 111574,
+      "evidence_text": "quy định tại Điều 184",
+      "evidence_sha256": "252dfb0c5f5c1c80f365642d9d0add2b7d6d6d3aff84ad58a8c43e4a15bd6b0e"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "20bdcf36-88f0-589d-a775-a4c887235bf0",
+      "node_label": "Điều 183",
+      "chunk_id": "0c72e2f7-b6d8-5255-8210-5599f0be26be",
+      "evidence_start": 111966,
+      "evidence_end": 111987,
+      "evidence_text": "quy định tại Điều 184",
+      "evidence_sha256": "252dfb0c5f5c1c80f365642d9d0add2b7d6d6d3aff84ad58a8c43e4a15bd6b0e"
+    }
+  ],
+  "source_topic_name": "chiếm hữu · không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu đ",
+  "topic_keywords": [
+    "Suy đoán về tình trạng và quyền của người chiếm hữu",
+    "chiếm hữu · không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu đ",
+    "không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu đ",
+    "trừ trường hợp quy định tại các điều 228, 229, 230, 231, 232, 233 và 236 của Bộ luật này",
+    "có quyền đối với tài sản"
+  ]
+}

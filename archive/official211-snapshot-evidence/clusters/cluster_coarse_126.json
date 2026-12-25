@@ -1,0 +1,132 @@
+{
+  "cluster_id": "cluster_coarse_126",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Công nhận bản án, quyết định dân sự của tòa án nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bản án, quyết định dân sự của Tòa án nước ngoài, quyết định của cơ quan khác có thẩm quyền của nước ngoài đương nhiên được công nhận tại Việt Nam; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "f1c6c138-6119-5084-8ea7-01590005b1fb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 423",
+      "span_start_char": 396320,
+      "span_end_char": 397552
+    },
+    {
+      "node_id": "192ae027-b773-5a4f-bf3b-c1bde6ce1cf3",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 424",
+      "span_start_char": 397552,
+      "span_end_char": 398490
+    },
+    {
+      "node_id": "d277f6c7-84ca-5938-b34d-3720d8c7f38e",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 426",
+      "span_start_char": 399565,
+      "span_end_char": 399989
+    },
+    {
+      "node_id": "c60e88ee-7852-5b0b-95bb-43d3d73ca3fa",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 427",
+      "span_start_char": 399989,
+      "span_end_char": 401194
+    },
+    {
+      "node_id": "f1b39648-1ade-5b7f-81c8-3d695511efa6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 428",
+      "span_start_char": 401194,
+      "span_end_char": 401761
+    },
+    {
+      "node_id": "e0bf7a23-ab20-5e37-997b-cc677b461204",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 429",
+      "span_start_char": 401761,
+      "span_end_char": 402206
+    },
+    {
+      "node_id": "6ad728ae-f138-52a2-9f32-292b489b0c6e",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 430",
+      "span_start_char": 402206,
+      "span_end_char": 402818
+    },
+    {
+      "node_id": "c3cfac70-e2a2-5373-a970-f7d00a244806",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 431",
+      "span_start_char": 402818,
+      "span_end_char": 403600
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "06c1dd29-f5af-5ef3-9667-0bc047680ffd",
+      "canonical_name": "trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4ceec004-3517-572c-ad8f-6e76f67e1b83",
+      "canonical_name": "không được Tòa án Việt Nam công nhận thì không có hiệu lực pháp luật tại Việt Nam",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "c60e88ee-7852-5b0b-95bb-43d3d73ca3fa",
+      "node_label": "Điều 427",
+      "chunk_id": "e87f3d3d-5db5-570f-962a-8ebdb9175e61",
+      "evidence_start": 400636,
+      "evidence_end": 400657,
+      "evidence_text": "quy định tại Điều 431",
+      "evidence_sha256": "a687ca1a263d97eb3560db71210be529dc221ee5bd1ca2871e7cef6fa46716ab"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "f1c6c138-6119-5084-8ea7-01590005b1fb",
+      "node_label": "Điều 423",
+      "chunk_id": "f1c6c138-6119-5084-8ea7-01590005b1fb",
+      "evidence_start": 396320,
+      "evidence_end": 396540,
+      "evidence_text": "Điều 423. Bản án, quyết định dân sự của Tòa án nước ngoài được công nhận và cho thi hành tại Việt Nam\n1. Bản án, quyết định dân sự của Tòa án nước ngoài sau đây được xem xét công nhận và cho thi hành tại Việt Nam:\na) Bản",
+      "evidence_sha256": "f427d6c45f9861953f0bb400c6f0ff2b7890010b3631fb93a4e56c9fe947c043"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "192ae027-b773-5a4f-bf3b-c1bde6ce1cf3",
+      "node_label": "Điều 424",
+      "chunk_id": "192ae027-b773-5a4f-bf3b-c1bde6ce1cf3",
+      "evidence_start": 397552,
+      "evidence_end": 397772,
+      "evidence_text": "Điều 424. Phán quyết của Trọng tài nước ngoài được công nhận và cho thi hành tại Việt Nam\n1. Phán quyết của Trọng tài nước ngoài sau đây được xem xét công nhận và cho thi hành tại Việt Nam:\na) Phán quyết của Trọng tài nư",
+      "evidence_sha256": "1008abe67151ea5ac4d826e5d11a2093fd085e14aa7057d5ff132f7b6609f467"
+    }
+  ],
+  "source_topic_name": "công nhận · trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
+  "topic_keywords": [
+    "Công nhận bản án, quyết định dân sự của tòa án nước ngoài",
+    "công nhận · trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
+    "trừ trường hợp đương nhiên được công nhận quy định tại Điều 431 của Bộ luật này",
+    "không được Tòa án Việt Nam công nhận thì không có hiệu lực pháp luật tại Việt Nam"
+  ]
+}

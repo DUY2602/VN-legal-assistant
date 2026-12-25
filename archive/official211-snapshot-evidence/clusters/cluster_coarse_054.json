@@ -1,0 +1,236 @@
+{
+  "cluster_id": "cluster_coarse_054",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sửa đổi quy định về sản xuất, kinh doanh rượu",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; 186/2026/NĐ-CP; đối chiếu tiêu đề thành viên: Bãi bỏ, sửa đổi, bổ sung một số điều của Thông tư số 60/2014/TT-BCT ngày 27 tháng 12 năm 2014 của Bộ trưởng Bộ Công Thương quy định chi tiết một số Điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 2, 3, 4. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+    "1. Bản quyền / SHTT / phần mềm"
+  ],
+  "member_count": 17,
+  "member_articles": [
+    {
+      "node_id": "d51c5690-802a-58bd-8672-566ff30a4a3c",
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 2696,
+      "span_end_char": 5239
+    },
+    {
+      "node_id": "ca463ac4-3430-5f65-88b1-6ece7d5ed959",
+      "vbpl_id": "179725",
+      "so_ky_hieu": "42/2025/TT-BCT",
+      "label": "Điều 1",
+      "span_start_char": 1139,
+      "span_end_char": 1589
+    },
+    {
+      "node_id": "88417d23-6655-5c49-a43a-e2c78e7b9c5f",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 7",
+      "span_start_char": 4155,
+      "span_end_char": 4644
+    },
+    {
+      "node_id": "6dac33bc-bc78-5acd-b87c-4cc3e7c7b2f0",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 2",
+      "span_start_char": 1627,
+      "span_end_char": 3406
+    },
+    {
+      "node_id": "500a9174-db19-55e1-900e-a214e32b96d0",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 4",
+      "span_start_char": 5097,
+      "span_end_char": 5658
+    },
+    {
+      "node_id": "217c73d6-a1dc-5aff-b56e-a09deaef33c5",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 5",
+      "span_start_char": 5658,
+      "span_end_char": 6463
+    },
+    {
+      "node_id": "a8764796-8742-51fe-926e-f752044c2c2b",
+      "vbpl_id": "16019",
+      "so_ky_hieu": "59/2006/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 9290
+    },
+    {
+      "node_id": "dcd4f9ed-1877-5428-9d8b-5feee231eaf8",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 20484
+    },
+    {
+      "node_id": "7f314f82-982e-5b1d-b6ab-3ab030de55b7",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 234",
+      "span_start_char": 126296,
+      "span_end_char": 126550
+    },
+    {
+      "node_id": "ddf37841-63a8-55dc-920b-e16754b9441e",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 38",
+      "span_start_char": 64223,
+      "span_end_char": 64987
+    },
+    {
+      "node_id": "8c666d35-9a75-57c8-a7ff-be1f7f7d62bf",
+      "vbpl_id": "5aff0330-688f-11f1-8729-87811117236f",
+      "so_ky_hieu": "41/VBHN-BCT",
+      "label": "Điều 1",
+      "span_start_char": 2950,
+      "span_end_char": 3472
+    },
+    {
+      "node_id": "42a049e7-1da3-510b-a08f-abe9145d5eaf",
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "label": "Điều 7",
+      "span_start_char": 9811,
+      "span_end_char": 10637
+    },
+    {
+      "node_id": "edf371a5-6562-5ce3-b6ac-7e036ea3c82b",
+      "vbpl_id": "152615",
+      "so_ky_hieu": "01/2022/TT-BCT",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 1554
+    },
+    {
+      "node_id": "a180fbaf-918e-5e47-b56f-e57719c46078",
+      "vbpl_id": "142362",
+      "so_ky_hieu": "20/VBHN-BCT",
+      "label": "Điều 1",
+      "span_start_char": 2216,
+      "span_end_char": 3093
+    },
+    {
+      "node_id": "5fe43bd6-f0ea-58a4-ab9a-0be0f42355de",
+      "vbpl_id": "105747",
+      "so_ky_hieu": "59/2015/TT-BCT",
+      "label": "Điều 1",
+      "span_start_char": 725,
+      "span_end_char": 1501
+    },
+    {
+      "node_id": "d856342e-2eed-5307-866b-5e4a4654d038",
+      "vbpl_id": "92668",
+      "so_ky_hieu": "31/2015/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1392,
+      "span_end_char": 2145
+    },
+    {
+      "node_id": "1456c9c7-4468-5d3a-8c18-757588dcdaeb",
+      "vbpl_id": "44378",
+      "so_ky_hieu": "47/2014/TT-BCT",
+      "label": "Điều 1",
+      "span_start_char": 764,
+      "span_end_char": 1641
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 40
+    },
+    {
+      "entity_id": "cde79046-20d4-511a-8260-9d414c659db2",
+      "canonical_name": "Bộ Công Thương",
+      "entity_type": "authority",
+      "count_in_cluster": 28
+    },
+    {
+      "entity_id": "471f1da6-ce9a-5ef5-9ce5-b8754a665cb6",
+      "canonical_name": "thương nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "dcd4f9ed-1877-5428-9d8b-5feee231eaf8",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "369e32bd-5a4b-5178-bb8f-b652089bf4ed",
+      "evidence_start": 135,
+      "evidence_end": 181,
+      "evidence_text": "Quy định chi tiết luật thương mại về hoạt động",
+      "evidence_sha256": "6bd078df267c2771cb61c6a8787e4877cc3e123d6e66591722bb0e544349110b"
+    },
+    {
+      "vbpl_id": "179725",
+      "so_ky_hieu": "42/2025/TT-BCT",
+      "node_id": "ca463ac4-3430-5f65-88b1-6ece7d5ed959",
+      "node_label": "Điều 1",
+      "chunk_id": "7d35061a-5c99-535b-95f3-c3ab05eb2870",
+      "evidence_start": 243,
+      "evidence_end": 298,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025",
+      "evidence_sha256": "d25b4f3ce8a1e9e6889b0bbfb71b6b35c29916adf87e495c289a9df79eba510f"
+    },
+    {
+      "vbpl_id": "fbd2b880-b243-11f1-a157-8d1a07230100",
+      "so_ky_hieu": "186/2026/NĐ-CP",
+      "node_id": "d51c5690-802a-58bd-8672-566ff30a4a3c",
+      "node_label": "Điều 3",
+      "chunk_id": "54cc6157-fc05-51b6-aa7d-9a19472c07c4",
+      "evidence_start": 2704,
+      "evidence_end": 2728,
+      "evidence_text": "Sửa đổi, bổ sung Điều 15",
+      "evidence_sha256": "d185948717c2e1e779fb8aacdb2476185b860284c842c5fd2aaa4dc687e33910"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "số điều · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Sửa đổi quy định về sản xuất, kinh doanh rượu",
+    "số điều · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "Bộ Công Thương",
+    "thương nhân",
+    "Ủy ban nhân dân",
+    "Bộ Khoa học và Công nghệ",
+    "người tiêu dùng"
+  ]
+}

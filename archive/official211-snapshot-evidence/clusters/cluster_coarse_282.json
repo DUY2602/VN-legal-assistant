@@ -1,0 +1,129 @@
+{
+  "cluster_id": "cluster_coarse_282",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Cấp dịch vụ và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cấp dịch vụ; Doanh nghiệp. Văn bản nguồn: 17/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "0c487bea-081d-5d23-b543-c868dc17e55c",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 68",
+      "span_start_char": 149855,
+      "span_end_char": 150583
+    },
+    {
+      "node_id": "449120ea-75f1-5126-a4cc-417c7892ebc0",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 88",
+      "span_start_char": 171235,
+      "span_end_char": 172503
+    },
+    {
+      "node_id": "c256f918-3ee5-5187-bc4d-3f45b2da47a7",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 110",
+      "span_start_char": 203607,
+      "span_end_char": 205525
+    },
+    {
+      "node_id": "851ff8e9-17ee-5272-b959-b7961b49871c",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 114",
+      "span_start_char": 211104,
+      "span_end_char": 217154
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 25
+    },
+    {
+      "entity_id": "5ae9eae0-7601-5239-ad1b-c6455de23939",
+      "canonical_name": "QUYỀN LIÊN QUAN",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "cb588af3-75bb-5c1f-a5c1-a8be81085a87",
+      "canonical_name": "hành vi xâm phạm",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "25b6785b-0061-59a1-ab8e-0747af15cc78",
+      "canonical_name": "người nộp đơn",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "b8fb8a04-cd06-52f3-827e-c111f1747477",
+      "canonical_name": "hành vi xâm phạm, mua chuộc, lừa dối, cưỡng ép người khác thự",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "851ff8e9-17ee-5272-b959-b7961b49871c",
+      "node_label": "Điều 114",
+      "chunk_id": "6e88c0d7-9b9a-5c02-91d7-1f8097f7414b",
+      "evidence_start": 211333,
+      "evidence_end": 211375,
+      "evidence_text": "theo quy định tại điểm c khoản 3 Điều 198b",
+      "evidence_sha256": "ce97eaba77d2431262766d5a2adb1b5ebaf72de136c9f7d1f63269d760796b83"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "c256f918-3ee5-5187-bc4d-3f45b2da47a7",
+      "node_label": "Điều 110",
+      "chunk_id": "dff2f9ff-f91e-54be-a9b4-910b6959bade",
+      "evidence_start": 203702,
+      "evidence_end": 203724,
+      "evidence_text": "quy định tại Điều 198b",
+      "evidence_sha256": "724a559b377f29b540d13ade333680ed0a46af739db7a51fcb67bc6b0653cfe6"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "449120ea-75f1-5126-a4cc-417c7892ebc0",
+      "node_label": "Điều 88",
+      "chunk_id": "20eb3b9a-e857-5732-9e5b-fddd26d6bb6a",
+      "evidence_start": 171390,
+      "evidence_end": 171418,
+      "evidence_text": "quy định tại khoản 2 Điều 74",
+      "evidence_sha256": "6f5b476e1d63764be192935898e98a9ef9d638c4378b1e082ba8adc4a9125437"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "cấp dịch vụ · Doanh nghiệp",
+  "topic_keywords": [
+    "Cấp dịch vụ và doanh nghiệp",
+    "cấp dịch vụ · Doanh nghiệp",
+    "Doanh nghiệp",
+    "QUYỀN LIÊN QUAN",
+    "TÁC GIẢ",
+    "hành vi xâm phạm",
+    "người nộp đơn",
+    "hành vi xâm phạm, mua chuộc, lừa dối, cưỡng ép người khác thự"
+  ]
+}

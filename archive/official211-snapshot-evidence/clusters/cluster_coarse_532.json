@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_532",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ; thuộc văn bản về Quản lý và đầu tư vốn nhà nước tại doanh nghiệp số 68/2025/qh15 (60/VBHN-VPQH). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "455b44e3-7fbf-5ba3-8ab0-f2630ea95fb9",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 49",
+      "span_start_char": 58526,
+      "span_end_char": 58968
+    },
+    {
+      "node_id": "239ce23f-4d5e-5b35-9c06-ca65753caa8f",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 52",
+      "span_start_char": 60920,
+      "span_end_char": 61318
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "455b44e3-7fbf-5ba3-8ab0-f2630ea95fb9",
+      "node_label": "Điều 49",
+      "chunk_id": "455b44e3-7fbf-5ba3-8ab0-f2630ea95fb9",
+      "evidence_start": 58526,
+      "evidence_end": 58746,
+      "evidence_text": "Điều 49. Trách nhiệm giải trình\nHội đồng thành viên, Chủ tịch công ty, Hội đồng quản trị, người đại diện phần vốn nhà nước chịu trách nhiệm giải trình về hoạt động quản lý và đầu tư vốn nhà nước tại doanh nghiệp theo yêu",
+      "evidence_sha256": "799a12465d0f4a4007df484ec18bf92f388cbae2e3932afa255a89b9a8a5d920"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "239ce23f-4d5e-5b35-9c06-ca65753caa8f",
+      "node_label": "Điều 52",
+      "chunk_id": "239ce23f-4d5e-5b35-9c06-ca65753caa8f",
+      "evidence_start": 60920,
+      "evidence_end": 61140,
+      "evidence_text": "Điều 52. Đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ\nĐại diện chủ sở hữu nhà nước đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 1",
+      "evidence_sha256": "6e6acf934c636ea20cfcefc79fb773a77bff0e200e2214eb3a6ec5e435d7b080"
+    }
+  ],
+  "source_topic_name": "Văn bản hợp nhất số 60/VBHN-VPQH Luật QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP số 68/2025/QH15 — Chương VI · Điều 49",
+  "topic_keywords": [
+    "Đánh giá kết quả hoạt động của doanh nghiệp do Nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ",
+    "Văn bản hợp nhất số 60/VBHN-VPQH Luật QUẢN LÝ VÀ ĐẦU TƯ VỐN NHÀ NƯỚC TẠI DOANH NGHIỆP số 68/2025/QH15 — Chương VI · Điều 49"
+  ]
+}

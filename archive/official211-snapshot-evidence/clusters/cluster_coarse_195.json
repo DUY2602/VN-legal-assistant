@@ -1,0 +1,101 @@
+{
+  "cluster_id": "cluster_coarse_195",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phạm vi giải quyết tranh chấp bằng hòa giải thương mại",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phạm vi giải quyết tranh chấp bằng hòa giải thương mại; văn bản nguồn: 22/2017/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "0cebcd53-4476-5038-ad21-2130cd2cbd9d",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1395,
+      "span_end_char": 1693
+    },
+    {
+      "node_id": "f9acb852-53ad-5baa-ac80-2ccd48a66a60",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1693,
+      "span_end_char": 2860
+    },
+    {
+      "node_id": "d645c693-27d0-5ca9-92c9-ffb60e8e3e61",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 2860,
+      "span_end_char": 3340
+    },
+    {
+      "node_id": "fe5dfade-8bdd-5320-8cbf-c82d09ed2a22",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 3340,
+      "span_end_char": 3767
+    },
+    {
+      "node_id": "6f29d20a-1d5c-5fa0-9bf4-0dcc6a9cdaeb",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 3767,
+      "span_end_char": 4082
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "6d263501-ad83-5b5d-9475-dc51bfea082e",
+      "canonical_name": "trừ trường hợp các bên có thỏa thuận bằng văn bản hoặc pháp luật có quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "d645c693-27d0-5ca9-92c9-ffb60e8e3e61",
+      "node_label": "Điều 4",
+      "chunk_id": "a077e76b-b772-54b6-835e-14c85e8060f3",
+      "evidence_start": 3091,
+      "evidence_end": 3172,
+      "evidence_text": "trừ trường hợp các bên có thỏa thuận bằng văn bản hoặc pháp luật có quy định khác",
+      "evidence_sha256": "bfd7836301344dc69b176f6fc905ee4043d546b1585ffb81d46d53679af17384"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "0cebcd53-4476-5038-ad21-2130cd2cbd9d",
+      "node_label": "Điều 2",
+      "chunk_id": "0cebcd53-4476-5038-ad21-2130cd2cbd9d",
+      "evidence_start": 1395,
+      "evidence_end": 1615,
+      "evidence_text": "Điều 2. Phạm vi giải quyết tranh chấp bằng hòa giải thương mại\n1. Tranh chấp giữa các bên phát sinh từ hoạt động thương mại.\n2. Tranh chấp giữa các bên trong đó ít nhất một bên có hoạt động thương mại.\n3. Tranh chấp khác",
+      "evidence_sha256": "772dd8ab53ba5ad88c8935b992ce6d962851698062ec85b2c94b0074c11075e1"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "f9acb852-53ad-5baa-ac80-2ccd48a66a60",
+      "node_label": "Điều 3",
+      "chunk_id": "f9acb852-53ad-5baa-ac80-2ccd48a66a60",
+      "evidence_start": 1693,
+      "evidence_end": 1913,
+      "evidence_text": "Điều 3. Giải thích từ ngữ\n1. Hòa giải thương mại là phương thức giải quyết tranh chấp thương mại do các bên thoả thuận và được hòa giải viên thương mại làm trung gian hòa giải hỗ trợ giải quyết tranh chấp theo quy định c",
+      "evidence_sha256": "c5ac0a1a783ee65777024c98eb35d4b19fdab69c56faf78d150c03d48067cd02"
+    }
+  ],
+  "source_topic_name": "hòa giải thương · trừ trường hợp các bên có thỏa thuận bằng văn bản hoặc pháp luật có quy định khác",
+  "topic_keywords": [
+    "Phạm vi giải quyết tranh chấp bằng hòa giải thương mại",
+    "hòa giải thương · trừ trường hợp các bên có thỏa thuận bằng văn bản hoặc pháp luật có quy định khác",
+    "trừ trường hợp các bên có thỏa thuận bằng văn bản hoặc pháp luật có quy định khác"
+  ]
+}

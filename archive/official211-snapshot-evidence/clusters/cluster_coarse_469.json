@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_469",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chuyển tiếp",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Quy định chuyển tiếp; thuộc văn bản về Luật thương mại về hoạt động nhượng quyền thương mại (35/2006/NĐ-CP).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "6289ee49-653f-5d56-80eb-ea9ff4459b95",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 420,
+      "span_end_char": 587
+    },
+    {
+      "node_id": "105d7d10-42b8-5263-aba7-7fb1179a3a12",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 19755,
+      "span_end_char": 20012
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "6289ee49-653f-5d56-80eb-ea9ff4459b95",
+      "node_label": "Điều 1",
+      "chunk_id": "6289ee49-653f-5d56-80eb-ea9ff4459b95",
+      "evidence_start": 420,
+      "evidence_end": 640,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại trên lãnh thổ nước Cộng hoà xã hội chủ nghĩa Việt Nam.\nĐiều 2. Đối tượng áp dụng\n1. Nghị định này áp dụng đố",
+      "evidence_sha256": "4e8d54cdb7c3066a3fd9de57f5f91a6f91eaefe37abc2182700b80d76602acaf"
+    },
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "105d7d10-42b8-5263-aba7-7fb1179a3a12",
+      "node_label": "Điều 27",
+      "chunk_id": "105d7d10-42b8-5263-aba7-7fb1179a3a12",
+      "evidence_start": 19755,
+      "evidence_end": 19975,
+      "evidence_text": "Điều 27. Quy định chuyển tiếp\nCác hoạt động nhượng quyền thương mại đã được thực hiện trước thời điểm Nghị định này có hiệu lực phải làm thủ tục đăng ký theo quy định của Nghị định này trong thời hạn 03 tháng, kể từ ngày",
+      "evidence_sha256": "c8655ce9ab7146dda5032673390e2b749fe643672e1f5eb74f731533a1af1efb"
+    }
+  ],
+  "source_topic_name": "Nghị định số 35/2006/NĐ-CP Quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại — Chương I · Điều 1",
+  "topic_keywords": [
+    "Quy định chuyển tiếp",
+    "Nghị định số 35/2006/NĐ-CP Quy định chi tiết Luật Thương mại về hoạt động nhượng quyền thương mại — Chương I · Điều 1"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_499",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi quy định về hữu trí tuệ số 131/2025/qh15",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 131/2025/QH15; đối chiếu tiêu đề thành viên: Sửa đổi quy định về hữu trí tuệ số 131/2025/qh15.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c707d81f-65d2-59ac-8e8b-a66f469ca7f1",
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "label": "Điều 2",
+      "span_start_char": 51286,
+      "span_end_char": 51371
+    },
+    {
+      "node_id": "e966616f-ff04-5f2e-99f0-d69a66374198",
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "label": "Phần mở đầu",
+      "span_start_char": 51286,
+      "span_end_char": 53625
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "node_id": "c707d81f-65d2-59ac-8e8b-a66f469ca7f1",
+      "node_label": "Điều 2",
+      "chunk_id": "c707d81f-65d2-59ac-8e8b-a66f469ca7f1",
+      "evidence_start": 51286,
+      "evidence_end": 51506,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 4 năm 2026.\nĐiều 3. Điều khoản chuyển tiếp\n1. Đơn đăng ký sở hữu công nghiệp, đơn yêu cầu cấp thẻ giám định viên sở hữu trí tuệ đã được nộp trước n",
+      "evidence_sha256": "d8271a0449cd6a9a3b90159510ceb130fff15d92085709c664add7c99f75096e"
+    },
+    {
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "node_id": "e966616f-ff04-5f2e-99f0-d69a66374198",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "e966616f-ff04-5f2e-99f0-d69a66374198",
+      "evidence_start": 51286,
+      "evidence_end": 51506,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 4 năm 2026.\nĐiều 3. Điều khoản chuyển tiếp\n1. Đơn đăng ký sở hữu công nghiệp, đơn yêu cầu cấp thẻ giám định viên sở hữu trí tuệ đã được nộp trước n",
+      "evidence_sha256": "d8271a0449cd6a9a3b90159510ceb130fff15d92085709c664add7c99f75096e"
+    }
+  ],
+  "source_topic_name": "hiệu lực thi · Điều 2",
+  "topic_keywords": [
+    "Sửa đổi quy định về hữu trí tuệ số 131/2025/qh15",
+    "hiệu lực thi · Điều 2"
+  ]
+}

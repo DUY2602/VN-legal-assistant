@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_546",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phạm vi áp dụng thủ tục rút gọn",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phạm vi áp dụng thủ tục rút gọn; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "bef75eb6-c0a0-5b5c-b918-968be995c4db",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 316",
+      "span_start_char": 297325,
+      "span_end_char": 297997
+    },
+    {
+      "node_id": "2585807c-37fd-5477-b618-9814726cb2f7",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 321",
+      "span_start_char": 304106,
+      "span_end_char": 304497
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "bef75eb6-c0a0-5b5c-b918-968be995c4db",
+      "node_label": "Điều 316",
+      "chunk_id": "bef75eb6-c0a0-5b5c-b918-968be995c4db",
+      "evidence_start": 297325,
+      "evidence_end": 297545,
+      "evidence_text": "Điều 316. Phạm vi áp dụng thủ tục rút gọn\n1. Thủ tục rút gọn là thủ tục tố tụng được áp dụng để giải quyết vụ án dân sự có đủ điều kiện theo quy định của Bộ luật này với trình tự đơn giản so với thủ tục giải quyết các vụ",
+      "evidence_sha256": "d27ded7cdf6ab686646d05915e29d47c51d5488793d1258c2324fec625b6707e"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "2585807c-37fd-5477-b618-9814726cb2f7",
+      "node_label": "Điều 321",
+      "chunk_id": "2585807c-37fd-5477-b618-9814726cb2f7",
+      "evidence_start": 304106,
+      "evidence_end": 304326,
+      "evidence_text": "Điều 321. Hiệu lực của bản án, quyết định theo thủ tục rút gọn\n1. Bản án, quyết định sơ thẩm của Tòa án theo thủ tục rút gọn có thể bị kháng cáo, kháng nghị theo thủ tục phúc thẩm để yêu cầu Tòa án cấp phúc thẩm giải quy",
+      "evidence_sha256": "3b74ee114aee08937c63d610b45c8285c3950a77ce7c25b3ee34652d3ebc4a4e"
+    }
+  ],
+  "source_topic_name": "thủ tục rút · Điều 316",
+  "topic_keywords": [
+    "Phạm vi áp dụng thủ tục rút gọn",
+    "thủ tục rút · Điều 316"
+  ]
+}

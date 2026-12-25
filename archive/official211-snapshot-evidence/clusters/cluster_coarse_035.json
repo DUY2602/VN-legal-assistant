@@ -1,0 +1,237 @@
+{
+  "cluster_id": "cluster_coarse_035",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu đăng ký quyền tác giả và quyền liên quan",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 23,
+  "member_articles": [
+    {
+      "node_id": "6ae07920-9608-53ee-838f-f7b1df8d6091",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Điều 1",
+      "span_start_char": 1058,
+      "span_end_char": 1408
+    },
+    {
+      "node_id": "a4adf68b-6e3c-5757-9e9e-2eae4ade8f3a",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Điều 2",
+      "span_start_char": 1408,
+      "span_end_char": 1560
+    },
+    {
+      "node_id": "8629c1ee-679b-5443-b86d-449d827e711b",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "PHỤ LỤC I",
+      "span_start_char": 7044,
+      "span_end_char": 7240
+    },
+    {
+      "node_id": "60eae6a5-c80a-5748-9d71-ea8fb2803f80",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 01",
+      "span_start_char": 7240,
+      "span_end_char": 7525
+    },
+    {
+      "node_id": "b5b1e570-6293-54cb-86f8-b9984812cee9",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 02",
+      "span_start_char": 7525,
+      "span_end_char": 7628
+    },
+    {
+      "node_id": "7cfcb177-41c3-5141-bf73-c998f910b64b",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 03",
+      "span_start_char": 7628,
+      "span_end_char": 7726
+    },
+    {
+      "node_id": "fc24012f-5fe6-508c-9aad-d98f77241ebe",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 04",
+      "span_start_char": 7726,
+      "span_end_char": 7819
+    },
+    {
+      "node_id": "344de2db-f7df-5d64-9036-bd8c7ad8e45d",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 05",
+      "span_start_char": 7819,
+      "span_end_char": 7933
+    },
+    {
+      "node_id": "bd19631d-328c-565d-9610-23ae6f59f6b0",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 06",
+      "span_start_char": 7933,
+      "span_end_char": 8046
+    },
+    {
+      "node_id": "57d5cc6e-c1f0-5c5e-9111-65843b19272f",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 07",
+      "span_start_char": 8046,
+      "span_end_char": 8149
+    },
+    {
+      "node_id": "83390f57-da3b-5c01-8c1c-2a5008f18612",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 08",
+      "span_start_char": 8149,
+      "span_end_char": 8334
+    },
+    {
+      "node_id": "74b9fba4-bae3-5a85-b6af-0e4574dda90f",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 09",
+      "span_start_char": 8334,
+      "span_end_char": 8404
+    },
+    {
+      "node_id": "3f8c75a3-7742-5f0d-af94-9b5003d9a149",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 10",
+      "span_start_char": 8404,
+      "span_end_char": 8476
+    },
+    {
+      "node_id": "6d9fbcaa-293d-5c4f-ae73-9c85b2c44ee3",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 11",
+      "span_start_char": 8476,
+      "span_end_char": 8550
+    },
+    {
+      "node_id": "3c542150-21c5-5021-b98d-dd37799a00f1",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 12",
+      "span_start_char": 8550,
+      "span_end_char": 8622
+    },
+    {
+      "node_id": "4d3b8608-a5a2-5f30-836d-a7a6538c1736",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 13",
+      "span_start_char": 8622,
+      "span_end_char": 8696
+    },
+    {
+      "node_id": "b8c62c96-2527-548e-831e-12322926d2d0",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 14",
+      "span_start_char": 8696,
+      "span_end_char": 8817
+    },
+    {
+      "node_id": "7f533fee-c75a-510a-a275-ddc7026a7c40",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Phụ lục",
+      "span_start_char": 8817,
+      "span_end_char": 9705
+    },
+    {
+      "node_id": "d6c05899-fec6-5628-a941-c41b9f033916",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "PHỤ LỤC II",
+      "span_start_char": 96078,
+      "span_end_char": 96299
+    },
+    {
+      "node_id": "8c9015ec-4ab6-5439-9ef9-3ec53030708b",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 01",
+      "span_start_char": 96299,
+      "span_end_char": 96351
+    },
+    {
+      "node_id": "b7e1130a-fd79-520a-bee9-d417d8c83b94",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 02",
+      "span_start_char": 96351,
+      "span_end_char": 96405
+    },
+    {
+      "node_id": "a8d1c397-b6dd-5861-886f-711e15756749",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 03",
+      "span_start_char": 96405,
+      "span_end_char": 96491
+    },
+    {
+      "node_id": "e07ff5ae-1662-5b15-aa43-6ebf0b617593",
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "label": "Mẫu số 04",
+      "span_start_char": 96491,
+      "span_end_char": 96579
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "node_id": "6ae07920-9608-53ee-838f-f7b1df8d6091",
+      "node_label": "Điều 1",
+      "chunk_id": "6ae07920-9608-53ee-838f-f7b1df8d6091",
+      "evidence_start": 1058,
+      "evidence_end": 1278,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định chi tiết khoản 4 Điều 50 và khoản 4 Điều 51 Luật Sở hữu trí tuệ số 50/2005/QH11 được sửa đổi, bổ sung bởi Luật số 36/2009/QH12, Luật số 42/2019/QH14, Luật số 07/2022/QH15,",
+      "evidence_sha256": "3310f7b17bbc66a49fc47a01b0ac3937ec831e48aa694a787aaed68d91d89930"
+    },
+    {
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "node_id": "a4adf68b-6e3c-5757-9e9e-2eae4ade8f3a",
+      "node_label": "Điều 2",
+      "chunk_id": "a4adf68b-6e3c-5757-9e9e-2eae4ade8f3a",
+      "evidence_start": 1408,
+      "evidence_end": 1628,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đăng ký quyền tác giả, đăng ký quyền liên quan.\nĐiều 3. Các mẫu văn bản ban hành kèm theo Thông tư\n1. Các mẫu tờ kha",
+      "evidence_sha256": "dfb0c13609f2a71c80605580d2a337fc58ec60edd709b76089e895622eb737af"
+    },
+    {
+      "vbpl_id": "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37",
+      "so_ky_hieu": "08/2026/TT-BVHTTDL",
+      "node_id": "8629c1ee-679b-5443-b86d-449d827e711b",
+      "node_label": "PHỤ LỤC I",
+      "chunk_id": "8629c1ee-679b-5443-b86d-449d827e711b",
+      "evidence_start": 7044,
+      "evidence_end": 7264,
+      "evidence_text": "PHỤ LỤC I\nCÁC MẪU TỜ KHAI ĐĂNG KÝ QUYỀN TÁC GIẢ, ĐĂNG KÝ QUYỀN LIÊN QUAN (Ban hành kèm theo Thông tư số 08/2026/TT-BVHTTDL ngày 22 tháng 04 năm 2026 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch)\nMẫu số 01\nTờ khai đề ngh",
+      "evidence_sha256": "e7622428cc38fbac6436c91a75527fe417d684d5d16cee3fb45a9e36be0a23e0"
+    }
+  ],
+  "source_topic_name": "mẫu số · Mẫu số 01",
+  "topic_keywords": [
+    "Biểu mẫu đăng ký quyền tác giả và quyền liên quan",
+    "mẫu số · Mẫu số 01"
+  ]
+}

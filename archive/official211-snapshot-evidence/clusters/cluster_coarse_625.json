@@ -1,0 +1,95 @@
+{
+  "cluster_id": "cluster_coarse_625",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Dịch vụ và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: dịch vụ; dữ liệu. Văn bản nguồn: 130/2018/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "9ee56a0a-ceff-53c8-a37d-9bb5a7da1a69",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 30530,
+      "span_end_char": 31334
+    },
+    {
+      "node_id": "c2cd5c9f-05ac-5a78-b6a2-1eb75f21e59a",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 32",
+      "span_start_char": 32178,
+      "span_end_char": 34364
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "d577022a-efb8-5acd-b55d-94f5079470ba",
+      "canonical_name": "trong trường hợp lỗi được xác định của tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cb29f122-d3c0-5562-9792-f546aa691488",
+      "canonical_name": "trong trường hợp phát hiện thấy dấu hiệu khóa bí mật của thuê bao đã bị lộ, không còn toàn v",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1a6a59e2-e948-5917-ac89-3700058f4241",
+      "canonical_name": "Trong trường hợp phải tạm dừng cấp chứng thư số mới",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "de2366cd-30e6-5256-8efa-78bead5bee12",
+      "canonical_name": "có trách nhiệm duy trì hệ thống cơ sở dữ liệu liên quan đến chứng thư số đã cấp",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "c2cd5c9f-05ac-5a78-b6a2-1eb75f21e59a",
+      "node_label": "Điều 32",
+      "chunk_id": "031528b3-4e2f-50bd-8172-2b054a95df3d",
+      "evidence_start": 32543,
+      "evidence_end": 32635,
+      "evidence_text": "trong trường hợp lỗi được xác định của tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộ",
+      "evidence_sha256": "6f5104da34488ebbec25a3a50a41a0be3c688624f21a7db22c0909641f4b2f88"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "9ee56a0a-ceff-53c8-a37d-9bb5a7da1a69",
+      "node_label": "Điều 30",
+      "chunk_id": "598a648c-fba2-53f3-8889-3f1e1f8490ac",
+      "evidence_start": 30687,
+      "evidence_end": 30694,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dịch vụ · dữ liệu",
+  "topic_keywords": [
+    "Dịch vụ và dữ liệu",
+    "dịch vụ · dữ liệu",
+    "dữ liệu",
+    "trong trường hợp lỗi được xác định của tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộ",
+    "trong trường hợp phát hiện thấy dấu hiệu khóa bí mật của thuê bao đã bị lộ, không còn toàn v",
+    "Trong trường hợp phải tạm dừng cấp chứng thư số mới",
+    "có trách nhiệm duy trì hệ thống cơ sở dữ liệu liên quan đến chứng thư số đã cấp"
+  ]
+}

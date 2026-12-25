@@ -1,0 +1,47 @@
+{
+  "cluster_id": "cluster_coarse_686",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin về truyền thông",
+  "naming_reason": "Rút từ tên văn bản nguồn: Chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên… (30/2011/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "eaf9f8c5-1baa-52a8-b7bc-f7f960dec261",
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "label": "Phần mở đầu",
+      "span_start_char": 4068,
+      "span_end_char": 25171
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a83d785d-e8b2-50eb-bb16-653cae3a0e22",
+      "canonical_name": "có nghĩa vụ trả chi phí chứng nhận hợp quy, lệ phí tiếp nhận công bố hợp quy theo quy đ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27071",
+      "so_ky_hieu": "30/2011/TT-BTTTT",
+      "node_id": "eaf9f8c5-1baa-52a8-b7bc-f7f960dec261",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "d10eb637-02b8-5f6f-a2f3-217fc6c11d5c",
+      "evidence_start": 8861,
+      "evidence_end": 8948,
+      "evidence_text": "có nghĩa vụ trả chi phí chứng nhận hợp quy, lệ phí tiếp nhận công bố hợp quy theo quy đ",
+      "evidence_sha256": "1eac3e5e1e6fe3307c563b0b0b650fac6be046f79dff8d5dc6b1693138c70935"
+    }
+  ],
+  "source_topic_name": "Thông tư số 30/2011/TT-BTTTT Quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin về truyền thông — Nội dung cùng văn bản · có nghĩa vụ trả chi phí chứng nhận hợp quy, lệ phí tiếp nhận công bố hợp quy theo quy đ",
+  "topic_keywords": [
+    "Quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin về truyền thông",
+    "Thông tư số 30/2011/TT-BTTTT Quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin về truyền thông — Nội dung cùng văn bản · có nghĩa vụ trả chi phí chứng nhận hợp quy, lệ phí tiếp nhận công bố hợp quy theo quy đ",
+    "có nghĩa vụ trả chi phí chứng nhận hợp quy, lệ phí tiếp nhận công bố hợp quy theo quy đ"
+  ]
+}

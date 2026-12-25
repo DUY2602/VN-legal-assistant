@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_411",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và cấp lại giấy chứng nhận",
+  "naming_reason": "Chủ đề Doanh nghiệp; tiêu đề thành viên: Cấp lại Giấy chứng nhận; văn bản nguồn 12/2023/QĐ-TTg.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "5cd4d250-7905-514d-80af-51260f8bbd4a",
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "label": "Điều 2",
+      "span_start_char": 1267,
+      "span_end_char": 2056
+    },
+    {
+      "node_id": "0d7029b9-7f6d-55fa-9efe-3a6c04b0f053",
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "label": "Điều 7",
+      "span_start_char": 10667,
+      "span_end_char": 12169
+    },
+    {
+      "node_id": "0d2e66ff-c8ea-5905-8cea-94dea78232f4",
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 12965
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "92a94e7d-c067-5940-ac21-0ceccd9c97db",
+      "canonical_name": "trừ trường hợp Giấy chứng nhận bị mất)",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "595a290f-c80d-5a0f-bd23-14111d50e0fd",
+      "canonical_name": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ, Cơ quan cấp",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "node_id": "0d2e66ff-c8ea-5905-8cea-94dea78232f4",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "af68ade9-7956-5cf1-bfc9-78fb74148ca7",
+      "evidence_start": 241,
+      "evidence_end": 295,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015",
+      "evidence_sha256": "592f69778f6f4e5e6080c40341f072c623b9574b047c7c6ab3fa6defa63ba3c5"
+    },
+    {
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "node_id": "0d7029b9-7f6d-55fa-9efe-3a6c04b0f053",
+      "node_label": "Điều 7",
+      "chunk_id": "e51ee88b-e0af-55e9-9c8b-9602acb64f29",
+      "evidence_start": 11129,
+      "evidence_end": 11167,
+      "evidence_text": "trừ trường hợp Giấy chứng nhận bị mất)",
+      "evidence_sha256": "f5355095553c9e784ce17ed65261595da1f1d447f6efae85c4f5617f8a91451e"
+    },
+    {
+      "vbpl_id": "160854",
+      "so_ky_hieu": "12/2023/QĐ-TTg",
+      "node_id": "5cd4d250-7905-514d-80af-51260f8bbd4a",
+      "node_label": "Điều 2",
+      "chunk_id": "0294e13a-aa8b-591c-a7f8-03b8fe27f79f",
+      "evidence_start": 1419,
+      "evidence_end": 1454,
+      "evidence_text": "quy định tại điểm đ khoản 2 Điều 15",
+      "evidence_sha256": "97f89738157a93479700f701ec1c036a4d8aecc2dc60d3498620164060d6898d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · Doanh nghiệp",
+  "topic_keywords": [
+    "Doanh nghiệp và cấp lại giấy chứng nhận",
+    "CHÍNH PHỦ · Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Doanh nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "Thủ tướng Chính phủ",
+    "trừ trường hợp Giấy chứng nhận bị mất)",
+    "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ, Cơ quan cấp"
+  ]
+}

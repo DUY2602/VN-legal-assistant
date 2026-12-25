@@ -1,0 +1,80 @@
+{
+  "cluster_id": "cluster_coarse_494",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền và nghĩa vụ của chi nhánh, văn phòng đại diện của tổ chức hòa giải thương mại nước ngoài tại Việt Nam",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền và nghĩa vụ của chi nhánh, văn phòng đại diện của tổ chức hòa giải thương mại nước ngoài tại Việt Nam; văn bản nguồn: 22/2017/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "722adafd-2299-51f5-93de-7d2df2dcebb2",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 33305,
+      "span_end_char": 33922
+    },
+    {
+      "node_id": "193f5f33-701f-51ab-b5bc-25486e8f0626",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 35269,
+      "span_end_char": 37028
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ff60172c-8f3f-5858-a69b-ddb0dd13b592",
+      "canonical_name": "được phép hoạt động tại Việt Nam theo quy định của Nghị định này",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a3fcda8b-81b1-5d50-b81c-77b85a6ec0ad",
+      "canonical_name": "Không được thực hiện hoạt động hòa giải thương mại tại Việt Nam",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "baf6317a-301a-59a5-8b2e-c87702293461",
+      "canonical_name": "được phép hoạt động tại Việt Nam để phục vụ cho hoạt động của chi nhánh",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "193f5f33-701f-51ab-b5bc-25486e8f0626",
+      "node_label": "Điều 35",
+      "chunk_id": "48cb417f-82c2-5bf3-8e66-900748ff6423",
+      "evidence_start": 36665,
+      "evidence_end": 36728,
+      "evidence_text": "Không được thực hiện hoạt động hòa giải thương mại tại Việt Nam",
+      "evidence_sha256": "8448a3a1cd18a98f53970e437d0d2a628c981ee44d046d045940cd19fdcf9dee"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "722adafd-2299-51f5-93de-7d2df2dcebb2",
+      "node_label": "Điều 33",
+      "chunk_id": "c181eaa1-bf4d-55ad-8177-0e277eda7399",
+      "evidence_start": 33577,
+      "evidence_end": 33641,
+      "evidence_text": "được phép hoạt động tại Việt Nam theo quy định của Nghị định này",
+      "evidence_sha256": "b85ff2ff52bfcf57859acd1be4098d2b5f0306ce9dcb930a369e69925bb1aa45"
+    }
+  ],
+  "source_topic_name": "tổ chức hòa · được phép hoạt động tại Việt Nam theo quy định của Nghị định này",
+  "topic_keywords": [
+    "Quyền và nghĩa vụ của chi nhánh, văn phòng đại diện của tổ chức hòa giải thương mại nước ngoài tại Việt Nam",
+    "tổ chức hòa · được phép hoạt động tại Việt Nam theo quy định của Nghị định này",
+    "được phép hoạt động tại Việt Nam theo quy định của Nghị định này",
+    "Không được thực hiện hoạt động hòa giải thương mại tại Việt Nam",
+    "được phép hoạt động tại Việt Nam để phục vụ cho hoạt động của chi nhánh"
+  ]
+}

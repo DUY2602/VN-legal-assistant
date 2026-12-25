@@ -1,0 +1,128 @@
+{
+  "cluster_id": "cluster_coarse_240",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn yêu cầu huỷ phán quyết trọng tài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu huỷ phán quyết trọng tài; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "790d6e86-5c49-5e63-8153-ab1745db927c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 68",
+      "span_start_char": 61489,
+      "span_end_char": 62887
+    },
+    {
+      "node_id": "14aeeb56-2d64-552d-936d-bd846804f87c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 70",
+      "span_start_char": 63551,
+      "span_end_char": 64111
+    },
+    {
+      "node_id": "c4e4ee21-1029-5015-b235-ade02155adf2",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 71",
+      "span_start_char": 64111,
+      "span_end_char": 67453
+    },
+    {
+      "node_id": "d40e6f22-df57-5cb4-a84f-f7baa5449668",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 72",
+      "span_start_char": 67453,
+      "span_end_char": 67742
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "b85a369d-9702-5faa-9067-342b119f24e8",
+      "canonical_name": "có nghĩa vụ chứng minh Hội đồng trọng tài đã ra phán quyết thuộc một trong các trường h",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "84fc9038-b1e3-5867-a21e-caa615dcb697",
+      "canonical_name": "có trách nhiệm chủ động xác minh thu thập chứng cứ để quyết định hủy hay không hủy phán qu",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "88851324-08df-5c90-a1fc-3cc1dbd69db5",
+      "canonical_name": "Trong trường hợp bên yêu cầu huỷ phán quyết trọng tài rút đơn hoặc đã được triệu tập hợp lệ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f0042c06-dd0e-5b22-9c87-7152c00f9b83",
+      "canonical_name": "Trong thời hạn 05 ngày làm việc, kể từ ngày ra quyết định, Tòa án gửi q",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cb8b421e-ce38-5dc2-8d1a-0fd2c04adf9e",
+      "canonical_name": "trong thời hạn 07 ngày làm việc trước ngày mở phiên họp để tham dự phiê",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "8143b7ce-9de4-5a08-b52a-aef20c07fe58",
+      "canonical_name": "Trong thời hạn 07 ngày làm việc, kể từ ngày thụ lý, Chánh án Toà án chỉ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "c4e4ee21-1029-5015-b235-ade02155adf2",
+      "node_label": "Điều 71",
+      "chunk_id": "67f07964-0fd4-5e6b-ad20-97bc3c100f13",
+      "evidence_start": 65454,
+      "evidence_end": 65474,
+      "evidence_text": "quy định tại Điều 68",
+      "evidence_sha256": "372fdf6d9e48d56114873966d42af52ebb9435d4556bb90a54b6b4ef82d4b1d1"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "790d6e86-5c49-5e63-8153-ab1745db927c",
+      "node_label": "Điều 68",
+      "chunk_id": "8e9caf52-888b-595c-a431-8b8f59971c3a",
+      "evidence_start": 62599,
+      "evidence_end": 62686,
+      "evidence_text": "có nghĩa vụ chứng minh Hội đồng trọng tài đã ra phán quyết thuộc một trong các trường h",
+      "evidence_sha256": "3922675ffd5a7191680cb1bb1e444008ee3770e33c51ec105da7a7f383ef7c74"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "14aeeb56-2d64-552d-936d-bd846804f87c",
+      "node_label": "Điều 70",
+      "chunk_id": "14aeeb56-2d64-552d-936d-bd846804f87c",
+      "evidence_start": 63551,
+      "evidence_end": 63771,
+      "evidence_text": "Điều 70. Đơn yêu cầu huỷ phán quyết trọng tài\n1. Đơn yêu cầu huỷ phán quyết trọng tài phải có các nội dung chủ yếu sau đây:\na) Ngày, tháng, năm làm đơn;\nb) Tên và địa chỉ của bên có yêu cầu;\nc) Yêu cầu và căn cứ huỷ phán",
+      "evidence_sha256": "8def013961670e2f9662cf02c08093265bd62b7d6fc4cf84276e6c11d6b3685e"
+    }
+  ],
+  "source_topic_name": "trọng tài · có nghĩa vụ chứng minh Hội đồng trọng tài đã ra phán quyết thuộc một trong các trường h",
+  "topic_keywords": [
+    "Đơn yêu cầu huỷ phán quyết trọng tài",
+    "trọng tài · có nghĩa vụ chứng minh Hội đồng trọng tài đã ra phán quyết thuộc một trong các trường h",
+    "có nghĩa vụ chứng minh Hội đồng trọng tài đã ra phán quyết thuộc một trong các trường h",
+    "có trách nhiệm chủ động xác minh thu thập chứng cứ để quyết định hủy hay không hủy phán qu",
+    "Trong trường hợp bên yêu cầu huỷ phán quyết trọng tài rút đơn hoặc đã được triệu tập hợp lệ",
+    "Trong thời hạn 05 ngày làm việc, kể từ ngày ra quyết định, Tòa án gửi q",
+    "trong thời hạn 07 ngày làm việc trước ngày mở phiên họp để tham dự phiê",
+    "Trong thời hạn 07 ngày làm việc, kể từ ngày thụ lý, Chánh án Toà án chỉ"
+  ]
+}

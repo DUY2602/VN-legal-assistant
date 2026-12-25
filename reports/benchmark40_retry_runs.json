@@ -1,0 +1,28 @@
+[
+  {
+    "run": 1,
+    "combined_all": {
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 56.8,
+      "cit_match": 100.0
+    },
+    "timeouts": [],
+    "retries": []
+  },
+  {
+    "run": 2,
+    "combined_all": {
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 56.8,
+      "cit_match": 100.0
+    },
+    "timeouts": [],
+    "retries": []
+  }
+]

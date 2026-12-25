@@ -1,0 +1,71 @@
+{
+  "id": "150226",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "150226",
+    "Số ký hiệu": "58/2015/TT-BTNMT",
+    "Tên văn bản": "Thông tư số 58/2015/TT-BTNMT Quy định thẩm định, kiểm tra và nghiệm thu dự án ứng dụng công nghệ thông tin ngành tài nguyên và môi trường",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Ngày ban hành": "2015-12-08",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/150226",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/150226/20261210T163856+0700/150226.html",
+      "format": "html",
+      "size_bytes": 375410,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "604f89c8f678d3b1ada0998d6baec1bf53611f19f303209d5dd4e7a3ecbc8ce4"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:39:02+07:00",
+  "extracted_at": "2026-12-10T16:39:02+07:00",
+  "reviewed_at": "2026-12-10T16:39:02+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "409e8224522437d15a221f1d8acae866e986a46398db7364f87f9909b4f70afd",
+  "normalized_sha256": "c812d5c763b568c6a627b7c565a6d8640e8716eb0b68bbef763b81dbc8260b8e",
+  "extracted_char_count": 55851,
+  "normalized_char_count": 55241,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 4,
+    "num_articles_main": 28,
+    "first_article": "1",
+    "last_article": "28",
+    "missing_or_duplicate_articles": [
+      "dup:1",
+      "miss:11"
+    ],
+    "num_clauses": 71,
+    "num_points": 90,
+    "num_appendices": 0,
+    "num_roman_sections": 0,
+    "num_numbered_sections": 71,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

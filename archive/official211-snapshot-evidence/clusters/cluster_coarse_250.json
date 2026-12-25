@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_250",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Các bộ trưởng, thủ trưởng cơ quan ngang bộ, thủ trưởng cơ quan thuộc",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc; văn bản nguồn: 02/VBHN-BCT.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "19203718-f5bb-5586-86a2-adce9d8c0437",
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "label": "Điều 1",
+      "span_start_char": 2325,
+      "span_end_char": 2534
+    },
+    {
+      "node_id": "c4f8b00b-33ce-53cc-aac1-6e7c228d872f",
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "label": "Điều 2",
+      "span_start_char": 2534,
+      "span_end_char": 2782
+    },
+    {
+      "node_id": "cc5aae51-ebc8-54e7-bbb3-35f7e865a4f3",
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "label": "Điều 3",
+      "span_start_char": 2782,
+      "span_end_char": 3606
+    },
+    {
+      "node_id": "488b2eb8-e811-56a4-b1b3-2b81703c0895",
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "label": "Điều 4",
+      "span_start_char": 4593,
+      "span_end_char": 9223
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "node_id": "19203718-f5bb-5586-86a2-adce9d8c0437",
+      "node_label": "Điều 1",
+      "chunk_id": "19203718-f5bb-5586-86a2-adce9d8c0437",
+      "evidence_start": 2325,
+      "evidence_end": 2545,
+      "evidence_text": "Điều 1. Ban hành kèm theo Quyết định này Danh mục hàng hóa, dịch vụ thiết\nyếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung theo quy định tại\nkhoản 1 Điều 19 Luật Bảo vệ quyền lợi người tiêu dùng.\nĐiều 2. Căn",
+      "evidence_sha256": "7f88cc9123293c5c0073f57eb04f45b56b82d670131cbfc938ba6e6283550a41"
+    },
+    {
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "node_id": "c4f8b00b-33ce-53cc-aac1-6e7c228d872f",
+      "node_label": "Điều 2",
+      "chunk_id": "c4f8b00b-33ce-53cc-aac1-6e7c228d872f",
+      "evidence_start": 2534,
+      "evidence_end": 2754,
+      "evidence_text": "Điều 2. Căn cứ vào nhu cầu bảo vệ người tiêu dùng trong từng thời kỳ, Bộ\nCông Thương có trách nhiệm xem xét, trình Thủ tướng Chính phủ sửa đổi, bổ sung\nDanh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu,",
+      "evidence_sha256": "a038cbfb25a741983fb23867c1de1935f2e3ce48af2aa8be31466e86ef29f257"
+    },
+    {
+      "vbpl_id": "92536",
+      "so_ky_hieu": "02/VBHN-BCT",
+      "node_id": "cc5aae51-ebc8-54e7-bbb3-35f7e865a4f3",
+      "node_label": "Điều 3",
+      "chunk_id": "cc5aae51-ebc8-54e7-bbb3-35f7e865a4f3",
+      "evidence_start": 2782,
+      "evidence_end": 3002,
+      "evidence_text": "Điều 3. Quyết định này có hiệu lực kể từ ngày 01 tháng 3 năm 2012. Đối với\ncác hợp đồng theo mẫu, điều kiện giao dịch chung đang được thực hiện thuộc\nDanh mục quy định tại Điều 1 Quyết định này, trong thời hạn 90 ngày kể",
+      "evidence_sha256": "50beadada49ecb72bd3d8c32b1258bb619fe3d7771b4026fc733508af4c1dd86"
+    }
+  ],
+  "source_topic_name": "thủ trưởng cơ · Điều 1",
+  "topic_keywords": [
+    "Các bộ trưởng, thủ trưởng cơ quan ngang bộ, thủ trưởng cơ quan thuộc",
+    "thủ trưởng cơ · Điều 1"
+  ]
+}

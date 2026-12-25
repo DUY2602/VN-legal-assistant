@@ -1,0 +1,62 @@
+{
+  "id": "170282",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "170282",
+    "Số ký hiệu": "07/2024/TT-BVHTTDL",
+    "Tên văn bản": "Thông tư số 07/2024/TT-BVHTTDL quy định định mức kinh tế - kỹ thuật dịch vụ giám định, thông tin, truyền thông về quyền tác giả, quyền liên quan phục vụ công tác quản lý nhà nước",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/170282",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/170282/20261210T132627+0700/170282.html",
+      "format": "html",
+      "size_bytes": 139413,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f7bec8e9e3c8e1a1b8ffd205e1e2150f11fa5baf7fbbb2ffbd6a601a4cd7127c"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:39+07:00",
+  "extracted_at": "2026-12-10T13:26:39+07:00",
+  "reviewed_at": "2026-12-10T13:26:39+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "49b6c8cc030fad19e75f62f079ee317e09aed2342688de4673bddd878a4922b5",
+  "normalized_sha256": "7304b0dc54bf36f1d4629d5a16be4e29aac2c8ee2169cacc5f6ef6d95147aab2",
+  "extracted_char_count": 18502,
+  "normalized_char_count": 18377,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 7,
+    "first_article": "1",
+    "last_article": "7",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 20,
+    "num_points": 40,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

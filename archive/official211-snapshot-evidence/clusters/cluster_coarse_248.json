@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_248",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quản lý vốn nhà nước tại doanh nghiệp do nhà nước nắm giữ từ 50% vốn điều lệ trở xuống",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quản lý vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở xuống; văn bản nguồn: 60/VBHN-VPQH.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "a06da70f-0d87-56e0-a65e-e564dc01a55c",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 1",
+      "span_start_char": 605,
+      "span_end_char": 732
+    },
+    {
+      "node_id": "9b32eae1-57cf-5554-95ff-02220426226b",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 28",
+      "span_start_char": 32802,
+      "span_end_char": 33191
+    },
+    {
+      "node_id": "66405cae-8524-58e4-8fc8-d4c775ccf281",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 42",
+      "span_start_char": 50814,
+      "span_end_char": 51575
+    },
+    {
+      "node_id": "a3101a82-b678-5631-b58d-89f7795c274e",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 57",
+      "span_start_char": 65711,
+      "span_end_char": 66026
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "a06da70f-0d87-56e0-a65e-e564dc01a55c",
+      "node_label": "Điều 1",
+      "chunk_id": "a06da70f-0d87-56e0-a65e-e564dc01a55c",
+      "evidence_start": 605,
+      "evidence_end": 825,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định việc đầu tư vốn nhà nước vào doanh nghiệp, quản lý vốn nhà nước tại doanh nghiệp.\nĐiều 2. Đối tượng áp dụng\n1. Chính phủ; Thủ tướng Chính phủ; cơ quan đại diện chủ sở hữu.\n2. ",
+      "evidence_sha256": "753a8338fa0a794d0f0a9c21926e439326413dbbd8f381ab805ad01c8008f27f"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "9b32eae1-57cf-5554-95ff-02220426226b",
+      "node_label": "Điều 28",
+      "chunk_id": "9b32eae1-57cf-5554-95ff-02220426226b",
+      "evidence_start": 32802,
+      "evidence_end": 33022,
+      "evidence_text": "Điều 28. Quản lý vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở xuống\nCơ quan đại diện chủ sở hữu thực hiện quản lý phần vốn nhà nước tại doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ trở ",
+      "evidence_sha256": "25da26a69e124292a18e26c557ea1694df813205b4ee9d9af3b31432fd3a6e52"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "66405cae-8524-58e4-8fc8-d4c775ccf281",
+      "node_label": "Điều 42",
+      "chunk_id": "66405cae-8524-58e4-8fc8-d4c775ccf281",
+      "evidence_start": 50814,
+      "evidence_end": 51034,
+      "evidence_text": "Điều 42. Kiểm soát viên tại doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ, kiểm soát viên của doanh nghiệp do nhà nước nắm giữ trên 50% đến dưới 100% vốn điều lệ\n1. Kiểm soát viên tại doanh nghiệp do Nhà nước nắm giữ",
+      "evidence_sha256": "19b292e5c14be423cfe2d26a5ca912743ed0a758e764f2875f9e9facc6e59eeb"
+    }
+  ],
+  "source_topic_name": "nhà nước · Điều 1",
+  "topic_keywords": [
+    "Quản lý vốn nhà nước tại doanh nghiệp do nhà nước nắm giữ từ 50% vốn điều lệ trở xuống",
+    "nhà nước · Điều 1"
+  ]
+}

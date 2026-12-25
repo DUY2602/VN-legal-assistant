@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_406",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nâng cao năng lực tự chủ về an ninh mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nâng cao năng lực tự chủ về an ninh mạng; văn bản nguồn: 24/2018/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "ebdeea23-4f21-5e90-a43c-31f4dbfd8fd7",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 23",
+      "span_start_char": 42216,
+      "span_end_char": 43659
+    },
+    {
+      "node_id": "bc39264c-5b50-5267-b837-3bc85eb3ec0a",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 28",
+      "span_start_char": 49730,
+      "span_end_char": 50545
+    },
+    {
+      "node_id": "189f09f2-2685-5f06-bf10-66d3cb44f605",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 29",
+      "span_start_char": 50545,
+      "span_end_char": 52054
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d9ff3adc-996f-5528-a62d-41f3556abb10",
+      "canonical_name": "với điều kiện bảo đảm triển khai hoạt động bảo vệ an ninh mạng đối với hệ thống thông tin",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6a664160-541a-5468-ac98-22d185ecbcff",
+      "canonical_name": "có trách nhiệm triển khai hoạt động bảo vệ an ninh mạng thuộc quyền quản lý",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2eb2620b-5892-510d-a321-2bed54a1f4f6",
+      "canonical_name": "có trách nhiệm bảo đảm quyền của trẻ em, bảo vệ trẻ em khi tham gia không gian mạng theo q",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6af867e9-9c55-520b-8dcc-416cd85fd952",
+      "canonical_name": "có trách nhiệm kiểm soát nội dung thông tin trên hệ thống thông tin hoặc trên dịch vụ do d",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "189f09f2-2685-5f06-bf10-66d3cb44f605",
+      "node_label": "Điều 29",
+      "chunk_id": "ee2a01bf-811a-5fc8-bfbd-444773475f53",
+      "evidence_start": 51685,
+      "evidence_end": 51775,
+      "evidence_text": "có trách nhiệm bảo đảm quyền của trẻ em, bảo vệ trẻ em khi tham gia không gian mạng theo q",
+      "evidence_sha256": "3204b463e050e2b8abfcf35b4f276b92f4822c0b7501fd267a158ed8f12c8f1c"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "ebdeea23-4f21-5e90-a43c-31f4dbfd8fd7",
+      "node_label": "Điều 23",
+      "chunk_id": "62ab8fc6-7a04-55de-beca-dac0c72eeedc",
+      "evidence_start": 43246,
+      "evidence_end": 43255,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "bc39264c-5b50-5267-b837-3bc85eb3ec0a",
+      "node_label": "Điều 28",
+      "chunk_id": "db5fff3d-b19c-5221-a009-18d508e98b1c",
+      "evidence_start": 49996,
+      "evidence_end": 50005,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "an ninh mạng · Doanh nghiệp · Điều 23",
+  "topic_keywords": [
+    "Nâng cao năng lực tự chủ về an ninh mạng",
+    "an ninh mạng · Doanh nghiệp · Điều 23",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "với điều kiện bảo đảm triển khai hoạt động bảo vệ an ninh mạng đối với hệ thống thông tin",
+    "có trách nhiệm triển khai hoạt động bảo vệ an ninh mạng thuộc quyền quản lý",
+    "có trách nhiệm bảo đảm quyền của trẻ em, bảo vệ trẻ em khi tham gia không gian mạng theo q",
+    "có trách nhiệm kiểm soát nội dung thông tin trên hệ thống thông tin hoặc trên dịch vụ do d"
+  ]
+}

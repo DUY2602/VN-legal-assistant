@@ -1,0 +1,101 @@
+{
+  "cluster_id": "cluster_coarse_168",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Danh mục tiêu chuẩn kỹ thuật ứng dụng CNTT trong cơ quan nhà nước",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Ban hành kèm theo Thông tư này Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước (sau đây gọi là Danh mục); văn bản nguồn: 39/2017/TT-BTTTT. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "87c45f36-e610-5c8e-926c-11b55fb5ce7f",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 980,
+      "span_end_char": 1130
+    },
+    {
+      "node_id": "c15ce8de-b0c5-5ea0-992c-0060200b1128",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1130,
+      "span_end_char": 1603
+    },
+    {
+      "node_id": "52630cca-edc9-5fed-826f-c81f293d5801",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 1603,
+      "span_end_char": 1828
+    },
+    {
+      "node_id": "8591b7f5-5a6b-5463-83b1-0a252c517fab",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 1828,
+      "span_end_char": 2101
+    },
+    {
+      "node_id": "c26aac39-ad51-54fe-8bf1-9f90a918b6f6",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 2101,
+      "span_end_char": 2378
+    },
+    {
+      "node_id": "be15f7db-0182-59fe-8b56-89ea016815d0",
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 2378,
+      "span_end_char": 16546
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "node_id": "87c45f36-e610-5c8e-926c-11b55fb5ce7f",
+      "node_label": "Điều 1",
+      "chunk_id": "87c45f36-e610-5c8e-926c-11b55fb5ce7f",
+      "evidence_start": 980,
+      "evidence_end": 1200,
+      "evidence_text": "Điều 1. Ban hành kèm theo Thông tư này Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước (sau đây gọi là Danh mục).\nĐiều 2. Danh mục này bao gồm các tiêu chuẩn bắt buộc áp dụng hoặc khuy",
+      "evidence_sha256": "adeb9dcd7d3be6c0052839b5886c16cf6c2045136aaa831aa35ec679d645d4e6"
+    },
+    {
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "node_id": "c15ce8de-b0c5-5ea0-992c-0060200b1128",
+      "node_label": "Điều 2",
+      "chunk_id": "c15ce8de-b0c5-5ea0-992c-0060200b1128",
+      "evidence_start": 1130,
+      "evidence_end": 1350,
+      "evidence_text": "Điều 2. Danh mục này bao gồm các tiêu chuẩn bắt buộc áp dụng hoặc khuyến nghị áp dụng cho hệ thống thông tin của cơ quan nhà nước để bảo đảm kết nối thông suốt, đồng bộ và khả năng chia sẻ, trao đổi thông tin an toàn, th",
+      "evidence_sha256": "5be1320b214ab1da1a668fc86daae5546c7f02bc7e643fc8497056dcc27ee8e0"
+    },
+    {
+      "vbpl_id": "126903",
+      "so_ky_hieu": "39/2017/TT-BTTTT",
+      "node_id": "52630cca-edc9-5fed-826f-c81f293d5801",
+      "node_label": "Điều 3",
+      "chunk_id": "52630cca-edc9-5fed-826f-c81f293d5801",
+      "evidence_start": 1603,
+      "evidence_end": 1823,
+      "evidence_text": "Điều 3. Trong thời hạn 01 năm kể từ ngày Thông tư này có hiệu lực, hệ thống thông tin của cơ quan nhà nước đang hoạt động cần được rà soát và có phương án, lộ trình chuyển đổi, nâng cấp phù hợp với quy định tại Thông tư ",
+      "evidence_sha256": "0169dd00bd1c3173d417a6e2e6bfe451140b4be50a5e97882cd63b083c134371"
+    }
+  ],
+  "source_topic_name": "cơ quan · Điều 1",
+  "topic_keywords": [
+    "Danh mục tiêu chuẩn kỹ thuật ứng dụng CNTT trong cơ quan nhà nước",
+    "cơ quan · Điều 1"
+  ]
+}

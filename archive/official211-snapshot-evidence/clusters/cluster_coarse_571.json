@@ -1,0 +1,81 @@
+{
+  "cluster_id": "cluster_coarse_571",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nội dung công việc trong giai đoạn thực hiện đầu tư",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Nội dung công việc trong giai đoạn thực hiện đầu tư; thuộc văn bản về Quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách… (73/2019/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "babfb8db-374a-55b1-bdd5-bb80ab5ff2c3",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 35063,
+      "span_end_char": 35914
+    },
+    {
+      "node_id": "29fbbfd6-4abe-5039-855c-54051daed2f4",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 29",
+      "span_start_char": 43582,
+      "span_end_char": 45782
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2d65b289-cda7-52c5-a1a1-d5f7f7694bdb",
+      "canonical_name": "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật",
+      "entity_type": "condition",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "77ff6caa-ef55-5b81-9359-d47d0884bda1",
+      "canonical_name": "được phép thuê tổ chức, cá nhân có năng lực, kinh nghiệm thực hiện thẩm tra thiế",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "29fbbfd6-4abe-5039-855c-54051daed2f4",
+      "node_label": "Điều 29",
+      "chunk_id": "3e94bc6a-f081-5dc4-b015-ecdd0e043574",
+      "evidence_start": 44193,
+      "evidence_end": 44202,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "babfb8db-374a-55b1-bdd5-bb80ab5ff2c3",
+      "node_label": "Điều 24",
+      "chunk_id": "45a188f6-30ce-5d8a-8c51-a562a69e7a35",
+      "evidence_start": 35448,
+      "evidence_end": 35509,
+      "evidence_text": "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật",
+      "evidence_sha256": "cd8c0c00177728ca2bbc01c38760b8259e4101891f24f030e82a96bda731b08f"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "CHÍNH PHỦ · trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật",
+  "topic_keywords": [
+    "Nội dung công việc trong giai đoạn thực hiện đầu tư",
+    "CHÍNH PHỦ · trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật",
+    "trừ trường hợp dự án thực hiện lập báo cáo kinh tế - kỹ thuật",
+    "CHÍNH PHỦ",
+    "được phép thuê tổ chức, cá nhân có năng lực, kinh nghiệm thực hiện thẩm tra thiế"
+  ]
+}

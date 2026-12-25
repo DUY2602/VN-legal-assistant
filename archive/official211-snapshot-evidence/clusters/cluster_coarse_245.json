@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_245",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Góp vốn bằng công nghệ vào dự án đầu tư",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Góp vốn bằng công nghệ vào dự án đầu tư; văn bản nguồn: 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "5d5c3d52-5167-5558-b1b4-e1e52f997b13",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 1",
+      "span_start_char": 256,
+      "span_end_char": 686
+    },
+    {
+      "node_id": "7cdb5a0e-e7ca-5573-b6cc-5e65b0484117",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 5",
+      "span_start_char": 8037,
+      "span_end_char": 8774
+    },
+    {
+      "node_id": "09bd1460-95c4-5eea-8553-2eb8dfffab10",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 6",
+      "span_start_char": 8774,
+      "span_end_char": 9315
+    },
+    {
+      "node_id": "5feefe3d-5c3b-5184-89e9-659c35ce6c36",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 8",
+      "span_start_char": 9821,
+      "span_end_char": 10133
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "7cdb5a0e-e7ca-5573-b6cc-5e65b0484117",
+      "node_label": "Điều 5",
+      "chunk_id": "7b79efc7-7b4b-5140-8859-f1177653723c",
+      "evidence_start": 8306,
+      "evidence_end": 8340,
+      "evidence_text": "quy định tại điểm d khoản 1 Điều 4",
+      "evidence_sha256": "e941552b348e3b515c9ec59110ad8e5f0dba2ebd484bb12a79e12d66da0f4d1e"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "09bd1460-95c4-5eea-8553-2eb8dfffab10",
+      "node_label": "Điều 6",
+      "chunk_id": "c763eabb-f915-53d4-aa97-dc273db1a2e8",
+      "evidence_start": 9164,
+      "evidence_end": 9198,
+      "evidence_text": "quy định tại điểm d khoản 1 Điều 4",
+      "evidence_sha256": "e941552b348e3b515c9ec59110ad8e5f0dba2ebd484bb12a79e12d66da0f4d1e"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "5d5c3d52-5167-5558-b1b4-e1e52f997b13",
+      "node_label": "Điều 1",
+      "chunk_id": "5d5c3d52-5167-5558-b1b4-e1e52f997b13",
+      "evidence_start": 256,
+      "evidence_end": 476,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định về hoạt động chuyển giao công nghệ tại Việt Nam, từ nước ngoài vào Việt Nam, từ Việt Nam ra nước ngoài; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động chuyển giao c",
+      "evidence_sha256": "28c1af0ed9772cbc1e7fc99aa593138fd4ea7707a4df99cb60ec71e0079dc4ad"
+    }
+  ],
+  "source_topic_name": "công nghệ · Điều 1",
+  "topic_keywords": [
+    "Góp vốn bằng công nghệ vào dự án đầu tư",
+    "công nghệ · Điều 1"
+  ]
+}

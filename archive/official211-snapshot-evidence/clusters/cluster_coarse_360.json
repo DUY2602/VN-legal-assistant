@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_360",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kiểm tra hiệu lực của chứng thư số",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Kiểm tra hiệu lực của chứng thư số; thuộc văn bản về Sử dụng chữ ký số cho văn bản điện tử trong cơ quan nhà nước (41/2017/TT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "e2d920e3-1b0a-5d51-aeb8-e2a4f39a8513",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 8",
+      "span_start_char": 6519,
+      "span_end_char": 7387
+    },
+    {
+      "node_id": "ab499d1e-67ef-556f-a2c0-2d334d16bf17",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "Điều 16",
+      "span_start_char": 13766,
+      "span_end_char": 14116
+    },
+    {
+      "node_id": "ae72cc5c-f45f-5bf8-8fba-206e924620f0",
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "label": "PHỤ LỤC",
+      "span_start_char": 16030,
+      "span_end_char": 18257
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "node_id": "e2d920e3-1b0a-5d51-aeb8-e2a4f39a8513",
+      "node_label": "Điều 8",
+      "chunk_id": "e2d920e3-1b0a-5d51-aeb8-e2a4f39a8513",
+      "evidence_start": 6519,
+      "evidence_end": 6739,
+      "evidence_text": "Điều 8. Kiểm tra hiệu lực của chứng thư số\n1. Thực hiện kiểm tra hiệu lực của chứng thư số tại thời điểm ký số thực hiện theo các bước sau:\na) Kiểm tra hiệu lực chứng thư số qua danh sách chứng thư số bị thu hồi (CRL) đư",
+      "evidence_sha256": "e45953999f89998b04a3ed4945013c68f7b832c2ddf0a278f47963e4f5c3d195"
+    },
+    {
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "node_id": "ab499d1e-67ef-556f-a2c0-2d334d16bf17",
+      "node_label": "Điều 16",
+      "chunk_id": "ab499d1e-67ef-556f-a2c0-2d334d16bf17",
+      "evidence_start": 13766,
+      "evidence_end": 13986,
+      "evidence_text": "Điều 16. Điều khoản chuyển tiếp\nChậm nhất sau 12 tháng kể từ ngày Thông tư có hiệu lực thi hành, các cơ quan, tổ chức đang sử dụng các phần mềm có chức năng ký số, kiểm tra chữ ký số chưa đáp ứng yêu cầu kỹ thuật và chức",
+      "evidence_sha256": "44519450ff9f421d4f23899f4ec2be0c40d967ced231b588f5c68ac412e1d87c"
+    },
+    {
+      "vbpl_id": "126906",
+      "so_ky_hieu": "41/2017/TT-BTTTT",
+      "node_id": "ae72cc5c-f45f-5bf8-8fba-206e924620f0",
+      "node_label": "PHỤ LỤC",
+      "chunk_id": "ae72cc5c-f45f-5bf8-8fba-206e924620f0",
+      "evidence_start": 16030,
+      "evidence_end": 16250,
+      "evidence_text": "PHỤ LỤC\nDANH MỤC TIÊU CHUẨN\nVỀ CHỮ KÝ SỐ VÀ ĐỊNH DẠNG VĂN BẢN ĐIỆN TỬ KÝ SỐ ( Ban hành kèm theo Thông tư số 4 1 /2017/TT-BTTTT ngày 19 tháng 12 năm 2017 của Bộ trưởng Bộ Thông tin và Truyền thông)\nSố TT\nLoại tiêu chuẩn\nK",
+      "evidence_sha256": "3d5d9a14b116e5307c7b8339c4fb3ff9df95940e6abaf92d8d550a7ffe4ae886"
+    }
+  ],
+  "source_topic_name": "Thông tư số 41/2017/TT-BTTTT Quy định sử dụng chữ ký số cho văn bản điện tử trong cơ quan nhà nước — Chương II · Điều 8",
+  "topic_keywords": [
+    "Kiểm tra hiệu lực của chứng thư số",
+    "Thông tư số 41/2017/TT-BTTTT Quy định sử dụng chữ ký số cho văn bản điện tử trong cơ quan nhà nước — Chương II · Điều 8"
+  ]
+}

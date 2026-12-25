@@ -1,0 +1,62 @@
+{
+  "id": "160854",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "160854",
+    "Số ký hiệu": "12/2023/QĐ-TTg",
+    "Tên văn bản": "Quyết định số 12/2023/QĐ-TTg Về cấp Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao",
+    "Loại văn bản": "Quyết định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Đánh giá, thẩm định và giám định công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/160854",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/160854/20261210T132627+0700/160854.html",
+      "format": "html",
+      "size_bytes": 126730,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c052b6b81562c57a10a8a054cb15b4ba6d0598a3184b476e772e0a433bf05bd8"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:55+07:00",
+  "extracted_at": "2026-12-10T13:26:55+07:00",
+  "reviewed_at": "2026-12-10T13:26:55+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "12160ee5dda4fb86cc63153359de82d36a96dedb8872edee2000f605114c79be",
+  "normalized_sha256": "bbc085841e0c2503114473fa78f9c757adc4ca4586cfe7e5a64d8309eca91e6e",
+  "extracted_char_count": 13050,
+  "normalized_char_count": 12965,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 9,
+    "first_article": "1",
+    "last_article": "9",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 21,
+    "num_points": 32,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

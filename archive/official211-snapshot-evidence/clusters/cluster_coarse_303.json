@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_303",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA (Ban hành kèm theo Thông tư số 16 /201 9/TT-BTTTT ngày 05 thá ng 12 năm 2019 của Bộ trưởng Bộ Thông tin và Truyền thông); thuộc văn bản về Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực… (16/2019/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "41ad89e9-4349-5f73-a12e-cd2abdb44017",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 988,
+      "span_end_char": 1195
+    },
+    {
+      "node_id": "9ee05e69-df1e-574c-9297-208a8aa62a83",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1195,
+      "span_end_char": 1834
+    },
+    {
+      "node_id": "3f702486-aa38-55bd-ba2f-1469ce48fbdd",
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "label": "PHỤ LỤC",
+      "span_start_char": 4025,
+      "span_end_char": 13750
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "node_id": "41ad89e9-4349-5f73-a12e-cd2abdb44017",
+      "node_label": "Điều 1",
+      "chunk_id": "41ad89e9-4349-5f73-a12e-cd2abdb44017",
+      "evidence_start": 988,
+      "evidence_end": 1208,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo mô hình ký số trên thiết bị di động và ký số từ xa (Phụ lục kèm theo).\nĐiều 2. Đối t",
+      "evidence_sha256": "166408d85a94d5e2baf163ff8558d345d3e836eda9626acf6ff809ff2b23df41"
+    },
+    {
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "node_id": "9ee05e69-df1e-574c-9297-208a8aa62a83",
+      "node_label": "Điều 2",
+      "chunk_id": "9ee05e69-df1e-574c-9297-208a8aa62a83",
+      "evidence_start": 1195,
+      "evidence_end": 1415,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng của cơ quan, tổ chức được cấp giấy chứng nhận đủ đ",
+      "evidence_sha256": "408b33763632a2c9604014bda453a7b3e57dbd1228811e4d3ab88466667602e4"
+    },
+    {
+      "vbpl_id": "147157",
+      "so_ky_hieu": "16/2019/TT-BTTTT",
+      "node_id": "3f702486-aa38-55bd-ba2f-1469ce48fbdd",
+      "node_label": "PHỤ LỤC",
+      "chunk_id": "3f702486-aa38-55bd-ba2f-1469ce48fbdd",
+      "evidence_start": 4025,
+      "evidence_end": 4245,
+      "evidence_text": "PHỤ LỤC\nDANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA (Ban hành kèm theo Thông tư số 16 /201 9/TT-BTTTT ngày 05 thá ng 12 năm 20",
+      "evidence_sha256": "22a247a1d953e55ab7b23dd0f8f0f1be1ce317031ccfb74b37d681e263f21059"
+    }
+  ],
+  "source_topic_name": "Thông tư số 16/2019/TT-BTTTT Quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo mô hình ký sô trên thiết bị di động và ký số từ xa — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "DANH MỤC TIÊU CHUẨN BẮT BUỘC ÁP DỤNG VỀ CHỮ KÝ SỐ VÀ DỊCH VỤ CHỨNG THỰC CHỮ KÝ SỐ THEO MÔ HÌNH KÝ SỐ TRÊN THIẾT BỊ DI ĐỘNG VÀ KÝ SỐ TỪ XA",
+    "Thông tư số 16/2019/TT-BTTTT Quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số theo mô hình ký sô trên thiết bị di động và ký số từ xa — Nội dung cùng văn bản · Điều 1"
+  ]
+}

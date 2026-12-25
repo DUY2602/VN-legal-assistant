@@ -1,0 +1,201 @@
+{
+  "cluster_id": "cluster_coarse_060",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của người có thẩm quyền giải quyết khiếu nại, tố cáo",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của người có thẩm quyền giải quyết khiếu nại, tố cáo; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 14,
+  "member_articles": [
+    {
+      "node_id": "298500cc-69fe-56e1-8695-6b883b0e9cdc",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 499",
+      "span_start_char": 482264,
+      "span_end_char": 482919
+    },
+    {
+      "node_id": "caf8f7c5-baa6-5dd0-8214-b151455be7b4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 502",
+      "span_start_char": 484787,
+      "span_end_char": 485233
+    },
+    {
+      "node_id": "28202a86-6fae-589d-981e-5b3626bd8dcc",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 503",
+      "span_start_char": 485233,
+      "span_end_char": 485497
+    },
+    {
+      "node_id": "18904e54-ee92-5214-896e-a71942d3be43",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 504",
+      "span_start_char": 485497,
+      "span_end_char": 486500
+    },
+    {
+      "node_id": "e3f40880-909b-56c1-ae6c-519e21f6c9ef",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 505",
+      "span_start_char": 486500,
+      "span_end_char": 486829
+    },
+    {
+      "node_id": "5c83a317-acf1-547a-b505-206aed4a1bc7",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 506",
+      "span_start_char": 486829,
+      "span_end_char": 487495
+    },
+    {
+      "node_id": "d6805ff8-b2b3-5ae5-8677-575e92302201",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 507",
+      "span_start_char": 487495,
+      "span_end_char": 488678
+    },
+    {
+      "node_id": "3e0bda0b-631c-5fb0-bb99-42495811df84",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 508",
+      "span_start_char": 488678,
+      "span_end_char": 488914
+    },
+    {
+      "node_id": "5ab2e3ee-f152-5fa5-b445-bc9042586766",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 509",
+      "span_start_char": 488914,
+      "span_end_char": 489208
+    },
+    {
+      "node_id": "eb536c07-b0a8-5780-a2c5-66a21f62d1bb",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 510",
+      "span_start_char": 489208,
+      "span_end_char": 489756
+    },
+    {
+      "node_id": "c8dd2d9d-efdf-52f4-bce3-633c890189ff",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 512",
+      "span_start_char": 490581,
+      "span_end_char": 491305
+    },
+    {
+      "node_id": "d97c079c-2a16-54aa-ae49-b0c888bad483",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 513",
+      "span_start_char": 491305,
+      "span_end_char": 491421
+    },
+    {
+      "node_id": "62b33ca7-81aa-5e69-a9bd-54b2c72881ea",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 514",
+      "span_start_char": 491421,
+      "span_end_char": 492175
+    },
+    {
+      "node_id": "156172fe-dfe0-549c-be20-6a7185bd03a7",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 515",
+      "span_start_char": 492175,
+      "span_end_char": 492612
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "87801e9f-f66b-58e4-b085-20170218c796",
+      "canonical_name": "có trách nhiệm giải quyết",
+      "entity_type": "obligation",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d430d4fe-89a3-557c-9318-770e919972c0",
+      "canonical_name": "có quyền khiếu nại quyết định, hành vi trong tố tụng dân sự của cơ quan, người tiến",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "123541b1-863e-5110-9a8f-dd5caad7d631",
+      "canonical_name": "Trong thời hạn 05 ngày làm việc, kể từ ngày người khiếu nại nhận được q",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "45900968-6742-53fe-88ce-cf7ac8af07bf",
+      "canonical_name": "có quyền khiếu nại đến người có thẩm quyền giải quyết khiếu nại lần hai",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7abb5af1-9d7d-52bf-b67a-4e4285358ad8",
+      "canonical_name": "có trách nhiệm tiếp nhận và giải quyết kịp thời, đúng pháp luật",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "d6805ff8-b2b3-5ae5-8677-575e92302201",
+      "node_label": "Điều 507",
+      "chunk_id": "7c4d9356-32c5-5401-8c19-12e5a5ad1475",
+      "evidence_start": 487545,
+      "evidence_end": 487616,
+      "evidence_text": "Trong thời hạn 05 ngày làm việc, kể từ ngày người khiếu nại nhận được q",
+      "evidence_sha256": "b6a45d94502d6a1a1d5a1837b8759b0e5bcdad616fdf14b9fd04c27c0b541dfa"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "c8dd2d9d-efdf-52f4-bce3-633c890189ff",
+      "node_label": "Điều 512",
+      "chunk_id": "8148237a-1212-5789-a338-3938a071793e",
+      "evidence_start": 490772,
+      "evidence_end": 490797,
+      "evidence_text": "có trách nhiệm giải quyết",
+      "evidence_sha256": "bbe3c37d123cd2f8f43382ddd14276eae19b7636604b7549e311c66f66dd4715"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "298500cc-69fe-56e1-8695-6b883b0e9cdc",
+      "node_label": "Điều 499",
+      "chunk_id": "a5c1ff3c-0e46-5fdc-ba08-b384d0d98839",
+      "evidence_start": 482364,
+      "evidence_end": 482447,
+      "evidence_text": "có quyền khiếu nại quyết định, hành vi trong tố tụng dân sự của cơ quan, người tiến",
+      "evidence_sha256": "1c57b519ba9e52d3c8a0c49dd03f2165103348b3af859406e6ec6c9d0a6b31cf"
+    }
+  ],
+  "source_topic_name": "khiếu nại · có trách nhiệm giải quyết",
+  "topic_keywords": [
+    "Trách nhiệm của người có thẩm quyền giải quyết khiếu nại, tố cáo",
+    "khiếu nại · có trách nhiệm giải quyết",
+    "có trách nhiệm giải quyết",
+    "có quyền khiếu nại quyết định, hành vi trong tố tụng dân sự của cơ quan, người tiến",
+    "Trong thời hạn 05 ngày làm việc, kể từ ngày người khiếu nại nhận được q",
+    "có quyền khiếu nại đến người có thẩm quyền giải quyết khiếu nại lần hai",
+    "có trách nhiệm tiếp nhận và giải quyết kịp thời, đúng pháp luật"
+  ]
+}

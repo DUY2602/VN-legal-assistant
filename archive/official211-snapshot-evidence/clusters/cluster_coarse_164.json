@@ -1,0 +1,101 @@
+{
+  "cluster_id": "cluster_coarse_164",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Cập nhật chương trình giảng dạy dựa trên nền phần mềm tự do mã nguồn mở",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cập nhật chương trình giảng dạy dựa trên nền phần mềm tự do mã nguồn mở; văn bản nguồn: 08/2010/TT-BGDĐT.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "8af5e445-600f-58bd-8711-215b39e29253",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 8",
+      "span_start_char": 4696,
+      "span_end_char": 5097
+    },
+    {
+      "node_id": "fefeb074-ca22-5642-a04c-a32d262ef467",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 9",
+      "span_start_char": 5097,
+      "span_end_char": 5458
+    },
+    {
+      "node_id": "ddc0d077-f7d9-5a9a-8777-11ae4910b1f3",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 10",
+      "span_start_char": 5458,
+      "span_end_char": 5846
+    },
+    {
+      "node_id": "510e0314-f193-5a22-9650-9df9af6fa734",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 11",
+      "span_start_char": 5846,
+      "span_end_char": 6083
+    },
+    {
+      "node_id": "d9c79ac5-47c7-5b15-9978-c6c4d2e54836",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 13",
+      "span_start_char": 6861,
+      "span_end_char": 7133
+    },
+    {
+      "node_id": "6b533226-47fe-5c32-b99b-d96f129c8121",
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "label": "Điều 14",
+      "span_start_char": 7133,
+      "span_end_char": 7366
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "8af5e445-600f-58bd-8711-215b39e29253",
+      "node_label": "Điều 8",
+      "chunk_id": "8af5e445-600f-58bd-8711-215b39e29253",
+      "evidence_start": 4696,
+      "evidence_end": 4916,
+      "evidence_text": "Điều 8. Thuật ngữ trong chương trình giảng dạy về công nghệ thông tin\nKhi biên soạn chương trình giảng dạy về công nghệ thông tin ở các cấp học và trình độ đào tạo, thống nhất sử dụng các thuật ngữ chung chỉ chức năng củ",
+      "evidence_sha256": "f1104116a6e49134b584272f87045f864605abe0039dabd48c069569cc4cde75"
+    },
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "fefeb074-ca22-5642-a04c-a32d262ef467",
+      "node_label": "Điều 9",
+      "chunk_id": "fefeb074-ca22-5642-a04c-a32d262ef467",
+      "evidence_start": 5097,
+      "evidence_end": 5317,
+      "evidence_text": "Điều 9. Cập nhật chương trình giảng dạy dựa trên nền phần mềm tự do mã nguồn mở\nGiáo viên, giảng viên có trách nhiệm đưa các phần mềm tự do mã nguồn mở vào chương trình và nội dung giảng dạy để đáp ứng nhu cầu xã hội, th",
+      "evidence_sha256": "e57746c291c4b9ddbbe595e4536c2df06482b770e28fa50de0919aebe17c4fa7"
+    },
+    {
+      "vbpl_id": "25044",
+      "so_ky_hieu": "08/2010/TT-BGDĐT",
+      "node_id": "ddc0d077-f7d9-5a9a-8777-11ae4910b1f3",
+      "node_label": "Điều 10",
+      "chunk_id": "ddc0d077-f7d9-5a9a-8777-11ae4910b1f3",
+      "evidence_start": 5458,
+      "evidence_end": 5678,
+      "evidence_text": "Điều 10. Tài liệu, giáo trình, sách giáo khoa trên nền phần mềm tự do mã nguồn mở\nGiáo viên được sử dụng các tài liệu, giáo trình, sách giáo khoa được biên soạn trên nền phần mềm tự do mã nguồn mở có giá trị tương đương ",
+      "evidence_sha256": "ae2223f4e10a16d3d8d4c7adf82e6b5091e2e3b9fe91180ea05a31e9287fb818"
+    }
+  ],
+  "source_topic_name": "tự do mã · Điều 8",
+  "topic_keywords": [
+    "Cập nhật chương trình giảng dạy dựa trên nền phần mềm tự do mã nguồn mở",
+    "tự do mã · Điều 8"
+  ]
+}

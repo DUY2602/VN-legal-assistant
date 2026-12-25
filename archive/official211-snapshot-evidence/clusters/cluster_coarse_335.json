@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_335",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Cơ chế tự chủ tài chính của Cục Sở hữu trí tuệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cục Sở hữu trí tuệ được áp dụng cơ chế tự chủ tài chính như đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư theo quy định tại Nghị định số 16/2015/NĐ-CP ngày 14 tháng 02 năm 2015 của Chính phủ quy định cơ chế tự chủ của đơn vị sự nghiệp công lập và Nghị định số 54/2016/NĐ-CP ngày 14 tháng 6 năm 2016 của Chính phủ quy định cơ chế tự chủ của tổ chức khoa học và công nghệ công lập và các văn bản hướng dẫn thi hành các Nghị định này; văn bản nguồn: 06/2017/QĐ-TTg. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "8a603fdd-698b-5ca5-a2b1-1efb565c7892",
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "label": "Điều 1",
+      "span_start_char": 992,
+      "span_end_char": 1454
+    },
+    {
+      "node_id": "3a3e7584-63b8-59f2-b2eb-c78b73e707c5",
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "label": "Điều 2",
+      "span_start_char": 1454,
+      "span_end_char": 1714
+    },
+    {
+      "node_id": "08bf6dcb-fdc3-5a8f-8099-717c42629c6d",
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "label": "Điều 3",
+      "span_start_char": 1714,
+      "span_end_char": 2049
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "node_id": "8a603fdd-698b-5ca5-a2b1-1efb565c7892",
+      "node_label": "Điều 1",
+      "chunk_id": "8a603fdd-698b-5ca5-a2b1-1efb565c7892",
+      "evidence_start": 992,
+      "evidence_end": 1212,
+      "evidence_text": "Điều 1. Cục Sở hữu trí tuệ được áp dụng cơ chế tự chủ tài chính như đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư theo quy định tại Nghị định số 16/2015/NĐ-CP ngày 14 tháng 02 năm 2015 của Chính phủ",
+      "evidence_sha256": "d1e9f3f819a8f1260093507af987182944368f40f4206d26c4783c3289c60679"
+    },
+    {
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "node_id": "3a3e7584-63b8-59f2-b2eb-c78b73e707c5",
+      "node_label": "Điều 2",
+      "chunk_id": "3a3e7584-63b8-59f2-b2eb-c78b73e707c5",
+      "evidence_start": 1454,
+      "evidence_end": 1674,
+      "evidence_text": "Điều 2. Cục Sở hữu trí tuệ được sử dụng nguồn thu phí được để lại để chi cho các hoạt động của Cục, trong đó có chi đầu tư; chi mua sắm, sửa chữa lớn tài sản, máy móc, thiết bị; chi bổ sung thu nhập cho người lao động để",
+      "evidence_sha256": "b48c956ec7c4506317014cec593e6e06ebe3321e34fc8c400993035cc6864489"
+    },
+    {
+      "vbpl_id": "120360",
+      "so_ky_hieu": "06/2017/QĐ-TTg",
+      "node_id": "08bf6dcb-fdc3-5a8f-8099-717c42629c6d",
+      "node_label": "Điều 3",
+      "chunk_id": "08bf6dcb-fdc3-5a8f-8099-717c42629c6d",
+      "evidence_start": 1714,
+      "evidence_end": 1934,
+      "evidence_text": "Điều 3. Quyết định này có hiệu lực kể từ ngày 05 tháng 5 năm 2017 và áp dụng từ năm ngân sách 2017.\nBộ trưởng các Bộ: Khoa học và Công nghệ, Tài chính, Kế hoạch và Đầu tư, Nội vụ, Cục trưởng Cục Sở hữu trí tuệ và Thủ trư",
+      "evidence_sha256": "93c53feab18f455720a857866a72ab31381425eac7e2ddae7c6eee637ff8cd5c"
+    }
+  ],
+  "source_topic_name": "cơ chế tự · Điều 1",
+  "topic_keywords": [
+    "Cơ chế tự chủ tài chính của Cục Sở hữu trí tuệ",
+    "cơ chế tự · Điều 1"
+  ]
+}

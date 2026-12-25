@@ -1,0 +1,70 @@
+{
+  "id": "187492",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "187492",
+    "Số ký hiệu": "131/2025/QH15",
+    "Tên văn bản": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ số 131/2025/QH15",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/187492",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/187492/20261210T131133+0700/187492.html",
+      "format": "html",
+      "size_bytes": 197742,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0f9eed4538dc1ba379f4017078bf5234bee2a01b1816816c2398f9891edd6975"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:11:33+07:00",
+  "extracted_at": "2026-12-10T13:11:33+07:00",
+  "reviewed_at": "2026-12-10T13:11:33+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "36aa9462321a306577f5ea429de91f38a4425c53f6602c4da6ca127079e6e34c",
+  "normalized_sha256": "80dc3abb3d302dbd7287dc049624f6922da17770895e48357a700fe46d55fa39",
+  "extracted_char_count": 54946,
+  "normalized_char_count": 53625,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "miss:4",
+      "miss:5",
+      "miss:6",
+      "miss:7",
+      "miss:8",
+      "miss:9",
+      "miss:10"
+    ],
+    "num_clauses": 129,
+    "num_points": 91,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:10:06+07:00",
+  "previous_raw_sha256": "19304f83ca24e466a762bfb8f3372e9142b179421f8fdcd008d5d9b33795725a",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T13:10:06+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

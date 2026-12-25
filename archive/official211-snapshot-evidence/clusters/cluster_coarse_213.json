@@ -1,0 +1,137 @@
+{
+  "cluster_id": "cluster_coarse_213",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Năng lực pháp luật dân sự của pháp nhân nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Năng lực pháp luật dân sự của pháp nhân nước ngoài; văn bản nguồn: 60-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "a604293c-4c30-57b6-8aef-e6c1d89152cc",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 7",
+      "span_start_char": 3927,
+      "span_end_char": 4904
+    },
+    {
+      "node_id": "de3095fe-9a6d-51a5-b0e8-87b59d5a171f",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 8",
+      "span_start_char": 4904,
+      "span_end_char": 5298
+    },
+    {
+      "node_id": "5523fe12-bee0-5764-973b-ed0f9f55d13b",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 10",
+      "span_start_char": 6231,
+      "span_end_char": 7288
+    },
+    {
+      "node_id": "e20544e7-1313-57ab-9db2-f58e269ef662",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 11",
+      "span_start_char": 7288,
+      "span_end_char": 8412
+    },
+    {
+      "node_id": "e29aad02-514a-5995-82d5-b63efcf4ce9e",
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "label": "Điều 14",
+      "span_start_char": 9948,
+      "span_end_char": 10559
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "177a9925-8a8e-5440-8d30-bd91d10528d2",
+      "canonical_name": "hợp đồng dân sự",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "85551312-d6e4-5535-a19d-0b5ce596a300",
+      "canonical_name": "giao dịch dân sự",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "f720e1ff-1505-58ee-a8ce-e206149a8553",
+      "canonical_name": "Trong trường hợp người nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam, thì năng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7e1d9870-8f13-57f5-836a-5cbc0971f4c2",
+      "canonical_name": "Trong trường hợp pháp nhân nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam, thì",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "e20544e7-1313-57ab-9db2-f58e269ef662",
+      "node_label": "Điều 11",
+      "chunk_id": "db846791-f6bf-5b7c-b097-c5cc77bff045",
+      "evidence_start": 7298,
+      "evidence_end": 7318,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    },
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "5523fe12-bee0-5764-973b-ed0f9f55d13b",
+      "node_label": "Điều 10",
+      "chunk_id": "f4827348-a997-51c8-b08b-2e43c31fd5d2",
+      "evidence_start": 6478,
+      "evidence_end": 6499,
+      "evidence_text": "quy định tại Điều 400",
+      "evidence_sha256": "1680a2e16c471c8e09124de700ae0131b8143a4c1ee330fc6acd10693d033ed7"
+    },
+    {
+      "vbpl_id": "88024",
+      "so_ky_hieu": "60-CP",
+      "node_id": "de3095fe-9a6d-51a5-b0e8-87b59d5a171f",
+      "node_label": "Điều 8",
+      "chunk_id": "4e6e6967-16cd-5b3e-8ab2-c3e4376bc00f",
+      "evidence_start": 5243,
+      "evidence_end": 5268,
+      "evidence_text": "theo quy định tại Điều 96",
+      "evidence_sha256": "1061a862b11dd3bfea3134a6202ffbcf56eff7f031679da75d17667bfaba8c89"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "dân sự · pháp nhân · Điều 7",
+  "topic_keywords": [
+    "Năng lực pháp luật dân sự của pháp nhân nước ngoài",
+    "dân sự · pháp nhân · Điều 7",
+    "pháp nhân",
+    "hợp đồng dân sự",
+    "bồi thường thiệt hại",
+    "giao dịch dân sự",
+    "Trong trường hợp người nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam, thì năng",
+    "Trong trường hợp pháp nhân nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam, thì"
+  ]
+}

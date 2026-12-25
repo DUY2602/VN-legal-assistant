@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_419",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Mại điện tử và pháp nhân",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: mại điện tử; pháp nhân. Văn bản nguồn: 248/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "444e5350-b42d-5e7c-9bc9-748dbd0ecf33",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 56841,
+      "span_end_char": 58502
+    },
+    {
+      "node_id": "20d1284b-d462-5ad8-898e-02adb5e1a866",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 35",
+      "span_start_char": 58502,
+      "span_end_char": 61334
+    },
+    {
+      "node_id": "53f81286-40d4-5fa3-9289-7dafdc1357aa",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 40",
+      "span_start_char": 66055,
+      "span_end_char": 68207
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "cde79046-20d4-511a-8260-9d414c659db2",
+      "canonical_name": "Bộ Công Thương",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e2ebad38-76ae-5a97-a122-08346eb0e330",
+      "canonical_name": "có quyền biểu quyết của tổ chức",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a036d455-9e71-5054-ae33-a84f0661e680",
+      "canonical_name": "có quyền quyết định các vấn đề quan trọng trong hoạt động kinh doanh của tổ chức bao",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "32ddb390-f621-5673-8354-451473a1bffa",
+      "canonical_name": "người tiêu dùng",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "444e5350-b42d-5e7c-9bc9-748dbd0ecf33",
+      "node_label": "Điều 34",
+      "chunk_id": "e3a48c26-1985-5f3a-8c6c-fcc456279edf",
+      "evidence_start": 57384,
+      "evidence_end": 57409,
+      "evidence_text": "theo quy định tại Điều 30",
+      "evidence_sha256": "cffd595564adce65f2fd818f7be50127f5031a95a753bb30358c7cd8bd456287"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "53f81286-40d4-5fa3-9289-7dafdc1357aa",
+      "node_label": "Điều 40",
+      "chunk_id": "74b5550a-774a-5f52-b71e-99b9d15da58b",
+      "evidence_start": 68040,
+      "evidence_end": 68049,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "20d1284b-d462-5ad8-898e-02adb5e1a866",
+      "node_label": "Điều 35",
+      "chunk_id": "fdaa77bf-4a00-534b-a8c1-d3b6df5a5630",
+      "evidence_start": 61041,
+      "evidence_end": 61055,
+      "evidence_text": "Bộ Công Thương",
+      "evidence_sha256": "4ced505782ede57eb2aff957e132c08559a362ebcb9b855a26c57d3c11231a24"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "mại điện tử · pháp nhân",
+  "topic_keywords": [
+    "Mại điện tử và pháp nhân",
+    "mại điện tử · pháp nhân",
+    "pháp nhân",
+    "Bộ Công Thương",
+    "CHÍNH PHỦ",
+    "có quyền biểu quyết của tổ chức",
+    "có quyền quyết định các vấn đề quan trọng trong hoạt động kinh doanh của tổ chức bao",
+    "người tiêu dùng"
+  ]
+}

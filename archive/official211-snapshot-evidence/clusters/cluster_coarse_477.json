@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_477",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học; văn bản nguồn: 50/2005/QH11.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "cfc689e4-cd20-5be6-ab55-f9f28bf87112",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 18",
+      "span_start_char": 17907,
+      "span_end_char": 18025
+    },
+    {
+      "node_id": "3eeecae1-26b8-59c2-8d64-fe25ca3eb5bb",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 24",
+      "span_start_char": 22030,
+      "span_end_char": 22249
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "cfc689e4-cd20-5be6-ab55-f9f28bf87112",
+      "node_label": "Điều 18",
+      "chunk_id": "cfc689e4-cd20-5be6-ab55-f9f28bf87112",
+      "evidence_start": 17907,
+      "evidence_end": 18127,
+      "evidence_text": "Điều 18. Quyền tác giả\nQuyền tác giả đối với tác phẩm quy định tại Luật này bao gồm quyền nhân thân và quyền tài sản.\nĐiều 19. Quyền nhân thân\nQuyền nhân thân bao gồm các quyền sau đây:\n1. Đặt tên cho tác phẩm;\n2. Đứng t",
+      "evidence_sha256": "47ecc369124138c603d875f0b243b29847e37505b186e5fd9ce6007cf9ffca94"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "3eeecae1-26b8-59c2-8d64-fe25ca3eb5bb",
+      "node_label": "Điều 24",
+      "chunk_id": "3eeecae1-26b8-59c2-8d64-fe25ca3eb5bb",
+      "evidence_start": 22030,
+      "evidence_end": 22250,
+      "evidence_text": "Điều 24. Quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học\nViệc bảo hộ quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học quy định tại khoản 1 Điều 14 của Luật này do Chính phủ quy định cụ thể.\nĐ",
+      "evidence_sha256": "b21a55b7706f52956a07b74edad178bee3210b8b8e12b5d74c7c0d6f09d2de93"
+    }
+  ],
+  "source_topic_name": "quyền tác giả · Điều 18",
+  "topic_keywords": [
+    "Quyền tác giả đối với tác phẩm văn học, nghệ thuật và khoa học",
+    "quyền tác giả · Điều 18"
+  ]
+}

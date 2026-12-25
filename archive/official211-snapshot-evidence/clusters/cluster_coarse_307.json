@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_307",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thẩm quyền xét xử hình sự của một số tòa án cấp huyện (1036/2006/NQ-UBTVQH11, Điều 1–2)",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Những Toà án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh sau đây được thực hiện thẩm quyền xét xử các vụ án hình sự quy định tại khoản 1 Điều 170 của Bộ luật tố tụng hình sự từ ngày 01 tháng 8 năm 2006; văn bản nguồn: 1036/2006/NQ-UBTVQH11. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "7e1d3261-07fd-58b4-a171-1efc91e33f8c",
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "label": "Điều 170",
+      "span_start_char": 230,
+      "span_end_char": 1262
+    },
+    {
+      "node_id": "63d2ea10-f81d-57f2-a4b8-4521c5289922",
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "label": "Điều 1",
+      "span_start_char": 1262,
+      "span_end_char": 7702
+    },
+    {
+      "node_id": "c6033f10-98cb-5f54-886c-e56a5e1e79e8",
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "label": "Điều 2",
+      "span_start_char": 7702,
+      "span_end_char": 11017
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "node_id": "7e1d3261-07fd-58b4-a171-1efc91e33f8c",
+      "node_label": "Điều 170",
+      "chunk_id": "7e1d3261-07fd-58b4-a171-1efc91e33f8c",
+      "evidence_start": 230,
+      "evidence_end": 450,
+      "evidence_text": "Điều 170. của Bộ luật Tố tụng hình sự và thẩm quyền giải quyết các vụ việc\ndân sự quy định tại Điều 33 của Bộ luật Tố tụng dân sự\ncho các Toà án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh\nỦY BAN THƯỜNG VỤ QUỐC HỘ",
+      "evidence_sha256": "a49da82d6826e112496bbca68037a87f1fb2452b5ed301cfdb38cd21312feb33"
+    },
+    {
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "node_id": "63d2ea10-f81d-57f2-a4b8-4521c5289922",
+      "node_label": "Điều 1",
+      "chunk_id": "63d2ea10-f81d-57f2-a4b8-4521c5289922",
+      "evidence_start": 1262,
+      "evidence_end": 1482,
+      "evidence_text": "Điều 1. Những Toà án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh sau đây được thực hiện thẩm quyền xét xử các vụ án hình sự quy định tại khoản 1 Điều 170 của Bộ luật tố tụng hình sự và thẩm quyền giải quyết các vụ",
+      "evidence_sha256": "fb728984ee36e6409b422b8e29eb086c4ba79cc84f0b33c570f8e8170cd3b70c"
+    },
+    {
+      "vbpl_id": "15659",
+      "so_ky_hieu": "1036/2006/NQ-UBTVQH11",
+      "node_id": "c6033f10-98cb-5f54-886c-e56a5e1e79e8",
+      "node_label": "Điều 2",
+      "chunk_id": "c6033f10-98cb-5f54-886c-e56a5e1e79e8",
+      "evidence_start": 7702,
+      "evidence_end": 7922,
+      "evidence_text": "Điều 2. Những Toà án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh sau đây được thực hiện thẩm quyền xét xử các vụ án hình sự quy định tại khoản 1 Điều 170 của Bộ luật tố tụng hình sự từ ngày 01 tháng 8 năm 2006:\n1.",
+      "evidence_sha256": "b520d57ed552422df6f013da42711fb389c93f9acc3662590fe79e759054d9cb"
+    }
+  ],
+  "source_topic_name": "hình sự · Điều 170",
+  "topic_keywords": [
+    "Thẩm quyền xét xử hình sự của một số tòa án cấp huyện (1036/2006/NQ-UBTVQH11, Điều 1–2)",
+    "hình sự · Điều 170"
+  ]
+}

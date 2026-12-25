@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_454",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy chuẩn an ninh mạng cho hệ thống lưu trữ tài liệu điện tử (47/2026/TT-BCA, Điều 1–2)",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước - QCVN 12:2026/BCA; thuộc văn bản về 47/2026/tt-bca ban hành quy chuẩn kỹ thuật quốc gia về an ninh mạng cho… (47/2026/TT-BCA). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "e4fd1ca5-209d-5db7-80f0-4420d69fad15",
+      "vbpl_id": "03658420-541f-11f1-86b5-0754077bcc19",
+      "so_ky_hieu": "47/2026/TT-BCA",
+      "label": "Điều 1",
+      "span_start_char": 1245,
+      "span_end_char": 1429
+    },
+    {
+      "node_id": "b9527af8-0a04-5578-b2ab-77f60a6f719e",
+      "vbpl_id": "03658420-541f-11f1-86b5-0754077bcc19",
+      "so_ky_hieu": "47/2026/TT-BCA",
+      "label": "Điều 2",
+      "span_start_char": 1429,
+      "span_end_char": 1521
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "03658420-541f-11f1-86b5-0754077bcc19",
+      "so_ky_hieu": "47/2026/TT-BCA",
+      "node_id": "e4fd1ca5-209d-5db7-80f0-4420d69fad15",
+      "node_label": "Điều 1",
+      "chunk_id": "e4fd1ca5-209d-5db7-80f0-4420d69fad15",
+      "evidence_start": 1245,
+      "evidence_end": 1465,
+      "evidence_text": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước - QCVN 12:2026/BCA.\nĐiều 2. Hiệu lực thi hành\nThông tư n",
+      "evidence_sha256": "b2d3d3fe8b60300a5ce4252719332d2ad41a5dc8f0ed79948dc47ff1763fd6b7"
+    },
+    {
+      "vbpl_id": "03658420-541f-11f1-86b5-0754077bcc19",
+      "so_ky_hieu": "47/2026/TT-BCA",
+      "node_id": "b9527af8-0a04-5578-b2ab-77f60a6f719e",
+      "node_label": "Điều 2",
+      "chunk_id": "b9527af8-0a04-5578-b2ab-77f60a6f719e",
+      "evidence_start": 1429,
+      "evidence_end": 1649,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.\nĐiều 3. Điều khoản thi hành\n1. Cục trưởng Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao có trách nhiệm theo dõ",
+      "evidence_sha256": "8abb4fbf049ac8295839972fada1426873f306a0e9aaf2318549c67d2d62e3f1"
+    }
+  ],
+  "source_topic_name": "Thông tư 47/2026/TT-BCA Ban hành Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Quy chuẩn an ninh mạng cho hệ thống lưu trữ tài liệu điện tử (47/2026/TT-BCA, Điều 1–2)",
+    "Thông tư 47/2026/TT-BCA Ban hành Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước — Nội dung cùng văn bản · Điều 1"
+  ]
+}

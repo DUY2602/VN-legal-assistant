@@ -1,0 +1,56 @@
+{
+  "id": "167804",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "167804",
+    "Số ký hiệu": "07/2024/QĐ-TTg",
+    "Tên văn bản": "Quyết định số 07/2024/QĐ-TTg về việc ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung",
+    "Loại văn bản": "Quyết định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/167804",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/167804/20261210T124933+0700/167804.html",
+      "format": "html",
+      "size_bytes": 97828,
+      "page_count": null,
+      "sha256": "93c296ab9184d8009f9033f7eac6ce472252d6d21c3497c2485282d1b0dea842"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:46+07:00",
+  "extracted_at": "2026-12-10T12:49:46+07:00",
+  "reviewed_at": "2026-12-10T12:49:46+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "4aa107712b888450b6b62b613ad174110d81041d2ae49d5c13b3334d49f37bb6",
+  "normalized_sha256": "3468654a52e1bbea2874dcff2ebbbf282f97c9ef5e26d1bc6bc54f581ada7c7d",
+  "extracted_char_count": 3023,
+  "normalized_char_count": 2998,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 4,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

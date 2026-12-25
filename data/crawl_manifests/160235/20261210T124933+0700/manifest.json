@@ -1,0 +1,56 @@
+{
+  "id": "160235",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "160235",
+    "Số ký hiệu": "17/2023/NĐ-CP",
+    "Tên văn bản": "Nghị định số 17/2023/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/160235/20261210T124933+0700/160235.html",
+      "format": "html",
+      "size_bytes": 670934,
+      "page_count": null,
+      "sha256": "1b520ec5b17c1576b636d55edbebd844bc1d3de31278c445b2b8d5fda479fe15"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:36+07:00",
+  "extracted_at": "2026-12-10T12:49:36+07:00",
+  "reviewed_at": "2026-12-10T12:49:36+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "cac8da903e5d5fc587c77d0cd601ebe4a8171339598f2cd91dbc6bb932e0fe15",
+  "normalized_sha256": "01777d244b0e89ea000e114e8af86c4a34b90045dc144f8061b0cb2d0052e3ef",
+  "extracted_char_count": 219644,
+  "normalized_char_count": 218594,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 116,
+    "first_article": "1",
+    "last_article": "116",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 411,
+    "num_points": 459,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

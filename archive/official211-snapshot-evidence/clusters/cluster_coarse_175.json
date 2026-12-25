@@ -1,0 +1,145 @@
+{
+  "cluster_id": "cluster_coarse_175",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Hòa giải và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: hòa giải; người đại diện. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "5bbbf261-331f-5874-89ac-fdb01bf1066f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 205",
+      "span_start_char": 196921,
+      "span_end_char": 197606
+    },
+    {
+      "node_id": "309d6520-4899-574c-8395-1b8042c013d0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 206",
+      "span_start_char": 197606,
+      "span_end_char": 197827
+    },
+    {
+      "node_id": "1f168d95-66e8-5938-beb0-7eace25a4a06",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 208",
+      "span_start_char": 198220,
+      "span_end_char": 200113
+    },
+    {
+      "node_id": "277bb8a0-1faa-571b-9c32-6a3f7afe28d0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 209",
+      "span_start_char": 200113,
+      "span_end_char": 201671
+    },
+    {
+      "node_id": "e6722602-80a0-59ab-afeb-e65ac7a002a9",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 211",
+      "span_start_char": 204709,
+      "span_end_char": 206192
+    },
+    {
+      "node_id": "503bdf77-939b-59bc-aa2f-9879d6c3a1f9",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 220",
+      "span_start_char": 217001,
+      "span_end_char": 218149
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "05562d1e-523a-5f56-a4de-6ce5a793f796",
+      "canonical_name": "không được hòa giải hoặc không tiến hành hòa giải được quy định tại Điều 206 và Đ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "17265380-ceab-5ea8-8bf7-d2733625f556",
+      "canonical_name": "không được dùng vũ lực hoặc đe dọa dùng vũ lực, bắt buộc các đương sự phải thỏa t",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "85551312-d6e4-5535-a19d-0b5ce596a300",
+      "canonical_name": "giao dịch dân sự",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "321cc6de-73c0-5c87-b93a-628f34534fd5",
+      "canonical_name": "không được hòa giải",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "503f2737-8e57-5aad-aa44-a92ec786649c",
+      "canonical_name": "có quyền được xem biên bản ngay sau khi kết thúc phiên họp, yêu cầu ghi những sửa đổ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "503bdf77-939b-59bc-aa2f-9879d6c3a1f9",
+      "node_label": "Điều 220",
+      "chunk_id": "3c528aed-25ae-588d-8687-e44c2b7f8487",
+      "evidence_start": 217285,
+      "evidence_end": 217306,
+      "evidence_text": "quy định tại Điều 187",
+      "evidence_sha256": "eb0e88c9e62cf3b33929c5e3c4319abd0f4cd47360d8488bef0665bd13820eaf"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "5bbbf261-331f-5874-89ac-fdb01bf1066f",
+      "node_label": "Điều 205",
+      "chunk_id": "61211186-381a-5f9c-9324-da1e4bb3a283",
+      "evidence_start": 197169,
+      "evidence_end": 197190,
+      "evidence_text": "quy định tại Điều 206",
+      "evidence_sha256": "0d2c239d27693680d779899b1dd432aec027cd1124ddb06324823bedeee642b4"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "1f168d95-66e8-5938-beb0-7eace25a4a06",
+      "node_label": "Điều 208",
+      "chunk_id": "4dbce32d-1e44-5fdd-9069-ec1a5f45cdfa",
+      "evidence_start": 198750,
+      "evidence_end": 198771,
+      "evidence_text": "quy định tại Điều 206",
+      "evidence_sha256": "0d2c239d27693680d779899b1dd432aec027cd1124ddb06324823bedeee642b4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "hòa giải · người đại diện",
+  "topic_keywords": [
+    "Hòa giải và người đại diện",
+    "hòa giải · người đại diện",
+    "người đại diện",
+    "không được hòa giải hoặc không tiến hành hòa giải được quy định tại Điều 206 và Đ",
+    "không được dùng vũ lực hoặc đe dọa dùng vũ lực, bắt buộc các đương sự phải thỏa t",
+    "giao dịch dân sự",
+    "không được hòa giải",
+    "có quyền được xem biên bản ngay sau khi kết thúc phiên họp, yêu cầu ghi những sửa đổ"
+  ]
+}

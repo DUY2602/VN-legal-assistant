@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_249",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chuyển giao công nghệ có sử dụng vốn nhà nước",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Chuyển giao công nghệ có sử dụng vốn nhà nước; thuộc văn bản về Một số điều của luật chuyển giao công nghệ (16/VBHN-BKHCN).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "f6c924d9-a592-5c6b-8386-e5147576dc27",
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1232,
+      "span_end_char": 2811
+    },
+    {
+      "node_id": "e6ac220d-0d1c-527c-9f42-37f493c8261c",
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "label": "Điều 4",
+      "span_start_char": 6356,
+      "span_end_char": 7048
+    },
+    {
+      "node_id": "c97f1d82-c4fe-5216-8691-f187e9738ae9",
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "label": "Phụ lục IV",
+      "span_start_char": 53404,
+      "span_end_char": 55091
+    },
+    {
+      "node_id": "8f3eee9a-fc64-51cf-95a9-484b9afe2ddf",
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "label": "Phụ lục VI",
+      "span_start_char": 57632,
+      "span_end_char": 59701
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ad74d51c-ec2d-5122-89e0-0b5b9138d23a",
+      "canonical_name": "Trong trường hợp sử dụng nhiều nguồn vốn để nhận chuyển giao công nghệ,",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "node_id": "e6ac220d-0d1c-527c-9f42-37f493c8261c",
+      "node_label": "Điều 4",
+      "chunk_id": "0ba36671-1374-5dff-9fde-1e9e6923a768",
+      "evidence_start": 6876,
+      "evidence_end": 6947,
+      "evidence_text": "Trong trường hợp sử dụng nhiều nguồn vốn để nhận chuyển giao công nghệ,",
+      "evidence_sha256": "464ee1b5d8bee10586c632432f7bb582539f8b13d51708cf8209b6f28ad071f9"
+    },
+    {
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "node_id": "f6c924d9-a592-5c6b-8386-e5147576dc27",
+      "node_label": "Điều 1",
+      "chunk_id": "f6c924d9-a592-5c6b-8386-e5147576dc27",
+      "evidence_start": 1232,
+      "evidence_end": 1452,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật\nChuyển giao công nghệ về hợp đồng chuyển giao công nghệ, dịch vụ giám định\ncông nghệ và các biện pháp khuyến khích, th",
+      "evidence_sha256": "b3b379770a46edcc1ccbf8152f0ef82afb68359bbe8c00b7b3d24d5e0db756a8"
+    },
+    {
+      "vbpl_id": "64612",
+      "so_ky_hieu": "16/VBHN-BKHCN",
+      "node_id": "c97f1d82-c4fe-5216-8691-f187e9738ae9",
+      "node_label": "Phụ lục IV",
+      "chunk_id": "c97f1d82-c4fe-5216-8691-f187e9738ae9",
+      "evidence_start": 53404,
+      "evidence_end": 53624,
+      "evidence_text": "Phụ lục IV\nMẪU GIẤY CHỨNG NHẬN ĐĂNG KÝ HỢP ĐỒNG\nCHUYỂN GIAO CÔNG NGHỆ\n(Ban hành kèm theo Nghị định số 133/2008/NĐ-CP\nngày 31 tháng 12 năm 2008 của Chính phủ)\n\nTên cơ quan\ncấp Giấy chứng nhận đăng ký\nhợp đồng chuyển giao ",
+      "evidence_sha256": "5c799e8211d45ed7c6072a465f2ad5de5fc9db74d666b667f922f5b209380775"
+    }
+  ],
+  "source_topic_name": "phụ lục · Trong trường hợp sử dụng nhiều nguồn vốn để nhận chuyển giao công nghệ,",
+  "topic_keywords": [
+    "Chuyển giao công nghệ có sử dụng vốn nhà nước",
+    "phụ lục · Trong trường hợp sử dụng nhiều nguồn vốn để nhận chuyển giao công nghệ,",
+    "Trong trường hợp sử dụng nhiều nguồn vốn để nhận chuyển giao công nghệ,"
+  ]
+}

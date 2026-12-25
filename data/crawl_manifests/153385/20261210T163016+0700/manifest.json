@@ -1,0 +1,67 @@
+{
+  "id": "153385",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "153385",
+    "Số ký hiệu": "06/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 06/VBHN-BCT Thông tư quy định về quản lý website thương mại điện tử",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2022-03-15",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/153385",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/153385/20261210T163016+0700/153385.html",
+      "format": "html",
+      "size_bytes": 85185,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "66937181ed5ee88d404c0267ab7c12e28dabd75cc5f6de0ac085a875ebaa4981"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:30:41+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "not_applicable",
+  "diff_summary": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "scope_status": "in_scope",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "issues": [
+    "scanned_pdf_or_attachment_needs_ocr"
+  ]
+}

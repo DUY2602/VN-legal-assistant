@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_376",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Công nghệ và phần mềm",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: công nghệ; phần mềm. Văn bản nguồn: 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "8e389ba7-1ddc-570f-a0f8-049ed8329769",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 40",
+      "span_start_char": 35462,
+      "span_end_char": 36227
+    },
+    {
+      "node_id": "ad89da6f-560c-5461-80dd-8d7d8691e180",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 42",
+      "span_start_char": 37695,
+      "span_end_char": 38428
+    },
+    {
+      "node_id": "c042e90a-28dd-5e86-b65d-efa2d496db02",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 49",
+      "span_start_char": 41651,
+      "span_end_char": 42352
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "8e389ba7-1ddc-570f-a0f8-049ed8329769",
+      "node_label": "Điều 40",
+      "chunk_id": "7818ca2e-4126-510f-a46b-1ce4e1435f69",
+      "evidence_start": 35766,
+      "evidence_end": 35774,
+      "evidence_text": "phần mềm",
+      "evidence_sha256": "1977c09f6e6332d3ac573bf1642d58085d563bd28673ea1fdf7144cc39290eec"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "ad89da6f-560c-5461-80dd-8d7d8691e180",
+      "node_label": "Điều 42",
+      "chunk_id": "f21f8194-6130-5aea-a2be-f897d8ebaf3e",
+      "evidence_start": 38276,
+      "evidence_end": 38284,
+      "evidence_text": "phần mềm",
+      "evidence_sha256": "1977c09f6e6332d3ac573bf1642d58085d563bd28673ea1fdf7144cc39290eec"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "c042e90a-28dd-5e86-b65d-efa2d496db02",
+      "node_label": "Điều 49",
+      "chunk_id": "f91d4255-2ba4-5056-ae43-c5746823752a",
+      "evidence_start": 42264,
+      "evidence_end": 42272,
+      "evidence_text": "phần mềm",
+      "evidence_sha256": "1977c09f6e6332d3ac573bf1642d58085d563bd28673ea1fdf7144cc39290eec"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "công nghệ · phần mềm",
+  "topic_keywords": [
+    "Công nghệ và phần mềm",
+    "công nghệ · phần mềm",
+    "phần mềm",
+    "Doanh nghiệp"
+  ]
+}

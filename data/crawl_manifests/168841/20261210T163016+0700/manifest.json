@@ -1,0 +1,76 @@
+{
+  "id": "168841",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "168841",
+    "Số ký hiệu": "06/VBHN-BTTTT",
+    "Tên văn bản": "Văn bản hợp nhất số 06/VBHN-BTTTT Quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Ngày ban hành": "2024-07-22",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/168841",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/168841/tvVanBanGoc_06VBHN-BTTTT-%C4%91%C3%A3%20n%C3%A9n.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/168841/20261210T163016+0700/168841.html",
+      "format": "html",
+      "size_bytes": 86749,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "7c4d4ee13a47c446e8fe29ab78a9187b7f7d4aeedb14f20204a9f9cf0ffb1e72"
+    },
+    {
+      "path": "../VN-legal-raw-archive/168841/20261210T163016+0700/tvVanBanGoc_06VBHN-BTTTT-đã nén.pdf",
+      "format": "pdf",
+      "size_bytes": 14869537,
+      "page_count": 79,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "e41ca1998e4ddb007cd78f0f98605ad7fc1ed400e943fb0c4f9f2ffb3ae6177e"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:30:16+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "not_applicable",
+  "diff_summary": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "scope_status": "in_scope",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "issues": [
+    "scanned_pdf_or_attachment_needs_ocr"
+  ]
+}

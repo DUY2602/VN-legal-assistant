@@ -1,0 +1,56 @@
+{
+  "id": "105007",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "105007",
+    "Số ký hiệu": "04/2016/TT-BCT",
+    "Tên văn bản": "Thông tư số 04/2016/TT-BCT Sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương về thủ tục hành chính trong lĩnh vực thương mại điện tử, hóa chất, sản xuất kinh doanh rượu, nhượng quyền thương mại, hoạt động mua bán hàng hóa qua sở giao dịch hàng hóa, năng lượng, an toàn thực phẩm và điện lực",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/105007",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/105007/20261210T124933+0700/105007.html",
+      "format": "html",
+      "size_bytes": 118203,
+      "page_count": null,
+      "sha256": "4114c04403a18fd136b90505d678b3b50946d55cfd3eb39aef70de863b96d408"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:40+07:00",
+  "extracted_at": "2026-12-10T12:49:40+07:00",
+  "reviewed_at": "2026-12-10T12:49:40+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "14d691b81c970fc2796c7e6a3271210dcd26ebab6d92d85cb469ee074565b628",
+  "normalized_sha256": "7725dc855e9db83e415a97cba603bd255e6e02c588fafa350469d178f0330145",
+  "extracted_char_count": 10386,
+  "normalized_char_count": 10305,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 12,
+    "first_article": "1",
+    "last_article": "12",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 20,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

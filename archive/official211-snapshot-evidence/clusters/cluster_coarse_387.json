@@ -1,0 +1,107 @@
+{
+  "cluster_id": "cluster_coarse_387",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Phí lệ phí và quản lý và sử dụng phí, lệ phí",
+  "naming_reason": "Chủ đề phí lệ phí; tiêu đề thành viên: Quản lý và sử dụng phí, lệ phí; văn bản nguồn 263/2016/TT-BTC.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "dd89755d-ba3f-5cbf-844d-d3ac9c90a3f4",
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "label": "Điều 1",
+      "span_start_char": 1114,
+      "span_end_char": 1615
+    },
+    {
+      "node_id": "4ec1dc9a-ab14-55ac-b80d-7ce387c79b7f",
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "label": "Điều 6",
+      "span_start_char": 3521,
+      "span_end_char": 4157
+    },
+    {
+      "node_id": "12453dc8-827c-556e-8840-1f8d5cc95364",
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "label": "Phần mở đầu",
+      "span_start_char": 1615,
+      "span_end_char": 14903
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "93fd6f2b-1e18-5aa0-8209-4e20f557225f",
+      "canonical_name": "Bộ Tài chính",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "0e9321da-e921-5566-a0f5-23551a2d280f",
+      "canonical_name": "Cục Sở hữu trí tuệ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "node_id": "dd89755d-ba3f-5cbf-844d-d3ac9c90a3f4",
+      "node_label": "Điều 1",
+      "chunk_id": "475f6c68-c2ad-50d2-ae23-90b0b79008df",
+      "evidence_start": 727,
+      "evidence_end": 787,
+      "evidence_text": "sửa đổi, bổ sung một số điều của Nghị định số 103/2006/NĐ-CP",
+      "evidence_sha256": "48d0e52c25bf3eba4a1c08b28ccf43a703080372a0b55d065741b854ad5bc5a0"
+    },
+    {
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "node_id": "4ec1dc9a-ab14-55ac-b80d-7ce387c79b7f",
+      "node_label": "Điều 6",
+      "chunk_id": "25c21020-1693-5aa6-bfca-24bab02f14a0",
+      "evidence_start": 3966,
+      "evidence_end": 4018,
+      "evidence_text": "quy định chi tiết một số điều của Luật phí và lệ phí",
+      "evidence_sha256": "738593a6e31cc5f46dcb5d6cdf15ba1909d502bd618ca9b04c68cd4ce731c3c4"
+    },
+    {
+      "vbpl_id": "119129",
+      "so_ky_hieu": "263/2016/TT-BTC",
+      "node_id": "12453dc8-827c-556e-8840-1f8d5cc95364",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "c06e6d33-892e-534c-8579-0860fe7fa370",
+      "evidence_start": 1883,
+      "evidence_end": 1901,
+      "evidence_text": "Cục Sở hữu trí tuệ",
+      "evidence_sha256": "c13d84396984c97a0922496347410168a6137137912d92f1d1908b1faf694b15"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "phí lệ phí · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Phí lệ phí và quản lý và sử dụng phí, lệ phí",
+    "phí lệ phí · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "quyền sở hữu công nghiệp",
+    "Bộ Tài chính",
+    "Cục Sở hữu trí tuệ"
+  ]
+}

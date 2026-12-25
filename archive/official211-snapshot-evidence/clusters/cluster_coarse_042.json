@@ -1,0 +1,264 @@
+{
+  "cluster_id": "cluster_coarse_042",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Lập nhiệm vụ khảo sát và tổ chức thực hiện công tác khảo sát",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Lập nhiệm vụ khảo sát và tổ chức thực hiện công tác khảo sát; thuộc văn bản về Quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách… (73/2019/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 21,
+  "member_articles": [
+    {
+      "node_id": "4a4952ea-b74e-556e-8ef5-5736e6056067",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 10430,
+      "span_end_char": 11767
+    },
+    {
+      "node_id": "ed887a79-c83f-5476-a9c6-64569d6ff257",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 11767,
+      "span_end_char": 11969
+    },
+    {
+      "node_id": "268f9a5c-bd17-5b11-8808-d46544a0bb16",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 15285,
+      "span_end_char": 15868
+    },
+    {
+      "node_id": "6574a4c0-19d2-5f04-bdae-e92c45d73bf2",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 15868,
+      "span_end_char": 16965
+    },
+    {
+      "node_id": "9d3cfc96-8a2a-57db-80e8-637b26ace20c",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 16965,
+      "span_end_char": 17355
+    },
+    {
+      "node_id": "53bc8ef4-0ac9-5f65-94ed-87a6e26d3399",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 18512,
+      "span_end_char": 19021
+    },
+    {
+      "node_id": "55f156c5-9bea-5bb6-8e61-91b6ce7aada5",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 34829,
+      "span_end_char": 35063
+    },
+    {
+      "node_id": "8547f17a-7aa6-5710-abe0-90a197b70ef1",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 35914,
+      "span_end_char": 36487
+    },
+    {
+      "node_id": "81b70e26-2191-5af8-a37d-09662213ef8f",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 31",
+      "span_start_char": 47148,
+      "span_end_char": 47854
+    },
+    {
+      "node_id": "291638f5-1108-5c0f-bdcc-24b8cbf181d1",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 48650,
+      "span_end_char": 49498
+    },
+    {
+      "node_id": "8b76534d-ac14-586b-b8cc-6f0c97fb8dab",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 34",
+      "span_start_char": 49498,
+      "span_end_char": 50415
+    },
+    {
+      "node_id": "1300c0e5-af6a-5af1-b565-b73bd06cf034",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 36",
+      "span_start_char": 54047,
+      "span_end_char": 55077
+    },
+    {
+      "node_id": "f6f4999f-857a-55a6-8c41-08797d8c3036",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 55077,
+      "span_end_char": 55289
+    },
+    {
+      "node_id": "55ed7b43-47c5-57c8-a90b-0a3d93c4aa71",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 57410,
+      "span_end_char": 57575
+    },
+    {
+      "node_id": "8d34695d-c8bb-51ef-adae-e54a77a818e7",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 40",
+      "span_start_char": 57575,
+      "span_end_char": 57991
+    },
+    {
+      "node_id": "69a98112-6dce-5311-a2a7-21b47a4f3fbe",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 41",
+      "span_start_char": 57991,
+      "span_end_char": 58363
+    },
+    {
+      "node_id": "6494921b-dace-55d4-82a3-73085f87bf49",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 42",
+      "span_start_char": 58363,
+      "span_end_char": 58984
+    },
+    {
+      "node_id": "f55f2b92-68cc-5993-acb7-6fc17667c074",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 45",
+      "span_start_char": 64489,
+      "span_end_char": 65439
+    },
+    {
+      "node_id": "fc1673a6-4001-5994-921d-c6335f69c51c",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 46",
+      "span_start_char": 65492,
+      "span_end_char": 66850
+    },
+    {
+      "node_id": "e2d02640-314c-5319-b95d-5daaa16ff5a5",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 69636,
+      "span_end_char": 70050
+    },
+    {
+      "node_id": "8d35d24e-7906-59ee-bb56-23ba814edc94",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 50",
+      "span_start_char": 70422,
+      "span_end_char": 70934
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "4bfa6c65-90b8-51d8-9501-5f89cdab8846",
+      "canonical_name": "trong trường hợp thuê tổ chức, cá nhân thực hiện khảo sát)",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "71cd3539-d14f-528b-b734-94fa5f803027",
+      "canonical_name": "có trách nhiệm xem xét, quyết định việc khảo sát bổ sung",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "5e06ff0c-864e-52d2-b680-e32365918698",
+      "canonical_name": "trong trường hợp tiến độ ở một số giai đoạn bị kéo dài nhưng không được làm ảnh hưởng đến tổ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "719dc29b-2227-5684-b617-a68e3e713763",
+      "canonical_name": "có nghĩa vụ lập tiến độ thực hiện chi tiết, bố trí xen kẽ kết hợp các công việc cần thự",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "03b4c21a-11d5-53f6-99bb-ffcb5e230dfe",
+      "canonical_name": "có trách nhiệm theo dõi, giám sát và điều chỉnh tiến độ trong trường hợp tiến độ ở một số",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "55f165e5-1c7a-54a9-ad7a-ba27f2322c7a",
+      "canonical_name": "không được làm ảnh hưởng đến tổng tiến độ của dự án",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "291638f5-1108-5c0f-bdcc-24b8cbf181d1",
+      "node_label": "Điều 33",
+      "chunk_id": "2d9adbdc-f1e6-568d-834c-dd5ddb71c69f",
+      "evidence_start": 49291,
+      "evidence_end": 49383,
+      "evidence_text": "trong trường hợp tiến độ ở một số giai đoạn bị kéo dài nhưng không được làm ảnh hưởng đến tổ",
+      "evidence_sha256": "5e1b742c958d12f8345080328ef9e39ad48979d422d274b0695a8cf8180f3765"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "8547f17a-7aa6-5710-abe0-90a197b70ef1",
+      "node_label": "Điều 25",
+      "chunk_id": "cc4b463a-61ab-5e30-815e-0b5de75f24ee",
+      "evidence_start": 36213,
+      "evidence_end": 36238,
+      "evidence_text": "theo quy định tại Điều 14",
+      "evidence_sha256": "29e2d22c721cf34709941abcf1498433363ba44f43638c5adda3d61d322090ae"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "53bc8ef4-0ac9-5f65-94ed-87a6e26d3399",
+      "node_label": "Điều 15",
+      "chunk_id": "8fb12818-b9a9-5c00-955e-bba005689121",
+      "evidence_start": 18624,
+      "evidence_end": 18682,
+      "evidence_text": "trong trường hợp thuê tổ chức, cá nhân thực hiện khảo sát)",
+      "evidence_sha256": "ea8d728cfc0c312bc705c20f5850a32762f957ff249c30b9264d8950e0c1d0e9"
+    }
+  ],
+  "source_topic_name": "dự án · trong trường hợp thuê tổ chức, cá nhân thực hiện khảo sát)",
+  "topic_keywords": [
+    "Lập nhiệm vụ khảo sát và tổ chức thực hiện công tác khảo sát",
+    "dự án · trong trường hợp thuê tổ chức, cá nhân thực hiện khảo sát)",
+    "trong trường hợp thuê tổ chức, cá nhân thực hiện khảo sát)",
+    "có trách nhiệm xem xét, quyết định việc khảo sát bổ sung",
+    "trong trường hợp tiến độ ở một số giai đoạn bị kéo dài nhưng không được làm ảnh hưởng đến tổ",
+    "có nghĩa vụ lập tiến độ thực hiện chi tiết, bố trí xen kẽ kết hợp các công việc cần thự",
+    "có trách nhiệm theo dõi, giám sát và điều chỉnh tiến độ trong trường hợp tiến độ ở một số",
+    "không được làm ảnh hưởng đến tổng tiến độ của dự án"
+  ]
+}

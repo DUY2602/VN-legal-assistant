@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_427",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Chữ ký số và dịch vụ chứng thực chữ ký số chuyên dùng chính phủ",
+  "naming_reason": "Chủ đề chữ ký số; tiêu đề thành viên: Dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ; văn bản nguồn 68/2024/NĐ-CP; 130/2018/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "f2b0bdb5-7794-549a-a877-7aaf0bf8f1e4",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 36",
+      "span_start_char": 39848,
+      "span_end_char": 43343
+    },
+    {
+      "node_id": "18aa4ed0-1304-538a-a469-dfe154d82723",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 56",
+      "span_start_char": 63285,
+      "span_end_char": 63771
+    },
+    {
+      "node_id": "33f6d4fd-8adc-525d-9854-cf869bfd158a",
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 5066
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "27144",
+      "so_ky_hieu": "38/2011/TT-BLĐTBXH",
+      "node_id": "33f6d4fd-8adc-525d-9854-cf869bfd158a",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "4b53b5d2-aeac-5fb0-9eb6-fb483412819d",
+      "evidence_start": 432,
+      "evidence_end": 478,
+      "evidence_text": "Căn cứ Luật Dạy nghề ngày 29 tháng 11 năm 2006",
+      "evidence_sha256": "97da903f0291aedbc2b6e5d92f394c058ad295bc2f73e8ebf7d6d6aa55ef5948"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "f2b0bdb5-7794-549a-a877-7aaf0bf8f1e4",
+      "node_label": "Điều 36",
+      "chunk_id": "706eaf3d-8ba2-55ae-8fbd-d91fd5941a9b",
+      "evidence_start": 43308,
+      "evidence_end": 43327,
+      "evidence_text": "quy định tại Điều 2",
+      "evidence_sha256": "59ce381a54d73a71f6478c73dd2d870807fa7e772b5aae0a75e418c88a7876b2"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "18aa4ed0-1304-538a-a469-dfe154d82723",
+      "node_label": "Điều 56",
+      "chunk_id": "cb85ab2a-f5d4-577c-ba1e-213afdce1961",
+      "evidence_start": 63335,
+      "evidence_end": 63344,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "chữ ký số · CHÍNH PHỦ",
+  "topic_keywords": [
+    "Chữ ký số và dịch vụ chứng thực chữ ký số chuyên dùng chính phủ",
+    "chữ ký số · CHÍNH PHỦ",
+    "CHÍNH PHỦ",
+    "dữ liệu"
+  ]
+}

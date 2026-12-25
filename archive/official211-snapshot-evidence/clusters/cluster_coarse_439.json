@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_439",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Sở hữu công và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: sở hữu công; dữ liệu. Văn bản nguồn: 23/2023/TT-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "a2629dcc-303f-5dc3-8b6a-5a8f7505fe47",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 42",
+      "span_start_char": 149160,
+      "span_end_char": 150251
+    },
+    {
+      "node_id": "7aae1b13-45c0-5397-bd62-4f59100d7511",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 43",
+      "span_start_char": 150251,
+      "span_end_char": 150790
+    },
+    {
+      "node_id": "ec287158-757e-5d0b-96b6-1145d70c8d1b",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 45",
+      "span_start_char": 151003,
+      "span_end_char": 151870
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "0e9321da-e921-5566-a0f5-23551a2d280f",
+      "canonical_name": "Cục Sở hữu trí tuệ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ad4804ca-fb67-5e34-879e-2dc1c6687497",
+      "canonical_name": "có trách nhiệm thực hiện việc xây dựng, quản lý các cơ sở dữ liệu thông tin sở hữu công ng",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "88bc6370-f25f-557a-8085-bab42a33255b",
+      "canonical_name": "với điều kiện phải trả chi phí theo quy định",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "a2629dcc-303f-5dc3-8b6a-5a8f7505fe47",
+      "node_label": "Điều 42",
+      "chunk_id": "223c6ef2-7fb4-50b8-baec-41d472d0a83a",
+      "evidence_start": 149237,
+      "evidence_end": 149255,
+      "evidence_text": "Cục Sở hữu trí tuệ",
+      "evidence_sha256": "c13d84396984c97a0922496347410168a6137137912d92f1d1908b1faf694b15"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "7aae1b13-45c0-5397-bd62-4f59100d7511",
+      "node_label": "Điều 43",
+      "chunk_id": "3d9c960d-8b5e-5284-a50a-0809c0c75e99",
+      "evidence_start": 150547,
+      "evidence_end": 150565,
+      "evidence_text": "Cục Sở hữu trí tuệ",
+      "evidence_sha256": "c13d84396984c97a0922496347410168a6137137912d92f1d1908b1faf694b15"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "ec287158-757e-5d0b-96b6-1145d70c8d1b",
+      "node_label": "Điều 45",
+      "chunk_id": "b14c0aed-2054-5995-aa5e-5f0858d14407",
+      "evidence_start": 151619,
+      "evidence_end": 151637,
+      "evidence_text": "Cục Sở hữu trí tuệ",
+      "evidence_sha256": "c13d84396984c97a0922496347410168a6137137912d92f1d1908b1faf694b15"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "sở hữu công · dữ liệu",
+  "topic_keywords": [
+    "Sở hữu công và dữ liệu",
+    "sở hữu công · dữ liệu",
+    "dữ liệu",
+    "Cục Sở hữu trí tuệ",
+    "quyền sở hữu công nghiệp",
+    "văn bằng bảo hộ",
+    "có trách nhiệm thực hiện việc xây dựng, quản lý các cơ sở dữ liệu thông tin sở hữu công ng",
+    "với điều kiện phải trả chi phí theo quy định"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "120360",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "120360",
+    "Số ký hiệu": "06/2017/QĐ-TTg",
+    "Tên văn bản": "Quyết định số 06/2017/QĐ-TTg Về việc áp dụng cơ chế tài chính đối với Cục Sở hữu trí tuệ",
+    "Loại văn bản": "Quyết định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/120360",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/120360/20261210T132627+0700/120360.html",
+      "format": "html",
+      "size_bytes": 92922,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4b2e828bae1362d974400cbe94443dfe4ed4b74bc4b8ec8fabe4a4b2c1fd2ced"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:15+07:00",
+  "extracted_at": "2026-12-10T13:27:15+07:00",
+  "reviewed_at": "2026-12-10T13:27:15+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "7d29c294b688900f2e4c20bbd383f0330b4c281e43843df281f7eef746570a8b",
+  "normalized_sha256": "da14790951de8cf71547202144b468f6d8fd4efc552b99b125dc592a66b9a5af",
+  "extracted_char_count": 2069,
+  "normalized_char_count": 2049,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

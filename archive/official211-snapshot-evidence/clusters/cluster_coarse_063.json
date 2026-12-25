@@ -1,0 +1,208 @@
+{
+  "cluster_id": "cluster_coarse_063",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hiệu lực của hợp đồng bảo đảm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hiệu lực của hợp đồng bảo đảm; văn bản nguồn: 21/2021/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 14,
+  "member_articles": [
+    {
+      "node_id": "5670e1c1-d5be-5c4f-a5fa-145514108795",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 19793,
+      "span_end_char": 20663
+    },
+    {
+      "node_id": "b6141602-e239-54fc-810b-b92b59ceff36",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 20663,
+      "span_end_char": 22401
+    },
+    {
+      "node_id": "0b70cdaa-2e32-51ee-9ebc-51b9640a7cf4",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 24",
+      "span_start_char": 22401,
+      "span_end_char": 22821
+    },
+    {
+      "node_id": "c83453ce-e5db-537d-8927-2b170464564a",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 22821,
+      "span_end_char": 23639
+    },
+    {
+      "node_id": "1ac9b81a-e501-5a4b-ac04-c0c3147593b5",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 28030,
+      "span_end_char": 29668
+    },
+    {
+      "node_id": "b8fbca7e-40cd-5e4b-8c91-e96e52fc614c",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 31",
+      "span_start_char": 29668,
+      "span_end_char": 30651
+    },
+    {
+      "node_id": "2712d0de-cb47-53e8-84ee-a6e76adc8ccc",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 32",
+      "span_start_char": 30651,
+      "span_end_char": 31107
+    },
+    {
+      "node_id": "8f9372e2-0821-515d-9aee-34b8fefa0ff7",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 31107,
+      "span_end_char": 31460
+    },
+    {
+      "node_id": "521649e0-c7d8-549b-82ab-94946c986ce1",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 37",
+      "span_start_char": 34592,
+      "span_end_char": 34841
+    },
+    {
+      "node_id": "88a76c62-9680-5931-90cd-3e1a26e2340b",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 43",
+      "span_start_char": 39951,
+      "span_end_char": 40460
+    },
+    {
+      "node_id": "c51f080a-2f66-53d8-a544-585243ce0567",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 44",
+      "span_start_char": 40460,
+      "span_end_char": 41947
+    },
+    {
+      "node_id": "155ed508-1b72-5e13-abae-87c296b25e6a",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 45",
+      "span_start_char": 41947,
+      "span_end_char": 42325
+    },
+    {
+      "node_id": "f45e49ce-4c75-526a-8785-1f883dcfea0f",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 46",
+      "span_start_char": 42325,
+      "span_end_char": 43584
+    },
+    {
+      "node_id": "b8167e00-cb29-5c0d-a1ce-6fddd6b9700f",
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 44334,
+      "span_end_char": 45333
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "9fc74094-c8fa-5d03-8a8f-0efb40f41c8a",
+      "canonical_name": "trong trường hợp hợp đồng bảo đảm đã có hiệu lực pháp luật",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b16bff99-9207-5f36-addc-6900b3744153",
+      "canonical_name": "trong trường hợp người khác đang quản lý trực tiếp tài sản mà tài sản này được dùng để cầm c",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4dc53a00-84c3-5e78-b39e-a368758084b7",
+      "canonical_name": "trong trường hợp các bên không thỏa thuận cụ thể về phạm vi nghĩa vụ trong tương lai, thời h",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "812a479c-b56d-5b2f-aa9a-9b9babfd3cd6",
+      "canonical_name": "trong trường hợp bên bảo đảm hoặc bên nhận bảo đảm gồm nhiều người",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "bcca7438-b1d5-5e44-ac4d-f45fcad19eb0",
+      "canonical_name": "trong trường hợp các phần nội dung khác của hợp đồng bảo đảm không vi phạm",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "df69c75f-4371-5d09-8406-9e6ffeb3649d",
+      "canonical_name": "trong trường hợp một nghĩa vụ được bảo đảm thực hiện bằng nhiều tài sản",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "1ac9b81a-e501-5a4b-ac04-c0c3147593b5",
+      "node_label": "Điều 30",
+      "chunk_id": "352db203-66d4-57fb-809a-7c4937cf76f7",
+      "evidence_start": 28468,
+      "evidence_end": 28488,
+      "evidence_text": "quy định tại Điều 27",
+      "evidence_sha256": "34bd01d0ac0b6786b524de47a7aaf47e7fa03761a0253c32c759cacc235a222f"
+    },
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "c51f080a-2f66-53d8-a544-585243ce0567",
+      "node_label": "Điều 44",
+      "chunk_id": "f62757f2-d6f3-5395-bcc7-fc6a9039cdf2",
+      "evidence_start": 40950,
+      "evidence_end": 40979,
+      "evidence_text": "quy định tại khoản 2 Điều 335",
+      "evidence_sha256": "5ce63c7202c25a2332970b9c3fee71e5c076510ceb10fea2abdf0c13fdfd3952"
+    },
+    {
+      "vbpl_id": "147004",
+      "so_ky_hieu": "21/2021/NĐ-CP",
+      "node_id": "b6141602-e239-54fc-810b-b92b59ceff36",
+      "node_label": "Điều 23",
+      "chunk_id": "c151825b-47b6-5c16-92f7-51989a753ebe",
+      "evidence_start": 21403,
+      "evidence_end": 21579,
+      "evidence_text": ".\nNắm giữ tài sản bảo đảm quy định tại khoản này là việc bên nhận bảo đảm trực tiếp quản lý, kiểm soát, chi phối tài sản bảo đảm hoặc là việc người khác quản lý tài sản bảo đảm",
+      "evidence_sha256": "da3f1084cf9aed52721b3932f42c17754587b30e6e0173e6bb2e6ede5ffef229"
+    }
+  ],
+  "source_topic_name": "bảo đảm · trong trường hợp hợp đồng bảo đảm đã có hiệu lực pháp luật",
+  "topic_keywords": [
+    "Hiệu lực của hợp đồng bảo đảm",
+    "bảo đảm · trong trường hợp hợp đồng bảo đảm đã có hiệu lực pháp luật",
+    "trong trường hợp hợp đồng bảo đảm đã có hiệu lực pháp luật",
+    "trong trường hợp người khác đang quản lý trực tiếp tài sản mà tài sản này được dùng để cầm c",
+    "trong trường hợp các bên không thỏa thuận cụ thể về phạm vi nghĩa vụ trong tương lai, thời h",
+    "trong trường hợp bên bảo đảm hoặc bên nhận bảo đảm gồm nhiều người",
+    "trong trường hợp các phần nội dung khác của hợp đồng bảo đảm không vi phạm",
+    "trong trường hợp một nghĩa vụ được bảo đảm thực hiện bằng nhiều tài sản"
+  ]
+}

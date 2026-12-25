@@ -1,0 +1,117 @@
+{
+  "cluster_id": "cluster_coarse_119",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bãi bỏ quy định về chữ ký số, chứng thư số và dịch vụ chứng thực",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 04/2016/TT-BCT; đối chiếu tiêu đề thành viên: Bãi bỏ Thông tư số 09/2011/TT-BCT ngày 30 tháng 3 năm 2011 của Bộ trưởng Bộ Công Thương quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Bộ Công Thương. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/2016/TT-BCT, Điều 1, 6, 7, 8. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "2aac26e9-aa44-5bd3-a086-bd021c400b2e",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 1",
+      "span_start_char": 1422,
+      "span_end_char": 1627
+    },
+    {
+      "node_id": "29d195cc-5ccd-5b17-ba0a-074bc2d53393",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 6",
+      "span_start_char": 6463,
+      "span_end_char": 6972
+    },
+    {
+      "node_id": "90977346-20be-50f3-942d-715f9ca6908d",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 7",
+      "span_start_char": 6972,
+      "span_end_char": 7747
+    },
+    {
+      "node_id": "d65eea04-a512-569e-8c47-614e76cc1ea6",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 8",
+      "span_start_char": 7747,
+      "span_end_char": 8296
+    },
+    {
+      "node_id": "7fde18c8-3b66-5df2-88bf-5d7e57f4b726",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 9",
+      "span_start_char": 8296,
+      "span_end_char": 8869
+    },
+    {
+      "node_id": "71987646-435c-57a5-9c27-83310393961d",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 10",
+      "span_start_char": 8869,
+      "span_end_char": 9455
+    },
+    {
+      "node_id": "dc0e9195-1f21-58d7-a518-85d7f3310097",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 11",
+      "span_start_char": 9455,
+      "span_end_char": 9995
+    },
+    {
+      "node_id": "13f93839-8982-55af-968f-fd3e1817b66a",
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "label": "Điều 12",
+      "span_start_char": 9995,
+      "span_end_char": 10244
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "node_id": "2aac26e9-aa44-5bd3-a086-bd021c400b2e",
+      "node_label": "Điều 1",
+      "chunk_id": "2aac26e9-aa44-5bd3-a086-bd021c400b2e",
+      "evidence_start": 1422,
+      "evidence_end": 1642,
+      "evidence_text": "Điều 1. Bãi bỏ Thông tư số 09/2011/TT-BCT ngày 30 tháng 3 năm 2011 của Bộ trưởng Bộ Công Thương quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Bộ Công Thương\nĐiều 2. Bãi bỏ,",
+      "evidence_sha256": "90422485fff2bc1defd34b12a69d94eba6ee3ee447edbc4c2b6065a43ea4cee8"
+    },
+    {
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "node_id": "29d195cc-5ccd-5b17-ba0a-074bc2d53393",
+      "node_label": "Điều 6",
+      "chunk_id": "29d195cc-5ccd-5b17-ba0a-074bc2d53393",
+      "evidence_start": 6463,
+      "evidence_end": 6683,
+      "evidence_text": "Điều 6. Sửa đổi, bổ sung quy định về hình thức bản sao tại Thông tư số 09/2006/TT-BTM ngày 25 tháng 5 năm 2006 của Bộ Thương mại hướng dẫn đăng ký hoạt động nhượng quyền thương mại\nSửa đổi, bổ sung \"Bản sao có công chứng",
+      "evidence_sha256": "bdf5f55e0269ffb454e667bfafd7d4035a73faa10aae0d18bbebbe96ae367eb7"
+    },
+    {
+      "vbpl_id": "105007",
+      "so_ky_hieu": "04/2016/TT-BCT",
+      "node_id": "90977346-20be-50f3-942d-715f9ca6908d",
+      "node_label": "Điều 7",
+      "chunk_id": "90977346-20be-50f3-942d-715f9ca6908d",
+      "evidence_start": 6972,
+      "evidence_end": 7192,
+      "evidence_text": "Điều 7. Sửa đổi, bổ sung quy định về hình thức bản sao tại Thông tư số 03/2009/TT-BCT ngày 10 tháng 02 năm 2009 của Bộ trưởng Bộ Công Thương hướng dẫn hồ sơ, trình tự, thủ tục cấp Giấy phép thành lập và quy định chế độ b",
+      "evidence_sha256": "1f30b382227df4d9a32e57b094f4453c165953d82f2059c9295da5440420c1da"
+    }
+  ],
+  "source_topic_name": "quy định · Điều 1",
+  "topic_keywords": [
+    "Bãi bỏ quy định về chữ ký số, chứng thư số và dịch vụ chứng thực",
+    "quy định · Điều 1"
+  ]
+}

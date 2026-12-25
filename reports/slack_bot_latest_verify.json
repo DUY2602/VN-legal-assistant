@@ -1,0 +1,20 @@
+{
+  "warm_up_ms": 24101.5,
+  "cases": [
+    {
+      "case": "1_latest_ip_law",
+      "latency_ms": 10053.3,
+      "reply": "Văn bản mới nhất hiện có trong kho liên quan tới câu hỏi là *Văn bản hợp nhất Nghị định số 65/2023/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU VÀ BIỆN PHÁP THI HÀNH LUẬT SỞ HỮU TRÍ TUỆ VỀ SỞ HỮU CÔNG NGHIỆP, BẢO VỆ QUYỀN SỞ HỮU CÔNG NGHIỆP, QUYỀN ĐỐI VỚI GIỐNG CÂY TRỒNG VÀ QUẢN LÝ NHÀ NƯỚC VỀ SỞ HỮU TRÍ TUỆ* (*04/VBHN-BKHCN*, ban hành 2026-04-23, trạng thái: Chưa xác định):\n\n“Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15 ; Căn cứ Luật Sở hữu trí tuệ số 50/2005/QH11 , được sửa đổi, bổ sung bởi Luật số 36/2009/QH12 , Luật số 42/2019/QH14 , Luật số 07/2022/QH15 , Luật số 93/2025/QH15 và Luật số 131/2025/QH15 ; Theo đề nghị của Bộ trưởng Bộ Khoa học và Công nghệ; Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ, được sửa đổi, bổ sung bởi Nghị...\n\nNguồn: *04/VBHN-BKHCN · Điều 125*"
+    },
+    {
+      "case": "2_specific_article",
+      "latency_ms": 11834.3,
+      "reply": "Theo *Điều 6 50/2005/QH11*:\n\nĐiều 6. Căn cứ phát sinh, xác lập quyền sở hữu trí tuệ 1. Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký. 2. Quyền liên quan phát sinh kể từ khi cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng, tín hiệu vệ tinh mang chương trình được mã hoá được định hình hoặc thực hiện mà không gây phương hại đến quyền tác giả. 3. Quyền sở hữu công nghiệp được xác lập như sau: a) Quyền sở hữu công nghiệp...\n\nNguồn: *50/2005/QH11 · Điều 6*"
+    },
+    {
+      "case": "3_abstention_question",
+      "latency_ms": 10755.2,
+      "reply": "Chưa đủ căn cứ trong kho tri thức hiện tại để trả lời câu hỏi này. Bạn vui lòng thu hẹp phạm vi hoặc bổ sung thêm thông tin, văn bản cần tra cứu."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "cluster_id": "cluster_coarse_030",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Kiến nghị áp dụng biện pháp khẩn cấp để bảo vệ lợi ích công cộng và quyền hợp pháp",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Kiến nghị áp dụng biện pháp khẩn cấp tạm thời của cơ quan, tổ chức, cá nhân khởi kiện vụ án để bảo vệ lợi ích công cộng, lợi ích của Nhà nước, quyền và lợi ích hợp pháp của người khác; văn bản nguồn: 92/2015/QH13. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 26,
+  "member_articles": [
+    {
+      "node_id": "e3e6eee3-6d63-5c92-90e2-a5fb9f0efd1f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 112",
+      "span_start_char": 120114,
+      "span_end_char": 120441
+    },
+    {
+      "node_id": "2427e454-6524-5b23-8844-d18299b066dd",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 115",
+      "span_start_char": 123091,
+      "span_end_char": 123662
+    },
+    {
+      "node_id": "a4a3c0a5-6af0-54a6-bed7-2d49dc9b8e98",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 116",
+      "span_start_char": 123662,
+      "span_end_char": 124004
+    },
+    {
+      "node_id": "a40105fe-b920-5515-99fe-0de8e09288fc",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 117",
+      "span_start_char": 124004,
+      "span_end_char": 124329
+    },
+    {
+      "node_id": "c0d6e021-b638-58b7-a385-300fbe1bb10c",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 118",
+      "span_start_char": 124329,
+      "span_end_char": 125007
+    },
+    {
+      "node_id": "79d280a7-176f-5819-839a-f6f8d4c09871",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 119",
+      "span_start_char": 125007,
+      "span_end_char": 125554
+    },
+    {
+      "node_id": "0c5f7817-bab6-54bf-a9ba-6b8c7b0ae4c4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 120",
+      "span_start_char": 125554,
+      "span_end_char": 125963
+    },
+    {
+      "node_id": "8d8c155d-f0a4-5c30-ac93-5acc7c3e3ca2",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 121",
+      "span_start_char": 125963,
+      "span_end_char": 126314
+    },
+    {
+      "node_id": "523fc288-631a-5039-8826-046063e91796",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 122",
+      "span_start_char": 126314,
+      "span_end_char": 126644
+    },
+    {
+      "node_id": "83f9bb9e-2f92-547d-8cf4-4e9760d747d6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 123",
+      "span_start_char": 126644,
+      "span_end_char": 126982
+    },
+    {
+      "node_id": "9f7a9aa2-b21b-525f-9748-8f7b31995d00",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 124",
+      "span_start_char": 126982,
+      "span_end_char": 127400
+    },
+    {
+      "node_id": "162704da-1d96-518d-ab74-aaab1e5cd398",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 125",
+      "span_start_char": 127400,
+      "span_end_char": 127692
+    },
+    {
+      "node_id": "4aa2f0df-ee7d-51d0-b345-1b7ae770efc5",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 126",
+      "span_start_char": 127692,
+      "span_end_char": 127983
+    },
+    {
+      "node_id": "375f58e1-9ed5-585b-b6b2-b095652af6ba",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 127",
+      "span_start_char": 127983,
+      "span_end_char": 128392
+    },
+    {
+      "node_id": "584293f1-c20f-5865-bc01-41313b6196ef",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 128",
+      "span_start_char": 128392,
+      "span_end_char": 128801
+    },
+    {
+      "node_id": "9eb0e19e-3522-5b6d-88a5-b4b972ca8fc4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 129",
+      "span_start_char": 128801,
+      "span_end_char": 129096
+    },
+    {
+      "node_id": "09bece0f-7371-5e8e-bfa8-7d6683d007dd",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 130",
+      "span_start_char": 129096,
+      "span_end_char": 129468
+    },
+    {
+      "node_id": "95a9f218-839d-5564-be34-792f99da66e5",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 131",
+      "span_start_char": 129468,
+      "span_end_char": 131040
+    },
+    {
+      "node_id": "e7918a74-2ad6-5af0-ab04-b6a28f42be78",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 132",
+      "span_start_char": 131040,
+      "span_end_char": 131299
+    },
+    {
+      "node_id": "e94a17f1-956f-5c0f-8a97-f37218b3129c",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 134",
+      "span_start_char": 134417,
+      "span_end_char": 135145
+    },
+    {
+      "node_id": "f5556ac8-d937-5259-a9de-8a7b04fc128d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 135",
+      "span_start_char": 135145,
+      "span_end_char": 135426
+    },
+    {
+      "node_id": "d9e4a11a-e454-5ab3-9d68-6c3f127b217f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 137",
+      "span_start_char": 136775,
+      "span_end_char": 137127
+    },
+    {
+      "node_id": "ad383e79-d3e8-50d8-9a25-013e30b976c3",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 138",
+      "span_start_char": 137127,
+      "span_end_char": 138812
+    },
+    {
+      "node_id": "f22374e9-1173-5ee3-805a-441c242f4aff",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 139",
+      "span_start_char": 138812,
+      "span_end_char": 139291
+    },
+    {
+      "node_id": "8531f75b-1ee0-506e-985c-7d239f714f4f",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 140",
+      "span_start_char": 139291,
+      "span_end_char": 139938
+    },
+    {
+      "node_id": "15ccc35f-61b2-5583-b63d-66cb98c27921",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 142",
+      "span_start_char": 140611,
+      "span_end_char": 141049
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f01a5115-79d8-5c0a-b531-b28db81878a3",
+      "canonical_name": "trong trường hợp tàu bay là tài sản bảo đảm, người bị thiệt hại do tàu bay đang bay gây ra h",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b51664c8-f467-5706-ad94-df5e67ae065c",
+      "canonical_name": "có nghĩa vụ về tài sản trong vụ án dân sự phát sinh từ khiếu nại hàng hải theo quy định",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "baf3af88-5d8e-5ecd-8801-d05adcf3bd9c",
+      "canonical_name": "có nghĩa vụ về tài sản trong vụ án đang giải quyết và vẫn là chủ tàu tại thời điểm áp d",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "262b420c-4758-5f64-902f-9e4135207a8e",
+      "canonical_name": "trừ trường hợp quy định tại khoản 1 Điều 113 của Bộ luật này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a832562d-85eb-5252-a5c1-49a2cd7e3123",
+      "canonical_name": "có nghĩa vụ chấm dứt theo quy định của Bộ luật dân sự",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "ad383e79-d3e8-50d8-9a25-013e30b976c3",
+      "node_label": "Điều 138",
+      "chunk_id": "beff5d61-4264-5adc-ac98-b9567cba576a",
+      "evidence_start": 138314,
+      "evidence_end": 138335,
+      "evidence_text": "quy định tại Điều 136",
+      "evidence_sha256": "03e744bb3715066c9a39bdbd32a47fa75a17be6a59a5a497a929b4df401f6062"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "95a9f218-839d-5564-be34-792f99da66e5",
+      "node_label": "Điều 131",
+      "chunk_id": "9cbaf6af-c1ea-5814-ae37-d103bad9243a",
+      "evidence_start": 129682,
+      "evidence_end": 129774,
+      "evidence_text": "trong trường hợp tàu bay là tài sản bảo đảm, người bị thiệt hại do tàu bay đang bay gây ra h",
+      "evidence_sha256": "804277ddc4f165d7e6694c413cc77210ce076a8031d224ee01659d1c53cfb7db"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "e3e6eee3-6d63-5c92-90e2-a5fb9f0efd1f",
+      "node_label": "Điều 112",
+      "chunk_id": "e3e6eee3-6d63-5c92-90e2-a5fb9f0efd1f",
+      "evidence_start": 120114,
+      "evidence_end": 120334,
+      "evidence_text": "Điều 112. Thẩm quyền quyết định áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời\n1. Trước khi mở phiên tòa, việc áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời do một Thẩm phán xem xét, quyết định.\n2. Tại phi",
+      "evidence_sha256": "c7e1372aab847cae24f04f08faad71f9916f1641990236c236256c0946343c6e"
+    }
+  ],
+  "source_topic_name": "khẩn cấp tạm · trong trường hợp tàu bay là tài sản bảo đảm, người bị thiệt hại do tàu bay đang bay gây ra h",
+  "topic_keywords": [
+    "Kiến nghị áp dụng biện pháp khẩn cấp để bảo vệ lợi ích công cộng và quyền hợp pháp",
+    "khẩn cấp tạm · trong trường hợp tàu bay là tài sản bảo đảm, người bị thiệt hại do tàu bay đang bay gây ra h",
+    "trong trường hợp tàu bay là tài sản bảo đảm, người bị thiệt hại do tàu bay đang bay gây ra h",
+    "có nghĩa vụ về tài sản trong vụ án dân sự phát sinh từ khiếu nại hàng hải theo quy định",
+    "có nghĩa vụ về tài sản trong vụ án đang giải quyết và vẫn là chủ tàu tại thời điểm áp d",
+    "trừ trường hợp quy định tại khoản 1 Điều 113 của Bộ luật này",
+    "có nghĩa vụ chấm dứt theo quy định của Bộ luật dân sự"
+  ]
+}

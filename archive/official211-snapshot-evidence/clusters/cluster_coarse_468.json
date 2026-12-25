@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_468",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu hồ sơ thủ tục chuyển giao công nghệ",
+  "naming_reason": "Mục đích lấy từ tên văn bản 14/2023/TT-BKHCN; số mẫu chỉ là nhãn biểu mẫu. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4e514314-fc0c-5520-843c-d6f00ec35ebf",
+      "vbpl_id": "162126",
+      "so_ky_hieu": "14/2023/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 1195,
+      "span_end_char": 1501
+    },
+    {
+      "node_id": "6a5295b2-4d60-5035-89f4-34f53362f438",
+      "vbpl_id": "162126",
+      "so_ky_hieu": "14/2023/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 1501,
+      "span_end_char": 1677
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "162126",
+      "so_ky_hieu": "14/2023/TT-BKHCN",
+      "node_id": "4e514314-fc0c-5520-843c-d6f00ec35ebf",
+      "node_label": "Điều 1",
+      "chunk_id": "4e514314-fc0c-5520-843c-d6f00ec35ebf",
+      "evidence_start": 1195,
+      "evidence_end": 1415,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại Điều 18, Điều 20, Điều 22, Điều 26 và Điều 27 của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính ph",
+      "evidence_sha256": "2d64e0546b122d55b9b2f31201fab44b06add585aad9fd5dfd47a7e1c6a98ee6"
+    },
+    {
+      "vbpl_id": "162126",
+      "so_ky_hieu": "14/2023/TT-BKHCN",
+      "node_id": "6a5295b2-4d60-5035-89f4-34f53362f438",
+      "node_label": "Điều 2",
+      "chunk_id": "6a5295b2-4d60-5035-89f4-34f53362f438",
+      "evidence_start": 1501,
+      "evidence_end": 1721,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với cơ quan, tổ chức và cá nhân có liên quan đến việc thực hiện các thủ tục hành chính quy định tại Điều 1 của Thông tư này.\nĐiều 3. Biểu mẫu ban hành kèm Thông tư\nBan h",
+      "evidence_sha256": "dafab529a4317dac2f06e087f15301fb67ab500891f51fcb4d6f95ae8ca84be7"
+    }
+  ],
+  "source_topic_name": "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Biểu mẫu hồ sơ thủ tục chuyển giao công nghệ",
+    "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ — Nội dung cùng văn bản · Điều 1"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "reranker_status": {
+    "available": true,
+    "model_path": "C:\\Uni\\COS40005 Project A\\Project Building\\VN-legal-models\\BAAI-bge-reranker-v2-m3",
+    "warning": null
+  },
+  "missing_reranker_warning_emitted": true,
+  "parity": [
+    {
+      "id": "N01",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N02",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N03",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N04",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N05",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N06",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N07",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N08",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N09",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    },
+    {
+      "id": "N10",
+      "top5_exact_match": true,
+      "pack12_exact_match": true,
+      "gate_match": true,
+      "reranker_status_match": true,
+      "two_side_parity_ok": true
+    }
+  ],
+  "parity_passed": 10,
+  "new10": [
+    {
+      "id": "N01",
+      "type": "amends",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 15249.6
+    },
+    {
+      "id": "N02",
+      "type": "amends",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 14002.5
+    },
+    {
+      "id": "N03",
+      "type": "guides",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 12090.9
+    },
+    {
+      "id": "N04",
+      "type": "guides",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 10600.0
+    },
+    {
+      "id": "N05",
+      "type": "supersedes",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 13273.2
+    },
+    {
+      "id": "N06",
+      "type": "supersedes",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 10779.7
+    },
+    {
+      "id": "N07",
+      "type": "historical",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 12790.7
+    },
+    {
+      "id": "N08",
+      "type": "direct",
+      "two_side_parity_ok": true,
+      "abstained": false,
+      "expected_abstain": false,
+      "expected_ground_ok": true,
+      "latency_ms": 10832.7
+    },
+    {
+      "id": "N09",
+      "type": "abstain",
+      "two_side_parity_ok": true,
+      "abstained": true,
+      "expected_abstain": true,
+      "expected_ground_ok": true,
+      "latency_ms": 9994.7
+    },
+    {
+      "id": "N10",
+      "type": "abstain",
+      "two_side_parity_ok": true,
+      "abstained": true,
+      "expected_abstain": true,
+      "expected_ground_ok": true,
+      "latency_ms": 10343.2
+    }
+  ],
+  "new10_passed": 10
+}

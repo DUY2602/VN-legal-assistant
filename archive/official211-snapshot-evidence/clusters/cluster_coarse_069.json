@@ -1,0 +1,201 @@
+{
+  "cluster_id": "cluster_coarse_069",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Biểu mẫu về xử lý và bảo vệ dữ liệu cá nhân",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 13,
+  "member_articles": [
+    {
+      "node_id": "3d7f8e2d-0f9c-590d-8bff-6130f9b2583f",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 01a",
+      "span_start_char": 68797,
+      "span_end_char": 71428
+    },
+    {
+      "node_id": "72b79cc4-c41a-54a8-b7f3-3d7c9013649f",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 01b",
+      "span_start_char": 71428,
+      "span_end_char": 73241
+    },
+    {
+      "node_id": "f93f7368-ef35-5cdd-b253-22486a406458",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 02a",
+      "span_start_char": 73241,
+      "span_end_char": 75901
+    },
+    {
+      "node_id": "ff28a34a-cc09-5f89-913f-f92c043a9a69",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 02b",
+      "span_start_char": 75901,
+      "span_end_char": 77663
+    },
+    {
+      "node_id": "371059a8-52d7-5028-9b1f-ff2330dd6aa5",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 03a",
+      "span_start_char": 77663,
+      "span_end_char": 80186
+    },
+    {
+      "node_id": "18e39706-0f65-5485-8c02-0323fe303e64",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 03b",
+      "span_start_char": 80186,
+      "span_end_char": 82107
+    },
+    {
+      "node_id": "7a1f5ea1-31ad-532f-b00c-16f799b531cd",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 04",
+      "span_start_char": 82107,
+      "span_end_char": 85658
+    },
+    {
+      "node_id": "c9eb2136-6970-59ae-83c0-b3ded2973f46",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 05",
+      "span_start_char": 85658,
+      "span_end_char": 87958
+    },
+    {
+      "node_id": "100e430f-f535-53c1-b5d2-38c66ff76e5a",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 06",
+      "span_start_char": 87958,
+      "span_end_char": 92152
+    },
+    {
+      "node_id": "9a1ffe4c-5960-5593-9702-063fc806b5a0",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 07",
+      "span_start_char": 92152,
+      "span_end_char": 93764
+    },
+    {
+      "node_id": "6e585d49-e35b-5a68-a52d-012b50fb77e6",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 08",
+      "span_start_char": 93764,
+      "span_end_char": 109432
+    },
+    {
+      "node_id": "3bf6769a-8a7d-57ac-a135-072d627d6d36",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Mẫu số 10",
+      "span_start_char": 110707,
+      "span_end_char": 121577
+    },
+    {
+      "node_id": "acfd4499-8107-5587-87c4-30e363285b08",
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 0,
+      "span_end_char": 122709
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 323
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 22
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 16
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 12
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 8
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 7
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "6e585d49-e35b-5a68-a52d-012b50fb77e6",
+      "node_label": "Mẫu số 08",
+      "chunk_id": "af851d4e-51a9-5e7f-bd6b-cd66db0f05a3",
+      "evidence_start": 103025,
+      "evidence_end": 103050,
+      "evidence_text": "theo quy định tại Điều 17",
+      "evidence_sha256": "790f3049cf0b9aee55bc077633b952937612d552ee1359699e5bcc3c1b1a4d5e"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "3bf6769a-8a7d-57ac-a135-072d627d6d36",
+      "node_label": "Mẫu số 10",
+      "chunk_id": "c7bbfdde-2032-5aff-b055-764af8001b28",
+      "evidence_start": 116344,
+      "evidence_end": 116369,
+      "evidence_text": "theo quy định tại Điều 17",
+      "evidence_sha256": "790f3049cf0b9aee55bc077633b952937612d552ee1359699e5bcc3c1b1a4d5e"
+    },
+    {
+      "vbpl_id": "187276",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "node_id": "acfd4499-8107-5587-87c4-30e363285b08",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "45a13708-5eea-5c55-b899-b1bf9cd40184",
+      "evidence_start": 252,
+      "evidence_end": 297,
+      "evidence_text": "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15",
+      "evidence_sha256": "f5d81dfce118506697a1180b749fb86f21a2ef8331d279e1700354dbe5fb7186"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "mẫu số · dữ liệu",
+  "topic_keywords": [
+    "Biểu mẫu về xử lý và bảo vệ dữ liệu cá nhân",
+    "mẫu số · dữ liệu",
+    "dữ liệu",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Giấy chứng nhận đăng ký",
+    "phần mềm",
+    "người đại diện"
+  ]
+}

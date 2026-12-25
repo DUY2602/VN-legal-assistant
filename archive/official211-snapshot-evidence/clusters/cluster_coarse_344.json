@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_344",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi quy định xử phạt trong khoa học, công nghệ và chuyển giao công nghệ (93/2014/NĐ-CP, Điều 2–3)",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 93/2014/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi quy định về xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ…. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "796f03fe-0ca8-5697-8091-f6e9a8c79bac",
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 15167,
+      "span_end_char": 15261
+    },
+    {
+      "node_id": "c5f1e3c4-a71b-53f3-b163-ea78ddd6dcf5",
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 15261,
+      "span_end_char": 15523
+    },
+    {
+      "node_id": "4e804fee-152d-5ceb-b22e-fcd0c0d7f790",
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 15167,
+      "span_end_char": 15884
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "node_id": "796f03fe-0ca8-5697-8091-f6e9a8c79bac",
+      "node_label": "Điều 2",
+      "chunk_id": "796f03fe-0ca8-5697-8091-f6e9a8c79bac",
+      "evidence_start": 15167,
+      "evidence_end": 15387,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2014.\nĐiều 3. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ xảy ra trước ngày 15 t",
+      "evidence_sha256": "8a5af5c6fc173561d78ed18abe468fe73700eb62b8fb3cbfc85ceaf89d8d4eb2"
+    },
+    {
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "node_id": "c5f1e3c4-a71b-53f3-b163-ea78ddd6dcf5",
+      "node_label": "Điều 3",
+      "chunk_id": "c5f1e3c4-a71b-53f3-b163-ea78ddd6dcf5",
+      "evidence_start": 15261,
+      "evidence_end": 15481,
+      "evidence_text": "Điều 3. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ xảy ra trước ngày 15 tháng 12 năm 2014 mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy ",
+      "evidence_sha256": "f4c8baf1f25f85e4af1528088cc10b6a43aa6fc89c469ac78ebc01510d92a6a3"
+    },
+    {
+      "vbpl_id": "37215",
+      "so_ky_hieu": "93/2014/NĐ-CP",
+      "node_id": "4e804fee-152d-5ceb-b22e-fcd0c0d7f790",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "4e804fee-152d-5ceb-b22e-fcd0c0d7f790",
+      "evidence_start": 15167,
+      "evidence_end": 15387,
+      "evidence_text": "Điều 2. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2014.\nĐiều 3. Điều khoản chuyển tiếp\nĐối với hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ xảy ra trước ngày 15 t",
+      "evidence_sha256": "8a5af5c6fc173561d78ed18abe468fe73700eb62b8fb3cbfc85ceaf89d8d4eb2"
+    }
+  ],
+  "source_topic_name": "hiệu lực thi · Điều 2",
+  "topic_keywords": [
+    "Sửa đổi quy định xử phạt trong khoa học, công nghệ và chuyển giao công nghệ (93/2014/NĐ-CP, Điều 2–3)",
+    "hiệu lực thi · Điều 2"
+  ]
+}

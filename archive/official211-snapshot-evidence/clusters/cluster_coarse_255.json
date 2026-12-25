@@ -1,0 +1,107 @@
+{
+  "cluster_id": "cluster_coarse_255",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thời hiệu khởi kiện, thời hiệu yêu cầu giải quyết việc dân sự",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thời hiệu khởi kiện, thời hiệu yêu cầu giải quyết việc dân sự; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "e993e27d-22b3-5cbb-96a2-e9e9c5a9c9ba",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 182",
+      "span_start_char": 170309,
+      "span_end_char": 170690
+    },
+    {
+      "node_id": "a897d956-53c1-5cc0-aa24-0de85ea7b452",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 183",
+      "span_start_char": 170690,
+      "span_end_char": 170930
+    },
+    {
+      "node_id": "1b866cb3-0214-5706-a172-400b8ab9c13d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 184",
+      "span_start_char": 170930,
+      "span_end_char": 171489
+    },
+    {
+      "node_id": "3d871b99-e0a3-50da-8e4f-7e1ba96bc2ce",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 185",
+      "span_start_char": 171489,
+      "span_end_char": 171628
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "61d8b214-e8af-59ce-bed2-91761abd09c0",
+      "canonical_name": "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2729cd06-5ae4-5b63-b457-f334f0f30811",
+      "canonical_name": "với điều kiện yêu cầu này phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án, quyết",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "26b30bd5-22d4-5a2f-9408-b6c624995d14",
+      "canonical_name": "có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối đó nhằm mục đích trố",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "1b866cb3-0214-5706-a172-400b8ab9c13d",
+      "node_label": "Điều 184",
+      "chunk_id": "63393612-5c4e-57af-ad82-3a950a06cf72",
+      "evidence_start": 171413,
+      "evidence_end": 171487,
+      "evidence_text": "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+      "evidence_sha256": "5bd0513de695f9b7192d2dac8f814bc7095406a008537a04702729be9ad431e8"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "e993e27d-22b3-5cbb-96a2-e9e9c5a9c9ba",
+      "node_label": "Điều 182",
+      "chunk_id": "e993e27d-22b3-5cbb-96a2-e9e9c5a9c9ba",
+      "evidence_start": 170309,
+      "evidence_end": 170529,
+      "evidence_text": "Điều 182. Thời hạn tố tụng\n1. Thời hạn tố tụng là một khoảng thời gian được xác định từ thời điểm này đến thời điểm khác để người tiến hành tố tụng, người tham gia tố tụng hoặc cơ quan, tổ chức, cá nhân có liên quan thực",
+      "evidence_sha256": "20a5c04c308a68c8c46a3d8a467ec35a927361f54bcc4299c87870b7eec68a6d"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "a897d956-53c1-5cc0-aa24-0de85ea7b452",
+      "node_label": "Điều 183",
+      "chunk_id": "a897d956-53c1-5cc0-aa24-0de85ea7b452",
+      "evidence_start": 170690,
+      "evidence_end": 170910,
+      "evidence_text": "Điều 183. Áp dụng quy định của Bộ luật dân sự về thời hạn\nCách tính thời hạn tố tụng, quy định về thời hạn tố tụng, thời điểm bắt đầu, kết thúc thời hạn tố tụng trong Bộ luật này được áp dụng theo các quy định tương ứng ",
+      "evidence_sha256": "484ff62241edf8fa4a4ee6b08b0159891d8ff05698b3a9375b0352cc10a78de2"
+    }
+  ],
+  "source_topic_name": "dân sự · trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+  "topic_keywords": [
+    "Thời hiệu khởi kiện, thời hiệu yêu cầu giải quyết việc dân sự",
+    "dân sự · trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+    "trừ trường hợp việc từ chối đó nhằm mục đích trốn tránh thực hiện nghĩa vụ",
+    "với điều kiện yêu cầu này phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án, quyết",
+    "có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối đó nhằm mục đích trố"
+  ]
+}

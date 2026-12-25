@@ -1,0 +1,62 @@
+{
+  "id": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "5cd10f40-b179-11f1-9f95-4b11c946190b",
+    "Số ký hiệu": "101/2026/NĐ-CP",
+    "Tên văn bản": "Nghị định số 101/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để hướng dẫn thi hành Luật Chuyển giao công nghệ",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Chuyển giao công nghệ; Đầu tư; Khoa học, công nghệ và đổi mới sáng tạo",
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/5cd10f40-b179-11f1-9f95-4b11c946190b",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/5cd10f40-b179-11f1-9f95-4b11c946190b/20261210T132627+0700/5cd10f40-b179-11f1-9f95-4b11c946190b.html",
+      "format": "html",
+      "size_bytes": 540810,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "12edff8e129b91aad9d1c7540774698a1d9b743c0c8b049bc2568521492af0f7"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:31+07:00",
+  "extracted_at": "2026-12-10T13:26:31+07:00",
+  "reviewed_at": "2026-12-10T13:26:31+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "77675ed6875017761c8c6e1fe34057ad612f6ba312d3b6338c8fde4664bd92ff",
+  "normalized_sha256": "31478f668f487f59182f2683bd9c2fd5877080cd08023ec28992ca8e7c45ac42",
+  "extracted_char_count": 157680,
+  "normalized_char_count": 156743,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 8,
+    "num_articles_main": 69,
+    "first_article": "1",
+    "last_article": "69",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 283,
+    "num_points": 377,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

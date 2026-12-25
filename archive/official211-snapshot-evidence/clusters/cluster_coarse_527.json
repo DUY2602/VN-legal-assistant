@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_527",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng; văn bản nguồn: 343/2026/NĐ-CP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "62ce9666-c5e0-5d6f-821c-156a5aa7b4e4",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1749,
+      "span_end_char": 2060
+    },
+    {
+      "node_id": "d8229ae7-0ac3-5e66-84a4-3480c487dcde",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 3992,
+      "span_end_char": 4575
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "62ce9666-c5e0-5d6f-821c-156a5aa7b4e4",
+      "node_label": "Điều 3",
+      "chunk_id": "62ce9666-c5e0-5d6f-821c-156a5aa7b4e4",
+      "evidence_start": 1749,
+      "evidence_end": 1969,
+      "evidence_text": "Điều 3. Giải thích từ ngữ\nTrong Nghị định này, từ ngữ dưới đây được hiểu như sau:\nBiện pháp nghiệp vụ bảo vệ an ninh mạng trong Nghị định này là các biện pháp quy định tại các điểm e, h, i, k, m khoản 1 Điều 5 Luật An ni",
+      "evidence_sha256": "bcfeb7df41d60ca71488a4d84d832af2a3488435a717c5bd41a0206691a53902"
+    },
+    {
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "node_id": "d8229ae7-0ac3-5e66-84a4-3480c487dcde",
+      "node_label": "Điều 5",
+      "chunk_id": "d8229ae7-0ac3-5e66-84a4-3480c487dcde",
+      "evidence_start": 3992,
+      "evidence_end": 4212,
+      "evidence_text": "Điều 5. Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng\n1. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng gồm Cục Bảo vệ an ninh Quân đội th",
+      "evidence_sha256": "18bb50b7ad4bc26df0213a46109a4e1b4dbde8718f6c198f364dd77bc073d1ce"
+    }
+  ],
+  "source_topic_name": "bảo vệ an · Điều 3",
+  "topic_keywords": [
+    "Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng",
+    "bảo vệ an · Điều 3"
+  ]
+}

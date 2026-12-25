@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_600",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Vi phạm quy và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: vi phạm quy; quyền sở hữu công nghiệp. Văn bản nguồn: 99/2013/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "b5e08c96-5fcb-5f1c-8471-563aed62fa38",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 7433,
+      "span_end_char": 8317
+    },
+    {
+      "node_id": "f13b3da4-dc83-561b-87fd-944f80e9a013",
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "label": "Điều 7",
+      "span_start_char": 8317,
+      "span_end_char": 11982
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "5c52937b-2b92-597b-b3bf-9a91946c4a3f",
+      "canonical_name": "Phạt tiền",
+      "entity_type": "penalty",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "cbdadadc-4153-5d32-9205-388f70444093",
+      "canonical_name": "kiểu dáng công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0d6f0a74-9493-505c-921c-345c4de23785",
+      "canonical_name": "Phạt tiền từ 500",
+      "entity_type": "penalty",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "f13b3da4-dc83-561b-87fd-944f80e9a013",
+      "node_label": "Điều 7",
+      "chunk_id": "566d0f31-8f53-5738-b71b-4051291c6aed",
+      "evidence_start": 8376,
+      "evidence_end": 8385,
+      "evidence_text": "Phạt tiền",
+      "evidence_sha256": "830b813381bff32c6c4f061195a3fd505df46840871663043dbefef4b5b44d19"
+    },
+    {
+      "vbpl_id": "31905",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "node_id": "b5e08c96-5fcb-5f1c-8471-563aed62fa38",
+      "node_label": "Điều 6",
+      "chunk_id": "274acb01-2a20-50e3-9df7-f034438d659b",
+      "evidence_start": 7523,
+      "evidence_end": 7539,
+      "evidence_text": "phạt tiền từ 500",
+      "evidence_sha256": "f47bc0c3117fed5426743883fcdde76d676a11d65f4a6a5932a27607f768ea92"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "vi phạm quy · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Vi phạm quy và quyền sở hữu công nghiệp",
+    "vi phạm quy · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "Phạt tiền",
+    "văn bằng bảo hộ",
+    "kiểu dáng công nghiệp",
+    "sáng chế",
+    "Phạt tiền từ 500"
+  ]
+}

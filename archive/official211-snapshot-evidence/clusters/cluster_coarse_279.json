@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_279",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đấu tranh bảo vệ an ninh mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đấu tranh bảo vệ an ninh mạng; văn bản nguồn: 24/2018/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "4304b21a-5634-52cb-9856-e86e5f76bd75",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 14",
+      "span_start_char": 21343,
+      "span_end_char": 22493
+    },
+    {
+      "node_id": "c563c1fe-b86c-536f-b1ae-f197d795847f",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 22",
+      "span_start_char": 41311,
+      "span_end_char": 42176
+    },
+    {
+      "node_id": "9e49489f-2292-5731-a112-8e0a95e7c0cf",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 25",
+      "span_start_char": 45508,
+      "span_end_char": 46435
+    },
+    {
+      "node_id": "0a78a457-4036-5177-9985-d6c6c3d97131",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 40",
+      "span_start_char": 59059,
+      "span_end_char": 59409
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "4304b21a-5634-52cb-9856-e86e5f76bd75",
+      "node_label": "Điều 14",
+      "chunk_id": "4304b21a-5634-52cb-9856-e86e5f76bd75",
+      "evidence_start": 21343,
+      "evidence_end": 21563,
+      "evidence_text": "Điều 14. Giám sát an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia\n1. Giám sát an ninh mạng là hoạt động thu thập, phân tích tình hình nhằm xác định nguy cơ đe dọa an ninh mạng, sự cố an ninh mạng, ",
+      "evidence_sha256": "645b7867525b2428db08feb8163d43d232613bddf1a72f88ff0a370f2a16707b"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "c563c1fe-b86c-536f-b1ae-f197d795847f",
+      "node_label": "Điều 22",
+      "chunk_id": "c563c1fe-b86c-536f-b1ae-f197d795847f",
+      "evidence_start": 41311,
+      "evidence_end": 41531,
+      "evidence_text": "Điều 22. Đấu tranh bảo vệ an ninh mạng\n1. Đấu tranh bảo vệ an ninh mạng là hoạt động có tổ chức do lực lượng chuyên trách bảo vệ an ninh mạng thực hiện trên không gian mạng nhằm bảo vệ an ninh quốc gia và bảo đảm trật tự",
+      "evidence_sha256": "3f858faf1d11293c3bed9b8a2133ee2ae3c1d9fd44668eb02103023ff3cca45c"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "9e49489f-2292-5731-a112-8e0a95e7c0cf",
+      "node_label": "Điều 25",
+      "chunk_id": "9e49489f-2292-5731-a112-8e0a95e7c0cf",
+      "evidence_start": 45508,
+      "evidence_end": 45728,
+      "evidence_text": "Điều 25. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế\n1. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế phải bảo đảm kết hợp",
+      "evidence_sha256": "39d6e9cf5cdca93ae297886864fcb6309dbf62d1388c82897c81c61edc74056f"
+    }
+  ],
+  "source_topic_name": "an ninh · Điều 14",
+  "topic_keywords": [
+    "Đấu tranh bảo vệ an ninh mạng",
+    "an ninh · Điều 14"
+  ]
+}

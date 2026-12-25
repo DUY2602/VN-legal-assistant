@@ -1,0 +1,88 @@
+{
+  "cluster_id": "cluster_coarse_562",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nhiệm của và trách nhiệm của các bộ, cơ quan ngang bộ",
+  "naming_reason": "Chủ đề nhiệm của; tiêu đề thành viên: Trách nhiệm của các Bộ, cơ quan ngang Bộ; văn bản nguồn 07/2017/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "86f1ed02-2684-5fb8-b148-b8a4832fbbc0",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 53",
+      "span_start_char": 66054,
+      "span_end_char": 66638
+    },
+    {
+      "node_id": "646323cc-a207-5483-b1bb-a11c0085d3d3",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 55",
+      "span_start_char": 68439,
+      "span_end_char": 69841
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cfabe35b-f36a-598c-ac6a-b747e34df5a0",
+      "canonical_name": "có trách nhiệm phối hợp với Bộ Khoa học và Công nghệ trong việc thực hiện quản lý nhà nước",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "646323cc-a207-5483-b1bb-a11c0085d3d3",
+      "node_label": "Điều 55",
+      "chunk_id": "dac4a83a-801a-5527-a0eb-455f1145bbf4",
+      "evidence_start": 68580,
+      "evidence_end": 68604,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "86f1ed02-2684-5fb8-b148-b8a4832fbbc0",
+      "node_label": "Điều 53",
+      "chunk_id": "eea78e07-5f58-5605-910f-e222c525bce1",
+      "evidence_start": 66079,
+      "evidence_end": 66088,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhiệm của · Bộ Khoa học và Công nghệ",
+  "topic_keywords": [
+    "Nhiệm của và trách nhiệm của các bộ, cơ quan ngang bộ",
+    "nhiệm của · Bộ Khoa học và Công nghệ",
+    "Bộ Khoa học và Công nghệ",
+    "CHÍNH PHỦ",
+    "có trách nhiệm phối hợp với Bộ Khoa học và Công nghệ trong việc thực hiện quản lý nhà nước",
+    "Doanh nghiệp"
+  ]
+}

@@ -15,6 +15,7 @@ __pycache__/
 .idea/
 *.swp
 *.swo
+node_modules/
 
 # Project generated storages & logs
 *.log
@@ -24,4 +25,10 @@ data/legal_graph*.html
 data/legal_reference_graph.html
 data/corrupted_backup/
 data/evaluation/results/
+data/raw_archive/
 
+# Generated Stage 4 per-document checkpoint cache (rebuildable from manifests)
+/reports/stage4_work/
+
+# Local GGUF LLM models (kept outside Git)
+*.gguf

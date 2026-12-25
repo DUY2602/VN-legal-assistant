@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_505",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng (88/2010/NĐ-CP, Điều 1–2)",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 88/2010/NĐ-CP; thành viên gồm Điều 1 trong cụm. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 88/2010/NĐ-CP, Điều 1–2. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "53241f04-d30d-5692-a842-118d05a144f1",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 645,
+      "span_end_char": 1159
+    },
+    {
+      "node_id": "9dfa948d-36e5-5d8e-9ef0-a14fb5a481aa",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1159,
+      "span_end_char": 1387
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "9dfa948d-36e5-5d8e-9ef0-a14fb5a481aa",
+      "node_label": "Điều 2",
+      "chunk_id": "ea9dcd9f-9bbd-5b33-9814-ec482f43e321",
+      "evidence_start": 1299,
+      "evidence_end": 1327,
+      "evidence_text": "quy định tại khoản 18 Điều 1",
+      "evidence_sha256": "ead094b163c8e968b32fd5096010a0e2b40d5aa1d7682060555f3143040d5a29"
+    },
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "53241f04-d30d-5692-a842-118d05a144f1",
+      "node_label": "Điều 1",
+      "chunk_id": "53241f04-d30d-5692-a842-118d05a144f1",
+      "evidence_start": 645,
+      "evidence_end": 865,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng, bao gồm: t",
+      "evidence_sha256": "270ef327881d6e1964911db3d219ccc0b80bc1ba96b89f6032d16b171cb4e4ce"
+    }
+  ],
+  "source_topic_name": "Nghị định số 88/2010/NĐ-CP Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng — Chương I · Điều 1",
+  "topic_keywords": [
+    "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng",
+    "Nghị định số 88/2010/NĐ-CP Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng — Chương I · Điều 1"
+  ]
+}

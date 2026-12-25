@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_317",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giống cây trồng có nguồn gốc chủ yếu từ giống cây trồng được bảo hộ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Giống cây trồng có nguồn gốc chủ yếu từ giống cây trồng được bảo hộ; văn bản nguồn: 79/2023/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "71ea7ebb-dbd7-5f6b-bfb9-242cf83e89e9",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 15172,
+      "span_end_char": 16205
+    },
+    {
+      "node_id": "219ec14e-68ab-5a64-b67d-e7c3d8582167",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 28195,
+      "span_end_char": 28601
+    },
+    {
+      "node_id": "92a4f193-6a96-5be3-a47f-6eba3d7c1eb6",
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 28601,
+      "span_end_char": 29249
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "9f701647-5661-5b5f-b2db-23857b91e690",
+      "canonical_name": "có trách nhiệm lập và lưu giữ Sổ đăng ký quốc gia về giống cây trồng được bảo hộ",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "219ec14e-68ab-5a64-b67d-e7c3d8582167",
+      "node_label": "Điều 14",
+      "chunk_id": "dbe7a76a-9c05-543b-80f0-0c5486fd86e9",
+      "evidence_start": 28336,
+      "evidence_end": 28416,
+      "evidence_text": "có trách nhiệm lập và lưu giữ Sổ đăng ký quốc gia về giống cây trồng được bảo hộ",
+      "evidence_sha256": "73e919c01ec55be9741ddcfcbfe0164905e8e5991c398376a10f6b8f1d71af5c"
+    },
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "71ea7ebb-dbd7-5f6b-bfb9-242cf83e89e9",
+      "node_label": "Điều 9",
+      "chunk_id": "71ea7ebb-dbd7-5f6b-bfb9-242cf83e89e9",
+      "evidence_start": 15172,
+      "evidence_end": 15392,
+      "evidence_text": "Điều 9. Kiểm tra điều kiện và việc thực hiện khảo nghiệm DUS do người đăng ký tự thực hiện\n1. Bộ Nông nghiệp và Phát triển nông thôn thành lập đoàn kiểm tra gồm công chức được giao nhiệm vụ về bảo hộ giống cây trồng; chu",
+      "evidence_sha256": "fd5e84b32402090472a225398ff09058d7fb1689bda52a628f5af77826e89c4f"
+    },
+    {
+      "vbpl_id": "164800",
+      "so_ky_hieu": "79/2023/NĐ-CP",
+      "node_id": "92a4f193-6a96-5be3-a47f-6eba3d7c1eb6",
+      "node_label": "Điều 15",
+      "chunk_id": "92a4f193-6a96-5be3-a47f-6eba3d7c1eb6",
+      "evidence_start": 28601,
+      "evidence_end": 28821,
+      "evidence_text": "Điều 15. Giống cây trồng có nguồn gốc chủ yếu từ giống cây trồng được bảo hộ\nCác phương pháp tác động vào giống cây trồng được bảo hộ (giống ban đầu) để tạo ra giống cây trồng mới có những tính trạng khác biệt với giống ",
+      "evidence_sha256": "c5f67aea8f5f638b8319cc79ba6b74cec9134817a8af8e7172bfa30aa0d7d0de"
+    }
+  ],
+  "source_topic_name": "giống cây trồng · có trách nhiệm lập và lưu giữ Sổ đăng ký quốc gia về giống cây trồng được bảo hộ",
+  "topic_keywords": [
+    "Giống cây trồng có nguồn gốc chủ yếu từ giống cây trồng được bảo hộ",
+    "giống cây trồng · có trách nhiệm lập và lưu giữ Sổ đăng ký quốc gia về giống cây trồng được bảo hộ",
+    "có trách nhiệm lập và lưu giữ Sổ đăng ký quốc gia về giống cây trồng được bảo hộ"
+  ]
+}

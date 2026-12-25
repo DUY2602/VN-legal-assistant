@@ -1,0 +1,261 @@
+{
+  "cluster_id": "cluster_coarse_031",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu tổ chức và hoạt động hòa giải thương mại",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 26,
+  "member_articles": [
+    {
+      "node_id": "351b6d03-f485-58f5-90c0-47e843d1050c",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Điều 1",
+      "span_start_char": 672,
+      "span_end_char": 835
+    },
+    {
+      "node_id": "67e5cc63-109e-5a63-bf4c-da02ea8acd79",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Điều 2",
+      "span_start_char": 835,
+      "span_end_char": 1349
+    },
+    {
+      "node_id": "cfd851f8-1af8-523e-af87-4791ed1cf8d0",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Điều 3",
+      "span_start_char": 1349,
+      "span_end_char": 1543
+    },
+    {
+      "node_id": "dabcf63d-c0ca-5564-9292-504733db9ef3",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 01/TP-HGTM",
+      "span_start_char": 1543,
+      "span_end_char": 1617
+    },
+    {
+      "node_id": "02779da3-0d93-5853-89c5-543e77ee3f1a",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 02/TP-HGTM",
+      "span_start_char": 1617,
+      "span_end_char": 1713
+    },
+    {
+      "node_id": "a39854c8-1d3f-5c32-a6e1-750be4ec9611",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 03/TP-HGTM",
+      "span_start_char": 1713,
+      "span_end_char": 1835
+    },
+    {
+      "node_id": "98488014-b07a-5333-8024-c3af986180fa",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 04/TP-HGTM",
+      "span_start_char": 1835,
+      "span_end_char": 1913
+    },
+    {
+      "node_id": "19995698-468f-55f7-a54d-c9c1d21c251d",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 05/TP-HGTM",
+      "span_start_char": 1913,
+      "span_end_char": 2001
+    },
+    {
+      "node_id": "e825c9c9-5eb4-56f1-bb39-bb32e69eb035",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 06/TP-HGTM",
+      "span_start_char": 2001,
+      "span_end_char": 2195
+    },
+    {
+      "node_id": "65291a06-3651-56c9-b705-ced5a76f2630",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 07/TP-HGTM",
+      "span_start_char": 2195,
+      "span_end_char": 2291
+    },
+    {
+      "node_id": "7a928e6d-2360-575e-8941-55d34002bfa3",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 08/TP-HGTM",
+      "span_start_char": 2291,
+      "span_end_char": 2430
+    },
+    {
+      "node_id": "03e98daf-2b0c-5392-8af5-5132c2ca491e",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 09/TP-HGTM",
+      "span_start_char": 2430,
+      "span_end_char": 2560
+    },
+    {
+      "node_id": "4affadbf-95d8-5d93-8c63-24f908c155a7",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 10/TP-HGTM",
+      "span_start_char": 2560,
+      "span_end_char": 2679
+    },
+    {
+      "node_id": "f9f386aa-cc0a-52ff-9c67-be5c4ecd0fe5",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 11/TP-HGTM",
+      "span_start_char": 2679,
+      "span_end_char": 2790
+    },
+    {
+      "node_id": "954d174d-1517-58db-a29e-e8f5e8eab51f",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 12/TP-HGTM",
+      "span_start_char": 2790,
+      "span_end_char": 3033
+    },
+    {
+      "node_id": "3020dc04-1042-5a4c-9475-6e74b6929d34",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 13/TP-HGTM",
+      "span_start_char": 3033,
+      "span_end_char": 3296
+    },
+    {
+      "node_id": "f01d9649-f95b-5e99-b2d5-5f8d4db4ba1c",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 14/TP-HGTM",
+      "span_start_char": 3296,
+      "span_end_char": 3445
+    },
+    {
+      "node_id": "ce551635-b833-5b02-bd3b-5003dd435242",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 15/TP-HGTM",
+      "span_start_char": 3445,
+      "span_end_char": 3578
+    },
+    {
+      "node_id": "808957f5-396f-5f97-9e14-22579fe49e46",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 16/TP-HGTM",
+      "span_start_char": 3578,
+      "span_end_char": 3684
+    },
+    {
+      "node_id": "a0f93fae-e668-5aee-93e8-c7be44a10bd1",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 17/TP-HGTM",
+      "span_start_char": 3684,
+      "span_end_char": 3847
+    },
+    {
+      "node_id": "fb2b3529-3f3b-58d9-aa7e-2e46d6e4a772",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 18/TP-HGTM",
+      "span_start_char": 3847,
+      "span_end_char": 3995
+    },
+    {
+      "node_id": "567121f2-91ed-56e4-b2e8-19e3bca838bc",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 19/TP-HGTM",
+      "span_start_char": 3995,
+      "span_end_char": 4131
+    },
+    {
+      "node_id": "cb5cd1bf-09a7-5ea2-942c-529e55de9120",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 20/TP-HGTM",
+      "span_start_char": 4131,
+      "span_end_char": 4211
+    },
+    {
+      "node_id": "77df0650-c1aa-5fc2-b074-4b0ceb520fd0",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 21/TP-HGTM",
+      "span_start_char": 4211,
+      "span_end_char": 4275
+    },
+    {
+      "node_id": "965074b9-ce82-5ee6-9605-f320c85cb2db",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 22/TP-HGTM",
+      "span_start_char": 4275,
+      "span_end_char": 4334
+    },
+    {
+      "node_id": "267ae34c-f9d3-5873-b204-fb772a7d7219",
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "label": "Mẫu số 23/TP-HGTM",
+      "span_start_char": 4334,
+      "span_end_char": 4396
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "node_id": "351b6d03-f485-58f5-90c0-47e843d1050c",
+      "node_label": "Điều 1",
+      "chunk_id": "351b6d03-f485-58f5-90c0-47e843d1050c",
+      "evidence_start": 672,
+      "evidence_end": 892,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này ban hành và hướng dẫn sử dụng một số biểu mẫu về tổ chức và hoạt động hòa giải thương mại (sau đây gọi chung là biểu mẫu).\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với hò",
+      "evidence_sha256": "32c333c17e093acfae8fddc78ccf3e9e9ba46120bcda436f91feeed7dfa03dc9"
+    },
+    {
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "node_id": "67e5cc63-109e-5a63-bf4c-da02ea8acd79",
+      "node_label": "Điều 2",
+      "chunk_id": "67e5cc63-109e-5a63-bf4c-da02ea8acd79",
+      "evidence_start": 835,
+      "evidence_end": 1055,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với hòa giải viên thương mại; Trung tâm hòa giải thương mại, chi nhánh, văn phòng đại diện của Trung tâm hòa giải thương mại; Trung tâm trọng tài thực hiện hoạt động hòa",
+      "evidence_sha256": "9f21c45b9bbf0153bebaa818a0e542cef8419deb9ddd99f0807dde53c3b82d89"
+    },
+    {
+      "vbpl_id": "128068",
+      "so_ky_hieu": "02/2018/TT-BTP",
+      "node_id": "cfd851f8-1af8-523e-af87-4791ed1cf8d0",
+      "node_label": "Điều 3",
+      "chunk_id": "cfd851f8-1af8-523e-af87-4791ed1cf8d0",
+      "evidence_start": 1349,
+      "evidence_end": 1569,
+      "evidence_text": "Điều 3. Các biểu mẫu ban hành kèm theo Thông tư\n1. Ban hành 24 biểu mẫu với ký hiệu theo danh mục dưới đây:\nSTT\nTên biểu mẫu\nKý hiệu\n1.\nGiấy đề nghị đăng ký làm hòa giải viên thương mại vụ việc\nMẫu số 01/TP-HGTM\n2.\nGiấy ",
+      "evidence_sha256": "e4cd36411fef74eac3c0298a993a41a3c070985319b43cf8a0db5d45ae1bd280"
+    }
+  ],
+  "source_topic_name": "mẫu số · Điều 1 · Điều 1",
+  "topic_keywords": [
+    "Biểu mẫu tổ chức và hoạt động hòa giải thương mại",
+    "mẫu số · Điều 1 · Điều 1"
+  ]
+}

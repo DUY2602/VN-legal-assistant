@@ -1,0 +1,140 @@
+/**
+ * Admin Dashboard API service wrapping FastAPI /api/admin/* endpoints.
+ * No Supabase or Neo4j secrets ever live in the frontend.
+ */
+
+const DEFAULT_TIMEOUT_MS = 15000
+
+async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOUT_MS, signal } = {}) {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  if (signal) {
+    signal.addEventListener('abort', () => controller.abort(), { once: true })
+  }
+  const token = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem('admin_api_token') : ''
+  const headers = {}
+  if (body) headers['Content-Type'] = 'application/json'
+  if (token) headers['X-Admin-Token'] = token
+  try {
+    const res = await fetch(path, {
+      method,
+      headers: Object.keys(headers).length ? headers : undefined,
+      body: body ? JSON.stringify(body) : undefined,
+      signal: controller.signal,
+    })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok) {
+      throw new Error(data.detail || `API error ${res.status}`)
+    }
+    return data
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+export function fetchOverview(opts) {
+  return apiFetch('/api/admin/overview', opts)
+}
+
+export function suggestDocuments(q, limit = 6, opts) {
+  const params = new URLSearchParams({ q: q || '', limit: String(limit) })
+  return apiFetch(`/api/admin/documents/suggest?${params}`, opts)
+}
+
+export function fetchDocuments({ q = '', type = '', status = '', agency = '', include_deleted = false, has_relations = false, page = 1, page_size = 25 } = {}, opts) {
+  const params = new URLSearchParams({
+    q,
+    type,
+    status,
+    agency,
+    include_deleted: String(Boolean(include_deleted)),
+    has_relations: String(Boolean(has_relations)),
+    page: String(page),
+    page_size: String(page_size),
+  })
+  return apiFetch(`/api/admin/documents?${params}`, opts)
+}
+
+export function fetchDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, opts)
+}
+
+export function fetchDocumentGraph(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/graph`, opts)
+}
+
+export function createDocument(payload, opts) {
+  return apiFetch('/api/admin/documents', { ...opts, method: 'POST', body: payload })
+}
+
+export function updateDocument(id, payload, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, { ...opts, method: 'PATCH', body: payload })
+}
+
+export function deleteDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}
+
+export function restoreDocument(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/restore`, { ...opts, method: 'POST' })
+}
+
+export function updateDocumentContent(id, payload, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/content`, { ...opts, method: 'PUT', body: payload })
+}
+
+export function fetchDocumentVersions(id, opts) {
+  return apiFetch(`/api/admin/documents/${encodeURIComponent(id)}/versions`, opts)
+}
+
+export function fetchPolicies({ q = '', category = '', status = '', include_deleted = false } = {}, opts) {
+  const params = new URLSearchParams({
+    q,
+    category,
+    status,
+    include_deleted: String(Boolean(include_deleted)),
+  })
+  return apiFetch(`/api/admin/policies?${params}`, opts)
+}
+
+export function fetchPolicy(id, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}`, opts)
+}
+
+export function createPolicy(payload, opts) {
+  return apiFetch('/api/admin/policies', { ...opts, method: 'POST', body: payload })
+}
+
+export function updatePolicy(id, payload, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}`, { ...opts, method: 'PATCH', body: payload })
+}
+
+export function deletePolicy(id, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}
+
+export function restorePolicy(id, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}/restore`, { ...opts, method: 'POST' })
+}
+
+export function fetchEmployees({ q = '', department = '', role = '', include_inactive = true } = {}, opts) {
+  const params = new URLSearchParams({
+    q,
+    department,
+    role,
+    include_inactive: String(Boolean(include_inactive)),
+  })
+  return apiFetch(`/api/admin/employees?${params}`, opts)
+}
+
+export function createEmployee(payload, opts) {
+  return apiFetch('/api/admin/employees', { ...opts, method: 'POST', body: payload })
+}
+
+export function updateEmployee(id, payload, opts) {
+  return apiFetch(`/api/admin/employees/${encodeURIComponent(id)}`, { ...opts, method: 'PATCH', body: payload })
+}
+
+export function deactivateEmployee(id, opts) {
+  return apiFetch(`/api/admin/employees/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}

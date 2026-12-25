@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_568",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Giấy phép và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: giấy phép; Doanh nghiệp. Văn bản nguồn: 130/2018/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "76f32ed6-4ddc-5029-895e-7869468f60f0",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 16391,
+      "span_end_char": 18997
+    },
+    {
+      "node_id": "feb54f48-85e8-5f37-b5f4-c1914197635d",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 24927,
+      "span_end_char": 25604
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 13
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3d11b97c-e6c1-5a96-b551-e58967675fb0",
+      "canonical_name": "trong trường hợp doanh nghiệp thay đổi một trong các thông tin sau",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "20e8f54a-679d-54f8-b649-95f276234151",
+      "canonical_name": "trong trường hợp doanh nghiệp đáp ứng đủ các điều kiện cấp phép, Bộ Thông tin và Truyền thôn",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "76f32ed6-4ddc-5029-895e-7869468f60f0",
+      "node_label": "Điều 16",
+      "chunk_id": "96502e03-b439-505e-aa62-93e1f1bc5ca4",
+      "evidence_start": 18214,
+      "evidence_end": 18247,
+      "evidence_text": "theo quy định tại khoản 2 Điều 14",
+      "evidence_sha256": "a8fdc7d9e75206dde80f6df94ef3859589f36542497b45b02459d2d3924e8f04"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "feb54f48-85e8-5f37-b5f4-c1914197635d",
+      "node_label": "Điều 23",
+      "chunk_id": "a7894dc7-127d-569b-aade-1f9756b16abc",
+      "evidence_start": 25294,
+      "evidence_end": 25317,
+      "evidence_text": "giấy chứng nhận đăng ký",
+      "evidence_sha256": "d400dc2743efb78815f255f574978b2e18b9490c809a6e543eb2b367174bfa21"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "giấy phép · Doanh nghiệp",
+  "topic_keywords": [
+    "Giấy phép và doanh nghiệp",
+    "giấy phép · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Bộ Thông tin và Truyền thông",
+    "người đại diện",
+    "CHÍNH PHỦ",
+    "trong trường hợp doanh nghiệp thay đổi một trong các thông tin sau",
+    "trong trường hợp doanh nghiệp đáp ứng đủ các điều kiện cấp phép, Bộ Thông tin và Truyền thôn"
+  ]
+}

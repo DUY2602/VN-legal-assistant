@@ -1,0 +1,58 @@
+{
+  "id": "136337",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "136337",
+    "Số ký hiệu": "45/2015/TT-BTNMT",
+    "Tên văn bản": "Thông tư số 45/2015/TT-BTNMT Ban hành Quy trình và Định mức kinh tế - kỹ thuật chuyển giao công nghệ thông tin ngành tài nguyên và môi trường",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/136337",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/136337/20261210T124933+0700/136337.html",
+      "format": "html",
+      "size_bytes": 3235941,
+      "page_count": null,
+      "sha256": "330c56c4b4eb0581a4df68a5e10d9c9ab34e0efc70aebd0ac1b4c1f55642f2fa"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:41+07:00",
+  "extracted_at": "2026-12-10T12:49:41+07:00",
+  "reviewed_at": "2026-12-10T12:49:41+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "15c0bb402e717e54e29e9f7d0cedcf3f7b43c6b2260c478acc52648bdc3dbde0",
+  "normalized_sha256": "214c906d020730deb1cc6dfe31354682c1e74cb06273b52a940a79503fc9befc",
+  "extracted_char_count": 77685,
+  "normalized_char_count": 73821,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 4,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 66,
+    "num_points": 9,
+    "num_appendices": 1,
+    "has_signature_block": true,
+    "trailing_text_after_signature": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_pilot_index": false,
+  "failure_reason": null,
+  "issues": [
+    "trailing_text_after_signature: detected another document header after signature"
+  ]
+}

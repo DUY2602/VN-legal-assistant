@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_662",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Yêu cầu chung — 22/2020/TT-BTTTT, điều 4, 6",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Yêu cầu chung; văn bản nguồn: 22/2020/TT-BTTTT. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 22/2020/TT-BTTTT, Điều 4, 6.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "40e2b367-3c47-5b61-97dc-ab6228a78cf3",
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 2892,
+      "span_end_char": 3085
+    },
+    {
+      "node_id": "e24888de-677b-5d6c-9659-259ddeb939cf",
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 5517,
+      "span_end_char": 5701
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "node_id": "40e2b367-3c47-5b61-97dc-ab6228a78cf3",
+      "node_label": "Điều 4",
+      "chunk_id": "40e2b367-3c47-5b61-97dc-ab6228a78cf3",
+      "evidence_start": 2892,
+      "evidence_end": 3112,
+      "evidence_text": "Điều 4. Yêu cầu chung\nTuân thủ các tiêu chuẩn kỹ thuật về chữ ký số trên thông điệp dữ liệu tại Phụ lục Danh mục tiêu chuẩn kỹ thuật về chữ ký số trên thông điệp dữ liệu kèm theo Thông tư này.\nĐiều 5. Yêu cầu chức năng\n1",
+      "evidence_sha256": "7200a3545cd0ed331f0409363eb5c58026f21916dd0e45653d1336feab5a1073"
+    },
+    {
+      "vbpl_id": "146205",
+      "so_ky_hieu": "22/2020/TT-BTTTT",
+      "node_id": "e24888de-677b-5d6c-9659-259ddeb939cf",
+      "node_label": "Điều 6",
+      "chunk_id": "e24888de-677b-5d6c-9659-259ddeb939cf",
+      "evidence_start": 5517,
+      "evidence_end": 5737,
+      "evidence_text": "Điều 6. Yêu cầu chung\nTuân thủ các tiêu chuẩn kỹ thuật về chữ ký số trên thông điệp dữ liệu tại Phụ lục Danh mục tiêu chuẩn về chữ ký số trên thông điệp dữ liệu kèm theo Thông tư này.\nĐiều 7. Yêu cầu chức năng\n1. Chức nă",
+      "evidence_sha256": "79463cc18a686bf4a892a82443519f7ed607f6a7c1053c1b6dfb2dcd1aae54fa"
+    }
+  ],
+  "source_topic_name": "yêu cầu chung · Điều 4",
+  "topic_keywords": [
+    "Yêu cầu chung — 22/2020/TT-BTTTT, điều 4, 6",
+    "yêu cầu chung · Điều 4"
+  ]
+}
