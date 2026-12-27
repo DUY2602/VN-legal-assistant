@@ -42,31 +42,63 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
     }
   }, []);
 
-  const focusDocFromGraph = useCallback((targetDoc) => {
+  const focusDocFromGraph = useCallback(async (targetDoc) => {
     if (!targetDoc?.id) return;
     setSelectedDoc(targetDoc);
-    const inCurrentList = items.some((it) => it.id === targetDoc.id);
-    if (inCurrentList) {
+    if (items.some((it) => it.id === targetDoc.id)) {
       requestAnimationFrame(() => scrollToCard(targetDoc.id));
       return;
     }
-    const targetQuery = (targetDoc.docNo || '').trim();
-    const hadFilters = Boolean(status || type || hasRelationsOnly);
-    if (hadFilters) {
-      setStatus('');
-      setType('');
-      setHasRelationsOnly(false);
+
+    const findIndexInList = async (filters) => {
+      const scanSize = 100;
+      const first = await fetchDocuments({ ...filters, page: 1, page_size: scanSize });
+      const all = [...(first.items || [])];
+      const tot = first.total ?? all.length;
+      const totalScanPages = Math.ceil(tot / scanSize);
+      for (let sp = 2; sp <= totalScanPages; sp += 1) {
+        const next = await fetchDocuments({ ...filters, page: sp, page_size: scanSize });
+        all.push(...(next.items || []));
+      }
+      return all.findIndex((it) => it.id === targetDoc.id);
+    };
+
+    try {
+      const curFilters = {
+        q: query,
+        status,
+        type,
+        include_deleted: includeDeleted,
+        has_relations: hasRelationsOnly,
+      };
+      let idx = await findIndexInList(curFilters);
+      if (idx >= 0) {
+        setPage(Math.floor(idx / PAGE_SIZE) + 1);
+        return;
+      }
+      const hadFilters = Boolean(status || type || hasRelationsOnly);
+      if (hadFilters) {
+        idx = await findIndexInList({
+          q: query,
+          status: '',
+          type: '',
+          include_deleted: includeDeleted,
+          has_relations: false,
+        });
+        if (idx >= 0) {
+          setStatus('');
+          setType('');
+          setHasRelationsOnly(false);
+          setPage(Math.floor(idx / PAGE_SIZE) + 1);
+          onNotify?.(`Đã bỏ bộ lọc để hiện ${targetDoc.docNo || 'văn bản'}`, 'info');
+          return;
+        }
+      }
+      onNotify?.(`Không tìm thấy ${targetDoc.docNo || 'văn bản'} trong danh sách hiện tại.`, 'warning');
+    } catch {
+      onNotify?.(`Không thể định vị trang của ${targetDoc.docNo || 'văn bản'}.`, 'error');
     }
-    if (targetQuery && query.trim() !== targetQuery) {
-      setQuery(targetQuery);
-      onNotify?.(
-        hadFilters
-          ? `Đã bỏ bộ lọc để hiện ${targetQuery}`
-          : `Đã chuyển danh sách tới ${targetQuery}`,
-        'info'
-      );
-    }
-  }, [items, scrollToCard, status, type, hasRelationsOnly, query, onNotify]);
+  }, [items, scrollToCard, query, status, type, includeDeleted, hasRelationsOnly, onNotify]);
 
   useEffect(() => {
     if (selectedDoc?.id && items.some((it) => it.id === selectedDoc.id)) {
