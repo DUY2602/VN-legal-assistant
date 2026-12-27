@@ -61,9 +61,11 @@ class AdminStore(Protocol):
     def create_session(self, row: dict[str, Any]) -> dict[str, Any]: ...
     def get_session_by_token_hash(self, token_hash: str) -> Optional[dict[str, Any]]: ...
     def revoke_session(self, token_hash: str, revoked_at: str) -> Optional[dict[str, Any]]: ...
+    def revoke_all_user_sessions(self, user_account_id: int, revoked_at: str) -> None: ...
     def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]: ...
     def list_open_password_resets(self, user_account_id: int) -> list[dict[str, Any]]: ...
     def mark_password_reset_used(self, reset_id: int, used_at: str) -> Optional[dict[str, Any]]: ...
+    def invalidate_user_password_resets(self, user_account_id: int, used_at: str) -> None: ...
     def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]: ...
     def list_role_audit(self, target_employee_id: Optional[int] = None) -> list[dict[str, Any]]: ...
 
@@ -227,6 +229,9 @@ class SupabaseAdminStore:
         res = self._sb.table("admin_sessions").update({"revoked_at": revoked_at}).eq("token_hash", token_hash).execute()
         return res.data[0] if res.data else None
 
+    def revoke_all_user_sessions(self, user_account_id: int, revoked_at: str) -> None:
+        self._sb.table("admin_sessions").update({"revoked_at": revoked_at}).eq("user_account_id", int(user_account_id)).execute()
+
     def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]:
         res = self._sb.table("admin_password_resets").insert(row).execute()
         return res.data[0] if res.data else row
@@ -246,6 +251,9 @@ class SupabaseAdminStore:
     def mark_password_reset_used(self, reset_id: int, used_at: str) -> Optional[dict[str, Any]]:
         res = self._sb.table("admin_password_resets").update({"used_at": used_at}).eq("id", int(reset_id)).execute()
         return res.data[0] if res.data else None
+
+    def invalidate_user_password_resets(self, user_account_id: int, used_at: str) -> None:
+        self._sb.table("admin_password_resets").update({"used_at": used_at}).eq("user_account_id", int(user_account_id)).execute()
 
     def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]:
         res = self._sb.table("admin_role_audit").insert(row).execute()
@@ -418,6 +426,11 @@ class InMemoryAdminStore:
                 return dict(r)
         return None
 
+    def revoke_all_user_sessions(self, user_account_id: int, revoked_at: str) -> None:
+        for r in self.sessions:
+            if int(r.get("user_account_id", -1)) == int(user_account_id) and not r.get("revoked_at"):
+                r["revoked_at"] = revoked_at
+
     def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]:
         rec = {"id": len(self.password_resets) + 1, "used_at": None, **row}
         self.password_resets.append(rec)
@@ -436,6 +449,11 @@ class InMemoryAdminStore:
                 r["used_at"] = used_at
                 return dict(r)
         return None
+
+    def invalidate_user_password_resets(self, user_account_id: int, used_at: str) -> None:
+        for r in self.password_resets:
+            if int(r.get("user_account_id", -1)) == int(user_account_id) and not r.get("used_at"):
+                r["used_at"] = used_at
 
     def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]:
         rec = {"id": len(self.role_audit) + 1, **row}

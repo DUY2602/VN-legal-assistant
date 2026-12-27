@@ -52,6 +52,11 @@ class ForgotPasswordRequest(BaseModel):
     email: str = Field(..., min_length=3)
 
 
+class VerifyResetCodeRequest(BaseModel):
+    email: str = Field(..., min_length=3)
+    code: str = Field(..., min_length=4, max_length=32)
+
+
 class ResetPasswordRequest(BaseModel):
     email: str = Field(..., min_length=3)
     code: str = Field(..., min_length=4, max_length=32)
@@ -248,6 +253,18 @@ def create_auth_router(
                     resp["reset_code"] = raw_code
         return resp
 
+    @router.post("/api/auth/verify-reset-code")
+    def verify_reset_code(payload: VerifyResetCodeRequest, store: AdminStore = Depends(get_store_fn)) -> dict[str, Any]:
+        email = payload.email.strip().lower()
+        acc = store.get_user_account_by_email(email)
+        if not acc or not bool(acc.get("is_active", True)):
+            raise HTTPException(status_code=400, detail="Mã đặt lại không hợp lệ hoặc đã hết hạn.")
+        code_h = sha256_hex(payload.code.strip())
+        for r in store.list_open_password_resets(int(acc["id"])):
+            if not is_expired(r.get("expires_at")) and hmac.compare_digest(str(r.get("code_hash") or ""), code_h):
+                return {"valid": True}
+        raise HTTPException(status_code=400, detail="Mã đặt lại không hợp lệ hoặc đã hết hạn.")
+
     @router.post("/api/auth/reset-password")
     def reset_password(payload: ResetPasswordRequest, store: AdminStore = Depends(get_store_fn)) -> dict[str, Any]:
         email = payload.email.strip().lower()
@@ -263,7 +280,10 @@ def create_auth_router(
                 break
         if not matched:
             raise HTTPException(status_code=400, detail="Mã đặt lại không hợp lệ hoặc đã hết hạn.")
-        store.mark_password_reset_used(int(matched["id"]), utc_now_iso())
+        now_iso = utc_now_iso()
+        store.mark_password_reset_used(int(matched["id"]), now_iso)
+        store.invalidate_user_password_resets(int(acc["id"]), now_iso)
+        store.revoke_all_user_sessions(int(acc["id"]), now_iso)
         store.update_user_account(int(acc["id"]), {"password_hash": hash_password(payload.new_password)})
         return {"reset": True}
 

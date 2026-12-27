@@ -30,7 +30,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
 
   if (!user) return null;
   const isAdmin = user.systemRole === 'admin';
-  const roleLabel = isAdmin ? 'Quản trị viên' : 'Chỉ đọc';
+  const roleLabel = isAdmin ? 'Admin' : 'User';
   const initials = getInitials(user.name || user.code);
 
   const handleLogoutClick = () => {

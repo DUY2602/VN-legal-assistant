@@ -75,6 +75,10 @@ export function authForgotPassword(payload, opts) {
   return apiFetch('/api/auth/forgot-password', { ...opts, method: 'POST', body: payload })
 }
 
+export function authVerifyResetCode(payload, opts) {
+  return apiFetch('/api/auth/verify-reset-code', { ...opts, method: 'POST', body: payload })
+}
+
 export function authResetPassword(payload, opts) {
   return apiFetch('/api/auth/reset-password', { ...opts, method: 'POST', body: payload })
 }

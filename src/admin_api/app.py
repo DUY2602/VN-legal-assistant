@@ -466,6 +466,8 @@ def map_employee_row(row: dict[str, Any]) -> dict[str, Any]:
         "role": row.get("role") or "Viewer",
         "accessLevel": row.get("access_level") or "Viewer",
         "department": row.get("department") or "",
+        "systemRole": row.get("system_role") or "user",
+        "isAuthorised": bool(row.get("is_authorised", False)),
         "isActive": active,
         "status": "Active" if active else "Inactive",
         "createdAt": row.get("created_at") or "",
@@ -1049,6 +1051,13 @@ def create_admin_app() -> FastAPI:
             updates["is_active"] = payload.status.strip().lower() == "active"
         if not updates:
             raise HTTPException(status_code=400, detail="No valid fields to update")
+        if updates.get("is_active") is False:
+            all_emps = store.list_employees_raw()
+            target = next((e for e in all_emps if str(e.get("id")) == str(emp_id) or str(e.get("code") or "").lower() == str(emp_id).lower()), None)
+            if target and target.get("system_role") == "admin" and target.get("is_authorised") and target.get("is_active"):
+                active_admins = [e for e in all_emps if e.get("system_role") == "admin" and e.get("is_authorised") and e.get("is_active")]
+                if len(active_admins) <= 1:
+                    raise HTTPException(status_code=400, detail="Không thể tắt admin hoạt động cuối cùng.")
         updated = store.update_employee(emp_id, updates)
         if not updated:
             raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
@@ -1056,7 +1065,13 @@ def create_admin_app() -> FastAPI:
 
     @app.delete("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin)])
     def deactivate_employee(emp_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
-        """Soft-deactivate employee (is_active=false); never hard-delete."""
+        """Soft-deactivate employee (is_active=false); never hard-delete; protect last active admin."""
+        all_emps = store.list_employees_raw()
+        target = next((e for e in all_emps if str(e.get("id")) == str(emp_id) or str(e.get("code") or "").lower() == str(emp_id).lower()), None)
+        if target and target.get("system_role") == "admin" and target.get("is_authorised") and target.get("is_active"):
+            active_admins = [e for e in all_emps if e.get("system_role") == "admin" and e.get("is_authorised") and e.get("is_active")]
+            if len(active_admins) <= 1:
+                raise HTTPException(status_code=400, detail="Không thể tắt admin hoạt động cuối cùng.")
         updated = store.update_employee(emp_id, {"is_active": False})
         if not updated:
             raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
