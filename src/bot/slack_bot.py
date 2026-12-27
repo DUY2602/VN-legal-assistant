@@ -106,6 +106,7 @@ def _truncate_sentences(text: str, limit: int) -> str:
 _DUP_PAREN_CIT_RE = re.compile(r"(\([^()\n]+\))(?:\s*[,;]\s*|\s+)\1(?=$|[\s.,;:!?])")
 _STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*)\*(?!\*)[ \t]+")
 _STRAY_ONLY_STAR_RE = re.compile(r"(?m)^[ \t]*\*+[ \t]*$")
+_POLICY_DIEU_MUC_RE = re.compile(r"\bĐiều\s+(Mục\s+\d+)\b")
 _META_MISSING_LINE_RE = re.compile(
     r"(?im)^[ \t]*(?:[•\-]\s*)?ngữ cảnh hiện chưa nêu chi tiết về ý còn thiếu[.!…\s]*$"
 )
@@ -127,6 +128,7 @@ def _polish_answer_body(text: str) -> str:
     # 2. Drop single stray leading '*' and standalone '*' lines; keep '**bold**' and '•' bullets intact.
     out = _STRAY_ONLY_STAR_RE.sub("", out)
     out = _STRAY_LEADING_STAR_RE.sub(r"\1", out)
+    out = _POLICY_DIEU_MUC_RE.sub(r"\1", out)
 
     # 3. Drop standalone meta line only when substantive answer content remains.
     lines = out.splitlines()
@@ -632,7 +634,7 @@ def reply_with_ack(
 
         if policy_route in ("internal_policy", "hybrid"):
             pol_secs = load_policy_sections(sb=sb)
-            pol_hits = search_policy_sections(main_q, pol_secs, limit=6)
+            pol_hits = search_policy_sections(main_q, pol_secs, limit=12)
             if pol_hits:
                 merged = merge_exact_chunks(merged, pol_hits)
                 print(
@@ -683,7 +685,7 @@ def reply_with_ack(
                     if policy_route == "hybrid" and (res_gate.get("abstained") or n_rows == 0):
                         pol_sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
                         pol_secs = load_policy_sections(sb=pol_sb)
-                        pol_hits = search_policy_sections(q_search, pol_secs, limit=6)
+                        pol_hits = search_policy_sections(q_search, pol_secs, limit=12)
                         if pol_hits:
                             pol_ranked = rerank_vbpl_rows(pol_hits, q_search)
                             pol_dec = assess_hybrid_evidence(q_search, pol_ranked, corpus_as_of="2026-12-13")
