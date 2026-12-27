@@ -43,7 +43,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
   }, []);
 
   useEffect(() => {
-    if (viewMode === 'graph' && selectedDoc?.id && items.some((it) => it.id === selectedDoc.id)) {
+    if (selectedDoc?.id && items.some((it) => it.id === selectedDoc.id)) {
       const raf = requestAnimationFrame(() => scrollToCard(selectedDoc.id));
       return () => cancelAnimationFrame(raf);
     }

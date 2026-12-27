@@ -260,12 +260,17 @@ export default function SearchFilterBar({
           <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-800 tabular-nums">
             {loading ? '...' : `Tìm thấy ${totalCount} văn bản`}
           </span>
-          <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5">
+          <div className="relative inline-grid grid-cols-2 rounded-lg border border-slate-200 bg-slate-50 p-0.5">
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute top-0.5 bottom-0.5 left-0.5 w-[calc((100%-0.25rem)/2)] rounded-md bg-white shadow-xs transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+              style={{ transform: `translateX(${viewMode === 'graph' ? 100 : 0}%)` }}
+            />
             <button
               type="button"
               onClick={() => onViewModeChange('list')}
-              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-medium ${
-                viewMode === 'list' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              className={`relative z-10 inline-flex items-center justify-center gap-1 rounded-md px-2.5 py-1 text-xs font-medium transition-colors motion-reduce:transition-none ${
+                viewMode === 'list' ? 'text-indigo-900' : 'text-slate-600'
               }`}
             >
               <List className="h-3.5 w-3.5" />
@@ -274,8 +279,8 @@ export default function SearchFilterBar({
             <button
               type="button"
               onClick={() => onViewModeChange('graph')}
-              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-medium ${
-                viewMode === 'graph' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              className={`relative z-10 inline-flex items-center justify-center gap-1 rounded-md px-2.5 py-1 text-xs font-medium transition-colors motion-reduce:transition-none ${
+                viewMode === 'graph' ? 'text-indigo-900' : 'text-slate-600'
               }`}
             >
               <GitFork className="h-3.5 w-3.5" />
