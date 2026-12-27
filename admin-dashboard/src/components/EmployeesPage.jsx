@@ -554,26 +554,29 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 onChange={(e) => setPermForm((p) => ({ ...p, system_role: e.target.value }))}
                 className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
               >
-                <option value="user">user (Chỉ đọc)</option>
-                <option value="admin">admin (Toàn quyền quản trị)</option>
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
               </select>
             </div>
-            <label className="flex items-center gap-2 text-xs font-medium text-slate-700">
-              <input
-                type="checkbox"
-                checked={permForm.is_authorised}
-                onChange={(e) => setPermForm((p) => ({ ...p, is_authorised: e.target.checked }))}
-              />
-              Được phép đăng nhập (is_authorised)
-            </label>
-            <label className="flex items-center gap-2 text-xs font-medium text-slate-700">
-              <input
-                type="checkbox"
-                checked={permForm.is_active}
-                onChange={(e) => setPermForm((p) => ({ ...p, is_active: e.target.checked }))}
-              />
-              Đang hoạt động (is_active)
-            </label>
+            <div className="space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
+              <p className="text-xs font-semibold text-slate-700">Các quyền được cấp</p>
+              <label className="flex items-center gap-2 text-xs text-slate-700">
+                <input
+                  type="checkbox"
+                  checked={permForm.is_authorised}
+                  onChange={(e) => setPermForm((p) => ({ ...p, is_authorised: e.target.checked }))}
+                />
+                Được phép đăng nhập
+              </label>
+              <label className="flex items-center gap-2 text-xs text-slate-700">
+                <input
+                  type="checkbox"
+                  checked={permForm.is_active}
+                  onChange={(e) => setPermForm((p) => ({ ...p, is_active: e.target.checked }))}
+                />
+                Đang hoạt động
+              </label>
+            </div>
             <div className="flex justify-end gap-2">
               <button type="button" onClick={closeModal} className="rounded-lg border border-slate-200 px-4 py-2 text-xs font-medium text-slate-700">
                 Hủy
