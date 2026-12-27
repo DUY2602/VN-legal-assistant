@@ -375,6 +375,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
       <DocumentViewerModal
         open={Boolean(viewingDoc)}
         doc={viewingDoc}
+        readOnly={readOnly}
         onClose={() => setViewingDoc(null)}
         onNotify={onNotify}
       />

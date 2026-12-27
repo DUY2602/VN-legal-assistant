@@ -33,7 +33,13 @@ export default function TopNavBar({
   onRefresh,
   onNotify,
   onGlobalSearch,
+  currentUser = null,
+  onLogout,
 }) {
+  const isAdmin = currentUser?.systemRole === 'admin';
+  const visibleNavItems = isAdmin
+    ? TOP_NAV_ITEMS
+    : TOP_NAV_ITEMS.filter((it) => it.id !== 'errors' && it.id !== 'employees');
   const [collapsed, setCollapsed] = useState(false);
   const [quickQuery, setQuickQuery] = useState('');
   const [indicator, setIndicator] = useState({ left: 0, width: 0 });
@@ -108,7 +114,7 @@ export default function TopNavBar({
               aria-label="Điều hướng chính"
               className={SHARED_DOC_STYLES.navTrack}
             >
-              {TOP_NAV_ITEMS.map((item) => {
+              {visibleNavItems.map((item) => {
                 const Icon = ICONS[item.icon] || FileText;
                 const isActive = activeTab === item.id;
                 const count = counts[item.id];
@@ -189,7 +195,7 @@ export default function TopNavBar({
             <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
             <span className="hidden sm:inline">Làm mới</span>
           </button>
-          <AdminProfileMenu onNotify={onNotify} />
+          <AdminProfileMenu user={currentUser} onLogout={onLogout} />
         </div>
       </div>
     </header>

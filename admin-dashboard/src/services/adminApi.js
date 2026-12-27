@@ -11,9 +11,14 @@ export function getSessionToken() {
 }
 
 export function setSessionToken(token) {
-  if (typeof sessionStorage === 'undefined') return
-  if (token) sessionStorage.setItem(SESSION_STORAGE_KEY, token)
-  else sessionStorage.removeItem(SESSION_STORAGE_KEY)
+  if (typeof sessionStorage !== 'undefined') {
+    sessionStorage.removeItem('admin_api_token')
+    if (token) sessionStorage.setItem(SESSION_STORAGE_KEY, token)
+    else sessionStorage.removeItem(SESSION_STORAGE_KEY)
+  }
+  if (typeof localStorage !== 'undefined') {
+    localStorage.removeItem('admin_api_token')
+  }
 }
 
 export function clearSessionToken() {

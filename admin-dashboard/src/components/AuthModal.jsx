@@ -113,8 +113,7 @@ export default function AuthModal({ onAuthenticated }) {
             <Scale className="h-5 w-5" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-slate-900">VN Legal Assistant</h1>
-            <p className="text-xs text-slate-500">Đăng nhập để truy cập trang quản trị</p>
+            <h1 className="text-lg font-bold text-slate-900">Administrator Page</h1>
           </div>
         </div>
 
@@ -239,9 +238,6 @@ export default function AuthModal({ onAuthenticated }) {
                 />
               </div>
             </div>
-            <p className="text-[11px] text-slate-500">
-              Quyền truy cập được cấp theo danh sách nhân sự; bạn không thể tự chọn vai trò.
-            </p>
             <button
               type="submit"
               disabled={submitting}

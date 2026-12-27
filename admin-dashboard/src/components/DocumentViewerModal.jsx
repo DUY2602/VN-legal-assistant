@@ -16,7 +16,7 @@ import {
 import Modal from './Modal';
 import { fetchDocument, updateDocumentContent } from '../services/adminApi';
 
-export default function DocumentViewerModal({ open, doc, onClose, onNotify }) {
+export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify }) {
   const [detail, setDetail] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -127,33 +127,35 @@ export default function DocumentViewerModal({ open, doc, onClose, onNotify }) {
             {d.agency && <span className="text-slate-500">· {d.agency}</span>}
           </div>
 
-          <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
-            <button
-              type="button"
-              onClick={() => {
-                if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
-                setDirty(false);
-                setMode('view');
-              }}
-              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
-                mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
-              }`}
-            >
-              <Eye className="h-3.5 w-3.5" />
-              Xem
-            </button>
-            <button
-              type="button"
-              onClick={() => setMode('edit')}
-              disabled={loading || Boolean(error)}
-              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium disabled:opacity-40 ${
-                mode === 'edit' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
-              }`}
-            >
-              <Pencil className="h-3.5 w-3.5" />
-              Chỉnh sửa
-            </button>
-          </div>
+          {!readOnly && (
+            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+              <button
+                type="button"
+                onClick={() => {
+                  if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
+                  setDirty(false);
+                  setMode('view');
+                }}
+                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
+                  mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <Eye className="h-3.5 w-3.5" />
+                Xem
+              </button>
+              <button
+                type="button"
+                onClick={() => setMode('edit')}
+                disabled={loading || Boolean(error)}
+                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium disabled:opacity-40 ${
+                  mode === 'edit' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <Pencil className="h-3.5 w-3.5" />
+                Chỉnh sửa
+              </button>
+            </div>
+          )}
         </div>
 
         {d.title && <h4 className="text-sm font-semibold text-slate-900">{d.title}</h4>}

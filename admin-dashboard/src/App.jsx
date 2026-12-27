@@ -187,31 +187,6 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
-      <div className="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-1.5 text-xs">
-        <div className="flex items-center gap-2 text-slate-600">
-          {isAdmin ? (
-            <span className="inline-flex items-center gap-1 rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-0.5 font-semibold text-indigo-800">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              Quản trị viên (Admin)
-            </span>
-          ) : (
-            <span className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 font-semibold text-slate-700">
-              <Eye className="h-3.5 w-3.5" />
-              Người dùng (Chỉ đọc)
-            </span>
-          )}
-          <span className="font-medium text-slate-800">{currentUser.name}</span>
-          <span className="text-slate-400">({currentUser.code})</span>
-        </div>
-        <button
-          type="button"
-          onClick={handleLogout}
-          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 font-medium text-slate-700 hover:bg-slate-100"
-        >
-          <LogOut className="h-3.5 w-3.5" />
-          Đăng xuất
-        </button>
-      </div>
       <TopNavBar
         activeTab={safeTab}
         onSelectTab={(t) => {
@@ -228,6 +203,8 @@ export default function App() {
         loading={loading}
         onRefresh={() => loadLiveData(currentUser)}
         onNotify={notify}
+        currentUser={currentUser}
+        onLogout={handleLogout}
         onGlobalSearch={(q) => {
           setGlobalQuery(q);
           setActiveTab('laws');
