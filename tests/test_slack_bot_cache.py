@@ -17,7 +17,7 @@ class _DummyClient:
         self.updated: list[str] = []
 
     def chat_postMessage(self, **kwargs):
-        if kwargs.get("text") != "Đang tìm trong kho tri thức...":
+        if not str(kwargs.get("text") or "").startswith("Đang tìm trong kho tri thức"):
             self.updated.append(kwargs["text"])
         return {"ts": "123.456"}
 
@@ -37,6 +37,8 @@ def _fake_res(text: str) -> dict:
 def test_cache_hit_on_normalized_duplicate_query(monkeypatch) -> None:
     sb.clear_reply_cache()
     calls = []
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda t: (calls.append(t) or _fake_res(t)))
     c = _DummyClient()
 
@@ -50,6 +52,8 @@ def test_cache_hit_on_normalized_duplicate_query(monkeypatch) -> None:
 def test_cache_miss_on_different_query(monkeypatch) -> None:
     sb.clear_reply_cache()
     calls = []
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda t: (calls.append(t) or _fake_res(t)))
     c = _DummyClient()
 
@@ -99,6 +103,8 @@ def test_cache_expires_after_ttl(monkeypatch) -> None:
     sb.clear_reply_cache()
     monkeypatch.setattr(sb, "CACHE_TTL_S", 0.05)
     calls = []
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda t: (calls.append(t) or _fake_res(t)))
     c = _DummyClient()
 
@@ -148,6 +154,8 @@ def test_cache_skips_errors(monkeypatch) -> None:
 def test_cache_invalidates_on_corpus_version_change(monkeypatch) -> None:
     sb.clear_reply_cache()
     calls = []
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda t: (calls.append(t) or _fake_res(t)))
     c = _DummyClient()
 
@@ -198,6 +206,8 @@ def test_cache_skips_errors(monkeypatch) -> None:
 def test_cache_isolates_by_scope(monkeypatch) -> None:
     sb.clear_reply_cache()
     calls = []
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda t: (calls.append(t) or _fake_res(t)))
     c = _DummyClient()
 

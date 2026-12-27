@@ -363,11 +363,13 @@ def test_slack_llm_failure_shows_error_and_fallback_sources(monkeypatch) -> None
                 "article_number": "32",
                 "content": "Nội dung dự phòng nguyên văn khi mô hình lỗi.",
                 "source_document_url": "https://example.com",
+                "rerank_score": 2.0,
             }
         ],
     }
 
     monkeypatch.setenv("ENABLE_LOCAL_LLM", "1")
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", lambda q, top_k=12: fake_res)
     monkeypatch.setattr(
         sb,

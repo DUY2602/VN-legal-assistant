@@ -66,7 +66,8 @@ def test_get_startup_info_has_no_secrets() -> None:
     assert "branch" in info
     assert "commit" in info
     assert "enable_neo4j_graph" in info
-    joined = str(info).upper()
+    safe_info = {k: v for k, v in info.items() if k != "max_tokens"}
+    joined = str(safe_info).upper()
     assert "TOKEN" not in joined
     assert "PASSWORD" not in joined
     assert "SERVICE_ROLE" not in joined

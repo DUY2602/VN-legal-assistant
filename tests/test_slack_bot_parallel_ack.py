@@ -23,7 +23,7 @@ class _FakeClient:
         self.ack_done = threading.Event()
 
     def chat_postMessage(self, **kwargs):
-        if kwargs.get("text") == "Đang tìm trong kho tri thức...":
+        if str(kwargs.get("text") or "").startswith("Đang tìm trong kho tri thức"):
             self.events.append(("ack_start", time.perf_counter()))
             time.sleep(self.ack_delay_s)
             self.ack_done.set()
@@ -51,6 +51,8 @@ def test_search_starts_before_ack_finishes(monkeypatch) -> None:
             "pack12": [{"vbpl_id": "v1", "so_ky_hieu": "91/2025/QH15", "article_number": "3", "content": "Nội dung."}],
         }
 
+    monkeypatch.setattr(sb, "extract_doc_article_pairs", lambda _q: [])
+    monkeypatch.setattr(sb, "load_policy_sections", lambda **_kw: [])
     monkeypatch.setattr(sb, "handle_query", fake_handle)
     sb.reply_with_ack(client, "C123", "Điều 3 91/2025/QH15", "111.222")
 
