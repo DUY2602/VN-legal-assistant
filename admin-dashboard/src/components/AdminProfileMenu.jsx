@@ -126,7 +126,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
             </p>
             <p className="flex items-center gap-2">
               <ShieldCheck className="h-3.5 w-3.5 text-slate-400" />
-              Vai trò hệ thống: <strong>{user.systemRole}</strong>
+              Vai trò hệ thống: <strong>{roleLabel}</strong>
             </p>
           </div>
         </div>
