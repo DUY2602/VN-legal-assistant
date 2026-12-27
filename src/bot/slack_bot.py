@@ -522,6 +522,16 @@ def reply_with_ack(
             ),
             flush=True,
         )
+        log_interaction(
+            event_id=f"{channel}:{thread_ts or ''}:{t0:.3f}",
+            route="standard",
+            question=_MENTION_RE.sub("", text or "").strip(),
+            evidence_ids=[],
+            abstained=False,
+            status="ok",
+            timings_ms={"cache_hit": (t4 - tu0) * 1000},
+            total_ms=(t4 - t0) * 1000,
+        )
         return
 
     ack_text = (

@@ -26,6 +26,12 @@ _INTERNAL_SCOPE_RE = re.compile(
     re.I,
 )
 _SECTION_SPLIT_RE = re.compile(r"(?m)^##\s+(.+)$")
+_GENERIC_POLICY_STOPWORDS = frozenset({
+    "chinh", "sach", "quy", "dinh", "noi", "bo", "cong", "ty", "minh",
+    "cua", "la", "bao", "nhieu", "gi", "ve", "cho", "trong", "theo",
+    "voi", "va", "hoac", "duoc", "co", "cac", "mot", "nhu", "nao",
+    "khong", "hay", "tu", "den", "khi", "thi", "nay", "do", "de",
+})
 
 _CACHE_LOCK = threading.Lock()
 _CACHE_ROWS: list[dict[str, Any]] = []
@@ -93,7 +99,7 @@ def split_policy_sections(row: dict[str, Any]) -> list[dict[str, Any]]:
             "domain": "internal_policy",
             "domain_label": "Chính sách Nội bộ",
             "category": category,
-            "article_number": f"Mục {i}",
+            "article_number": "",
             "heading_path": f"{code} > {heading}",
             "content": body,
             "source_document_url": f"internal://{code}",
@@ -175,20 +181,23 @@ def search_policy_sections(
     if not q or not sections:
         return []
     req_codes = {m.group(1).upper() for m in _POL_CODE_RE.finditer(q)}
-    tokens = [t for t in re.findall(r"[a-z0-9]+", _fold(q)) if len(t) >= 2]
+    raw_tokens = [t for t in re.findall(r"[a-z0-9]+", _fold(q)) if len(t) >= 2]
+    tokens = [t for t in raw_tokens if t not in _GENERIC_POLICY_STOPWORDS] or raw_tokens
     if not tokens and not req_codes:
         return []
 
     scored: list[tuple[float, dict[str, Any]]] = []
     for sec in sections:
         code = str(sec.get("so_ky_hieu") or "").upper()
+        title_fold = _fold(f"{sec.get('title') or ''} {sec.get('heading_path') or ''}")
         hay = _fold(f"{code} {sec.get('title') or ''} {sec.get('heading_path') or ''} {sec.get('content') or ''}")
         score = 0.0
         if req_codes and code in req_codes:
             score += 10.0
         hits = sum(1 for tok in tokens if tok in hay)
+        title_hits = sum(1 for tok in tokens if tok in title_fold)
         if hits > 0:
-            score += hits / max(len(tokens), 1)
+            score += (hits / max(len(tokens), 1)) + (0.6 * title_hits / max(len(tokens), 1))
         if score > 0:
             scored.append((score, sec))
 

@@ -14,7 +14,18 @@ from typing import Any, Optional
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_LOG_PATH = ROOT / "logs" / "interaction_d5.jsonl"
+CACHE_SIGNAL_PATH = ROOT / "data" / "cache_invalidation.json"
+MAX_LOG_BYTES = 5 * 1024 * 1024
 _WRITE_LOCK = threading.Lock()
+
+
+def _read_kb_version() -> Any:
+    try:
+        if CACHE_SIGNAL_PATH.exists():
+            return int(json.loads(CACHE_SIGNAL_PATH.read_text(encoding="utf-8")).get("kb_version", 0))
+    except Exception:
+        return None
+    return None
 
 
 def _hash_event_id(raw_event_id: str) -> str:
@@ -48,12 +59,17 @@ def log_interaction(
         "status": safe_status,
         "timings_ms": {k: round(float(v), 1) for k, v in (timings_ms or {}).items()},
         "total_ms": round(float(total_ms), 1),
-        "kb_version": kb_version,
+        "kb_version": kb_version if kb_version is not None else _read_kb_version(),
     }
     line = json.dumps(record, ensure_ascii=False) + "\n"
     try:
         with _WRITE_LOCK:
             target.parent.mkdir(parents=True, exist_ok=True)
+            if target.exists() and target.stat().st_size >= MAX_LOG_BYTES:
+                backup = target.with_suffix(target.suffix + ".1")
+                if backup.exists():
+                    backup.unlink()
+                target.replace(backup)
             with target.open("a", encoding="utf-8") as f:
                 f.write(line)
         return True
