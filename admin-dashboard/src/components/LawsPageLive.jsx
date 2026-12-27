@@ -34,6 +34,8 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
   const [viewingDoc, setViewingDoc] = useState(null);
   const [submitting, setSubmitting] = useState(false);
   const cardRefs = useRef({});
+  const pageByIdRef = useRef(new Map());
+  const indexWarmKeyRef = useRef('');
 
   const scrollToCard = useCallback((docId) => {
     const el = docId ? cardRefs.current[docId] : null;
@@ -62,6 +64,12 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
       }
       return all.findIndex((it) => it.id === targetDoc.id);
     };
+
+    const cachedPage = pageByIdRef.current.get(targetDoc.id);
+    if (cachedPage && cachedPage !== page) {
+      setPage(cachedPage);
+      return;
+    }
 
     try {
       const curFilters = {
@@ -123,7 +131,43 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
       });
       setItems(res.items || []);
       setTotal(res.total ?? 0);
-      if (page * PAGE_SIZE < (res.total ?? 0)) {
+      const tot = res.total ?? 0;
+      for (const it of res.items || []) {
+        pageByIdRef.current.set(it.id, page);
+      }
+      const filterKey = `${query}|${status}|${type}|${includeDeleted}|${hasRelationsOnly}`;
+      if (tot > PAGE_SIZE && indexWarmKeyRef.current !== filterKey) {
+        indexWarmKeyRef.current = filterKey;
+        const nextMap = new Map();
+        const scanSize = 100;
+        const scanPages = Math.ceil(tot / scanSize);
+        Promise.all(
+          Array.from({ length: scanPages }, (_, i) =>
+            fetchDocuments({
+              q: query,
+              status,
+              type,
+              include_deleted: includeDeleted,
+              has_relations: hasRelationsOnly,
+              page: i + 1,
+              page_size: scanSize,
+            })
+          )
+        )
+          .then((pages) => {
+            if (indexWarmKeyRef.current !== filterKey) return;
+            let idx = 0;
+            for (const pRes of pages) {
+              for (const it of pRes.items || []) {
+                nextMap.set(it.id, Math.floor(idx / PAGE_SIZE) + 1);
+                idx += 1;
+              }
+            }
+            pageByIdRef.current = nextMap;
+          })
+          .catch(() => {});
+      }
+      if (page * PAGE_SIZE < tot) {
         fetchDocuments({
           q: query,
           status,
