@@ -48,12 +48,14 @@ def test_app_dependency_override_uses_in_memory_store(monkeypatch: Any) -> None:
     app.dependency_overrides[admin_app_mod.get_store] = lambda: store
 
     client = TestClient(app)
-    ov = client.get("/api/admin/overview").json()
+    hdr = {"X-Admin-Token": "tok-test"}
+    assert client.get("/api/admin/overview").status_code == 401
+    ov = client.get("/api/admin/overview", headers=hdr).json()
     assert ov["total"] == 1
     assert ov["policiesCount"] == 1
     assert ov["employeesCount"] == 1
     assert ov["employeesActive"] == 1
 
     assert client.get("/api/admin/documents/d1").status_code == 401
-    doc = client.get("/api/admin/documents/d1", headers={"X-Admin-Token": "tok-test"}).json()
+    doc = client.get("/api/admin/documents/d1", headers=hdr).json()
     assert doc["content"] == "toàn văn thử"

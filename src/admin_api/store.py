@@ -47,8 +47,25 @@ class AdminStore(Protocol):
 
     # Admin employees
     def list_employees_raw(self) -> list[dict[str, Any]]: ...
+    def get_employee_by_id(self, emp_id: int) -> Optional[dict[str, Any]]: ...
+    def get_employee_by_code(self, code: str) -> Optional[dict[str, Any]]: ...
     def insert_employee(self, row: dict[str, Any]) -> dict[str, Any]: ...
     def update_employee(self, emp_id: str, updates: dict[str, Any]) -> Optional[dict[str, Any]]: ...
+
+    # Auth accounts, sessions, password resets, role audit
+    def get_user_account_by_email(self, email: str) -> Optional[dict[str, Any]]: ...
+    def get_user_account_by_employee_id(self, emp_id: int) -> Optional[dict[str, Any]]: ...
+    def get_user_account_by_id(self, account_id: int) -> Optional[dict[str, Any]]: ...
+    def create_user_account(self, row: dict[str, Any]) -> dict[str, Any]: ...
+    def update_user_account(self, account_id: int, updates: dict[str, Any]) -> Optional[dict[str, Any]]: ...
+    def create_session(self, row: dict[str, Any]) -> dict[str, Any]: ...
+    def get_session_by_token_hash(self, token_hash: str) -> Optional[dict[str, Any]]: ...
+    def revoke_session(self, token_hash: str, revoked_at: str) -> Optional[dict[str, Any]]: ...
+    def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]: ...
+    def list_open_password_resets(self, user_account_id: int) -> list[dict[str, Any]]: ...
+    def mark_password_reset_used(self, reset_id: int, used_at: str) -> Optional[dict[str, Any]]: ...
+    def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]: ...
+    def list_role_audit(self, target_employee_id: Optional[int] = None) -> list[dict[str, Any]]: ...
 
 
 class SupabaseAdminStore:
@@ -160,6 +177,14 @@ class SupabaseAdminStore:
     def list_employees_raw(self) -> list[dict[str, Any]]:
         return self._sb.table("admin_employees").select("*").order("code").execute().data or []
 
+    def get_employee_by_id(self, emp_id: int) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_employees").select("*").eq("id", int(emp_id)).limit(1).execute().data or []
+        return rows[0] if rows else None
+
+    def get_employee_by_code(self, code: str) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_employees").select("*").eq("code", str(code).strip()).limit(1).execute().data or []
+        return rows[0] if rows else None
+
     def insert_employee(self, row: dict[str, Any]) -> dict[str, Any]:
         res = self._sb.table("admin_employees").insert(row).execute()
         return res.data[0] if res.data else row
@@ -168,6 +193,69 @@ class SupabaseAdminStore:
         col, val = _id_or_code_col(emp_id)
         res = self._sb.table("admin_employees").update(updates).eq(col, val).execute()
         return res.data[0] if res.data else None
+
+    # -- Auth accounts, sessions, password resets, role audit --
+    def get_user_account_by_email(self, email: str) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_user_accounts").select("*").eq("email", str(email).strip().lower()).limit(1).execute().data or []
+        return rows[0] if rows else None
+
+    def get_user_account_by_employee_id(self, emp_id: int) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_user_accounts").select("*").eq("employee_id", int(emp_id)).limit(1).execute().data or []
+        return rows[0] if rows else None
+
+    def get_user_account_by_id(self, account_id: int) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_user_accounts").select("*").eq("id", int(account_id)).limit(1).execute().data or []
+        return rows[0] if rows else None
+
+    def create_user_account(self, row: dict[str, Any]) -> dict[str, Any]:
+        res = self._sb.table("admin_user_accounts").insert(row).execute()
+        return res.data[0] if res.data else row
+
+    def update_user_account(self, account_id: int, updates: dict[str, Any]) -> Optional[dict[str, Any]]:
+        res = self._sb.table("admin_user_accounts").update(updates).eq("id", int(account_id)).execute()
+        return res.data[0] if res.data else None
+
+    def create_session(self, row: dict[str, Any]) -> dict[str, Any]:
+        res = self._sb.table("admin_sessions").insert(row).execute()
+        return res.data[0] if res.data else row
+
+    def get_session_by_token_hash(self, token_hash: str) -> Optional[dict[str, Any]]:
+        rows = self._sb.table("admin_sessions").select("*").eq("token_hash", token_hash).limit(1).execute().data or []
+        return rows[0] if rows else None
+
+    def revoke_session(self, token_hash: str, revoked_at: str) -> Optional[dict[str, Any]]:
+        res = self._sb.table("admin_sessions").update({"revoked_at": revoked_at}).eq("token_hash", token_hash).execute()
+        return res.data[0] if res.data else None
+
+    def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]:
+        res = self._sb.table("admin_password_resets").insert(row).execute()
+        return res.data[0] if res.data else row
+
+    def list_open_password_resets(self, user_account_id: int) -> list[dict[str, Any]]:
+        rows = (
+            self._sb.table("admin_password_resets")
+            .select("*")
+            .eq("user_account_id", int(user_account_id))
+            .order("created_at", desc=True)
+            .execute()
+            .data
+            or []
+        )
+        return [r for r in rows if not r.get("used_at")]
+
+    def mark_password_reset_used(self, reset_id: int, used_at: str) -> Optional[dict[str, Any]]:
+        res = self._sb.table("admin_password_resets").update({"used_at": used_at}).eq("id", int(reset_id)).execute()
+        return res.data[0] if res.data else None
+
+    def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]:
+        res = self._sb.table("admin_role_audit").insert(row).execute()
+        return res.data[0] if res.data else row
+
+    def list_role_audit(self, target_employee_id: Optional[int] = None) -> list[dict[str, Any]]:
+        q = self._sb.table("admin_role_audit").select("*")
+        if target_employee_id is not None:
+            q = q.eq("target_employee_id", int(target_employee_id))
+        return q.order("created_at", desc=True).execute().data or []
 
 
 class InMemoryAdminStore:
@@ -187,6 +275,10 @@ class InMemoryAdminStore:
         self.edit_versions: list[dict[str, Any]] = [dict(r) for r in (edit_versions or [])]
         self.policies: list[dict[str, Any]] = [dict(r) for r in (policies or [])]
         self.employees: list[dict[str, Any]] = [dict(r) for r in (employees or [])]
+        self.user_accounts: list[dict[str, Any]] = []
+        self.sessions: list[dict[str, Any]] = []
+        self.password_resets: list[dict[str, Any]] = []
+        self.role_audit: list[dict[str, Any]] = []
 
     def list_documents_raw(self, columns: str) -> list[dict[str, Any]]:
         return [dict(r) for r in self.documents]
@@ -270,6 +362,12 @@ class InMemoryAdminStore:
     def list_employees_raw(self) -> list[dict[str, Any]]:
         return sorted([dict(r) for r in self.employees], key=lambda r: str(r.get("code") or ""))
 
+    def get_employee_by_id(self, emp_id: int) -> Optional[dict[str, Any]]:
+        return next((dict(r) for r in self.employees if int(r.get("id", -1)) == int(emp_id)), None)
+
+    def get_employee_by_code(self, code: str) -> Optional[dict[str, Any]]:
+        return next((dict(r) for r in self.employees if str(r.get("code") or "").strip().lower() == str(code).strip().lower()), None)
+
     def insert_employee(self, row: dict[str, Any]) -> dict[str, Any]:
         rec = {"id": len(self.employees) + 1, **row}
         self.employees.append(rec)
@@ -282,3 +380,72 @@ class InMemoryAdminStore:
                 r.update(updates)
                 return dict(r)
         return None
+
+    def get_user_account_by_email(self, email: str) -> Optional[dict[str, Any]]:
+        em = str(email).strip().lower()
+        return next((dict(r) for r in self.user_accounts if str(r.get("email") or "").lower() == em), None)
+
+    def get_user_account_by_employee_id(self, emp_id: int) -> Optional[dict[str, Any]]:
+        return next((dict(r) for r in self.user_accounts if int(r.get("employee_id", -1)) == int(emp_id)), None)
+
+    def get_user_account_by_id(self, account_id: int) -> Optional[dict[str, Any]]:
+        return next((dict(r) for r in self.user_accounts if int(r.get("id", -1)) == int(account_id)), None)
+
+    def create_user_account(self, row: dict[str, Any]) -> dict[str, Any]:
+        rec = {"id": len(self.user_accounts) + 1, "is_active": True, **row}
+        self.user_accounts.append(rec)
+        return dict(rec)
+
+    def update_user_account(self, account_id: int, updates: dict[str, Any]) -> Optional[dict[str, Any]]:
+        for r in self.user_accounts:
+            if int(r.get("id", -1)) == int(account_id):
+                r.update(updates)
+                return dict(r)
+        return None
+
+    def create_session(self, row: dict[str, Any]) -> dict[str, Any]:
+        rec = {"id": len(self.sessions) + 1, "revoked_at": None, **row}
+        self.sessions.append(rec)
+        return dict(rec)
+
+    def get_session_by_token_hash(self, token_hash: str) -> Optional[dict[str, Any]]:
+        return next((dict(r) for r in self.sessions if r.get("token_hash") == token_hash), None)
+
+    def revoke_session(self, token_hash: str, revoked_at: str) -> Optional[dict[str, Any]]:
+        for r in self.sessions:
+            if r.get("token_hash") == token_hash:
+                r["revoked_at"] = revoked_at
+                return dict(r)
+        return None
+
+    def create_password_reset(self, row: dict[str, Any]) -> dict[str, Any]:
+        rec = {"id": len(self.password_resets) + 1, "used_at": None, **row}
+        self.password_resets.append(rec)
+        return dict(rec)
+
+    def list_open_password_resets(self, user_account_id: int) -> list[dict[str, Any]]:
+        return [
+            dict(r)
+            for r in reversed(self.password_resets)
+            if int(r.get("user_account_id", -1)) == int(user_account_id) and not r.get("used_at")
+        ]
+
+    def mark_password_reset_used(self, reset_id: int, used_at: str) -> Optional[dict[str, Any]]:
+        for r in self.password_resets:
+            if int(r.get("id", -1)) == int(reset_id):
+                r["used_at"] = used_at
+                return dict(r)
+        return None
+
+    def insert_role_audit(self, row: dict[str, Any]) -> dict[str, Any]:
+        rec = {"id": len(self.role_audit) + 1, **row}
+        self.role_audit.append(rec)
+        return dict(rec)
+
+    def list_role_audit(self, target_employee_id: Optional[int] = None) -> list[dict[str, Any]]:
+        rows = [
+            dict(r)
+            for r in reversed(self.role_audit)
+            if target_employee_id is None or int(r.get("target_employee_id", -1)) == int(target_employee_id)
+        ]
+        return rows

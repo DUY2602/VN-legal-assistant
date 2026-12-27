@@ -17,6 +17,7 @@ from fastapi import Depends, FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from src.admin_api.auth_routes import create_auth_dependencies, create_auth_router
 from src.admin_api.store import AdminStore, InMemoryAdminStore, SupabaseAdminStore
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -556,7 +557,10 @@ def create_admin_app() -> FastAPI:
         allow_headers=["*"],
     )
 
-    @app.get("/api/admin/overview")
+    get_current_user, require_user, require_admin = create_auth_dependencies(get_store)
+    app.include_router(create_auth_router(get_store, get_current_user, require_admin))
+
+    @app.get("/api/admin/overview", dependencies=[Depends(require_user)])
     def get_overview(store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         docs = store.list_documents_raw(
             "vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc,scope_status"
@@ -614,7 +618,7 @@ def create_admin_app() -> FastAPI:
             "employeesActive": employees_active,
         }
 
-    @app.get("/api/admin/documents/suggest")
+    @app.get("/api/admin/documents/suggest", dependencies=[Depends(require_user)])
     def suggest_documents(q: str = Query("", min_length=0), limit: int = Query(6, ge=1, le=20)) -> dict[str, Any]:
         if not q.strip():
             return {"items": []}
@@ -632,7 +636,7 @@ def create_admin_app() -> FastAPI:
             it["relationCount"] = counts.get(it["id"], 0)
         return {"items": items, "relationSource": rel_src, "relationFallback": rel_fb}
 
-    @app.get("/api/admin/documents")
+    @app.get("/api/admin/documents", dependencies=[Depends(require_user)])
     def list_documents(
         q: str = "",
         type: str = "",
@@ -684,7 +688,7 @@ def create_admin_app() -> FastAPI:
             "relationFallback": rel_fb,
         }
 
-    @app.get("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
+    @app.get("/api/admin/documents/{doc_id}", dependencies=[Depends(require_user)])
     def get_document(doc_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         doc_row = store.get_document_raw(doc_id)
         if not doc_row:
@@ -695,7 +699,7 @@ def create_admin_app() -> FastAPI:
         out["contentSha256"] = ft_row.get("normalized_sha256") if ft_row else None
         return out
 
-    @app.put("/api/admin/documents/{doc_id}/content", dependencies=[Depends(require_admin_token)])
+    @app.put("/api/admin/documents/{doc_id}/content", dependencies=[Depends(require_admin)])
     def update_document_content(
         doc_id: str,
         payload: ContentUpdate,
@@ -753,12 +757,12 @@ def create_admin_app() -> FastAPI:
             "cache_invalidation": sig,
         }
 
-    @app.get("/api/admin/documents/{doc_id}/versions")
+    @app.get("/api/admin/documents/{doc_id}/versions", dependencies=[Depends(require_admin)])
     def list_document_versions(doc_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         rows = store.list_edit_versions(doc_id)
         return {"items": rows, "total": len(rows)}
 
-    @app.get("/api/admin/documents/{doc_id}/graph")
+    @app.get("/api/admin/documents/{doc_id}/graph", dependencies=[Depends(require_user)])
     def get_document_graph(doc_id: str) -> dict[str, Any]:
         sb = _get_supabase()
         exists = (
@@ -802,7 +806,7 @@ def create_admin_app() -> FastAPI:
                     "reason": f"{reason} | fallback_err={str(fb_exc)[:120]}",
                 }
 
-    @app.post("/api/admin/documents", status_code=201, dependencies=[Depends(require_admin_token)])
+    @app.post("/api/admin/documents", status_code=201, dependencies=[Depends(require_admin)])
     def create_document(payload: DocumentCreate) -> dict[str, Any]:
         sb = _get_supabase()
         data = {k: v for k, v in payload.model_dump().items() if v is not None}
@@ -820,7 +824,7 @@ def create_admin_app() -> FastAPI:
             "cache_invalidation": sig,
         }
 
-    @app.patch("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
+    @app.patch("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin)])
     def update_document(doc_id: str, payload: DocumentUpdate) -> dict[str, Any]:
         sb = _get_supabase()
         updates = {k: v for k, v in payload.model_dump().items() if v is not None}
@@ -841,7 +845,7 @@ def create_admin_app() -> FastAPI:
             "cache_invalidation": sig,
         }
 
-    @app.delete("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
+    @app.delete("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin)])
     def soft_delete_document(doc_id: str) -> dict[str, Any]:
         """Soft-delete via scope_status='removed' (never hard-deletes rows or alters schema)."""
         sb = _get_supabase()
@@ -860,7 +864,7 @@ def create_admin_app() -> FastAPI:
             "cache_invalidation": sig,
         }
 
-    @app.post("/api/admin/documents/{doc_id}/restore", dependencies=[Depends(require_admin_token)])
+    @app.post("/api/admin/documents/{doc_id}/restore", dependencies=[Depends(require_admin)])
     def restore_document(doc_id: str) -> dict[str, Any]:
         """Restore a soft-deleted document as pending_verification until re-verified and re-indexed."""
         sb = _get_supabase()
@@ -883,7 +887,7 @@ def create_admin_app() -> FastAPI:
     # ------------------------------------------------------------------
     # Internal Policies (public.internal_policies)
     # ------------------------------------------------------------------
-    @app.get("/api/admin/policies")
+    @app.get("/api/admin/policies", dependencies=[Depends(require_user)])
     def list_policies(
         q: str = "",
         category: str = "",
@@ -909,14 +913,14 @@ def create_admin_app() -> FastAPI:
             items.append(map_policy_row(r))
         return {"items": items, "total": len(items)}
 
-    @app.get("/api/admin/policies/{policy_id}")
+    @app.get("/api/admin/policies/{policy_id}", dependencies=[Depends(require_user)])
     def get_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         row = store.get_policy_raw(policy_id)
         if not row:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
         return map_policy_row(row)
 
-    @app.post("/api/admin/policies", dependencies=[Depends(require_admin_token)])
+    @app.post("/api/admin/policies", dependencies=[Depends(require_admin)])
     def create_policy(payload: PolicyCreate, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         clean = sanitize_html(payload.content)
         plain = html_to_plain_text(clean)
@@ -936,7 +940,7 @@ def create_admin_app() -> FastAPI:
         }
         return {"policy": map_policy_row(store.insert_policy(row))}
 
-    @app.patch("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
+    @app.patch("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin)])
     def update_policy(
         policy_id: str,
         payload: PolicyUpdate,
@@ -968,7 +972,7 @@ def create_admin_app() -> FastAPI:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
         return {"policy": map_policy_row(updated)}
 
-    @app.delete("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
+    @app.delete("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin)])
     def delete_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         """Soft-delete policy by setting scope_status='removed'."""
         updated = store.update_policy(policy_id, {"scope_status": "removed"})
@@ -976,7 +980,7 @@ def create_admin_app() -> FastAPI:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
         return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(updated)}
 
-    @app.post("/api/admin/policies/{policy_id}/restore", dependencies=[Depends(require_admin_token)])
+    @app.post("/api/admin/policies/{policy_id}/restore", dependencies=[Depends(require_admin)])
     def restore_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         updated = store.update_policy(policy_id, {"scope_status": "in_scope"})
         if not updated:
@@ -986,7 +990,7 @@ def create_admin_app() -> FastAPI:
     # ------------------------------------------------------------------
     # Admin Employees (public.admin_employees — no passwords stored)
     # ------------------------------------------------------------------
-    @app.get("/api/admin/employees")
+    @app.get("/api/admin/employees", dependencies=[Depends(require_admin)])
     def list_employees(
         q: str = "",
         department: str = "",
@@ -1011,7 +1015,7 @@ def create_admin_app() -> FastAPI:
             items.append(map_employee_row(r))
         return {"items": items, "total": len(items)}
 
-    @app.post("/api/admin/employees", dependencies=[Depends(require_admin_token)])
+    @app.post("/api/admin/employees", dependencies=[Depends(require_admin)])
     def create_employee(payload: EmployeeCreate, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         row = {
             "code": payload.empCode.strip(),
@@ -1024,7 +1028,7 @@ def create_admin_app() -> FastAPI:
         }
         return {"employee": map_employee_row(store.insert_employee(row))}
 
-    @app.patch("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
+    @app.patch("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin)])
     def update_employee(
         emp_id: str,
         payload: EmployeeUpdate,
@@ -1050,7 +1054,7 @@ def create_admin_app() -> FastAPI:
             raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
         return {"employee": map_employee_row(updated)}
 
-    @app.delete("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
+    @app.delete("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin)])
     def deactivate_employee(emp_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         """Soft-deactivate employee (is_active=false); never hard-delete."""
         updated = store.update_employee(emp_id, {"is_active": False})

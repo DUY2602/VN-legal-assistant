@@ -128,30 +128,30 @@ def test_policies_employees_versions_crud_and_auth(monkeypatch: Any) -> None:
     r_p = client.post("/api/admin/policies", json={"code": "POL-99", "title": "Chính sách thử", "status": "Approved", "content": "<p>Safe</p><script>x</script>"}, headers=hdr)
     assert r_p.status_code == 200
     assert "<script>" not in r_p.json()["policy"]["content"]
-    assert client.get("/api/admin/policies").json()["total"] == 1
+    assert client.get("/api/admin/policies", headers=hdr).json()["total"] == 1
     assert client.delete("/api/admin/policies/POL-99", headers=hdr).status_code == 200
-    assert client.get("/api/admin/policies").json()["total"] == 0
-    assert client.get("/api/admin/policies?include_deleted=true").json()["total"] == 1
+    assert client.get("/api/admin/policies", headers=hdr).json()["total"] == 0
+    assert client.get("/api/admin/policies?include_deleted=true", headers=hdr).json()["total"] == 1
     assert client.post("/api/admin/policies/POL-99/restore", headers=hdr).status_code == 200
-    assert client.get("/api/admin/policies").json()["total"] == 1
+    assert client.get("/api/admin/policies", headers=hdr).json()["total"] == 1
 
     # Employees CRUD + soft-deactivate
     r_e = client.post("/api/admin/employees", json={"empCode": "NV-099", "name": "Test User", "email": "t@k.com", "department": "QA", "accessLevel": "Editor"}, headers=hdr)
     assert r_e.status_code == 200
     assert client.delete("/api/admin/employees/NV-099", headers=hdr).json()["employee"]["status"] == "Inactive"
-    assert client.get("/api/admin/employees?include_inactive=false").json()["total"] == 0
-    assert client.get("/api/admin/employees?include_inactive=true").json()["total"] == 1
+    assert client.get("/api/admin/employees?include_inactive=false", headers=hdr).json()["total"] == 0
+    assert client.get("/api/admin/employees?include_inactive=true", headers=hdr).json()["total"] == 1
 
     # Version history recorded & listed from vbpl_document_edit_versions
     r_v = client.put("/api/admin/documents/d1/content", json={"content": "<p>Updated text</p>", "summary": "Sửa thử", "editor": "admin"}, headers=hdr)
     assert r_v.status_code == 200
     assert r_v.json()["version"]["version_number"] == 1
-    vers = client.get("/api/admin/documents/d1/versions").json()
+    vers = client.get("/api/admin/documents/d1/versions", headers=hdr).json()
     assert vers["total"] == 1
     assert vers["items"][0]["summary"] == "Sửa thử"
 
     # Overview includes live policies & employees counts
-    ov = client.get("/api/admin/overview").json()
+    ov = client.get("/api/admin/overview", headers=hdr).json()
     assert ov["policiesCount"] == 1
     assert ov["policiesApproved"] == 1
     assert ov["employeesCount"] == 1

@@ -107,16 +107,18 @@ def test_fold_vi_and_accent_insensitive_suggest_skips_removed() -> None:
 
 
 def test_admin_overview_and_include_deleted(monkeypatch) -> None:
+    monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
     monkeypatch.setattr(admin_mod, "_get_supabase", lambda: _FakeSupabase(SAMPLE_DOCS, SAMPLE_FTS))
     client = TestClient(create_admin_app())
-    ov = client.get("/api/admin/overview")
+    hdr = {"X-Admin-Token": "test-secret-token"}
+    ov = client.get("/api/admin/overview", headers=hdr)
     assert ov.status_code == 200
     assert ov.json()["total"] == 1
     assert ov.json()["deletedCount"] == 1
 
-    active_only = client.get("/api/admin/documents?q=bao+ve")
+    active_only = client.get("/api/admin/documents?q=bao+ve", headers=hdr)
     assert active_only.json()["total"] == 1
-    with_del = client.get("/api/admin/documents?q=bao+ve&include_deleted=true")
+    with_del = client.get("/api/admin/documents?q=bao+ve&include_deleted=true", headers=hdr)
     assert with_del.json()["total"] == 2
 
 
@@ -125,7 +127,7 @@ def test_admin_auth_fail_closed(monkeypatch) -> None:
     monkeypatch.delenv("ADMIN_API_TOKEN", raising=False)
     client = TestClient(create_admin_app())
     r_unset = client.delete("/api/admin/documents/179252")
-    assert r_unset.status_code == 403
+    assert r_unset.status_code in (401, 403)
 
     monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
     r_missing = client.delete("/api/admin/documents/179252")
@@ -232,7 +234,9 @@ def test_graph_neo4j_success_fallback_empty_and_not_found(monkeypatch) -> None:
             "edges": [{"source": "179252", "target": "187276", "type": "guides"}],
         },
     )
-    r_ok = client.get("/api/admin/documents/179252/graph")
+    monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
+    hdr = {"X-Admin-Token": "test-secret-token"}
+    r_ok = client.get("/api/admin/documents/179252/graph", headers=hdr)
     assert r_ok.status_code == 200
     body = r_ok.json()
     assert body["available"] is True
@@ -245,7 +249,7 @@ def test_graph_neo4j_success_fallback_empty_and_not_found(monkeypatch) -> None:
         raise RuntimeError("Unable to retrieve routing information")
 
     monkeypatch.setattr(admin_app, "_query_neo4j_graph", _neo_down)
-    r_fb = client.get("/api/admin/documents/179252/graph")
+    r_fb = client.get("/api/admin/documents/179252/graph", headers=hdr)
     assert r_fb.status_code == 200
     fb = r_fb.json()
     assert fb["available"] is True
@@ -256,12 +260,12 @@ def test_graph_neo4j_success_fallback_empty_and_not_found(monkeypatch) -> None:
     assert fb["edges"][0]["target"] == "187276"
 
     # 3. Document with no relations
-    r_empty = client.get("/api/admin/documents/999999/graph")
+    r_empty = client.get("/api/admin/documents/999999/graph", headers=hdr)
     assert r_empty.status_code == 200
     assert r_empty.json()["edges"] == []
 
     # 4. Non-existent document
-    r_404 = client.get("/api/admin/documents/does-not-exist/graph")
+    r_404 = client.get("/api/admin/documents/does-not-exist/graph", headers=hdr)
     assert r_404.status_code == 404
 
 
@@ -291,7 +295,9 @@ def test_list_and_suggest_include_relation_counts_and_filter(monkeypatch) -> Non
     # Neo4j error -> fallback to Supabase relation counts
     monkeypatch.setattr(admin_app, "_query_neo4j_relation_counts", lambda _ids: (_ for _ in ()).throw(RuntimeError("neo4j down")))
 
-    r_all = client.get("/api/admin/documents?page_size=10")
+    monkeypatch.setenv("ADMIN_API_TOKEN", "test-secret-token")
+    hdr = {"X-Admin-Token": "test-secret-token"}
+    r_all = client.get("/api/admin/documents?page_size=10", headers=hdr)
     assert r_all.status_code == 200
     body = r_all.json()
     assert body["relationSource"] == "supabase_fallback"
@@ -302,13 +308,13 @@ def test_list_and_suggest_include_relation_counts_and_filter(monkeypatch) -> Non
     assert by_id["999999"] == 0
 
     # Filter has_relations=true
-    r_only = client.get("/api/admin/documents?has_relations=true")
+    r_only = client.get("/api/admin/documents?has_relations=true", headers=hdr)
     assert r_only.status_code == 200
     ids_only = {it["id"] for it in r_only.json()["items"]}
     assert ids_only == {"179252", "187276"}
 
     # Suggest also includes relationCount
-    r_sug = client.get("/api/admin/documents/suggest?q=91/2025")
+    r_sug = client.get("/api/admin/documents/suggest?q=91/2025", headers=hdr)
     assert r_sug.status_code == 200
     assert r_sug.json()["items"][0]["relationCount"] == 1
 
