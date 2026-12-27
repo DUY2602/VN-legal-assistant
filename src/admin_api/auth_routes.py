@@ -171,6 +171,7 @@ def create_auth_router(
     router = APIRouter()
     l_lim = login_limiter or RateLimiter(max_attempts=5, window_seconds=60)
     f_lim = forgot_limiter or RateLimiter(max_attempts=5, window_seconds=60)
+    v_lim = RateLimiter(max_attempts=5, window_seconds=900)
 
     @router.post("/api/auth/register")
     def register(payload: RegisterRequest, store: AdminStore = Depends(get_store_fn)) -> dict[str, Any]:
@@ -243,6 +244,8 @@ def create_auth_router(
         if acc and bool(acc.get("is_active", True)):
             emp = store.get_employee_by_id(int(acc["employee_id"]))
             if emp and bool(emp.get("is_active", False)) and bool(emp.get("is_authorised", False)):
+                now_iso = utc_now_iso()
+                store.invalidate_user_password_resets(int(acc["id"]), now_iso)
                 raw_code = generate_reset_code()
                 store.create_password_reset({
                     "user_account_id": int(acc["id"]),
@@ -263,6 +266,12 @@ def create_auth_router(
         for r in store.list_open_password_resets(int(acc["id"])):
             if not is_expired(r.get("expires_at")) and hmac.compare_digest(str(r.get("code_hash") or ""), code_h):
                 return {"valid": True}
+        if not v_lim.check_and_record(email):
+            store.invalidate_user_password_resets(int(acc["id"]), utc_now_iso())
+            raise HTTPException(
+                status_code=429,
+                detail="Bạn đã nhập sai mã quá nhiều lần. Mã đặt lại đã hết hiệu lực, vui lòng yêu cầu mã mới.",
+            )
         raise HTTPException(status_code=400, detail="Mã đặt lại không hợp lệ hoặc đã hết hạn.")
 
     @router.post("/api/auth/reset-password")
@@ -279,6 +288,12 @@ def create_auth_router(
                 matched = r
                 break
         if not matched:
+            if not v_lim.check_and_record(email):
+                store.invalidate_user_password_resets(int(acc["id"]), utc_now_iso())
+                raise HTTPException(
+                    status_code=429,
+                    detail="Bạn đã nhập sai mã quá nhiều lần. Mã đặt lại đã hết hiệu lực, vui lòng yêu cầu mã mới.",
+                )
             raise HTTPException(status_code=400, detail="Mã đặt lại không hợp lệ hoặc đã hết hạn.")
         now_iso = utc_now_iso()
         store.mark_password_reset_used(int(matched["id"]), now_iso)

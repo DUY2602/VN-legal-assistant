@@ -161,3 +161,20 @@ def test_forgot_reset_password_dev_mode_and_rate_limit(monkeypatch: Any) -> None
     c_rl = _make_client(monkeypatch, store)
     codes = [c_rl.post("/api/auth/login", json={"email": "nv1@k.com", "password": "wrong"}).status_code for _ in range(6)]
     assert 429 in codes
+
+
+def test_reset_code_invalidated_on_new_request_and_max_wrong_attempts(monkeypatch: Any) -> None:
+    store = _plan_a_store()
+    c = _make_client(monkeypatch, store, dev_mode="1")
+    c.post("/api/auth/register", json={"code": "NV-001", "email": "nv1@k.com", "password": "OldPassword1!"})
+
+    # Request code #1 then code #2 -> code #1 must be invalidated immediately
+    code1 = c.post("/api/auth/forgot-password", json={"email": "nv1@k.com"}).json()["reset_code"]
+    code2 = c.post("/api/auth/forgot-password", json={"email": "nv1@k.com"}).json()["reset_code"]
+    assert c.post("/api/auth/verify-reset-code", json={"email": "nv1@k.com", "code": code1}).status_code == 400
+    assert c.post("/api/auth/verify-reset-code", json={"email": "nv1@k.com", "code": code2}).status_code == 200
+
+    # Wrong code attempts >= threshold invalidate code #2 and return 429
+    statuses = [c.post("/api/auth/verify-reset-code", json={"email": "nv1@k.com", "code": "00000000"}).status_code for _ in range(6)]
+    assert 429 in statuses
+    assert c.post("/api/auth/reset-password", json={"email": "nv1@k.com", "code": code2, "new_password": "NewPassword9!"}).status_code in (400, 429)
