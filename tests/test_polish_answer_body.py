@@ -46,3 +46,21 @@ def test_idempotent_and_preserves_sources_separately() -> None:
 def test_cleans_policy_dieu_muc_and_standalone_star() -> None:
     s = "*\nQuy trình onboarding 30 ngày (Điều Mục 1, POL-01)."
     assert _polish_answer_body(s) == "Quy trình onboarding 30 ngày (Mục 1, POL-01)."
+
+
+def test_format_sources_block_filters_policy_and_never_uses_dieu_prefix() -> None:
+    from src.bot.slack_bot import _format_sources_block
+
+    items = [
+        {"vbpl_id": "pol:POL-01", "so_ky_hieu": "POL-01", "domain": "internal_policy", "article_number": "Mục 1", "heading_path": "POL-01 > Mục 1. Thời gian"},
+        {"vbpl_id": "pol:POL-04", "so_ky_hieu": "POL-04", "domain": "internal_policy", "article_number": "Mục 5", "heading_path": "POL-04 > Mục 5. Khác"},
+    ]
+    block_filtered = _format_sources_block(items, answer_text="Onboarding 30 ngày (Mục 1, POL-01).")
+    assert "POL-01" in block_filtered
+    assert "POL-04" not in block_filtered
+    assert "Điều Mục" not in block_filtered
+
+    # If answer cites nothing matching, keep original sources (never empty).
+    block_keep = _format_sources_block(items, answer_text="Câu trả lời chung không nhắc mã nào.")
+    assert "POL-01" in block_keep and "POL-04" in block_keep
+    assert "Điều Mục" not in block_keep

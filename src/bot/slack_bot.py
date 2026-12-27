@@ -197,11 +197,12 @@ def handle_query(query_text: str, top_k: int = 12) -> dict[str, Any]:
 
 def _resolve_article_label(item: dict[str, Any]) -> str:
     art = str(item.get("article_number") or "").strip()
-    if item.get("domain") == "internal_policy":
+    sym = str(item.get("so_ky_hieu") or "").strip().upper()
+    if item.get("domain") == "internal_policy" or sym.startswith("POL-"):
         hp = str(item.get("heading_path") or "").strip()
         if ">" in hp:
             return hp.split(">", 1)[1].strip()
-        return art or "Nội dung chính"
+        return re.sub(r"^\s*Điều\s+", "", art, flags=re.I).strip() or "Nội dung chính"
     if art and art.lower() not in ("đầu văn bản", "0", "none"):
         return f"Điều {art}"
     for field in (item.get("heading_path"), item.get("content")):
@@ -412,7 +413,15 @@ def _format_sources_block(items: list[dict[str, Any]], max_sources: int = 5, ans
             art_label = _resolve_article_label(it)
             art_num = re.sub(r"^\s*Điều\s+", "", art_label, flags=re.I).strip()
             art_hit = bool(re.search(rf"\b{re.escape(art_label.lower())}\b", ans_low))
-            if (sym, art_num) in cited_pairs or art_hit:
+            pol_hit = False
+            if (it.get("domain") == "internal_policy" or sym.startswith("pol-")) and sym:
+                sym_in_ans = bool(re.search(rf"\b{re.escape(sym)}\b", ans_low))
+                m_sec = re.match(r"^(mục\s+\d+)", art_label.lower())
+                if sym_in_ans:
+                    pol_hit = True if (not m_sec or not re.search(r"\bmục\s+\d+\b", ans_low)) else bool(
+                        re.search(rf"\b{re.escape(m_sec.group(1))}\b", ans_low)
+                    )
+            if (sym, art_num) in cited_pairs or art_hit or pol_hit:
                 used.append(it)
         if used:
             selected = used
