@@ -79,6 +79,15 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
   }, [open, doc?.id]);
 
   useEffect(() => {
+    if (!open) return undefined;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [open]);
+
+  useEffect(() => {
     if (mode === 'edit' && editorRef.current && detail) {
       editorRef.current.textContent = detail.content || '';
       setDirty(false);
@@ -247,7 +256,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           </div>
         )}
 
-        <div className="max-h-[55vh] overflow-y-auto rounded-lg border border-slate-200 bg-slate-50 p-4">
+        <div className="max-h-[55vh] overflow-y-auto overscroll-contain rounded-lg border border-slate-200 bg-slate-50 p-4">
           {loading && <TextSkeleton lines={10} />}
 
           {!loading && error && (

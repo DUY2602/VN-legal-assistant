@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { GitFork, Trash2, AlertCircle, Plus, Pencil, RotateCcw, Eye } from 'lucide-react';
 import SearchFilterBar from './SearchFilterBar';
 import RelationGraphPanel from './RelationGraphPanel';
@@ -32,6 +32,22 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
   const [editingDoc, setEditingDoc] = useState(null);
   const [viewingDoc, setViewingDoc] = useState(null);
   const [submitting, setSubmitting] = useState(false);
+  const cardRefs = useRef({});
+
+  const scrollToCard = useCallback((docId) => {
+    const el = docId ? cardRefs.current[docId] : null;
+    if (el && typeof el.scrollIntoView === 'function') {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, []);
+
+  useEffect(() => {
+    if (viewMode === 'graph' && selectedDoc?.id && items.some((it) => it.id === selectedDoc.id)) {
+      const raf = requestAnimationFrame(() => scrollToCard(selectedDoc.id));
+      return () => cancelAnimationFrame(raf);
+    }
+    return undefined;
+  }, [viewMode, selectedDoc?.id, items, scrollToCard]);
 
   const loadDocs = useCallback(async () => {
     setLoading(true);
@@ -194,6 +210,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
             items.map((doc) => (
               <div
                 key={doc.id}
+                ref={(el) => {
+                  if (el) cardRefs.current[doc.id] = el;
+                  else delete cardRefs.current[doc.id];
+                }}
                 tabIndex={0}
                 onMouseEnter={() => setHoveredId(doc.id)}
                 onMouseLeave={() => setHoveredId(null)}
@@ -201,8 +221,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                   setSelectedDoc(doc);
                   if (viewMode === 'list') setViewingDoc(doc);
                 }}
-                className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-                  selectedDoc?.id === doc.id ? 'border-indigo-400 ring-1 ring-indigo-200' : 'border-slate-200'
+                className={`group cursor-pointer rounded-xl border p-4 shadow-xs transition-[border-color,background-color,box-shadow] hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                  selectedDoc?.id === doc.id
+                    ? 'border-indigo-500 bg-indigo-50/30 ring-2 ring-indigo-200'
+                    : 'border-slate-200 bg-white'
                 } ${doc.isDeleted ? 'opacity-65' : ''}`}
               >
                 <div className="flex items-start justify-between gap-3">
@@ -371,7 +393,13 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
         open={Boolean(viewingDoc)}
         doc={viewingDoc}
         readOnly={readOnly}
-        onClose={() => setViewingDoc(null)}
+        onClose={() => {
+          const anchorId = viewingDoc?.id || selectedDoc?.id;
+          setViewingDoc(null);
+          if (anchorId && items.some((it) => it.id === anchorId)) {
+            requestAnimationFrame(() => scrollToCard(anchorId));
+          }
+        }}
         onNotify={onNotify}
       />
 
