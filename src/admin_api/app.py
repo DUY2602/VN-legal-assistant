@@ -912,7 +912,10 @@ def create_admin_app() -> FastAPI:
                 continue
             if qf and qf not in fold_vi(f"{r.get('code') or ''} {r.get('title') or ''} {r.get('category') or ''}"):
                 continue
-            items.append(map_policy_row(r))
+            row_mapped = map_policy_row(r)
+            row_mapped.pop("content", None)
+            row_mapped.pop("contentText", None)
+            items.append(row_mapped)
         return {"items": items, "total": len(items)}
 
     @app.get("/api/admin/policies/{policy_id}", dependencies=[Depends(require_user)])

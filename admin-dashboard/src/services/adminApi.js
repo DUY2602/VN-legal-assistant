@@ -5,12 +5,19 @@
 
 const DEFAULT_TIMEOUT_MS = 15000
 const SESSION_STORAGE_KEY = 'vn_legal_session_token'
+const GET_CACHE_TTL_MS = 30000
+const _getCache = new Map()
+
+export function invalidateApiCache() {
+  _getCache.clear()
+}
 
 export function getSessionToken() {
   return typeof sessionStorage !== 'undefined' ? (sessionStorage.getItem(SESSION_STORAGE_KEY) || '') : ''
 }
 
 export function setSessionToken(token) {
+  _getCache.clear()
   if (typeof sessionStorage !== 'undefined') {
     sessionStorage.removeItem('admin_api_token')
     if (token) sessionStorage.setItem(SESSION_STORAGE_KEY, token)
@@ -25,7 +32,14 @@ export function clearSessionToken() {
   setSessionToken('')
 }
 
-async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOUT_MS, signal } = {}) {
+async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOUT_MS, signal, skipCache = false } = {}) {
+  const isGet = method === 'GET'
+  if (isGet && !skipCache) {
+    const hit = _getCache.get(path)
+    if (hit && Date.now() - hit.ts < GET_CACHE_TTL_MS) {
+      return hit.data
+    }
+  }
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), timeoutMs)
   if (signal) {
@@ -47,6 +61,11 @@ async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOU
       const err = new Error(data.detail || `API error ${res.status}`)
       err.status = res.status
       throw err
+    }
+    if (isGet) {
+      _getCache.set(path, { ts: Date.now(), data })
+    } else {
+      _getCache.clear()
     }
     return data
   } finally {

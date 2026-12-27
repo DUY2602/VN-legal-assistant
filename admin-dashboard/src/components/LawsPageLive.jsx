@@ -91,6 +91,17 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
       });
       setItems(res.items || []);
       setTotal(res.total ?? 0);
+      if (page * PAGE_SIZE < (res.total ?? 0)) {
+        fetchDocuments({
+          q: query,
+          status,
+          type,
+          include_deleted: includeDeleted,
+          has_relations: hasRelationsOnly,
+          page: page + 1,
+          page_size: PAGE_SIZE,
+        }).catch(() => {});
+      }
     } catch (err) {
       setError(err.message || 'Không tải được danh sách văn bản.');
       setItems([]);
