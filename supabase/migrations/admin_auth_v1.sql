@@ -24,16 +24,24 @@
 
 BEGIN;
 
--- Idempotent updated_at trigger helper (safe whether or not already created)
-CREATE OR REPLACE FUNCTION public.set_updated_at()
-RETURNS trigger
-LANGUAGE plpgsql
-SECURITY INVOKER
-SET search_path = public
-AS $$
+-- Idempotent updated_at trigger helper: only create if missing (do not overwrite shared function)
+DO $$
 BEGIN
-  NEW.updated_at := now();
-  RETURN NEW;
+  IF to_regprocedure('public.set_updated_at()') IS NULL THEN
+    EXECUTE $fn$
+      CREATE FUNCTION public.set_updated_at()
+      RETURNS trigger
+      LANGUAGE plpgsql
+      SECURITY INVOKER
+      SET search_path = public
+      AS $body$
+      BEGIN
+        NEW.updated_at := now();
+        RETURN NEW;
+      END;
+      $body$;
+    $fn$;
+  END IF;
 END;
 $$;
 
@@ -158,22 +166,31 @@ COMMENT ON TABLE public.admin_role_audit IS
   'Immutable audit trail of system_role and is_authorised changes performed via HR tab.';
 
 -- -----------------------------------------------------------------------------
--- 6. Phương án A — idempotent classification UPDATE (re-running is a no-op)
+-- 6. Phương án A — initial classification UPDATE (first-run bootstrap ONLY)
+--    Runs ONLY when both admin_user_accounts and admin_role_audit are empty,
+--    so re-running after launch will NEVER overwrite roles changed via HR tab.
 --    admin + authorised : NV-001, NV-002
 --    user  + authorised : NV-003, NV-004, NV-005, NV-006
 --    blocked (false)    : NV-007, NV-008
 -- -----------------------------------------------------------------------------
-UPDATE public.admin_employees
-SET system_role = 'admin', is_authorised = true
-WHERE code IN ('NV-001', 'NV-002');
+DO $$
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM public.admin_user_accounts LIMIT 1)
+     AND NOT EXISTS (SELECT 1 FROM public.admin_role_audit LIMIT 1) THEN
+    UPDATE public.admin_employees
+    SET system_role = 'admin', is_authorised = true
+    WHERE code IN ('NV-001', 'NV-002');
 
-UPDATE public.admin_employees
-SET system_role = 'user', is_authorised = true
-WHERE code IN ('NV-003', 'NV-004', 'NV-005', 'NV-006');
+    UPDATE public.admin_employees
+    SET system_role = 'user', is_authorised = true
+    WHERE code IN ('NV-003', 'NV-004', 'NV-005', 'NV-006');
 
-UPDATE public.admin_employees
-SET system_role = 'user', is_authorised = false
-WHERE code IN ('NV-007', 'NV-008');
+    UPDATE public.admin_employees
+    SET system_role = 'user', is_authorised = false
+    WHERE code IN ('NV-007', 'NV-008');
+  END IF;
+END;
+$$;
 
 COMMIT;
 
@@ -181,16 +198,16 @@ COMMIT;
 -- Post-run read-only verification queries (run separately in SQL Editor):
 --
 --   -- 1) RLS enabled on all 4 new tables
---   SELECT table_name, rowsecurity
+--   SELECT tablename, rowsecurity
 --   FROM pg_tables
 --   WHERE schemaname = 'public'
---     AND table_name IN (
+--     AND tablename IN (
 --       'admin_user_accounts',
 --       'admin_sessions',
 --       'admin_password_resets',
 --       'admin_role_audit'
 --     )
---   ORDER BY table_name;
+--   ORDER BY tablename;
 --
 --   -- 2) Phương án A classification for all 8 employees
 --   SELECT code, department, access_level, is_active, is_authorised, system_role
