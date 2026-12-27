@@ -105,6 +105,7 @@ def _truncate_sentences(text: str, limit: int) -> str:
 
 _DUP_PAREN_CIT_RE = re.compile(r"(\([^()\n]+\))(?:\s*[,;]\s*|\s+)\1(?=$|[\s.,;:!?])")
 _STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*)\*(?!\*)[ \t]+")
+_STRAY_TRAILING_STAR_RE = re.compile(r"(?m)(?<!\*)[ \t]*\*[ \t]*$")
 _STRAY_ONLY_STAR_RE = re.compile(r"(?m)^[ \t]*\*+[ \t]*$")
 _POLICY_DIEU_MUC_RE = re.compile(r"\bĐiều\s+(Mục\s+\d+)\b")
 _META_MISSING_LINE_RE = re.compile(
@@ -125,9 +126,10 @@ def _polish_answer_body(text: str) -> str:
             break
         out = new_out
 
-    # 2. Drop single stray leading '*' and standalone '*' lines; keep '**bold**' and '•' bullets intact.
+    # 2. Drop single stray leading/trailing '*' and standalone '*' lines; keep '**bold**' and '•' bullets intact.
     out = _STRAY_ONLY_STAR_RE.sub("", out)
     out = _STRAY_LEADING_STAR_RE.sub(r"\1", out)
+    out = _STRAY_TRAILING_STAR_RE.sub("", out)
     out = _POLICY_DIEU_MUC_RE.sub(r"\1", out)
 
     # 3. Drop standalone meta line only when substantive answer content remains.
@@ -201,7 +203,7 @@ def _resolve_article_label(item: dict[str, Any]) -> str:
     if item.get("domain") == "internal_policy" or sym.startswith("POL-"):
         hp = str(item.get("heading_path") or "").strip()
         if ">" in hp:
-            return hp.split(">", 1)[1].strip()
+            return re.sub(r"^\s*Điều\s+", "", hp.split(">", 1)[1].strip(), flags=re.I) or "Nội dung chính"
         return re.sub(r"^\s*Điều\s+", "", art, flags=re.I).strip() or "Nội dung chính"
     if art and art.lower() not in ("đầu văn bản", "0", "none"):
         return f"Điều {art}"

@@ -44,7 +44,7 @@ def test_idempotent_and_preserves_sources_separately() -> None:
 
 
 def test_cleans_policy_dieu_muc_and_standalone_star() -> None:
-    s = "*\nQuy trình onboarding 30 ngày (Điều Mục 1, POL-01)."
+    s = "*\nQuy trình onboarding 30 ngày (Điều Mục 1, POL-01). *"
     assert _polish_answer_body(s) == "Quy trình onboarding 30 ngày (Mục 1, POL-01)."
 
 

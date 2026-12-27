@@ -22,6 +22,7 @@ _POL_CODE_RE = re.compile(r"\b(POL-\d+)\b", re.I)
 _VBPL_CODE_RE = re.compile(r"\b\d{1,4}/(?:\d{4}/(?:QH|NĐ-CP|TT-|QĐ-)|VBHN-)", re.I)
 _INTERNAL_SCOPE_RE = re.compile(
     r"\b(chính sách nội bộ|chinh sach noi bo|quy định nội bộ|quy dinh noi bo|"
+    r"chính sách|chinh sach|quy chế|quy che|"
     r"internal policy|công ty mình|cong ty minh|nội bộ|noi bo)\b",
     re.I,
 )
@@ -186,8 +187,16 @@ def search_policy_sections(
     if not tokens and not req_codes:
         return []
 
+    pool = (
+        [sec for sec in sections if str(sec.get("so_ky_hieu") or "").upper() in req_codes]
+        if req_codes
+        else sections
+    )
+    if not pool:
+        pool = sections
+
     scored: list[tuple[float, dict[str, Any]]] = []
-    for sec in sections:
+    for sec in pool:
         code = str(sec.get("so_ky_hieu") or "").upper()
         title_fold = _fold(f"{sec.get('title') or ''} {sec.get('heading_path') or ''}")
         hay = _fold(f"{code} {sec.get('title') or ''} {sec.get('heading_path') or ''} {sec.get('content') or ''}")
