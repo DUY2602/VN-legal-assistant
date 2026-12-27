@@ -541,7 +541,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
 
       {/* Permission Update Modal */}
       <Modal
-        isOpen={modalMode === 'permissions' && Boolean(selected)}
+        open={modalMode === 'permissions' && Boolean(selected)}
         onClose={closeModal}
         title={selected ? `Cấp quyền hệ thống: ${selected.name}` : 'Cấp quyền hệ thống'}
       >
