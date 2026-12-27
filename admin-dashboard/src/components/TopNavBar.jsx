@@ -79,7 +79,7 @@ export default function TopNavBar({
 
   return (
     <header
-      className={`sticky top-0 z-30 h-20 border-b border-slate-200 bg-white/95 backdrop-blur-xs transition-shadow duration-200 motion-reduce:transition-none ${
+      className={`sticky top-0 z-40 h-20 border-b border-slate-200 bg-white transition-shadow duration-200 motion-reduce:transition-none ${
         collapsed ? 'shadow-sm' : ''
       }`}
     >
@@ -106,14 +106,13 @@ export default function TopNavBar({
           </span>
         </button>
 
-        {/* Center: Navigation tabs OR collapsed slim search */}
+        {/* Center: Always keep full navigation tabs visible & sticky */}
         <div className="flex min-w-0 flex-1 justify-center">
-          {!collapsed ? (
-            <nav
-              ref={navTrackRef}
-              aria-label="Điều hướng chính"
-              className={SHARED_DOC_STYLES.navTrack}
-            >
+          <nav
+            ref={navTrackRef}
+            aria-label="Điều hướng chính"
+            className={SHARED_DOC_STYLES.navTrack}
+          >
               {visibleNavItems.map((item) => {
                 const Icon = ICONS[item.icon] || FileText;
                 const isActive = activeTab === item.id;
@@ -157,32 +156,6 @@ export default function TopNavBar({
                 style={{ left: indicator.left, width: indicator.width }}
               />
             </nav>
-          ) : (
-            <form
-              onSubmit={handleQuickSubmit}
-              className="flex w-full max-w-md items-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-1.5 shadow-sm transition-shadow focus-within:border-indigo-400 focus-within:ring-2 focus-within:ring-indigo-100"
-            >
-              <Search className="h-4 w-4 shrink-0 text-slate-400" />
-              <input
-                type="text"
-                value={quickQuery}
-                onChange={(e) => setQuickQuery(e.target.value)}
-                placeholder={searchCfg.placeholder}
-                className="w-full min-w-0 bg-transparent text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none"
-              />
-              {!searchCfg.connected && (
-                <span className="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-medium text-amber-800">
-                  Chưa kết nối
-                </span>
-              )}
-              <button
-                type="submit"
-                className="shrink-0 rounded-full bg-indigo-900 px-3 py-1 text-[11px] font-semibold text-white hover:bg-indigo-800"
-              >
-                Tìm
-              </button>
-            </form>
-          )}
         </div>
 
         {/* Right actions */}

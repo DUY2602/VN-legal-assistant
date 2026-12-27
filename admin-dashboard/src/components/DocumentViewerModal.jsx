@@ -12,8 +12,10 @@ import {
   Save,
   Pencil,
   Eye,
+  GitFork,
 } from 'lucide-react';
 import Modal from './Modal';
+import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
 import { fetchDocument, updateDocumentContent } from '../services/adminApi';
 
@@ -128,22 +130,40 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
             {d.agency && <span className="text-slate-500">· {d.agency}</span>}
           </div>
 
-          {!readOnly && (
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+          <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => {
+                if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
+                setDirty(false);
+                setMode('view');
+              }}
+              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
+                mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              }`}
+            >
+              <Eye className="h-3.5 w-3.5" />
+              Xem
+            </button>
+            {(d.relationCount || 0) > 0 ? (
               <button
                 type="button"
                 onClick={() => {
-                  if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
+                  if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển sang Xem quan hệ?')) return;
                   setDirty(false);
-                  setMode('view');
+                  setMode('graph');
                 }}
                 className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
-                  mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+                  mode === 'graph' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
                 }`}
               >
-                <Eye className="h-3.5 w-3.5" />
-                Xem
+                <GitFork className="h-3.5 w-3.5" />
+                Xem quan hệ
               </button>
+            ) : (
+              <span className="px-2 py-1 text-[11px] text-slate-400">Chưa có quan hệ</span>
+            )}
+            {!readOnly && (
               <button
                 type="button"
                 onClick={() => setMode('edit')}
@@ -155,8 +175,8 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 <Pencil className="h-3.5 w-3.5" />
                 Chỉnh sửa
               </button>
-            </div>
-          )}
+            )}
+          </div>
         </div>
 
         {d.title && <h4 className="text-sm font-semibold text-slate-900">{d.title}</h4>}
@@ -223,6 +243,10 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 Thử lại
               </button>
             </div>
+          )}
+
+          {!loading && !error && mode === 'graph' && (
+            <RelationGraphPanel selectedDoc={d} />
           )}
 
           {!loading && !error && mode === 'view' && !detail?.content && (
