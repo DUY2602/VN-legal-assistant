@@ -666,6 +666,25 @@ def reply_with_ack(
             flush=True,
         )
         decision = assess_hybrid_evidence(main_q, reranked, corpus_as_of="2026-12-13")
+        # Multi-section policy queries (e.g. two topics across sec2 + sec3) may pass
+        # core-topic coverage combined even when no single section has both topics.
+        if (
+            policy_route == "internal_policy"
+            and decision.get("abstained")
+            and "retrieved_evidence_missing_core_topic" in (decision.get("reasons") or decision.get("reason_codes") or [])
+            and len(reranked) >= 2
+        ):
+            top3 = reranked[:3]
+            combined_row = dict(top3[0])
+            combined_row["content"] = "\n".join(str(r.get("content") or "") for r in top3)
+            combined_row["heading_path"] = " | ".join(str(r.get("heading_path") or "") for r in top3)
+            combo_dec = assess_hybrid_evidence(main_q, [combined_row], corpus_as_of="2026-12-13")
+            if not combo_dec.get("abstained"):
+                decision = combo_dec
+                print(
+                    f"[SlackBot] policy_combined_topic_pass top3={[r.get('chunk_id') for r in top3]}",
+                    flush=True,
+                )
         res_obj: dict[str, Any] = {
             "query": main_q,
             "top5": reranked[:5],
