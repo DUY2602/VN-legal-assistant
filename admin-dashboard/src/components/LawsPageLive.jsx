@@ -42,6 +42,32 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
     }
   }, []);
 
+  const focusDocFromGraph = useCallback((targetDoc) => {
+    if (!targetDoc?.id) return;
+    setSelectedDoc(targetDoc);
+    const inCurrentList = items.some((it) => it.id === targetDoc.id);
+    if (inCurrentList) {
+      requestAnimationFrame(() => scrollToCard(targetDoc.id));
+      return;
+    }
+    const targetQuery = (targetDoc.docNo || '').trim();
+    const hadFilters = Boolean(status || type || hasRelationsOnly);
+    if (hadFilters) {
+      setStatus('');
+      setType('');
+      setHasRelationsOnly(false);
+    }
+    if (targetQuery && query.trim() !== targetQuery) {
+      setQuery(targetQuery);
+      onNotify?.(
+        hadFilters
+          ? `Đã bỏ bộ lọc để hiện ${targetQuery}`
+          : `Đã chuyển danh sách tới ${targetQuery}`,
+        'info'
+      );
+    }
+  }, [items, scrollToCard, status, type, hasRelationsOnly, query, onNotify]);
+
   useEffect(() => {
     if (selectedDoc?.id && items.some((it) => it.id === selectedDoc.id)) {
       const raf = requestAnimationFrame(() => scrollToCard(selectedDoc.id));
@@ -354,7 +380,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                 setDocHistory((prev) => {
                   if (!prev.length) return prev;
                   const next = prev[prev.length - 1];
-                  setSelectedDoc(next);
+                  focusDocFromGraph(next);
                   return prev.slice(0, -1);
                 });
               }}
@@ -363,7 +389,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                 if (selectedDoc?.id) {
                   setDocHistory((prev) => [...prev, selectedDoc]);
                 }
-                setSelectedDoc(targetDoc);
+                focusDocFromGraph(targetDoc);
               }}
             />
           </div>
