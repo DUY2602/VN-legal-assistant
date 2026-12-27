@@ -105,6 +105,7 @@ def _truncate_sentences(text: str, limit: int) -> str:
 
 _DUP_PAREN_CIT_RE = re.compile(r"(\([^()\n]+\))(?:\s*[,;]\s*|\s+)\1(?=$|[\s.,;:!?])")
 _STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*)\*(?!\*)[ \t]+")
+_STRAY_ONLY_STAR_RE = re.compile(r"(?m)^[ \t]*\*+[ \t]*$")
 _META_MISSING_LINE_RE = re.compile(
     r"(?im)^[ \t]*(?:[•\-]\s*)?ngữ cảnh hiện chưa nêu chi tiết về ý còn thiếu[.!…\s]*$"
 )
@@ -123,7 +124,8 @@ def _polish_answer_body(text: str) -> str:
             break
         out = new_out
 
-    # 2. Drop single stray leading '*' on a line; keep '**bold**' and '•' bullets intact.
+    # 2. Drop single stray leading '*' and standalone '*' lines; keep '**bold**' and '•' bullets intact.
+    out = _STRAY_ONLY_STAR_RE.sub("", out)
     out = _STRAY_LEADING_STAR_RE.sub(r"\1", out)
 
     # 3. Drop standalone meta line only when substantive answer content remains.
@@ -193,6 +195,11 @@ def handle_query(query_text: str, top_k: int = 12) -> dict[str, Any]:
 
 def _resolve_article_label(item: dict[str, Any]) -> str:
     art = str(item.get("article_number") or "").strip()
+    if item.get("domain") == "internal_policy":
+        hp = str(item.get("heading_path") or "").strip()
+        if ">" in hp:
+            return hp.split(">", 1)[1].strip()
+        return art or "Nội dung chính"
     if art and art.lower() not in ("đầu văn bản", "0", "none"):
         return f"Điều {art}"
     for field in (item.get("heading_path"), item.get("content")):
@@ -672,6 +679,31 @@ def reply_with_ack(
                         f"[SlackBot] rpc_single attempt={attempt + 1} retry={attempt > 0} ms={(time.perf_counter() - tq_s0) * 1000:.1f} rows={n_rows}",
                         flush=True,
                     )
+                    res_gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
+                    if policy_route == "hybrid" and (res_gate.get("abstained") or n_rows == 0):
+                        pol_sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
+                        pol_secs = load_policy_sections(sb=pol_sb)
+                        pol_hits = search_policy_sections(q_search, pol_secs, limit=6)
+                        if pol_hits:
+                            pol_ranked = rerank_vbpl_rows(pol_hits, q_search)
+                            pol_dec = assess_hybrid_evidence(q_search, pol_ranked, corpus_as_of="2026-12-13")
+                            if not pol_dec.get("abstained"):
+                                res = {
+                                    "query": q_search,
+                                    "top5": pol_ranked[:5],
+                                    "pack12": pol_ranked[:12],
+                                    "gate_decision": {
+                                        "abstained": False,
+                                        "confidence": pol_dec.get("confidence"),
+                                        "reason": pol_dec.get("reason"),
+                                    },
+                                }
+                                pre_top_pack = pol_ranked[:5]
+                                policy_route = "internal_policy"
+                                print(
+                                    f"[SlackBot] hybrid_policy_fallback hits={[h.get('so_ky_hieu') for h in pol_ranked[:3]]}",
+                                    flush=True,
+                                )
                 last_err = None
                 break
             except Exception as exc:

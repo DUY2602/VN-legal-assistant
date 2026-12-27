@@ -99,7 +99,7 @@ def split_policy_sections(row: dict[str, Any]) -> list[dict[str, Any]]:
             "domain": "internal_policy",
             "domain_label": "Chính sách Nội bộ",
             "category": category,
-            "article_number": "",
+            "article_number": f"Mục {i}",
             "heading_path": f"{code} > {heading}",
             "content": body,
             "source_document_url": f"internal://{code}",
