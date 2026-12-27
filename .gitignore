@@ -32,3 +32,6 @@ data/raw_archive/
 
 # Local GGUF LLM models (kept outside Git)
 *.gguf
+
+# D5 SlackBot interaction log (local only)
+logs/interaction_d5.jsonl

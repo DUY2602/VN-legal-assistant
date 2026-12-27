@@ -22,6 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import encode_queries_batch, run_live_search  # noqa: E402
+from src.bot.interaction_logger import log_interaction  # noqa: E402
 from src.database.evidence_pipeline import (  # noqa: E402
     build_pair_prioritized_pack,
     is_single_article_fastpath,
@@ -660,12 +661,27 @@ def reply_with_ack(
         if last_err is not None or res is None:
             print(f"[SlackBot] Search failed: {last_err}", flush=True)
             parts = ["Kho dữ liệu đang phản hồi chậm hoặc tạm quá tải, bạn vui lòng hỏi lại sau vài giây nhé."]
+            log_interaction(
+                event_id=f"{channel}:{thread_ts or ''}:{t0:.3f}",
+                route="standard",
+                question=q_pre,
+                evidence_ids=[],
+                abstained=False,
+                status="error",
+                timings_ms={"search": search_ms},
+                total_ms=(time.perf_counter() - t0) * 1000,
+                kb_version=_get_kb_version() if "_get_kb_version" in globals() else None,
+            )
         else:
             gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
             q_clean = str(res.get("query") or text)
             q_pairs = extract_doc_article_pairs(q_clean)
             is_multi_pair_or_cmp = len(q_pairs) >= 2 or bool(_COMPARE_RE.search(q_clean))
             is_specific_art = is_single_article_fastpath(q_clean, q_pairs)
+            _d5_route = "pair_check" if is_multi_pair_or_cmp else ("fastpath" if is_specific_art else "standard")
+            _d5_abstained = bool(gate.get("abstained"))
+            _d5_pack = list(res.get("pack12") or res.get("top5") or [])
+            _d5_ev_ids = [str(it.get("chunk_id") or it.get("vbpl_id") or "") for it in _d5_pack[:5]]
             if llm_enabled and not gate.get("abstained") and not is_specific_art:
                 pack = list(res.get("pack12") or res.get("top5") or [])
                 ev_limit = max(5, len(q_pairs)) if (sub_queries or is_multi_pair_or_cmp) else 3
@@ -704,6 +720,17 @@ def reply_with_ack(
                 parts = _split_slack_messages(format_slack_reply(res))
                 if not gate.get("abstained"):
                     _set_cached_parts(key, parts)
+            log_interaction(
+                event_id=f"{channel}:{thread_ts or ''}:{t0:.3f}",
+                route=_d5_route,
+                question=q_clean,
+                evidence_ids=_d5_ev_ids,
+                abstained=_d5_abstained,
+                status="abstain" if _d5_abstained else "ok",
+                timings_ms={"search": search_ms, "llm": llm_ms},
+                total_ms=(time.perf_counter() - t0) * 1000,
+                kb_version=_get_kb_version() if "_get_kb_version" in globals() else None,
+            )
         fmt_ms = (time.perf_counter() - tf0) * 1000
         ack = ack_fut.result()
 
