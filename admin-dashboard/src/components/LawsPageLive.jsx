@@ -17,6 +17,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
   const [includeDeleted, setIncludeDeleted] = useState(false);
   const [hasRelationsOnly, setHasRelationsOnly] = useState(false);
   const [page, setPage] = useState(1);
+  const [pageDir, setPageDir] = useState('next');
   const PAGE_SIZE = 25;
   const [viewMode, setViewMode] = useState('list');
 
@@ -206,8 +207,12 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
             </div>
           )}
 
-          {!loading &&
-            items.map((doc) => (
+          {!loading && items.length > 0 && (
+            <div
+              key={`${page}-${pageDir}`}
+              className={`space-y-2.5 ${pageDir === 'prev' ? 'animate-slide-left' : 'animate-slide-right'}`}
+            >
+            {items.map((doc) => (
               <div
                 key={doc.id}
                 ref={(el) => {
@@ -335,6 +340,8 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                 </div>
               </div>
             ))}
+          </div>
+          )}
         </div>
 
         {viewMode === 'graph' && (
@@ -372,7 +379,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
             <button
               type="button"
               disabled={page <= 1}
-              onClick={() => setPage((p) => Math.max(1, p - 1))}
+              onClick={() => {
+                setPageDir('prev');
+                setPage((p) => Math.max(1, p - 1));
+              }}
               className="rounded-lg border border-slate-200 px-3 py-1 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Trước
@@ -380,7 +390,10 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
             <button
               type="button"
               disabled={page >= Math.ceil(total / PAGE_SIZE)}
-              onClick={() => setPage((p) => p + 1)}
+              onClick={() => {
+                setPageDir('next');
+                setPage((p) => p + 1);
+              }}
               className="rounded-lg border border-slate-200 px-3 py-1 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Sau

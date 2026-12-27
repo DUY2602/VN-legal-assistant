@@ -165,7 +165,14 @@ export default function AuthModal({ onAuthenticated }) {
           <h1 className="text-lg font-bold text-slate-900">Administrator Page</h1>
         </div>
 
-        <div className="mb-4 grid grid-cols-3 gap-1 rounded-xl bg-slate-100 p-1 text-xs font-medium">
+        <div className="relative mb-4 grid grid-cols-3 rounded-xl bg-slate-100 p-1 text-xs font-medium">
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute top-1 bottom-1 left-1 w-[calc((100%-0.5rem)/3)] rounded-lg bg-white shadow-sm transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+            style={{
+              transform: `translateX(${mode === 'login' ? 0 : mode === 'register' ? 100 : 200}%)`,
+            }}
+          />
           {[
             ['login', 'Đăng nhập'],
             ['register', 'Đăng ký'],
@@ -175,8 +182,8 @@ export default function AuthModal({ onAuthenticated }) {
               key={id}
               type="button"
               onClick={() => switchMode(id)}
-              className={`rounded-lg py-1.5 transition-colors motion-reduce:transition-none ${
-                mode === id ? 'bg-white text-indigo-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
+              className={`relative z-10 rounded-lg py-1.5 transition-colors motion-reduce:transition-none ${
+                mode === id ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               {label}
