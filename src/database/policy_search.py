@@ -71,6 +71,8 @@ def classify_query_route(query: str) -> str:
     has_pol = has_pol_code or bool(_INTERNAL_SCOPE_RE.search(q))
     has_vbpl = bool(_VBPL_CODE_RE.search(q))
     has_legal_scope = bool(_LEGAL_SCOPE_RE.search(q))
+    if has_pol_code and has_vbpl:
+        return "hybrid"
     if has_vbpl and not has_pol_code:
         return "legal"
     if has_legal_scope and not has_pol_code and not has_explicit_internal:
@@ -206,8 +208,8 @@ def search_policy_sections(
         if req_codes
         else sections
     )
-    if not pool:
-        pool = sections
+    if req_codes and not pool:
+        return []
 
     scored: list[tuple[float, dict[str, Any]]] = []
     for sec in pool:
