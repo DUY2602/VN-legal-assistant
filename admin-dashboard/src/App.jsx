@@ -9,6 +9,7 @@ import ErrorDocsPage from './components/ErrorDocsPage';
 import EmployeesPage from './components/EmployeesPage';
 import AuthModal from './components/AuthModal';
 import Toast from './components/Toast';
+import { CardListSkeleton, OverviewSkeleton, TableSkeleton } from './components/Skeletons';
 import {
   fetchOverview,
   fetchDocuments,
@@ -227,19 +228,25 @@ export default function App() {
               <span>{searchCfg.notice}</span>
             </div>
           )}
-          {loading && (
-            <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm text-slate-600">
-              <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
-              Đang tải dữ liệu thật từ Supabase...
-            </div>
-          )}
+          {loading && safeTab === 'overview' && <OverviewSkeleton />}
+          {loading && (safeTab === 'laws' || safeTab === 'policies' || safeTab === 'errors') && <CardListSkeleton rows={5} />}
+          {loading && safeTab === 'employees' && <TableSkeleton rows={6} cols={5} />}
           {apiError && (
-            <div className="flex items-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
-              <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
-              <span>Không tải được dữ liệu thật: {apiError}</span>
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
+              <div className="flex items-center gap-2">
+                <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
+                <span>Không tải được dữ liệu thật: {apiError}</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => loadLiveData(currentUser)}
+                className="rounded-lg border border-rose-300 bg-white px-3 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-100"
+              >
+                Thử lại
+              </button>
             </div>
           )}
-          {safeTab === 'overview' && (
+          {!loading && safeTab === 'overview' && (
             <OverviewPage
               overview={overview}
               laws={laws}
@@ -252,7 +259,7 @@ export default function App() {
               }}
             />
           )}
-          {safeTab === 'laws' && (
+          {!loading && safeTab === 'laws' && (
             <LawsPageLive
               initialQuery={globalQuery}
               typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
@@ -260,7 +267,7 @@ export default function App() {
               onNotify={notify}
             />
           )}
-          {safeTab === 'policies' && (
+          {!loading && safeTab === 'policies' && (
             <PoliciesPage
               policies={policies}
               setPolicies={setPolicies}
@@ -268,7 +275,7 @@ export default function App() {
               onNotify={notify}
             />
           )}
-          {isAdmin && safeTab === 'errors' && (
+          {!loading && isAdmin && safeTab === 'errors' && (
             <ErrorDocsPage
               errorFiles={errorFiles}
               setErrorFiles={setErrorFiles}
@@ -277,7 +284,7 @@ export default function App() {
               onNotify={notify}
             />
           )}
-          {isAdmin && safeTab === 'employees' && (
+          {!loading && isAdmin && safeTab === 'employees' && (
             <EmployeesPage
               employees={employees}
               setEmployees={setEmployees}

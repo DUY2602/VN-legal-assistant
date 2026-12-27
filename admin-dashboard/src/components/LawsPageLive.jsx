@@ -4,6 +4,7 @@ import SearchFilterBar from './SearchFilterBar';
 import RelationGraphPanel from './RelationGraphPanel';
 import DocumentFormModal from './DocumentFormModal';
 import DocumentViewerModal from './DocumentViewerModal';
+import { CardListSkeleton } from './Skeletons';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
 export default function LawsPageLive({ initialQuery = '', typeOptions = [], readOnly = false, onNotify }) {
@@ -181,13 +182,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
               : 'space-y-2.5'
           }
         >
-          {loading && (
-            <div className="space-y-2.5">
-              {[1, 2, 3].map((k) => (
-                <div key={k} className="h-20 animate-pulse rounded-xl border border-slate-200 bg-slate-100" />
-              ))}
-            </div>
-          )}
+          {loading && <CardListSkeleton rows={5} />}
 
           {!loading && !error && items.length === 0 && (
             <div className="rounded-xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center text-sm text-slate-500">
