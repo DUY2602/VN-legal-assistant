@@ -4,6 +4,21 @@
  */
 
 const DEFAULT_TIMEOUT_MS = 15000
+const SESSION_STORAGE_KEY = 'vn_legal_session_token'
+
+export function getSessionToken() {
+  return typeof sessionStorage !== 'undefined' ? (sessionStorage.getItem(SESSION_STORAGE_KEY) || '') : ''
+}
+
+export function setSessionToken(token) {
+  if (typeof sessionStorage === 'undefined') return
+  if (token) sessionStorage.setItem(SESSION_STORAGE_KEY, token)
+  else sessionStorage.removeItem(SESSION_STORAGE_KEY)
+}
+
+export function clearSessionToken() {
+  setSessionToken('')
+}
 
 async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOUT_MS, signal } = {}) {
   const controller = new AbortController()
@@ -11,10 +26,10 @@ async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOU
   if (signal) {
     signal.addEventListener('abort', () => controller.abort(), { once: true })
   }
-  const token = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem('admin_api_token') : ''
+  const sessionToken = getSessionToken()
   const headers = {}
   if (body) headers['Content-Type'] = 'application/json'
-  if (token) headers['X-Admin-Token'] = token
+  if (sessionToken) headers['Authorization'] = `Bearer ${sessionToken}`
   try {
     const res = await fetch(path, {
       method,
@@ -24,12 +39,39 @@ async function apiFetch(path, { method = 'GET', body, timeoutMs = DEFAULT_TIMEOU
     })
     const data = await res.json().catch(() => ({}))
     if (!res.ok) {
-      throw new Error(data.detail || `API error ${res.status}`)
+      const err = new Error(data.detail || `API error ${res.status}`)
+      err.status = res.status
+      throw err
     }
     return data
   } finally {
     clearTimeout(timer)
   }
+}
+
+// Auth endpoints (Phần 3A)
+export function authRegister(payload, opts) {
+  return apiFetch('/api/auth/register', { ...opts, method: 'POST', body: payload })
+}
+
+export function authLogin(payload, opts) {
+  return apiFetch('/api/auth/login', { ...opts, method: 'POST', body: payload })
+}
+
+export function authLogout(opts) {
+  return apiFetch('/api/auth/logout', { ...opts, method: 'POST' })
+}
+
+export function authMe(opts) {
+  return apiFetch('/api/auth/me', opts)
+}
+
+export function authForgotPassword(payload, opts) {
+  return apiFetch('/api/auth/forgot-password', { ...opts, method: 'POST', body: payload })
+}
+
+export function authResetPassword(payload, opts) {
+  return apiFetch('/api/auth/reset-password', { ...opts, method: 'POST', body: payload })
 }
 
 export function fetchOverview(opts) {
@@ -137,4 +179,17 @@ export function updateEmployee(id, payload, opts) {
 
 export function deactivateEmployee(id, opts) {
   return apiFetch(`/api/admin/employees/${encodeURIComponent(id)}`, { ...opts, method: 'DELETE' })
+}
+
+export function updateEmployeePermissions(id, payload, opts) {
+  return apiFetch(`/api/admin/employees/${encodeURIComponent(id)}/permissions`, {
+    ...opts,
+    method: 'PUT',
+    body: payload,
+  })
+}
+
+export function fetchRoleAudit(targetEmployeeId, opts) {
+  const qs = targetEmployeeId ? `?target_employee_id=${encodeURIComponent(targetEmployeeId)}` : ''
+  return apiFetch(`/api/admin/role-audit${qs}`, opts)
 }
