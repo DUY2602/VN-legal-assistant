@@ -157,7 +157,7 @@ export default function AuthModal({ onAuthenticated }) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl">
+      <div className="animate-modal-pop w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl">
         <div className="mb-5 flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-900 text-white">
             <Scale className="h-5 w-5" />
@@ -199,7 +199,7 @@ export default function AuthModal({ onAuthenticated }) {
         )}
 
         {mode === 'login' && (
-          <form onSubmit={handleLogin} className="space-y-3">
+          <form onSubmit={handleLogin} className="animate-fade-rise space-y-3">
             <div>
               <label className="mb-1 block text-xs font-medium text-slate-700">Email công ty</label>
               <div className="relative">
@@ -240,7 +240,7 @@ export default function AuthModal({ onAuthenticated }) {
         )}
 
         {mode === 'register' && (
-          <form onSubmit={handleRegister} className="space-y-3">
+          <form onSubmit={handleRegister} className="animate-fade-rise space-y-3">
             <div>
               <label className="mb-1 block text-xs font-medium text-slate-700">Mã nhân viên</label>
               <div className="relative">
@@ -296,7 +296,7 @@ export default function AuthModal({ onAuthenticated }) {
         )}
 
         {mode === 'forgot' && (forgotStep === 'email' || forgotStep === 'code') && (
-          <div className="space-y-3">
+          <div className="animate-slide-right space-y-3">
             <form onSubmit={handleForgotSend} className="space-y-3">
               <div>
                 <label className="mb-1 block text-xs font-medium text-slate-700">Email công ty</label>
@@ -357,7 +357,7 @@ export default function AuthModal({ onAuthenticated }) {
         )}
 
         {mode === 'forgot' && forgotStep === 'new_password' && (
-          <form onSubmit={handleResetPassword} className="space-y-3">
+          <form onSubmit={handleResetPassword} className="animate-slide-right space-y-3">
             <div>
               <label className="mb-1 block text-xs font-medium text-slate-700">Mật khẩu mới (tối thiểu 8 ký tự)</label>
               <input
@@ -392,7 +392,7 @@ export default function AuthModal({ onAuthenticated }) {
         )}
 
         {mode === 'forgot' && forgotStep === 'done' && (
-          <div className="space-y-3 py-2">
+          <div className="animate-fade-rise space-y-3 py-2">
             <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
               <div
                 className="h-full rounded-full bg-emerald-500 transition-all duration-75"
