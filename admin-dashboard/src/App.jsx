@@ -279,6 +279,7 @@ export default function App() {
             <LawsPageLive
               initialQuery={globalQuery}
               typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
+              readOnly={!isAdmin}
               onNotify={notify}
             />
           )}
@@ -286,6 +287,7 @@ export default function App() {
             <PoliciesPage
               policies={policies}
               setPolicies={setPolicies}
+              readOnly={!isAdmin}
               onNotify={notify}
             />
           )}

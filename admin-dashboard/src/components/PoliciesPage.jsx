@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect } from 'react';
 import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
+import { createPolicy, updatePolicy, deletePolicy } from '../services/adminApi';
 
 const PAGE_SIZE = 15;
 
@@ -20,7 +21,7 @@ const EMPTY_FORM = {
   status: 'Approved',
 };
 
-export default function PoliciesPage({ policies, setPolicies, onNotify }) {
+export default function PoliciesPage({ policies, setPolicies, readOnly = false, onNotify }) {
   const [search, setSearch] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('ALL');
   const [statusFilter, setStatusFilter] = useState('ALL');
@@ -90,28 +91,40 @@ export default function PoliciesPage({ policies, setPolicies, onNotify }) {
     setSelected(null);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.code.trim() || !form.title.trim()) return;
 
-    if (modalMode === 'add') {
-      const newItem = { ...form, id: `pol-${Date.now()}` };
-      setPolicies((prev) => [newItem, ...prev]);
-      onNotify(`Đã thêm chính sách ${form.code}`);
-    } else if (modalMode === 'edit' && selected) {
-      setPolicies((prev) =>
-        prev.map((item) => (item.id === selected.id ? { ...form, id: selected.id } : item))
-      );
-      onNotify(`Đã cập nhật chính sách ${form.code}`);
+    try {
+      if (modalMode === 'add') {
+        const res = await createPolicy(form);
+        const created = res?.policy || { ...form, id: form.code };
+        setPolicies((prev) => [created, ...prev]);
+        onNotify(`Đã thêm chính sách ${created.code}`);
+      } else if (modalMode === 'edit' && selected) {
+        const res = await updatePolicy(selected.code || selected.id, form);
+        const updated = res?.policy || { ...form, id: selected.id };
+        setPolicies((prev) =>
+          prev.map((item) => (item.id === selected.id ? updated : item))
+        );
+        onNotify(`Đã cập nhật chính sách ${updated.code}`);
+      }
+      closeModal();
+    } catch (err) {
+      onNotify(`Lưu chính sách thất bại: ${err.message}`, 'error');
     }
-    closeModal();
   };
 
-  const handleDelete = () => {
+  const handleDelete = async () => {
     if (!selected) return;
-    setPolicies((prev) => prev.filter((item) => item.id !== selected.id));
-    onNotify(`Đã xóa chính sách ${selected.code}`);
-    closeModal();
+    try {
+      await deletePolicy(selected.code || selected.id);
+      setPolicies((prev) => prev.filter((item) => item.id !== selected.id));
+      onNotify(`Đã ẩn chính sách ${selected.code}`);
+      closeModal();
+    } catch (err) {
+      onNotify(`Ẩn chính sách thất bại: ${err.message}`, 'error');
+    }
   };
 
   return (
@@ -155,14 +168,16 @@ export default function PoliciesPage({ policies, setPolicies, onNotify }) {
           </select>
         </div>
 
-        <button
-          type="button"
-          onClick={openAdd}
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-indigo-800"
-        >
-          <Plus className="h-4 w-4" />
-          Thêm chính sách
-        </button>
+        {!readOnly && (
+          <button
+            type="button"
+            onClick={openAdd}
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-indigo-800"
+          >
+            <Plus className="h-4 w-4" />
+            Thêm chính sách
+          </button>
+        )}
       </div>
 
       {/* Synchronized Card List */}
@@ -215,28 +230,32 @@ export default function PoliciesPage({ policies, setPolicies, onNotify }) {
                   >
                     <Eye className="h-4 w-4" />
                   </button>
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      openEdit(item);
-                    }}
-                    className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
-                    title="Chỉnh sửa"
-                  >
-                    <Pencil className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      openDelete(item);
-                    }}
-                    className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
-                    title="Xóa"
-                  >
-                    <Trash2 className="h-4 w-4" />
-                  </button>
+                  {!readOnly && (
+                    <>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          openEdit(item);
+                        }}
+                        className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                        title="Chỉnh sửa"
+                      >
+                        <Pencil className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          openDelete(item);
+                        }}
+                        className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
+                        title="Xóa"
+                      >
+                        <Trash2 className="h-4 w-4" />
+                      </button>
+                    </>
+                  )}
                 </div>
               </div>
             </div>

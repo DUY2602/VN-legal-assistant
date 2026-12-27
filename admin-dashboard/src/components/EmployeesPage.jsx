@@ -1,6 +1,13 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, Pencil, Trash2, Users, UserCheck, Shield } from 'lucide-react';
 import Modal from './Modal';
+import {
+  createEmployee,
+  updateEmployee,
+  deactivateEmployee,
+  updateEmployeePermissions,
+  fetchRoleAudit,
+} from '../services/adminApi';
 
 const EMP_STATUS_STYLE = {
   Active: 'bg-emerald-50 text-emerald-700 border-emerald-200',
@@ -37,6 +44,60 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
   const [modalMode, setModalMode] = useState(null);
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
+  const [auditLogs, setAuditLogs] = useState([]);
+  const [permForm, setPermForm] = useState({ system_role: 'user', is_authorised: true, is_active: true });
+
+  const loadAudit = useCallback(async () => {
+    try {
+      const res = await fetchRoleAudit();
+      setAuditLogs(res.items || []);
+    } catch {
+      setAuditLogs([]);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadAudit();
+  }, [loadAudit]);
+
+  const openPermissions = (item) => {
+    setSelected(item);
+    setPermForm({
+      system_role: item.systemRole || 'user',
+      is_authorised: Boolean(item.isAuthorised),
+      is_active: item.status !== 'Inactive',
+    });
+    setModalMode('permissions');
+  };
+
+  const handleSavePermissions = async (e) => {
+    e.preventDefault();
+    if (!selected) return;
+    try {
+      const res = await updateEmployeePermissions(selected.empCode || selected.id, permForm);
+      const u = res?.employee;
+      if (u) {
+        setEmployees((prev) =>
+          prev.map((item) =>
+            item.id === selected.id
+              ? {
+                  ...item,
+                  systemRole: u.system_role,
+                  isAuthorised: Boolean(u.is_authorised),
+                  isActive: Boolean(u.is_active),
+                  status: u.is_active ? 'Active' : 'Inactive',
+                }
+              : item
+          )
+        );
+      }
+      onNotify(`Đã cập nhật quyền hệ thống cho ${selected.name}`);
+      loadAudit();
+      closeModal();
+    } catch (err) {
+      onNotify(err.message || 'Không thể cập nhật quyền hệ thống.', 'error');
+    }
+  };
 
   const departments = useMemo(
     () => Array.from(new Set(employees.map((e) => e.department))),
@@ -86,28 +147,41 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
     setSelected(null);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.empCode.trim() || !form.name.trim() || !form.email.trim()) return;
 
-    if (modalMode === 'add') {
-      const newItem = { ...form, id: `emp-${Date.now()}` };
-      setEmployees((prev) => [newItem, ...prev]);
-      onNotify(`Đã thêm nhân viên ${form.name}`);
-    } else if (modalMode === 'edit' && selected) {
-      setEmployees((prev) =>
-        prev.map((item) => (item.id === selected.id ? { ...form, id: selected.id } : item))
-      );
-      onNotify(`Đã cập nhật nhân viên ${form.name}`);
+    try {
+      if (modalMode === 'add') {
+        const res = await createEmployee(form);
+        const created = res?.employee || { ...form, id: form.empCode };
+        setEmployees((prev) => [created, ...prev]);
+        onNotify(`Đã thêm nhân viên ${created.name}`);
+      } else if (modalMode === 'edit' && selected) {
+        const res = await updateEmployee(selected.empCode || selected.id, form);
+        const updated = res?.employee || { ...form, id: selected.id };
+        setEmployees((prev) =>
+          prev.map((item) => (item.id === selected.id ? updated : item))
+        );
+        onNotify(`Đã cập nhật nhân viên ${updated.name}`);
+      }
+      closeModal();
+    } catch (err) {
+      onNotify(`Lưu nhân viên thất bại: ${err.message}`, 'error');
     }
-    closeModal();
   };
 
-  const handleDelete = () => {
+  const handleDelete = async () => {
     if (!selected) return;
-    setEmployees((prev) => prev.filter((item) => item.id !== selected.id));
-    onNotify(`Đã xóa nhân viên ${selected.name}`);
-    closeModal();
+    try {
+      const res = await deactivateEmployee(selected.empCode || selected.id);
+      const updated = res?.employee || { ...selected, status: 'Inactive', isActive: false };
+      setEmployees((prev) => prev.map((item) => (item.id === selected.id ? updated : item)));
+      onNotify(`Đã ngưng hoạt động nhân viên ${selected.name}`);
+      closeModal();
+    } catch (err) {
+      onNotify(`Không thể ngưng hoạt động: ${err.message}`, 'error');
+    }
   };
 
   return (
@@ -260,6 +334,14 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                     </td>
                     <td className="px-4 py-3 text-right whitespace-nowrap">
                       <div className="inline-flex items-center gap-1">
+                        <button
+                          type="button"
+                          onClick={() => openPermissions(item)}
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                          title="Cấp quyền hệ thống"
+                        >
+                          <Shield className="h-4 w-4" />
+                        </button>
                         <button
                           type="button"
                           onClick={() => openEdit(item)}
@@ -448,6 +530,86 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
           </div>
         )}
       </Modal>
+
+      {/* Permission Update Modal */}
+      <Modal
+        isOpen={modalMode === 'permissions' && Boolean(selected)}
+        onClose={closeModal}
+        title={selected ? `Cấp quyền hệ thống: ${selected.name}` : 'Cấp quyền hệ thống'}
+      >
+        {selected && (
+          <form onSubmit={handleSavePermissions} className="space-y-4 text-sm">
+            <div>
+              <label className="mb-1 block text-xs font-medium text-slate-700">Vai trò hệ thống</label>
+              <select
+                value={permForm.system_role}
+                onChange={(e) => setPermForm((p) => ({ ...p, system_role: e.target.value }))}
+                className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+              >
+                <option value="user">user (Chỉ đọc)</option>
+                <option value="admin">admin (Toàn quyền quản trị)</option>
+              </select>
+            </div>
+            <label className="flex items-center gap-2 text-xs font-medium text-slate-700">
+              <input
+                type="checkbox"
+                checked={permForm.is_authorised}
+                onChange={(e) => setPermForm((p) => ({ ...p, is_authorised: e.target.checked }))}
+              />
+              Được phép đăng nhập (is_authorised)
+            </label>
+            <label className="flex items-center gap-2 text-xs font-medium text-slate-700">
+              <input
+                type="checkbox"
+                checked={permForm.is_active}
+                onChange={(e) => setPermForm((p) => ({ ...p, is_active: e.target.checked }))}
+              />
+              Đang hoạt động (is_active)
+            </label>
+            <div className="flex justify-end gap-2">
+              <button type="button" onClick={closeModal} className="rounded-lg border border-slate-200 px-4 py-2 text-xs font-medium text-slate-700">
+                Hủy
+              </button>
+              <button type="submit" className="rounded-lg bg-indigo-900 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-800">
+                Lưu phân quyền
+              </button>
+            </div>
+          </form>
+        )}
+      </Modal>
+
+      {/* Role Audit Log */}
+      <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <h3 className="mb-2 text-sm font-semibold text-slate-900">Nhật ký cấp quyền</h3>
+        {auditLogs.length === 0 ? (
+          <p className="text-xs text-slate-500">Chưa có thay đổi quyền nào.</p>
+        ) : (
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs text-slate-600">
+              <thead className="border-b border-slate-200 text-slate-500">
+                <tr>
+                  <th className="py-1.5 pr-3">Người thực hiện (ID)</th>
+                  <th className="py-1.5 pr-3">Nhân viên (ID)</th>
+                  <th className="py-1.5 pr-3">Quyền cũ → mới</th>
+                  <th className="py-1.5 pr-3">Cho phép cũ → mới</th>
+                  <th className="py-1.5">Thời gian</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {auditLogs.map((a) => (
+                  <tr key={a.id}>
+                    <td className="py-1.5 pr-3 font-mono">{a.actor_employee_id}</td>
+                    <td className="py-1.5 pr-3 font-mono">{a.target_employee_id}</td>
+                    <td className="py-1.5 pr-3">{a.old_system_role} → <strong>{a.new_system_role}</strong></td>
+                    <td className="py-1.5 pr-3">{String(a.old_is_authorised)} → <strong>{String(a.new_is_authorised)}</strong></td>
+                    <td className="py-1.5 text-slate-400">{a.created_at}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

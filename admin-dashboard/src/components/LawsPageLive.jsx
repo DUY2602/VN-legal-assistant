@@ -6,7 +6,7 @@ import DocumentFormModal from './DocumentFormModal';
 import DocumentViewerModal from './DocumentViewerModal';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
-export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNotify }) {
+export default function LawsPageLive({ initialQuery = '', typeOptions = [], readOnly = false, onNotify }) {
   const [query, setQuery] = useState(initialQuery);
   useEffect(() => {
     if (initialQuery) setQuery(initialQuery);
@@ -112,15 +112,17 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-4">
-          <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
-            <input
-              type="checkbox"
-              checked={includeDeleted}
-              onChange={(e) => setIncludeDeleted(e.target.checked)}
-              className="rounded border-slate-300 text-indigo-700"
-            />
-            Hiện văn bản đã ẩn
-          </label>
+          {!readOnly && (
+            <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
+              <input
+                type="checkbox"
+                checked={includeDeleted}
+                onChange={(e) => setIncludeDeleted(e.target.checked)}
+                className="rounded border-slate-300 text-indigo-700"
+              />
+              Hiện văn bản đã ẩn
+            </label>
+          )}
           <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
             <input
               type="checkbox"
@@ -131,17 +133,19 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
             Chỉ hiện văn bản có quan hệ
           </label>
         </div>
-        <button
-          type="button"
-          onClick={() => {
-            setEditingDoc(null);
-            setModalOpen(true);
-          }}
-          className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-800"
-        >
-          <Plus className="h-3.5 w-3.5" />
-          Thêm văn bản
-        </button>
+        {!readOnly && (
+          <button
+            type="button"
+            onClick={() => {
+              setEditingDoc(null);
+              setModalOpen(true);
+            }}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-800"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            Thêm văn bản
+          </button>
+        )}
       </div>
 
       <SearchFilterBar
@@ -257,18 +261,20 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                     >
                       <Eye className="h-4 w-4" />
                     </button>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setEditingDoc(doc);
-                        setModalOpen(true);
-                      }}
-                      title="Sửa thông tin"
-                      className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
-                    >
-                      <Pencil className="h-4 w-4" />
-                    </button>
+                    {!readOnly && (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setEditingDoc(doc);
+                          setModalOpen(true);
+                        }}
+                        title="Sửa thông tin"
+                        className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                      >
+                        <Pencil className="h-4 w-4" />
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={(e) => {
@@ -281,30 +287,32 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], onNo
                     >
                       <GitFork className="h-4 w-4" />
                     </button>
-                    {doc.isDeleted ? (
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          handleRestore(doc);
-                        }}
-                        title="Khôi phục"
-                        className="rounded-lg p-1.5 text-emerald-600 hover:bg-emerald-50"
-                      >
-                        <RotateCcw className="h-4 w-4" />
-                      </button>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          handleSoftDelete(doc);
-                        }}
-                        title="Ẩn văn bản"
-                        className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
+                    {!readOnly && (
+                      doc.isDeleted ? (
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleRestore(doc);
+                          }}
+                          title="Khôi phục"
+                          className="rounded-lg p-1.5 text-emerald-600 hover:bg-emerald-50"
+                        >
+                          <RotateCcw className="h-4 w-4" />
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleSoftDelete(doc);
+                          }}
+                          title="Ẩn văn bản"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      )
                     )}
                   </div>
                 </div>
