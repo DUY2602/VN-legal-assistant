@@ -36,7 +36,7 @@ def log_interaction(
 ) -> bool:
     """Append one compact UTF-8 JSONL entry safely across threads. Returns True on write success."""
     target = Path(log_path) if log_path is not None else DEFAULT_LOG_PATH
-    safe_route = route if route in ("fastpath", "pair_check", "standard") else "standard"
+    safe_route = route if route in ("fastpath", "pair_check", "standard", "internal_policy") else "standard"
     safe_status = status if status in ("ok", "abstain", "error") else "ok"
     record = {
         "ts": datetime.now(timezone.utc).isoformat(),

@@ -8,6 +8,7 @@ from __future__ import annotations
 import re
 from typing import Any, Callable, Optional
 
+from src.database.policy_search import classify_query_route
 from src.database.query_helpers import (
     extract_doc_article_pairs,
     merge_exact_chunks,
@@ -92,13 +93,14 @@ def run_evidence_pipeline(
     rpc_search_fn: Callable[[str], list[dict[str, Any]]],
     rerank_fn: Callable[[list[dict[str, Any]], str], list[dict[str, Any]]],
     exact_fetch_fn: Optional[Callable[[list[tuple[str, str]]], list[dict[str, Any]]]] = None,
+    policy_search_fn: Optional[Callable[[str], list[dict[str, Any]]]] = None,
     translate_fn: Optional[Callable[[str], tuple[str, bool]]] = None,
     gate_fn: Optional[Callable[..., dict[str, Any]]] = None,
     corpus_as_of: str = "2026-12-13",
     top_pack_limit: int = 5,
     enable_translation: bool = True,
 ) -> dict[str, Any]:
-    """Execute the unified 6-step retrieval & evidence gate pipeline."""
+    """Execute the unified retrieval, optional internal-policy merge, rerank & evidence gate pipeline."""
     q_orig = str(query or "").strip()
     q_search = q_orig
     was_translated = False
@@ -106,10 +108,14 @@ def run_evidence_pipeline(
         tr = translate_fn or translate_en_to_vi_local
         q_search, was_translated = tr(q_orig)
 
+    query_route = classify_query_route(q_search)
     pairs = extract_doc_article_pairs(q_search)
     exact_rows = exact_fetch_fn(pairs) if (pairs and exact_fetch_fn is not None) else []
-    base_rows = rpc_search_fn(q_search) or []
-    merged = merge_exact_chunks(base_rows, exact_rows)
+    policy_rows: list[dict[str, Any]] = []
+    if policy_search_fn is not None and query_route in ("internal_policy", "hybrid"):
+        policy_rows = policy_search_fn(q_search) or []
+    base_rows = [] if (query_route == "internal_policy" and policy_rows) else (rpc_search_fn(q_search) or [])
+    merged = merge_exact_chunks(base_rows, exact_rows + policy_rows)
 
     ranked = rerank_fn(merged, q_search) if merged else []
     for r in ranked:
@@ -131,6 +137,7 @@ def run_evidence_pipeline(
     return {
         "query_original": q_orig,
         "query_search": q_search,
+        "query_route": query_route,
         "was_translated": was_translated,
         "pairs": pairs,
         "exact_count": len(exact_rows),

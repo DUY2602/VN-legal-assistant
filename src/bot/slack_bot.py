@@ -28,6 +28,11 @@ from src.database.evidence_pipeline import (  # noqa: E402
     is_single_article_fastpath,
     run_evidence_pipeline,
 )
+from src.database.policy_search import (  # noqa: E402
+    classify_query_route,
+    load_policy_sections,
+    search_policy_sections,
+)
 from src.database.query_helpers import (  # noqa: E402
     extract_doc_article_pairs,
     fetch_exact_doc_article_chunks,
@@ -545,6 +550,7 @@ def reply_with_ack(
         if was_translated:
             print(f"[SlackBot] translated_en_vi={q_search!r}", flush=True)
     exact_pairs = extract_doc_article_pairs(q_search)
+    policy_route = classify_query_route(q_search)
     sub_queries = split_query_subintents(q_search) if (llm_enabled and not _ART_RE.search(q_search)) else []
 
     def _run_batch_multi_search(main_q: str, subs: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
@@ -607,6 +613,16 @@ def reply_with_ack(
                     flush=True,
                 )
 
+        if policy_route in ("internal_policy", "hybrid"):
+            pol_secs = load_policy_sections(sb=sb)
+            pol_hits = search_policy_sections(main_q, pol_secs, limit=6)
+            if pol_hits:
+                merged = merge_exact_chunks(merged, pol_hits)
+                print(
+                    f"[SlackBot] internal_policy_lookup route={policy_route} hits={[h.get('so_ky_hieu') for h in pol_hits[:3]]}",
+                    flush=True,
+                )
+
         t_rk0 = time.perf_counter()
         reranked = rerank_vbpl_rows(merged, main_q) if merged else []
         rerank_ms = (time.perf_counter() - t_rk0) * 1000
@@ -636,7 +652,7 @@ def reply_with_ack(
         last_err: Exception | None = None
         for attempt in range(2):
             try:
-                if sub_queries or exact_pairs or was_translated:
+                if sub_queries or exact_pairs or was_translated or policy_route == "internal_policy":
                     res, pre_top_pack = _run_batch_multi_search(q_search, sub_queries)
                 else:
                     tq_s0 = time.perf_counter()
@@ -678,7 +694,11 @@ def reply_with_ack(
             q_pairs = extract_doc_article_pairs(q_clean)
             is_multi_pair_or_cmp = len(q_pairs) >= 2 or bool(_COMPARE_RE.search(q_clean))
             is_specific_art = is_single_article_fastpath(q_clean, q_pairs)
-            _d5_route = "pair_check" if is_multi_pair_or_cmp else ("fastpath" if is_specific_art else "standard")
+            _d5_route = (
+                "internal_policy"
+                if policy_route == "internal_policy"
+                else ("pair_check" if is_multi_pair_or_cmp else ("fastpath" if is_specific_art else "standard"))
+            )
             _d5_abstained = bool(gate.get("abstained"))
             _d5_pack = list(res.get("pack12") or res.get("top5") or [])
             _d5_ev_ids = [str(it.get("chunk_id") or it.get("vbpl_id") or "") for it in _d5_pack[:5]]
