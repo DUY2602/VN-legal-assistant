@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { CardListSkeleton } from './Skeletons';
 import { GitFork, AlertCircle, Loader2, ChevronDown, ChevronRight, Search, ArrowLeft } from 'lucide-react';
 import { fetchDocumentGraph } from '../services/adminApi';
 
@@ -126,9 +127,8 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
       </div>
 
       {loading && (
-        <div className="flex items-center gap-2 py-8 text-xs text-slate-500">
-          <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
-          Đang tải quan hệ từ Neo4j...
+        <div className="mt-4">
+          <CardListSkeleton rows={2} />
         </div>
       )}
 

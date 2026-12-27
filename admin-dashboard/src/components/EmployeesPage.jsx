@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, Pencil, Trash2, Users, UserCheck, Shield } from 'lucide-react';
 import Modal from './Modal';
+import { TableSkeleton } from './Skeletons';
 import {
   createEmployee,
   updateEmployee,
@@ -45,14 +46,21 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
   const [auditLogs, setAuditLogs] = useState([]);
+  const [auditLoading, setAuditLoading] = useState(true);
+  const [auditError, setAuditError] = useState('');
   const [permForm, setPermForm] = useState({ system_role: 'user', is_authorised: true, is_active: true });
 
   const loadAudit = useCallback(async () => {
+    setAuditLoading(true);
+    setAuditError('');
     try {
       const res = await fetchRoleAudit();
       setAuditLogs(res.items || []);
-    } catch {
+    } catch (err) {
       setAuditLogs([]);
+      setAuditError(err.message || 'Không tải được nhật ký cấp quyền.');
+    } finally {
+      setAuditLoading(false);
     }
   }, []);
 
@@ -581,7 +589,20 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
       {/* Role Audit Log */}
       <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <h3 className="mb-2 text-sm font-semibold text-slate-900">Nhật ký cấp quyền</h3>
-        {auditLogs.length === 0 ? (
+        {auditLoading ? (
+          <TableSkeleton rows={3} cols={5} />
+        ) : auditError ? (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-800">
+            <span>{auditError}</span>
+            <button
+              type="button"
+              onClick={loadAudit}
+              className="rounded-lg border border-rose-300 bg-white px-2.5 py-1 font-semibold text-rose-700 hover:bg-rose-100"
+            >
+              Thử lại
+            </button>
+          </div>
+        ) : auditLogs.length === 0 ? (
           <p className="text-xs text-slate-500">Chưa có thay đổi quyền nào.</p>
         ) : (
           <div className="overflow-x-auto">

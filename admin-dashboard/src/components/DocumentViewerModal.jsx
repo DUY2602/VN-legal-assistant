@@ -14,6 +14,7 @@ import {
   Eye,
 } from 'lucide-react';
 import Modal from './Modal';
+import { TextSkeleton } from './Skeletons';
 import { fetchDocument, updateDocumentContent } from '../services/adminApi';
 
 export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify }) {
@@ -199,17 +200,28 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         )}
 
         <div className="max-h-[55vh] overflow-y-auto rounded-lg border border-slate-200 bg-slate-50 p-4">
-          {loading && (
-            <div className="flex items-center gap-2 py-8 text-xs text-slate-500">
-              <Loader2 className="h-4 w-4 animate-spin text-indigo-600" />
-              Đang tải toàn văn từ Supabase...
-            </div>
-          )}
+          {loading && <TextSkeleton lines={10} />}
 
           {!loading && error && (
-            <div className="flex items-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2.5 text-xs text-rose-800">
-              <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
-              <span>{error}</span>
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2.5 text-xs text-rose-800">
+              <div className="flex items-center gap-2">
+                <AlertCircle className="h-4 w-4 shrink-0 text-rose-600" />
+                <span>{error}</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setLoading(true);
+                  setError(null);
+                  fetchDocument(doc.id)
+                    .then((res) => setDetail(res))
+                    .catch((err) => setError(err.message || 'Không tải được toàn văn văn bản.'))
+                    .finally(() => setLoading(false));
+                }}
+                className="rounded-lg border border-rose-300 bg-white px-2.5 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-100"
+              >
+                Thử lại
+              </button>
             </div>
           )}
 
