@@ -108,6 +108,7 @@ def test_classify_query_route() -> None:
     assert classify_query_route("Theo chính sách nội bộ POL-01, Onboarding kéo dài bao lâu?") == "internal_policy"
     assert classify_query_route("Quy định nội bộ về nghỉ phép năm?") == "internal_policy"
     assert classify_query_route("Chính sách dùng thiết bị cá nhân và xác thực đa yếu tố quy định thế nào?") == "internal_policy"
+    assert classify_query_route("Chính sách pháp luật về bảo vệ dữ liệu cá nhân quy định nguyên tắc xử lý dữ liệu thế nào?") == "legal"
     assert classify_query_route("Điều 38 của 91/2025/QH15 quy định gì?") == "legal"
     assert classify_query_route("So sánh Điều 5 356/2025/NĐ-CP?") == "legal"
     assert classify_query_route("Thời gian nghỉ phép năm (PTO) của công ty là bao nhiêu?") == "hybrid"

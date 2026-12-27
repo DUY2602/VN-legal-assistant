@@ -56,14 +56,28 @@ def _read_kb_version() -> Optional[int]:
     return None
 
 
+_LEGAL_SCOPE_RE = re.compile(
+    r"\b(pháp luật|phap luat|nhà nước|nha nuoc|bộ luật|bo luat|nghị định|nghi dinh|thông tư|thong tu|hiến pháp|hien phap)\b",
+    re.I,
+)
+_EXPLICIT_INTERNAL_RE = re.compile(r"\b(nội bộ|noi bo|internal policy|công ty mình|cong ty minh)\b", re.I)
+
+
 def classify_query_route(query: str) -> str:
     """Rule-based zero-LLM router: 'internal_policy' | 'legal' | 'hybrid'."""
     q = str(query or "")
-    has_pol = bool(_POL_CODE_RE.search(q) or _INTERNAL_SCOPE_RE.search(q))
+    has_pol_code = bool(_POL_CODE_RE.search(q))
+    has_explicit_internal = bool(_EXPLICIT_INTERNAL_RE.search(q))
+    has_pol = has_pol_code or bool(_INTERNAL_SCOPE_RE.search(q))
     has_vbpl = bool(_VBPL_CODE_RE.search(q))
+    has_legal_scope = bool(_LEGAL_SCOPE_RE.search(q))
+    if has_vbpl and not has_pol_code:
+        return "legal"
+    if has_legal_scope and not has_pol_code and not has_explicit_internal:
+        return "legal"
     if has_pol and not has_vbpl:
         return "internal_policy"
-    if has_vbpl and not has_pol:
+    if has_vbpl:
         return "legal"
     return "hybrid"
 

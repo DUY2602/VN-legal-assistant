@@ -23,8 +23,8 @@ def test_dedups_adjacent_identical_citations_and_keeps_distinct() -> None:
 
 
 def test_strips_single_leading_star_but_keeps_bold_and_bullet() -> None:
-    s = "* Nội dung lạc dấu sao.\n**Tiêu đề in đậm**\n• Gạch đầu dòng chuẩn."
-    assert _polish_answer_body(s) == "Nội dung lạc dấu sao.\n**Tiêu đề in đậm**\n• Gạch đầu dòng chuẩn."
+    s = "* Nội dung lạc dấu sao.\n1. * Ý đánh số có dấu sao.\n*Dính đầu câu.\n**Tiêu đề in đậm**\n• Gạch đầu dòng chuẩn."
+    assert _polish_answer_body(s) == "Nội dung lạc dấu sao.\n1. Ý đánh số có dấu sao.\nDính đầu câu.\n**Tiêu đề in đậm**\n• Gạch đầu dòng chuẩn."
 
 
 def test_drops_meta_missing_line_only_when_substantive_body_remains() -> None:

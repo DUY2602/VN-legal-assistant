@@ -104,7 +104,7 @@ def _truncate_sentences(text: str, limit: int) -> str:
 
 
 _DUP_PAREN_CIT_RE = re.compile(r"(\([^()\n]+\))(?:\s*[,;]\s*|\s+)\1(?=$|[\s.,;:!?])")
-_STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*)\*(?!\*)[ \t]+")
+_STRAY_LEADING_STAR_RE = re.compile(r"(?m)^([ \t]*(?:\d+[.)][ \t]+)?)\*(?!\*)[ \t]*")
 _STRAY_TRAILING_STAR_RE = re.compile(r"(?m)(?<!\*)[ \t]*\*[ \t]*$")
 _STRAY_ONLY_STAR_RE = re.compile(r"(?m)^[ \t]*\*+[ \t]*$")
 _POLICY_DIEU_MUC_RE = re.compile(r"\bĐiều\s+(Mục\s+\d+)\b")
@@ -202,9 +202,13 @@ def _resolve_article_label(item: dict[str, Any]) -> str:
     sym = str(item.get("so_ky_hieu") or "").strip().upper()
     if item.get("domain") == "internal_policy" or sym.startswith("POL-"):
         hp = str(item.get("heading_path") or "").strip()
-        if ">" in hp:
-            return re.sub(r"^\s*Điều\s+", "", hp.split(">", 1)[1].strip(), flags=re.I) or "Nội dung chính"
-        return re.sub(r"^\s*Điều\s+", "", art, flags=re.I).strip() or "Nội dung chính"
+        sec_title = re.sub(r"^\s*Điều\s+", "", hp.split(">", 1)[1].strip(), flags=re.I) if ">" in hp else ""
+        art_clean = re.sub(r"^\s*Điều\s+", "", art, flags=re.I).strip()
+        if sec_title:
+            if art_clean and not sec_title.lower().startswith(art_clean.lower()):
+                return f"{art_clean} · {sec_title}"
+            return sec_title
+        return art_clean or "Nội dung chính"
     if art and art.lower() not in ("đầu văn bản", "0", "none"):
         return f"Điều {art}"
     for field in (item.get("heading_path"), item.get("content")):
@@ -647,7 +651,7 @@ def reply_with_ack(
             pol_secs = load_policy_sections(sb=sb)
             pol_hits = search_policy_sections(main_q, pol_secs, limit=12)
             if pol_hits:
-                merged = merge_exact_chunks(merged, pol_hits)
+                merged = pol_hits if policy_route == "internal_policy" else merge_exact_chunks(merged, pol_hits)
                 print(
                     f"[SlackBot] internal_policy_lookup route={policy_route} hits={[h.get('so_ky_hieu') for h in pol_hits[:3]]}",
                     flush=True,
