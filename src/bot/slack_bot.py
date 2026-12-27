@@ -22,6 +22,11 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.live_search_api import encode_queries_batch, run_live_search  # noqa: E402
+from src.database.evidence_pipeline import (  # noqa: E402
+    build_pair_prioritized_pack,
+    is_single_article_fastpath,
+    run_evidence_pipeline,
+)
 from src.database.query_helpers import (  # noqa: E402
     extract_doc_article_pairs,
     fetch_exact_doc_article_chunks,
@@ -126,54 +131,6 @@ def _polish_answer_body(text: str) -> str:
     # Normalize excess blank lines left behind.
     out = re.sub(r"\n{3,}", "\n\n", out).strip()
     return out
-
-
-def is_single_article_fastpath(question: str, pairs: list[tuple[str, str]] | None = None) -> bool:
-    """Only use the 1-article verbatim fast-path for a single non-comparison (doc, article) query."""
-    q = str(question or "")
-    doc_pairs = extract_doc_article_pairs(q) if pairs is None else pairs
-    if len(doc_pairs) >= 2 or _COMPARE_RE.search(q):
-        return False
-    return bool(_ART_RE.search(q))
-
-
-def build_pair_prioritized_pack(
-    pack: list[dict[str, Any]],
-    pairs: list[tuple[str, str]],
-    limit: int = 5,
-) -> list[dict[str, Any]]:
-    """Keep at least one matching chunk for every requested (so_ky_hieu, article_number) pair first."""
-    if not pairs:
-        return pack[:limit]
-    target_limit = max(limit, len(pairs))
-    out: list[dict[str, Any]] = []
-    seen: set[str] = set()
-
-    def _row_key(row: dict[str, Any]) -> str:
-        cid = str(row.get("chunk_id") or "")
-        return cid if cid else f"{row.get('vbpl_id')}|{row.get('so_ky_hieu')}|{row.get('article_number')}|{row.get('clause_number') or ''}"
-
-    for doc_code, art_num in pairs:
-        dc = doc_code.lower()
-        an = str(art_num).lower()
-        for row in pack:
-            r_doc = str(row.get("so_ky_hieu") or "").lower()
-            r_art = str(row.get("article_number") or "").lower()
-            if dc in r_doc and r_art == an:
-                k = _row_key(row)
-                if k not in seen:
-                    seen.add(k)
-                    out.append(row)
-                    break
-
-    for row in pack:
-        if len(out) >= target_limit:
-            break
-        k = _row_key(row)
-        if k not in seen:
-            seen.add(k)
-            out.append(row)
-    return out[:target_limit]
 
 
 def get_startup_info() -> dict[str, str]:

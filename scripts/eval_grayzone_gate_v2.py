@@ -21,13 +21,11 @@ load_dotenv(ROOT / ".env")
 
 from scripts.evaluate_benchmark40_live import BgeM3Encoder, MODEL_ROOT  # noqa: E402
 from scripts.eval_grayzone_gate import _rpc_search_with_retry, rerank_rows, RERANKER_ROOT  # noqa: E402
+from src.database.evidence_pipeline import run_evidence_pipeline  # noqa: E402
 from src.database.query_helpers import (  # noqa: E402
-    extract_doc_article_pairs,
     fetch_exact_doc_article_chunks,
-    merge_exact_chunks,
     translate_en_to_vi_local,
 )
-from src.database.vbpl_abstention import assess_hybrid_evidence  # noqa: E402
 
 BENCHMARK_PATH = ROOT / "data/evaluation/ground_truth_40_v1_3_proposal.json"
 OUT_JSON = ROOT / "reports/grayzone_gate_v2_results.json"
@@ -48,14 +46,18 @@ def main() -> None:
 
     for q in qs:
         t0 = time.perf_counter()
-        q_search, was_tr = translate_en_to_vi_local(q["question"])
-        pairs = extract_doc_article_pairs(q_search)
-        exact = fetch_exact_doc_article_chunks(sb, pairs) if pairs else []
-        vec = enc.encode(q_search)
-        base = _rpc_search_with_retry(sb, vec, q_search, 15)
-        merged = merge_exact_chunks(base, exact)
-        ranked = rerank_rows(tok, mod, q_search, merged)
-        dec = assess_hybrid_evidence(q_search, ranked, corpus_as_of="2026-12-13")
+        pipe = run_evidence_pipeline(
+            q["question"],
+            translate_fn=translate_en_to_vi_local,
+            rpc_search_fn=lambda qs_: _rpc_search_with_retry(sb, enc.encode(qs_), qs_, 15),
+            exact_fetch_fn=lambda ps: fetch_exact_doc_article_chunks(sb, ps),
+            rerank_fn=lambda rows, qs_: rerank_rows(tok, mod, qs_, rows),
+            corpus_as_of="2026-12-13",
+        )
+        was_tr = bool(pipe["was_translated"])
+        pairs = pipe["pairs"]
+        exact_count = int(pipe["exact_count"])
+        dec = pipe["gate_decision"]
         dt = round((time.perf_counter() - t0) * 1000, 1)
         lats.append(dt)
 
@@ -80,7 +82,7 @@ def main() -> None:
             "reasons": dec["reason_codes"],
             "translated": was_tr,
             "pairs_count": len(pairs),
-            "exact_count": len(exact),
+            "exact_count": exact_count,
             "best_cov": dec["signals"]["best_anchor_coverage"],
             "ms": dt,
         })
