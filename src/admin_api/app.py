@@ -17,6 +17,8 @@ from fastapi import Depends, FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from src.admin_api.store import AdminStore, InMemoryAdminStore, SupabaseAdminStore
+
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
 
@@ -108,6 +110,11 @@ def _get_supabase():
     if not url or not key:
         raise HTTPException(status_code=503, detail="Supabase credentials not configured in .env")
     return create_client(url, key)
+
+
+def get_store() -> AdminStore:
+    """FastAPI dependency returning the production SupabaseAdminStore adapter."""
+    return SupabaseAdminStore(_get_supabase())
 
 
 _ADMIN_NEO4J_DRIVER: Any = None
@@ -550,20 +557,11 @@ def create_admin_app() -> FastAPI:
     )
 
     @app.get("/api/admin/overview")
-    def get_overview() -> dict[str, Any]:
-        sb = _get_supabase()
-        docs = (
-            sb.table("vbpl_documents")
-            .select("vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc,scope_status")
-            .execute()
-            .data
-            or []
+    def get_overview(store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        docs = store.list_documents_raw(
+            "vbpl_id,so_ky_hieu,title,doc_type,issuing_agency,tinh_trang_hieu_luc,scope_status"
         )
-        ft_ids = {
-            str(r["vbpl_id"])
-            for r in (sb.table("vbpl_document_fulltexts").select("vbpl_id").execute().data or [])
-            if r.get("vbpl_id") is not None
-        }
+        ft_ids = store.list_fulltext_ids()
         by_type: dict[str, int] = {}
         active = 0
         expired = 0
@@ -589,14 +587,14 @@ def create_admin_app() -> FastAPI:
         employees_count = 0
         employees_active = 0
         try:
-            p_rows = sb.table("internal_policies").select("status,scope_status").execute().data or []
+            p_rows = store.list_policies_raw()
             active_p = [r for r in p_rows if str(r.get("scope_status") or "in_scope") != "removed"]
             policies_count = len(active_p)
             policies_approved = sum(1 for r in active_p if str(r.get("status") or "").lower() == "approved")
         except Exception:
             pass
         try:
-            e_rows = sb.table("admin_employees").select("is_active").execute().data or []
+            e_rows = store.list_employees_raw()
             employees_count = len(e_rows)
             employees_active = sum(1 for r in e_rows if bool(r.get("is_active", True)))
         except Exception:
@@ -687,33 +685,26 @@ def create_admin_app() -> FastAPI:
         }
 
     @app.get("/api/admin/documents/{doc_id}", dependencies=[Depends(require_admin_token)])
-    def get_document(doc_id: str) -> dict[str, Any]:
-        sb = _get_supabase()
-        rows = sb.table("vbpl_documents").select("*").eq("vbpl_id", doc_id).limit(1).execute().data or []
-        if not rows:
+    def get_document(doc_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        doc_row = store.get_document_raw(doc_id)
+        if not doc_row:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
-        ft_rows = (
-            sb.table("vbpl_document_fulltexts")
-            .select("normalized_text,normalized_sha256,updated_at")
-            .eq("vbpl_id", doc_id)
-            .limit(1)
-            .execute()
-            .data
-            or []
-        )
-        out = map_document_row(rows[0])
-        out["content"] = ft_rows[0].get("normalized_text") if ft_rows else ""
-        out["contentSha256"] = ft_rows[0].get("normalized_sha256") if ft_rows else None
+        ft_row = store.get_fulltext_raw(doc_id)
+        out = map_document_row(doc_row)
+        out["content"] = ft_row.get("normalized_text") if ft_row else ""
+        out["contentSha256"] = ft_row.get("normalized_sha256") if ft_row else None
         return out
 
     @app.put("/api/admin/documents/{doc_id}/content", dependencies=[Depends(require_admin_token)])
-    def update_document_content(doc_id: str, payload: ContentUpdate) -> dict[str, Any]:
+    def update_document_content(
+        doc_id: str,
+        payload: ContentUpdate,
+        store: AdminStore = Depends(get_store),
+    ) -> dict[str, Any]:
         """Sanitize edited HTML, record a new version snapshot, update fulltext, sync Neo4j, enqueue reindex, bump kb_version."""
-        sb = _get_supabase()
-        docs = sb.table("vbpl_documents").select("*").eq("vbpl_id", doc_id).limit(1).execute().data or []
-        if not docs:
+        doc = store.get_document_raw(doc_id)
+        if not doc:
             raise HTTPException(status_code=404, detail=f"Document {doc_id} not found")
-        doc = docs[0]
         clean = sanitize_html(payload.content)
         plain = html_to_plain_text(clean)
         sha = hashlib.sha256(plain.encode("utf-8")).hexdigest()
@@ -731,8 +722,7 @@ def create_admin_app() -> FastAPI:
         )
         version_row = None
         try:
-            version_row = _insert_edit_version_row(
-                sb,
+            version_row = store.insert_edit_version(
                 doc_id=doc_id,
                 content_html=clean,
                 content_text=plain,
@@ -742,9 +732,7 @@ def create_admin_app() -> FastAPI:
             )
         except Exception:
             version_row = None
-        sb.table("vbpl_document_fulltexts").update(
-            {"normalized_text": plain, "normalized_sha256": sha}
-        ).eq("vbpl_id", doc_id).execute()
+        store.update_fulltext(doc_id, plain, sha)
         neo = _sync_neo4j_node(doc_id, doc, delete=False)
         sig = bump_kb_version(doc_id)
         try:
@@ -766,17 +754,8 @@ def create_admin_app() -> FastAPI:
         }
 
     @app.get("/api/admin/documents/{doc_id}/versions")
-    def list_document_versions(doc_id: str) -> dict[str, Any]:
-        sb = _get_supabase()
-        rows = (
-            sb.table("vbpl_document_edit_versions")
-            .select("id,vbpl_id,version_number,content_sha256,summary,edited_by,created_at")
-            .eq("vbpl_id", doc_id)
-            .order("version_number", desc=True)
-            .execute()
-            .data
-            or []
-        )
+    def list_document_versions(doc_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        rows = store.list_edit_versions(doc_id)
         return {"items": rows, "total": len(rows)}
 
     @app.get("/api/admin/documents/{doc_id}/graph")
@@ -910,9 +889,9 @@ def create_admin_app() -> FastAPI:
         category: str = "",
         status: str = "",
         include_deleted: bool = False,
+        store: AdminStore = Depends(get_store),
     ) -> dict[str, Any]:
-        sb = _get_supabase()
-        rows = sb.table("internal_policies").select("*").order("code").execute().data or []
+        rows = store.list_policies_raw()
         qf = fold_vi(q).strip()
         cf = category.strip().lower()
         sf = status.strip().lower()
@@ -931,17 +910,14 @@ def create_admin_app() -> FastAPI:
         return {"items": items, "total": len(items)}
 
     @app.get("/api/admin/policies/{policy_id}")
-    def get_policy(policy_id: str) -> dict[str, Any]:
-        sb = _get_supabase()
-        col = "id" if policy_id.isdigit() else "code"
-        rows = sb.table("internal_policies").select("*").eq(col, int(policy_id) if col == "id" else policy_id).limit(1).execute().data or []
-        if not rows:
+    def get_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        row = store.get_policy_raw(policy_id)
+        if not row:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return map_policy_row(rows[0])
+        return map_policy_row(row)
 
     @app.post("/api/admin/policies", dependencies=[Depends(require_admin_token)])
-    def create_policy(payload: PolicyCreate) -> dict[str, Any]:
-        sb = _get_supabase()
+    def create_policy(payload: PolicyCreate, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         clean = sanitize_html(payload.content)
         plain = html_to_plain_text(clean)
         sha = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else None
@@ -958,14 +934,14 @@ def create_admin_app() -> FastAPI:
             "content_sha256": sha,
             "scope_status": "in_scope",
         }
-        res = sb.table("internal_policies").insert(row).execute()
-        return {"policy": map_policy_row(res.data[0] if res.data else row)}
+        return {"policy": map_policy_row(store.insert_policy(row))}
 
     @app.patch("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
-    def update_policy(policy_id: str, payload: PolicyUpdate) -> dict[str, Any]:
-        sb = _get_supabase()
-        col = "id" if policy_id.isdigit() else "code"
-        key_val: Any = int(policy_id) if col == "id" else policy_id
+    def update_policy(
+        policy_id: str,
+        payload: PolicyUpdate,
+        store: AdminStore = Depends(get_store),
+    ) -> dict[str, Any]:
         updates: dict[str, Any] = {}
         if payload.title is not None:
             updates["title"] = payload.title.strip()
@@ -987,31 +963,25 @@ def create_admin_app() -> FastAPI:
             updates["content_sha256"] = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else None
         if not updates:
             raise HTTPException(status_code=400, detail="No valid fields to update")
-        res = sb.table("internal_policies").update(updates).eq(col, key_val).execute()
-        if not res.data:
+        updated = store.update_policy(policy_id, updates)
+        if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"policy": map_policy_row(res.data[0])}
+        return {"policy": map_policy_row(updated)}
 
     @app.delete("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin_token)])
-    def delete_policy(policy_id: str) -> dict[str, Any]:
+    def delete_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         """Soft-delete policy by setting scope_status='removed'."""
-        sb = _get_supabase()
-        col = "id" if policy_id.isdigit() else "code"
-        key_val: Any = int(policy_id) if col == "id" else policy_id
-        res = sb.table("internal_policies").update({"scope_status": "removed"}).eq(col, key_val).execute()
-        if not res.data:
+        updated = store.update_policy(policy_id, {"scope_status": "removed"})
+        if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(res.data[0])}
+        return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(updated)}
 
     @app.post("/api/admin/policies/{policy_id}/restore", dependencies=[Depends(require_admin_token)])
-    def restore_policy(policy_id: str) -> dict[str, Any]:
-        sb = _get_supabase()
-        col = "id" if policy_id.isdigit() else "code"
-        key_val: Any = int(policy_id) if col == "id" else policy_id
-        res = sb.table("internal_policies").update({"scope_status": "in_scope"}).eq(col, key_val).execute()
-        if not res.data:
+    def restore_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        updated = store.update_policy(policy_id, {"scope_status": "in_scope"})
+        if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"restored": policy_id, "policy": map_policy_row(res.data[0])}
+        return {"restored": policy_id, "policy": map_policy_row(updated)}
 
     # ------------------------------------------------------------------
     # Admin Employees (public.admin_employees — no passwords stored)
@@ -1022,9 +992,9 @@ def create_admin_app() -> FastAPI:
         department: str = "",
         role: str = "",
         include_inactive: bool = True,
+        store: AdminStore = Depends(get_store),
     ) -> dict[str, Any]:
-        sb = _get_supabase()
-        rows = sb.table("admin_employees").select("*").order("code").execute().data or []
+        rows = store.list_employees_raw()
         qf = fold_vi(q).strip()
         df = department.strip().lower()
         rf = role.strip().lower()
@@ -1042,8 +1012,7 @@ def create_admin_app() -> FastAPI:
         return {"items": items, "total": len(items)}
 
     @app.post("/api/admin/employees", dependencies=[Depends(require_admin_token)])
-    def create_employee(payload: EmployeeCreate) -> dict[str, Any]:
-        sb = _get_supabase()
+    def create_employee(payload: EmployeeCreate, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         row = {
             "code": payload.empCode.strip(),
             "full_name": payload.name.strip(),
@@ -1053,14 +1022,14 @@ def create_admin_app() -> FastAPI:
             "department": payload.department.strip(),
             "is_active": payload.status.strip().lower() == "active",
         }
-        res = sb.table("admin_employees").insert(row).execute()
-        return {"employee": map_employee_row(res.data[0] if res.data else row)}
+        return {"employee": map_employee_row(store.insert_employee(row))}
 
     @app.patch("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
-    def update_employee(emp_id: str, payload: EmployeeUpdate) -> dict[str, Any]:
-        sb = _get_supabase()
-        col = "id" if emp_id.isdigit() else "code"
-        key_val: Any = int(emp_id) if col == "id" else emp_id
+    def update_employee(
+        emp_id: str,
+        payload: EmployeeUpdate,
+        store: AdminStore = Depends(get_store),
+    ) -> dict[str, Any]:
         updates: dict[str, Any] = {}
         if payload.name is not None:
             updates["full_name"] = payload.name.strip()
@@ -1076,21 +1045,18 @@ def create_admin_app() -> FastAPI:
             updates["is_active"] = payload.status.strip().lower() == "active"
         if not updates:
             raise HTTPException(status_code=400, detail="No valid fields to update")
-        res = sb.table("admin_employees").update(updates).eq(col, key_val).execute()
-        if not res.data:
+        updated = store.update_employee(emp_id, updates)
+        if not updated:
             raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
-        return {"employee": map_employee_row(res.data[0])}
+        return {"employee": map_employee_row(updated)}
 
     @app.delete("/api/admin/employees/{emp_id}", dependencies=[Depends(require_admin_token)])
-    def deactivate_employee(emp_id: str) -> dict[str, Any]:
+    def deactivate_employee(emp_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         """Soft-deactivate employee (is_active=false); never hard-delete."""
-        sb = _get_supabase()
-        col = "id" if emp_id.isdigit() else "code"
-        key_val: Any = int(emp_id) if col == "id" else emp_id
-        res = sb.table("admin_employees").update({"is_active": False}).eq(col, key_val).execute()
-        if not res.data:
+        updated = store.update_employee(emp_id, {"is_active": False})
+        if not updated:
             raise HTTPException(status_code=404, detail=f"Employee {emp_id} not found")
-        return {"deactivated": emp_id, "employee": map_employee_row(res.data[0])}
+        return {"deactivated": emp_id, "employee": map_employee_row(updated)}
 
     return app
 
