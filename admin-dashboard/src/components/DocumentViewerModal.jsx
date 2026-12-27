@@ -17,12 +17,14 @@ import {
 import Modal from './Modal';
 import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
-import { fetchDocument, updateDocumentContent } from '../services/adminApi';
+import { fetchDocument, fetchDocumentGraph, updateDocumentContent } from '../services/adminApi';
 
 export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify }) {
   const [detail, setDetail] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+
+  const [graphState, setGraphState] = useState({ loading: false, error: null, hasRelations: null });
 
   const [mode, setMode] = useState('view');
   const [summary, setSummary] = useState('');
@@ -31,10 +33,25 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
   const [fontSize, setFontSize] = useState('14px');
   const editorRef = useRef(null);
 
+  const loadGraphMeta = (docId, isCancelled = () => false) => {
+    setGraphState({ loading: true, error: null, hasRelations: null });
+    fetchDocumentGraph(docId)
+      .then((res) => {
+        if (isCancelled()) return;
+        const has = Boolean(res?.available && (res.edges || []).length > 0);
+        setGraphState({ loading: false, error: null, hasRelations: has });
+      })
+      .catch((err) => {
+        if (isCancelled()) return;
+        setGraphState({ loading: false, error: err.message || 'Lỗi tải quan hệ', hasRelations: null });
+      });
+  };
+
   useEffect(() => {
     if (!open || !doc?.id) {
       setDetail(null);
       setError(null);
+      setGraphState({ loading: false, error: null, hasRelations: null });
       setMode('view');
       setDirty(false);
       setSummary('');
@@ -55,6 +72,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
       .finally(() => {
         if (!cancelled) setLoading(false);
       });
+    loadGraphMeta(doc.id, () => cancelled);
     return () => {
       cancelled = true;
     };
@@ -105,7 +123,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
     }
   };
 
-  const d = detail || doc || {};
+  const d = { ...(doc || {}), ...(detail || {}) };
 
   return (
     <Modal
@@ -145,7 +163,17 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               <Eye className="h-3.5 w-3.5" />
               Xem
             </button>
-            {(d.relationCount || 0) > 0 ? (
+            {graphState.loading ? (
+              <span className="px-2 py-1 text-[11px] text-slate-400">Đang tải quan hệ...</span>
+            ) : graphState.error ? (
+              <button
+                type="button"
+                onClick={() => doc?.id && loadGraphMeta(doc.id)}
+                className="rounded-md px-2 py-1 text-[11px] font-medium text-rose-700 hover:bg-rose-50"
+              >
+                Thử lại quan hệ
+              </button>
+            ) : (graphState.hasRelations === true || (graphState.hasRelations === null && (d.relationCount || 0) > 0)) ? (
               <button
                 type="button"
                 onClick={() => {
