@@ -697,30 +697,43 @@ def reply_with_ack(
                         flush=True,
                     )
                     res_gate = res.get("gate_decision") if isinstance(res.get("gate_decision"), dict) else res
-                    if policy_route == "hybrid" and (res_gate.get("abstained") or n_rows == 0):
-                        pol_sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
-                        pol_secs = load_policy_sections(sb=pol_sb)
-                        pol_hits = search_policy_sections(q_search, pol_secs, limit=12)
+                    legal_pack = list(res.get("pack12") or res.get("top5") or [])
+                    if policy_route == "hybrid" and not exact_pairs:
+                        try:
+                            pol_sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
+                            pol_secs = load_policy_sections(sb=pol_sb)
+                            pol_hits = search_policy_sections(q_search, pol_secs, limit=12)
+                        except Exception:
+                            pol_hits = []
                         if pol_hits:
                             pol_ranked = rerank_vbpl_rows(pol_hits, q_search)
-                            pol_dec = assess_hybrid_evidence(q_search, pol_ranked, corpus_as_of="2026-12-13")
-                            if not pol_dec.get("abstained"):
-                                res = {
-                                    "query": q_search,
-                                    "top5": pol_ranked[:5],
-                                    "pack12": pol_ranked[:12],
-                                    "gate_decision": {
-                                        "abstained": False,
-                                        "confidence": pol_dec.get("confidence"),
-                                        "reason": pol_dec.get("reason"),
-                                    },
-                                }
-                                pre_top_pack = pol_ranked[:5]
-                                policy_route = "internal_policy"
-                                print(
-                                    f"[SlackBot] hybrid_policy_fallback hits={[h.get('so_ky_hieu') for h in pol_ranked[:3]]}",
-                                    flush=True,
-                                )
+                            best_pol = float((pol_ranked[0].get("rerank_score") if pol_ranked else None) or -999.0)
+                            best_leg = float((legal_pack[0].get("rerank_score") if legal_pack else None) or -999.0)
+                            legal_abstained = bool(res_gate.get("abstained")) or n_rows == 0
+                            winner = "internal_policy" if (legal_abstained or best_pol > best_leg) else "legal"
+                            print(
+                                f"[SlackBot] hybrid_compare legal_best={best_leg:.3f} pol_best={best_pol:.3f} winner={winner}",
+                                flush=True,
+                            )
+                            if winner == "internal_policy":
+                                pol_dec = assess_hybrid_evidence(q_search, pol_ranked, corpus_as_of="2026-12-13")
+                                if not pol_dec.get("abstained"):
+                                    res = {
+                                        "query": q_search,
+                                        "top5": pol_ranked[:5],
+                                        "pack12": pol_ranked[:12],
+                                        "gate_decision": {
+                                            "abstained": False,
+                                            "confidence": pol_dec.get("confidence"),
+                                            "reason": pol_dec.get("reason"),
+                                        },
+                                    }
+                                    pre_top_pack = pol_ranked[:5]
+                                    policy_route = "internal_policy"
+                                    print(
+                                        f"[SlackBot] hybrid_policy_win hits={[h.get('so_ky_hieu') for h in pol_ranked[:3]]}",
+                                        flush=True,
+                                    )
                 last_err = None
                 break
             except Exception as exc:
