@@ -216,7 +216,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           </div>
         </div>
 
-        {d.title && <h4 className="text-sm font-semibold text-slate-900">{d.title}</h4>}
+        {d.title && <h4 className="text-lg font-semibold leading-snug text-slate-900">{d.title}</h4>}
 
         {mode === 'edit' && (
           <div className="flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">
@@ -297,7 +297,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           )}
 
           {!loading && !error && mode === 'view' && detail?.content && (
-            <pre className="whitespace-pre-wrap break-words font-sans text-xs leading-relaxed text-slate-800">
+            <pre className="whitespace-pre-wrap break-words font-sans text-[17px] leading-relaxed text-slate-800">
               {detail.content}
             </pre>
           )}
@@ -309,7 +309,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               suppressContentEditableWarning
               onInput={() => setDirty(true)}
               style={{ fontSize }}
-              className="min-h-[260px] rounded bg-white p-3 leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-300"
+              className="min-h-[260px] rounded bg-white p-3 text-[17px] leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-300"
             />
           )}
         </div>

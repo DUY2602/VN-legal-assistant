@@ -750,7 +750,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         rows={12}
                         value={form.content_text ?? ''}
                         onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-[15px] leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
                       />
                       <div className="flex flex-col rounded-lg border border-indigo-200 bg-slate-50/70 p-3">
                         <p className="mb-1.5 text-[11px] font-medium text-indigo-700">
@@ -761,11 +761,11 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                           const pSafe = sanitizePolicyHtml(pRaw);
                           return pSafe ? (
                             <div
-                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-xs leading-relaxed text-slate-800 [&_h1]:text-sm [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-xs [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-[17px] leading-relaxed text-slate-800 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:text-lg [&_h2]:font-semibold [&_h3]:text-base [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
                               dangerouslySetInnerHTML={{ __html: pSafe }}
                             />
                           ) : (
-                            <div className="max-h-[320px] flex-1 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-slate-800">
+                            <div className="max-h-[320px] flex-1 overflow-y-auto whitespace-pre-wrap break-words text-[17px] leading-relaxed text-slate-800">
                               {pRaw || '(Nội dung trống)'}
                             </div>
                           );
@@ -881,7 +881,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                             <span className="rounded bg-rose-100 px-1.5 py-0.5 text-rose-800">Xóa</span>
                           </div>
                         </div>
-                        <div className="max-h-48 space-y-0.5 overflow-y-auto font-mono text-[11px] leading-relaxed">
+                        <div className="max-h-56 space-y-1 overflow-y-auto font-mono text-[15px] leading-relaxed">
                           {ops.map((op, i) => {
                             const desc = describePolicyChange(op);
                             if (op.type === 'add') {
@@ -951,11 +951,11 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 const safeHtml = sanitizePolicyHtml(raw);
                 return safeHtml ? (
                   <div
-                    className="max-h-[52vh] overflow-y-auto space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800 [&_h1]:text-sm [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-xs [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                    className="max-h-[52vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[17px] leading-relaxed text-slate-800 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:text-lg [&_h2]:font-semibold [&_h3]:text-base [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
                     dangerouslySetInnerHTML={{ __html: safeHtml }}
                   />
                 ) : (
-                  <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800">
+                  <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-4 text-[17px] leading-relaxed text-slate-800">
                     {raw}
                   </div>
                 );
