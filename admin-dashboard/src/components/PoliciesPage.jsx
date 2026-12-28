@@ -1,7 +1,14 @@
 import { useState, useMemo, useEffect } from 'react';
 import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
-import { fetchPolicy, createPolicy, updatePolicy, deletePolicy } from '../services/adminApi';
+import {
+  fetchPolicy,
+  fetchPolicyVersions,
+  restorePolicyVersion,
+  createPolicy,
+  updatePolicy,
+  deletePolicy,
+} from '../services/adminApi';
 import { sanitizePolicyHtml } from '../utils/safePolicyHtml';
 
 const PAGE_SIZE = 15;
@@ -35,6 +42,12 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [detailLoading, setDetailLoading] = useState(false);
   const [detailError, setDetailError] = useState(null);
   const [detailLoaded, setDetailLoaded] = useState(false);
+  const [showHistory, setShowHistory] = useState(false);
+  const [versions, setVersions] = useState([]);
+  const [versionsLoading, setVersionsLoading] = useState(false);
+  const [versionsError, setVersionsError] = useState(null);
+  const [previewVersion, setPreviewVersion] = useState(null);
+  const [restoringVersion, setRestoringVersion] = useState(null);
 
   const categories = useMemo(
     () => Array.from(new Set(policies.map((p) => p.category))),
@@ -118,12 +131,63 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     setModalMode('delete');
   };
 
+  const loadHistory = async (item) => {
+    const key = item.code || item.id;
+    setVersionsLoading(true);
+    setVersionsError(null);
+    try {
+      const res = await fetchPolicyVersions(key);
+      setVersions(res?.items || []);
+    } catch (err) {
+      setVersionsError(err?.message || 'Không tải được lịch sử phiên bản.');
+    } finally {
+      setVersionsLoading(false);
+    }
+  };
+
+  const handleToggleHistory = () => {
+    if (!selected) return;
+    const next = !showHistory;
+    setShowHistory(next);
+    setPreviewVersion(null);
+    if (next) loadHistory(selected);
+  };
+
+  const handleRestoreVersion = async (ver) => {
+    if (!selected || !ver) return;
+    const ok = window.confirm(
+      `Khôi phục từ phiên bản v${ver.version_number} sẽ tạo một phiên bản mới và không xóa lịch sử. Tiếp tục?`
+    );
+    if (!ok) return;
+    setRestoringVersion(ver.version_id);
+    try {
+      const key = selected.code || selected.id;
+      const res = await restorePolicyVersion(key, ver.version_id);
+      const updated = res?.policy;
+      if (updated) {
+        setSelected((prev) => ({ ...prev, ...updated }));
+        setPolicies((prev) => prev.map((it) => (it.id === selected.id ? { ...it, ...updated } : it)));
+      }
+      setPreviewVersion(null);
+      await loadHistory(selected);
+      onNotify(`Đã khôi phục từ v${ver.version_number} thành phiên bản mới`);
+    } catch (err) {
+      onNotify(`Khôi phục thất bại: ${err.message}`, 'error');
+    } finally {
+      setRestoringVersion(null);
+    }
+  };
+
   const closeModal = () => {
     setModalMode(null);
     setSelected(null);
     setDetailLoading(false);
     setDetailError(null);
     setDetailLoaded(false);
+    setShowHistory(false);
+    setVersions([]);
+    setVersionsError(null);
+    setPreviewVersion(null);
   };
 
   const handleSubmit = async (e) => {
@@ -519,6 +583,89 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             </div>
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
+              {!readOnly && (
+                <div className="mb-2 flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={handleToggleHistory}
+                    className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50"
+                  >
+                    {showHistory ? 'Ẩn lịch sử phiên bản' : 'Lịch sử phiên bản'}
+                  </button>
+                </div>
+              )}
+              {!readOnly && showHistory && (
+                <div className="mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
+                  {versionsLoading ? (
+                    <p className="text-xs text-slate-500">Đang tải lịch sử phiên bản...</p>
+                  ) : versionsError ? (
+                    <div className="flex items-center justify-between gap-2 text-xs text-rose-700">
+                      <span>{versionsError}</span>
+                      <button
+                        type="button"
+                        onClick={() => loadHistory(selected)}
+                        className="rounded border border-rose-300 bg-white px-2 py-0.5 font-medium"
+                      >
+                        Thử lại
+                      </button>
+                    </div>
+                  ) : versions.length === 0 ? (
+                    <p className="text-xs text-slate-500">Chưa có lịch sử chỉnh sửa nào.</p>
+                  ) : (
+                    <ul className="max-h-40 space-y-1.5 overflow-y-auto text-xs">
+                      {versions.map((v) => (
+                        <li key={v.version_id} className="flex items-center justify-between gap-2 rounded border border-slate-200 bg-white px-2.5 py-1.5">
+                          <div className="min-w-0">
+                            <span className="font-semibold text-indigo-900 tabular-nums">v{v.version_number}</span>
+                            <span className="ml-2 text-slate-600">{v.edited_by_code || '—'}</span>
+                            <span className="ml-2 text-slate-400 tabular-nums">
+                              {v.created_at ? new Date(v.created_at).toLocaleString('vi-VN') : ''}
+                            </span>
+                          </div>
+                          <div className="flex shrink-0 items-center gap-1.5">
+                            <button
+                              type="button"
+                              onClick={() => setPreviewVersion(previewVersion?.version_id === v.version_id ? null : v)}
+                              className="rounded border border-slate-200 px-2 py-0.5 text-[11px] font-medium text-slate-700 hover:bg-slate-50"
+                            >
+                              {previewVersion?.version_id === v.version_id ? 'Đóng' : 'Xem'}
+                            </button>
+                            <button
+                              type="button"
+                              disabled={restoringVersion === v.version_id}
+                              onClick={() => handleRestoreVersion(v)}
+                              className="rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700 hover:bg-indigo-100 disabled:opacity-50"
+                            >
+                              Khôi phục
+                            </button>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {previewVersion && (() => {
+                    const pRaw = previewVersion.content_text || '';
+                    const pSafe = sanitizePolicyHtml(pRaw);
+                    return (
+                      <div className="rounded border border-indigo-200 bg-white p-2.5">
+                        <p className="mb-1 text-[11px] font-semibold text-indigo-900">
+                          Xem trước phiên bản v{previewVersion.version_number}
+                        </p>
+                        {pSafe ? (
+                          <div
+                            className="max-h-40 overflow-y-auto text-xs leading-relaxed text-slate-800 [&_ul]:list-disc [&_ul]:pl-5"
+                            dangerouslySetInnerHTML={{ __html: pSafe }}
+                          />
+                        ) : (
+                          <div className="max-h-40 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-slate-800">
+                            {pRaw || '(Nội dung trống)'}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
+                </div>
+              )}
               {detailLoading ? (
                 <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
                   Đang tải nội dung chi tiết...
