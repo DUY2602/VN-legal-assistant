@@ -187,6 +187,14 @@ export function restorePolicy(id, opts) {
   return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}/restore`, { ...opts, method: 'POST' })
 }
 
+export function fetchPolicyVersions(id, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}/versions`, opts)
+}
+
+export function restorePolicyVersion(id, versionId, opts) {
+  return apiFetch(`/api/admin/policies/${encodeURIComponent(id)}/versions/${encodeURIComponent(versionId)}/restore`, { ...opts, method: 'POST' })
+}
+
 export function fetchEmployees({ q = '', department = '', role = '', include_inactive = true } = {}, opts) {
   const params = new URLSearchParams({
     q,

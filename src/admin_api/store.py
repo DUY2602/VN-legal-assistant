@@ -8,6 +8,7 @@ Centralizes all PostgREST table operations for:
 """
 from __future__ import annotations
 
+from datetime import datetime, timezone
 from typing import Any, Optional, Protocol
 
 
@@ -44,6 +45,16 @@ class AdminStore(Protocol):
     def get_policy_raw(self, policy_id: str) -> Optional[dict[str, Any]]: ...
     def insert_policy(self, row: dict[str, Any]) -> dict[str, Any]: ...
     def update_policy(self, policy_id: str, updates: dict[str, Any]) -> Optional[dict[str, Any]]: ...
+    def insert_policy_edit_version(
+        self,
+        policy_code: str,
+        title: str,
+        content_text: str,
+        sha256: str,
+        summary: str,
+        edited_by_code: str,
+    ) -> dict[str, Any]: ...
+    def list_policy_edit_versions(self, policy_code: str) -> list[dict[str, Any]]: ...
 
     # Admin employees
     def list_employees_raw(self) -> list[dict[str, Any]]: ...
@@ -175,6 +186,49 @@ class SupabaseAdminStore:
         res = self._sb.table("internal_policies").update(updates).eq(col, val).execute()
         return res.data[0] if res.data else None
 
+    def insert_policy_edit_version(
+        self,
+        policy_code: str,
+        title: str,
+        content_text: str,
+        sha256: str,
+        summary: str,
+        edited_by_code: str,
+    ) -> dict[str, Any]:
+        existing = (
+            self._sb.table("internal_policy_edit_versions")
+            .select("version_number")
+            .eq("policy_code", policy_code)
+            .order("version_number", desc=True)
+            .limit(1)
+            .execute()
+            .data
+            or []
+        )
+        next_ver = int(existing[0]["version_number"]) + 1 if existing else 1
+        row = {
+            "policy_code": policy_code,
+            "version_number": next_ver,
+            "title": title,
+            "content_text": content_text,
+            "content_sha256": sha256,
+            "summary": summary,
+            "edited_by_code": edited_by_code,
+        }
+        res = self._sb.table("internal_policy_edit_versions").insert(row).execute()
+        return res.data[0] if res.data else row
+
+    def list_policy_edit_versions(self, policy_code: str) -> list[dict[str, Any]]:
+        return (
+            self._sb.table("internal_policy_edit_versions")
+            .select("version_id,policy_code,version_number,title,content_text,content_sha256,summary,edited_by_code,created_at")
+            .eq("policy_code", policy_code)
+            .order("version_number", desc=True)
+            .execute()
+            .data
+            or []
+        )
+
     # -- Admin employees --
     def list_employees_raw(self) -> list[dict[str, Any]]:
         return self._sb.table("admin_employees").select("*").order("code").execute().data or []
@@ -281,6 +335,7 @@ class InMemoryAdminStore:
         self.documents: list[dict[str, Any]] = [dict(r) for r in (documents or [])]
         self.fulltexts: list[dict[str, Any]] = [dict(r) for r in (fulltexts or [])]
         self.edit_versions: list[dict[str, Any]] = [dict(r) for r in (edit_versions or [])]
+        self.policy_edit_versions: list[dict[str, Any]] = []
         self.policies: list[dict[str, Any]] = [dict(r) for r in (policies or [])]
         self.employees: list[dict[str, Any]] = [dict(r) for r in (employees or [])]
         self.user_accounts: list[dict[str, Any]] = []
@@ -366,6 +421,36 @@ class InMemoryAdminStore:
                 r.update(updates)
                 return dict(r)
         return None
+
+    def insert_policy_edit_version(
+        self,
+        policy_code: str,
+        title: str,
+        content_text: str,
+        sha256: str,
+        summary: str,
+        edited_by_code: str,
+    ) -> dict[str, Any]:
+        vers = [int(r.get("version_number", 0)) for r in self.policy_edit_versions if str(r.get("policy_code")) == str(policy_code)]
+        next_ver = (max(vers) + 1) if vers else 1
+        rec = {
+            "version_id": f"pv-{policy_code}-{next_ver}",
+            "policy_code": policy_code,
+            "version_number": next_ver,
+            "title": title,
+            "content_text": content_text,
+            "content_sha256": sha256,
+            "summary": summary,
+            "edited_by_code": edited_by_code,
+            "created_at": datetime.now(timezone.utc).isoformat(),
+        }
+        self.policy_edit_versions.append(rec)
+        return dict(rec)
+
+    def list_policy_edit_versions(self, policy_code: str) -> list[dict[str, Any]]:
+        rows = [dict(r) for r in self.policy_edit_versions if str(r.get("policy_code")) == str(policy_code)]
+        rows.sort(key=lambda r: int(r.get("version_number", 0)), reverse=True)
+        return rows
 
     def list_employees_raw(self) -> list[dict[str, Any]]:
         return sorted([dict(r) for r in self.employees], key=lambda r: str(r.get("code") or ""))

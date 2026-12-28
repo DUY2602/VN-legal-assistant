@@ -945,10 +945,11 @@ def create_admin_app() -> FastAPI:
         }
         return {"policy": map_policy_row(store.insert_policy(row))}
 
-    @app.patch("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin)])
+    @app.patch("/api/admin/policies/{policy_id}")
     def update_policy(
         policy_id: str,
         payload: PolicyUpdate,
+        actor: dict[str, Any] = Depends(require_admin),
         store: AdminStore = Depends(get_store),
     ) -> dict[str, Any]:
         updates: dict[str, Any] = {}
@@ -964,18 +965,84 @@ def create_admin_app() -> FastAPI:
             updates["effective_date"] = payload.effectiveDate or None
         if payload.status is not None and payload.status in ("Draft", "In Review", "Approved", "Archived"):
             updates["status"] = payload.status
+        plain_for_ver: Optional[str] = None
+        sha_for_ver = ""
         if payload.content is not None:
             clean = sanitize_html(payload.content)
             plain = html_to_plain_text(clean)
             updates["content_html"] = clean
             updates["content_text"] = plain
-            updates["content_sha256"] = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else None
+            sha_for_ver = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else ""
+            updates["content_sha256"] = sha_for_ver or None
+            plain_for_ver = plain
         if not updates:
             raise HTTPException(status_code=400, detail="No valid fields to update")
         updated = store.update_policy(policy_id, updates)
         if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"policy": map_policy_row(updated)}
+        editor_code = str(actor.get("employee_code") or actor.get("code") or "").strip()
+        version_row = None
+        if plain_for_ver is not None and editor_code:
+            try:
+                version_row = store.insert_policy_edit_version(
+                    policy_code=str(updated.get("code") or policy_id),
+                    title=str(updated.get("title") or policy_id),
+                    content_text=plain_for_ver,
+                    sha256=sha_for_ver,
+                    summary="Chỉnh sửa nội dung",
+                    edited_by_code=editor_code,
+                )
+            except Exception:
+                pass
+        sig = bump_kb_version(str(updated.get("code") or policy_id))
+        return {"policy": map_policy_row(updated), "version": version_row, "cache_invalidation": sig}
+
+    @app.get("/api/admin/policies/{policy_id}/versions", dependencies=[Depends(require_admin)])
+    def list_policy_versions(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        row = store.get_policy_raw(policy_id)
+        if not row:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        code = str(row.get("code") or policy_id)
+        rows = store.list_policy_edit_versions(code)
+        return {"items": rows, "total": len(rows)}
+
+    @app.post("/api/admin/policies/{policy_id}/versions/{version_id}/restore")
+    def restore_policy_version(
+        policy_id: str,
+        version_id: str,
+        actor: dict[str, Any] = Depends(require_admin),
+        store: AdminStore = Depends(get_store),
+    ) -> dict[str, Any]:
+        row = store.get_policy_raw(policy_id)
+        if not row:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        code = str(row.get("code") or policy_id)
+        versions = store.list_policy_edit_versions(code)
+        target = next((v for v in versions if str(v.get("version_id")) == str(version_id)), None)
+        if not target:
+            raise HTTPException(status_code=404, detail=f"Version {version_id} not found")
+        plain = str(target.get("content_text") or "")
+        clean = sanitize_html(plain)
+        sha = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else ""
+        updated = store.update_policy(code, {
+            "title": str(target.get("title") or row.get("title") or code),
+            "content_html": clean,
+            "content_text": plain,
+            "content_sha256": sha or None,
+        })
+        editor_code = str(actor.get("employee_code") or actor.get("code") or "").strip()
+        new_ver = None
+        if editor_code:
+            new_ver = store.insert_policy_edit_version(
+                policy_code=code,
+                title=str((updated or row).get("title") or code),
+                content_text=plain,
+                sha256=sha,
+                summary=f"Khôi phục từ phiên bản v{target.get('version_number')}",
+                edited_by_code=editor_code,
+            )
+        sig = bump_kb_version(code)
+        return {"policy": map_policy_row(updated or row), "version": new_ver, "cache_invalidation": sig}
 
     @app.delete("/api/admin/policies/{policy_id}", dependencies=[Depends(require_admin)])
     def delete_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
@@ -983,14 +1050,16 @@ def create_admin_app() -> FastAPI:
         updated = store.update_policy(policy_id, {"scope_status": "removed"})
         if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(updated)}
+        sig = bump_kb_version(str(updated.get("code") or policy_id))
+        return {"deleted": policy_id, "recoverable": True, "policy": map_policy_row(updated), "cache_invalidation": sig}
 
     @app.post("/api/admin/policies/{policy_id}/restore", dependencies=[Depends(require_admin)])
     def restore_policy(policy_id: str, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         updated = store.update_policy(policy_id, {"scope_status": "in_scope"})
         if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        return {"restored": policy_id, "policy": map_policy_row(updated)}
+        sig = bump_kb_version(str(updated.get("code") or policy_id))
+        return {"restored": policy_id, "policy": map_policy_row(updated), "cache_invalidation": sig}
 
     # ------------------------------------------------------------------
     # Admin Employees (public.admin_employees — no passwords stored)
