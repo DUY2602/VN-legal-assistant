@@ -17,6 +17,7 @@ import {
 import Modal from './Modal';
 import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
+import { useSlidingPill } from './useSlidingPill';
 import { fetchDocument, fetchDocumentGraph, updateDocumentContent } from '../services/adminApi';
 
 export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify, onSelectDoc }) {
@@ -32,6 +33,8 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
   const [dirty, setDirty] = useState(false);
   const [fontSize, setFontSize] = useState('14px');
   const editorRef = useRef(null);
+  const tabBarRef = useRef(null);
+  const pillStyle = useSlidingPill(tabBarRef, mode);
 
   const loadGraphMeta = (docId, isCancelled = () => false) => {
     setGraphState({ loading: true, error: null, hasRelations: null });
@@ -157,56 +160,64 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
             {d.agency && <span className="text-slate-500">· {d.agency}</span>}
           </div>
 
-          <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
+          <div ref={tabBarRef} className="relative inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-md bg-white shadow-xs transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
+              style={pillStyle}
+            />
             <button
               type="button"
+              data-tab-key="view"
               onClick={() => {
                 if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển về chế độ Xem?')) return;
                 setDirty(false);
                 setMode('view');
               }}
-              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
-                mode === 'view' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+              className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
+                mode === 'view' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <Eye className="h-3.5 w-3.5" />
               Xem
             </button>
             {graphState.loading ? (
-              <span className="px-2 py-1 text-[11px] text-slate-400">Đang tải quan hệ...</span>
+              <span className="relative z-10 px-2 py-1 text-[11px] text-slate-400">Đang tải quan hệ...</span>
             ) : graphState.error ? (
               <button
                 type="button"
                 onClick={() => doc?.id && loadGraphMeta(doc.id)}
-                className="rounded-md px-2 py-1 text-[11px] font-medium text-rose-700 hover:bg-rose-50"
+                className="relative z-10 rounded-md px-2 py-1 text-[11px] font-medium text-rose-700 hover:bg-rose-50"
               >
                 Thử lại quan hệ
               </button>
             ) : (graphState.hasRelations === true || (graphState.hasRelations === null && (d.relationCount || 0) > 0)) ? (
               <button
                 type="button"
+                data-tab-key="graph"
                 onClick={() => {
                   if (dirty && !window.confirm('Nội dung chưa lưu. Chuyển sang Xem quan hệ?')) return;
                   setDirty(false);
                   setMode('graph');
                 }}
-                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium ${
-                  mode === 'graph' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
+                  mode === 'graph' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <GitFork className="h-3.5 w-3.5" />
                 Xem quan hệ
               </button>
             ) : (
-              <span className="px-2 py-1 text-[11px] text-slate-400">Chưa có quan hệ</span>
+              <span className="relative z-10 px-2 py-1 text-[11px] text-slate-400">Chưa có quan hệ</span>
             )}
             {!readOnly && (
               <button
                 type="button"
+                data-tab-key="edit"
                 onClick={() => setMode('edit')}
                 disabled={loading || Boolean(error)}
-                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium disabled:opacity-40 ${
-                  mode === 'edit' ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600'
+                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none disabled:opacity-40 ${
+                  mode === 'edit' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <Pencil className="h-3.5 w-3.5" />

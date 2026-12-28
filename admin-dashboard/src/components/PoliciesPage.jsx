@@ -11,6 +11,7 @@ import {
 } from '../services/adminApi';
 import { sanitizePolicyHtml } from '../utils/safePolicyHtml';
 import { describePolicyChange, diffPolicyLines } from '../utils/policyDiff';
+import { useSlidingPill } from './useSlidingPill';
 
 const PAGE_SIZE = 15;
 
@@ -53,6 +54,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [confirmRestoreVer, setConfirmRestoreVer] = useState(null);
   const [anchorId, setAnchorId] = useState(null);
   const cardRefs = useRef(new Map());
+  const detailTabBarRef = useRef(null);
+  const detailPillStyle = useSlidingPill(detailTabBarRef, detailTab);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -622,16 +625,22 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   v{selected.version}
                 </span>
               </div>
-              <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
+              <div ref={detailTabBarRef} className="relative inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-md bg-white shadow-xs transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
+                  style={detailPillStyle}
+                />
                 <button
                   type="button"
+                  data-tab-key="view"
                   onClick={() => {
                     setDetailTab('view');
                     setShowHistory(false);
                   }}
-                  className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
+                  className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                     detailTab === 'view'
-                      ? 'bg-white text-indigo-900 shadow-xs'
+                      ? 'text-indigo-900'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
@@ -642,10 +651,11 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   <>
                     <button
                       type="button"
+                      data-tab-key="history"
                       onClick={handleToggleHistory}
-                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
+                      className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'history'
-                          ? 'bg-white text-indigo-900 shadow-xs'
+                          ? 'text-indigo-900'
                           : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
@@ -654,6 +664,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     </button>
                     <button
                       type="button"
+                      data-tab-key="edit"
                       onClick={() => {
                         setForm({
                           ...EMPTY_FORM,
@@ -664,9 +675,9 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         setShowHistory(false);
                         loadPolicyDetail(selected, true);
                       }}
-                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
+                      className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'edit'
-                          ? 'bg-white text-indigo-900 shadow-xs'
+                          ? 'text-indigo-900'
                           : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
