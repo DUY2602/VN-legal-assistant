@@ -38,6 +38,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [page, setPage] = useState(1);
 
   const [modalMode, setModalMode] = useState(null);
+  const [detailTab, setDetailTab] = useState('view');
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
   const [detailLoading, setDetailLoading] = useState(false);
@@ -131,19 +132,22 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   };
 
   const openEdit = (item) => {
+    setAnchorId(item.id);
     setSelected(item);
     setForm({
       ...EMPTY_FORM,
       ...item,
       content_text: item.contentText ?? item.content_text ?? item.content ?? '',
     });
-    setModalMode('edit');
+    setDetailTab('edit');
+    setModalMode('view');
     loadPolicyDetail(item, true);
   };
 
   const openView = (item) => {
     setAnchorId(item.id);
     setSelected(item);
+    setDetailTab('view');
     setModalMode('view');
     loadPolicyDetail(item, false);
   };
@@ -169,10 +173,10 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
 
   const handleToggleHistory = () => {
     if (!selected) return;
-    const next = !showHistory;
-    setShowHistory(next);
+    setDetailTab('history');
+    setShowHistory(true);
     setPreviewVersion(null);
-    if (next) loadHistory(selected);
+    loadHistory(selected);
   };
 
   const handleRestoreVersion = async (ver) => {
@@ -200,6 +204,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const closeModal = () => {
     const prevAnchor = selected?.id || anchorId;
     setModalMode(null);
+    setDetailTab('view');
     setSelected(null);
     setDetailLoading(false);
     setDetailError(null);
@@ -222,7 +227,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.code.trim() || !form.title.trim()) return;
-    if (modalMode === 'edit' && !detailLoaded) {
+    const isEdit = modalMode === 'edit' || (modalMode === 'view' && detailTab === 'edit');
+    if (isEdit && !detailLoaded) {
       onNotify('Chưa tải xong nội dung đầy đủ, vui lòng thử lại trước khi lưu.', 'error');
       return;
     }
@@ -239,15 +245,17 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
         const created = res?.policy || { ...payload, id: form.code };
         setPolicies((prev) => [created, ...prev]);
         onNotify(`Đã thêm chính sách ${created.code}`);
-      } else if (modalMode === 'edit' && selected) {
+        closeModal();
+      } else if (isEdit && selected) {
         const res = await updatePolicy(selected.code || selected.id, payload);
         const updated = res?.policy || { ...payload, id: selected.id };
         setPolicies((prev) =>
           prev.map((item) => (item.id === selected.id ? updated : item))
         );
+        setSelected((prev) => (prev ? { ...prev, ...updated } : prev));
+        setDetailTab('view');
         onNotify(`Đã cập nhật chính sách ${updated.code}`);
       }
-      closeModal();
     } catch (err) {
       onNotify(`Lưu chính sách thất bại: ${err.message}`, 'error');
     }
@@ -616,9 +624,12 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               <div className="flex items-center gap-1.5">
                 <button
                   type="button"
-                  onClick={() => setShowHistory(false)}
+                  onClick={() => {
+                    setDetailTab('view');
+                    setShowHistory(false);
+                  }}
                   className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
-                    !showHistory
+                    detailTab === 'view'
                       ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                       : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
                   }`}
@@ -631,7 +642,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       type="button"
                       onClick={handleToggleHistory}
                       className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
-                        showHistory
+                        detailTab === 'history'
                           ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                           : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
                       }`}
@@ -640,8 +651,21 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     </button>
                     <button
                       type="button"
-                      onClick={() => openEdit(selected)}
-                      className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                      onClick={() => {
+                        setForm({
+                          ...EMPTY_FORM,
+                          ...selected,
+                          content_text: selected.contentText ?? selected.content_text ?? selected.content ?? '',
+                        });
+                        setDetailTab('edit');
+                        setShowHistory(false);
+                        loadPolicyDetail(selected, true);
+                      }}
+                      className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                        detailTab === 'edit'
+                          ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
+                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                      }`}
                     >
                       Chỉnh sửa
                     </button>
@@ -650,6 +674,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               </div>
             </div>
 
+            {detailTab === 'view' && (
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
                 <p className="text-[11px] font-medium text-slate-500">Tên chính sách</p>
@@ -676,6 +701,75 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 <p className="mt-0.5 text-xs text-slate-800">{selected.jurisdiction}</p>
               </div>
             </div>
+            )}
+
+            {detailTab === 'edit' && !readOnly && (
+              <form onSubmit={handleSubmit} className="space-y-3">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Tên chính sách *</label>
+                    <input
+                      type="text"
+                      required
+                      value={form.title}
+                      onChange={(e) => setForm({ ...form, title: e.target.value })}
+                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-500 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Phiên bản</label>
+                    <input
+                      type="text"
+                      value={form.version}
+                      onChange={(e) => setForm({ ...form, version: e.target.value })}
+                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-500 focus:outline-none"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-700">Nội dung chính sách (văn bản thuần)</label>
+                  {detailLoading ? (
+                    <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
+                      Đang tải nội dung đầy đủ...
+                    </div>
+                  ) : detailError ? (
+                    <div className="flex items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
+                      <span>{detailError}</span>
+                      <button
+                        type="button"
+                        onClick={() => loadPolicyDetail(selected, true)}
+                        className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
+                      >
+                        Thử lại
+                      </button>
+                    </div>
+                  ) : (
+                    <textarea
+                      rows={10}
+                      value={form.content_text ?? ''}
+                      onChange={(e) => setForm({ ...form, content_text: e.target.value })}
+                      className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                    />
+                  )}
+                </div>
+                <div className="flex justify-end gap-2 border-t border-slate-100 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setDetailTab('view')}
+                    className="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                  >
+                    Hủy
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={detailLoading || !detailLoaded}
+                    className="rounded-lg bg-indigo-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-800 disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    Lưu thay đổi
+                  </button>
+                </div>
+              </form>
+            )}
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
               {!readOnly && showHistory && (
