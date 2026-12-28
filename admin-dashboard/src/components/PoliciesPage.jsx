@@ -607,18 +607,18 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
           <div className="space-y-3 text-sm">
             {/* Synchronized status / category + action bar */}
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
-              <div className="flex flex-wrap items-center gap-1.5">
+              <div className="flex flex-wrap items-center gap-1.5 text-sm">
                 <span
-                  className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                  className={`rounded-full border px-2.5 py-0.5 text-sm font-medium ${
                     POLICY_STATUS_STYLE[selected.status] || POLICY_STATUS_STYLE.Draft
                   }`}
                 >
                   {selected.status}
                 </span>
-                <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-sm font-medium text-slate-600">
                   {selected.category}
                 </span>
-                <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-500 tabular-nums">
+                <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-sm font-medium text-slate-500 tabular-nums">
                   v{selected.version}
                 </span>
               </div>
@@ -629,7 +629,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     setDetailTab('view');
                     setShowHistory(false);
                   }}
-                  className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                  className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
                     detailTab === 'view'
                       ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                       : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
@@ -642,7 +642,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     <button
                       type="button"
                       onClick={handleToggleHistory}
-                      className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                      className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
                         detailTab === 'history'
                           ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                           : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
@@ -662,7 +662,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         setShowHistory(false);
                         loadPolicyDetail(selected, true);
                       }}
-                      className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                      className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
                         detailTab === 'edit'
                           ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                           : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
@@ -812,7 +812,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   ) : versions.length === 0 ? (
                     <p className="text-xs text-slate-500">Chưa có lịch sử chỉnh sửa nào.</p>
                   ) : (
-                    <ul className="max-h-48 space-y-2 overflow-y-auto text-[16px]">
+                    <ul className="max-h-48 space-y-2 overflow-y-auto text-sm">
                       {versions.map((v) => (
                         <li key={v.version_id} className="flex items-center justify-between gap-2 rounded border border-slate-200 bg-white px-2.5 py-1.5">
                           <div className="min-w-0">
