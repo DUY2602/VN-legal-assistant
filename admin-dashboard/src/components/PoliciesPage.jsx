@@ -96,7 +96,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     try {
       const res = await fetchPolicy(key);
       const full = res?.policy || res;
-      const text = full?.content_text ?? full?.content ?? '';
+      const text = full?.contentText ?? full?.content_text ?? full?.content ?? '';
       setSelected((prev) => (prev && (prev.id === item.id || prev.code === item.code) ? { ...prev, ...full, content_text: text } : prev));
       if (forEdit) {
         setForm((prev) => ({ ...prev, ...full, content_text: text }));
@@ -114,7 +114,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     setForm({
       ...EMPTY_FORM,
       ...item,
-      content_text: item.content_text ?? item.content ?? '',
+      content_text: item.contentText ?? item.content_text ?? item.content ?? '',
     });
     setModalMode('edit');
     loadPolicyDetail(item, true);

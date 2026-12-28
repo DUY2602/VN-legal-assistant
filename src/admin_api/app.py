@@ -982,9 +982,12 @@ def create_admin_app() -> FastAPI:
         prev_row = store.get_policy_raw(policy_id)
         if not prev_row:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        u = actor.get("user") if isinstance(actor.get("user"), dict) else {}
         editor_code = str(
-            actor.get("employee_code")
-            or (actor.get("employee") or {}).get("code")
+            u.get("empCode")
+            or u.get("employee_code")
+            or u.get("code")
+            or actor.get("employee_code")
             or actor.get("code")
             or ""
         ).strip()
@@ -1055,17 +1058,25 @@ def create_admin_app() -> FastAPI:
             "content_text": plain,
             "content_sha256": sha or None,
         })
-        editor_code = str(actor.get("employee_code") or actor.get("code") or "").strip()
-        new_ver = None
-        if editor_code:
-            new_ver = store.insert_policy_edit_version(
-                policy_code=code,
-                title=str((updated or row).get("title") or code),
-                content_text=plain,
-                sha256=sha,
-                summary=f"Khôi phục từ phiên bản v{target.get('version_number')}",
-                edited_by_code=editor_code,
-            )
+        u = actor.get("user") if isinstance(actor.get("user"), dict) else {}
+        editor_code = str(
+            u.get("empCode")
+            or u.get("employee_code")
+            or u.get("code")
+            or actor.get("employee_code")
+            or actor.get("code")
+            or ""
+        ).strip()
+        if not editor_code:
+            raise HTTPException(status_code=403, detail="Không xác định được mã nhân viên khôi phục từ phiên đăng nhập.")
+        new_ver = store.insert_policy_edit_version(
+            policy_code=code,
+            title=str((updated or row).get("title") or code),
+            content_text=plain,
+            sha256=sha,
+            summary=f"Khôi phục từ phiên bản v{target.get('version_number')}",
+            edited_by_code=editor_code,
+        )
         sig = bump_kb_version(code)
         return {"policy": map_policy_row(updated or row), "version": new_ver, "cache_invalidation": sig}
 
