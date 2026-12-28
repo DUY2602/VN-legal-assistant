@@ -10,6 +10,7 @@ import {
   deletePolicy,
 } from '../services/adminApi';
 import { sanitizePolicyHtml } from '../utils/safePolicyHtml';
+import { diffPolicyLines } from '../utils/policyDiff';
 
 const PAGE_SIZE = 15;
 
@@ -48,6 +49,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [versionsError, setVersionsError] = useState(null);
   const [previewVersion, setPreviewVersion] = useState(null);
   const [restoringVersion, setRestoringVersion] = useState(null);
+  const [confirmRestoreVer, setConfirmRestoreVer] = useState(null);
 
   const categories = useMemo(
     () => Array.from(new Set(policies.map((p) => p.category))),
@@ -155,10 +157,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
 
   const handleRestoreVersion = async (ver) => {
     if (!selected || !ver) return;
-    const ok = window.confirm(
-      `Khôi phục từ phiên bản v${ver.version_number} sẽ tạo một phiên bản mới và không xóa lịch sử. Tiếp tục?`
-    );
-    if (!ok) return;
+    setConfirmRestoreVer(null);
     setRestoringVersion(ver.version_id);
     try {
       const key = selected.code || selected.id;
@@ -556,36 +555,36 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
       {/* View Detail Modal */}
       <Modal
         open={modalMode === 'view' && !!selected}
-        title={selected ? `Chi tiết: ${selected.code}` : ''}
+        title={selected ? `Thông tin chi tiết văn bản: ${selected.code}` : ''}
         onClose={closeModal}
       >
         {selected && (
           <div className="space-y-3 text-sm">
-            <div>
-              <p className="text-xs font-medium text-slate-500">Tên chính sách</p>
-              <p className="mt-0.5 font-medium text-slate-900">{selected.title}</p>
-            </div>
-            <div className="grid grid-cols-2 gap-3 pt-2">
-              <div>
-                <p className="text-xs font-medium text-slate-500">Danh mục</p>
-                <p className="mt-0.5 text-slate-800">{selected.category}</p>
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
+                <p className="text-[11px] font-medium text-slate-500">Tên chính sách</p>
+                <p className="mt-0.5 font-medium text-slate-900">{selected.title}</p>
               </div>
-              <div>
-                <p className="text-xs font-medium text-slate-500">Phiên bản</p>
-                <p className="mt-0.5 text-slate-800 tabular-nums">v{selected.version}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-[11px] font-medium text-slate-500">Danh mục</p>
+                <p className="mt-0.5 text-xs text-slate-800">{selected.category}</p>
               </div>
-              <div>
-                <p className="text-xs font-medium text-slate-500">Ngày hiệu lực</p>
-                <p className="mt-0.5 text-slate-800 tabular-nums">{selected.effectiveDate}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-[11px] font-medium text-slate-500">Phiên bản</p>
+                <p className="mt-0.5 text-xs font-semibold text-slate-800 tabular-nums">v{selected.version}</p>
               </div>
-              <div>
-                <p className="text-xs font-medium text-slate-500">Trạng thái</p>
-                <p className="mt-0.5 font-medium text-slate-800">{selected.status}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-[11px] font-medium text-slate-500">Ngày hiệu lực</p>
+                <p className="mt-0.5 text-xs text-slate-800 tabular-nums">{selected.effectiveDate}</p>
               </div>
-            </div>
-            <div>
-              <p className="text-xs font-medium text-slate-500">Phạm vi áp dụng</p>
-              <p className="mt-0.5 text-slate-800">{selected.jurisdiction}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-[11px] font-medium text-slate-500">Trạng thái</p>
+                <p className="mt-0.5 text-xs font-medium text-slate-800">{selected.status}</p>
+              </div>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
+                <p className="text-[11px] font-medium text-slate-500">Phạm vi áp dụng</p>
+                <p className="mt-0.5 text-xs text-slate-800">{selected.jurisdiction}</p>
+              </div>
             </div>
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
@@ -639,7 +638,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                             <button
                               type="button"
                               disabled={restoringVersion === v.version_id}
-                              onClick={() => handleRestoreVersion(v)}
+                              onClick={() => setConfirmRestoreVer(v)}
                               className="rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700 hover:bg-indigo-100 disabled:opacity-50"
                             >
                               Khôi phục
@@ -650,23 +649,85 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     </ul>
                   )}
                   {previewVersion && (() => {
-                    const pRaw = previewVersion.content_text || '';
-                    const pSafe = sanitizePolicyHtml(pRaw);
+                    const idx = versions.findIndex((x) => x.version_id === previewVersion.version_id);
+                    const prevVer = idx >= 0 && idx + 1 < versions.length ? versions[idx + 1] : null;
+                    if (!prevVer) {
+                      const pRaw = previewVersion.content_text || '';
+                      const pSafe = sanitizePolicyHtml(pRaw);
+                      return (
+                        <div className="rounded border border-indigo-200 bg-white p-2.5">
+                          <p className="mb-1 text-[11px] font-semibold text-indigo-900">
+                            Xem trước phiên bản v{previewVersion.version_number}
+                            <span className="ml-2 font-normal text-slate-500">(Phiên bản đầu tiên, chưa có bản trước để so sánh)</span>
+                          </p>
+                          {pSafe ? (
+                            <div
+                              className="max-h-40 overflow-y-auto text-xs leading-relaxed text-slate-800 [&_ul]:list-disc [&_ul]:pl-5"
+                              dangerouslySetInnerHTML={{ __html: pSafe }}
+                            />
+                          ) : (
+                            <div className="max-h-40 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-slate-800">
+                              {pRaw || '(Nội dung trống)'}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    }
+                    const ops = diffPolicyLines(prevVer.content_text || '', previewVersion.content_text || '');
                     return (
                       <div className="rounded border border-indigo-200 bg-white p-2.5">
-                        <p className="mb-1 text-[11px] font-semibold text-indigo-900">
-                          Xem trước phiên bản v{previewVersion.version_number}
-                        </p>
-                        {pSafe ? (
-                          <div
-                            className="max-h-40 overflow-y-auto text-xs leading-relaxed text-slate-800 [&_ul]:list-disc [&_ul]:pl-5"
-                            dangerouslySetInnerHTML={{ __html: pSafe }}
-                          />
-                        ) : (
-                          <div className="max-h-40 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-slate-800">
-                            {pRaw || '(Nội dung trống)'}
+                        <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                          <p className="text-[11px] font-semibold text-indigo-900">
+                            So sánh v{prevVer.version_number} → v{previewVersion.version_number}
+                          </p>
+                          <div className="flex items-center gap-2 text-[10px] text-slate-500">
+                            <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-emerald-800">Thêm</span>
+                            <span className="rounded bg-amber-100 px-1.5 py-0.5 text-amber-800">Sửa</span>
+                            <span className="rounded bg-rose-100 px-1.5 py-0.5 text-rose-800">Xóa</span>
                           </div>
-                        )}
+                        </div>
+                        <div className="max-h-48 space-y-0.5 overflow-y-auto font-mono text-[11px] leading-relaxed">
+                          {ops.map((op, i) => {
+                            if (op.type === 'add') {
+                              return (
+                                <div
+                                  key={i}
+                                  title={`Thêm mới: ${op.next}`}
+                                  className="rounded bg-emerald-50 px-2 py-0.5 text-emerald-900"
+                                >
+                                  + {op.next}
+                                </div>
+                              );
+                            }
+                            if (op.type === 'del') {
+                              return (
+                                <div
+                                  key={i}
+                                  title={`Đã xóa: ${op.prev}`}
+                                  className="rounded bg-rose-50 px-2 py-0.5 text-rose-800 line-through"
+                                >
+                                  - {op.prev}
+                                </div>
+                              );
+                            }
+                            if (op.type === 'mod') {
+                              return (
+                                <div
+                                  key={i}
+                                  title={`Cũ: ${op.prev}\nMới: ${op.next}`}
+                                  className="rounded bg-amber-50 px-2 py-0.5 text-amber-900"
+                                >
+                                  ~ {op.next}
+                                </div>
+                              );
+                            }
+                            return (
+                              <div key={i} className="px-2 py-0.5 text-slate-600">
+                                {op.text || ' '}
+                              </div>
+                            );
+                          })}
+                        </div>
                       </div>
                     );
                   })()}
@@ -705,6 +766,41 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   Chưa có nội dung chi tiết.
                 </div>
               )}
+            </div>
+          </div>
+        )}
+      </Modal>
+
+      {/* In-page Restore Confirmation Modal */}
+      <Modal
+        open={Boolean(confirmRestoreVer)}
+        title="Xác nhận khôi phục phiên bản"
+        onClose={() => setConfirmRestoreVer(null)}
+        maxWidth="max-w-md"
+      >
+        {confirmRestoreVer && (
+          <div className="space-y-4">
+            <p className="text-sm text-slate-600">
+              Khôi phục từ phiên bản{' '}
+              <span className="font-semibold text-slate-900">v{confirmRestoreVer.version_number}</span>{' '}
+              sẽ <strong>tạo một phiên bản mới</strong> và <strong>không xóa lịch sử</strong>. Bạn có muốn tiếp tục?
+            </p>
+            <div className="flex justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => setConfirmRestoreVer(null)}
+                className="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+              >
+                Hủy
+              </button>
+              <button
+                type="button"
+                disabled={Boolean(restoringVersion)}
+                onClick={() => handleRestoreVersion(confirmRestoreVer)}
+                className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800 disabled:opacity-50"
+              >
+                Khôi phục
+              </button>
             </div>
           </div>
         )}
