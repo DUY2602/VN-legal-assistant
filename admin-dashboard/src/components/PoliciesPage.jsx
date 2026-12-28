@@ -10,7 +10,7 @@ import {
   deletePolicy,
 } from '../services/adminApi';
 import { sanitizePolicyHtml } from '../utils/safePolicyHtml';
-import { diffPolicyLines } from '../utils/policyDiff';
+import { describePolicyChange, diffPolicyLines } from '../utils/policyDiff';
 
 const PAGE_SIZE = 15;
 
@@ -560,6 +560,60 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
       >
         {selected && (
           <div className="space-y-3 text-sm">
+            {/* Synchronized status / category + action bar */}
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span
+                  className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                    POLICY_STATUS_STYLE[selected.status] || POLICY_STATUS_STYLE.Draft
+                  }`}
+                >
+                  {selected.status}
+                </span>
+                <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                  {selected.category}
+                </span>
+                <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-500 tabular-nums">
+                  v{selected.version}
+                </span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setShowHistory(false)}
+                  className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                    !showHistory
+                      ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
+                      : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                  }`}
+                >
+                  Xem
+                </button>
+                {!readOnly && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={handleToggleHistory}
+                      className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                        showHistory
+                          ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
+                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                      }`}
+                    >
+                      Lịch sử phiên bản
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => openEdit(selected)}
+                      className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                    >
+                      Chỉnh sửa
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
                 <p className="text-[11px] font-medium text-slate-500">Tên chính sách</p>
@@ -588,17 +642,6 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             </div>
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
-              {!readOnly && (
-                <div className="mb-2 flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={handleToggleHistory}
-                    className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50"
-                  >
-                    {showHistory ? 'Ẩn lịch sử phiên bản' : 'Lịch sử phiên bản'}
-                  </button>
-                </div>
-              )}
               {!readOnly && showHistory && (
                 <div className="mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
                   {versionsLoading ? (
@@ -688,14 +731,15 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         </div>
                         <div className="max-h-48 space-y-0.5 overflow-y-auto font-mono text-[11px] leading-relaxed">
                           {ops.map((op, i) => {
+                            const desc = describePolicyChange(op);
                             if (op.type === 'add') {
                               return (
                                 <div
                                   key={i}
-                                  title={`Thêm mới: ${op.next}`}
+                                  title={desc}
                                   className="rounded bg-emerald-50 px-2 py-0.5 text-emerald-900"
                                 >
-                                  + {op.next}
+                                  + {op.next || '(dấu cách)'}
                                 </div>
                               );
                             }
@@ -703,10 +747,10 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                               return (
                                 <div
                                   key={i}
-                                  title={`Đã xóa: ${op.prev}`}
+                                  title={desc}
                                   className="rounded bg-rose-50 px-2 py-0.5 text-rose-800 line-through"
                                 >
-                                  - {op.prev}
+                                  - {op.prev || '(dấu cách)'}
                                 </div>
                               );
                             }
@@ -714,10 +758,12 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                               return (
                                 <div
                                   key={i}
-                                  title={`Cũ: ${op.prev}\nMới: ${op.next}`}
+                                  title={desc}
                                   className="rounded bg-amber-50 px-2 py-0.5 text-amber-900"
                                 >
-                                  ~ {op.next}
+                                  <span className="mr-1.5 text-rose-700 line-through">{op.prev}</span>
+                                  <span className="font-semibold">→ {op.next}</span>
+                                  <span className="ml-2 font-sans text-[10px] text-amber-700">({desc})</span>
                                 </div>
                               );
                             }

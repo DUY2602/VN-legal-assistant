@@ -63,3 +63,25 @@ export function diffPolicyLines(prevRaw, nextRaw) {
   }
   return out;
 }
+
+export function describePolicyChange(op) {
+  if (!op || op.type === 'same') return '';
+  if (op.type === 'add') {
+    if (!String(op.next || '').trim()) return 'Đã thêm dấu cách / khoảng trắng';
+    return `Đã thêm: "${op.next}"`;
+  }
+  if (op.type === 'del') {
+    if (!String(op.prev || '').trim()) return 'Đã xóa dấu cách / khoảng trắng';
+    return `Đã xóa: "${op.prev}"`;
+  }
+  const p = String(op.prev ?? '');
+  const n = String(op.next ?? '');
+  if (p.replace(/\s+/g, '') === n.replace(/\s+/g, '')) {
+    return n.length > p.length
+      ? `Đã thêm ${n.length - p.length} dấu cách`
+      : n.length < p.length
+        ? `Đã xóa ${p.length - n.length} dấu cách`
+        : 'Đã thay đổi khoảng trắng';
+  }
+  return `Thay "${p}" → "${n}"`;
+}
