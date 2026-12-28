@@ -216,7 +216,34 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           </div>
         </div>
 
-        {d.title && <h4 className="text-base font-semibold leading-snug text-slate-900">{d.title}</h4>}
+        {mode === 'view' && (
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {d.title && (
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
+                <p className="text-xs font-medium text-slate-500">Tên văn bản</p>
+                <p className="mt-0.5 text-sm font-semibold leading-snug text-slate-900">{d.title}</p>
+              </div>
+            )}
+            {d.type && (
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-xs font-medium text-slate-500">Loại văn bản</p>
+                <p className="mt-0.5 text-sm text-slate-800">{d.type}</p>
+              </div>
+            )}
+            {d.status && (
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
+                <p className="text-xs font-medium text-slate-500">Tình trạng hiệu lực</p>
+                <p className="mt-0.5 text-sm font-medium text-slate-800">{d.status}</p>
+              </div>
+            )}
+            {d.agency && (
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
+                <p className="text-xs font-medium text-slate-500">Cơ quan ban hành</p>
+                <p className="mt-0.5 text-sm text-slate-800">{d.agency}</p>
+              </div>
+            )}
+          </div>
+        )}
 
         {mode === 'edit' && (
           <div className="flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">

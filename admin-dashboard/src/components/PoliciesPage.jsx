@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
-import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
 import {
   fetchPolicy,
@@ -622,19 +622,20 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   v{selected.version}
                 </span>
               </div>
-              <div className="flex items-center gap-1.5">
+              <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
                 <button
                   type="button"
                   onClick={() => {
                     setDetailTab('view');
                     setShowHistory(false);
                   }}
-                  className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
+                  className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                     detailTab === 'view'
-                      ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
-                      : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                      ? 'bg-white text-indigo-900 shadow-xs'
+                      : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
+                  <Eye className="h-4 w-4" />
                   Xem
                 </button>
                 {!readOnly && (
@@ -642,12 +643,13 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     <button
                       type="button"
                       onClick={handleToggleHistory}
-                      className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
+                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'history'
-                          ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
-                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                          ? 'bg-white text-indigo-900 shadow-xs'
+                          : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
+                      <History className="h-4 w-4" />
                       Lịch sử phiên bản
                     </button>
                     <button
@@ -662,12 +664,13 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         setShowHistory(false);
                         loadPolicyDetail(selected, true);
                       }}
-                      className={`rounded-lg border px-2.5 py-1 text-sm font-medium ${
+                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'edit'
-                          ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
-                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                          ? 'bg-white text-indigo-900 shadow-xs'
+                          : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
+                      <Pencil className="h-4 w-4" />
                       Chỉnh sửa
                     </button>
                   </>
