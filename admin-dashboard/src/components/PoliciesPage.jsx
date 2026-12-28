@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect } from 'react';
 import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
 import { fetchPolicy, createPolicy, updatePolicy, deletePolicy } from '../services/adminApi';
+import { sanitizePolicyHtml } from '../utils/safePolicyHtml';
 
 const PAGE_SIZE = 15;
 
@@ -533,11 +534,20 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     Thử lại
                   </button>
                 </div>
-              ) : (selected.content_text || selected.content) ? (
-                <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800">
-                  {selected.content_text || selected.content}
-                </div>
-              ) : (
+              ) : (selected.content_text || selected.content) ? (() => {
+                const raw = selected.content_text || selected.content;
+                const safeHtml = sanitizePolicyHtml(raw);
+                return safeHtml ? (
+                  <div
+                    className="max-h-[52vh] overflow-y-auto space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800 [&_h1]:text-sm [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-xs [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                    dangerouslySetInnerHTML={{ __html: safeHtml }}
+                  />
+                ) : (
+                  <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800">
+                    {raw}
+                  </div>
+                );
+              })() : (
                 <div className="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-4 text-center text-xs text-slate-500">
                   Chưa có nội dung chi tiết.
                 </div>
