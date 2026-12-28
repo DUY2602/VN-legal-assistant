@@ -144,7 +144,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
       title={d.docNo ? `Toàn văn: ${d.docNo}` : 'Xem toàn văn văn bản'}
       maxWidth="max-w-5xl"
     >
-      <div className="space-y-3">
+      <div className="flex h-[75vh] flex-col space-y-3 overflow-y-auto pr-1">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2 text-sm">
             {d.type && (
