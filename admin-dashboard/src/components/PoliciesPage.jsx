@@ -19,6 +19,7 @@ const EMPTY_FORM = {
   effectiveDate: '2026-01-01',
   jurisdiction: 'Toàn cầu & Việt Nam',
   status: 'Approved',
+  content_text: '',
 };
 
 export default function PoliciesPage({ policies, setPolicies, readOnly = false, onNotify }) {
@@ -72,7 +73,11 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
 
   const openEdit = (item) => {
     setSelected(item);
-    setForm({ ...item });
+    setForm({
+      ...EMPTY_FORM,
+      ...item,
+      content_text: item.content_text ?? item.content ?? '',
+    });
     setModalMode('edit');
   };
 
@@ -250,7 +255,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                           openDelete(item);
                         }}
                         className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-700"
-                        title="Xóa"
+                        title="Ẩn chính sách"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
@@ -395,6 +400,19 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             </div>
           </div>
 
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-slate-700">
+                Nội dung chính sách (văn bản thuần)
+              </label>
+              <textarea
+                rows={8}
+                value={form.content_text ?? ''}
+                onChange={(e) => setForm({ ...form, content_text: e.target.value })}
+                placeholder="Nhập nội dung chính sách..."
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+              />
+            </div>
+
           <div className="flex justify-end gap-2 border-t border-slate-100 pt-4">
             <button
               type="button"
@@ -447,22 +465,34 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               <p className="text-xs font-medium text-slate-500">Phạm vi áp dụng</p>
               <p className="mt-0.5 text-slate-800">{selected.jurisdiction}</p>
             </div>
+            <div className="border-t border-slate-100 pt-3">
+              <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
+              {(selected.content_text || selected.content) ? (
+                <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800">
+                  {selected.content_text || selected.content}
+                </div>
+              ) : (
+                <div className="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-4 text-center text-xs text-slate-500">
+                  Chưa có nội dung chi tiết trong dữ liệu đang tải.
+                </div>
+              )}
+            </div>
           </div>
         )}
       </Modal>
 
-      {/* Delete Confirmation Modal */}
+      {/* Soft-Hide Confirmation Modal */}
       <Modal
         open={modalMode === 'delete' && !!selected}
-        title="Xác nhận xóa chính sách"
+        title="Xác nhận ẩn chính sách"
         onClose={closeModal}
         maxWidth="max-w-md"
       >
         {selected && (
           <div className="space-y-4">
             <p className="text-sm text-slate-600">
-              Bạn có chắc chắn muốn xóa chính sách{' '}
-              <span className="font-semibold text-slate-900">{selected.code}</span>?
+              Bạn có chắc chắn muốn ẩn mềm chính sách{' '}
+              <span className="font-semibold text-slate-900">{selected.code}</span>? Dữ liệu không bị xóa cứng.
             </p>
             <div className="flex justify-end gap-2">
               <button
@@ -477,7 +507,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 onClick={handleDelete}
                 className="rounded-lg bg-rose-600 px-4 py-2 text-sm font-semibold text-white hover:bg-rose-700"
               >
-                Xóa chính sách
+                Ẩn chính sách
               </button>
             </div>
           </div>
