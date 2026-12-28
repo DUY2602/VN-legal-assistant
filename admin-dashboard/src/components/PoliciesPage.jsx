@@ -1,7 +1,7 @@
 import { useState, useMemo, useEffect } from 'react';
 import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
-import { createPolicy, updatePolicy, deletePolicy } from '../services/adminApi';
+import { fetchPolicy, createPolicy, updatePolicy, deletePolicy } from '../services/adminApi';
 
 const PAGE_SIZE = 15;
 
@@ -31,6 +31,9 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [modalMode, setModalMode] = useState(null);
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
+  const [detailLoading, setDetailLoading] = useState(false);
+  const [detailError, setDetailError] = useState(null);
+  const [detailLoaded, setDetailLoaded] = useState(false);
 
   const categories = useMemo(
     () => Array.from(new Set(policies.map((p) => p.category))),
@@ -71,6 +74,27 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     setModalMode('add');
   };
 
+  const loadPolicyDetail = async (item, forEdit = false) => {
+    const key = item.code || item.id;
+    setDetailLoading(true);
+    setDetailError(null);
+    setDetailLoaded(false);
+    try {
+      const res = await fetchPolicy(key);
+      const full = res?.policy || res;
+      const text = full?.content_text ?? full?.content ?? '';
+      setSelected((prev) => (prev && (prev.id === item.id || prev.code === item.code) ? { ...prev, ...full, content_text: text } : prev));
+      if (forEdit) {
+        setForm((prev) => ({ ...prev, ...full, content_text: text }));
+      }
+      setDetailLoaded(true);
+    } catch (err) {
+      setDetailError(err?.message || 'Không tải được chi tiết chính sách.');
+    } finally {
+      setDetailLoading(false);
+    }
+  };
+
   const openEdit = (item) => {
     setSelected(item);
     setForm({
@@ -79,11 +103,13 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
       content_text: item.content_text ?? item.content ?? '',
     });
     setModalMode('edit');
+    loadPolicyDetail(item, true);
   };
 
   const openView = (item) => {
     setSelected(item);
     setModalMode('view');
+    loadPolicyDetail(item, false);
   };
 
   const openDelete = (item) => {
@@ -94,11 +120,18 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const closeModal = () => {
     setModalMode(null);
     setSelected(null);
+    setDetailLoading(false);
+    setDetailError(null);
+    setDetailLoaded(false);
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.code.trim() || !form.title.trim()) return;
+    if (modalMode === 'edit' && !detailLoaded) {
+      onNotify('Chưa tải xong nội dung đầy đủ, vui lòng thử lại trước khi lưu.', 'error');
+      return;
+    }
 
     try {
       if (modalMode === 'add') {
@@ -404,13 +437,30 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               <label className="mb-1 block text-xs font-semibold text-slate-700">
                 Nội dung chính sách (văn bản thuần)
               </label>
-              <textarea
-                rows={8}
-                value={form.content_text ?? ''}
-                onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                placeholder="Nhập nội dung chính sách..."
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
-              />
+              {modalMode === 'edit' && detailLoading ? (
+                <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
+                  Đang tải nội dung đầy đủ...
+                </div>
+              ) : modalMode === 'edit' && detailError ? (
+                <div className="flex items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
+                  <span>{detailError}</span>
+                  <button
+                    type="button"
+                    onClick={() => selected && loadPolicyDetail(selected, true)}
+                    className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
+                  >
+                    Thử lại
+                  </button>
+                </div>
+              ) : (
+                <textarea
+                  rows={8}
+                  value={form.content_text ?? ''}
+                  onChange={(e) => setForm({ ...form, content_text: e.target.value })}
+                  placeholder="Nhập nội dung chính sách..."
+                  className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                />
+              )}
             </div>
 
           <div className="flex justify-end gap-2 border-t border-slate-100 pt-4">
@@ -423,7 +473,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             </button>
             <button
               type="submit"
-              className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800"
+              disabled={modalMode === 'edit' && (detailLoading || !detailLoaded)}
+              className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800 disabled:cursor-not-allowed disabled:opacity-50"
             >
               {modalMode === 'add' ? 'Thêm mới' : 'Lưu thay đổi'}
             </button>
@@ -467,13 +518,28 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             </div>
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
-              {(selected.content_text || selected.content) ? (
+              {detailLoading ? (
+                <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
+                  Đang tải nội dung chi tiết...
+                </div>
+              ) : detailError ? (
+                <div className="flex items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
+                  <span>{detailError}</span>
+                  <button
+                    type="button"
+                    onClick={() => loadPolicyDetail(selected, false)}
+                    className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
+                  >
+                    Thử lại
+                  </button>
+                </div>
+              ) : (selected.content_text || selected.content) ? (
                 <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-800">
                   {selected.content_text || selected.content}
                 </div>
               ) : (
                 <div className="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-4 text-center text-xs text-slate-500">
-                  Chưa có nội dung chi tiết trong dữ liệu đang tải.
+                  Chưa có nội dung chi tiết.
                 </div>
               )}
             </div>

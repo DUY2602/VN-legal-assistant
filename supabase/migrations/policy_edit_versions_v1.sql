@@ -3,7 +3,7 @@
 
 CREATE TABLE IF NOT EXISTS public.internal_policy_edit_versions (
   version_id       uuid PRIMARY KEY DEFAULT gen_random_uuid(),
-  policy_code      text NOT NULL REFERENCES public.internal_policies(code) ON DELETE CASCADE,
+  policy_code      text NOT NULL REFERENCES public.internal_policies(code) ON DELETE RESTRICT,
   version_number   integer NOT NULL,
   title            text NOT NULL,
   content_text     text NOT NULL DEFAULT '',
