@@ -607,9 +607,9 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
         maxWidth="max-w-5xl"
       >
         {selected && (
-          <div className="flex h-[75vh] flex-col space-y-3 overflow-y-auto pr-1 text-sm">
+          <div className="flex h-[78vh] flex-col space-y-3 overflow-hidden text-sm">
             {/* Synchronized status / category + action bar */}
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
+            <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
               <div className="flex flex-wrap items-center gap-1.5 text-sm">
                 <span
                   className={`rounded-full border px-2.5 py-0.5 text-sm font-medium ${
