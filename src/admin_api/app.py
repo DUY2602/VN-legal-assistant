@@ -970,31 +970,56 @@ def create_admin_app() -> FastAPI:
         if payload.content is not None:
             clean = sanitize_html(payload.content)
             plain = html_to_plain_text(clean)
+            if not plain.strip():
+                raise HTTPException(status_code=400, detail="Nội dung chính sách không được để trống.")
             updates["content_html"] = clean
             updates["content_text"] = plain
-            sha_for_ver = hashlib.sha256(plain.encode("utf-8")).hexdigest() if plain else ""
-            updates["content_sha256"] = sha_for_ver or None
+            sha_for_ver = hashlib.sha256(plain.encode("utf-8")).hexdigest()
+            updates["content_sha256"] = sha_for_ver
             plain_for_ver = plain
         if not updates:
             raise HTTPException(status_code=400, detail="No valid fields to update")
+        prev_row = store.get_policy_raw(policy_id)
+        if not prev_row:
+            raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
+        editor_code = str(
+            actor.get("employee_code")
+            or (actor.get("employee") or {}).get("code")
+            or actor.get("code")
+            or ""
+        ).strip()
+        if plain_for_ver is not None and not editor_code:
+            raise HTTPException(status_code=403, detail="Không xác định được mã nhân viên sửa từ phiên đăng nhập.")
         updated = store.update_policy(policy_id, updates)
         if not updated:
             raise HTTPException(status_code=404, detail=f"Policy {policy_id} not found")
-        editor_code = str(actor.get("employee_code") or actor.get("code") or "").strip()
+        code_val = str(updated.get("code") or policy_id)
         version_row = None
-        if plain_for_ver is not None and editor_code:
+        if plain_for_ver is not None:
             try:
+                existing_vers = store.list_policy_edit_versions(code_val)
+                if not existing_vers and (prev_row.get("content_text") or "").strip():
+                    orig_plain = str(prev_row.get("content_text") or "")
+                    orig_sha = hashlib.sha256(orig_plain.encode("utf-8")).hexdigest()
+                    store.insert_policy_edit_version(
+                        policy_code=code_val,
+                        title=str(prev_row.get("title") or code_val),
+                        content_text=orig_plain,
+                        sha256=orig_sha,
+                        summary="Bản gốc trước lần sửa đầu",
+                        edited_by_code=editor_code,
+                    )
                 version_row = store.insert_policy_edit_version(
-                    policy_code=str(updated.get("code") or policy_id),
-                    title=str(updated.get("title") or policy_id),
+                    policy_code=code_val,
+                    title=str(updated.get("title") or code_val),
                     content_text=plain_for_ver,
                     sha256=sha_for_ver,
                     summary="Chỉnh sửa nội dung",
                     edited_by_code=editor_code,
                 )
-            except Exception:
-                pass
-        sig = bump_kb_version(str(updated.get("code") or policy_id))
+            except Exception as exc:
+                raise HTTPException(status_code=500, detail=f"Không ghi được lịch sử phiên bản: {exc}") from exc
+        sig = bump_kb_version(code_val)
         return {"policy": map_policy_row(updated), "version": version_row, "cache_invalidation": sig}
 
     @app.get("/api/admin/policies/{policy_id}/versions", dependencies=[Depends(require_admin)])

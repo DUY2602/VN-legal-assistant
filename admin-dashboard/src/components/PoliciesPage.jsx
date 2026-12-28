@@ -197,16 +197,22 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
       onNotify('Chưa tải xong nội dung đầy đủ, vui lòng thử lại trước khi lưu.', 'error');
       return;
     }
+    const contentVal = String(form.content_text ?? '');
+    if (!contentVal.trim()) {
+      onNotify('Nội dung chính sách không được để trống.', 'error');
+      return;
+    }
+    const payload = { ...form, content: contentVal };
 
     try {
       if (modalMode === 'add') {
-        const res = await createPolicy(form);
-        const created = res?.policy || { ...form, id: form.code };
+        const res = await createPolicy(payload);
+        const created = res?.policy || { ...payload, id: form.code };
         setPolicies((prev) => [created, ...prev]);
         onNotify(`Đã thêm chính sách ${created.code}`);
       } else if (modalMode === 'edit' && selected) {
-        const res = await updatePolicy(selected.code || selected.id, form);
-        const updated = res?.policy || { ...form, id: selected.id };
+        const res = await updatePolicy(selected.code || selected.id, payload);
+        const updated = res?.policy || { ...payload, id: selected.id };
         setPolicies((prev) =>
           prev.map((item) => (item.id === selected.id ? updated : item))
         );
