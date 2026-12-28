@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
 import { Plus, Search, Eye, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
 import {
@@ -50,6 +50,25 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   const [previewVersion, setPreviewVersion] = useState(null);
   const [restoringVersion, setRestoringVersion] = useState(null);
   const [confirmRestoreVer, setConfirmRestoreVer] = useState(null);
+  const [anchorId, setAnchorId] = useState(null);
+  const cardRefs = useRef(new Map());
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, []);
+
+  useEffect(() => {
+    if (!confirmRestoreVer) return undefined;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        e.stopPropagation();
+        e.preventDefault();
+        setConfirmRestoreVer(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown, true);
+    return () => window.removeEventListener('keydown', onKeyDown, true);
+  }, [confirmRestoreVer]);
 
   const categories = useMemo(
     () => Array.from(new Set(policies.map((p) => p.category))),
@@ -123,6 +142,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   };
 
   const openView = (item) => {
+    setAnchorId(item.id);
     setSelected(item);
     setModalMode('view');
     loadPolicyDetail(item, false);
@@ -178,6 +198,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   };
 
   const closeModal = () => {
+    const prevAnchor = selected?.id || anchorId;
     setModalMode(null);
     setSelected(null);
     setDetailLoading(false);
@@ -187,6 +208,15 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     setVersions([]);
     setVersionsError(null);
     setPreviewVersion(null);
+    setConfirmRestoreVer(null);
+    if (prevAnchor) {
+      requestAnimationFrame(() => {
+        const el = cardRefs.current.get(prevAnchor);
+        if (el && typeof el.scrollIntoView === 'function') {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    }
   };
 
   const handleSubmit = async (e) => {
@@ -237,8 +267,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
 
   return (
     <div className="space-y-4">
-      {/* Toolbar */}
-      <div className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between">
+      {/* Sticky Toolbar */}
+      <div className="sticky top-[88px] z-20 flex flex-col gap-3 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-1 flex-wrap items-center gap-3">
           <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -298,9 +328,15 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
           paginated.map((item) => (
             <div
               key={item.id}
+              ref={(el) => {
+                if (el) cardRefs.current.set(item.id, el);
+                else cardRefs.current.delete(item.id);
+              }}
               tabIndex={0}
               onClick={() => openView(item)}
-              className="group cursor-pointer rounded-xl border border-slate-200 bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+              className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                anchorId === item.id ? 'border-indigo-400 ring-2 ring-indigo-200' : 'border-slate-200'
+              }`}
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">

@@ -17,8 +17,8 @@ export function stripTagsToPlain(raw) {
 }
 
 export function diffPolicyLines(prevRaw, nextRaw) {
-  const prevLines = stripTagsToPlain(prevRaw).split('\n').map((l) => l.trimEnd());
-  const nextLines = stripTagsToPlain(nextRaw).split('\n').map((l) => l.trimEnd());
+  const prevLines = stripTagsToPlain(prevRaw).split('\n');
+  const nextLines = stripTagsToPlain(nextRaw).split('\n');
   const m = prevLines.length;
   const n = nextLines.length;
 
@@ -67,11 +67,13 @@ export function diffPolicyLines(prevRaw, nextRaw) {
 export function describePolicyChange(op) {
   if (!op || op.type === 'same') return '';
   if (op.type === 'add') {
-    if (!String(op.next || '').trim()) return 'Đã thêm dấu cách / khoảng trắng';
+    if (String(op.next ?? '') === '') return 'Đã thêm dòng trống';
+    if (!String(op.next || '').trim()) return `Đã thêm ${String(op.next).length} dấu cách`;
     return `Đã thêm: "${op.next}"`;
   }
   if (op.type === 'del') {
-    if (!String(op.prev || '').trim()) return 'Đã xóa dấu cách / khoảng trắng';
+    if (String(op.prev ?? '') === '') return 'Đã xóa dòng trống';
+    if (!String(op.prev || '').trim()) return `Đã xóa ${String(op.prev).length} dấu cách`;
     return `Đã xóa: "${op.prev}"`;
   }
   const p = String(op.prev ?? '');
