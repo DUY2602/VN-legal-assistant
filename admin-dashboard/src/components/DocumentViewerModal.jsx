@@ -19,7 +19,7 @@ import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
 import { fetchDocument, fetchDocumentGraph, updateDocumentContent } from '../services/adminApi';
 
-export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify }) {
+export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify, onSelectDoc }) {
   const [detail, setDetail] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -283,7 +283,10 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           )}
 
           {!loading && !error && mode === 'graph' && (
-            <RelationGraphPanel selectedDoc={d} />
+            <RelationGraphPanel
+              selectedDoc={d}
+              onSelectDoc={onSelectDoc}
+            />
           )}
 
           {!loading && !error && mode === 'view' && !detail?.content && (

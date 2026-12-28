@@ -519,6 +519,11 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
         open={Boolean(viewingDoc)}
         doc={viewingDoc}
         readOnly={readOnly}
+        onSelectDoc={(targetDoc) => {
+          if (!targetDoc?.id) return;
+          focusDocFromGraph(targetDoc);
+          setViewingDoc(targetDoc);
+        }}
         onClose={() => {
           const anchorId = viewingDoc?.id || selectedDoc?.id;
           setViewingDoc(null);

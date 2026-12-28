@@ -123,7 +123,7 @@ export default function SearchFilterBar({
   return (
     <div
       ref={boxRef}
-      className={`sticky top-16 z-10 rounded-full border border-slate-200 bg-slate-100/90 shadow-xs backdrop-blur-xs transition-all duration-200 ${
+      className={`sticky top-[88px] z-20 rounded-full border border-slate-200 bg-slate-100/95 shadow-xs backdrop-blur-xs transition-[padding,box-shadow] duration-200 ${
         isCompact ? 'px-2.5 py-1.5' : 'p-2'
       }`}
     >
