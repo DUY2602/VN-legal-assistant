@@ -601,6 +601,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
         open={modalMode === 'view' && !!selected}
         title={selected ? `Thông tin chi tiết văn bản: ${selected.code}` : ''}
         onClose={closeModal}
+        maxWidth="max-w-5xl"
       >
         {selected && (
           <div className="space-y-3 text-sm">
@@ -744,12 +745,33 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       </button>
                     </div>
                   ) : (
-                    <textarea
-                      rows={10}
-                      value={form.content_text ?? ''}
-                      onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                      className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
-                    />
+                    <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+                      <textarea
+                        rows={12}
+                        value={form.content_text ?? ''}
+                        onChange={(e) => setForm({ ...form, content_text: e.target.value })}
+                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                      />
+                      <div className="flex flex-col rounded-lg border border-indigo-200 bg-slate-50/70 p-3">
+                        <p className="mb-1.5 text-[11px] font-medium text-indigo-700">
+                          Xem trước (chưa lưu — lưu xong mới tạo phiên bản mới)
+                        </p>
+                        {(() => {
+                          const pRaw = form.content_text ?? '';
+                          const pSafe = sanitizePolicyHtml(pRaw);
+                          return pSafe ? (
+                            <div
+                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-xs leading-relaxed text-slate-800 [&_h1]:text-sm [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-xs [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                              dangerouslySetInnerHTML={{ __html: pSafe }}
+                            />
+                          ) : (
+                            <div className="max-h-[320px] flex-1 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-slate-800">
+                              {pRaw || '(Nội dung trống)'}
+                            </div>
+                          );
+                        })()}
+                      </div>
+                    </div>
                   )}
                 </div>
                 <div className="flex justify-end gap-2 border-t border-slate-100 pt-2">
