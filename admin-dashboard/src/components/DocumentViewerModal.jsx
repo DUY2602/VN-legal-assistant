@@ -228,7 +228,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         </div>
 
         {mode === 'view' && (
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          <div className="animate-tab-swap grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             {d.title && (
               <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
                 <p className="text-xs font-medium text-slate-500">Tên văn bản</p>

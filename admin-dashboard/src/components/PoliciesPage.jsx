@@ -345,8 +345,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               }}
               tabIndex={0}
               onClick={() => openView(item)}
-              className={`group cursor-pointer rounded-xl border bg-white p-4 shadow-xs transition-all hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-                anchorId === item.id ? 'border-indigo-400 ring-2 ring-indigo-200' : 'border-slate-200'
+              className={`card-hover-lift group cursor-pointer rounded-xl border bg-white p-4 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                anchorId === item.id ? 'border-indigo-400 ring-2 ring-indigo-200' : 'border-slate-200 hover:border-indigo-300'
               }`}
             >
               <div className="flex items-start justify-between gap-3">
