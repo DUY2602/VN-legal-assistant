@@ -28,12 +28,23 @@ export default function Toast({ toast, onClose }) {
   const v = VARIANT_STYLES[toast.variant] || VARIANT_STYLES.success;
   const Icon = v.icon;
 
+  const isError = toast.variant === 'error';
+  const isSuccess = !toast.variant || toast.variant === 'success';
+
   return (
     <div
       role="status"
-      className={`fixed right-5 bottom-5 z-50 flex items-center gap-3 rounded-lg border ${v.border} bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-lg`}
+      className={`fixed right-5 bottom-5 z-50 flex items-center gap-3 rounded-lg border ${v.border} bg-white px-4 py-3 text-sm font-medium text-slate-800 shadow-lg ${
+        isError ? 'animate-shake' : 'animate-fade-rise'
+      }`}
     >
-      <Icon className={`h-4 w-4 shrink-0 ${v.iconClass}`} />
+      {isSuccess ? (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 text-emerald-600" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M5 12.5l4.5 4.5L19 7.5" className="animate-check-draw" />
+        </svg>
+      ) : (
+        <Icon className={`h-4 w-4 shrink-0 ${v.iconClass}`} />
+      )}
       <span>{toast.message}</span>
       <button
         type="button"

@@ -339,7 +339,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                   setSelectedDoc(doc);
                   if (viewMode === 'list') setViewingDoc(doc);
                 }}
-                className={`group cursor-pointer rounded-xl border p-4 shadow-xs transition-[border-color,background-color,box-shadow] hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                className={`card-hover-lift group cursor-pointer rounded-xl border p-4 shadow-xs hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
                   selectedDoc?.id === doc.id
                     ? 'border-indigo-500 bg-indigo-50/30 ring-2 ring-indigo-200'
                     : 'border-slate-200 bg-white'
