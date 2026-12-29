@@ -9,10 +9,12 @@ import {
 } from 'lucide-react';
 
 function AnimatedCount({ value, duration = 360 }) {
-  const target = Number(value) || 0;
+  const isNumeric = typeof value === 'number' && Number.isFinite(value);
+  const target = isNumeric ? value : 0;
   const [display, setDisplay] = useState(target);
 
   useEffect(() => {
+    if (!isNumeric) return undefined;
     const prefersReduced =
       typeof window !== 'undefined' &&
       window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -30,9 +32,9 @@ function AnimatedCount({ value, duration = 360 }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [target, duration]);
+  }, [isNumeric, target, duration]);
 
-  return display;
+  return isNumeric ? display : value;
 }
 
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
