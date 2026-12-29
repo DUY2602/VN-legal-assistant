@@ -257,7 +257,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         )}
 
         {mode === 'edit' && (
-          <div className="flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">
+          <div className="animate-tab-swap flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">
             <button type="button" onClick={() => execCmd('bold')} title="In đậm" className="rounded p-1.5 hover:bg-white">
               <Bold className="h-3.5 w-3.5" />
             </button>
@@ -321,10 +321,12 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           )}
 
           {!loading && !error && mode === 'graph' && (
-            <RelationGraphPanel
-              selectedDoc={d}
-              onSelectDoc={onSelectDoc}
-            />
+            <div className="animate-tab-swap">
+              <RelationGraphPanel
+                selectedDoc={d}
+                onSelectDoc={onSelectDoc}
+              />
+            </div>
           )}
 
           {!loading && !error && mode === 'view' && !detail?.content && (

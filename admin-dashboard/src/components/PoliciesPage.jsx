@@ -809,7 +809,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             <div className="border-t border-slate-100 pt-3">
               <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
               {!readOnly && showHistory && (
-                <div className="mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
+                <div className="animate-tab-swap mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
                   {versionsLoading ? (
                     <p className="text-xs text-slate-500">Đang tải lịch sử phiên bản...</p>
                   ) : versionsError ? (

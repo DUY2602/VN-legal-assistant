@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   FileText,
   CheckCircle2,
@@ -7,6 +7,33 @@ import {
   ArrowRight,
   FileWarning,
 } from 'lucide-react';
+
+function AnimatedCount({ value, duration = 360 }) {
+  const target = Number(value) || 0;
+  const [display, setDisplay] = useState(target);
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || target === 0) {
+      setDisplay(target);
+      return undefined;
+    }
+    let raf = 0;
+    const start = performance.now();
+    const tick = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      setDisplay(Math.round(target * eased));
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [target, duration]);
+
+  return display;
+}
 
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
   const totalLaws = overview ? overview.total : laws.length;
@@ -80,13 +107,13 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           return (
             <div
               key={kpi.label}
-              className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs"
+              className="card-hover-lift rounded-xl border border-slate-200 bg-white p-5 shadow-xs"
             >
               <div className="flex items-start justify-between">
                 <div>
-                  <p className="text-xs font-medium text-slate-500">{kpi.label}</p>
+                  <p className="animate-fade-rise text-xs font-medium text-slate-500">{kpi.label}</p>
                   <p className="mt-2 text-2xl font-bold tracking-tight text-slate-900 tabular-nums">
-                    {kpi.value}
+                    <AnimatedCount value={kpi.value} />
                   </p>
                 </div>
                 <div className={`rounded-lg p-2.5 ${kpi.accent}`}>
