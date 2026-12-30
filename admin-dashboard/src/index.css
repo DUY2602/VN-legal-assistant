@@ -46,6 +46,10 @@
       transform 100ms var(--ease-ui);
   }
 
+  button:not(:disabled):hover {
+    transform: scale(1.03);
+  }
+
   button:not(:disabled):active {
     transform: scale(0.97);
   }
