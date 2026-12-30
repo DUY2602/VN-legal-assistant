@@ -733,30 +733,30 @@ export default function PoliciesPage({
             </div>
 
             {detailTab === 'view' && (
-            <div className="animate-tab-swap grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
-                <p className="text-[11px] font-medium text-slate-500">Tên chính sách</p>
-                <p className="mt-0.5 font-medium text-slate-900">{selected.title}</p>
+            <div className="animate-tab-swap grid shrink-0 grid-cols-2 gap-2 sm:grid-cols-5">
+              <div className="col-span-2 rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-1.5 sm:col-span-5">
+                <p className="text-[11px] font-bold text-slate-700">Tên chính sách</p>
+                <p className="mt-0.5 text-sm font-semibold text-slate-900">{selected.title}</p>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-[11px] font-medium text-slate-500">Danh mục</p>
-                <p className="mt-0.5 text-xs text-slate-800">{selected.category}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Danh mục</p>
+                <p className="mt-0.5 truncate text-xs text-slate-800" title={selected.category}>{selected.category}</p>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-[11px] font-medium text-slate-500">Phiên bản</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Phiên bản</p>
                 <p className="mt-0.5 text-xs font-semibold text-slate-800 tabular-nums">v{selected.version}</p>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-[11px] font-medium text-slate-500">Ngày hiệu lực</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Ngày hiệu lực</p>
                 <p className="mt-0.5 text-xs text-slate-800 tabular-nums">{selected.effectiveDate}</p>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-[11px] font-medium text-slate-500">Trạng thái</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Trạng thái</p>
                 <p className="mt-0.5 text-xs font-medium text-slate-800">{selected.status}</p>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
-                <p className="text-[11px] font-medium text-slate-500">Phạm vi áp dụng</p>
-                <p className="mt-0.5 text-xs text-slate-800">{selected.jurisdiction}</p>
+              <div className="col-span-2 rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5 sm:col-span-1">
+                <p className="text-[11px] font-bold text-slate-700">Phạm vi áp dụng</p>
+                <p className="mt-0.5 truncate text-xs text-slate-800" title={selected.jurisdiction}>{selected.jurisdiction}</p>
               </div>
             </div>
             )}
@@ -849,8 +849,8 @@ export default function PoliciesPage({
                 </div>
               </form>
             )}
-            <div className="border-t border-slate-100 pt-3">
-              <p className="mb-1.5 text-xs font-medium text-slate-500">Nội dung chính sách</p>
+            <div className="border-t border-slate-100 pt-2.5">
+              <p className="mb-1.5 text-xs font-bold text-slate-800">Nội dung chính sách</p>
               {!readOnly && showHistory && (
                 <div className="animate-tab-swap mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
                   {versionsLoading ? (
@@ -1008,11 +1008,11 @@ export default function PoliciesPage({
                 const safeHtml = sanitizePolicyHtml(raw);
                 return safeHtml ? (
                   <div
-                    className="max-h-[52vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
+                    className="min-h-[42vh] max-h-[58vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
                     dangerouslySetInnerHTML={{ __html: safeHtml }}
                   />
                 ) : (
-                  <div className="max-h-[52vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800">
+                  <div className="min-h-[42vh] max-h-[58vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800">
                     {raw}
                   </div>
                 );
