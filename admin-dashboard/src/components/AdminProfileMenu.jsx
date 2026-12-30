@@ -200,7 +200,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
               <div ref={railRef} className="relative flex flex-row gap-1 md:flex-col">
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute right-0 left-0 top-0 hidden rounded-lg border border-teal-400/60 bg-teal-400/12 transition-[transform,height,opacity] duration-200 ease-out motion-reduce:transition-none md:block"
+                  className="pointer-events-none absolute right-0 left-0 top-0 hidden rounded-lg border border-teal-400/70 bg-teal-400/15 transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none md:block"
                   style={{
                     opacity: pill.opacity,
                     height: `${pill.height}px`,
@@ -221,7 +221,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                       onClick={() => setActiveTab(tab.id)}
                       className={`spotlight-item relative z-10 flex items-center gap-2.5 rounded-lg border px-3 py-2 text-left text-xs font-medium ${
                         active
-                          ? 'border-teal-400/60 bg-teal-400/12 font-semibold text-white md:border-transparent md:bg-transparent'
+                          ? 'border-teal-400/60 bg-teal-400/12 font-semibold text-white md:border-transparent md:bg-transparent md:hover:border-transparent md:hover:bg-transparent'
                           : 'border-transparent text-slate-300 hover:border-teal-400/35 hover:bg-white/[0.04] hover:text-white'
                       }`}
                     >
