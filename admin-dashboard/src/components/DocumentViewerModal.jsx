@@ -228,29 +228,29 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         </div>
 
         {mode === 'view' && (
-          <div className="animate-tab-swap grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          <div className="animate-tab-swap grid shrink-0 grid-cols-1 gap-2 sm:grid-cols-3">
             {d.title && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
-                <p className="text-xs font-medium text-slate-500">Tên văn bản</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-1.5 sm:col-span-3">
+                <p className="text-[11px] font-bold text-slate-700">Tên văn bản</p>
                 <p className="mt-0.5 text-sm font-semibold leading-snug text-slate-900">{d.title}</p>
               </div>
             )}
             {d.type && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-xs font-medium text-slate-500">Loại văn bản</p>
-                <p className="mt-0.5 text-sm text-slate-800">{d.type}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Loại văn bản</p>
+                <p className="mt-0.5 truncate text-xs text-slate-800" title={d.type}>{d.type}</p>
               </div>
             )}
             {d.status && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2">
-                <p className="text-xs font-medium text-slate-500">Tình trạng hiệu lực</p>
-                <p className="mt-0.5 text-sm font-medium text-slate-800">{d.status}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Tình trạng hiệu lực</p>
+                <p className="mt-0.5 truncate text-xs font-medium text-slate-800" title={d.status}>{d.status}</p>
               </div>
             )}
             {d.agency && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 sm:col-span-2">
-                <p className="text-xs font-medium text-slate-500">Cơ quan ban hành</p>
-                <p className="mt-0.5 text-sm text-slate-800">{d.agency}</p>
+              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+                <p className="text-[11px] font-bold text-slate-700">Cơ quan ban hành</p>
+                <p className="mt-0.5 truncate text-xs text-slate-800" title={d.agency}>{d.agency}</p>
               </div>
             )}
           </div>
@@ -294,7 +294,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           </div>
         )}
 
-        <div className="max-h-[55vh] overflow-y-auto overscroll-contain rounded-lg border border-slate-200 bg-slate-50 p-4">
+        <div className="min-h-[44vh] flex-1 max-h-[58vh] overflow-y-auto overscroll-contain rounded-lg border border-slate-200 bg-slate-50 p-4">
           {loading && <TextSkeleton lines={10} />}
 
           {!loading && error && (
