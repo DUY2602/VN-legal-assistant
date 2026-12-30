@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, Pencil, Trash2, Users, UserCheck, Shield } from 'lucide-react';
 import Modal from './Modal';
 import GlassDropdown from './GlassDropdown';
+import AuroraKpiCard from './AuroraKpiCard';
 import { TableSkeleton } from './Skeletons';
 import {
   createEmployee,
@@ -195,32 +196,26 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
 
   return (
     <div className="space-y-4">
-      {/* Mini Summary (synced with OverviewPage KPI card style) */}
+      {/* 3 Aurora KPI Cards (shared with OverviewPage) */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
-          <span className="inline-flex items-center rounded-md border border-blue-200 bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-800">
-            Tổng nhân sự
-          </span>
-          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
-            {employees.length}
-          </p>
-        </div>
-        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
-          <span className="inline-flex items-center rounded-md border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-800">
-            Đang hoạt động
-          </span>
-          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
-            {activeCount}
-          </p>
-        </div>
-        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
-          <span className="inline-flex items-center rounded-md border border-teal-200 bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800">
-            Quản trị viên (Admin)
-          </span>
-          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
-            {adminCount}
-          </p>
-        </div>
+        <AuroraKpiCard
+          icon={Users}
+          value={employees.length}
+          label="Tổng nhân sự"
+          bg="radial-gradient(ellipse 85% 95% at 96% 10%, rgba(56,189,248,0.55) 0%, rgba(125,211,252,0.28) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 58% 0%, rgba(216,180,254,0.38) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(226,232,240,0.45) 0%, transparent 60%), #ffffff"
+        />
+        <AuroraKpiCard
+          icon={UserCheck}
+          value={activeCount}
+          label="Đang hoạt động"
+          bg="radial-gradient(ellipse 85% 95% at 96% 18%, rgba(251,146,60,0.42) 0%, rgba(253,186,116,0.20) 38%, transparent 72%), radial-gradient(ellipse 70% 85% at 52% 5%, rgba(110,231,183,0.45) 0%, transparent 66%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(207,250,254,0.45) 0%, transparent 60%), #ffffff"
+        />
+        <AuroraKpiCard
+          icon={Shield}
+          value={adminCount}
+          label="Quản trị viên (Admin)"
+          bg="radial-gradient(ellipse 85% 95% at 96% 15%, rgba(34,211,238,0.52) 0%, rgba(103,232,249,0.24) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 56% 5%, rgba(251,146,60,0.24) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 18% 0%, rgba(252,231,243,0.45) 0%, transparent 60%), #ffffff"
+        />
       </div>
 
       {/* Pill Toolbar (exact SearchFilterBar design) */}

@@ -4,6 +4,7 @@ import { fetchRecentChanges } from '../services/adminApi';
 import Modal from './Modal';
 import { useSlidingPill } from './useSlidingPill';
 import GlassDropdown from './GlassDropdown';
+import AuroraKpiCard from './AuroraKpiCard';
 
 const TYPE_COLOR_MAP = {
   'Thông tư': '#2563eb',
@@ -537,32 +538,16 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
     <div className="space-y-5">
       {/* Row 1: 4 KPIs full-width (left-aligned aurora mesh cards: icon -> number -> plain title) */}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        {kpis.map((kpi) => {
-          const Icon = kpi.icon;
-          return (
-            <div
-              key={kpi.label}
-              style={{ background: kpi.bg }}
-              className={`card-hover-lift flex flex-col items-start justify-between rounded-2xl border p-5 text-left shadow-xs ${
-                kpi.alert ? 'border-rose-200/80' : 'border-slate-200/70'
-              }`}
-            >
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/60 bg-white text-slate-800 shadow-sm">
-                <Icon className="h-4 w-4" />
-              </span>
-              <p
-                className={`mt-4 text-[32px] font-bold leading-none tracking-tight tabular-nums ${
-                  kpi.alert ? 'text-rose-700' : 'text-slate-900'
-                }`}
-              >
-                <AnimatedCount value={kpi.value} />
-              </p>
-              <p className="mt-1.5 text-sm font-semibold text-slate-700">
-                {kpi.label}
-              </p>
-            </div>
-          );
-        })}
+        {kpis.map((kpi) => (
+          <AuroraKpiCard
+            key={kpi.label}
+            icon={kpi.icon}
+            value={<AnimatedCount value={kpi.value} />}
+            label={kpi.label}
+            bg={kpi.bg}
+            alert={kpi.alert}
+          />
+        ))}
       </div>
 
       {/* Row 2: 1/3 : 2/3 asymmetric columns */}
