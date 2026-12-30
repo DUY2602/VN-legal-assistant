@@ -445,7 +445,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       const rows = [
         { label: 'Còn hiệu lực', count: act, color: '#059669' },
         { label: 'Hết hiệu lực', count: exp, color: '#be123c' },
-        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#64748b' },
+        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#f59e0b' },
       ];
       return { rows, total: baseTotal };
     }
@@ -462,7 +462,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       rows: [
         { label: 'Còn hiệu lực', count: act, color: '#059669' },
         { label: 'Hết hiệu lực', count: exp, color: '#be123c' },
-        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#64748b' },
+        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#f59e0b' },
       ],
       total: baseTotal,
     };
