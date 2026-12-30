@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect, useLayoutEffect } from 'react';
+import { createPortal } from 'react-dom';
 import {
   LogOut,
   ChevronUp,
@@ -169,10 +170,10 @@ export default function AdminProfileMenu({ user, onLogout }) {
         )}
       </div>
 
-      {/* Liquid Glass 2-column Account Modal */}
-      {profileOpen && (
+      {/* Liquid Glass 2-column Account Modal (portaled to body to escape sidebar stacking context) */}
+      {profileOpen && createPortal(
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/65 p-4 backdrop-blur-sm"
           onClick={() => setProfileOpen(false)}
         >
           <div
@@ -180,7 +181,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
             aria-modal="true"
             aria-label="Thông tin tài khoản"
             onClick={(e) => e.stopPropagation()}
-            className="animate-modal-pop flex max-h-[86vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-slate-900/80 text-slate-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_24px_60px_rgba(0,0,0,0.45)] backdrop-blur-xl md:flex-row"
+            className="animate-modal-pop flex max-h-[86vh] min-h-[440px] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-slate-900/92 text-slate-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_28px_70px_rgba(0,0,0,0.55)] backdrop-blur-xl md:flex-row"
           >
             {/* Left rail */}
             <aside className="flex shrink-0 flex-col border-b border-white/10 bg-slate-950/30 p-4 md:w-56 md:border-r md:border-b-0">
@@ -249,6 +250,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
               <div className="flex-1 space-y-2.5 overflow-y-auto p-5">
                 {activeTab === 'profile' && (
                   <div key="profile" className="animate-tab-swap space-y-2.5">
+                    <p className="px-1 text-[11px] font-medium text-slate-400">Thông tin cơ bản</p>
                     {profileRows.map((row) => {
                       const Icon = row.icon;
                       return (
@@ -272,6 +274,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
 
                 {activeTab === 'permissions' && (
                   <div key="permissions" className="animate-tab-swap space-y-2.5">
+                    <p className="px-1 text-[11px] font-medium text-slate-400">Phạm vi truy cập</p>
                     <div
                       onMouseMove={handleSpotlight}
                       className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 text-xs hover:border-teal-400/40"
@@ -306,6 +309,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
 
                 {activeTab === 'session' && (
                   <div key="session" className="animate-tab-swap space-y-2.5">
+                    <p className="px-1 text-[11px] font-medium text-slate-400">Trạng thái kết nối</p>
                     <div
                       onMouseMove={handleSpotlight}
                       className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 text-xs hover:border-teal-400/40"
@@ -336,7 +340,8 @@ export default function AdminProfileMenu({ user, onLogout }) {
               </div>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </>
   );
