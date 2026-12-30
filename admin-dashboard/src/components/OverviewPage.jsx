@@ -156,7 +156,7 @@ function DonutChart({ items, total }) {
           <div className="flex items-center gap-2">
             <span
               className="h-2.5 w-2.5 shrink-0 rounded-full"
-              style={{ backgroundColor: DONUT_COLORS[hoverIdx % DONUT_COLORS.length] }}
+              style={{ backgroundColor: getTypeColor(activeItem.label, hoverIdx) }}
             />
             <span>
               <strong className="font-semibold text-white">{activeItem.label}:</strong>{' '}
@@ -628,7 +628,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
                       <span className="flex items-center gap-2 font-medium text-slate-700">
                         <span
                           className="h-2 w-2 rounded-full"
-                          style={{ backgroundColor: DONUT_COLORS[idx % DONUT_COLORS.length] }}
+                          style={{ backgroundColor: getTypeColor(item.label, idx) }}
                         />
                         {item.label}
                       </span>
