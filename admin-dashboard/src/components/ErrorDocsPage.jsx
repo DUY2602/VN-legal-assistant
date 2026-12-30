@@ -140,36 +140,36 @@ export default function ErrorDocsPage({
         </div>
       </div>
 
-      {/* Pill Toolbar (synced with SearchFilterBar) */}
-      <div className="sticky top-14 z-20 flex flex-col gap-2.5 rounded-full border border-slate-200 bg-white/95 px-3 py-2 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
-        <div className="flex flex-1 flex-wrap items-center gap-2">
-          <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Tìm số hiệu, lý do lỗi..."
-              className="w-full rounded-full border border-transparent bg-slate-50 py-1.5 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-300 focus:bg-white focus:outline-none"
-            />
-          </div>
-
-          <GlassDropdown
-            value={typeFilter}
-            onChange={(val) => setTypeFilter(val)}
-            options={[
-              'ALL',
-              'Lỗi tải / Rate-limit',
-              'Thiếu tệp đính kèm',
-              'File rỗng / Placeholder',
-              'Lỗi Metadata hiệu lực',
-              'Chính sách chưa duyệt',
-            ].map((v) => ({ value: v, label: v === 'ALL' ? 'Tất cả loại lỗi' : v }))}
+      {/* Pill Toolbar (exact SearchFilterBar design) */}
+      <div className="sticky top-14 z-20 flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-white/95 p-2 shadow-xs backdrop-blur-xs lg:top-2">
+        <div className="flex min-w-[200px] flex-1 items-center gap-2">
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Tìm số hiệu, lý do lỗi..."
+            className="w-full bg-transparent py-1.5 pr-2 pl-4 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none"
           />
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-900 text-white">
+            <Search className="h-4 w-4" />
+          </span>
         </div>
 
-        <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700 tabular-nums">
-          Tổng: <strong className="text-slate-900">{filtered.length}</strong> mục
+        <GlassDropdown
+          value={typeFilter}
+          onChange={(val) => setTypeFilter(val)}
+          options={[
+            'ALL',
+            'Lỗi tải / Rate-limit',
+            'Thiếu tệp đính kèm',
+            'File rỗng / Placeholder',
+            'Lỗi Metadata hiệu lực',
+            'Chính sách chưa duyệt',
+          ].map((v) => ({ value: v, label: v === 'ALL' ? 'Tất cả loại lỗi' : v }))}
+        />
+
+        <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-800 tabular-nums">
+          Tìm thấy {filtered.length} mục
         </span>
       </div>
 
