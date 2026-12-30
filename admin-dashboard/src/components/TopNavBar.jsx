@@ -35,13 +35,14 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
   if (!items.length) return null;
   return (
     <div className="space-y-1">
-      <p className="px-3 pb-1 text-[10px] font-semibold tracking-wider text-slate-400 uppercase">
+      <p className="px-3 pb-1 text-[10px] font-semibold tracking-wider text-slate-500 uppercase">
         {label}
       </p>
       {items.map((item) => {
         const Icon = ICONS[item.icon] || FileText;
         const isActive = activeTab === item.id;
         const count = counts[item.id];
+        const isErrorBadge = item.id === 'errors' && typeof count === 'number' && count > 0;
         return (
           <button
             key={item.id}
@@ -55,22 +56,26 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             className={`spotlight-item group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-sm ${
               isActive
                 ? 'border-transparent font-semibold text-slate-900'
-                : 'border-transparent font-medium text-slate-600 hover:border-teal-500/35 hover:bg-white/60 hover:text-slate-900'
+                : 'border-transparent font-medium text-slate-700 hover:border-teal-500/35 hover:bg-white/60 hover:text-slate-900'
             }`}
           >
             <span className="flex min-w-0 items-center gap-2.5">
               <Icon
                 className={`h-4 w-4 shrink-0 ${
-                  isActive ? 'text-teal-600' : 'text-slate-400 group-hover:text-slate-700'
+                  isActive ? 'text-teal-600' : 'text-slate-500 group-hover:text-slate-800'
                 }`}
               />
               <span className="truncate">{item.label}</span>
             </span>
             {typeof count === 'number' && count > 0 && (
               <span
-                className={`shrink-0 text-xs tabular-nums ${
-                  isActive ? 'font-semibold text-teal-700' : 'text-slate-400'
-                }`}
+                className={
+                  isActive
+                    ? 'inline-flex shrink-0 items-center justify-center rounded-full border border-teal-200/70 bg-teal-50 px-2 py-0.5 text-xs font-bold text-teal-700 tabular-nums'
+                    : `inline-flex min-w-[26px] shrink-0 items-center justify-center rounded-full border border-white/95 bg-white/80 px-2 py-0.5 text-xs font-semibold shadow-[0_1px_2px_rgba(15,23,42,0.06)] tabular-nums ${
+                        isErrorBadge ? 'text-amber-700' : 'text-slate-700'
+                      }`
+                }
               >
                 {count}
               </span>
