@@ -109,7 +109,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
           type="button"
           onMouseMove={handleSpotlight}
           onClick={() => setOpen((prev) => !prev)}
-          className="spotlight-item flex w-full items-center justify-between gap-2 rounded-lg border border-slate-300 bg-white/90 px-2.5 py-2 text-left text-slate-800 shadow-xs hover:border-teal-500/60 hover:bg-white"
+          className="spotlight-item flex w-full items-center justify-between gap-2 rounded-lg border border-slate-300 bg-white/75 px-2.5 py-2 text-left text-slate-800 shadow-xs backdrop-blur-sm hover:border-teal-500/60 hover:bg-white/90"
         >
           <span className="flex min-w-0 items-center gap-2.5">
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-600 text-xs font-bold text-white shadow-xs ring-1 ring-teal-700/20">

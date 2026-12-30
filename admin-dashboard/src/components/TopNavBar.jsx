@@ -23,7 +23,7 @@ const ICONS = {
 const MAIN_IDS = new Set(['overview', 'laws', 'policies']);
 
 const SIDEBAR_AURORA_BG =
-  'linear-gradient(180deg, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.88) 45%, rgba(255,255,255,0.82) 100%), radial-gradient(ellipse 140% 42% at 10% 8%, rgba(56,189,248,0.28) 0%, transparent 65%), radial-gradient(ellipse 130% 38% at 95% 42%, rgba(216,180,254,0.22) 0%, transparent 65%), radial-gradient(ellipse 140% 38% at 15% 76%, rgba(110,231,183,0.24) 0%, transparent 65%), radial-gradient(ellipse 120% 30% at 90% 96%, rgba(251,146,60,0.20) 0%, transparent 62%), #ffffff';
+  'radial-gradient(ellipse 140% 34% at 8% 6%, rgba(56,189,248,0.45) 0%, rgba(125,211,252,0.20) 45%, transparent 75%), radial-gradient(ellipse 130% 30% at 96% 32%, rgba(216,180,254,0.40) 0%, rgba(244,114,182,0.16) 45%, transparent 75%), radial-gradient(ellipse 140% 32% at 10% 62%, rgba(110,231,183,0.42) 0%, rgba(34,211,238,0.18) 45%, transparent 75%), radial-gradient(ellipse 130% 30% at 92% 94%, rgba(251,146,60,0.36) 0%, rgba(251,191,36,0.16) 45%, transparent 75%), #ffffff';
 
 function handleSpotlight(e) {
   const rect = e.currentTarget.getBoundingClientRect();
@@ -198,7 +198,7 @@ export default function TopNavBar({
           type="button"
           onMouseMove={handleSpotlight}
           onClick={onRefresh}
-          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white/90 px-3 py-2 text-xs font-medium text-slate-800 shadow-xs hover:border-teal-500/60 hover:bg-white hover:text-slate-900"
+          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white/75 px-3 py-2 text-xs font-medium text-slate-800 shadow-xs backdrop-blur-sm hover:border-teal-500/60 hover:bg-white/90 hover:text-slate-900"
         >
           <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
           <span>Làm mới</span>
