@@ -187,7 +187,7 @@ export default function App() {
     : 0;
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 lg:flex-row">
       <TopNavBar
         activeTab={safeTab}
         onSelectTab={(t) => {

@@ -1,20 +1,16 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import {
   LayoutDashboard,
   Scale,
   FileText,
   AlertTriangle,
   Users,
-  Search,
   RefreshCw,
+  Menu,
+  X,
 } from 'lucide-react';
 import AdminProfileMenu from './AdminProfileMenu';
-import {
-  TOP_NAV_ITEMS,
-  getSearchConfigForTab,
-  nextNavCollapsed,
-  SHARED_DOC_STYLES,
-} from './navConfig';
+import { TOP_NAV_ITEMS } from './navConfig';
 
 const ICONS = {
   LayoutDashboard,
@@ -31,8 +27,6 @@ export default function TopNavBar({
   apiConnected = false,
   loading = false,
   onRefresh,
-  onNotify,
-  onGlobalSearch,
   currentUser = null,
   onLogout,
 }) {
@@ -40,137 +34,158 @@ export default function TopNavBar({
   const visibleNavItems = isAdmin
     ? TOP_NAV_ITEMS
     : TOP_NAV_ITEMS.filter((it) => it.id !== 'errors' && it.id !== 'employees');
-  const [collapsed, setCollapsed] = useState(false);
-  const [quickQuery, setQuickQuery] = useState('');
-  const [indicator, setIndicator] = useState({ left: 0, width: 0 });
-  const navTrackRef = useRef(null);
-  const btnRefs = useRef({});
+  const [drawerOpen, setDrawerOpen] = useState(false);
 
-  useEffect(() => {
-    const onScroll = () => setCollapsed((prev) => nextNavCollapsed(window.scrollY, prev));
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  useLayoutEffect(() => {
-    const updateIndicator = () => {
-      const btn = btnRefs.current[activeTab];
-      if (btn && navTrackRef.current) {
-        setIndicator({ left: btn.offsetLeft, width: btn.offsetWidth });
-      }
-    };
-    updateIndicator();
-    window.addEventListener('resize', updateIndicator);
-    return () => window.removeEventListener('resize', updateIndicator);
-  }, [activeTab, collapsed]);
-
-  const searchCfg = getSearchConfigForTab(activeTab);
-
-  const handleQuickSubmit = (e) => {
-    e.preventDefault();
-    if (!quickQuery.trim()) return;
-    if (onGlobalSearch) {
-      onGlobalSearch(quickQuery.trim());
-    } else if (activeTab === 'overview') {
-      onSelectTab('laws');
-    }
+  const handleSelect = (id) => {
+    setDrawerOpen(false);
+    onSelectTab(id);
   };
 
-  return (
-    <header
-      className={`sticky top-0 z-40 h-20 border-b border-slate-200 bg-white transition-shadow duration-200 motion-reduce:transition-none ${
-        collapsed ? 'shadow-sm' : ''
-      }`}
-    >
-      <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
-        {/* Brand */}
+  const sidebarContent = (
+    <div className="flex h-full flex-col text-slate-200">
+      {/* Brand */}
+      <div className="flex items-center justify-between border-b border-slate-800/80 px-4 py-4">
         <button
           type="button"
-          onClick={() => onSelectTab('overview')}
-          className="flex shrink-0 items-center gap-2.5 text-left focus:outline-none"
+          onClick={() => handleSelect('overview')}
+          className="flex items-center gap-2.5 text-left focus:outline-none"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-900 text-white shadow-xs">
-            <Scale className="h-5 w-5" />
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-800 text-white ring-1 ring-white/10">
+            <Scale className="h-4 w-4" />
           </span>
-          <span className="hidden leading-tight md:block">
-            <span className="block text-sm font-bold text-slate-900">VN Legal</span>
-            <span className="flex items-center gap-1 text-[11px] text-slate-500">
-              <span
-                className={`inline-block h-1.5 w-1.5 rounded-full ${
-                  apiConnected ? 'bg-emerald-500' : 'bg-amber-400'
-                }`}
-              />
-              {apiConnected ? 'Supabase Live' : 'Offline'}
-            </span>
+          <span className="flex items-center gap-2">
+            <span className="text-sm font-bold tracking-tight text-white">VN Legal</span>
+            <span
+              title={apiConnected ? 'Đang kết nối' : 'Ngoại tuyến'}
+              className={`inline-block h-2 w-2 rounded-full ${
+                apiConnected ? 'bg-emerald-400' : 'bg-amber-400'
+              }`}
+            />
           </span>
         </button>
+        <button
+          type="button"
+          onClick={() => setDrawerOpen(false)}
+          className="rounded-md p-1 text-slate-400 hover:bg-slate-800 hover:text-white lg:hidden"
+          aria-label="Đóng menu"
+        >
+          <X className="h-4 w-4" />
+        </button>
+      </div>
 
-        {/* Center: Always keep full navigation tabs visible & sticky */}
-        <div className="flex min-w-0 flex-1 justify-center">
-          <nav
-            ref={navTrackRef}
-            aria-label="Điều hướng chính"
-            className={SHARED_DOC_STYLES.navTrack}
-          >
-              {visibleNavItems.map((item) => {
-                const Icon = ICONS[item.icon] || FileText;
-                const isActive = activeTab === item.id;
-                const count = counts[item.id];
-                return (
-                  <button
-                    key={item.id}
-                    ref={(el) => {
-                      btnRefs.current[item.id] = el;
-                    }}
-                    type="button"
-                    aria-current={isActive ? 'page' : undefined}
-                    onClick={() => onSelectTab(item.id)}
-                    className={`${SHARED_DOC_STYLES.navItem} ${
-                      isActive ? 'font-semibold text-indigo-900' : 'text-slate-600'
-                    }`}
-                  >
-                    <Icon
-                      className={`h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-110 motion-reduce:transform-none ${
-                        isActive ? 'text-indigo-900' : 'text-slate-400 group-hover:text-slate-700'
-                      }`}
-                    />
-                    <span>{item.label}</span>
-                    {typeof count === 'number' && count > 0 && (
-                      <span
-                        className={`hidden rounded-full px-1.5 py-0.5 text-[10px] font-semibold lg:inline-block ${
-                          isActive
-                            ? 'bg-indigo-100 text-indigo-900'
-                            : 'bg-slate-100 text-slate-600'
-                        }`}
-                      >
-                        {count}
-                      </span>
-                    )}
-                  </button>
-                );
-              })}
-              <span
-                aria-hidden="true"
-                className={SHARED_DOC_STYLES.underline}
-                style={{ left: indicator.left, width: indicator.width }}
-              />
-            </nav>
-        </div>
+      {/* Navigation */}
+      <nav aria-label="Điều hướng chính" className="flex-1 space-y-1 overflow-y-auto px-3 py-4">
+        {visibleNavItems.map((item) => {
+          const Icon = ICONS[item.icon] || FileText;
+          const isActive = activeTab === item.id;
+          const count = counts[item.id];
+          return (
+            <button
+              key={item.id}
+              type="button"
+              aria-current={isActive ? 'page' : undefined}
+              onClick={() => handleSelect(item.id)}
+              className={`group flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors duration-150 motion-reduce:transition-none ${
+                isActive
+                  ? 'bg-slate-800 font-semibold text-white ring-1 ring-white/10'
+                  : 'text-slate-300 hover:bg-slate-800/60 hover:text-white'
+              }`}
+            >
+              <span className="flex min-w-0 items-center gap-2.5">
+                <Icon
+                  className={`h-4 w-4 shrink-0 ${
+                    isActive ? 'text-white' : 'text-slate-400 group-hover:text-slate-200'
+                  }`}
+                />
+                <span className="truncate">{item.label}</span>
+              </span>
+              {typeof count === 'number' && count > 0 && (
+                <span
+                  className={`shrink-0 text-xs tabular-nums ${
+                    isActive ? 'text-slate-200' : 'text-slate-400'
+                  }`}
+                >
+                  {count}
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </nav>
 
-        {/* Right actions */}
-        <div className="flex shrink-0 items-center gap-2">
-          <button
-            type="button"
-            onClick={onRefresh}
-            className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
-          >
-            <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
-            <span className="hidden sm:inline">Làm mới</span>
-          </button>
+      {/* Footer actions */}
+      <div className="space-y-2 border-t border-slate-800/80 p-3">
+        <button
+          type="button"
+          onClick={onRefresh}
+          className="flex w-full items-center justify-center gap-2 rounded-lg border border-slate-700/80 bg-slate-800/70 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-slate-800 hover:text-white"
+        >
+          <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
+          <span>Làm mới</span>
+        </button>
+        <div className="rounded-lg bg-slate-800/40 px-1 py-1">
           <AdminProfileMenu user={currentUser} onLogout={onLogout} />
         </div>
       </div>
-    </header>
+    </div>
+  );
+
+  return (
+    <>
+      {/* Mobile slim header (< lg) */}
+      <header
+        className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-slate-800 px-4 text-white lg:hidden"
+        style={{ backgroundColor: 'var(--surface-sidebar)' }}
+      >
+        <div className="flex items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => setDrawerOpen(true)}
+            className="rounded-md p-1.5 text-slate-200 hover:bg-slate-800"
+            aria-label="Mở menu"
+          >
+            <Menu className="h-5 w-5" />
+          </button>
+          <span className="text-sm font-bold tracking-tight">VN Legal</span>
+          <span
+            className={`inline-block h-2 w-2 rounded-full ${
+              apiConnected ? 'bg-emerald-400' : 'bg-amber-400'
+            }`}
+          />
+        </div>
+        <button
+          type="button"
+          onClick={onRefresh}
+          className="rounded-md p-1.5 text-slate-200 hover:bg-slate-800"
+          aria-label="Làm mới"
+        >
+          <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
+        </button>
+      </header>
+
+      {/* Mobile drawer backdrop + panel */}
+      {drawerOpen && (
+        <div className="fixed inset-0 z-50 flex lg:hidden">
+          <div
+            className="fixed inset-0 bg-slate-950/60"
+            onClick={() => setDrawerOpen(false)}
+          />
+          <aside
+            className="relative z-10 h-full w-60 max-w-[80vw] shadow-xl"
+            style={{ backgroundColor: 'var(--surface-sidebar)' }}
+          >
+            {sidebarContent}
+          </aside>
+        </div>
+      )}
+
+      {/* Desktop sticky sidebar (lg+) */}
+      <aside
+        className="sticky top-0 hidden h-screen w-[232px] shrink-0 border-r border-slate-800 lg:block"
+        style={{ backgroundColor: 'var(--surface-sidebar)' }}
+      >
+        {sidebarContent}
+      </aside>
+    </>
   );
 }
