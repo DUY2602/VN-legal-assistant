@@ -2,9 +2,9 @@
 
 :root {
   --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
-  --surface-canvas: #f5f7fa;
+  --surface-canvas: #f1f5f9;
   --surface-card: #ffffff;
-  --surface-sidebar: #0c1118;
+  --surface-sidebar: #1e293b;
   --border-subtle: #e2e8f0;
   --accent-primary: #0f172a;
   --accent-navy: #1e3a8a;

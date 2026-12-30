@@ -64,14 +64,14 @@ export default function TopNavBar({
               onClick={() => handleSelect(item.id)}
               className={`group flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors duration-150 motion-reduce:transition-none ${
                 isActive
-                  ? 'bg-white font-semibold text-slate-900 shadow-xs'
+                  ? 'border-l-2 border-sky-300 bg-white/12 font-semibold text-slate-50 ring-1 ring-white/10'
                   : 'text-slate-300 hover:bg-white/10 hover:text-white'
               }`}
             >
               <span className="flex min-w-0 items-center gap-2.5">
                 <Icon
                   className={`h-4 w-4 shrink-0 ${
-                    isActive ? 'text-slate-900' : 'text-slate-400 group-hover:text-slate-200'
+                    isActive ? 'text-sky-200' : 'text-slate-400 group-hover:text-slate-200'
                   }`}
                 />
                 <span className="truncate">{item.label}</span>
@@ -79,7 +79,7 @@ export default function TopNavBar({
               {typeof count === 'number' && count > 0 && (
                 <span
                   className={`shrink-0 text-xs tabular-nums ${
-                    isActive ? 'font-semibold text-slate-700' : 'text-slate-400'
+                    isActive ? 'font-semibold text-slate-100' : 'text-slate-400'
                   }`}
                 >
                   {count}

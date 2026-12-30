@@ -175,7 +175,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 setMode('view');
               }}
               className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                mode === 'view' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
+                mode === 'view' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <Eye className="h-3.5 w-3.5" />
@@ -201,7 +201,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                   setMode('graph');
                 }}
                 className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                  mode === 'graph' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
+                  mode === 'graph' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <GitFork className="h-3.5 w-3.5" />
@@ -217,7 +217,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 onClick={() => setMode('edit')}
                 disabled={loading || Boolean(error)}
                 className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none disabled:opacity-40 ${
-                  mode === 'edit' ? 'text-indigo-900' : 'text-slate-600 hover:text-slate-900'
+                  mode === 'edit' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <Pencil className="h-3.5 w-3.5" />
@@ -349,7 +349,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               suppressContentEditableWarning
               onInput={() => setDirty(true)}
               style={{ fontSize }}
-              className="min-h-[260px] rounded bg-white p-3 text-[13.5px] leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-300"
+              className="min-h-[260px] rounded bg-white p-3 text-[13.5px] leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-400"
             />
           )}
         </div>
@@ -361,13 +361,13 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               value={summary}
               onChange={(e) => setSummary(e.target.value)}
               placeholder="Tóm tắt thay đổi (lưu kèm phiên bản mới)..."
-              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-400 focus:outline-none"
+              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-500 focus:outline-none"
             />
             <button
               type="button"
               disabled={saving}
               onClick={handleSave}
-              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-indigo-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-indigo-800 disabled:opacity-50"
+              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
             >
               {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Save className="h-3.5 w-3.5" />}
               Lưu phiên bản mới

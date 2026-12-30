@@ -112,14 +112,14 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
             <button
               type="button"
               onClick={onBack}
-              className="mb-1 inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium text-indigo-700 hover:bg-indigo-50"
+              className="mb-1 inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium text-slate-900 hover:bg-slate-100"
             >
               <ArrowLeft className="h-3 w-3" />
               Quay lại
             </button>
           )}
           <p className="text-xs font-medium text-slate-500">Đồ thị quan hệ 1 bước (Neo4j)</p>
-          <h3 className="truncate text-sm font-bold text-indigo-900">{selectedDoc.docNo}</h3>
+          <h3 className="truncate text-sm font-bold text-slate-900">{selectedDoc.docNo}</h3>
         </div>
         <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
           {selectedDoc.type}
@@ -324,7 +324,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                           setRelPage(1);
                         }}
                         placeholder="Tìm trong danh sách quan hệ..."
-                        className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pr-3 pl-8 text-xs text-slate-800 placeholder:text-slate-400 focus:border-indigo-400 focus:outline-none"
+                        className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pr-3 pl-8 text-xs text-slate-800 placeholder:text-slate-400 focus:border-slate-500 focus:outline-none"
                       />
                     </div>
                     <p className="text-[11px] text-slate-500">
@@ -338,13 +338,13 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                         <div
                           key={targetId}
                           className={`overflow-hidden rounded-lg border text-xs ${
-                            isHighlighted ? 'border-indigo-400 ring-1 ring-indigo-300' : 'border-slate-200'
+                            isHighlighted ? 'border-slate-500 ring-1 ring-slate-400' : 'border-slate-200'
                           }`}
                         >
                           <button
                             type="button"
                             onClick={() => setExpandedGroups((prev) => ({ ...prev, [targetId]: !prev[targetId] }))}
-                            className="flex w-full items-center justify-between gap-2 bg-slate-50 px-3 py-2 text-left hover:bg-indigo-50/60"
+                            className="flex w-full items-center justify-between gap-2 bg-slate-50 px-3 py-2 text-left hover:bg-slate-100/60"
                           >
                             <div className="flex min-w-0 items-center gap-1.5">
                               {isOpen ? (
@@ -353,11 +353,11 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                                 <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-500" />
                               )}
                               <div className="min-w-0">
-                                <p className="font-semibold text-indigo-900">{target.docNo || targetId}</p>
+                                <p className="font-semibold text-slate-900">{target.docNo || targetId}</p>
                                 <p className="truncate text-[11px] text-slate-500">{target.title || ''}</p>
                               </div>
                             </div>
-                            <span className="shrink-0 rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-semibold text-indigo-800">
+                            <span className="shrink-0 rounded-full bg-slate-200 px-2 py-0.5 text-[10px] font-semibold text-slate-800">
                               {edges.length} chi tiết
                             </span>
                           </button>
@@ -368,15 +368,15 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                                   key={`${targetId}-${edge.type}-${idx}`}
                                   type="button"
                                   onClick={() => onSelectDoc?.({ id: targetId, docNo: target.docNo || targetId, title: target.title || '', type: target.type || '' })}
-                                  className="flex w-full items-center justify-between gap-2 px-4 py-1.5 text-left text-[11px] hover:bg-indigo-50"
+                                  className="flex w-full items-center justify-between gap-2 px-4 py-1.5 text-left text-[11px] hover:bg-slate-100"
                                 >
                                   <div className="min-w-0">
-                                    <span className="font-medium text-indigo-800">{formatRelVi(edge.type)}</span>
+                                    <span className="font-medium text-slate-800">{formatRelVi(edge.type)}</span>
                                     <p className="mt-0.5 line-clamp-2 text-[10px] text-slate-500">
                                       {edge.evidence || 'Chưa xác định điều khoản'}
                                     </p>
                                   </div>
-                                  <span className="shrink-0 font-medium text-indigo-700">Mở văn bản →</span>
+                                  <span className="shrink-0 font-medium text-slate-900">Mở văn bản →</span>
                                 </button>
                               ))}
                             </div>
@@ -420,19 +420,19 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       type="button"
                       key={`${edge.target}-${edge.type}-${idx}`}
                       onClick={() => onSelectDoc?.({ id: edge.target, docNo: target.docNo || edge.target, title: target.title || '', type: target.type || '' })}
-                      className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 ${
+                      className={`flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:border-slate-400 hover:bg-slate-100/60 ${
                         isHighlighted
-                          ? 'border-indigo-400 bg-indigo-50 ring-1 ring-indigo-300'
+                          ? 'border-slate-500 bg-slate-100 ring-1 ring-slate-400'
                           : 'border-slate-100 bg-slate-50'
                       }`}
                     >
                       <div className="min-w-0">
-                        <p className="font-semibold text-indigo-900">{target.docNo || edge.target}</p>
+                        <p className="font-semibold text-slate-900">{target.docNo || edge.target}</p>
                         <p className="line-clamp-2 text-slate-500">
                           {edge.evidence || target.title || 'Chưa xác định điều khoản'}
                         </p>
                       </div>
-                      <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
+                      <span className="shrink-0 rounded bg-white px-2 py-0.5 text-[10px] font-semibold text-slate-900">
                         {label}
                       </span>
                     </button>
