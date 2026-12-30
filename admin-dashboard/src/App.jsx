@@ -188,7 +188,11 @@ export default function App() {
     : 0;
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 lg:flex-row">
+    <div className="relative isolate flex min-h-screen flex-col bg-transparent text-slate-900 lg:flex-row">
+      <div
+        aria-hidden="true"
+        className="aurora-canvas-bg pointer-events-none fixed inset-0 -z-10"
+      />
       <TopNavBar
         activeTab={safeTab}
         onSelectTab={(t) => {
@@ -213,7 +217,7 @@ export default function App() {
         }}
       />
 
-      <main className="flex-1 p-4 sm:p-6">
+      <main className="relative z-0 flex-1 bg-transparent p-4 sm:p-6">
         <div className="mx-auto max-w-7xl space-y-4">
           <div>
             <h1 className="text-lg font-bold text-slate-900 sm:text-xl">
