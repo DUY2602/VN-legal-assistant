@@ -176,7 +176,11 @@ function DonutChart({ items, total }) {
           return (
             <li
               key={item.label}
-              onMouseEnter={() => setHoverIdx(idx)}
+              onMouseEnter={(e) => {
+                updateCursor(e);
+                setHoverIdx(idx);
+              }}
+              onMouseMove={updateCursor}
               onMouseLeave={() => setHoverIdx(null)}
               className={`flex cursor-pointer items-center justify-between gap-2 rounded-md px-1.5 py-0.5 transition-colors duration-150 ${
                 isHovered ? 'bg-slate-100' : ''
