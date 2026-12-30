@@ -1,6 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, PieChart, List } from 'lucide-react';
 import { fetchRecentChanges } from '../services/adminApi';
+import Modal from './Modal';
+
+const TYPE_COLOR_MAP = {
+  'Thông tư': '#2563eb',
+  'Nghị định': '#10b981',
+  'Nghị quyết': '#f59e0b',
+  'Văn bản hợp nhất': '#ef4444',
+  'Luật': '#8b5cf6',
+  'Thông tư liên tịch': '#06b6d4',
+  'Quyết định': '#ec4899',
+  'Chỉ thị': '#84cc16',
+  'Bộ luật': '#f97316',
+};
+
+const FALLBACK_COLORS = ['#14b8a6', '#3b82f6', '#a855f7', '#eab308', '#f43f5e'];
+
+function getTypeColor(label, idx) {
+  return TYPE_COLOR_MAP[label] || FALLBACK_COLORS[idx % FALLBACK_COLORS.length];
+}
 
 const ACTION_BADGE = {
   add: { label: 'Thêm mới', cls: 'border-emerald-200 bg-emerald-50 text-emerald-800' },
@@ -91,8 +110,10 @@ function DonutChart({ items, total }) {
           {items.map((item, idx) => {
             const pct = total ? item.count / total : 0;
             const dash = pct * circ;
+            const gap = items.length > 1 && dash > 1.5 ? 1.5 : 0;
             const isHovered = hoverIdx === idx;
             const dimmed = hoverIdx !== null && !isHovered;
+            const color = getTypeColor(item.label, idx);
             const seg = (
               <circle
                 key={item.label}
@@ -100,12 +121,12 @@ function DonutChart({ items, total }) {
                 cy="75"
                 r={radius}
                 fill="none"
-                stroke={DONUT_COLORS[idx % DONUT_COLORS.length]}
+                stroke={color}
                 strokeWidth={isHovered ? stroke + 4 : stroke}
-                strokeDasharray={`${dash} ${circ - dash}`}
+                strokeDasharray={`${Math.max(0, dash - gap)} ${circ - Math.max(0, dash - gap)}`}
                 strokeDashoffset={-offset}
                 className="cursor-pointer transition-[opacity,stroke-width] duration-150 ease-out motion-reduce:transition-none"
-                style={{ opacity: dimmed ? 0.4 : 1 }}
+                style={{ opacity: dimmed ? 0.38 : 1 }}
                 onMouseEnter={() => setHoverIdx(idx)}
               />
             );
@@ -147,8 +168,8 @@ function DonutChart({ items, total }) {
         </div>
       )}
 
-      <ul className="w-full flex-1 space-y-2 text-xs">
-        {items.slice(0, 6).map((item, idx) => {
+      <ul className="w-full flex-1 space-y-1.5 text-xs">
+        {items.map((item, idx) => {
           const pct = total ? Math.round((item.count / total) * 100) : 0;
           const isHovered = hoverIdx === idx;
           return (
@@ -156,14 +177,14 @@ function DonutChart({ items, total }) {
               key={item.label}
               onMouseEnter={() => setHoverIdx(idx)}
               onMouseLeave={() => setHoverIdx(null)}
-              className={`flex cursor-pointer items-center justify-between gap-2 rounded-md px-1.5 py-1 transition-colors duration-150 ${
+              className={`flex cursor-pointer items-center justify-between gap-2 rounded-md px-1.5 py-0.5 transition-colors duration-150 ${
                 isHovered ? 'bg-slate-100' : ''
               }`}
             >
               <span className="flex min-w-0 items-center gap-2">
                 <span
                   className="h-2.5 w-2.5 shrink-0 rounded-full"
-                  style={{ backgroundColor: DONUT_COLORS[idx % DONUT_COLORS.length] }}
+                  style={{ backgroundColor: getTypeColor(item.label, idx) }}
                 />
                 <span className="truncate font-medium text-slate-700">{item.label}</span>
               </span>
@@ -238,30 +259,8 @@ function DualLineChart({ laws, policies, rangeMonths }) {
     return true;
   };
 
-  const handleMouseMove = (e) => {
-    const svg = e.currentTarget;
-    const ctm = svg.getScreenCTM?.();
-    let svgX;
-    if (ctm && typeof svg.createSVGPoint === 'function') {
-      const pt = svg.createSVGPoint();
-      pt.x = e.clientX;
-      pt.y = e.clientY;
-      svgX = pt.matrixTransform(ctm.inverse()).x;
-    } else {
-      const rect = svg.getBoundingClientRect();
-      if (!rect.width) return;
-      svgX = ((e.clientX - rect.left) / rect.width) * W;
-    }
-    let best = 0;
-    let bestDist = Infinity;
-    for (let i = 0; i < series.length; i += 1) {
-      const dist = Math.abs(xAt(i) - svgX);
-      if (dist < bestDist) {
-        bestDist = dist;
-        best = i;
-      }
-    }
-    setHoverIdx(best);
+  const handlePointEnter = (idx, e) => {
+    setHoverIdx(idx);
     const wrapRect = wrapRef.current?.getBoundingClientRect();
     if (wrapRect) {
       setCursor({ x: e.clientX - wrapRect.left, y: e.clientY - wrapRect.top });
@@ -269,8 +268,8 @@ function DualLineChart({ laws, policies, rangeMonths }) {
   };
 
   const hovered = hoverIdx !== null ? series[hoverIdx] : null;
-  const flipRight = cursor.x < 170;
-  const flipDown = cursor.y < 86;
+  const flipRight = cursor.x < 165;
+  const flipDown = cursor.y < 92;
 
   return (
     <div className="space-y-3">
@@ -285,13 +284,13 @@ function DualLineChart({ laws, policies, rangeMonths }) {
         </span>
       </div>
 
-      <div ref={wrapRef} className="relative overflow-x-auto">
-        <svg
-          viewBox={`0 0 ${W} ${H}`}
-          className="h-[230px] w-full min-w-[520px] cursor-crosshair"
-          onMouseMove={handleMouseMove}
-          onMouseLeave={() => setHoverIdx(null)}
-        >
+      <div ref={wrapRef} className="relative">
+        <div className="overflow-x-auto">
+          <svg
+            viewBox={`0 0 ${W} ${H}`}
+            className="h-[230px] w-full min-w-[520px]"
+            onMouseLeave={() => setHoverIdx(null)}
+          >
           {/* Y gridlines & bold ticks */}
           {yTicks.map((t) => (
             <g key={t}>
@@ -361,6 +360,26 @@ function DualLineChart({ laws, policies, rangeMonths }) {
                   strokeWidth={active ? 1.8 : 0}
                   className="transition-[r] duration-150 ease-out motion-reduce:transition-none"
                 />
+                <circle
+                  cx={xAt(i)}
+                  cy={yAt(s.laws)}
+                  r="12"
+                  fill="transparent"
+                  className="cursor-pointer"
+                  onMouseEnter={(e) => handlePointEnter(i, e)}
+                  onMouseMove={(e) => handlePointEnter(i, e)}
+                  onMouseLeave={() => setHoverIdx(null)}
+                />
+                <circle
+                  cx={xAt(i)}
+                  cy={yAt(s.policies)}
+                  r="12"
+                  fill="transparent"
+                  className="cursor-pointer"
+                  onMouseEnter={(e) => handlePointEnter(i, e)}
+                  onMouseMove={(e) => handlePointEnter(i, e)}
+                  onMouseLeave={() => setHoverIdx(null)}
+                />
                 {isTickVisible(i) && (
                   <text
                     x={xAt(i)}
@@ -377,7 +396,8 @@ function DualLineChart({ laws, policies, rangeMonths }) {
               </g>
             );
           })}
-        </svg>
+          </svg>
+        </div>
 
         {hovered && (
           <div
@@ -420,6 +440,7 @@ function DualLineChart({ laws, policies, rangeMonths }) {
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
   const [typeMode, setTypeMode] = useState('donut');
   const [rangeMonths, setRangeMonths] = useState(12);
+  const [allChangesOpen, setAllChangesOpen] = useState(false);
 
   const totalLaws = overview ? overview.total : laws.length;
   const activeLaws = overview ? overview.active : laws.filter((l) => l.status === 'Còn hiệu lực').length;
@@ -653,14 +674,14 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       </div>
 
       {/* Row 4: Full-width Real Admin Change Log */}
-      <div className="card-hover-lift overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-xs">
+      <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white shadow-xs">
         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3.5">
           <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
             Thông báo thay đổi gần đây
           </h2>
           <button
             type="button"
-            onClick={() => onNavigate('laws')}
+            onClick={() => setAllChangesOpen(true)}
             className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 hover:text-slate-900"
           >
             Xem tất cả
@@ -703,6 +724,45 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           )}
         </ul>
       </div>
+
+      <Modal
+        open={allChangesOpen}
+        onClose={() => setAllChangesOpen(false)}
+        title="Tất cả thay đổi gần đây"
+        maxWidth="max-w-3xl"
+      >
+        {recentEvents.length === 0 ? (
+          <div className="py-10 text-center text-sm text-slate-500">
+            Hiện chưa có thay đổi gì
+          </div>
+        ) : (
+          <ul className="max-h-[60vh] divide-y divide-slate-100 overflow-y-auto text-xs">
+            {recentEvents.map((ev) => {
+              const badge = ACTION_BADGE[ev.action] || ACTION_BADGE.edit;
+              return (
+                <li key={ev.id} className="flex flex-wrap items-center justify-between gap-2 py-3">
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="font-semibold text-slate-900 tabular-nums">{ev.doc_code}</span>
+                      <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600">
+                        {ev.store_type === 'policy' ? 'CSNB' : 'VBPL'}
+                      </span>
+                      <span className={`rounded-full border px-2 py-0.5 text-[10px] font-medium ${badge.cls}`}>
+                        {badge.label}
+                      </span>
+                    </div>
+                    <p className="mt-0.5 text-slate-600">{ev.change_summary}</p>
+                  </div>
+                  <div className="shrink-0 text-right text-[11px] text-slate-500 tabular-nums">
+                    <span className="block font-medium text-slate-700">{ev.actor_code || '—'}</span>
+                    <span>{ev.created_at ? String(ev.created_at).slice(0, 16).replace('T', ' ') : '—'}</span>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Modal>
     </div>
   );
 }
