@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, PieChart, List } from 'lucide-react';
+import { ArrowRight, PieChart, List, Scale, CheckCircle2, AlertTriangle, Users } from 'lucide-react';
 import { fetchRecentChanges } from '../services/adminApi';
 import Modal from './Modal';
 import { useSlidingPill } from './useSlidingPill';
@@ -507,55 +507,64 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       label: 'Văn bản pháp luật',
       value: totalLaws,
       alert: false,
-      badgeCls: 'border-blue-200 bg-blue-50 text-blue-800',
+      icon: Scale,
+      bg: 'radial-gradient(circle at 92% 12%, rgba(56,189,248,0.28), transparent 56%), radial-gradient(circle at 68% 0%, rgba(196,181,253,0.22), transparent 52%), #ffffff',
     },
     {
       label: 'Còn hiệu lực',
       value: activeLaws,
       alert: false,
-      badgeCls: 'border-emerald-200 bg-emerald-50 text-emerald-800',
+      icon: CheckCircle2,
+      bg: 'radial-gradient(circle at 92% 12%, rgba(52,211,153,0.28), transparent 56%), radial-gradient(circle at 70% 0%, rgba(251,191,36,0.18), transparent 52%), #ffffff',
     },
     {
       label: 'Văn bản cần rà soát / lỗi',
       value: reviewTotal,
       alert: missingFT > 0,
-      badgeCls: missingFT > 0
-        ? 'border-rose-200 bg-rose-50 text-rose-800'
-        : 'border-amber-200 bg-amber-50 text-amber-800',
+      icon: AlertTriangle,
+      bg: 'radial-gradient(circle at 92% 12%, rgba(251,146,60,0.26), transparent 56%), radial-gradient(circle at 68% 0%, rgba(244,114,182,0.18), transparent 52%), #ffffff',
     },
     {
       label: 'Nhân sự hoạt động',
       value: `${activeEmployees} / ${employees.length}`,
       alert: false,
-      badgeCls: 'border-teal-200 bg-teal-50 text-teal-800',
+      icon: Users,
+      bg: 'radial-gradient(circle at 92% 12%, rgba(34,211,238,0.26), transparent 56%), radial-gradient(circle at 70% 0%, rgba(244,114,182,0.18), transparent 52%), #ffffff',
     },
   ];
 
   return (
     <div className="space-y-5">
-      {/* Row 1: 4 KPIs full-width (badge title + crisp number only) */}
+      {/* Row 1: 4 KPIs full-width (aurora mesh gradient + frosted title + crisp number) */}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        {kpis.map((kpi) => (
-          <div
-            key={kpi.label}
-            className={`card-hover-lift flex flex-col items-center rounded-xl border bg-white p-4 text-center shadow-xs ${
-              kpi.alert ? 'border-rose-200/80' : 'border-slate-200/90'
-            }`}
-          >
-            <span
-              className={`animate-fade-rise inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold ${kpi.badgeCls}`}
-            >
-              {kpi.label}
-            </span>
-            <p
-              className={`mt-3 text-[30px] font-bold leading-none tracking-tight tabular-nums ${
-                kpi.alert ? 'text-rose-700' : 'text-slate-900'
+        {kpis.map((kpi) => {
+          const Icon = kpi.icon;
+          return (
+            <div
+              key={kpi.label}
+              style={{ background: kpi.bg }}
+              className={`card-hover-lift flex flex-col items-center justify-center rounded-2xl border p-4 text-center shadow-xs ${
+                kpi.alert ? 'border-rose-200/80' : 'border-slate-200/70'
               }`}
             >
-              <AnimatedCount value={kpi.value} />
-            </p>
-          </div>
-        ))}
+              <div className="animate-fade-rise inline-flex items-center gap-1.5">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/90 bg-white/85 text-slate-700 shadow-xs">
+                  <Icon className="h-3.5 w-3.5" />
+                </span>
+                <span className="inline-flex items-center rounded-md border border-white/80 bg-white/75 px-2.5 py-0.5 text-xs font-semibold text-slate-700 shadow-xs backdrop-blur-sm">
+                  {kpi.label}
+                </span>
+              </div>
+              <p
+                className={`mt-3 text-[30px] font-bold leading-none tracking-tight tabular-nums ${
+                  kpi.alert ? 'text-rose-700' : 'text-slate-900'
+                }`}
+              >
+                <AnimatedCount value={kpi.value} />
+              </p>
+            </div>
+          );
+        })}
       </div>
 
       {/* Row 2: 1/3 : 2/3 asymmetric columns */}
