@@ -508,34 +508,34 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       value: totalLaws,
       alert: false,
       icon: Scale,
-      bg: 'radial-gradient(circle at 92% 12%, rgba(56,189,248,0.28), transparent 56%), radial-gradient(circle at 68% 0%, rgba(196,181,253,0.22), transparent 52%), #ffffff',
+      bg: 'radial-gradient(ellipse 85% 95% at 96% 10%, rgba(56,189,248,0.55) 0%, rgba(125,211,252,0.28) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 58% 0%, rgba(216,180,254,0.38) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(226,232,240,0.45) 0%, transparent 60%), #ffffff',
     },
     {
       label: 'Còn hiệu lực',
       value: activeLaws,
       alert: false,
       icon: CheckCircle2,
-      bg: 'radial-gradient(circle at 92% 12%, rgba(52,211,153,0.28), transparent 56%), radial-gradient(circle at 70% 0%, rgba(251,191,36,0.18), transparent 52%), #ffffff',
+      bg: 'radial-gradient(ellipse 85% 95% at 96% 18%, rgba(251,146,60,0.45) 0%, rgba(253,186,116,0.22) 38%, transparent 72%), radial-gradient(ellipse 70% 85% at 52% 5%, rgba(110,231,183,0.42) 0%, transparent 66%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(207,250,254,0.45) 0%, transparent 60%), #ffffff',
     },
     {
       label: 'Văn bản cần rà soát / lỗi',
       value: reviewTotal,
       alert: missingFT > 0,
       icon: AlertTriangle,
-      bg: 'radial-gradient(circle at 92% 12%, rgba(251,146,60,0.26), transparent 56%), radial-gradient(circle at 68% 0%, rgba(244,114,182,0.18), transparent 52%), #ffffff',
+      bg: 'radial-gradient(ellipse 85% 95% at 96% 18%, rgba(251,191,36,0.48) 0%, rgba(253,224,71,0.20) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 58% 5%, rgba(244,114,182,0.32) 0%, transparent 66%), radial-gradient(ellipse 55% 65% at 12% 0%, rgba(226,232,240,0.45) 0%, transparent 60%), #ffffff',
     },
     {
       label: 'Nhân sự hoạt động',
       value: `${activeEmployees} / ${employees.length}`,
       alert: false,
       icon: Users,
-      bg: 'radial-gradient(circle at 92% 12%, rgba(34,211,238,0.26), transparent 56%), radial-gradient(circle at 70% 0%, rgba(244,114,182,0.18), transparent 52%), #ffffff',
+      bg: 'radial-gradient(ellipse 85% 95% at 96% 15%, rgba(34,211,238,0.52) 0%, rgba(103,232,249,0.24) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 56% 5%, rgba(251,146,60,0.24) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 18% 0%, rgba(252,231,243,0.45) 0%, transparent 60%), #ffffff',
     },
   ];
 
   return (
     <div className="space-y-5">
-      {/* Row 1: 4 KPIs full-width (aurora mesh gradient + frosted title + crisp number) */}
+      {/* Row 1: 4 KPIs full-width (left-aligned aurora mesh cards: icon -> number -> plain title) */}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         {kpis.map((kpi) => {
           const Icon = kpi.icon;
@@ -543,24 +543,22 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
             <div
               key={kpi.label}
               style={{ background: kpi.bg }}
-              className={`card-hover-lift flex flex-col items-center justify-center rounded-2xl border p-4 text-center shadow-xs ${
+              className={`card-hover-lift flex flex-col items-start justify-between rounded-2xl border p-5 text-left shadow-xs ${
                 kpi.alert ? 'border-rose-200/80' : 'border-slate-200/70'
               }`}
             >
-              <div className="animate-fade-rise inline-flex items-center gap-1.5">
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/90 bg-white/85 text-slate-700 shadow-xs">
-                  <Icon className="h-3.5 w-3.5" />
-                </span>
-                <span className="inline-flex items-center rounded-md border border-white/80 bg-white/75 px-2.5 py-0.5 text-xs font-semibold text-slate-700 shadow-xs backdrop-blur-sm">
-                  {kpi.label}
-                </span>
-              </div>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/60 bg-white text-slate-800 shadow-sm">
+                <Icon className="h-4 w-4" />
+              </span>
               <p
-                className={`mt-3 text-[30px] font-bold leading-none tracking-tight tabular-nums ${
+                className={`mt-4 text-[32px] font-bold leading-none tracking-tight tabular-nums ${
                   kpi.alert ? 'text-rose-700' : 'text-slate-900'
                 }`}
               >
                 <AnimatedCount value={kpi.value} />
+              </p>
+              <p className="mt-1.5 text-sm font-semibold text-slate-700">
+                {kpi.label}
               </p>
             </div>
           );
