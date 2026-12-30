@@ -249,7 +249,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                 type="checkbox"
                 checked={includeDeleted}
                 onChange={(e) => setIncludeDeleted(e.target.checked)}
-                className="rounded border-slate-300 text-indigo-700"
+                className="rounded border-slate-300 text-slate-900"
               />
               Hiện văn bản đã ẩn
             </label>
@@ -259,7 +259,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
               type="checkbox"
               checked={hasRelationsOnly}
               onChange={(e) => setHasRelationsOnly(e.target.checked)}
-              className="rounded border-slate-300 text-indigo-700"
+              className="rounded border-slate-300 text-slate-900"
             />
             Chỉ hiện văn bản có quan hệ
           </label>
@@ -271,7 +271,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
               setEditingDoc(null);
               setModalOpen(true);
             }}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-800"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-800"
           >
             <Plus className="h-3.5 w-3.5" />
             Thêm văn bản
@@ -339,16 +339,16 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                   setSelectedDoc(doc);
                   if (viewMode === 'list') setViewingDoc(doc);
                 }}
-                className={`card-hover-lift group cursor-pointer rounded-xl border p-4 shadow-xs hover:border-indigo-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                className={`card-hover-lift group cursor-pointer rounded-xl border p-4 shadow-xs hover:border-slate-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 ${
                   selectedDoc?.id === doc.id
-                    ? 'border-indigo-500 bg-indigo-50/30 ring-2 ring-indigo-200'
+                    ? 'border-slate-600 bg-slate-100/30 ring-2 ring-slate-300'
                     : 'border-slate-200 bg-white'
                 } ${doc.isDeleted ? 'opacity-65' : ''}`}
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-sm font-bold text-indigo-900">{doc.docNo}</span>
+                      <span className="text-sm font-bold text-slate-900">{doc.docNo}</span>
                       <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
                         {doc.type}
                       </span>
@@ -364,7 +364,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                         {doc.status}
                       </span>
                       {(doc.relationCount || 0) > 0 ? (
-                        <span className="inline-flex items-center gap-1 rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700">
+                        <span className="inline-flex items-center gap-1 rounded-full border border-slate-300 bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-900">
                           <GitFork className="h-3 w-3" />
                           {doc.relationCount} quan hệ
                         </span>
@@ -392,7 +392,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                         setViewingDoc(doc);
                       }}
                       title="Xem toàn văn"
-                      className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                      className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                     >
                       <Eye className="h-4 w-4" />
                     </button>
@@ -405,7 +405,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                           setModalOpen(true);
                         }}
                         title="Sửa thông tin"
-                        className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                        className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                       >
                         <Pencil className="h-4 w-4" />
                       </button>
@@ -418,7 +418,7 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
                         setViewMode('graph');
                       }}
                       title="Xem quan hệ"
-                      className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                      className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                     >
                       <GitFork className="h-4 w-4" />
                     </button>
