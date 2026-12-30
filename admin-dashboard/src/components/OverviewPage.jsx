@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, PieChart, List } from 'lucide-react';
 
 const DONUT_COLORS = [
@@ -50,19 +50,33 @@ function formatMonthLabel(ym) {
   return `${m}/${y.slice(2)}`;
 }
 
+function formatMonthFull(ym) {
+  const [y, m] = ym.split('-');
+  return `${m}/${y}`;
+}
+
 function DonutChart({ items, total }) {
+  const [hoverIdx, setHoverIdx] = useState(null);
   const radius = 56;
   const stroke = 20;
   const circ = 2 * Math.PI * radius;
   let offset = 0;
 
+  const activeItem = hoverIdx !== null ? items[hoverIdx] : null;
+  const activePct = activeItem && total ? Math.round((activeItem.count / total) * 100) : 0;
+
   return (
-    <div className="flex flex-col items-center gap-5 sm:flex-row sm:items-center">
-      <div className="relative h-40 w-40 shrink-0">
+    <div className="relative flex flex-col items-center gap-5 sm:flex-row sm:items-center">
+      <div
+        className="relative h-40 w-40 shrink-0"
+        onMouseLeave={() => setHoverIdx(null)}
+      >
         <svg viewBox="0 0 150 150" className="h-full w-full -rotate-90">
           {items.map((item, idx) => {
             const pct = total ? item.count / total : 0;
             const dash = pct * circ;
+            const isHovered = hoverIdx === idx;
+            const dimmed = hoverIdx !== null && !isHovered;
             const seg = (
               <circle
                 key={item.label}
@@ -71,26 +85,58 @@ function DonutChart({ items, total }) {
                 r={radius}
                 fill="none"
                 stroke={DONUT_COLORS[idx % DONUT_COLORS.length]}
-                strokeWidth={stroke}
+                strokeWidth={isHovered ? stroke + 4 : stroke}
                 strokeDasharray={`${dash} ${circ - dash}`}
                 strokeDashoffset={-offset}
+                className="cursor-pointer transition-[opacity,stroke-width] duration-150 ease-out motion-reduce:transition-none"
+                style={{ opacity: dimmed ? 0.4 : 1 }}
+                onMouseEnter={() => setHoverIdx(idx)}
               />
             );
             offset += dash;
             return seg;
           })}
         </svg>
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-          <span className="text-xl font-bold text-slate-900 tabular-nums">{total}</span>
-          <span className="text-[10px] text-slate-500">văn bản</span>
+        <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
+          <span className="text-xl font-bold text-slate-900 tabular-nums">
+            {activeItem ? activeItem.count : total}
+          </span>
+          <span className="text-[10px] text-slate-500">
+            {activeItem ? `${activePct}%` : 'văn bản'}
+          </span>
         </div>
+
+        {activeItem && (
+          <div className="animate-fade-rise pointer-events-none absolute -top-2 left-1/2 z-30 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl">
+            <div className="flex items-center gap-2">
+              <span
+                className="h-2.5 w-2.5 shrink-0 rounded-full"
+                style={{ backgroundColor: DONUT_COLORS[hoverIdx % DONUT_COLORS.length] }}
+              />
+              <span>
+                <strong className="font-semibold text-white">{activeItem.label}:</strong>{' '}
+                <span className="font-normal tabular-nums text-slate-200">
+                  {activeItem.count} ({activePct}%)
+                </span>
+              </span>
+            </div>
+          </div>
+        )}
       </div>
 
       <ul className="w-full flex-1 space-y-2 text-xs">
         {items.slice(0, 6).map((item, idx) => {
           const pct = total ? Math.round((item.count / total) * 100) : 0;
+          const isHovered = hoverIdx === idx;
           return (
-            <li key={item.label} className="flex items-center justify-between gap-2">
+            <li
+              key={item.label}
+              onMouseEnter={() => setHoverIdx(idx)}
+              onMouseLeave={() => setHoverIdx(null)}
+              className={`flex cursor-pointer items-center justify-between gap-2 rounded-md px-1.5 py-1 transition-colors duration-150 ${
+                isHovered ? 'bg-slate-100' : ''
+              }`}
+            >
               <span className="flex min-w-0 items-center gap-2">
                 <span
                   className="h-2.5 w-2.5 shrink-0 rounded-full"
@@ -110,6 +156,9 @@ function DonutChart({ items, total }) {
 }
 
 function DualLineChart({ laws, policies, rangeMonths }) {
+  const wrapRef = useRef(null);
+  const [hoverIdx, setHoverIdx] = useState(null);
+
   const series = useMemo(() => {
     const map = new Map();
     const bump = (ym, key) => {
@@ -127,17 +176,17 @@ function DualLineChart({ laws, policies, rangeMonths }) {
   if (series.length === 0) {
     return (
       <div className="py-10 text-center text-xs text-slate-500">
-        Chưa có đủ mốc thời gian thật (`effectiveDate` / `createdAt`) để vẽ biểu đồ đường.
+        Chưa có đủ mốc thời gian thật để vẽ biểu đồ đường.
       </div>
     );
   }
 
   const W = 760;
-  const H = 220;
-  const padL = 38;
-  const padR = 16;
-  const padT = 16;
-  const padB = 34;
+  const H = 230;
+  const padL = 42;
+  const padR = 20;
+  const padT = 18;
+  const padB = 36;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
   const maxVal = Math.max(1, ...series.map((s) => Math.max(s.laws, s.policies)));
@@ -147,7 +196,45 @@ function DualLineChart({ laws, policies, rangeMonths }) {
   const lawPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.laws)}`).join(' ');
   const polPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.policies)}`).join(' ');
   const yTicks = [0, Math.round(maxVal / 2), maxVal];
+
+  // Always show first, last, and peak CSNB month; fill evenly in between without crowding.
+  let peakPolIdx = 0;
+  for (let i = 1; i < series.length; i += 1) {
+    if (series[i].policies > series[peakPolIdx].policies) peakPolIdx = i;
+  }
   const labelStep = Math.max(1, Math.ceil(series.length / 8));
+  const mustShowIdx = new Set([0, series.length - 1, peakPolIdx]);
+  const isTickVisible = (i) => {
+    if (mustShowIdx.has(i)) return true;
+    if (i % labelStep !== 0) return false;
+    // Avoid overlapping with peak/end labels
+    for (const m of mustShowIdx) {
+      if (Math.abs(i - m) === 1 && series.length > 6) return false;
+    }
+    return true;
+  };
+
+  const handleMouseMove = (e) => {
+    const svg = e.currentTarget;
+    const rect = svg.getBoundingClientRect();
+    if (!rect.width) return;
+    const relX = ((e.clientX - rect.left) / rect.width) * W;
+    let best = 0;
+    let bestDist = Infinity;
+    for (let i = 0; i < series.length; i += 1) {
+      const dist = Math.abs(xAt(i) - relX);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = i;
+      }
+    }
+    setHoverIdx(best);
+  };
+
+  const hovered = hoverIdx !== null ? series[hoverIdx] : null;
+  const hoverXPct = hoverIdx !== null ? (xAt(hoverIdx) / W) * 100 : 0;
+  const flipLeft = hoverXPct > 70;
+  const flipRight = hoverXPct < 20;
 
   return (
     <div className="space-y-3">
@@ -162,37 +249,132 @@ function DualLineChart({ laws, policies, rangeMonths }) {
         </span>
       </div>
 
-      <div className="overflow-x-auto">
-        <svg viewBox={`0 0 ${W} ${H}`} className="h-[220px] w-full min-w-[520px]">
+      <div ref={wrapRef} className="relative overflow-x-auto">
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          className="h-[230px] w-full min-w-[520px] cursor-crosshair"
+          onMouseMove={handleMouseMove}
+          onMouseLeave={() => setHoverIdx(null)}
+        >
+          {/* Y gridlines & bold ticks */}
           {yTicks.map((t) => (
             <g key={t}>
-              <line x1={padL} x2={W - padR} y1={yAt(t)} y2={yAt(t)} stroke="#e2e8f0" strokeDasharray="3 3" />
-              <text x={padL - 8} y={yAt(t) + 4} textAnchor="end" fontSize="11" fill="#64748b">
+              <line
+                x1={padL}
+                x2={W - padR}
+                y1={yAt(t)}
+                y2={yAt(t)}
+                stroke="#e2e8f0"
+                strokeDasharray="3 3"
+              />
+              <text
+                x={padL - 8}
+                y={yAt(t) + 4}
+                textAnchor="end"
+                fontSize="11"
+                fontWeight="700"
+                fill="#334155"
+                style={{ fontVariantNumeric: 'tabular-nums' }}
+              >
                 {t}
               </text>
             </g>
           ))}
+
+          {/* Subtle Y & X axis border lines */}
+          <line x1={padL} x2={padL} y1={padT} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" strokeOpacity="0.9" />
+          <line x1={padL} x2={W - padR} y1={padT + plotH} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" strokeOpacity="0.9" />
+
+          {/* Crosshair vertical guide line */}
+          {hovered && (
+            <line
+              x1={xAt(hoverIdx)}
+              x2={xAt(hoverIdx)}
+              y1={padT}
+              y2={padT + plotH}
+              stroke="#64748b"
+              strokeWidth="1"
+              strokeDasharray="3 3"
+              strokeOpacity="0.7"
+            />
+          )}
+
           <path d={lawPath} fill="none" stroke="#1e3a8a" strokeWidth="2.2" strokeLinejoin="round" />
           <path d={polPath} fill="none" stroke="#0d9488" strokeWidth="2.2" strokeLinejoin="round" />
-          {series.map((s, i) => (
-            <g key={s.ym}>
-              <circle cx={xAt(i)} cy={yAt(s.laws)} r="3" fill="#1e3a8a">
-                <title>{`${formatMonthLabel(s.ym)} — VBPL: ${s.laws}`}</title>
-              </circle>
-              <circle cx={xAt(i)} cy={yAt(s.policies)} r="3" fill="#0d9488">
-                <title>{`${formatMonthLabel(s.ym)} — Chính sách: ${s.policies}`}</title>
-              </circle>
-              {i % labelStep === 0 && (
-                <text x={xAt(i)} y={H - 10} textAnchor="middle" fontSize="11" fill="#64748b">
-                  {formatMonthLabel(s.ym)}
-                </text>
-              )}
-            </g>
-          ))}
+
+          {series.map((s, i) => {
+            const active = i === hoverIdx;
+            return (
+              <g key={s.ym}>
+                <circle
+                  cx={xAt(i)}
+                  cy={yAt(s.laws)}
+                  r={active ? 5 : 3}
+                  fill="#1e3a8a"
+                  stroke={active ? '#ffffff' : 'none'}
+                  strokeWidth={active ? 1.8 : 0}
+                  className="transition-[r] duration-150 ease-out motion-reduce:transition-none"
+                />
+                <circle
+                  cx={xAt(i)}
+                  cy={yAt(s.policies)}
+                  r={active ? 5 : 3}
+                  fill="#0d9488"
+                  stroke={active ? '#ffffff' : 'none'}
+                  strokeWidth={active ? 1.8 : 0}
+                  className="transition-[r] duration-150 ease-out motion-reduce:transition-none"
+                />
+                {isTickVisible(i) && (
+                  <text
+                    x={xAt(i)}
+                    y={H - 12}
+                    textAnchor="middle"
+                    fontSize="11"
+                    fontWeight="700"
+                    fill="#334155"
+                    style={{ fontVariantNumeric: 'tabular-nums' }}
+                  >
+                    {formatMonthLabel(s.ym)}
+                  </text>
+                )}
+              </g>
+            );
+          })}
         </svg>
+
+        {hovered && (
+          <div
+            className={`animate-fade-rise pointer-events-none absolute top-3 z-30 min-w-[140px] rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl transition-[left] duration-100 ease-out motion-reduce:transition-none ${
+              flipLeft ? '-translate-x-full' : flipRight ? 'translate-x-0' : '-translate-x-1/2'
+            }`}
+            style={{
+              left: `${flipLeft ? hoverXPct - 1.5 : flipRight ? hoverXPct + 1.5 : hoverXPct}%`,
+            }}
+          >
+            <p className="mb-1.5 border-b border-white/10 pb-1 text-[11px] font-semibold text-slate-300 tabular-nums">
+              {formatMonthFull(hovered.ym)}
+            </p>
+            <div className="space-y-1">
+              <p className="flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-blue-500" />
+                  <strong className="font-semibold text-white">VBPL:</strong>
+                </span>
+                <span className="font-normal tabular-nums text-slate-200">{hovered.laws}</span>
+              </p>
+              <p className="flex items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-teal-400" />
+                  <strong className="font-semibold text-white">CSNB:</strong>
+                </span>
+                <span className="font-normal tabular-nums text-slate-200">{hovered.policies}</span>
+              </p>
+            </div>
+          </div>
+        )}
       </div>
-      <p className="text-center text-xs font-medium text-slate-600">
-        Biểu đồ số lượng Văn bản Pháp luật & Chính sách Nội bộ theo tháng hiệu lực / tạo mới thật
+      <p className="text-center text-xs font-semibold text-slate-600">
+        Biểu Đồ So Sánh Số Lượng VBPL và CSNB Theo Thời Gian
       </p>
     </div>
   );
@@ -206,7 +388,6 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
   const activeLaws = overview ? overview.active : laws.filter((l) => l.status === 'Còn hiệu lực').length;
   const expiredLaws = overview ? overview.expired : laws.filter((l) => l.status !== 'Còn hiệu lực').length;
   const missingFT = overview ? overview.missingFullTextCount : errorFiles.length;
-  const deletedCount = overview ? overview.deletedCount : 0;
 
   const activeEmployees = useMemo(
     () => employees.filter((e) => e.status === 'Active').length,
@@ -277,25 +458,15 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
   }, [laws, policies]);
 
   const kpis = [
-    { label: 'Văn bản pháp luật', value: totalLaws, sub: `${deletedCount} đã gỡ mềm`, alert: false },
-    { label: 'Còn hiệu lực', value: activeLaws, sub: `${expiredLaws} hết hiệu lực`, alert: false },
-    {
-      label: 'Văn bản cần rà soát / lỗi',
-      value: reviewTotal,
-      sub: `${missingFT} thiếu nội dung · ${needReviewCount} cần rà soát`,
-      alert: missingFT > 0,
-    },
-    {
-      label: 'Nhân sự hoạt động',
-      value: `${activeEmployees} / ${employees.length}`,
-      sub: `${policies.length} chính sách nội bộ`,
-      alert: false,
-    },
+    { label: 'Văn bản pháp luật', value: totalLaws, alert: false },
+    { label: 'Còn hiệu lực', value: activeLaws, alert: false },
+    { label: 'Văn bản cần rà soát / lỗi', value: reviewTotal, alert: missingFT > 0 },
+    { label: 'Nhân sự hoạt động', value: `${activeEmployees} / ${employees.length}`, alert: false },
   ];
 
   return (
     <div className="space-y-5">
-      {/* Row 1: 4 KPIs full-width */}
+      {/* Row 1: 4 KPIs full-width (badge title + crisp number only) */}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         {kpis.map((kpi) => (
           <div
@@ -304,15 +475,22 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
               kpi.alert ? 'border-rose-200/80' : 'border-slate-200/90'
             }`}
           >
-            <p className="animate-fade-rise text-xs font-semibold text-slate-600">{kpi.label}</p>
+            <span
+              className={`animate-fade-rise inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold ${
+                kpi.alert
+                  ? 'border-rose-200 bg-rose-50 text-rose-800'
+                  : 'border-slate-200 bg-slate-100 text-slate-700'
+              }`}
+            >
+              {kpi.label}
+            </span>
             <p
-              className={`mt-2 text-[28px] font-bold leading-none tracking-tight tabular-nums ${
+              className={`mt-3 text-[30px] font-bold leading-none tracking-tight tabular-nums ${
                 kpi.alert ? 'text-rose-700' : 'text-slate-900'
               }`}
             >
               <AnimatedCount value={kpi.value} />
             </p>
-            <p className="mt-2.5 text-[11px] text-slate-500 tabular-nums">{kpi.sub}</p>
           </div>
         ))}
       </div>
@@ -419,14 +597,9 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       {/* Row 3: Full-width Dual-Line Chart */}
       <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-          <div>
-            <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-              Xu hướng cập nhật theo tháng
-            </h2>
-            <p className="mt-0.5 text-xs text-slate-500">
-              Chỉ tính từ mốc ngày hiệu lực / tạo mới / cập nhật thật trong kho (không bịa số)
-            </p>
-          </div>
+          <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
+            Quản Lý Số Lượng File
+          </h2>
           <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
             {[
               { label: '3 tháng', val: 3 },
