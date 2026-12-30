@@ -139,16 +139,16 @@ export default function TopNavBar({
         <button
           type="button"
           onClick={() => handleSelect('overview')}
-          className="flex items-center gap-2.5 text-left focus:outline-none"
+          className="flex items-center gap-3 text-left focus:outline-none"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-300 bg-white/95 text-slate-900 shadow-xs">
-            <Scale className="h-4 w-4" />
+          <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-300 bg-white/95 text-slate-900 shadow-xs">
+            <Scale className="h-5 w-5" />
           </span>
-          <span className="flex items-center gap-2">
-            <span className="text-sm font-bold tracking-tight text-slate-900">VN Legal</span>
+          <span className="flex items-center gap-2.5">
+            <span className="text-lg font-extrabold tracking-tight text-slate-900">VN Legal</span>
             <span
               title={apiConnected ? 'Đang kết nối' : 'Ngoại tuyến'}
-              className={`inline-block h-2 w-2 rounded-full ${
+              className={`inline-block h-2.5 w-2.5 rounded-full ${
                 apiConnected ? 'bg-emerald-500' : 'bg-amber-500'
               }`}
             />
