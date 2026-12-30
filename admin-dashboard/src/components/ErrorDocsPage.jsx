@@ -188,10 +188,11 @@ export default function ErrorDocsPage({
                   </td>
                 </tr>
               ) : (
-                filtered.map((item) => (
+                filtered.map((item, idx) => (
                   <tr
                     key={item.id}
-                    className={`hover:bg-slate-50/70 ${item.resolved ? 'opacity-55' : ''}`}
+                    style={{ animationDelay: `${Math.min(idx * 30, 240)}ms` }}
+                    className={`animate-fade-rise hover:bg-slate-50/70 ${item.resolved ? 'opacity-55' : ''}`}
                   >
                     <td className="px-4 py-3 align-top whitespace-nowrap">
                       <p className="font-semibold text-slate-900 tabular-nums">

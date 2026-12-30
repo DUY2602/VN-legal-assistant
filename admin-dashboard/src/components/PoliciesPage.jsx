@@ -45,6 +45,7 @@ export default function PoliciesPage({
   const [categoryFilter, setCategoryFilter] = useState('ALL');
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [page, setPage] = useState(1);
+  const [pageDir, setPageDir] = useState('next');
 
   const [modalMode, setModalMode] = useState(null);
   const [detailTab, setDetailTab] = useState('view');
@@ -379,19 +380,24 @@ export default function PoliciesPage({
             Không tìm thấy chính sách nào phù hợp.
           </div>
         ) : (
-          paginated.map((item) => (
-            <div
-              key={item.id}
-              ref={(el) => {
-                if (el) cardRefs.current.set(item.id, el);
-                else cardRefs.current.delete(item.id);
-              }}
-              tabIndex={0}
-              onClick={() => openView(item)}
-              className={`card-hover-lift group cursor-pointer rounded-xl border bg-white p-4 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 ${
-                anchorId === item.id ? 'border-slate-500 ring-2 ring-slate-300' : 'border-slate-200 hover:border-slate-400'
-              }`}
-            >
+          <div
+            key={`${safePage}-${pageDir}`}
+            className={`space-y-2.5 ${pageDir === 'prev' ? 'animate-slide-left' : 'animate-slide-right'}`}
+          >
+            {paginated.map((item, idx) => (
+              <div
+                key={item.id}
+                ref={(el) => {
+                  if (el) cardRefs.current.set(item.id, el);
+                  else cardRefs.current.delete(item.id);
+                }}
+                tabIndex={0}
+                style={{ animationDelay: `${Math.min(idx * 30, 240)}ms` }}
+                onClick={() => openView(item)}
+                className={`animate-fade-rise card-hover-lift group cursor-pointer rounded-xl border bg-white p-4 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 ${
+                  anchorId === item.id ? 'border-slate-500 ring-2 ring-slate-300' : 'border-slate-200 hover:border-slate-400'
+                }`}
+              >
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
@@ -457,7 +463,8 @@ export default function PoliciesPage({
                 </div>
               </div>
             </div>
-          ))
+            ))}
+          </div>
         )}
       </div>
 
@@ -472,7 +479,10 @@ export default function PoliciesPage({
             <button
               type="button"
               disabled={safePage <= 1}
-              onClick={() => setPage((p) => Math.max(1, p - 1))}
+              onClick={() => {
+                setPageDir('prev');
+                setPage((p) => Math.max(1, p - 1));
+              }}
               className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               <ChevronLeft className="h-3.5 w-3.5" />
@@ -484,7 +494,10 @@ export default function PoliciesPage({
             <button
               type="button"
               disabled={safePage >= totalPages}
-              onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+              onClick={() => {
+                setPageDir('next');
+                setPage((p) => Math.min(totalPages, p + 1));
+              }}
               className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Sau

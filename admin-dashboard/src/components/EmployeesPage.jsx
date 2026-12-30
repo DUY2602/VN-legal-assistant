@@ -289,8 +289,12 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                   </td>
                 </tr>
               ) : (
-                filtered.map((item) => (
-                  <tr key={item.id} className="hover:bg-slate-50/70">
+                filtered.map((item, idx) => (
+                  <tr
+                    key={item.id}
+                    style={{ animationDelay: `${Math.min(idx * 30, 240)}ms` }}
+                    className="animate-fade-rise hover:bg-slate-50/70"
+                  >
                     <td className="px-4 py-3 font-semibold whitespace-nowrap text-slate-700 tabular-nums">
                       {item.empCode}
                     </td>
