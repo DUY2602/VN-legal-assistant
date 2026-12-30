@@ -22,6 +22,9 @@ const ICONS = {
 
 const MAIN_IDS = new Set(['overview', 'laws', 'policies']);
 
+const SIDEBAR_AURORA_BG =
+  'linear-gradient(180deg, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.88) 45%, rgba(255,255,255,0.82) 100%), radial-gradient(ellipse 140% 42% at 10% 8%, rgba(56,189,248,0.28) 0%, transparent 65%), radial-gradient(ellipse 130% 38% at 95% 42%, rgba(216,180,254,0.22) 0%, transparent 65%), radial-gradient(ellipse 140% 38% at 15% 76%, rgba(110,231,183,0.24) 0%, transparent 65%), radial-gradient(ellipse 120% 30% at 90% 96%, rgba(251,146,60,0.20) 0%, transparent 62%), #ffffff';
+
 function handleSpotlight(e) {
   const rect = e.currentTarget.getBoundingClientRect();
   e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
@@ -51,14 +54,14 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             onClick={() => onSelect(item.id)}
             className={`spotlight-item group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-sm ${
               isActive
-                ? 'border-transparent font-semibold text-white'
-                : 'border-transparent font-medium text-slate-300 hover:border-teal-400/35 hover:bg-white/[0.04] hover:text-white'
+                ? 'border-transparent font-semibold text-slate-900'
+                : 'border-transparent font-medium text-slate-600 hover:border-teal-500/35 hover:bg-white/60 hover:text-slate-900'
             }`}
           >
             <span className="flex min-w-0 items-center gap-2.5">
               <Icon
                 className={`h-4 w-4 shrink-0 ${
-                  isActive ? 'text-teal-300' : 'text-slate-400 group-hover:text-slate-200'
+                  isActive ? 'text-teal-600' : 'text-slate-400 group-hover:text-slate-700'
                 }`}
               />
               <span className="truncate">{item.label}</span>
@@ -66,7 +69,7 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             {typeof count === 'number' && count > 0 && (
               <span
                 className={`shrink-0 text-xs tabular-nums ${
-                  isActive ? 'font-semibold text-teal-200' : 'text-slate-400'
+                  isActive ? 'font-semibold text-teal-700' : 'text-slate-400'
                 }`}
               >
                 {count}
@@ -126,22 +129,22 @@ export default function TopNavBar({
   };
 
   const renderSidebarContent = (withSlider) => (
-    <div className="flex h-full flex-col text-slate-200">
-      <div className="flex items-center justify-between border-b border-white/10 px-4 py-4">
+    <div className="flex h-full flex-col text-slate-800">
+      <div className="flex items-center justify-between border-b border-slate-200/80 px-4 py-4">
         <button
           type="button"
           onClick={() => handleSelect('overview')}
           className="flex items-center gap-2.5 text-left focus:outline-none"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white ring-1 ring-white/15">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200/80 bg-white/90 text-slate-900 shadow-xs">
             <Scale className="h-4 w-4" />
           </span>
           <span className="flex items-center gap-2">
-            <span className="text-sm font-bold tracking-tight text-white">VN Legal</span>
+            <span className="text-sm font-bold tracking-tight text-slate-900">VN Legal</span>
             <span
               title={apiConnected ? 'Đang kết nối' : 'Ngoại tuyến'}
               className={`inline-block h-2 w-2 rounded-full ${
-                apiConnected ? 'bg-emerald-400' : 'bg-amber-400'
+                apiConnected ? 'bg-emerald-500' : 'bg-amber-500'
               }`}
             />
           </span>
@@ -149,7 +152,7 @@ export default function TopNavBar({
         <button
           type="button"
           onClick={() => setDrawerOpen(false)}
-          className="rounded-md p-1 text-slate-400 hover:bg-white/10 hover:text-white lg:hidden"
+          className="rounded-md p-1 text-slate-500 hover:bg-white/70 hover:text-slate-900 lg:hidden"
           aria-label="Đóng menu"
         >
           <X className="h-4 w-4" />
@@ -164,7 +167,7 @@ export default function TopNavBar({
         {withSlider && (
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border border-teal-400/70 bg-teal-400/15 transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none"
+            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border border-teal-500/40 bg-white/90 shadow-sm backdrop-blur-sm transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none"
             style={{
               opacity: pill.opacity,
               height: `${pill.height}px`,
@@ -190,12 +193,12 @@ export default function TopNavBar({
         />
       </nav>
 
-      <div className="space-y-2 border-t border-white/10 p-3">
+      <div className="space-y-2 border-t border-slate-200/80 p-3">
         <button
           type="button"
           onMouseMove={handleSpotlight}
           onClick={onRefresh}
-          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-xs font-medium text-slate-200 hover:border-teal-400/35 hover:bg-white/[0.08] hover:text-white"
+          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-slate-200/80 bg-white/80 px-3 py-2 text-xs font-medium text-slate-800 hover:border-teal-500/35 hover:bg-white hover:text-slate-900"
         >
           <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
           <span>Làm mới</span>
@@ -208,29 +211,29 @@ export default function TopNavBar({
   return (
     <>
       <header
-        className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-white/10 px-4 text-white lg:hidden"
-        style={{ backgroundColor: 'var(--surface-sidebar)' }}
+        className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-slate-200/80 px-4 text-slate-900 lg:hidden"
+        style={{ background: SIDEBAR_AURORA_BG }}
       >
         <div className="flex items-center gap-2.5">
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="rounded-md p-1.5 text-slate-200 hover:bg-white/10"
+            className="rounded-md p-1.5 text-slate-700 hover:bg-white/70"
             aria-label="Mở menu"
           >
             <Menu className="h-5 w-5" />
           </button>
-          <span className="text-sm font-bold tracking-tight">VN Legal</span>
+          <span className="text-sm font-bold tracking-tight text-slate-900">VN Legal</span>
           <span
             className={`inline-block h-2 w-2 rounded-full ${
-              apiConnected ? 'bg-emerald-400' : 'bg-amber-400'
+              apiConnected ? 'bg-emerald-500' : 'bg-amber-500'
             }`}
           />
         </div>
         <button
           type="button"
           onClick={onRefresh}
-          className="rounded-md p-1.5 text-slate-200 hover:bg-white/10"
+          className="rounded-md p-1.5 text-slate-700 hover:bg-white/70"
           aria-label="Làm mới"
         >
           <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
@@ -239,10 +242,10 @@ export default function TopNavBar({
 
       {drawerOpen && (
         <div className="fixed inset-0 z-50 flex lg:hidden">
-          <div className="fixed inset-0 bg-slate-950/60" onClick={() => setDrawerOpen(false)} />
+          <div className="fixed inset-0 bg-slate-900/35 backdrop-blur-[1px]" onClick={() => setDrawerOpen(false)} />
           <aside
-            className="relative z-10 h-full w-64 max-w-[82vw] shadow-xl"
-            style={{ backgroundColor: 'var(--surface-sidebar)' }}
+            className="relative z-10 h-full w-64 max-w-[82vw] border-r border-slate-200/80 shadow-xl"
+            style={{ background: SIDEBAR_AURORA_BG }}
           >
             {renderSidebarContent(false)}
           </aside>
@@ -250,8 +253,8 @@ export default function TopNavBar({
       )}
 
       <aside
-        className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-white/10 lg:block"
-        style={{ backgroundColor: 'var(--surface-sidebar)' }}
+        className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-slate-200/80 lg:block"
+        style={{ background: SIDEBAR_AURORA_BG }}
       >
         {renderSidebarContent(true)}
       </aside>
