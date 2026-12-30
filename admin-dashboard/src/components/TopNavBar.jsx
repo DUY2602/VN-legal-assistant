@@ -130,13 +130,13 @@ export default function TopNavBar({
 
   const renderSidebarContent = (withSlider) => (
     <div className="flex h-full flex-col text-slate-800">
-      <div className="flex items-center justify-between border-b border-slate-200/80 px-4 py-4">
+      <div className="flex items-center justify-between border-b border-slate-300/90 px-4 py-4">
         <button
           type="button"
           onClick={() => handleSelect('overview')}
           className="flex items-center gap-2.5 text-left focus:outline-none"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200/80 bg-white/90 text-slate-900 shadow-xs">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-300 bg-white/95 text-slate-900 shadow-xs">
             <Scale className="h-4 w-4" />
           </span>
           <span className="flex items-center gap-2">
@@ -167,7 +167,7 @@ export default function TopNavBar({
         {withSlider && (
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border border-teal-500/40 bg-white/90 shadow-sm backdrop-blur-sm transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none"
+            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border border-teal-500/65 bg-white/95 shadow-sm backdrop-blur-sm transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none"
             style={{
               opacity: pill.opacity,
               height: `${pill.height}px`,
@@ -193,12 +193,12 @@ export default function TopNavBar({
         />
       </nav>
 
-      <div className="space-y-2 border-t border-slate-200/80 p-3">
+      <div className="space-y-2 border-t border-slate-300/90 p-3">
         <button
           type="button"
           onMouseMove={handleSpotlight}
           onClick={onRefresh}
-          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-slate-200/80 bg-white/80 px-3 py-2 text-xs font-medium text-slate-800 hover:border-teal-500/35 hover:bg-white hover:text-slate-900"
+          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white/90 px-3 py-2 text-xs font-medium text-slate-800 shadow-xs hover:border-teal-500/60 hover:bg-white hover:text-slate-900"
         >
           <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
           <span>Làm mới</span>
@@ -211,7 +211,7 @@ export default function TopNavBar({
   return (
     <>
       <header
-        className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-slate-200/80 px-4 text-slate-900 lg:hidden"
+        className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-slate-300 px-4 text-slate-900 lg:hidden"
         style={{ background: SIDEBAR_AURORA_BG }}
       >
         <div className="flex items-center gap-2.5">
@@ -244,7 +244,7 @@ export default function TopNavBar({
         <div className="fixed inset-0 z-50 flex lg:hidden">
           <div className="fixed inset-0 bg-slate-900/35 backdrop-blur-[1px]" onClick={() => setDrawerOpen(false)} />
           <aside
-            className="relative z-10 h-full w-64 max-w-[82vw] border-r border-slate-200/80 shadow-xl"
+            className="relative z-10 h-full w-64 max-w-[82vw] border-r border-slate-300 shadow-xl"
             style={{ background: SIDEBAR_AURORA_BG }}
           >
             {renderSidebarContent(false)}
@@ -253,7 +253,7 @@ export default function TopNavBar({
       )}
 
       <aside
-        className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-slate-200/80 lg:block"
+        className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-slate-300 lg:block"
         style={{ background: SIDEBAR_AURORA_BG }}
       >
         {renderSidebarContent(true)}

@@ -109,7 +109,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
           type="button"
           onMouseMove={handleSpotlight}
           onClick={() => setOpen((prev) => !prev)}
-          className="spotlight-item flex w-full items-center justify-between gap-2 rounded-lg border border-slate-200/80 bg-white/80 px-2.5 py-2 text-left text-slate-800 hover:border-teal-500/35 hover:bg-white"
+          className="spotlight-item flex w-full items-center justify-between gap-2 rounded-lg border border-slate-300 bg-white/90 px-2.5 py-2 text-left text-slate-800 shadow-xs hover:border-teal-500/60 hover:bg-white"
         >
           <span className="flex min-w-0 items-center gap-2.5">
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-600 text-xs font-bold text-white shadow-xs ring-1 ring-teal-700/20">
@@ -130,8 +130,8 @@ export default function AdminProfileMenu({ user, onLogout }) {
         </button>
 
         {open && (
-          <div className="animate-fade-rise absolute bottom-full left-0 z-50 mb-2 w-full min-w-[220px] rounded-xl border border-slate-200/90 bg-white/92 py-1.5 text-slate-700 shadow-lg backdrop-blur-xl">
-            <div className="border-b border-slate-200/80 px-3.5 py-2.5">
+          <div className="animate-fade-rise absolute bottom-full left-0 z-50 mb-2 w-full min-w-[220px] rounded-xl border border-slate-300 bg-white/95 py-1.5 text-slate-700 shadow-lg backdrop-blur-xl">
+            <div className="border-b border-slate-300/80 px-3.5 py-2.5">
               <p className="truncate text-[11px] text-slate-500">{user.email || '—'}</p>
               <span
                 className={`mt-1.5 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${
@@ -186,10 +186,10 @@ export default function AdminProfileMenu({ user, onLogout }) {
               backgroundImage:
                 'radial-gradient(ellipse 65% 45% at 92% 4%, rgba(56,189,248,0.16) 0%, transparent 62%), radial-gradient(ellipse 55% 40% at 62% 0%, rgba(216,180,254,0.12) 0%, transparent 60%)',
             }}
-            className="animate-modal-pop flex max-h-[86vh] min-h-[440px] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-white/90 bg-white/88 text-slate-900 shadow-2xl ring-1 ring-slate-200/70 backdrop-blur-xl md:flex-row"
+            className="animate-modal-pop flex max-h-[86vh] min-h-[440px] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-white/90 bg-white/90 text-slate-900 shadow-2xl ring-1 ring-slate-300 backdrop-blur-xl md:flex-row"
           >
             {/* Left rail */}
-            <aside className="flex shrink-0 flex-col border-b border-slate-200/75 bg-slate-50/60 p-4 md:w-56 md:border-r md:border-b-0">
+            <aside className="flex shrink-0 flex-col border-b border-slate-300/85 bg-slate-50/70 p-4 md:w-56 md:border-r md:border-b-0">
               <div className="mb-4 flex items-center gap-3">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-teal-600 text-xs font-bold text-white shadow-xs ring-1 ring-teal-700/20">
                   {initials}
@@ -205,7 +205,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
               <div ref={railRef} className="relative flex flex-row gap-1 md:flex-col">
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute right-0 left-0 top-0 hidden rounded-lg border border-teal-500/45 bg-white/90 shadow-sm transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none md:block"
+                  className="pointer-events-none absolute right-0 left-0 top-0 hidden rounded-lg border border-teal-500/65 bg-white/95 shadow-sm transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none md:block"
                   style={{
                     opacity: pill.opacity,
                     height: `${pill.height}px`,
@@ -240,7 +240,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
 
             {/* Right panel */}
             <div className="flex min-w-0 flex-1 flex-col">
-              <div className="flex items-center justify-between border-b border-slate-200/75 px-5 py-4">
+              <div className="flex items-center justify-between border-b border-slate-300/85 px-5 py-4">
                 <h2 className="text-base font-semibold text-slate-900">{activeMeta.label}</h2>
                 <button
                   type="button"
@@ -262,7 +262,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                         <div
                           key={row.label}
                           onMouseMove={handleSpotlight}
-                          className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-200/75 bg-white/70 px-4 py-3 text-xs hover:border-teal-500/45 hover:bg-white/95"
+                          className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-300/85 bg-white/80 px-4 py-3 text-xs hover:border-teal-500/60 hover:bg-white"
                         >
                           <span className="flex items-center gap-2 text-slate-500">
                             <Icon className="h-3.5 w-3.5 text-teal-600" />
@@ -282,7 +282,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                     <p className="px-1 text-[11px] font-medium text-slate-500">Phạm vi truy cập</p>
                     <div
                       onMouseMove={handleSpotlight}
-                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-200/75 bg-white/70 px-4 py-3 text-xs hover:border-teal-500/45 hover:bg-white/95"
+                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-300/85 bg-white/80 px-4 py-3 text-xs hover:border-teal-500/60 hover:bg-white"
                     >
                       <span className="text-slate-500">Vai trò hiện tại</span>
                       <span className="rounded-full border border-teal-200 bg-teal-50 px-2.5 py-0.5 font-semibold text-teal-700">
@@ -293,7 +293,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                       <div
                         key={p.label}
                         onMouseMove={handleSpotlight}
-                        className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-200/75 bg-white/70 px-4 py-3 text-xs hover:border-teal-500/45 hover:bg-white/95"
+                        className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-300/85 bg-white/80 px-4 py-3 text-xs hover:border-teal-500/60 hover:bg-white"
                       >
                         <span className="font-medium text-slate-800">{p.label}</span>
                         {p.allowed ? (
@@ -317,7 +317,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                     <p className="px-1 text-[11px] font-medium text-slate-500">Trạng thái kết nối</p>
                     <div
                       onMouseMove={handleSpotlight}
-                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-200/75 bg-white/70 px-4 py-3 text-xs hover:border-teal-500/45 hover:bg-white/95"
+                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-300/85 bg-white/80 px-4 py-3 text-xs hover:border-teal-500/60 hover:bg-white"
                     >
                       <span className="text-slate-500">Trạng thái đăng nhập</span>
                       <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700">
@@ -327,7 +327,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                     </div>
                     <div
                       onMouseMove={handleSpotlight}
-                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-200/75 bg-white/70 px-4 py-3 text-xs hover:border-teal-500/45 hover:bg-white/95"
+                      className="spotlight-item flex items-center justify-between gap-3 rounded-xl border border-slate-300/85 bg-white/80 px-4 py-3 text-xs hover:border-teal-500/60 hover:bg-white"
                     >
                       <span className="text-slate-500">Nguồn xác thực</span>
                       <span className="font-semibold text-slate-900">Phiên máy chủ trực tiếp</span>
