@@ -58,7 +58,7 @@ export default function GlassDropdown({
 
       <div
         role="listbox"
-        className={`absolute top-[calc(100%+8px)] z-40 max-h-64 min-w-[200px] overflow-y-auto rounded-2xl border border-slate-200/90 bg-white/88 p-1.5 shadow-[0_16px_40px_rgba(15,23,42,0.16),inset_0_1px_0_rgba(255,255,255,0.85)] backdrop-blur-xl transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
+        className={`absolute top-[calc(100%+8px)] z-40 max-h-64 min-w-[210px] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-1.5 shadow-[0_16px_40px_rgba(15,23,42,0.18)] transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
           align === 'right' ? 'right-0' : 'left-0'
         } ${
           open
