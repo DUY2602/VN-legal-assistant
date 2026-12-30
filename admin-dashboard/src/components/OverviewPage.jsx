@@ -505,10 +505,32 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
   }, [overview]);
 
   const kpis = [
-    { label: 'Văn bản pháp luật', value: totalLaws, alert: false },
-    { label: 'Còn hiệu lực', value: activeLaws, alert: false },
-    { label: 'Văn bản cần rà soát / lỗi', value: reviewTotal, alert: missingFT > 0 },
-    { label: 'Nhân sự hoạt động', value: `${activeEmployees} / ${employees.length}`, alert: false },
+    {
+      label: 'Văn bản pháp luật',
+      value: totalLaws,
+      alert: false,
+      badgeCls: 'border-blue-200 bg-blue-50 text-blue-800',
+    },
+    {
+      label: 'Còn hiệu lực',
+      value: activeLaws,
+      alert: false,
+      badgeCls: 'border-emerald-200 bg-emerald-50 text-emerald-800',
+    },
+    {
+      label: 'Văn bản cần rà soát / lỗi',
+      value: reviewTotal,
+      alert: missingFT > 0,
+      badgeCls: missingFT > 0
+        ? 'border-rose-200 bg-rose-50 text-rose-800'
+        : 'border-amber-200 bg-amber-50 text-amber-800',
+    },
+    {
+      label: 'Nhân sự hoạt động',
+      value: `${activeEmployees} / ${employees.length}`,
+      alert: false,
+      badgeCls: 'border-teal-200 bg-teal-50 text-teal-800',
+    },
   ];
 
   return (
@@ -523,11 +545,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
             }`}
           >
             <span
-              className={`animate-fade-rise inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold ${
-                kpi.alert
-                  ? 'border-rose-200 bg-rose-50 text-rose-800'
-                  : 'border-slate-200 bg-slate-100 text-slate-700'
-              }`}
+              className={`animate-fade-rise inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold ${kpi.badgeCls}`}
             >
               {kpi.label}
             </span>
