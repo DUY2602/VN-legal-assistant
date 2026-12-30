@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, Pencil, Trash2, Users, UserCheck, Shield } from 'lucide-react';
 import Modal from './Modal';
+import GlassDropdown from './GlassDropdown';
 import { TableSkeleton } from './Skeletons';
 import {
   createEmployee,
@@ -236,28 +237,24 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
             />
           </div>
 
-          <select
+          <GlassDropdown
             value={deptFilter}
-            onChange={(e) => setDeptFilter(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
-          >
-            <option value="ALL">Tất cả phòng ban</option>
-            {departments.map((dept) => (
-              <option key={dept} value={dept}>
-                {dept}
-              </option>
-            ))}
-          </select>
+            onChange={(val) => setDeptFilter(val)}
+            options={[
+              { value: 'ALL', label: 'Tất cả phòng ban' },
+              ...departments.map((dept) => ({ value: dept, label: dept })),
+            ]}
+          />
 
-          <select
+          <GlassDropdown
             value={statusFilter}
-            onChange={(e) => setStatusFilter(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
-          >
-            <option value="ALL">Tất cả trạng thái</option>
-            <option value="Active">Active</option>
-            <option value="Inactive">Inactive</option>
-          </select>
+            onChange={(val) => setStatusFilter(val)}
+            options={[
+              { value: 'ALL', label: 'Tất cả trạng thái' },
+              { value: 'Active', label: 'Active' },
+              { value: 'Inactive', label: 'Inactive' },
+            ]}
+          />
         </div>
 
         <button

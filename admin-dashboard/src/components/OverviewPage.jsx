@@ -3,6 +3,7 @@ import { ArrowRight, PieChart, List } from 'lucide-react';
 import { fetchRecentChanges } from '../services/adminApi';
 import Modal from './Modal';
 import { useSlidingPill } from './useSlidingPill';
+import GlassDropdown from './GlassDropdown';
 
 const TYPE_COLOR_MAP = {
   'Thông tư': '#2563eb',
@@ -293,34 +294,31 @@ function ExpiryLineChart({ laws }) {
           Văn bản hết hiệu lực / cần thay thế
         </span>
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <select
+          <GlassDropdown
             value={yearFilter}
-            onChange={(e) => {
-              setYearFilter(e.target.value);
-              if (e.target.value === 'ALL') setMonthFilter('ALL');
+            onChange={(val) => {
+              setYearFilter(val);
+              if (val === 'ALL') setMonthFilter('ALL');
             }}
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 focus:border-slate-500 focus:outline-none"
-          >
-            <option value="ALL">Tất cả năm</option>
-            {availableYears.map((y) => (
-              <option key={y} value={y}>
-                Năm {y}
-              </option>
-            ))}
-          </select>
-          <select
+            options={[
+              { value: 'ALL', label: 'Tất cả năm' },
+              ...availableYears.map((y) => ({ value: y, label: `Năm ${y}` })),
+            ]}
+            align="right"
+          />
+          <GlassDropdown
             value={monthFilter}
             disabled={yearFilter === 'ALL'}
-            onChange={(e) => setMonthFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 focus:border-slate-500 focus:outline-none disabled:opacity-50"
-          >
-            <option value="ALL">Tất cả tháng</option>
-            {Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, '0')).map((m) => (
-              <option key={m} value={m}>
-                Tháng {m}
-              </option>
-            ))}
-          </select>
+            onChange={(val) => setMonthFilter(val)}
+            options={[
+              { value: 'ALL', label: 'Tất cả tháng' },
+              ...Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, '0')).map((m) => ({
+                value: m,
+                label: `Tháng ${m}`,
+              })),
+            ]}
+            align="right"
+          />
         </div>
       </div>
 

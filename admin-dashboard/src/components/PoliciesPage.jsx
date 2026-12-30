@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
 import Modal from './Modal';
+import GlassDropdown from './GlassDropdown';
 import {
   fetchPolicy,
   fetchPolicyVersions,
@@ -292,29 +293,25 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             />
           </div>
 
-          <select
+          <GlassDropdown
             value={categoryFilter}
-            onChange={(e) => setCategoryFilter(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
-          >
-            <option value="ALL">Tất cả danh mục</option>
-            {categories.map((cat) => (
-              <option key={cat} value={cat}>
-                {cat}
-              </option>
-            ))}
-          </select>
+            onChange={(val) => setCategoryFilter(val)}
+            options={[
+              { value: 'ALL', label: 'Tất cả danh mục' },
+              ...categories.map((cat) => ({ value: cat, label: cat })),
+            ]}
+          />
 
-          <select
+          <GlassDropdown
             value={statusFilter}
-            onChange={(e) => setStatusFilter(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
-          >
-            <option value="ALL">Tất cả trạng thái</option>
-            <option value="Approved">Approved</option>
-            <option value="Pending Review">Pending Review</option>
-            <option value="Draft">Draft</option>
-          </select>
+            onChange={(val) => setStatusFilter(val)}
+            options={[
+              { value: 'ALL', label: 'Tất cả trạng thái' },
+              { value: 'Approved', label: 'Approved' },
+              { value: 'Pending Review', label: 'Pending Review' },
+              { value: 'Draft', label: 'Draft' },
+            ]}
+          />
         </div>
 
         {!readOnly && (

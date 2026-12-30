@@ -8,6 +8,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import Modal from './Modal';
+import GlassDropdown from './GlassDropdown';
 
 const ERROR_BADGE = {
   'Lỗi tải / Rate-limit': 'bg-rose-50 text-rose-700 border-rose-200',
@@ -153,18 +154,18 @@ export default function ErrorDocsPage({
             />
           </div>
 
-          <select
+          <GlassDropdown
             value={typeFilter}
-            onChange={(e) => setTypeFilter(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
-          >
-            <option value="ALL">Tất cả loại lỗi</option>
-            <option value="Lỗi tải / Rate-limit">Lỗi tải / Rate-limit</option>
-            <option value="Thiếu tệp đính kèm">Thiếu tệp đính kèm</option>
-            <option value="File rỗng / Placeholder">File rỗng / Placeholder</option>
-            <option value="Lỗi Metadata hiệu lực">Lỗi Metadata hiệu lực</option>
-            <option value="Chính sách chưa duyệt">Chính sách chưa duyệt</option>
-          </select>
+            onChange={(val) => setTypeFilter(val)}
+            options={[
+              'ALL',
+              'Lỗi tải / Rate-limit',
+              'Thiếu tệp đính kèm',
+              'File rỗng / Placeholder',
+              'Lỗi Metadata hiệu lực',
+              'Chính sách chưa duyệt',
+            ].map((v) => ({ value: v, label: v === 'ALL' ? 'Tất cả loại lỗi' : v }))}
+          />
         </div>
 
         <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700 tabular-nums">
