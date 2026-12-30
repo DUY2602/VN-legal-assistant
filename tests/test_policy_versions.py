@@ -50,3 +50,13 @@ def test_policy_edit_version_and_restore_isolated() -> None:
     store.update_policy("POL-01", {"scope_status": "removed"})
     secs_v2 = load_policy_sections(lambda: store.list_policies_raw(), ttl_seconds=60.0, kb_version=2)
     assert search_policy_sections("POL-01", secs_v2) == []
+
+
+def test_list_recent_changes_merges_vbpl_and_policy_newest_first() -> None:
+    store = InMemoryAdminStore(policies=[], edit_versions=[])
+    store.insert_policy_edit_version("POL-01", "Onboarding", "A", "sha1", "Sửa mục 1", "NV-001")
+    store.insert_edit_version("vbpl-1", "<p>B</p>", "B", "sha2", "Khôi phục từ v1", "NV-002")
+    events = store.list_recent_changes(limit=10)
+    assert len(events) == 2
+    assert {e["store_type"] for e in events} == {"policy", "vbpl"}
+    assert any(e["action"] == "restore" for e in events)

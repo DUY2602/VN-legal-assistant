@@ -562,6 +562,11 @@ def create_admin_app() -> FastAPI:
     get_current_user, require_user, require_admin = create_auth_dependencies(get_store)
     app.include_router(create_auth_router(get_store, get_current_user, require_admin))
 
+    @app.get("/api/admin/recent-changes", dependencies=[Depends(require_user)])
+    def get_recent_changes(limit: int = 20, store: AdminStore = Depends(get_store)) -> dict[str, Any]:
+        items = store.list_recent_changes(limit=limit)
+        return {"items": items, "total": len(items)}
+
     @app.get("/api/admin/overview", dependencies=[Depends(require_user)])
     def get_overview(store: AdminStore = Depends(get_store)) -> dict[str, Any]:
         docs = store.list_documents_raw(

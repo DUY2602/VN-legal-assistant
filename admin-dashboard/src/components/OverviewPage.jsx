@@ -1,5 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, PieChart, List } from 'lucide-react';
+import { fetchRecentChanges } from '../services/adminApi';
+
+const ACTION_BADGE = {
+  add: { label: 'Thêm mới', cls: 'border-emerald-200 bg-emerald-50 text-emerald-800' },
+  edit: { label: 'Chỉnh sửa', cls: 'border-sky-200 bg-sky-50 text-sky-800' },
+  hide: { label: 'Ẩn văn bản', cls: 'border-rose-200 bg-rose-50 text-rose-800' },
+  restore: { label: 'Khôi phục', cls: 'border-teal-200 bg-teal-50 text-teal-800' },
+};
 
 const DONUT_COLORS = [
   '#0f172a',
@@ -463,28 +471,20 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       .sort((a, b) => b.count - a.count);
   }, [overview, laws]);
 
-  const recentChanges = useMemo(() => {
-    const combined = [
-      ...laws.map((d) => ({
-        id: `law-${d.id}`,
-        code: d.docNo || d.id,
-        kind: 'VBPL',
-        title: d.title || '',
-        status: d.status || 'Chưa xác định',
-        date: d.updatedAt || d.effectiveDate || d.createdAt || '',
-      })),
-      ...policies.map((p) => ({
-        id: `pol-${p.id}`,
-        code: p.code || p.id,
-        kind: 'Chính sách',
-        title: p.title || '',
-        status: p.status || 'Approved',
-        date: p.updatedAt || p.effectiveDate || p.createdAt || '',
-      })),
-    ];
-    combined.sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    return combined.slice(0, 6);
-  }, [laws, policies]);
+  const [recentEvents, setRecentEvents] = useState([]);
+  useEffect(() => {
+    let alive = true;
+    fetchRecentChanges(20)
+      .then((res) => {
+        if (alive) setRecentEvents(Array.isArray(res?.items) ? res.items : []);
+      })
+      .catch(() => {
+        if (alive) setRecentEvents([]);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [overview]);
 
   const kpis = [
     { label: 'Văn bản pháp luật', value: totalLaws, alert: false },
@@ -652,17 +652,12 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
         <DualLineChart laws={laws} policies={policies} rangeMonths={rangeMonths} />
       </div>
 
-      {/* Row 4: Full-width Recent Changes */}
+      {/* Row 4: Full-width Real Admin Change Log */}
       <div className="card-hover-lift overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-xs">
         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3.5">
-          <div>
-            <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-              Thông báo thay đổi gần đây
-            </h2>
-            <p className="mt-0.5 text-xs text-slate-500">
-              Dựa trên trạng thái, ngày hiệu lực và ngày cập nhật sẵn có
-            </p>
-          </div>
+          <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
+            Thông báo thay đổi gần đây
+          </h2>
           <button
             type="button"
             onClick={() => onNavigate('laws')}
@@ -673,28 +668,38 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           </button>
         </div>
         <ul className="divide-y divide-slate-100 text-xs">
-          {recentChanges.length === 0 ? (
-            <li className="px-5 py-6 text-center text-slate-500">Chưa có cập nhật nào.</li>
+          {recentEvents.length === 0 ? (
+            <li className="px-5 py-8 text-center text-slate-500">
+              Chưa có thay đổi nào được ghi nhận từ quản trị viên.
+            </li>
           ) : (
-            recentChanges.map((item) => (
-              <li key={item.id} className="flex flex-wrap items-center justify-between gap-2 px-5 py-3 hover:bg-slate-50/70">
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2">
-                    <span className="font-semibold text-slate-900 tabular-nums">{item.code}</span>
-                    <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600">
-                      {item.kind}
-                    </span>
-                    <span className="rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium text-slate-700">
-                      {item.status}
-                    </span>
+            recentEvents.map((ev, idx) => {
+              const badge = ACTION_BADGE[ev.action] || ACTION_BADGE.edit;
+              return (
+                <li
+                  key={ev.id}
+                  style={{ animationDelay: `${Math.min(idx * 35, 210)}ms` }}
+                  className="animate-fade-rise flex flex-wrap items-center justify-between gap-2 px-5 py-3 hover:bg-slate-50/70"
+                >
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="font-semibold text-slate-900 tabular-nums">{ev.doc_code}</span>
+                      <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600">
+                        {ev.store_type === 'policy' ? 'CSNB' : 'VBPL'}
+                      </span>
+                      <span className={`rounded-full border px-2 py-0.5 text-[10px] font-medium ${badge.cls}`}>
+                        {badge.label}
+                      </span>
+                    </div>
+                    <p className="mt-0.5 truncate text-slate-600">{ev.change_summary}</p>
                   </div>
-                  <p className="mt-0.5 truncate text-slate-600">{item.title}</p>
-                </div>
-                <span className="shrink-0 text-[11px] text-slate-500 tabular-nums">
-                  {item.date ? String(item.date).slice(0, 10) : '—'}
-                </span>
-              </li>
-            ))
+                  <div className="shrink-0 text-right text-[11px] text-slate-500 tabular-nums">
+                    <span className="block font-medium text-slate-700">{ev.actor_code || '—'}</span>
+                    <span>{ev.created_at ? String(ev.created_at).slice(0, 16).replace('T', ' ') : '—'}</span>
+                  </div>
+                </li>
+              );
+            })
           )}
         </ul>
       </div>

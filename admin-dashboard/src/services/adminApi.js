@@ -106,6 +106,10 @@ export function fetchOverview(opts) {
   return apiFetch('/api/admin/overview', opts)
 }
 
+export function fetchRecentChanges(limit = 20, opts) {
+  return apiFetch(`/api/admin/recent-changes?limit=${encodeURIComponent(limit)}`, opts)
+}
+
 export function suggestDocuments(q, limit = 6, opts) {
   const params = new URLSearchParams({ q: q || '', limit: String(limit) })
   return apiFetch(`/api/admin/documents/suggest?${params}`, opts)

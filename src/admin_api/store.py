@@ -55,6 +55,7 @@ class AdminStore(Protocol):
         edited_by_code: str,
     ) -> dict[str, Any]: ...
     def list_policy_edit_versions(self, policy_code: str) -> list[dict[str, Any]]: ...
+    def list_recent_changes(self, limit: int = 20) -> list[dict[str, Any]]: ...
 
     # Admin employees
     def list_employees_raw(self) -> list[dict[str, Any]]: ...
@@ -228,6 +229,62 @@ class SupabaseAdminStore:
             .data
             or []
         )
+
+    def list_recent_changes(self, limit: int = 20) -> list[dict[str, Any]]:
+        lim = max(1, min(int(limit), 50))
+        items: list[dict[str, Any]] = []
+        try:
+            pol_rows = (
+                self._sb.table("internal_policy_edit_versions")
+                .select("version_id,policy_code,version_number,title,summary,edited_by_code,created_at")
+                .order("created_at", desc=True)
+                .limit(lim)
+                .execute()
+                .data
+                or []
+            )
+            for r in pol_rows:
+                summary = str(r.get("summary") or "Chỉnh sửa nội dung")
+                action = "restore" if "khôi phục" in summary.lower() else ("add" if "khởi tạo" in summary.lower() else "edit")
+                items.append({
+                    "id": f"pol-{r.get('version_id') or r.get('policy_code')}-{r.get('version_number')}",
+                    "doc_code": str(r.get("policy_code") or ""),
+                    "title": str(r.get("title") or ""),
+                    "store_type": "policy",
+                    "action": action,
+                    "change_summary": summary,
+                    "actor_code": str(r.get("edited_by_code") or ""),
+                    "created_at": str(r.get("created_at") or ""),
+                })
+        except Exception:
+            pass
+        try:
+            doc_rows = (
+                self._sb.table("vbpl_document_edit_versions")
+                .select("id,vbpl_id,version_number,summary,edited_by,created_at")
+                .order("created_at", desc=True)
+                .limit(lim)
+                .execute()
+                .data
+                or []
+            )
+            for r in doc_rows:
+                summary = str(r.get("summary") or "Chỉnh sửa nội dung")
+                action = "restore" if "khôi phục" in summary.lower() else ("add" if "thêm" in summary.lower() else "edit")
+                items.append({
+                    "id": f"vbpl-{r.get('id') or r.get('vbpl_id')}-{r.get('version_number')}",
+                    "doc_code": str(r.get("vbpl_id") or ""),
+                    "title": "",
+                    "store_type": "vbpl",
+                    "action": action,
+                    "change_summary": summary,
+                    "actor_code": str(r.get("edited_by") or ""),
+                    "created_at": str(r.get("created_at") or ""),
+                })
+        except Exception:
+            pass
+        items.sort(key=lambda x: str(x.get("created_at") or ""), reverse=True)
+        return items[:lim]
 
     # -- Admin employees --
     def list_employees_raw(self) -> list[dict[str, Any]]:
@@ -451,6 +508,37 @@ class InMemoryAdminStore:
         rows = [dict(r) for r in self.policy_edit_versions if str(r.get("policy_code")) == str(policy_code)]
         rows.sort(key=lambda r: int(r.get("version_number", 0)), reverse=True)
         return rows
+
+    def list_recent_changes(self, limit: int = 20) -> list[dict[str, Any]]:
+        items: list[dict[str, Any]] = []
+        for r in self.policy_edit_versions:
+            summary = str(r.get("summary") or "Chỉnh sửa nội dung")
+            action = "restore" if "khôi phục" in summary.lower() else "edit"
+            items.append({
+                "id": f"pol-{r.get('version_id')}",
+                "doc_code": str(r.get("policy_code") or ""),
+                "title": str(r.get("title") or ""),
+                "store_type": "policy",
+                "action": action,
+                "change_summary": summary,
+                "actor_code": str(r.get("edited_by_code") or ""),
+                "created_at": str(r.get("created_at") or ""),
+            })
+        for r in self.edit_versions:
+            summary = str(r.get("summary") or "Chỉnh sửa nội dung")
+            action = "restore" if "khôi phục" in summary.lower() else "edit"
+            items.append({
+                "id": f"vbpl-{r.get('id')}",
+                "doc_code": str(r.get("vbpl_id") or ""),
+                "title": "",
+                "store_type": "vbpl",
+                "action": action,
+                "change_summary": summary,
+                "actor_code": str(r.get("edited_by") or ""),
+                "created_at": str(r.get("created_at") or ""),
+            })
+        items.sort(key=lambda x: str(x.get("created_at") or ""), reverse=True)
+        return items[: max(1, min(int(limit), 50))]
 
     def list_employees_raw(self) -> list[dict[str, Any]]:
         return sorted([dict(r) for r in self.employees], key=lambda r: str(r.get("code") or ""))
