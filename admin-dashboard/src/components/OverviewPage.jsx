@@ -151,7 +151,7 @@ function DonutChart({ items, total }) {
           style={{
             left: `${cursor.x}px`,
             top: `${cursor.y}px`,
-            transform: `translate(${cursor.x < 170 ? '14px' : 'calc(-100% - 14px)'}, ${cursor.y < 54 ? '14px' : 'calc(-100% - 14px)'})`,
+            transform: `translate(${cursor.x < 170 ? '26px' : 'calc(-100% - 26px)'}, ${cursor.y < 64 ? '26px' : 'calc(-100% - 26px)'})`,
           }}
         >
           <div className="flex items-center gap-2">
