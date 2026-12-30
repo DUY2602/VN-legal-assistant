@@ -241,28 +241,56 @@ export default function LawsPageLive({ initialQuery = '', typeOptions = [], read
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-4">
+      <div className="flex flex-wrap items-center justify-end gap-2.5">
+        <div className="inline-flex flex-wrap items-center divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs sm:flex-nowrap sm:divide-x sm:divide-y-0">
           {!readOnly && (
-            <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
-              <input
-                type="checkbox"
-                checked={includeDeleted}
-                onChange={(e) => setIncludeDeleted(e.target.checked)}
-                className="rounded border-slate-300 text-slate-900"
-              />
-              Hiện văn bản đã ẩn
-            </label>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={includeDeleted}
+              onClick={() => setIncludeDeleted((prev) => !prev)}
+              className="inline-flex items-center gap-2.5 px-3.5 py-2 text-xs whitespace-nowrap transition-colors hover:!scale-100 hover:bg-slate-50 focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-amber-500/50 focus-visible:outline-none motion-reduce:transition-none"
+            >
+              <span
+                aria-hidden="true"
+                className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200 motion-reduce:transition-none ${
+                  includeDeleted ? 'bg-amber-500' : 'bg-slate-200'
+                }`}
+              >
+                <span
+                  className={`pointer-events-none inline-block h-4 w-4 rounded-full bg-white shadow-xs transition-transform duration-200 ease-out motion-reduce:transition-none ${
+                    includeDeleted ? 'translate-x-4' : 'translate-x-0'
+                  }`}
+                />
+              </span>
+              <span className={includeDeleted ? 'font-semibold text-amber-800' : 'font-medium text-slate-600'}>
+                Hiện văn bản đã ẩn
+              </span>
+            </button>
           )}
-          <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600">
-            <input
-              type="checkbox"
-              checked={hasRelationsOnly}
-              onChange={(e) => setHasRelationsOnly(e.target.checked)}
-              className="rounded border-slate-300 text-slate-900"
-            />
-            Chỉ hiện văn bản có quan hệ
-          </label>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={hasRelationsOnly}
+            onClick={() => setHasRelationsOnly((prev) => !prev)}
+            className="inline-flex items-center gap-2.5 px-3.5 py-2 text-xs whitespace-nowrap transition-colors hover:!scale-100 hover:bg-slate-50 focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-teal-500/50 focus-visible:outline-none motion-reduce:transition-none"
+          >
+            <span
+              aria-hidden="true"
+              className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200 motion-reduce:transition-none ${
+                hasRelationsOnly ? 'bg-teal-600' : 'bg-slate-200'
+              }`}
+            >
+              <span
+                className={`pointer-events-none inline-block h-4 w-4 rounded-full bg-white shadow-xs transition-transform duration-200 ease-out motion-reduce:transition-none ${
+                  hasRelationsOnly ? 'translate-x-4' : 'translate-x-0'
+                }`}
+              />
+            </span>
+            <span className={hasRelationsOnly ? 'font-semibold text-teal-800' : 'font-medium text-slate-600'}>
+              Chỉ hiện văn bản có quan hệ
+            </span>
+          </button>
         </div>
         {!readOnly && (
           <button
