@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import {
   LayoutDashboard,
   Scale,
@@ -22,6 +22,56 @@ const ICONS = {
 
 const MAIN_IDS = new Set(['overview', 'laws', 'policies']);
 
+function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) {
+  if (!items.length) return null;
+  return (
+    <div className="space-y-1">
+      <p className="px-3 pb-1 text-[10px] font-semibold tracking-wider text-slate-400 uppercase">
+        {label}
+      </p>
+      {items.map((item) => {
+        const Icon = ICONS[item.icon] || FileText;
+        const isActive = activeTab === item.id;
+        const count = counts[item.id];
+        return (
+          <button
+            key={item.id}
+            ref={(el) => {
+              if (btnRefs && el) btnRefs.current[item.id] = el;
+            }}
+            type="button"
+            aria-current={isActive ? 'page' : undefined}
+            onClick={() => onSelect(item.id)}
+            className={`group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors duration-150 motion-reduce:transition-none ${
+              isActive
+                ? 'font-semibold text-slate-50'
+                : 'text-slate-300 hover:bg-white/5 hover:text-white'
+            }`}
+          >
+            <span className="flex min-w-0 items-center gap-2.5">
+              <Icon
+                className={`h-4 w-4 shrink-0 ${
+                  isActive ? 'text-sky-200' : 'text-slate-400 group-hover:text-slate-200'
+                }`}
+              />
+              <span className="truncate">{item.label}</span>
+            </span>
+            {typeof count === 'number' && count > 0 && (
+              <span
+                className={`shrink-0 text-xs tabular-nums ${
+                  isActive ? 'font-semibold text-slate-100' : 'text-slate-400'
+                }`}
+              >
+                {count}
+              </span>
+            )}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function TopNavBar({
   activeTab,
   onSelectTab,
@@ -40,61 +90,36 @@ export default function TopNavBar({
   const adminItems = visibleNavItems.filter((it) => !MAIN_IDS.has(it.id));
   const [drawerOpen, setDrawerOpen] = useState(false);
 
+  const navRef = useRef(null);
+  const btnRefs = useRef({});
+  const [pill, setPill] = useState({ opacity: 0, y: 0, height: 36 });
+
+  useLayoutEffect(() => {
+    const update = () => {
+      const btn = btnRefs.current[activeTab];
+      const nav = navRef.current;
+      if (!btn || !nav) {
+        setPill((p) => ({ ...p, opacity: 0 }));
+        return;
+      }
+      setPill({
+        opacity: 1,
+        y: btn.offsetTop,
+        height: btn.offsetHeight,
+      });
+    };
+    update();
+    window.addEventListener('resize', update);
+    return () => window.removeEventListener('resize', update);
+  }, [activeTab, isAdmin, drawerOpen]);
+
   const handleSelect = (id) => {
     setDrawerOpen(false);
     onSelectTab(id);
   };
 
-  const renderGroup = (title, items) => {
-    if (!items.length) return null;
-    return (
-      <div className="space-y-1">
-        <p className="px-3 pb-1 text-[10px] font-semibold tracking-wider text-slate-500 uppercase">
-          {title}
-        </p>
-        {items.map((item) => {
-          const Icon = ICONS[item.icon] || FileText;
-          const isActive = activeTab === item.id;
-          const count = counts[item.id];
-          return (
-            <button
-              key={item.id}
-              type="button"
-              aria-current={isActive ? 'page' : undefined}
-              onClick={() => handleSelect(item.id)}
-              className={`group flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors duration-150 motion-reduce:transition-none ${
-                isActive
-                  ? 'border-l-2 border-sky-300 bg-white/12 font-semibold text-slate-50 ring-1 ring-white/10'
-                  : 'text-slate-300 hover:bg-white/10 hover:text-white'
-              }`}
-            >
-              <span className="flex min-w-0 items-center gap-2.5">
-                <Icon
-                  className={`h-4 w-4 shrink-0 ${
-                    isActive ? 'text-sky-200' : 'text-slate-400 group-hover:text-slate-200'
-                  }`}
-                />
-                <span className="truncate">{item.label}</span>
-              </span>
-              {typeof count === 'number' && count > 0 && (
-                <span
-                  className={`shrink-0 text-xs tabular-nums ${
-                    isActive ? 'font-semibold text-slate-100' : 'text-slate-400'
-                  }`}
-                >
-                  {count}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-    );
-  };
-
-  const sidebarContent = (
+  const renderSidebarContent = (withSlider) => (
     <div className="flex h-full flex-col text-slate-200">
-      {/* Brand */}
       <div className="flex items-center justify-between border-b border-white/10 px-4 py-4">
         <button
           type="button"
@@ -124,13 +149,40 @@ export default function TopNavBar({
         </button>
       </div>
 
-      {/* Grouped Navigation */}
-      <nav aria-label="Điều hướng chính" className="flex-1 space-y-5 overflow-y-auto px-3 py-4">
-        {renderGroup('CHÍNH', mainItems)}
-        {renderGroup('QUẢN TRỊ', adminItems)}
+      <nav
+        ref={withSlider ? navRef : undefined}
+        aria-label="Điều hướng chính"
+        className="relative flex-1 space-y-5 overflow-y-auto px-3 py-4"
+      >
+        {withSlider && (
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border-l-2 border-sky-300 bg-white/12 ring-1 ring-white/10 transition-[transform,height,opacity] duration-200 ease-out motion-reduce:transition-none"
+            style={{
+              opacity: pill.opacity,
+              height: `${pill.height}px`,
+              transform: `translateY(${pill.y}px)`,
+            }}
+          />
+        )}
+        <SidebarNavList
+          label="CHÍNH"
+          items={mainItems}
+          activeTab={activeTab}
+          counts={counts}
+          onSelect={handleSelect}
+          btnRefs={withSlider ? btnRefs : null}
+        />
+        <SidebarNavList
+          label="QUẢN TRỊ"
+          items={adminItems}
+          activeTab={activeTab}
+          counts={counts}
+          onSelect={handleSelect}
+          btnRefs={withSlider ? btnRefs : null}
+        />
       </nav>
 
-      {/* Footer actions */}
       <div className="space-y-2 border-t border-white/10 p-3">
         <button
           type="button"
@@ -140,16 +192,13 @@ export default function TopNavBar({
           <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
           <span>Làm mới</span>
         </button>
-        <div className="rounded-lg bg-white/5 px-1 py-1">
-          <AdminProfileMenu user={currentUser} onLogout={onLogout} />
-        </div>
+        <AdminProfileMenu user={currentUser} onLogout={onLogout} />
       </div>
     </div>
   );
 
   return (
     <>
-      {/* Mobile slim header (< lg) */}
       <header
         className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-white/10 px-4 text-white lg:hidden"
         style={{ backgroundColor: 'var(--surface-sidebar)' }}
@@ -180,25 +229,23 @@ export default function TopNavBar({
         </button>
       </header>
 
-      {/* Mobile drawer */}
       {drawerOpen && (
         <div className="fixed inset-0 z-50 flex lg:hidden">
           <div className="fixed inset-0 bg-slate-950/60" onClick={() => setDrawerOpen(false)} />
           <aside
-            className="relative z-10 h-full w-60 max-w-[80vw] shadow-xl"
+            className="relative z-10 h-full w-64 max-w-[82vw] shadow-xl"
             style={{ backgroundColor: 'var(--surface-sidebar)' }}
           >
-            {sidebarContent}
+            {renderSidebarContent(false)}
           </aside>
         </div>
       )}
 
-      {/* Desktop sticky sidebar (lg+) */}
       <aside
         className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-white/10 lg:block"
         style={{ backgroundColor: 'var(--surface-sidebar)' }}
       >
-        {sidebarContent}
+        {renderSidebarContent(true)}
       </aside>
     </>
   );

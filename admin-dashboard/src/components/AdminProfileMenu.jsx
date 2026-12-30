@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { LogOut, ChevronDown, ShieldCheck, Mail, User, Building2, Eye } from 'lucide-react';
+import { LogOut, ChevronUp, ShieldCheck, Mail, User, Building2, Eye } from 'lucide-react';
 import Modal from './Modal';
 
 function getInitials(name) {
@@ -40,36 +40,39 @@ export default function AdminProfileMenu({ user, onLogout }) {
 
   return (
     <>
-      <div className="relative" ref={menuRef}>
+      <div className="relative w-full" ref={menuRef}>
         <button
           type="button"
           onClick={() => setOpen((prev) => !prev)}
-          className="flex items-center gap-2.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-left transition-colors hover:bg-slate-50 motion-reduce:transition-none"
+          className="flex w-full items-center justify-between gap-2 rounded-lg border border-white/10 bg-white/5 px-2.5 py-2 text-left text-slate-100 transition-colors hover:bg-white/10 motion-reduce:transition-none"
         >
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-indigo-900 text-xs font-bold text-white">
-            {initials}
-          </div>
-          <div className="hidden sm:block">
-            <p className="text-xs font-semibold text-slate-900">{user.name || user.code}</p>
-            <p className="text-[11px] text-slate-500">{roleLabel}</p>
-          </div>
-          <ChevronDown
-            className={`h-4 w-4 text-slate-400 transition-transform duration-200 motion-reduce:transition-none ${
+          <span className="flex min-w-0 items-center gap-2.5">
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sky-400/20 text-xs font-bold text-sky-200 ring-1 ring-sky-300/30">
+              {initials}
+            </span>
+            <span className="min-w-0">
+              <span className="block truncate text-xs font-semibold text-slate-50">
+                {user.name || user.code}
+              </span>
+              <span className="block text-[11px] text-slate-400">{roleLabel}</span>
+            </span>
+          </span>
+          <ChevronUp
+            className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 motion-reduce:transition-none ${
               open ? 'rotate-180' : ''
             }`}
           />
         </button>
 
         {open && (
-          <div className="absolute right-0 z-30 mt-2 w-64 rounded-xl border border-slate-200 bg-white py-1.5 shadow-lg">
-            <div className="border-b border-slate-100 px-4 py-2.5">
-              <p className="text-xs font-semibold text-slate-900">{user.name}</p>
-              <p className="truncate text-[11px] text-slate-500">{user.email}</p>
+          <div className="animate-fade-rise absolute bottom-full left-0 z-50 mb-2 w-full min-w-[220px] rounded-xl border border-white/10 bg-[#263244] py-1.5 text-slate-100 shadow-2xl">
+            <div className="border-b border-white/10 px-3.5 py-2.5">
+              <p className="truncate text-[11px] text-slate-300">{user.email || '—'}</p>
               <span
                 className={`mt-1.5 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${
                   isAdmin
-                    ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
-                    : 'border-slate-200 bg-slate-100 text-slate-700'
+                    ? 'border-sky-300/30 bg-sky-400/15 text-sky-200'
+                    : 'border-white/15 bg-white/10 text-slate-200'
                 }`}
               >
                 {isAdmin ? <ShieldCheck className="h-3 w-3" /> : <Eye className="h-3 w-3" />}
@@ -84,17 +87,17 @@ export default function AdminProfileMenu({ user, onLogout }) {
                   setOpen(false);
                   setProfileOpen(true);
                 }}
-                className="flex w-full items-center gap-2.5 px-4 py-2 text-xs text-slate-700 hover:bg-slate-50"
+                className="flex w-full items-center gap-2.5 px-3.5 py-2 text-xs text-slate-100 hover:bg-white/10"
               >
-                <User className="h-4 w-4 text-slate-400" />
+                <User className="h-4 w-4 text-sky-300" />
                 Thông tin tài khoản
               </button>
               <button
                 type="button"
                 onClick={handleLogoutClick}
-                className="flex w-full items-center gap-2.5 px-4 py-2 text-xs text-rose-700 hover:bg-rose-50"
+                className="flex w-full items-center gap-2.5 px-3.5 py-2 text-xs text-rose-300 hover:bg-rose-500/15"
               >
-                <LogOut className="h-4 w-4" />
+                <LogOut className="h-4 w-4 text-rose-400" />
                 Đăng xuất
               </button>
             </div>
@@ -105,7 +108,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
       <Modal open={profileOpen} onClose={() => setProfileOpen(false)} title="Thông tin tài khoản">
         <div className="space-y-3 text-sm">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-indigo-900 text-sm font-bold text-white">
+            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-900 text-sm font-bold text-white">
               {initials}
             </div>
             <div>

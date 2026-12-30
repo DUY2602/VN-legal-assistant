@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
-import {
-  FileText,
-  CheckCircle2,
-  AlertTriangle,
-  Users,
-  ArrowRight,
-  FileWarning,
-} from 'lucide-react';
+import { ArrowRight, PieChart, List } from 'lucide-react';
+
+const DONUT_COLORS = [
+  '#0f172a',
+  '#1e3a8a',
+  '#2563eb',
+  '#475569',
+  '#64748b',
+  '#94a3b8',
+];
 
 function AnimatedCount({ value, duration = 360 }) {
   const isNumeric = typeof value === 'number' && Number.isFinite(value);
@@ -37,21 +39,203 @@ function AnimatedCount({ value, duration = 360 }) {
   return isNumeric ? display : value;
 }
 
-const BAR_RAMP = [
-  '#0f172a',
-  '#1e3a8a',
-  '#1e40af',
-  '#334155',
-  '#475569',
-  '#64748b',
-];
+function monthKey(dateStr) {
+  if (!dateStr) return null;
+  const m = /^(\d{4})-(\d{2})/.exec(String(dateStr));
+  return m ? `${m[1]}-${m[2]}` : null;
+}
+
+function formatMonthLabel(ym) {
+  const [y, m] = ym.split('-');
+  return `${m}/${y.slice(2)}`;
+}
+
+function DonutChart({ items, total }) {
+  const radius = 56;
+  const stroke = 20;
+  const circ = 2 * Math.PI * radius;
+  let offset = 0;
+
+  return (
+    <div className="flex flex-col items-center gap-5 sm:flex-row sm:items-center">
+      <div className="relative h-40 w-40 shrink-0">
+        <svg viewBox="0 0 150 150" className="h-full w-full -rotate-90">
+          {items.map((item, idx) => {
+            const pct = total ? item.count / total : 0;
+            const dash = pct * circ;
+            const seg = (
+              <circle
+                key={item.label}
+                cx="75"
+                cy="75"
+                r={radius}
+                fill="none"
+                stroke={DONUT_COLORS[idx % DONUT_COLORS.length]}
+                strokeWidth={stroke}
+                strokeDasharray={`${dash} ${circ - dash}`}
+                strokeDashoffset={-offset}
+              />
+            );
+            offset += dash;
+            return seg;
+          })}
+        </svg>
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+          <span className="text-xl font-bold text-slate-900 tabular-nums">{total}</span>
+          <span className="text-[10px] text-slate-500">văn bản</span>
+        </div>
+      </div>
+
+      <ul className="w-full flex-1 space-y-2 text-xs">
+        {items.slice(0, 6).map((item, idx) => {
+          const pct = total ? Math.round((item.count / total) * 100) : 0;
+          return (
+            <li key={item.label} className="flex items-center justify-between gap-2">
+              <span className="flex min-w-0 items-center gap-2">
+                <span
+                  className="h-2.5 w-2.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: DONUT_COLORS[idx % DONUT_COLORS.length] }}
+                />
+                <span className="truncate font-medium text-slate-700">{item.label}</span>
+              </span>
+              <span className="shrink-0 font-semibold text-slate-900 tabular-nums">
+                {item.count} <span className="font-normal text-slate-500">({pct}%)</span>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+function DualLineChart({ laws, policies, rangeMonths }) {
+  const series = useMemo(() => {
+    const map = new Map();
+    const bump = (ym, key) => {
+      if (!ym) return;
+      if (!map.has(ym)) map.set(ym, { ym, laws: 0, policies: 0 });
+      map.get(ym)[key] += 1;
+    };
+    for (const d of laws) bump(monthKey(d.effectiveDate || d.createdAt || d.updatedAt), 'laws');
+    for (const p of policies) bump(monthKey(p.effectiveDate || p.createdAt || p.updatedAt), 'policies');
+    const sorted = Array.from(map.values()).sort((a, b) => a.ym.localeCompare(b.ym));
+    if (rangeMonths > 0 && sorted.length > rangeMonths) return sorted.slice(-rangeMonths);
+    return sorted;
+  }, [laws, policies, rangeMonths]);
+
+  if (series.length === 0) {
+    return (
+      <div className="py-10 text-center text-xs text-slate-500">
+        Chưa có đủ mốc thời gian thật (`effectiveDate` / `createdAt`) để vẽ biểu đồ đường.
+      </div>
+    );
+  }
+
+  const W = 760;
+  const H = 220;
+  const padL = 38;
+  const padR = 16;
+  const padT = 16;
+  const padB = 34;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const maxVal = Math.max(1, ...series.map((s) => Math.max(s.laws, s.policies)));
+  const xAt = (i) => (series.length === 1 ? padL + plotW / 2 : padL + (i / (series.length - 1)) * plotW);
+  const yAt = (v) => padT + plotH - (v / maxVal) * plotH;
+
+  const lawPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.laws)}`).join(' ');
+  const polPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.policies)}`).join(' ');
+  const yTicks = [0, Math.round(maxVal / 2), maxVal];
+  const labelStep = Math.max(1, Math.ceil(series.length / 8));
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center gap-4 text-xs">
+        <span className="inline-flex items-center gap-1.5 font-medium text-slate-700">
+          <span className="h-2.5 w-2.5 rounded-full bg-blue-900" />
+          Văn bản Pháp luật
+        </span>
+        <span className="inline-flex items-center gap-1.5 font-medium text-slate-700">
+          <span className="h-2.5 w-2.5 rounded-full bg-teal-600" />
+          Chính sách Nội bộ
+        </span>
+      </div>
+
+      <div className="overflow-x-auto">
+        <svg viewBox={`0 0 ${W} ${H}`} className="h-[220px] w-full min-w-[520px]">
+          {yTicks.map((t) => (
+            <g key={t}>
+              <line x1={padL} x2={W - padR} y1={yAt(t)} y2={yAt(t)} stroke="#e2e8f0" strokeDasharray="3 3" />
+              <text x={padL - 8} y={yAt(t) + 4} textAnchor="end" fontSize="11" fill="#64748b">
+                {t}
+              </text>
+            </g>
+          ))}
+          <path d={lawPath} fill="none" stroke="#1e3a8a" strokeWidth="2.2" strokeLinejoin="round" />
+          <path d={polPath} fill="none" stroke="#0d9488" strokeWidth="2.2" strokeLinejoin="round" />
+          {series.map((s, i) => (
+            <g key={s.ym}>
+              <circle cx={xAt(i)} cy={yAt(s.laws)} r="3" fill="#1e3a8a">
+                <title>{`${formatMonthLabel(s.ym)} — VBPL: ${s.laws}`}</title>
+              </circle>
+              <circle cx={xAt(i)} cy={yAt(s.policies)} r="3" fill="#0d9488">
+                <title>{`${formatMonthLabel(s.ym)} — Chính sách: ${s.policies}`}</title>
+              </circle>
+              {i % labelStep === 0 && (
+                <text x={xAt(i)} y={H - 10} textAnchor="middle" fontSize="11" fill="#64748b">
+                  {formatMonthLabel(s.ym)}
+                </text>
+              )}
+            </g>
+          ))}
+        </svg>
+      </div>
+      <p className="text-center text-xs font-medium text-slate-600">
+        Biểu đồ số lượng Văn bản Pháp luật & Chính sách Nội bộ theo tháng hiệu lực / tạo mới thật
+      </p>
+    </div>
+  );
+}
 
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
+  const [typeMode, setTypeMode] = useState('donut');
+  const [rangeMonths, setRangeMonths] = useState(12);
+
   const totalLaws = overview ? overview.total : laws.length;
   const activeLaws = overview ? overview.active : laws.filter((l) => l.status === 'Còn hiệu lực').length;
   const expiredLaws = overview ? overview.expired : laws.filter((l) => l.status !== 'Còn hiệu lực').length;
   const missingFT = overview ? overview.missingFullTextCount : errorFiles.length;
   const deletedCount = overview ? overview.deletedCount : 0;
+
+  const activeEmployees = useMemo(
+    () => employees.filter((e) => e.status === 'Active').length,
+    [employees]
+  );
+
+  const statusBreakdown = useMemo(() => {
+    const counts = new Map();
+    for (const item of laws) {
+      const s = item.status || 'Chưa xác định';
+      counts.set(s, (counts.get(s) || 0) + 1);
+    }
+    const baseTotal = laws.length || totalLaws || 1;
+    const rows = [
+      { label: 'Còn hiệu lực', count: counts.get('Còn hiệu lực') ?? activeLaws, color: '#059669' },
+      { label: 'Hết hiệu lực', count: counts.get('Hết hiệu lực') ?? expiredLaws, color: '#be123c' },
+      { label: 'Còn hiệu lực một phần', count: counts.get('Còn hiệu lực một phần') ?? 0, color: '#d97706' },
+    ];
+    const used = rows.reduce((acc, r) => acc + r.count, 0);
+    const other = Math.max(0, baseTotal - used);
+    if (other > 0) rows.push({ label: 'Chưa xác định', count: other, color: '#94a3b8' });
+    return { rows: rows.filter((r) => r.count > 0 || r.label !== 'Chưa xác định'), total: baseTotal };
+  }, [laws, totalLaws, activeLaws, expiredLaws]);
+
+  const needReviewCount = useMemo(
+    () => laws.filter((l) => l.status && l.status !== 'Còn hiệu lực').length,
+    [laws]
+  );
+  const reviewTotal = missingFT + needReviewCount;
 
   const lawTypes = useMemo(() => {
     if (overview?.byType) {
@@ -69,188 +253,107 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       .sort((a, b) => b.count - a.count);
   }, [overview, laws]);
 
-  const activeEmployees = useMemo(
-    () => employees.filter((e) => e.status === 'Active').length,
-    [employees]
-  );
-
-  const issueLaws = useMemo(
-    () => laws.filter((l) => l.status !== 'Còn hiệu lực'),
-    [laws]
-  );
+  const recentChanges = useMemo(() => {
+    const combined = [
+      ...laws.map((d) => ({
+        id: `law-${d.id}`,
+        code: d.docNo || d.id,
+        kind: 'VBPL',
+        title: d.title || '',
+        status: d.status || 'Chưa xác định',
+        date: d.updatedAt || d.effectiveDate || d.createdAt || '',
+      })),
+      ...policies.map((p) => ({
+        id: `pol-${p.id}`,
+        code: p.code || p.id,
+        kind: 'Chính sách',
+        title: p.title || '',
+        status: p.status || 'Approved',
+        date: p.updatedAt || p.effectiveDate || p.createdAt || '',
+      })),
+    ];
+    combined.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    return combined.slice(0, 6);
+  }, [laws, policies]);
 
   const kpis = [
+    { label: 'Văn bản pháp luật', value: totalLaws, sub: `${deletedCount} đã gỡ mềm`, alert: false },
+    { label: 'Còn hiệu lực', value: activeLaws, sub: `${expiredLaws} hết hiệu lực`, alert: false },
     {
-      label: 'Văn bản pháp luật',
-      value: totalLaws,
-      sub: `${deletedCount} đã gỡ mềm`,
-      icon: FileText,
-      accent: 'bg-indigo-50 text-indigo-700',
-    },
-    {
-      label: 'Còn hiệu lực',
-      value: activeLaws,
-      sub: `${expiredLaws} hết hiệu lực`,
-      icon: CheckCircle2,
-      accent: 'bg-emerald-50 text-emerald-700',
-    },
-    {
-      label: 'Thiếu toàn văn / Lỗi',
-      value: missingFT,
-      sub: `${issueLaws.length} văn bản cần rà soát`,
-      icon: AlertTriangle,
-      accent: 'bg-rose-50 text-rose-700',
+      label: 'Văn bản cần rà soát / lỗi',
+      value: reviewTotal,
+      sub: `${missingFT} thiếu nội dung · ${needReviewCount} cần rà soát`,
+      alert: missingFT > 0,
     },
     {
       label: 'Nhân sự hoạt động',
       value: `${activeEmployees} / ${employees.length}`,
       sub: `${policies.length} chính sách nội bộ`,
-      icon: Users,
-      accent: 'bg-blue-50 text-blue-700',
+      alert: false,
     },
   ];
 
-  const activePct = totalLaws ? Math.round((activeLaws / totalLaws) * 100) : 0;
-  const fullTextPct = totalLaws ? Math.round(((totalLaws - missingFT) / totalLaws) * 100) : 0;
-  const recentLaws = useMemo(() => laws.slice(0, 5), [laws]);
-
   return (
-    <div className="grid grid-cols-1 gap-5 xl:grid-cols-12">
-      {/* Left column (~33%) */}
-      <div className="space-y-4 xl:col-span-4">
-        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
-          <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-            Tình trạng kho dữ liệu
-          </h2>
-          <p className="mt-0.5 text-xs text-slate-500">Dữ liệu cập nhật trực tiếp</p>
-          <div className="mt-4 space-y-3.5 text-xs">
-            <div>
-              <div className="mb-1 flex justify-between">
-                <span className="font-medium text-slate-700">Văn bản còn hiệu lực</span>
-                <span className="font-semibold text-slate-900 tabular-nums">{activePct}%</span>
-              </div>
-              <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
-                <div
-                  className="h-full rounded-full bg-slate-900 transition-[width] duration-300 ease-out motion-reduce:transition-none"
-                  style={{ width: `${activePct}%` }}
-                />
-              </div>
-            </div>
-            <div>
-              <div className="mb-1 flex justify-between">
-                <span className="font-medium text-slate-700">Đủ toàn văn</span>
-                <span className="font-semibold text-slate-900 tabular-nums">{fullTextPct}%</span>
-              </div>
-              <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
-                <div
-                  className="h-full rounded-full bg-blue-900 transition-[width] duration-300 ease-out motion-reduce:transition-none"
-                  style={{ width: `${fullTextPct}%` }}
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
-          <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-            <div className="flex items-center gap-2">
-              <FileWarning className={`h-4 w-4 ${missingFT > 0 ? 'text-rose-600' : 'text-slate-500'}`} />
-              <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-                Điểm cần chú ý
-              </h2>
-            </div>
-            <button
-              type="button"
-              onClick={() => onNavigate('errors')}
-              className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100"
-            >
-              Xem lỗi
-              <ArrowRight className="h-3.5 w-3.5" />
-            </button>
-          </div>
-          <div className="mt-3.5 space-y-2.5 text-xs">
-            <div
-              className={`flex items-center justify-between rounded-lg border px-3 py-2.5 ${
-                missingFT > 0
-                  ? 'border-rose-200/80 bg-rose-50/80 text-rose-900'
-                  : 'border-emerald-200/70 bg-emerald-50/60 text-emerald-900'
+    <div className="space-y-5">
+      {/* Row 1: 4 KPIs full-width */}
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        {kpis.map((kpi) => (
+          <div
+            key={kpi.label}
+            className={`card-hover-lift rounded-xl border bg-white p-4 shadow-xs ${
+              kpi.alert ? 'border-rose-200/80' : 'border-slate-200/90'
+            }`}
+          >
+            <p className="animate-fade-rise text-xs font-semibold text-slate-600">{kpi.label}</p>
+            <p
+              className={`mt-2 text-[28px] font-bold leading-none tracking-tight tabular-nums ${
+                kpi.alert ? 'text-rose-700' : 'text-slate-900'
               }`}
             >
-              <span className="font-medium">Văn bản thiếu file toàn văn</span>
-              <span className={`text-sm font-bold tabular-nums ${missingFT > 0 ? 'text-rose-700' : 'text-emerald-700'}`}>
-                {missingFT}
-              </span>
-            </div>
-            <div className="flex items-center justify-between rounded-lg border border-slate-200/80 bg-slate-50 px-3 py-2">
-              <span className="text-slate-600">Văn bản đã gỡ mềm</span>
-              <span className="font-semibold text-slate-900 tabular-nums">{deletedCount}</span>
-            </div>
+              <AnimatedCount value={kpi.value} />
+            </p>
+            <p className="mt-2.5 text-[11px] text-slate-500 tabular-nums">{kpi.sub}</p>
           </div>
-        </div>
-
-        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
-          <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-            <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-              Văn bản gần đây
-            </h2>
-            <button
-              type="button"
-              onClick={() => onNavigate('laws')}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 hover:text-slate-900"
-            >
-              Xem tất cả
-              <ArrowRight className="h-3.5 w-3.5" />
-            </button>
-          </div>
-          <ul className="mt-3 divide-y divide-slate-100 text-xs">
-            {recentLaws.length === 0 ? (
-              <li className="py-4 text-center text-slate-500">Chưa có dữ liệu.</li>
-            ) : (
-              recentLaws.map((doc) => (
-                <li key={doc.id} className="flex items-center justify-between gap-2 py-2.5">
-                  <span className="truncate font-medium text-slate-800 tabular-nums">
-                    {doc.docNo || doc.title || doc.id}
-                  </span>
-                  <span className="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-600">
-                    {doc.type || 'Khác'}
-                  </span>
-                </li>
-              ))
-            )}
-          </ul>
-        </div>
+        ))}
       </div>
 
-      {/* Right column (~67%) */}
-      <div className="space-y-4 xl:col-span-8">
-        <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-4">
-          {kpis.map((kpi) => {
-            const isAlert = kpi.label === 'Thiếu toàn văn / Lỗi' && Number(kpi.value) > 0;
-            return (
-              <div
-                key={kpi.label}
-                className={`card-hover-lift rounded-xl border bg-white p-4 shadow-xs ${
-                  isAlert ? 'border-rose-200/80' : 'border-slate-200/90'
-                }`}
-              >
-                <p className="animate-fade-rise text-[11px] font-semibold text-slate-600">{kpi.label}</p>
-                <div className="mt-2 flex flex-wrap items-baseline gap-2">
-                  <span
-                    className={`text-[26px] font-bold leading-none tracking-tight tabular-nums ${
-                      isAlert ? 'text-rose-700' : 'text-slate-900'
-                    }`}
-                  >
-                    <AnimatedCount value={kpi.value} />
-                  </span>
+      {/* Row 2: 2 balanced columns */}
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
+          <div className="border-b border-slate-100 pb-3">
+            <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
+              Tình trạng kho dữ liệu
+            </h2>
+            <p className="mt-0.5 text-xs text-slate-500 tabular-nums">
+              Thống kê theo {statusBreakdown.total} văn bản đang tải
+            </p>
+          </div>
+          <div className="mt-4 space-y-3.5 text-xs">
+            {statusBreakdown.rows.map((r) => {
+              const pct = Math.round((r.count / statusBreakdown.total) * 100);
+              return (
+                <div key={r.label}>
+                  <div className="mb-1 flex items-center justify-between">
+                    <span className="font-medium text-slate-700">{r.label}</span>
+                    <span className="font-semibold text-slate-900 tabular-nums">
+                      {r.count}/{statusBreakdown.total}{' '}
+                      <span className="font-normal text-slate-500">({pct}%)</span>
+                    </span>
+                  </div>
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
+                    <div
+                      className="h-full rounded-full transition-[width] duration-300 ease-out motion-reduce:transition-none"
+                      style={{ width: `${pct}%`, backgroundColor: r.color }}
+                    />
+                  </div>
                 </div>
-                <p className="mt-2 text-[11px] text-slate-500 tabular-nums">{kpi.sub}</p>
-              </div>
-            );
-          })}
+              );
+            })}
+          </div>
         </div>
 
         <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
-          <div className="flex items-center justify-between border-b border-slate-100 pb-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div>
               <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
                 Phân loại Văn bản Pháp luật
@@ -259,94 +362,139 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
                 Tổng {totalLaws} văn bản đang hoạt động
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => onNavigate('laws')}
-              className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-            >
-              Quản lý
-              <ArrowRight className="h-3.5 w-3.5" />
-            </button>
+            <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+              <button
+                type="button"
+                onClick={() => setTypeMode('donut')}
+                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium ${
+                  typeMode === 'donut' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <PieChart className="h-3.5 w-3.5" />
+                Biểu đồ
+              </button>
+              <button
+                type="button"
+                onClick={() => setTypeMode('list')}
+                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium ${
+                  typeMode === 'list' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <List className="h-3.5 w-3.5" />
+                Chi tiết
+              </button>
+            </div>
           </div>
 
-          <div className="mt-4 space-y-3.5">
+          <div className="mt-4">
             {lawTypes.length === 0 ? (
               <p className="py-6 text-center text-xs text-slate-500">Chưa có dữ liệu văn bản.</p>
+            ) : typeMode === 'donut' ? (
+              <DonutChart items={lawTypes} total={totalLaws} />
             ) : (
-              lawTypes.map((item, idx) => {
-                const pct = totalLaws ? Math.round((item.count / totalLaws) * 100) : 0;
-                const barColor = BAR_RAMP[Math.min(idx, BAR_RAMP.length - 1)];
-                return (
-                  <div key={item.label}>
-                    <div className="mb-1.5 flex items-center justify-between text-xs">
-                      <span className="font-medium text-slate-700">{item.label}</span>
+              <div className="space-y-2.5 text-xs">
+                {lawTypes.map((item, idx) => {
+                  const pct = totalLaws ? Math.round((item.count / totalLaws) * 100) : 0;
+                  return (
+                    <div key={item.label} className="flex items-center justify-between border-b border-slate-100 pb-2 last:border-0">
+                      <span className="flex items-center gap-2 font-medium text-slate-700">
+                        <span
+                          className="h-2 w-2 rounded-full"
+                          style={{ backgroundColor: DONUT_COLORS[idx % DONUT_COLORS.length] }}
+                        />
+                        {item.label}
+                      </span>
                       <span className="font-semibold text-slate-900 tabular-nums">
-                        {item.count} <span className="font-normal text-slate-500">({pct}%)</span>
+                        {item.count} ({pct}%)
                       </span>
                     </div>
-                    <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
-                      <div
-                        className="h-full rounded-full transition-[width] duration-300 ease-out motion-reduce:transition-none"
-                        style={{ width: `${pct}%`, backgroundColor: barColor }}
-                      />
-                    </div>
-                  </div>
-                );
-              })
+                  );
+                })}
+              </div>
             )}
           </div>
         </div>
+      </div>
 
-        <div className="card-hover-lift overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-xs">
-          <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3.5">
+      {/* Row 3: Full-width Dual-Line Chart */}
+      <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div>
             <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-              Danh sách rút gọn
+              Xu hướng cập nhật theo tháng
             </h2>
-            <span className="text-xs text-slate-500 tabular-nums">
-              {recentLaws.length} mục mới nhất
-            </span>
+            <p className="mt-0.5 text-xs text-slate-500">
+              Chỉ tính từ mốc ngày hiệu lực / tạo mới / cập nhật thật trong kho (không bịa số)
+            </p>
           </div>
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs">
-              <thead className="bg-slate-50 text-[11px] font-semibold text-slate-500 uppercase">
-                <tr>
-                  <th className="px-4 py-2.5">Số hiệu</th>
-                  <th className="px-4 py-2.5">Loại</th>
-                  <th className="px-4 py-2.5">Trạng thái</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {recentLaws.length === 0 ? (
-                  <tr>
-                    <td colSpan={3} className="px-4 py-6 text-center text-slate-500">
-                      Chưa có dữ liệu văn bản.
-                    </td>
-                  </tr>
-                ) : (
-                  recentLaws.map((doc) => (
-                    <tr key={doc.id} className="hover:bg-slate-50/80">
-                      <td className="px-4 py-2.5 font-semibold text-slate-900 tabular-nums">
-                        {doc.docNo || doc.id}
-                      </td>
-                      <td className="px-4 py-2.5 text-slate-600">{doc.type || 'Khác'}</td>
-                      <td className="px-4 py-2.5">
-                        <span
-                          className={`inline-block rounded-full border px-2 py-0.5 text-[11px] font-medium ${
-                            doc.status === 'Còn hiệu lực'
-                              ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
-                              : 'border-slate-200 bg-slate-100 text-slate-700'
-                          }`}
-                        >
-                          {doc.status || 'Chưa rõ'}
-                        </span>
-                      </td>
-                    </tr>
-                  ))
-                )}
-              </tbody>
-            </table>
+          <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+            {[
+              { label: '3 tháng', val: 3 },
+              { label: '6 tháng', val: 6 },
+              { label: '12 tháng', val: 12 },
+              { label: 'Tất cả', val: 0 },
+            ].map((opt) => (
+              <button
+                key={opt.label}
+                type="button"
+                onClick={() => setRangeMonths(opt.val)}
+                className={`rounded-md px-2.5 py-1 font-medium ${
+                  rangeMonths === opt.val ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
           </div>
         </div>
+        <DualLineChart laws={laws} policies={policies} rangeMonths={rangeMonths} />
+      </div>
+
+      {/* Row 4: Full-width Recent Changes */}
+      <div className="card-hover-lift overflow-hidden rounded-xl border border-slate-200/90 bg-white shadow-xs">
+        <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3.5">
+          <div>
+            <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
+              Thông báo thay đổi gần đây
+            </h2>
+            <p className="mt-0.5 text-xs text-slate-500">
+              Dựa trên trạng thái, ngày hiệu lực và ngày cập nhật sẵn có
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => onNavigate('laws')}
+            className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 hover:text-slate-900"
+          >
+            Xem tất cả
+            <ArrowRight className="h-3.5 w-3.5" />
+          </button>
+        </div>
+        <ul className="divide-y divide-slate-100 text-xs">
+          {recentChanges.length === 0 ? (
+            <li className="px-5 py-6 text-center text-slate-500">Chưa có cập nhật nào.</li>
+          ) : (
+            recentChanges.map((item) => (
+              <li key={item.id} className="flex flex-wrap items-center justify-between gap-2 px-5 py-3 hover:bg-slate-50/70">
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-2">
+                    <span className="font-semibold text-slate-900 tabular-nums">{item.code}</span>
+                    <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600">
+                      {item.kind}
+                    </span>
+                    <span className="rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium text-slate-700">
+                      {item.status}
+                    </span>
+                  </div>
+                  <p className="mt-0.5 truncate text-slate-600">{item.title}</p>
+                </div>
+                <span className="shrink-0 text-[11px] text-slate-500 tabular-nums">
+                  {item.date ? String(item.date).slice(0, 10) : '—'}
+                </span>
+              </li>
+            ))
+          )}
+        </ul>
       </div>
     </div>
   );
