@@ -25,3 +25,14 @@ test('keeps safe structural tags and escapes script/style/event/javascript href'
   assert.ok(!/script|style|onclick|javascript:/i.test(safe));
   assert.ok(safe.includes('<a href="https://example.com" target="_blank" rel="noopener noreferrer">Good</a>'));
 });
+
+test('renders basic markdown headings, hr, bold, and lists safely', () => {
+  const md = '# CHÍNH SÁCH PIP\n---\n## Điều 1. Mục đích\n- Mục **quan trọng**\nNội dung thường.';
+  const out = sanitizePolicyHtml(md);
+  assert.ok(out);
+  assert.ok(out.includes('<h1>CHÍNH SÁCH PIP</h1>'));
+  assert.ok(out.includes('<hr />'));
+  assert.ok(out.includes('<h2>Điều 1. Mục đích</h2>'));
+  assert.ok(out.includes('<ul><li>Mục <strong>quan trọng</strong></li></ul>'));
+  assert.ok(out.includes('<p>Nội dung thường.</p>'));
+});

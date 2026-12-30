@@ -602,7 +602,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
       {/* View Detail Modal */}
       <Modal
         open={modalMode === 'view' && !!selected}
-        title={selected ? `Thông tin chi tiết văn bản: ${selected.code}` : ''}
+        title={selected ? `Thông tin chi tiết văn bản: (${selected.code})` : ''}
         onClose={closeModal}
         maxWidth="max-w-5xl"
       >

@@ -27,9 +27,59 @@ function isSafeHref(url) {
   return /^(https?:|mailto:|\/|#)/i.test(trimmed);
 }
 
+function renderBasicMarkdown(input) {
+  if (!/^(#{1,4}\s+|---+\s*$|[-*]\s+)/m.test(input) && !/\*\*[^*\n]+\*\*/.test(input)) {
+    return null;
+  }
+  const lines = input.replace(/\r\n/g, '\n').split('\n');
+  const out = [];
+  let inList = false;
+  const closeList = () => {
+    if (inList) {
+      out.push('</ul>');
+      inList = false;
+    }
+  };
+  const inline = (s) =>
+    escapeHtml(s).replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
+
+  for (const rawLine of lines) {
+    const line = rawLine.trimEnd();
+    if (/^\s*---+\s*$/.test(line)) {
+      closeList();
+      out.push('<hr />');
+      continue;
+    }
+    const hm = /^\s*(#{1,4})\s+(.+)$/.exec(line);
+    if (hm) {
+      closeList();
+      const lvl = hm[1].length;
+      out.push(`<h${lvl}>${inline(hm[2])}</h${lvl}>`);
+      continue;
+    }
+    const lm = /^\s*[-*]\s+(.+)$/.exec(line);
+    if (lm) {
+      if (!inList) {
+        out.push('<ul>');
+        inList = true;
+      }
+      out.push(`<li>${inline(lm[1])}</li>`);
+      continue;
+    }
+    if (!line.trim()) {
+      closeList();
+      continue;
+    }
+    closeList();
+    out.push(`<p>${inline(line)}</p>`);
+  }
+  closeList();
+  return out.join('');
+}
+
 export function sanitizePolicyHtml(raw) {
   const input = String(raw || '');
-  if (!/<[a-zA-Z!/]/.test(input)) return null;
+  if (!/<[a-zA-Z!/]/.test(input)) return renderBasicMarkdown(input);
 
   let cleaned = input.replace(COMMENT_RE, '').replace(DROP_WITH_CONTENT_RE, '');
   const parts = [];
