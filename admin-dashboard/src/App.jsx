@@ -49,6 +49,7 @@ export default function App() {
   const [currentUser, setCurrentUser] = useState(null);
   const [activeTab, setActiveTab] = useState('overview');
   const [globalQuery, setGlobalQuery] = useState('');
+  const [pendingTarget, setPendingTarget] = useState(null);
 
   const [overview, setOverview] = useState(null);
   const [laws, setLaws] = useState([]);
@@ -257,11 +258,34 @@ export default function App() {
                 if (!isAdmin && (t === 'employees' || t === 'errors')) return;
                 setActiveTab(t);
               }}
+              onOpenChange={(ev) => {
+                if (!ev?.doc_code) return;
+                if (ev.store_type === 'policy') {
+                  const versionId = String(ev.id || '').startsWith('pol-')
+                    ? String(ev.id).slice(4)
+                    : null;
+                  setPendingTarget({
+                    storeType: 'policy',
+                    docCode: ev.doc_code,
+                    versionId,
+                    createdAt: ev.created_at || null,
+                  });
+                  setActiveTab('policies');
+                } else {
+                  setPendingTarget({
+                    storeType: 'vbpl',
+                    docCode: ev.doc_code,
+                  });
+                  setActiveTab('laws');
+                }
+              }}
             />
           )}
           {!loading && safeTab === 'laws' && (
             <LawsPageLive
               initialQuery={globalQuery}
+              initialTarget={pendingTarget?.storeType === 'vbpl' ? pendingTarget : null}
+              onConsumeTarget={() => setPendingTarget(null)}
               typeOptions={overview?.byType ? Object.keys(overview.byType) : []}
               readOnly={!isAdmin}
               onNotify={notify}
@@ -271,6 +295,8 @@ export default function App() {
             <PoliciesPage
               policies={policies}
               setPolicies={setPolicies}
+              initialTarget={pendingTarget?.storeType === 'policy' ? pendingTarget : null}
+              onConsumeTarget={() => setPendingTarget(null)}
               readOnly={!isAdmin}
               onNotify={notify}
             />

@@ -33,7 +33,14 @@ const EMPTY_FORM = {
   content_text: '',
 };
 
-export default function PoliciesPage({ policies, setPolicies, readOnly = false, onNotify }) {
+export default function PoliciesPage({
+  policies,
+  setPolicies,
+  initialTarget = null,
+  onConsumeTarget,
+  readOnly = false,
+  onNotify,
+}) {
   const [search, setSearch] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('ALL');
   const [statusFilter, setStatusFilter] = useState('ALL');
@@ -161,19 +168,54 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
     setModalMode('delete');
   };
 
-  const loadHistory = async (item) => {
+  const loadHistory = async (item, targetVersionId = null, targetCreatedAt = null) => {
     const key = item.code || item.id;
     setVersionsLoading(true);
     setVersionsError(null);
     try {
       const res = await fetchPolicyVersions(key);
-      setVersions(res?.items || []);
+      const list = res?.items || [];
+      setVersions(list);
+      if (targetVersionId || targetCreatedAt) {
+        const matched =
+          list.find((v) => targetVersionId && String(v.version_id) === String(targetVersionId)) ||
+          list.find((v) => targetCreatedAt && String(v.created_at) === String(targetCreatedAt)) ||
+          list[0] ||
+          null;
+        if (matched) setPreviewVersion(matched);
+      }
     } catch (err) {
       setVersionsError(err?.message || 'Không tải được lịch sử phiên bản.');
     } finally {
       setVersionsLoading(false);
     }
   };
+
+  useEffect(() => {
+    if (!initialTarget?.docCode || !policies.length) return;
+    const match = policies.find(
+      (p) =>
+        String(p.code || '').toLowerCase() === String(initialTarget.docCode).toLowerCase() ||
+        String(p.id || '') === String(initialTarget.docCode)
+    );
+    if (!match) {
+      onConsumeTarget?.();
+      return;
+    }
+    setAnchorId(match.id);
+    setSelected(match);
+    setModalMode('view');
+    loadPolicyDetail(match, false);
+    if (!readOnly) {
+      setDetailTab('history');
+      setShowHistory(true);
+      setPreviewVersion(null);
+      loadHistory(match, initialTarget.versionId, initialTarget.createdAt);
+    } else {
+      setDetailTab('view');
+    }
+    onConsumeTarget?.();
+  }, [initialTarget, policies, readOnly]);
 
   const handleToggleHistory = () => {
     if (!selected) return;

@@ -7,11 +7,24 @@ import DocumentViewerModal from './DocumentViewerModal';
 import { CardListSkeleton } from './Skeletons';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
-export default function LawsPageLive({ initialQuery = '', typeOptions = [], readOnly = false, onNotify }) {
+export default function LawsPageLive({
+  initialQuery = '',
+  initialTarget = null,
+  onConsumeTarget,
+  typeOptions = [],
+  readOnly = false,
+  onNotify,
+}) {
   const [query, setQuery] = useState(initialQuery);
   useEffect(() => {
     if (initialQuery) setQuery(initialQuery);
   }, [initialQuery]);
+
+  useEffect(() => {
+    if (!initialTarget?.docCode) return;
+    setViewingDoc({ id: initialTarget.docCode, docNo: initialTarget.docCode });
+    onConsumeTarget?.();
+  }, [initialTarget, onConsumeTarget]);
   const [status, setStatus] = useState('');
   const [type, setType] = useState('');
   const [includeDeleted, setIncludeDeleted] = useState(false);

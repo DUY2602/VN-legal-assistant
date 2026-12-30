@@ -419,7 +419,7 @@ function ExpiryLineChart({ laws }) {
   );
 }
 
-export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
+export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate, onOpenChange }) {
   const [typeMode, setTypeMode] = useState('donut');
   const [rangeMonths, setRangeMonths] = useState(12);
   const [allChangesOpen, setAllChangesOpen] = useState(false);
@@ -697,11 +697,21 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           ) : (
             recentEvents.map((ev, idx) => {
               const badge = ACTION_BADGE[ev.action] || ACTION_BADGE.edit;
+              const openEv = () => onOpenChange?.(ev);
               return (
                 <li
                   key={ev.id}
+                  role="button"
+                  tabIndex={0}
+                  onClick={openEv}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      openEv();
+                    }
+                  }}
                   style={{ animationDelay: `${Math.min(idx * 35, 210)}ms` }}
-                  className="animate-fade-rise flex flex-wrap items-center justify-between gap-2 px-5 py-3 hover:bg-slate-50/70"
+                  className="animate-fade-rise flex cursor-pointer flex-wrap items-center justify-between gap-2 px-5 py-3 transition-colors hover:bg-slate-50"
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
@@ -740,8 +750,24 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           <ul className="max-h-[60vh] divide-y divide-slate-100 overflow-y-auto text-xs">
             {recentEvents.map((ev) => {
               const badge = ACTION_BADGE[ev.action] || ACTION_BADGE.edit;
+              const openEv = () => {
+                setAllChangesOpen(false);
+                onOpenChange?.(ev);
+              };
               return (
-                <li key={ev.id} className="flex flex-wrap items-center justify-between gap-2 py-3">
+                <li
+                  key={ev.id}
+                  role="button"
+                  tabIndex={0}
+                  onClick={openEv}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      openEv();
+                    }
+                  }}
+                  className="flex cursor-pointer flex-wrap items-center justify-between gap-2 rounded-lg px-2 py-3 transition-colors hover:bg-slate-50"
+                >
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="font-semibold text-slate-900 tabular-nums">{ev.doc_code}</span>
