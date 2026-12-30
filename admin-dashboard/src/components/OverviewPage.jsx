@@ -414,6 +414,8 @@ function ExpiryLineChart({ laws }) {
         Biểu Đồ Theo Dõi Thời Gian Hết Hiệu Lực Văn Bản Pháp Luật
       </p>
     </div>
+  );
+}
 
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
   const [typeMode, setTypeMode] = useState('donut');
