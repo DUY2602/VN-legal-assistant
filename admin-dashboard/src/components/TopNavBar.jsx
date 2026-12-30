@@ -22,6 +22,12 @@ const ICONS = {
 
 const MAIN_IDS = new Set(['overview', 'laws', 'policies']);
 
+function handleSpotlight(e) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+  e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`);
+}
+
 function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) {
   if (!items.length) return null;
   return (
@@ -41,17 +47,18 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             }}
             type="button"
             aria-current={isActive ? 'page' : undefined}
+            onMouseMove={handleSpotlight}
             onClick={() => onSelect(item.id)}
-            className={`group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors duration-150 motion-reduce:transition-none ${
+            className={`spotlight-item group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-sm ${
               isActive
-                ? 'font-semibold text-slate-50'
-                : 'text-slate-300 hover:bg-white/5 hover:text-white'
+                ? 'border-transparent font-semibold text-white'
+                : 'border-transparent font-medium text-slate-300 hover:border-teal-400/35 hover:bg-white/[0.04] hover:text-white'
             }`}
           >
             <span className="flex min-w-0 items-center gap-2.5">
               <Icon
                 className={`h-4 w-4 shrink-0 ${
-                  isActive ? 'text-sky-200' : 'text-slate-400 group-hover:text-slate-200'
+                  isActive ? 'text-teal-300' : 'text-slate-400 group-hover:text-slate-200'
                 }`}
               />
               <span className="truncate">{item.label}</span>
@@ -59,7 +66,7 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             {typeof count === 'number' && count > 0 && (
               <span
                 className={`shrink-0 text-xs tabular-nums ${
-                  isActive ? 'font-semibold text-slate-100' : 'text-slate-400'
+                  isActive ? 'font-semibold text-teal-200' : 'text-slate-400'
                 }`}
               >
                 {count}
@@ -157,7 +164,7 @@ export default function TopNavBar({
         {withSlider && (
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border-l-2 border-sky-300 bg-white/12 ring-1 ring-white/10 transition-[transform,height,opacity] duration-200 ease-out motion-reduce:transition-none"
+            className="pointer-events-none absolute right-3 left-3 top-0 rounded-lg border border-teal-400/70 bg-teal-400/15 transition-transform duration-150 ease-out will-change-transform motion-reduce:transition-none"
             style={{
               opacity: pill.opacity,
               height: `${pill.height}px`,
@@ -186,8 +193,9 @@ export default function TopNavBar({
       <div className="space-y-2 border-t border-white/10 p-3">
         <button
           type="button"
+          onMouseMove={handleSpotlight}
           onClick={onRefresh}
-          className="flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-white/10 hover:text-white"
+          className="spotlight-item flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-xs font-medium text-slate-200 hover:border-teal-400/35 hover:bg-white/[0.08] hover:text-white"
         >
           <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
           <span>Làm mới</span>

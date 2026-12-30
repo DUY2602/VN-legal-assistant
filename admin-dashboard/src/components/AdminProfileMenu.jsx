@@ -107,8 +107,9 @@ export default function AdminProfileMenu({ user, onLogout }) {
       <div className="relative w-full" ref={menuRef}>
         <button
           type="button"
+          onMouseMove={handleSpotlight}
           onClick={() => setOpen((prev) => !prev)}
-          className="flex w-full items-center justify-between gap-2 rounded-lg border border-white/10 bg-white/5 px-2.5 py-2 text-left text-slate-100 transition-colors hover:bg-white/10 motion-reduce:transition-none"
+          className="spotlight-item flex w-full items-center justify-between gap-2 rounded-lg border border-white/10 bg-white/5 px-2.5 py-2 text-left text-slate-100 hover:border-teal-400/35 hover:bg-white/[0.08]"
         >
           <span className="flex min-w-0 items-center gap-2.5">
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-400/20 text-xs font-bold text-teal-200 ring-1 ring-teal-300/30">
@@ -219,7 +220,7 @@ export default function AdminProfileMenu({ user, onLogout }) {
                       type="button"
                       onMouseMove={handleSpotlight}
                       onClick={() => setActiveTab(tab.id)}
-                      className={`spotlight-item relative z-10 flex items-center gap-2.5 rounded-lg border px-3 py-2 text-left text-xs font-medium ${
+                      className={`spotlight-item relative z-10 flex items-center gap-2.5 rounded-lg border px-3 py-2 text-left text-sm font-medium ${
                         active
                           ? 'border-teal-400/60 bg-teal-400/12 font-semibold text-white md:border-transparent md:bg-transparent md:hover:border-transparent md:hover:bg-transparent'
                           : 'border-transparent text-slate-300 hover:border-teal-400/35 hover:bg-white/[0.04] hover:text-white'
