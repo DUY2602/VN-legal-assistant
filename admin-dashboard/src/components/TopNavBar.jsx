@@ -35,7 +35,7 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
   if (!items.length) return null;
   return (
     <div className="space-y-1">
-      <p className="px-3 pb-1 text-[10px] font-semibold tracking-wider text-slate-500 uppercase">
+      <p className="px-3 pb-1 text-[10px] font-bold tracking-wider text-slate-700 uppercase">
         {label}
       </p>
       {items.map((item) => {
@@ -56,13 +56,13 @@ function SidebarNavList({ items, activeTab, counts, onSelect, label, btnRefs }) 
             className={`spotlight-item group relative z-10 flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-sm ${
               isActive
                 ? 'border-transparent font-semibold text-slate-900'
-                : 'border-transparent font-medium text-slate-700 hover:border-teal-500/35 hover:bg-white/60 hover:text-slate-900'
+                : 'border-transparent font-semibold text-slate-800 hover:border-teal-500/35 hover:bg-white/60 hover:text-slate-950'
             }`}
           >
             <span className="flex min-w-0 items-center gap-2.5">
               <Icon
                 className={`h-4 w-4 shrink-0 ${
-                  isActive ? 'text-teal-600' : 'text-slate-500 group-hover:text-slate-800'
+                  isActive ? 'text-teal-600' : 'text-slate-700 group-hover:text-slate-950'
                 }`}
               />
               <span className="truncate">{item.label}</span>
