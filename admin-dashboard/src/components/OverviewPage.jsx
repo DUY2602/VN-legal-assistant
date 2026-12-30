@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, PieChart, List } from 'lucide-react';
 import { fetchRecentChanges } from '../services/adminApi';
 import Modal from './Modal';
+import { useSlidingPill } from './useSlidingPill';
 
 const TYPE_COLOR_MAP = {
   'Thông tư': '#2563eb',
@@ -100,9 +101,9 @@ function DonutChart({ items, total }) {
   };
 
   return (
-    <div data-donut-wrap className="relative flex flex-col items-center gap-5 sm:flex-row sm:items-center">
+    <div data-donut-wrap className="animate-tab-swap relative flex flex-col items-center gap-6 sm:flex-row sm:items-center">
       <div
-        className="relative h-40 w-40 shrink-0"
+        className="relative h-56 w-56 shrink-0"
         onMouseMove={updateCursor}
         onMouseLeave={() => setHoverIdx(null)}
       >
@@ -199,32 +200,61 @@ function DonutChart({ items, total }) {
   );
 }
 
-function DualLineChart({ laws, policies, rangeMonths }) {
+function ExpiryLineChart({ laws }) {
   const wrapRef = useRef(null);
   const [hoverIdx, setHoverIdx] = useState(null);
   const [cursor, setCursor] = useState({ x: 0, y: 0 });
+  const [yearFilter, setYearFilter] = useState('ALL');
+  const [monthFilter, setMonthFilter] = useState('ALL');
+
+  const expiryDocs = useMemo(() => {
+    return laws
+      .filter((d) => d.expiryDate || d.ngayHetHieuLuc || (d.status && d.status !== 'Còn hiệu lực'))
+      .map((d) => {
+        const rawDate = d.expiryDate || d.ngayHetHieuLuc || d.updatedAt || d.effectiveDate || '';
+        const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(String(rawDate));
+        if (!m) return null;
+        return {
+          id: d.id,
+          year: m[1],
+          month: m[2],
+          day: m[3] || '01',
+          isExpired: String(d.status || '').toLowerCase().includes('hết hiệu lực'),
+        };
+      })
+      .filter(Boolean);
+  }, [laws]);
+
+  const availableYears = useMemo(
+    () => Array.from(new Set(expiryDocs.map((d) => d.year))).sort((a, b) => a.localeCompare(b)),
+    [expiryDocs]
+  );
 
   const series = useMemo(() => {
+    const filtered = expiryDocs.filter((d) => {
+      if (yearFilter !== 'ALL' && d.year !== yearFilter) return false;
+      if (monthFilter !== 'ALL' && d.month !== monthFilter) return false;
+      return true;
+    });
     const map = new Map();
-    const bump = (ym, key) => {
-      if (!ym) return;
-      if (!map.has(ym)) map.set(ym, { ym, laws: 0, policies: 0 });
-      map.get(ym)[key] += 1;
-    };
-    for (const d of laws) bump(monthKey(d.effectiveDate || d.createdAt || d.updatedAt), 'laws');
-    for (const p of policies) bump(monthKey(p.effectiveDate || p.createdAt || p.updatedAt), 'policies');
-    const sorted = Array.from(map.values()).sort((a, b) => a.ym.localeCompare(b.ym));
-    if (rangeMonths > 0 && sorted.length > rangeMonths) return sorted.slice(-rangeMonths);
-    return sorted;
-  }, [laws, policies, rangeMonths]);
-
-  if (series.length === 0) {
-    return (
-      <div className="py-10 text-center text-xs text-slate-500">
-        Chưa có đủ mốc thời gian thật để vẽ biểu đồ đường.
-      </div>
-    );
-  }
+    for (const d of filtered) {
+      let key;
+      let label;
+      if (yearFilter === 'ALL') {
+        key = d.year;
+        label = d.year;
+      } else if (monthFilter === 'ALL') {
+        key = `${d.year}-${d.month}`;
+        label = `T${d.month}`;
+      } else {
+        key = `${d.year}-${d.month}-${d.day}`;
+        label = `${d.day}/${d.month}`;
+      }
+      if (!map.has(key)) map.set(key, { key, label, count: 0 });
+      map.get(key).count += 1;
+    }
+    return Array.from(map.values()).sort((a, b) => a.key.localeCompare(b.key));
+  }, [expiryDocs, yearFilter, monthFilter]);
 
   const W = 760;
   const H = 230;
@@ -234,37 +264,17 @@ function DualLineChart({ laws, policies, rangeMonths }) {
   const padB = 36;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
-  const maxVal = Math.max(1, ...series.map((s) => Math.max(s.laws, s.policies)));
+  const maxVal = Math.max(1, ...series.map((s) => s.count));
   const xAt = (i) => (series.length === 1 ? padL + plotW / 2 : padL + (i / (series.length - 1)) * plotW);
   const yAt = (v) => padT + plotH - (v / maxVal) * plotH;
-
-  const lawPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.laws)}`).join(' ');
-  const polPath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.policies)}`).join(' ');
+  const linePath = series.map((s, i) => `${i === 0 ? 'M' : 'L'} ${xAt(i)} ${yAt(s.count)}`).join(' ');
   const yTicks = [0, Math.round(maxVal / 2), maxVal];
-
-  // Always show first, last, and peak CSNB month; fill evenly in between without crowding.
-  let peakPolIdx = 0;
-  for (let i = 1; i < series.length; i += 1) {
-    if (series[i].policies > series[peakPolIdx].policies) peakPolIdx = i;
-  }
-  const labelStep = Math.max(1, Math.ceil(series.length / 8));
-  const mustShowIdx = new Set([0, series.length - 1, peakPolIdx]);
-  const isTickVisible = (i) => {
-    if (mustShowIdx.has(i)) return true;
-    if (i % labelStep !== 0) return false;
-    // Avoid overlapping with peak/end labels
-    for (const m of mustShowIdx) {
-      if (Math.abs(i - m) === 1 && series.length > 6) return false;
-    }
-    return true;
-  };
+  const labelStep = Math.max(1, Math.ceil(series.length / 10));
 
   const handlePointEnter = (idx, e) => {
     setHoverIdx(idx);
     const wrapRect = wrapRef.current?.getBoundingClientRect();
-    if (wrapRect) {
-      setCursor({ x: e.clientX - wrapRect.left, y: e.clientY - wrapRect.top });
-    }
+    if (wrapRect) setCursor({ x: e.clientX - wrapRect.left, y: e.clientY - wrapRect.top });
   };
 
   const hovered = hoverIdx !== null ? series[hoverIdx] : null;
@@ -273,174 +283,144 @@ function DualLineChart({ laws, policies, rangeMonths }) {
 
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-4 text-xs">
-        <span className="inline-flex items-center gap-1.5 font-medium text-slate-700">
-          <span className="h-2.5 w-2.5 rounded-full bg-blue-900" />
-          Văn bản Pháp luật
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
+          <span className="h-2.5 w-2.5 rounded-full bg-rose-700" />
+          Văn bản hết hiệu lực / cần thay thế
         </span>
-        <span className="inline-flex items-center gap-1.5 font-medium text-slate-700">
-          <span className="h-2.5 w-2.5 rounded-full bg-teal-600" />
-          Chính sách Nội bộ
-        </span>
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <select
+            value={yearFilter}
+            onChange={(e) => {
+              setYearFilter(e.target.value);
+              if (e.target.value === 'ALL') setMonthFilter('ALL');
+            }}
+            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 focus:border-slate-500 focus:outline-none"
+          >
+            <option value="ALL">Tất cả năm</option>
+            {availableYears.map((y) => (
+              <option key={y} value={y}>
+                Năm {y}
+              </option>
+            ))}
+          </select>
+          <select
+            value={monthFilter}
+            disabled={yearFilter === 'ALL'}
+            onChange={(e) => setMonthFilter(e.target.value)}
+            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 focus:border-slate-500 focus:outline-none disabled:opacity-50"
+          >
+            <option value="ALL">Tất cả tháng</option>
+            {Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, '0')).map((m) => (
+              <option key={m} value={m}>
+                Tháng {m}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
-      <div ref={wrapRef} className="relative">
-        <div className="overflow-x-auto">
-          <svg
-            viewBox={`0 0 ${W} ${H}`}
-            className="h-[230px] w-full min-w-[520px]"
-            onMouseLeave={() => setHoverIdx(null)}
-          >
-          {/* Y gridlines & bold ticks */}
-          {yTicks.map((t) => (
-            <g key={t}>
-              <line
-                x1={padL}
-                x2={W - padR}
-                y1={yAt(t)}
-                y2={yAt(t)}
-                stroke="#e2e8f0"
-                strokeDasharray="3 3"
-              />
-              <text
-                x={padL - 8}
-                y={yAt(t) + 4}
-                textAnchor="end"
-                fontSize="11"
-                fontWeight="700"
-                fill="#334155"
-                style={{ fontVariantNumeric: 'tabular-nums' }}
-              >
-                {t}
-              </text>
-            </g>
-          ))}
-
-          {/* Subtle Y & X axis border lines */}
-          <line x1={padL} x2={padL} y1={padT} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" strokeOpacity="0.9" />
-          <line x1={padL} x2={W - padR} y1={padT + plotH} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" strokeOpacity="0.9" />
-
-          {/* Crosshair vertical guide line */}
-          {hovered && (
-            <line
-              x1={xAt(hoverIdx)}
-              x2={xAt(hoverIdx)}
-              y1={padT}
-              y2={padT + plotH}
-              stroke="#64748b"
-              strokeWidth="1"
-              strokeDasharray="3 3"
-              strokeOpacity="0.7"
-              className="pointer-events-none"
-            />
-          )}
-
-          <path d={lawPath} fill="none" stroke="#1e3a8a" strokeWidth="2.2" strokeLinejoin="round" />
-          <path d={polPath} fill="none" stroke="#0d9488" strokeWidth="2.2" strokeLinejoin="round" />
-
-          {series.map((s, i) => {
-            const active = i === hoverIdx;
-            return (
-              <g key={s.ym}>
-                <circle
-                  cx={xAt(i)}
-                  cy={yAt(s.laws)}
-                  r={active ? 5 : 3}
-                  fill="#1e3a8a"
-                  stroke={active ? '#ffffff' : 'none'}
-                  strokeWidth={active ? 1.8 : 0}
-                  className="transition-[r] duration-150 ease-out motion-reduce:transition-none"
-                />
-                <circle
-                  cx={xAt(i)}
-                  cy={yAt(s.policies)}
-                  r={active ? 5 : 3}
-                  fill="#0d9488"
-                  stroke={active ? '#ffffff' : 'none'}
-                  strokeWidth={active ? 1.8 : 0}
-                  className="transition-[r] duration-150 ease-out motion-reduce:transition-none"
-                />
-                <circle
-                  cx={xAt(i)}
-                  cy={yAt(s.laws)}
-                  r="12"
-                  fill="transparent"
-                  className="cursor-pointer"
-                  onMouseEnter={(e) => handlePointEnter(i, e)}
-                  onMouseMove={(e) => handlePointEnter(i, e)}
-                  onMouseLeave={() => setHoverIdx(null)}
-                />
-                <circle
-                  cx={xAt(i)}
-                  cy={yAt(s.policies)}
-                  r="12"
-                  fill="transparent"
-                  className="cursor-pointer"
-                  onMouseEnter={(e) => handlePointEnter(i, e)}
-                  onMouseMove={(e) => handlePointEnter(i, e)}
-                  onMouseLeave={() => setHoverIdx(null)}
-                />
-                {isTickVisible(i) && (
-                  <text
-                    x={xAt(i)}
-                    y={H - 12}
-                    textAnchor="middle"
-                    fontSize="11"
-                    fontWeight="700"
-                    fill="#334155"
-                    style={{ fontVariantNumeric: 'tabular-nums' }}
-                  >
-                    {formatMonthLabel(s.ym)}
-                  </text>
-                )}
-              </g>
-            );
-          })}
-          </svg>
+      {series.length === 0 ? (
+        <div className="rounded-lg border border-dashed border-slate-200 bg-slate-50/70 py-12 text-center text-xs text-slate-500">
+          Không có văn bản nào hết hiệu lực trong khoảng thời gian này.
         </div>
-
-        {hovered && (
-          <div
-            className="animate-fade-rise pointer-events-none absolute z-30 min-w-[144px] rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl"
-            style={{
-              left: `${cursor.x}px`,
-              top: `${cursor.y}px`,
-              transform: `translate(${flipRight ? '14px' : 'calc(-100% - 14px)'}, ${flipDown ? '14px' : 'calc(-100% - 14px)'})`,
-            }}
-          >
-            <p className="mb-1.5 border-b border-white/10 pb-1 text-[11px] font-semibold text-slate-300 tabular-nums">
-              {formatMonthFull(hovered.ym)}
-            </p>
-            <div className="space-y-1">
-              <p className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-blue-500" />
-                  <strong className="font-semibold text-white">VBPL:</strong>
-                </span>
-                <span className="font-normal tabular-nums text-slate-200">{hovered.laws}</span>
+      ) : (
+        <div ref={wrapRef} className="relative">
+          <div className="overflow-x-auto">
+            <svg
+              viewBox={`0 0 ${W} ${H}`}
+              className="h-[230px] w-full min-w-[520px]"
+              onMouseLeave={() => setHoverIdx(null)}
+            >
+              {yTicks.map((t) => (
+                <g key={t}>
+                  <line x1={padL} x2={W - padR} y1={yAt(t)} y2={yAt(t)} stroke="#e2e8f0" strokeDasharray="3 3" />
+                  <text x={padL - 8} y={yAt(t) + 4} textAnchor="end" fontSize="11" fontWeight="700" fill="#334155">
+                    {t}
+                  </text>
+                </g>
+              ))}
+              <line x1={padL} x2={padL} y1={padT} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" />
+              <line x1={padL} x2={W - padR} y1={padT + plotH} y2={padT + plotH} stroke="#cbd5e1" strokeWidth="1.2" />
+              {hovered && (
+                <line
+                  x1={xAt(hoverIdx)}
+                  x2={xAt(hoverIdx)}
+                  y1={padT}
+                  y2={padT + plotH}
+                  stroke="#64748b"
+                  strokeWidth="1"
+                  strokeDasharray="3 3"
+                  className="pointer-events-none"
+                />
+              )}
+              <path d={linePath} fill="none" stroke="#be123c" strokeWidth="2.4" strokeLinejoin="round" />
+              {series.map((s, i) => {
+                const active = i === hoverIdx;
+                return (
+                  <g key={s.key}>
+                    <circle
+                      cx={xAt(i)}
+                      cy={yAt(s.count)}
+                      r={active ? 5.5 : 3.5}
+                      fill="#be123c"
+                      stroke={active ? '#ffffff' : 'none'}
+                      strokeWidth={active ? 1.8 : 0}
+                    />
+                    <circle
+                      cx={xAt(i)}
+                      cy={yAt(s.count)}
+                      r="12"
+                      fill="transparent"
+                      className="cursor-pointer"
+                      onMouseEnter={(e) => handlePointEnter(i, e)}
+                      onMouseMove={(e) => handlePointEnter(i, e)}
+                      onMouseLeave={() => setHoverIdx(null)}
+                    />
+                    {(i % labelStep === 0 || i === series.length - 1) && (
+                      <text x={xAt(i)} y={H - 12} textAnchor="middle" fontSize="11" fontWeight="700" fill="#334155">
+                        {s.label}
+                      </text>
+                    )}
+                  </g>
+                );
+              })}
+            </svg>
+          </div>
+          {hovered && (
+            <div
+              className="animate-fade-rise pointer-events-none absolute z-30 min-w-[144px] rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl"
+              style={{
+                left: `${cursor.x}px`,
+                top: `${cursor.y}px`,
+                transform: `translate(${flipRight ? '14px' : 'calc(-100% - 14px)'}, ${flipDown ? '14px' : 'calc(-100% - 14px)'})`,
+              }}
+            >
+              <p className="mb-1 border-b border-white/10 pb-1 text-[11px] font-semibold text-slate-300 tabular-nums">
+                {hovered.label}
               </p>
               <p className="flex items-center justify-between gap-3">
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-teal-400" />
-                  <strong className="font-semibold text-white">CSNB:</strong>
+                  <span className="h-2 w-2 rounded-full bg-rose-400" />
+                  <strong className="font-semibold text-white">Hết hiệu lực:</strong>
                 </span>
-                <span className="font-normal tabular-nums text-slate-200">{hovered.policies}</span>
+                <span className="font-normal tabular-nums text-slate-200">{hovered.count}</span>
               </p>
             </div>
-          </div>
-        )}
-      </div>
+          )}
+        </div>
+      )}
       <p className="text-center text-xs font-semibold text-slate-600">
-        Biểu Đồ So Sánh Số Lượng VBPL và CSNB Theo Thời Gian
+        Biểu Đồ Theo Dõi Thời Gian Hết Hiệu Lực Văn Bản Pháp Luật
       </p>
     </div>
-  );
-}
 
 export default function OverviewPage({ overview, laws = [], policies = [], employees = [], errorFiles = [], onNavigate }) {
   const [typeMode, setTypeMode] = useState('donut');
   const [rangeMonths, setRangeMonths] = useState(12);
   const [allChangesOpen, setAllChangesOpen] = useState(false);
+  const modeBarRef = useRef(null);
+  const modePill = useSlidingPill(modeBarRef, typeMode);
 
   const totalLaws = overview ? overview.total : laws.length;
   const activeLaws = overview ? overview.active : laws.filter((l) => l.status === 'Còn hiệu lực').length;
@@ -458,11 +438,12 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
       const s = item.status || 'Chưa xác định';
       counts.set(s, (counts.get(s) || 0) + 1);
     }
-    const baseTotal = laws.length || totalLaws || 1;
+    const hasLoaded = laws.length > 0;
+    const baseTotal = hasLoaded ? laws.length : (totalLaws || 1);
     const rows = [
-      { label: 'Còn hiệu lực', count: counts.get('Còn hiệu lực') ?? activeLaws, color: '#059669' },
-      { label: 'Hết hiệu lực', count: counts.get('Hết hiệu lực') ?? expiredLaws, color: '#be123c' },
-      { label: 'Còn hiệu lực một phần', count: counts.get('Còn hiệu lực một phần') ?? 0, color: '#d97706' },
+      { label: 'Còn hiệu lực', count: hasLoaded ? (counts.get('Còn hiệu lực') || 0) : activeLaws, color: '#059669' },
+      { label: 'Hết hiệu lực', count: hasLoaded ? (counts.get('Hết hiệu lực') || 0) : expiredLaws, color: '#be123c' },
+      { label: 'Còn hiệu lực một phần', count: counts.get('Còn hiệu lực một phần') || 0, color: '#d97706' },
     ];
     const used = rows.reduce((acc, r) => acc + r.count, 0);
     const other = Math.max(0, baseTotal - used);
@@ -521,7 +502,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
         {kpis.map((kpi) => (
           <div
             key={kpi.label}
-            className={`card-hover-lift rounded-xl border bg-white p-4 shadow-xs ${
+            className={`card-hover-lift flex flex-col items-center rounded-xl border bg-white p-4 text-center shadow-xs ${
               kpi.alert ? 'border-rose-200/80' : 'border-slate-200/90'
             }`}
           >
@@ -545,9 +526,9 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
         ))}
       </div>
 
-      {/* Row 2: 2 balanced columns */}
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
+      {/* Row 2: 1/3 : 2/3 asymmetric columns */}
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs lg:col-span-1">
           <div className="border-b border-slate-100 pb-3">
             <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
               Tình trạng kho dữ liệu
@@ -580,7 +561,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
           </div>
         </div>
 
-        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
+        <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs lg:col-span-2">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div>
               <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
@@ -590,12 +571,18 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
                 Tổng {totalLaws} văn bản đang hoạt động
               </p>
             </div>
-            <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+            <div ref={modeBarRef} className="relative inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-0.5 bottom-0.5 left-0 rounded-md bg-white shadow-xs transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
+                style={modePill}
+              />
               <button
                 type="button"
+                data-tab-key="donut"
                 onClick={() => setTypeMode('donut')}
-                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium ${
-                  typeMode === 'donut' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium transition-colors ${
+                  typeMode === 'donut' ? 'text-slate-900' : 'text-slate-600'
                 }`}
               >
                 <PieChart className="h-3.5 w-3.5" />
@@ -603,9 +590,10 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
               </button>
               <button
                 type="button"
+                data-tab-key="list"
                 onClick={() => setTypeMode('list')}
-                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium ${
-                  typeMode === 'list' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium transition-colors ${
+                  typeMode === 'list' ? 'text-slate-900' : 'text-slate-600'
                 }`}
               >
                 <List className="h-3.5 w-3.5" />
@@ -644,33 +632,14 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
         </div>
       </div>
 
-      {/* Row 3: Full-width Dual-Line Chart */}
+      {/* Row 3: Full-width Expiry Tracking Chart */}
       <div className="card-hover-lift rounded-xl border border-slate-200/90 bg-white p-5 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
           <h2 className="text-[15px] font-semibold tracking-tight text-slate-900">
-            Quản Lý Số Lượng File
+            Theo Dõi Thời Gian Hết Hiệu Lực
           </h2>
-          <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs">
-            {[
-              { label: '3 tháng', val: 3 },
-              { label: '6 tháng', val: 6 },
-              { label: '12 tháng', val: 12 },
-              { label: 'Tất cả', val: 0 },
-            ].map((opt) => (
-              <button
-                key={opt.label}
-                type="button"
-                onClick={() => setRangeMonths(opt.val)}
-                className={`rounded-md px-2.5 py-1 font-medium ${
-                  rangeMonths === opt.val ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
-                }`}
-              >
-                {opt.label}
-              </button>
-            ))}
-          </div>
         </div>
-        <DualLineChart laws={laws} policies={policies} rangeMonths={rangeMonths} />
+        <ExpiryLineChart laws={laws} />
       </div>
 
       {/* Row 4: Full-width Real Admin Change Log */}
