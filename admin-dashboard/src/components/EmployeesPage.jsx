@@ -16,7 +16,7 @@ const EMP_STATUS_STYLE = {
 };
 
 const ACCESS_STYLE = {
-  Admin: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+  Admin: 'bg-slate-100 text-slate-900 border-slate-300',
   Editor: 'bg-blue-50 text-blue-700 border-blue-200',
   Viewer: 'bg-slate-100 text-slate-700 border-slate-200',
 };
@@ -194,61 +194,52 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
 
   return (
     <div className="space-y-4">
-      {/* Mini Summary */}
+      {/* Mini Summary (synced with OverviewPage KPI card style) */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-indigo-50 p-2.5 text-indigo-700">
-            <Users className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Tổng nhân sự</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {employees.length}
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-blue-200 bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-800">
+            Tổng nhân sự
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {employees.length}
+          </p>
         </div>
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-emerald-50 p-2.5 text-emerald-700">
-            <UserCheck className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Đang hoạt động</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {activeCount}
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-800">
+            Đang hoạt động
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {activeCount}
+          </p>
         </div>
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-blue-50 p-2.5 text-blue-700">
-            <Shield className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Quản trị viên (Admin)</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {adminCount}
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-teal-200 bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800">
+            Quản trị viên (Admin)
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {adminCount}
+          </p>
         </div>
       </div>
 
-      {/* Toolbar */}
-      <div className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex flex-1 flex-wrap items-center gap-3">
+      {/* Pill Toolbar (synced with SearchFilterBar) */}
+      <div className="sticky top-14 z-20 flex flex-col gap-2.5 rounded-full border border-slate-200 bg-white/95 px-3 py-2 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
+        <div className="flex flex-1 flex-wrap items-center gap-2">
           <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Tìm mã NV, tên, email..."
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
+              className="w-full rounded-full border border-transparent bg-slate-50 py-1.5 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-300 focus:bg-white focus:outline-none"
             />
           </div>
 
           <select
             value={deptFilter}
             onChange={(e) => setDeptFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
           >
             <option value="ALL">Tất cả phòng ban</option>
             {departments.map((dept) => (
@@ -261,7 +252,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
           >
             <option value="ALL">Tất cả trạng thái</option>
             <option value="Active">Active</option>
@@ -272,7 +263,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
         <button
           type="button"
           onClick={openAdd}
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-indigo-800"
+          className="inline-flex items-center justify-center gap-2 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-slate-800"
         >
           <Plus className="h-4 w-4" />
           Thêm nhân viên
@@ -309,7 +300,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-3">
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-xs font-bold text-indigo-800">
+                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-800">
                           {getInitials(item.name)}
                         </div>
                         <div>
@@ -345,7 +336,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                         <button
                           type="button"
                           onClick={() => openPermissions(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                           title="Cấp quyền hệ thống"
                         >
                           <Shield className="h-4 w-4" />
@@ -353,7 +344,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                         <button
                           type="button"
                           onClick={() => openEdit(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-indigo-700"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                           title="Chỉnh sửa"
                         >
                           <Pencil className="h-4 w-4" />
@@ -394,7 +385,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.empCode}
                 onChange={(e) => setForm({ ...form, empCode: e.target.value })}
                 placeholder="VD: NV-009"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
             <div>
@@ -407,7 +398,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
                 placeholder="Nguyễn Văn A"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -422,7 +413,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
               placeholder="ten@katalon.com"
-              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
             />
           </div>
 
@@ -434,7 +425,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.department}
                 onChange={(e) => setForm({ ...form, department: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Legal">Legal</option>
                 <option value="Engineering">Engineering</option>
@@ -452,7 +443,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.role}
                 onChange={(e) => setForm({ ...form, role: e.target.value })}
                 placeholder="VD: Legal Counsel"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -465,7 +456,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.accessLevel}
                 onChange={(e) => setForm({ ...form, accessLevel: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Admin">Admin</option>
                 <option value="Editor">Editor</option>
@@ -479,7 +470,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.status}
                 onChange={(e) => setForm({ ...form, status: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Active">Active</option>
                 <option value="Inactive">Inactive</option>
@@ -497,7 +488,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
             </button>
             <button
               type="submit"
-              className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800"
+              className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
             >
               {modalMode === 'add' ? 'Thêm mới' : 'Lưu thay đổi'}
             </button>
@@ -581,7 +572,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <button type="button" onClick={closeModal} className="rounded-lg border border-slate-200 px-4 py-2 text-xs font-medium text-slate-700">
                 Hủy
               </button>
-              <button type="submit" className="rounded-lg bg-indigo-900 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-800">
+              <button type="submit" className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800">
                 Lưu phân quyền
               </button>
             </div>

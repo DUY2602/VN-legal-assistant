@@ -109,69 +109,54 @@ export default function ErrorDocsPage({
 
   return (
     <div className="space-y-5">
-      {/* 3 Summary Cards */}
+      {/* 3 Summary Cards (synced with OverviewPage KPI card style) */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-rose-50 p-2.5 text-rose-700">
-            <AlertTriangle className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">
-              Lỗi tải / Rate-limit / Rỗng
-            </p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {rateLimitCount} file
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-rose-200 bg-rose-50 px-2.5 py-0.5 text-xs font-semibold text-rose-800">
+            Lỗi tải / Rate-limit / Rỗng
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {rateLimitCount}
+          </p>
         </div>
 
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-amber-50 p-2.5 text-amber-700">
-            <FileWarning className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">
-              Thiếu tệp đính kèm nguồn
-            </p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {noAttachCount} file
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800">
+            Thiếu tệp đính kèm nguồn
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {noAttachCount}
+          </p>
         </div>
 
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-indigo-50 p-2.5 text-indigo-700">
-            <ShieldAlert className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">
-              Lỗi Metadata / Chờ duyệt
-            </p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {metaIssueCount} tài liệu
-            </p>
-          </div>
+        <div className="card-hover-lift flex flex-col items-center rounded-xl border border-slate-200/90 bg-white p-4 text-center shadow-xs">
+          <span className="inline-flex items-center rounded-md border border-blue-200 bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-800">
+            Lỗi Metadata / Chờ duyệt
+          </span>
+          <p className="mt-3 text-[30px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
+            {metaIssueCount}
+          </p>
         </div>
       </div>
 
-      {/* Toolbar */}
-      <div className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex flex-1 flex-wrap items-center gap-3">
+      {/* Pill Toolbar (synced with SearchFilterBar) */}
+      <div className="sticky top-14 z-20 flex flex-col gap-2.5 rounded-full border border-slate-200 bg-white/95 px-3 py-2 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
+        <div className="flex flex-1 flex-wrap items-center gap-2">
           <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Tìm số hiệu, lý do lỗi..."
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
+              className="w-full rounded-full border border-transparent bg-slate-50 py-1.5 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-300 focus:bg-white focus:outline-none"
             />
           </div>
 
           <select
             value={typeFilter}
             onChange={(e) => setTypeFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
           >
             <option value="ALL">Tất cả loại lỗi</option>
             <option value="Lỗi tải / Rate-limit">Lỗi tải / Rate-limit</option>
@@ -182,7 +167,7 @@ export default function ErrorDocsPage({
           </select>
         </div>
 
-        <span className="text-xs font-medium text-slate-500 tabular-nums">
+        <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700 tabular-nums">
           Tổng: <strong className="text-slate-900">{filtered.length}</strong> mục
         </span>
       </div>
@@ -215,7 +200,7 @@ export default function ErrorDocsPage({
                     className={`hover:bg-slate-50/70 ${item.resolved ? 'opacity-55' : ''}`}
                   >
                     <td className="px-4 py-3 align-top whitespace-nowrap">
-                      <p className="font-semibold text-indigo-900 tabular-nums">
+                      <p className="font-semibold text-slate-900 tabular-nums">
                         {item.docNo}
                       </p>
                       {item.resolved && (
@@ -246,7 +231,7 @@ export default function ErrorDocsPage({
                       <button
                         type="button"
                         onClick={() => setSelected(item)}
-                        className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 hover:text-indigo-700"
+                        className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900"
                       >
                         <Eye className="h-3.5 w-3.5" />
                         Chi tiết
@@ -319,7 +304,7 @@ export default function ErrorDocsPage({
                     href={selected.sourceUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-2 inline-block text-xs font-medium text-indigo-700 hover:underline"
+                    className="mt-2 inline-block text-xs font-medium text-slate-900 hover:underline"
                   >
                     Mở trang nguồn VBPL →
                   </a>
@@ -332,7 +317,7 @@ export default function ErrorDocsPage({
                 <button
                   type="button"
                   onClick={() => toggleResolveFile(selected.id)}
-                  className="rounded-lg bg-indigo-700 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-800"
+                  className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
                 >
                   {selected.resolved ? 'Đánh dấu chưa xử lý' : 'Đánh dấu đã xử lý'}
                 </button>

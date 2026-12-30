@@ -278,24 +278,24 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
 
   return (
     <div className="space-y-4">
-      {/* Sticky Toolbar */}
-      <div className="sticky top-14 z-20 flex flex-col gap-3 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
-        <div className="flex flex-1 flex-wrap items-center gap-3">
+      {/* Pill Toolbar (synced with SearchFilterBar) */}
+      <div className="sticky top-14 z-20 flex flex-col gap-2.5 rounded-full border border-slate-200 bg-white/95 px-3 py-2 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
+        <div className="flex flex-1 flex-wrap items-center gap-2">
           <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Tìm mã POL, tên chính sách..."
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
+              className="w-full rounded-full border border-transparent bg-slate-50 py-1.5 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-300 focus:bg-white focus:outline-none"
             />
           </div>
 
           <select
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
           >
             <option value="ALL">Tất cả danh mục</option>
             {categories.map((cat) => (
@@ -308,7 +308,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700 focus:border-slate-400 focus:outline-none"
           >
             <option value="ALL">Tất cả trạng thái</option>
             <option value="Approved">Approved</option>
@@ -321,7 +321,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
           <button
             type="button"
             onClick={openAdd}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-indigo-800"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full bg-slate-900 px-4 py-1.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-slate-800"
           >
             <Plus className="h-4 w-4" />
             Thêm chính sách
@@ -345,14 +345,14 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               }}
               tabIndex={0}
               onClick={() => openView(item)}
-              className={`card-hover-lift group cursor-pointer rounded-xl border bg-white p-4 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 ${
-                anchorId === item.id ? 'border-indigo-400 ring-2 ring-indigo-200' : 'border-slate-200 hover:border-indigo-300'
+              className={`card-hover-lift group cursor-pointer rounded-xl border bg-white p-4 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 ${
+                anchorId === item.id ? 'border-slate-500 ring-2 ring-slate-300' : 'border-slate-200 hover:border-slate-400'
               }`}
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-sm font-bold text-indigo-900 tabular-nums">{item.code}</span>
+                    <span className="text-sm font-bold text-slate-900 tabular-nums">{item.code}</span>
                     <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
                       {item.category}
                     </span>
@@ -380,7 +380,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       e.stopPropagation();
                       openView(item);
                     }}
-                    className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                    className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                     title="Xem chi tiết"
                   >
                     <Eye className="h-4 w-4" />
@@ -393,7 +393,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                           e.stopPropagation();
                           openEdit(item);
                         }}
-                        className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-700"
+                        className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                         title="Chỉnh sửa"
                       >
                         <Pencil className="h-4 w-4" />
@@ -468,7 +468,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 value={form.code}
                 onChange={(e) => setForm({ ...form, code: e.target.value })}
                 placeholder="VD: POL-11"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
             <div>
@@ -479,7 +479,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 type="text"
                 value={form.version}
                 onChange={(e) => setForm({ ...form, version: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -493,7 +493,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               rows={2}
               value={form.title}
               onChange={(e) => setForm({ ...form, title: e.target.value })}
-              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
             />
           </div>
 
@@ -506,7 +506,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 type="text"
                 value={form.category}
                 onChange={(e) => setForm({ ...form, category: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
             <div>
@@ -517,7 +517,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 type="text"
                 value={form.jurisdiction}
                 onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -531,7 +531,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 type="date"
                 value={form.effectiveDate}
                 onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
             <div>
@@ -541,7 +541,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
               <select
                 value={form.status}
                 onChange={(e) => setForm({ ...form, status: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Approved">Approved</option>
                 <option value="Pending Review">Pending Review</option>
@@ -575,7 +575,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   value={form.content_text ?? ''}
                   onChange={(e) => setForm({ ...form, content_text: e.target.value })}
                   placeholder="Nhập nội dung chính sách..."
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-slate-600 focus:outline-none"
                 />
               )}
             </div>
@@ -591,7 +591,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
             <button
               type="submit"
               disabled={modalMode === 'edit' && (detailLoading || !detailLoaded)}
-              className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800 disabled:cursor-not-allowed disabled:opacity-50"
+              className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
             >
               {modalMode === 'add' ? 'Thêm mới' : 'Lưu thay đổi'}
             </button>
@@ -640,7 +640,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   }}
                   className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                     detailTab === 'view'
-                      ? 'text-indigo-900'
+                      ? 'text-slate-900'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
@@ -655,7 +655,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       onClick={handleToggleHistory}
                       className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'history'
-                          ? 'text-indigo-900'
+                          ? 'text-slate-900'
                           : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
@@ -677,7 +677,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       }}
                       className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
                         detailTab === 'edit'
-                          ? 'text-indigo-900'
+                          ? 'text-slate-900'
                           : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
@@ -728,7 +728,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       required
                       value={form.title}
                       onChange={(e) => setForm({ ...form, title: e.target.value })}
-                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-500 focus:outline-none"
+                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-600 focus:outline-none"
                     />
                   </div>
                   <div>
@@ -737,7 +737,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       type="text"
                       value={form.version}
                       onChange={(e) => setForm({ ...form, version: e.target.value })}
-                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-indigo-500 focus:outline-none"
+                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-600 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -764,10 +764,10 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                         rows={12}
                         value={form.content_text ?? ''}
                         onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-[13.5px] leading-relaxed text-slate-800 focus:border-indigo-500 focus:outline-none"
+                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-[13.5px] leading-relaxed text-slate-800 focus:border-slate-600 focus:outline-none"
                       />
-                      <div className="flex flex-col rounded-lg border border-indigo-200 bg-slate-50/70 p-3">
-                        <p className="mb-1.5 text-[11px] font-medium text-indigo-700">
+                      <div className="flex flex-col rounded-lg border border-slate-300 bg-slate-50/70 p-3">
+                        <p className="mb-1.5 text-[11px] font-medium text-slate-900">
                           Xem trước (chưa lưu — lưu xong mới tạo phiên bản mới)
                         </p>
                         {(() => {
@@ -775,7 +775,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                           const pSafe = sanitizePolicyHtml(pRaw);
                           return pSafe ? (
                             <div
-                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
                               dangerouslySetInnerHTML={{ __html: pSafe }}
                             />
                           ) : (
@@ -799,7 +799,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                   <button
                     type="submit"
                     disabled={detailLoading || !detailLoaded}
-                    className="rounded-lg bg-indigo-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-800 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Lưu thay đổi
                   </button>
@@ -830,7 +830,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       {versions.map((v) => (
                         <li key={v.version_id} className="flex items-center justify-between gap-2 rounded border border-slate-200 bg-white px-2.5 py-1.5">
                           <div className="min-w-0">
-                            <span className="font-semibold text-indigo-900 tabular-nums">v{v.version_number}</span>
+                            <span className="font-semibold text-slate-900 tabular-nums">v{v.version_number}</span>
                             <span className="ml-2 text-slate-600">{v.edited_by_code || '—'}</span>
                             <span className="ml-2 text-slate-400 tabular-nums">
                               {v.created_at ? new Date(v.created_at).toLocaleString('vi-VN') : ''}
@@ -848,7 +848,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                               type="button"
                               disabled={restoringVersion === v.version_id}
                               onClick={() => setConfirmRestoreVer(v)}
-                              className="rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-700 hover:bg-indigo-100 disabled:opacity-50"
+                              className="rounded border border-slate-300 bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-900 hover:bg-slate-200 disabled:opacity-50"
                             >
                               Khôi phục
                             </button>
@@ -864,8 +864,8 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                       const pRaw = previewVersion.content_text || '';
                       const pSafe = sanitizePolicyHtml(pRaw);
                       return (
-                        <div className="rounded border border-indigo-200 bg-white p-2.5">
-                          <p className="mb-1 text-[11px] font-semibold text-indigo-900">
+                        <div className="rounded border border-slate-300 bg-white p-2.5">
+                          <p className="mb-1 text-[11px] font-semibold text-slate-900">
                             Xem trước phiên bản v{previewVersion.version_number}
                             <span className="ml-2 font-normal text-slate-500">(Phiên bản đầu tiên, chưa có bản trước để so sánh)</span>
                           </p>
@@ -884,9 +884,9 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                     }
                     const ops = diffPolicyLines(prevVer.content_text || '', previewVersion.content_text || '');
                     return (
-                      <div className="rounded border border-indigo-200 bg-white p-2.5">
+                      <div className="rounded border border-slate-300 bg-white p-2.5">
                         <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-                          <p className="text-[11px] font-semibold text-indigo-900">
+                          <p className="text-[11px] font-semibold text-slate-900">
                             So sánh v{prevVer.version_number} → v{previewVersion.version_number}
                           </p>
                           <div className="flex items-center gap-2 text-[10px] text-slate-500">
@@ -965,7 +965,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 const safeHtml = sanitizePolicyHtml(raw);
                 return safeHtml ? (
                   <div
-                    className="max-h-[52vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-indigo-700 [&_a]:underline"
+                    className="max-h-[52vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
                     dangerouslySetInnerHTML={{ __html: safeHtml }}
                   />
                 ) : (
@@ -1009,7 +1009,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
                 type="button"
                 disabled={Boolean(restoringVersion)}
                 onClick={() => handleRestoreVersion(confirmRestoreVer)}
-                className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800 disabled:opacity-50"
+                className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
               >
                 Khôi phục
               </button>
