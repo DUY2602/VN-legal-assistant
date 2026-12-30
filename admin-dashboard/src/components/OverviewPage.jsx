@@ -439,29 +439,39 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
   );
 
   const statusBreakdown = useMemo(() => {
+    if (overview) {
+      const baseTotal = overview.total || 1;
+      const act = overview.active || 0;
+      const exp = overview.expired || 0;
+      const unk = Math.max(0, overview.unknown ?? (baseTotal - act - exp));
+      const rows = [
+        { label: 'Còn hiệu lực', count: act, color: '#059669' },
+        { label: 'Hết hiệu lực', count: exp, color: '#be123c' },
+        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#64748b' },
+      ];
+      return { rows, total: baseTotal };
+    }
     const counts = new Map();
     for (const item of laws) {
       const s = item.status || 'Chưa xác định';
       counts.set(s, (counts.get(s) || 0) + 1);
     }
-    const hasLoaded = laws.length > 0;
-    const baseTotal = hasLoaded ? laws.length : (totalLaws || 1);
-    const rows = [
-      { label: 'Còn hiệu lực', count: hasLoaded ? (counts.get('Còn hiệu lực') || 0) : activeLaws, color: '#059669' },
-      { label: 'Hết hiệu lực', count: hasLoaded ? (counts.get('Hết hiệu lực') || 0) : expiredLaws, color: '#be123c' },
-      { label: 'Còn hiệu lực một phần', count: counts.get('Còn hiệu lực một phần') || 0, color: '#d97706' },
-    ];
-    const used = rows.reduce((acc, r) => acc + r.count, 0);
-    const other = Math.max(0, baseTotal - used);
-    if (other > 0) rows.push({ label: 'Chưa xác định', count: other, color: '#94a3b8' });
-    return { rows: rows.filter((r) => r.count > 0 || r.label !== 'Chưa xác định'), total: baseTotal };
-  }, [laws, totalLaws, activeLaws, expiredLaws]);
+    const baseTotal = laws.length || 1;
+    const act = counts.get('Còn hiệu lực') || 0;
+    const exp = counts.get('Hết hiệu lực') || 0;
+    const unk = Math.max(0, baseTotal - act - exp);
+    return {
+      rows: [
+        { label: 'Còn hiệu lực', count: act, color: '#059669' },
+        { label: 'Hết hiệu lực', count: exp, color: '#be123c' },
+        { label: 'Chưa xác định / Cần rà soát', count: unk, color: '#64748b' },
+      ],
+      total: baseTotal,
+    };
+  }, [overview, laws]);
 
-  const needReviewCount = useMemo(
-    () => laws.filter((l) => l.status && l.status !== 'Còn hiệu lực').length,
-    [laws]
-  );
-  const reviewTotal = missingFT + needReviewCount;
+  const unknownCount = overview ? Math.max(0, overview.unknown ?? (overview.total - overview.active - overview.expired)) : 0;
+  const reviewTotal = missingFT + (overview ? unknownCount : laws.filter((l) => l.status && l.status !== 'Còn hiệu lực').length);
 
   const lawTypes = useMemo(() => {
     if (overview?.byType) {
@@ -540,7 +550,7 @@ export default function OverviewPage({ overview, laws = [], policies = [], emplo
               Tình trạng kho dữ liệu
             </h2>
             <p className="mt-0.5 text-xs text-slate-500 tabular-nums">
-              Thống kê theo {statusBreakdown.total} văn bản đang tải
+              Thống kê trên tổng {statusBreakdown.total} văn bản
             </p>
           </div>
           <div className="mt-4 space-y-3.5 text-xs">
