@@ -57,6 +57,7 @@ function formatMonthFull(ym) {
 
 function DonutChart({ items, total }) {
   const [hoverIdx, setHoverIdx] = useState(null);
+  const [cursor, setCursor] = useState({ x: 0, y: 0 });
   const radius = 56;
   const stroke = 20;
   const circ = 2 * Math.PI * radius;
@@ -65,10 +66,17 @@ function DonutChart({ items, total }) {
   const activeItem = hoverIdx !== null ? items[hoverIdx] : null;
   const activePct = activeItem && total ? Math.round((activeItem.count / total) * 100) : 0;
 
+  const updateCursor = (e) => {
+    const rect = e.currentTarget.closest('[data-donut-wrap]')?.getBoundingClientRect();
+    if (!rect) return;
+    setCursor({ x: e.clientX - rect.left, y: e.clientY - rect.top });
+  };
+
   return (
-    <div className="relative flex flex-col items-center gap-5 sm:flex-row sm:items-center">
+    <div data-donut-wrap className="relative flex flex-col items-center gap-5 sm:flex-row sm:items-center">
       <div
         className="relative h-40 w-40 shrink-0"
+        onMouseMove={updateCursor}
         onMouseLeave={() => setHoverIdx(null)}
       >
         <svg viewBox="0 0 150 150" className="h-full w-full -rotate-90">
@@ -105,24 +113,31 @@ function DonutChart({ items, total }) {
             {activeItem ? `${activePct}%` : 'văn bản'}
           </span>
         </div>
-
-        {activeItem && (
-          <div className="animate-fade-rise pointer-events-none absolute -top-2 left-1/2 z-30 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl">
-            <div className="flex items-center gap-2">
-              <span
-                className="h-2.5 w-2.5 shrink-0 rounded-full"
-                style={{ backgroundColor: DONUT_COLORS[hoverIdx % DONUT_COLORS.length] }}
-              />
-              <span>
-                <strong className="font-semibold text-white">{activeItem.label}:</strong>{' '}
-                <span className="font-normal tabular-nums text-slate-200">
-                  {activeItem.count} ({activePct}%)
-                </span>
-              </span>
-            </div>
-          </div>
-        )}
       </div>
+
+      {activeItem && (
+        <div
+          className="animate-fade-rise pointer-events-none absolute z-30 whitespace-nowrap rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl"
+          style={{
+            left: `${cursor.x}px`,
+            top: `${cursor.y}px`,
+            transform: `translate(${cursor.x < 170 ? '14px' : 'calc(-100% - 14px)'}, ${cursor.y < 54 ? '14px' : 'calc(-100% - 14px)'})`,
+          }}
+        >
+          <div className="flex items-center gap-2">
+            <span
+              className="h-2.5 w-2.5 shrink-0 rounded-full"
+              style={{ backgroundColor: DONUT_COLORS[hoverIdx % DONUT_COLORS.length] }}
+            />
+            <span>
+              <strong className="font-semibold text-white">{activeItem.label}:</strong>{' '}
+              <span className="font-normal tabular-nums text-slate-200">
+                {activeItem.count} ({activePct}%)
+              </span>
+            </span>
+          </div>
+        </div>
+      )}
 
       <ul className="w-full flex-1 space-y-2 text-xs">
         {items.slice(0, 6).map((item, idx) => {
@@ -158,6 +173,7 @@ function DonutChart({ items, total }) {
 function DualLineChart({ laws, policies, rangeMonths }) {
   const wrapRef = useRef(null);
   const [hoverIdx, setHoverIdx] = useState(null);
+  const [cursor, setCursor] = useState({ x: 0, y: 0 });
 
   const series = useMemo(() => {
     const map = new Map();
@@ -216,25 +232,37 @@ function DualLineChart({ laws, policies, rangeMonths }) {
 
   const handleMouseMove = (e) => {
     const svg = e.currentTarget;
-    const rect = svg.getBoundingClientRect();
-    if (!rect.width) return;
-    const relX = ((e.clientX - rect.left) / rect.width) * W;
+    const ctm = svg.getScreenCTM?.();
+    let svgX;
+    if (ctm && typeof svg.createSVGPoint === 'function') {
+      const pt = svg.createSVGPoint();
+      pt.x = e.clientX;
+      pt.y = e.clientY;
+      svgX = pt.matrixTransform(ctm.inverse()).x;
+    } else {
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width) return;
+      svgX = ((e.clientX - rect.left) / rect.width) * W;
+    }
     let best = 0;
     let bestDist = Infinity;
     for (let i = 0; i < series.length; i += 1) {
-      const dist = Math.abs(xAt(i) - relX);
+      const dist = Math.abs(xAt(i) - svgX);
       if (dist < bestDist) {
         bestDist = dist;
         best = i;
       }
     }
     setHoverIdx(best);
+    const wrapRect = wrapRef.current?.getBoundingClientRect();
+    if (wrapRect) {
+      setCursor({ x: e.clientX - wrapRect.left, y: e.clientY - wrapRect.top });
+    }
   };
 
   const hovered = hoverIdx !== null ? series[hoverIdx] : null;
-  const hoverXPct = hoverIdx !== null ? (xAt(hoverIdx) / W) * 100 : 0;
-  const flipLeft = hoverXPct > 70;
-  const flipRight = hoverXPct < 20;
+  const flipRight = cursor.x < 170;
+  const flipDown = cursor.y < 86;
 
   return (
     <div className="space-y-3">
@@ -296,6 +324,7 @@ function DualLineChart({ laws, policies, rangeMonths }) {
               strokeWidth="1"
               strokeDasharray="3 3"
               strokeOpacity="0.7"
+              className="pointer-events-none"
             />
           )}
 
@@ -344,11 +373,11 @@ function DualLineChart({ laws, policies, rangeMonths }) {
 
         {hovered && (
           <div
-            className={`animate-fade-rise pointer-events-none absolute top-3 z-30 min-w-[140px] rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl transition-[left] duration-100 ease-out motion-reduce:transition-none ${
-              flipLeft ? '-translate-x-full' : flipRight ? 'translate-x-0' : '-translate-x-1/2'
-            }`}
+            className="animate-fade-rise pointer-events-none absolute z-30 min-w-[144px] rounded-lg border border-white/10 bg-[#1e293b] px-3 py-2 text-xs text-slate-100 shadow-xl"
             style={{
-              left: `${flipLeft ? hoverXPct - 1.5 : flipRight ? hoverXPct + 1.5 : hoverXPct}%`,
+              left: `${cursor.x}px`,
+              top: `${cursor.y}px`,
+              transform: `translate(${flipRight ? '14px' : 'calc(-100% - 14px)'}, ${flipDown ? '14px' : 'calc(-100% - 14px)'})`,
             }}
           >
             <p className="mb-1.5 border-b border-white/10 pb-1 text-[11px] font-semibold text-slate-300 tabular-nums">
