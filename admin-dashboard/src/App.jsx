@@ -24,7 +24,7 @@ import {
 const PAGE_META = {
   overview: {
     title: 'Tổng quan Quản trị',
-    subtitle: 'Số liệu trực tiếp từ Supabase qua Admin API',
+    subtitle: 'Dữ liệu cập nhật trực tiếp',
   },
   laws: {
     title: 'Quản lý Văn bản Pháp luật',

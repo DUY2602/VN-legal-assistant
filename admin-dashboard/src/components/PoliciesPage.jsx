@@ -279,7 +279,7 @@ export default function PoliciesPage({ policies, setPolicies, readOnly = false, 
   return (
     <div className="space-y-4">
       {/* Sticky Toolbar */}
-      <div className="sticky top-[88px] z-20 flex flex-col gap-3 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between">
+      <div className="sticky top-14 z-20 flex flex-col gap-3 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-xs backdrop-blur-xs sm:flex-row sm:items-center sm:justify-between lg:top-2">
         <div className="flex flex-1 flex-wrap items-center gap-3">
           <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />

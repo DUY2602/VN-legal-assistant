@@ -195,7 +195,7 @@ export default function TopNavBar({
 
       {/* Desktop sticky sidebar (lg+) */}
       <aside
-        className="sticky top-0 hidden h-screen w-[228px] shrink-0 border-r border-white/10 lg:block"
+        className="sticky top-0 hidden h-screen w-[252px] shrink-0 border-r border-white/10 lg:block"
         style={{ backgroundColor: 'var(--surface-sidebar)' }}
       >
         {sidebarContent}
