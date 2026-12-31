@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect, useRef } from 'react';
+import { useState, useCallback, useEffect, useLayoutEffect, useRef } from 'react';
 import { AlertCircle, Loader2, Info, LogOut, ShieldCheck, Eye } from 'lucide-react';
 import TopNavBar from './components/TopNavBar';
 import { getSearchConfigForTab, SHARED_DOC_STYLES } from './components/navConfig';
@@ -44,10 +44,25 @@ const PAGE_META = {
   },
 };
 
+const VALID_TABS = new Set(['overview', 'laws', 'policies', 'errors', 'employees']);
+
+function getInitialTab() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const raw = (params.get('tab') || '').trim().toLowerCase();
+    const mapped = raw === 'staff' ? 'employees' : raw;
+    if (VALID_TABS.has(mapped)) return mapped;
+  } catch {
+    // ignore URL parse errors
+  }
+  return 'overview';
+}
+
 export default function App() {
   const [authChecking, setAuthChecking] = useState(true);
   const [currentUser, setCurrentUser] = useState(null);
-  const [activeTab, setActiveTab] = useState('overview');
+  const [activeTab, setActiveTab] = useState(getInitialTab);
+  const mainRef = useRef(null);
   const [globalQuery, setGlobalQuery] = useState('');
   const [pendingTarget, setPendingTarget] = useState(null);
 
@@ -181,6 +196,31 @@ export default function App() {
   }
 
   const safeTab = !isAdmin && (activeTab === 'employees' || activeTab === 'errors') ? 'overview' : activeTab;
+
+  useEffect(() => {
+    if (authChecking || !currentUser) return;
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.get('tab') !== safeTab) {
+        url.searchParams.set('tab', safeTab);
+        window.history.replaceState(null, '', url.toString());
+      }
+    } catch {
+      // ignore history errors
+    }
+  }, [safeTab, authChecking, currentUser]);
+
+  useLayoutEffect(() => {
+    if (typeof window === 'undefined') return;
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    if (mainRef.current) {
+      mainRef.current.scrollTop = 0;
+    }
+  }, [safeTab]);
+
   const meta = PAGE_META[safeTab];
   const searchCfg = getSearchConfigForTab(safeTab);
   const errorCount = overview
@@ -217,7 +257,7 @@ export default function App() {
         }}
       />
 
-      <main className="relative z-0 flex-1 bg-transparent p-4 sm:p-6">
+      <main ref={mainRef} className="relative z-0 flex-1 bg-transparent p-4 sm:p-6">
         <div className="mx-auto max-w-7xl space-y-4">
           <div>
             <h1 className="text-lg font-bold text-slate-900 sm:text-xl">
