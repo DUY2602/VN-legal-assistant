@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
+import GlassDropdown from './GlassDropdown';
 
 const EMPTY = {
   vbpl_id: '',
@@ -118,22 +119,24 @@ export default function DocumentFormModal({
               <input required value={form.title} onChange={set('title')} className={FIELD_CLS} />
             </label>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              <label className="block">
-                <span className="font-semibold text-slate-700">Loại văn bản</span>
-                <select value={form.doc_type} onChange={set('doc_type')} className={FIELD_CLS}>
-                  {['Luật', 'Bộ luật', 'Nghị định', 'Nghị quyết', 'Thông tư', 'Thông tư liên tịch', 'Quyết định', 'Chỉ thị', 'Văn bản hợp nhất', 'Khác'].map((t) => (
-                    <option key={t} value={t}>{t}</option>
-                  ))}
-                </select>
-              </label>
-              <label className="block">
-                <span className="font-semibold text-slate-700">Tình trạng hiệu lực</span>
-                <select value={form.tinh_trang_hieu_luc} onChange={set('tinh_trang_hieu_luc')} className={FIELD_CLS}>
-                  {['Còn hiệu lực', 'Hết hiệu lực', 'Hết hiệu lực một phần', 'Chưa xác định'].map((s) => (
-                    <option key={s} value={s}>{s}</option>
-                  ))}
-                </select>
-              </label>
+              <div>
+                <span className="mb-1 block font-semibold text-slate-700">Loại văn bản</span>
+                <GlassDropdown
+                  fullWidth
+                  value={form.doc_type}
+                  onChange={(val) => setForm((f) => ({ ...f, doc_type: val }))}
+                  options={['Luật', 'Bộ luật', 'Nghị định', 'Nghị quyết', 'Thông tư', 'Thông tư liên tịch', 'Quyết định', 'Chỉ thị', 'Văn bản hợp nhất', 'Khác']}
+                />
+              </div>
+              <div>
+                <span className="mb-1 block font-semibold text-slate-700">Tình trạng hiệu lực</span>
+                <GlassDropdown
+                  fullWidth
+                  value={form.tinh_trang_hieu_luc}
+                  onChange={(val) => setForm((f) => ({ ...f, tinh_trang_hieu_luc: val }))}
+                  options={['Còn hiệu lực', 'Hết hiệu lực', 'Hết hiệu lực một phần', 'Chưa xác định']}
+                />
+              </div>
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
               <label className="block">

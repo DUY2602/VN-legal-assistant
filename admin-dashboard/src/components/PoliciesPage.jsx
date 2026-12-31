@@ -619,35 +619,29 @@ export default function PoliciesPage({
                     <label className="mb-1 block text-xs font-semibold text-slate-700">
                       Danh mục
                     </label>
-                    <select
+                    <GlassDropdown
+                      fullWidth
                       value={form.category ?? ''}
-                      onChange={(e) => setForm({ ...form, category: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    >
-                      {form.category && !categories.includes(form.category) && (
-                        <option value={form.category}>{form.category}</option>
-                      )}
-                      {categories.map((cat) => (
-                        <option key={cat} value={cat}>{cat}</option>
-                      ))}
-                    </select>
+                      onChange={(val) => setForm({ ...form, category: val })}
+                      options={[
+                        ...(form.category && !categories.includes(form.category) ? [form.category] : []),
+                        ...categories,
+                      ]}
+                    />
                   </div>
                   <div>
                     <label className="mb-1 block text-xs font-semibold text-slate-700">
                       Phạm vi áp dụng
                     </label>
-                    <select
+                    <GlassDropdown
+                      fullWidth
                       value={form.jurisdiction ?? ''}
-                      onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    >
-                      {form.jurisdiction && !jurisdictions.includes(form.jurisdiction) && (
-                        <option value={form.jurisdiction}>{form.jurisdiction}</option>
-                      )}
-                      {jurisdictions.map((jur) => (
-                        <option key={jur} value={jur}>{jur}</option>
-                      ))}
-                    </select>
+                      onChange={(val) => setForm({ ...form, jurisdiction: val })}
+                      options={[
+                        ...(form.jurisdiction && !jurisdictions.includes(form.jurisdiction) ? [form.jurisdiction] : []),
+                        ...jurisdictions,
+                      ]}
+                    />
                   </div>
                 </div>
 
@@ -667,15 +661,12 @@ export default function PoliciesPage({
                     <label className="mb-1 block text-xs font-semibold text-slate-700">
                       Trạng thái
                     </label>
-                    <select
+                    <GlassDropdown
+                      fullWidth
                       value={form.status}
-                      onChange={(e) => setForm({ ...form, status: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    >
-                      <option value="Approved">Approved</option>
-                      <option value="Pending Review">Pending Review</option>
-                      <option value="Draft">Draft</option>
-                    </select>
+                      onChange={(val) => setForm({ ...form, status: val })}
+                      options={['Approved', 'Pending Review', 'Draft']}
+                    />
                   </div>
                 </div>
 
@@ -877,14 +868,15 @@ export default function PoliciesPage({
 
             {detailTab === 'edit' && !readOnly && (
               <form onSubmit={handleSubmit} className="animate-tab-swap flex min-h-0 flex-1 flex-col gap-3 overflow-hidden">
-                <div className="shrink-0 rounded-xl border border-slate-200/80 bg-white/75">
+                <div className="shrink-0 rounded-xl border border-slate-200/80 bg-white/80">
                   <button
                     type="button"
                     onClick={() => setEditMetaOpen((prev) => !prev)}
                     aria-expanded={editMetaOpen}
-                    className="flex w-full items-center justify-between px-3.5 py-2 text-left text-xs font-semibold text-slate-700 hover:!scale-100 hover:text-slate-950"
+                    style={{ transform: 'none' }}
+                    className="flex w-full items-center justify-between rounded-xl px-4 py-2 text-left text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50/90 hover:text-slate-950"
                   >
-                    <span>Thông tin metadata · Chỉnh sửa khi cần</span>
+                    <span>Điều chỉnh thông tin văn bản</span>
                     <ChevronDown
                       className={`h-4 w-4 text-slate-500 transition-transform duration-200 motion-reduce:transition-none ${
                         editMetaOpen ? 'rotate-180' : ''
@@ -914,30 +906,24 @@ export default function PoliciesPage({
                       </div>
                       <div>
                         <label className="mb-1 block text-xs font-semibold text-slate-700">Danh mục</label>
-                        <select
+                        <GlassDropdown
+                          fullWidth
                           value={form.category ?? ''}
-                          onChange={(e) => setForm({ ...form, category: e.target.value })}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                        >
-                          {form.category && !categories.includes(form.category) && (
-                            <option value={form.category}>{form.category}</option>
-                          )}
-                          {categories.map((cat) => (
-                            <option key={cat} value={cat}>{cat}</option>
-                          ))}
-                        </select>
+                          onChange={(val) => setForm({ ...form, category: val })}
+                          options={[
+                            ...(form.category && !categories.includes(form.category) ? [form.category] : []),
+                            ...categories,
+                          ]}
+                        />
                       </div>
                       <div>
                         <label className="mb-1 block text-xs font-semibold text-slate-700">Trạng thái</label>
-                        <select
+                        <GlassDropdown
+                          fullWidth
                           value={form.status ?? 'Approved'}
-                          onChange={(e) => setForm({ ...form, status: e.target.value })}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                        >
-                          <option value="Approved">Approved</option>
-                          <option value="Pending Review">Pending Review</option>
-                          <option value="Draft">Draft</option>
-                        </select>
+                          onChange={(val) => setForm({ ...form, status: val })}
+                          options={['Approved', 'Pending Review', 'Draft']}
+                        />
                       </div>
                       <div>
                         <label className="mb-1 block text-xs font-semibold text-slate-700">Ngày hiệu lực</label>
@@ -945,23 +931,20 @@ export default function PoliciesPage({
                           type="text"
                           value={form.effectiveDate ?? ''}
                           onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
                         />
                       </div>
                       <div>
                         <label className="mb-1 block text-xs font-semibold text-slate-700">Phạm vi áp dụng</label>
-                        <select
+                        <GlassDropdown
+                          fullWidth
                           value={form.jurisdiction ?? ''}
-                          onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
-                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                        >
-                          {form.jurisdiction && !jurisdictions.includes(form.jurisdiction) && (
-                            <option value={form.jurisdiction}>{form.jurisdiction}</option>
-                          )}
-                          {jurisdictions.map((jur) => (
-                            <option key={jur} value={jur}>{jur}</option>
-                          ))}
-                        </select>
+                          onChange={(val) => setForm({ ...form, jurisdiction: val })}
+                          options={[
+                            ...(form.jurisdiction && !jurisdictions.includes(form.jurisdiction) ? [form.jurisdiction] : []),
+                            ...jurisdictions,
+                          ]}
+                        />
                       </div>
                     </div>
                   )}

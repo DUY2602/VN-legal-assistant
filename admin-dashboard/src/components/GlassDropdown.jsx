@@ -12,6 +12,7 @@ export default function GlassDropdown({
   placeholder = 'Chọn...',
   disabled = false,
   align = 'left',
+  fullWidth = false,
   className = '',
 }) {
   const [open, setOpen] = useState(false);
@@ -39,14 +40,19 @@ export default function GlassDropdown({
   const active = normalized.find((o) => String(o.value) === String(value));
 
   return (
-    <div ref={wrapRef} className={`relative inline-block ${className}`}>
+    <div ref={wrapRef} className={`relative ${fullWidth ? 'block w-full' : 'inline-block'} ${className}`}>
       <button
         type="button"
         disabled={disabled}
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => !disabled && setOpen((v) => !v)}
-        className="inline-flex items-center justify-between gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-medium text-slate-700 shadow-xs transition-colors hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50"
+        style={fullWidth ? { transform: 'none' } : undefined}
+        className={
+          fullWidth
+            ? 'flex w-full items-center justify-between gap-2 rounded-xl border border-slate-300 bg-white px-3 py-2 text-left text-xs font-medium text-slate-900 shadow-xs transition-colors hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50'
+            : 'inline-flex items-center justify-between gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-medium text-slate-700 shadow-xs transition-colors hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50'
+        }
       >
         <span className="truncate">{active ? active.label : placeholder}</span>
         <ChevronDown
@@ -58,8 +64,8 @@ export default function GlassDropdown({
 
       <div
         role="listbox"
-        className={`absolute top-[calc(100%+8px)] z-40 max-h-64 min-w-[210px] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-1.5 shadow-[0_16px_40px_rgba(15,23,42,0.18)] transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
-          align === 'right' ? 'right-0' : 'left-0'
+        className={`absolute top-[calc(100%+6px)] z-50 max-h-60 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-1.5 shadow-[0_16px_40px_rgba(15,23,42,0.18)] transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
+          fullWidth ? 'left-0 right-0 min-w-full' : `min-w-[210px] ${align === 'right' ? 'right-0' : 'left-0'}`
         } ${
           open
             ? 'pointer-events-auto translate-y-0 opacity-100'
