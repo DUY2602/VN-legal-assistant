@@ -23,24 +23,11 @@
 | **Tài liệu Lỗi** | Thống kê và chẩn đoán tài liệu lỗi tải, thiếu tệp đính kèm, lỗi metadata hoặc chính sách chưa duyệt. | Chỉ Admin |
 | **Nhân sự** | Quản lý danh sách nhân sự, phân quyền **Admin / User (chỉ đọc)** và xem nhật ký thay đổi quyền. | Chỉ Admin |
 
-<details>
-<summary><strong>Xem thêm ảnh giao diện</strong></summary>
-
-<br />
-
-*Khu vực sẵn sàng bổ sung ảnh chụp màn hình cho các phân hệ phụ (Đồ thị quan hệ Neo4j, Soạn thảo & Xem trước CSNB, Modal Thông tin tài khoản) khi lưu thêm tệp ảnh vào `admin-dashboard/docs/`.*
-
-</details>
-
 ## Cài đặt
 
 **Yêu cầu môi trường:** Node.js `>= 18`, npm, Python `>= 3.10` (đã cài `requirements.txt` ở thư mục gốc) và tệp `.env` cấu hình kết nối Supabase / Neo4j.
 
-> [!IMPORTANT]
-> **Bảo mật cấu hình:** Tệp `.env` chỉ nằm ở phía máy chủ (`server-side`). Tuyệt đối không commit `.env` và không đưa `SUPABASE_*`, `NEO4J_*` hay `ADMIN_API_TOKEN` sang biến `VITE_*` ở frontend.
-
-> [!TIP]
-> Mở **2 cửa sổ terminal** song song tại thư mục gốc dự án (`VN-legal-assistant`) để chạy đồng thời **Backend (`:8000`)** và **Frontend (`:5173`)**.
+Mở **2 cửa sổ terminal** song song tại thư mục gốc dự án (`VN-legal-assistant`):
 
 **1. Khởi chạy Admin API (Backend)**
 
@@ -58,9 +45,6 @@ npm --prefix admin-dashboard run dev
 Truy cập giao diện tại **`http://localhost:5173/`**.
 
 ## Sử dụng
-
-> [!NOTE]
-> **Phân quyền RBAC:** Tài khoản **Admin** có toàn quyền xem, thêm, sửa, ẩn mềm, khôi phục, xem lịch sử phiên bản và quản lý Tài liệu Lỗi / Nhân sự. Tài khoản **User** hoạt động ở chế độ chỉ đọc (xem Tổng quan, Văn bản Pháp luật kèm đồ thị quan hệ và Chính sách Nội bộ).
 
 1. **Đăng nhập:** Dùng email và mật khẩu tài khoản nhân sự đã cấp.
 2. **Điều hướng & F5 an toàn:** Trạng thái tab được đồng bộ lên URL (`?tab=overview | laws | policies | errors | employees`), giúp nhấn `F5` vẫn giữ nguyên trang đang xem. Dùng nút **Làm mới** ở cuối sidebar để tải lại số liệu mới nhất, hoặc bấm thẻ tài khoản để xem **Thông tin tài khoản** / **Đăng xuất**.
