@@ -4,7 +4,7 @@ import { useLayoutEffect, useState } from 'react';
  * Measures the active button inside a relative segmented-tab container
  * and returns inline style for a smooth horizontal sliding pill indicator.
  */
-export function useSlidingPill(containerRef, activeKey) {
+export function useSlidingPill(containerRef, activeKey, layoutKey = '') {
   const [style, setStyle] = useState({ opacity: 0, width: 0, transform: 'translateX(0px)' });
 
   useLayoutEffect(() => {
@@ -20,7 +20,7 @@ export function useSlidingPill(containerRef, activeKey) {
       width: btn.offsetWidth,
       transform: `translateX(${btn.offsetLeft}px)`,
     });
-  }, [containerRef, activeKey]);
+  }, [containerRef, activeKey, layoutKey]);
 
   return style;
 }

@@ -45,7 +45,11 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
   const [fontSize, setFontSize] = useState('14px');
   const editorRef = useRef(null);
   const tabBarRef = useRef(null);
-  const pillStyle = useSlidingPill(tabBarRef, mode);
+  const pillStyle = useSlidingPill(
+    tabBarRef,
+    mode,
+    `${open}-${graphState.loading}-${graphState.hasRelations}-${readOnly}`
+  );
 
   const loadGraphMeta = (docId, isCancelled = () => false) => {
     setGraphState({ loading: true, error: null, hasRelations: null });
@@ -282,44 +286,13 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
           </div>
         </div>
 
-        {mode === 'view' && (
-          <div className="animate-tab-swap grid shrink-0 grid-cols-1 gap-2 sm:grid-cols-3">
-            {d.title && (
-              <div
-                onMouseMove={handleSpotlight}
-                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40 sm:col-span-3"
-              >
-                <p className="text-xs font-semibold text-slate-500">Tên văn bản</p>
-                <p className="mt-0.5 text-[15px] font-semibold leading-snug text-slate-900 sm:text-base">{d.title}</p>
-              </div>
-            )}
-            {d.type && (
-              <div
-                onMouseMove={handleSpotlight}
-                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40"
-              >
-                <p className="text-xs font-semibold text-slate-500">Loại văn bản</p>
-                <p className="mt-0.5 truncate text-[15px] font-semibold text-slate-900" title={d.type}>{d.type}</p>
-              </div>
-            )}
-            {d.status && (
-              <div
-                onMouseMove={handleSpotlight}
-                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40"
-              >
-                <p className="text-xs font-semibold text-slate-500">Tình trạng hiệu lực</p>
-                <p className="mt-0.5 truncate text-[15px] font-semibold text-slate-900" title={d.status}>{d.status}</p>
-              </div>
-            )}
-            {d.agency && (
-              <div
-                onMouseMove={handleSpotlight}
-                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40"
-              >
-                <p className="text-xs font-semibold text-slate-500">Cơ quan ban hành</p>
-                <p className="mt-0.5 truncate text-[15px] font-semibold text-slate-900" title={d.agency}>{d.agency}</p>
-              </div>
-            )}
+        {mode === 'view' && d.title && (
+          <div
+            onMouseMove={handleSpotlight}
+            className="animate-tab-swap spotlight-item shrink-0 rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40"
+          >
+            <p className="text-xs font-semibold text-slate-500">Tên văn bản</p>
+            <p className="mt-0.5 text-[15px] font-semibold leading-snug text-slate-900 sm:text-base">{d.title}</p>
           </div>
         )}
 
