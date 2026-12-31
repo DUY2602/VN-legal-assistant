@@ -1,31 +1,17 @@
-<div align="center">
-
 # VN Legal Assistant — Admin Dashboard
 
 **Giao diện quản trị kho tri thức Văn bản Pháp luật Việt Nam (VBPL) và Chính sách Nội bộ (CSNB)**
 
-<p>
-  <img src="https://img.shields.io/badge/React-19-0f172a?style=flat-square&logo=react&logoColor=38bdf8" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-6-1e293b?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-0f172a?style=flat-square&logo=tailwindcss&logoColor=2dd4bf" alt="Tailwind CSS 4" />
-  <img src="https://img.shields.io/badge/FastAPI-Backend-0d9488?style=flat-square&logo=fastapi&logoColor=ffffff" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Supabase-Postgres-1e3a8a?style=flat-square&logo=supabase&logoColor=34d399" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Neo4j-Graph-334155?style=flat-square&logo=neo4j&logoColor=38bdf8" alt="Neo4j" />
-</p>
+![React 19](https://img.shields.io/badge/React-19-0f172a?style=flat-square&logo=react&logoColor=38bdf8)
+![Vite 6](https://img.shields.io/badge/Vite-6-1e293b?style=flat-square&logo=vite&logoColor=a78bfa)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-0f172a?style=flat-square&logo=tailwindcss&logoColor=2dd4bf)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-0d9488?style=flat-square&logo=fastapi&logoColor=ffffff)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres-1e3a8a?style=flat-square&logo=supabase&logoColor=34d399)
+![Neo4j](https://img.shields.io/badge/Neo4j-Graph-334155?style=flat-square&logo=neo4j&logoColor=38bdf8)
 
-<p>
-  <a href="#tính-năng">Tính năng</a> ·
-  <a href="#cài-đặt">Cài đặt</a> ·
-  <a href="#sử-dụng">Sử dụng</a> ·
-  <a href="#cấu-trúc">Cấu trúc</a> ·
-  <a href="#kiểm-thử">Kiểm thử</a>
-</p>
+[Tính năng](#tính-năng) · [Cài đặt](#cài-đặt) · [Sử dụng](#sử-dụng) · [Cấu trúc](#cấu-trúc) · [Kiểm thử](#kiểm-thử)
 
-<br />
-
-<img src="./docs/dashboard-demo.jpg" alt="VN Legal Assistant Admin Dashboard" width="100%" />
-
-</div>
+![VN Legal Assistant Admin Dashboard](./docs/dashboard-demo.jpg)
 
 ## Tính năng
 
