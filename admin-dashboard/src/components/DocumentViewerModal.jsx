@@ -19,6 +19,7 @@ import {
 import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
 import { useSlidingPill } from './useSlidingPill';
+import { getLawStatusBadgeClass } from './navConfig';
 import { fetchDocument, fetchDocumentGraph, updateDocumentContent } from '../services/adminApi';
 
 function handleSpotlight(e) {
@@ -193,18 +194,25 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         {/* Body: flex-col with single scroll area inside */}
         <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-6 py-4">
         <div className="flex shrink-0 flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-2 text-sm">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
             {d.type && (
-              <span className="rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-xs font-medium text-slate-700">
-                {d.type}
+              <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700">
+                <span className="font-medium opacity-80">Thể loại:</span>
+                <span className="font-semibold text-slate-900">{d.type}</span>
               </span>
             )}
             {d.status && (
-              <span className="rounded-full border border-emerald-200 bg-emerald-50/90 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
-                {d.status}
+              <span className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 ${getLawStatusBadgeClass(d.status)}`}>
+                <span className="font-medium opacity-80">Hiệu lực:</span>
+                <span className="font-semibold">{d.status}</span>
               </span>
             )}
-            {d.agency && <span className="text-xs text-slate-600">· {d.agency}</span>}
+            {d.agency && (
+              <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700">
+                <span className="font-medium opacity-80">Cơ quan:</span>
+                <span className="font-semibold text-slate-900">{d.agency}</span>
+              </span>
+            )}
           </div>
 
           <div ref={tabBarRef} className="relative inline-flex items-center gap-1 rounded-xl border border-slate-200/70 bg-slate-100/80 p-1 text-sm">

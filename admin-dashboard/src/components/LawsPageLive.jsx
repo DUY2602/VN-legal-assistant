@@ -5,6 +5,7 @@ import RelationGraphPanel from './RelationGraphPanel';
 import DocumentFormModal from './DocumentFormModal';
 import DocumentViewerModal from './DocumentViewerModal';
 import { CardListSkeleton } from './Skeletons';
+import { getLawStatusBadgeClass } from './navConfig';
 import { fetchDocuments, createDocument, updateDocument, deleteDocument, restoreDocument } from '../services/adminApi';
 
 export default function LawsPageLive({
@@ -394,13 +395,7 @@ export default function LawsPageLive({
                         {doc.type}
                       </span>
                       <span
-                        className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${
-                          String(doc.status || '').toLowerCase().includes('còn hiệu lực')
-                            ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
-                            : String(doc.status || '').toLowerCase().includes('hết hiệu lực')
-                              ? 'border-rose-200 bg-rose-50 text-rose-700'
-                              : 'border-amber-200 bg-amber-50 text-amber-800'
-                        }`}
+                        className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${getLawStatusBadgeClass(doc.status)}`}
                       >
                         {doc.status}
                       </span>

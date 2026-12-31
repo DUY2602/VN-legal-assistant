@@ -62,6 +62,20 @@ export function isNavCollapsed(scrollY) {
   return Number(scrollY) > NAV_COLLAPSE_THRESHOLD;
 }
 
+export function getLawStatusBadgeClass(status) {
+  const s = String(status || '').toLowerCase();
+  if (s.includes('hết hiệu lực một phần')) {
+    return 'border-orange-200 bg-orange-50 text-orange-800';
+  }
+  if (s.includes('hết hiệu lực')) {
+    return 'border-rose-200 bg-rose-50 text-rose-700';
+  }
+  if (s.includes('còn hiệu lực')) {
+    return 'border-emerald-200 bg-emerald-50 text-emerald-700';
+  }
+  return 'border-amber-200 bg-amber-50 text-amber-800';
+}
+
 export const SHARED_DOC_STYLES = {
   navTrack: 'relative flex min-w-0 flex-nowrap items-center gap-0.5 overflow-x-auto no-scrollbar sm:gap-1',
   navItem:
