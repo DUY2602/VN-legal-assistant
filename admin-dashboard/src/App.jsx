@@ -175,26 +175,6 @@ export default function App() {
     return () => { active = false; };
   }, []);
 
-  if (authChecking) {
-    return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-600">
-        <Loader2 className="mr-2 h-4 w-4 animate-spin text-indigo-700" />
-        Đang kiểm tra phiên đăng nhập...
-      </div>
-    );
-  }
-
-  if (!currentUser) {
-    return (
-      <AuthModal
-        onAuthenticated={(u) => {
-          setCurrentUser(u);
-          loadLiveData(u);
-        }}
-      />
-    );
-  }
-
   const safeTab = !isAdmin && (activeTab === 'employees' || activeTab === 'errors') ? 'overview' : activeTab;
 
   useEffect(() => {
@@ -220,6 +200,26 @@ export default function App() {
       mainRef.current.scrollTop = 0;
     }
   }, [safeTab]);
+
+  if (authChecking) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-600">
+        <Loader2 className="mr-2 h-4 w-4 animate-spin text-indigo-700" />
+        Đang kiểm tra phiên đăng nhập...
+      </div>
+    );
+  }
+
+  if (!currentUser) {
+    return (
+      <AuthModal
+        onAuthenticated={(u) => {
+          setCurrentUser(u);
+          loadLiveData(u);
+        }}
+      />
+    );
+  }
 
   const meta = PAGE_META[safeTab];
   const searchCfg = getSearchConfigForTab(safeTab);
