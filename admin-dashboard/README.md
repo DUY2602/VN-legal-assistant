@@ -1,77 +1,106 @@
+<div align="center">
+
 # VN Legal Assistant — Admin Dashboard
 
-Giao diện quản trị kho tri thức pháp luật Việt Nam (**VBPL**) và **Chính sách Nội bộ (CSNB)** cho hệ thống trợ lý pháp lý **VN Legal Assistant**. Ứng dụng kết nối trực tiếp với Admin API (FastAPI + Supabase + Neo4j) để theo dõi tình trạng kho dữ liệu, tra cứu, chỉnh sửa, quản lý lịch sử phiên bản và phân quyền nhân sự.
+**Giao diện quản trị kho tri thức Văn bản Pháp luật Việt Nam (VBPL) và Chính sách Nội bộ (CSNB)**
 
-![VN Legal Assistant Admin Dashboard](./docs/dashboard-demo.jpg)
+<p>
+  <img src="https://img.shields.io/badge/React-19-0f172a?style=flat-square&logo=react&logoColor=38bdf8" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-6-1e293b?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite 6" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-0f172a?style=flat-square&logo=tailwindcss&logoColor=2dd4bf" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-0d9488?style=flat-square&logo=fastapi&logoColor=ffffff" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Supabase-Postgres-1e3a8a?style=flat-square&logo=supabase&logoColor=34d399" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Neo4j-Graph-334155?style=flat-square&logo=neo4j&logoColor=38bdf8" alt="Neo4j" />
+</p>
 
----
+<p>
+  <a href="#tính-năng">Tính năng</a> ·
+  <a href="#cài-đặt">Cài đặt</a> ·
+  <a href="#sử-dụng">Sử dụng</a> ·
+  <a href="#cấu-trúc">Cấu trúc</a> ·
+  <a href="#kiểm-thử">Kiểm thử</a>
+</p>
 
-## 1. Tính năng chính
+<br />
 
-- **Tổng quan (`Overview`)**:
-  - 4 thẻ KPI theo thời gian thực: tổng số Văn bản Pháp luật, số văn bản Còn hiệu lực, số văn bản Cần rà soát / lỗi, và Nhân sự hoạt động.
-  - Biểu đồ phân loại VBPL (Donut Chart / Chi tiết), thanh tiến độ tình trạng kho dữ liệu, biểu đồ theo dõi thời gian hết hiệu lực và nhật ký **Thông báo thay đổi gần đây** (bấm trực tiếp từng dòng để nhảy tới đúng văn bản và bản so sánh thay đổi).
-- **Văn bản Pháp luật (`Laws`)**:
-  - Tìm kiếm có/không dấu theo số hiệu hoặc từ khóa, lọc theo hiệu lực, loại văn bản, toggle lọc *Hiện văn bản đã ẩn* / *Chỉ hiện văn bản có quan hệ*.
-  - Xem toàn văn, xem **Đồ thị quan hệ văn bản (Neo4j)** (*Tham chiếu, Hướng dẫn, Sửa đổi, Thay thế*), thêm mới, chỉnh sửa nội dung, ẩn mềm và khôi phục.
-- **Chính sách Nội bộ (`Policies`)**:
-  - Tra cứu, lọc theo danh mục & trạng thái; xem chi tiết định dạng an toàn (HTML/Markdown đã lọc mã độc).
-  - Chỉnh sửa với khung **Xem trước trực tiếp** song song, tự động lưu **Lịch sử phiên bản** kèm so sánh khác biệt (diff) và khôi phục bản cũ thành phiên bản mới không mất lịch sử.
-  - Tự động làm mới bộ nhớ đệm (`kb_version`) để SlackBot nhận bản cập nhật mới nhất.
-- **Tài liệu Lỗi (`Error Docs` — chỉ Admin)**:
-  - Thống kê và chẩn đoán tài liệu lỗi tải, thiếu tệp đính kèm, lỗi metadata hoặc chính sách chưa duyệt.
-- **Nhân sự (`Employees` — chỉ Admin)**:
-  - Quản lý danh sách nhân sự, phân quyền **Admin / User (chỉ đọc)** và xem nhật ký thay đổi quyền.
+<img src="./docs/dashboard-demo.jpg" alt="VN Legal Assistant Admin Dashboard" width="100%" />
 
----
+</div>
 
-## 2. Yêu cầu môi trường
+## Tính năng
 
-- **Node.js** `>= 18` và **npm**
-- **Python** `>= 3.10` đã cài đầy đủ gói trong `requirements.txt` ở thư mục gốc dự án
-- Tệp `.env` ở thư mục gốc dự án đã cấu hình kết nối Supabase / Neo4j (không commit `.env`)
+| Trang | Tính năng nổi bật | Quyền truy cập |
+| :--- | :--- | :---: |
+| **Tổng quan** | 4 thẻ KPI trực tiếp, **Tình trạng kho dữ liệu**, biểu đồ **Phân loại Văn bản Pháp luật** (Donut / Chi tiết), biểu đồ **Theo Dõi Thời Gian Hết Hiệu Lực** và nhật ký **Thông báo thay đổi gần đây** (bấm trực tiếp từng dòng để nhảy tới bản so sánh thay đổi). | Admin & User |
+| **Văn bản Pháp luật** | Tìm kiếm có/không dấu, lọc hiệu lực & loại văn bản, toggle *Hiện văn bản đã ẩn* / *Chỉ hiện văn bản có quan hệ*, xem toàn văn, **Đồ thị quan hệ văn bản (Neo4j)** (*Tham chiếu, Hướng dẫn, Sửa đổi, Thay thế*), thêm/sửa/ẩn mềm/khôi phục. | Xem: Cả hai<br>Sửa: Admin |
+| **Chính sách Nội bộ** | Tra cứu & lọc theo danh mục/trạng thái, hiển thị nội dung an toàn (`sanitizePolicyHtml`), soạn thảo kèm **Xem trước trực tiếp**, **Lịch sử phiên bản** (diff & khôi phục không xóa lịch sử) và tự làm mới `kb_version` cho SlackBot. | Xem: Cả hai<br>Sửa: Admin |
+| **Tài liệu Lỗi** | Thống kê và chẩn đoán tài liệu lỗi tải, thiếu tệp đính kèm, lỗi metadata hoặc chính sách chưa duyệt. | Chỉ Admin |
+| **Nhân sự** | Quản lý danh sách nhân sự, phân quyền **Admin / User (chỉ đọc)** và xem nhật ký thay đổi quyền. | Chỉ Admin |
 
----
+<details>
+<summary><strong>Xem thêm ảnh giao diện</strong></summary>
 
-## 3. Hướng dẫn mở và chạy website
+<br />
 
-Mở **2 cửa sổ terminal** tại thư mục gốc dự án (`VN-legal-assistant`):
+*Khu vực sẵn sàng bổ sung ảnh chụp màn hình cho các phân hệ phụ (Đồ thị quan hệ Neo4j, Soạn thảo & Xem trước CSNB, Modal Thông tin tài khoản) khi lưu thêm tệp ảnh vào `admin-dashboard/docs/`.*
 
-### Bước 1 — Khởi chạy Admin API (Backend)
+</details>
+
+## Cài đặt
+
+**Yêu cầu môi trường:** Node.js `>= 18`, npm, Python `>= 3.10` (đã cài `requirements.txt` ở thư mục gốc) và tệp `.env` cấu hình kết nối Supabase / Neo4j.
+
+> [!IMPORTANT]
+> **Bảo mật cấu hình:** Tệp `.env` chỉ nằm ở phía máy chủ (`server-side`). Tuyệt đối không commit `.env` và không đưa `SUPABASE_*`, `NEO4J_*` hay `ADMIN_API_TOKEN` sang biến `VITE_*` ở frontend.
+
+> [!TIP]
+> Mở **2 cửa sổ terminal** song song tại thư mục gốc dự án (`VN-legal-assistant`) để chạy đồng thời **Backend (`:8000`)** và **Frontend (`:5173`)**.
+
+**1. Khởi chạy Admin API (Backend)**
 
 ```bash
 python -m uvicorn src.admin_api.app:app --host 127.0.0.1 --port 8000
 ```
 
-API sẵn sàng tại `http://127.0.0.1:8000`.
-
-### Bước 2 — Cài đặt & khởi chạy Admin Dashboard (Frontend)
+**2. Cài đặt & khởi chạy Admin Dashboard (Frontend)**
 
 ```bash
 npm --prefix admin-dashboard install
 npm --prefix admin-dashboard run dev
 ```
 
-Mở trình duyệt tại **`http://localhost:5173/`**.
+Truy cập giao diện tại **`http://localhost:5173/`**.
 
----
+## Sử dụng
 
-## 4. Hướng dẫn sử dụng nhanh
+> [!NOTE]
+> **Phân quyền RBAC:** Tài khoản **Admin** có toàn quyền xem, thêm, sửa, ẩn mềm, khôi phục, xem lịch sử phiên bản và quản lý Tài liệu Lỗi / Nhân sự. Tài khoản **User** hoạt động ở chế độ chỉ đọc (xem Tổng quan, Văn bản Pháp luật kèm đồ thị quan hệ và Chính sách Nội bộ).
 
-1. **Đăng nhập**: Dùng tài khoản nhân sự đã được cấp (email + mật khẩu). Hệ thống tự phân quyền giao diện theo vai trò:
-   - **Admin**: Toàn quyền xem, thêm, sửa, ẩn mềm, khôi phục, xem lịch sử phiên bản, quản lý Tài liệu Lỗi và Nhân sự.
-   - **User**: Chế độ chỉ đọc — xem Tổng quan, Văn bản Pháp luật (kèm đồ thị quan hệ) và Chính sách Nội bộ.
-2. **Điều hướng**:
-   - Dùng thanh sidebar bên trái để chuyển nhanh giữa các mục; trạng thái tab hiện tại được lưu trên URL (`?tab=...`) nên khi nhấn `F5` vẫn giữ đúng trang đang xem.
-   - Nhấn nút **Làm mới** ở cuối sidebar để đồng bộ lại số liệu mới nhất từ máy chủ.
-   - Bấm vào thẻ tài khoản ở góc dưới trái để xem **Thông tin tài khoản** (*Hồ sơ, Quyền hạn, Phiên làm việc*) hoặc **Đăng xuất**.
-3. **Chỉnh sửa & theo dõi thay đổi**:
-   - Trong modal chi tiết **Chính sách Nội bộ**, mở tab **Chỉnh sửa** để soạn nội dung kèm xem trước trực tiếp (bấm *Điều chỉnh thông tin văn bản* nếu cần đổi tên, danh mục, phạm vi, trạng thái).
-   - Mọi chỉnh sửa đều tạo phiên bản mới trong tab **Lịch sử phiên bản** và xuất hiện trên mục **Thông báo thay đổi gần đây** ở trang Tổng quan.
+1. **Đăng nhập:** Dùng email và mật khẩu tài khoản nhân sự đã cấp.
+2. **Điều hướng & F5 an toàn:** Trạng thái tab được đồng bộ lên URL (`?tab=overview | laws | policies | errors | employees`), giúp nhấn `F5` vẫn giữ nguyên trang đang xem. Dùng nút **Làm mới** ở cuối sidebar để tải lại số liệu mới nhất, hoặc bấm thẻ tài khoản để xem **Thông tin tài khoản** / **Đăng xuất**.
+3. **Chỉnh sửa & theo dõi thay đổi:** Trong modal chi tiết **Chính sách Nội bộ**, chuyển sang tab **Chỉnh sửa** để soạn nội dung kèm xem trước trực tiếp (mở *Điều chỉnh thông tin văn bản* khi cần đổi metadata). Mọi lần lưu đều tạo phiên bản mới trong **Lịch sử phiên bản** và cập nhật lên **Thông báo thay đổi gần đây**.
 
----
+## Cấu trúc
 
-## 5. Kiểm thử & build production
+```text
+admin-dashboard/
+├── docs/                  # Ảnh demo giao diện (dashboard-demo.jpg)
+├── src/
+│   ├── App.jsx            # Khung điều hướng, đồng bộ ?tab= & phân quyền RBAC
+│   ├── index.css          # Token màu, nền aurora canvas & hiệu ứng CSS nhẹ
+│   ├── components/        # OverviewPage, LawsPageLive, PoliciesPage, ErrorDocsPage, EmployeesPage, Modals...
+│   ├── services/          # adminApi.js kết nối tới FastAPI Admin API
+│   └── utils/             # safePolicyHtml.js, policyDiff.js và unit tests
+└── package.json
+
+src/admin_api/
+├── app.py                 # FastAPI endpoints (overview, documents, policies, recent-changes...)
+├── auth.py / auth_routes.py # Xác thực phiên & phân quyền Admin / User
+├── store.py               # Truy vấn Supabase / Neo4j & lịch sử phiên bản
+└── reindex_worker.py      # Làm mới chỉ mục & kb_version
+```
+
+## Kiểm thử
 
 ```bash
 # Chạy unit test giao diện
