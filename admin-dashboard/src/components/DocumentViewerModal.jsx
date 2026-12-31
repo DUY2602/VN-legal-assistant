@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   Loader2,
   AlertCircle,
@@ -13,12 +14,21 @@ import {
   Pencil,
   Eye,
   GitFork,
+  X,
 } from 'lucide-react';
-import Modal from './Modal';
 import RelationGraphPanel from './RelationGraphPanel';
 import { TextSkeleton } from './Skeletons';
 import { useSlidingPill } from './useSlidingPill';
 import { fetchDocument, fetchDocumentGraph, updateDocumentContent } from '../services/adminApi';
+
+function handleSpotlight(e) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+  e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`);
+}
+
+const HEADER_AURORA_BG =
+  'radial-gradient(ellipse 65% 130% at 8% 0%, rgba(56,189,248,0.22) 0%, transparent 65%), radial-gradient(ellipse 55% 120% at 55% 0%, rgba(216,180,254,0.18) 0%, transparent 65%), radial-gradient(ellipse 60% 130% at 94% 0%, rgba(110,231,183,0.20) 0%, transparent 65%)';
 
 export default function DocumentViewerModal({ open, doc, readOnly = false, onClose, onNotify, onSelectDoc }) {
   const [detail, setDetail] = useState(null);
@@ -137,33 +147,70 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
 
   const d = { ...(doc || {}), ...(detail || {}) };
 
-  return (
-    <Modal
-      open={open}
-      onClose={handleClose}
-      title={d.docNo ? `Toàn văn: ${d.docNo}` : 'Xem toàn văn văn bản'}
-      maxWidth="max-w-5xl"
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') handleClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [open, dirty]);
+
+  if (!open) return null;
+
+  const modalTitle = d.docNo ? `Toàn văn: ${d.docNo}` : 'Xem toàn văn văn bản';
+
+  return createPortal(
+    <div
+      className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm sm:p-6"
+      onClick={handleClose}
     >
-      <div className="flex h-[78vh] flex-col space-y-3 overflow-hidden">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={modalTitle}
+        onClick={(e) => e.stopPropagation()}
+        className="animate-modal-pop flex max-h-[90vh] h-[86vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-white/90 bg-white/88 text-slate-900 shadow-2xl ring-1 ring-slate-200/70 backdrop-blur-xl"
+      >
+        {/* Header with subtle top aurora wash */}
+        <div
+          style={{ backgroundImage: HEADER_AURORA_BG }}
+          className="flex shrink-0 items-center justify-between border-b border-slate-200/80 px-6 py-4"
+        >
+          <h3 className="truncate pr-4 text-base font-bold tracking-tight text-slate-900">
+            {modalTitle}
+          </h3>
+          <button
+            type="button"
+            onClick={handleClose}
+            className="rounded-lg p-1.5 text-slate-500 hover:bg-white/75 hover:text-slate-900"
+            aria-label="Đóng"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+
+        {/* Body: flex-col with single scroll area inside */}
+        <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-6 py-4">
         <div className="flex shrink-0 flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2 text-sm">
             {d.type && (
-              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-medium text-slate-700">
+              <span className="rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-xs font-medium text-slate-700">
                 {d.type}
               </span>
             )}
             {d.status && (
-              <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-medium text-emerald-700">
+              <span className="rounded-full border border-emerald-200 bg-emerald-50/90 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
                 {d.status}
               </span>
             )}
-            {d.agency && <span className="text-slate-500">· {d.agency}</span>}
+            {d.agency && <span className="text-xs text-slate-600">· {d.agency}</span>}
           </div>
 
-          <div ref={tabBarRef} className="relative inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
+          <div ref={tabBarRef} className="relative inline-flex items-center gap-1 rounded-xl border border-slate-200/70 bg-slate-100/80 p-1 text-sm">
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-md bg-white shadow-xs transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
+              className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-lg border border-teal-500/45 bg-white shadow-sm transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
               style={pillStyle}
             />
             <button
@@ -174,11 +221,11 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 setDirty(false);
                 setMode('view');
               }}
-              className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                mode === 'view' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
+              className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none ${
+                mode === 'view' ? 'font-semibold text-slate-900' : 'font-medium text-slate-600 hover:text-slate-900'
               }`}
             >
-              <Eye className="h-3.5 w-3.5" />
+              <Eye className={`h-3.5 w-3.5 ${mode === 'view' ? 'text-teal-600' : 'text-slate-500'}`} />
               Xem
             </button>
             {graphState.loading ? (
@@ -187,7 +234,7 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               <button
                 type="button"
                 onClick={() => doc?.id && loadGraphMeta(doc.id)}
-                className="relative z-10 rounded-md px-2 py-1 text-[11px] font-medium text-rose-700 hover:bg-rose-50"
+                className="relative z-10 rounded-lg px-2 py-1 text-[11px] font-medium text-rose-700 hover:bg-rose-50"
               >
                 Thử lại quan hệ
               </button>
@@ -200,11 +247,11 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                   setDirty(false);
                   setMode('graph');
                 }}
-                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                  mode === 'graph' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
+                className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none ${
+                  mode === 'graph' ? 'font-semibold text-slate-900' : 'font-medium text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <GitFork className="h-3.5 w-3.5" />
+                <GitFork className={`h-3.5 w-3.5 ${mode === 'graph' ? 'text-teal-600' : 'text-slate-500'}`} />
                 Xem quan hệ
               </button>
             ) : (
@@ -216,11 +263,11 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
                 data-tab-key="edit"
                 onClick={() => setMode('edit')}
                 disabled={loading || Boolean(error)}
-                className={`relative z-10 inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none disabled:opacity-40 ${
-                  mode === 'edit' ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'
+                className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none disabled:opacity-40 ${
+                  mode === 'edit' ? 'font-semibold text-slate-900' : 'font-medium text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <Pencil className="h-3.5 w-3.5" />
+                <Pencil className={`h-3.5 w-3.5 ${mode === 'edit' ? 'text-teal-600' : 'text-slate-500'}`} />
                 Chỉnh sửa
               </button>
             )}
@@ -230,25 +277,37 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         {mode === 'view' && (
           <div className="animate-tab-swap grid shrink-0 grid-cols-1 gap-2 sm:grid-cols-3">
             {d.title && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-1.5 sm:col-span-3">
+              <div
+                onMouseMove={handleSpotlight}
+                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2 hover:border-teal-400/40 sm:col-span-3"
+              >
                 <p className="text-[11px] font-bold text-slate-700">Tên văn bản</p>
                 <p className="mt-0.5 text-sm font-semibold leading-snug text-slate-900">{d.title}</p>
               </div>
             )}
             {d.type && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+              <div
+                onMouseMove={handleSpotlight}
+                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3 py-2 hover:border-teal-400/40"
+              >
                 <p className="text-[11px] font-bold text-slate-700">Loại văn bản</p>
                 <p className="mt-0.5 truncate text-xs text-slate-800" title={d.type}>{d.type}</p>
               </div>
             )}
             {d.status && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+              <div
+                onMouseMove={handleSpotlight}
+                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3 py-2 hover:border-teal-400/40"
+              >
                 <p className="text-[11px] font-bold text-slate-700">Tình trạng hiệu lực</p>
                 <p className="mt-0.5 truncate text-xs font-medium text-slate-800" title={d.status}>{d.status}</p>
               </div>
             )}
             {d.agency && (
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
+              <div
+                onMouseMove={handleSpotlight}
+                className="spotlight-item rounded-xl border border-slate-200/70 bg-white/70 px-3 py-2 hover:border-teal-400/40"
+              >
                 <p className="text-[11px] font-bold text-slate-700">Cơ quan ban hành</p>
                 <p className="mt-0.5 truncate text-xs text-slate-800" title={d.agency}>{d.agency}</p>
               </div>
@@ -257,17 +316,17 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
         )}
 
         {mode === 'edit' && (
-          <div className="animate-tab-swap flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1.5">
-            <button type="button" onClick={() => execCmd('bold')} title="In đậm" className="rounded p-1.5 hover:bg-white">
+          <div className="animate-tab-swap flex shrink-0 flex-wrap items-center gap-1 rounded-xl border border-slate-200/70 bg-white/75 p-1.5">
+            <button type="button" onClick={() => execCmd('bold')} title="In đậm" className="rounded p-1.5 hover:bg-slate-100">
               <Bold className="h-3.5 w-3.5" />
             </button>
-            <button type="button" onClick={() => execCmd('italic')} title="In nghiêng" className="rounded p-1.5 hover:bg-white">
+            <button type="button" onClick={() => execCmd('italic')} title="In nghiêng" className="rounded p-1.5 hover:bg-slate-100">
               <Italic className="h-3.5 w-3.5" />
             </button>
-            <button type="button" onClick={() => execCmd('underline')} title="Gạch chân" className="rounded p-1.5 hover:bg-white">
+            <button type="button" onClick={() => execCmd('underline')} title="Gạch chân" className="rounded p-1.5 hover:bg-slate-100">
               <Underline className="h-3.5 w-3.5" />
             </button>
-            <button type="button" onClick={() => execCmd('insertUnorderedList')} title="Danh sách" className="rounded p-1.5 hover:bg-white">
+            <button type="button" onClick={() => execCmd('insertUnorderedList')} title="Danh sách" className="rounded p-1.5 hover:bg-slate-100">
               <List className="h-3.5 w-3.5" />
             </button>
             <select
@@ -285,16 +344,16 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               <option value="18px">18px</option>
               <option value="20px">20px</option>
             </select>
-            <button type="button" onClick={() => execCmd('undo')} title="Hoàn tác" className="rounded p-1.5 hover:bg-white">
+            <button type="button" onClick={() => execCmd('undo')} title="Hoàn tác" className="rounded p-1.5 hover:bg-slate-100">
               <Undo2 className="h-3.5 w-3.5" />
             </button>
-            <button type="button" onClick={() => execCmd('redo')} title="Làm lại" className="rounded p-1.5 hover:bg-white">
+            <button type="button" onClick={() => execCmd('redo')} title="Làm lại" className="rounded p-1.5 hover:bg-slate-100">
               <Redo2 className="h-3.5 w-3.5" />
             </button>
           </div>
         )}
 
-        <div className="min-h-[44vh] flex-1 max-h-[58vh] overflow-y-auto overscroll-contain rounded-lg border border-slate-200 bg-slate-50 p-4">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-xl border border-slate-200/70 bg-white/85 px-6 py-5">
           {loading && <TextSkeleton lines={10} />}
 
           {!loading && error && (
@@ -349,32 +408,34 @@ export default function DocumentViewerModal({ open, doc, readOnly = false, onClo
               suppressContentEditableWarning
               onInput={() => setDirty(true)}
               style={{ fontSize }}
-              className="min-h-[260px] rounded bg-white p-3 text-[13.5px] leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-400"
+              className="min-h-[260px] rounded-lg bg-white p-3 text-[13.5px] leading-relaxed text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500/40"
             />
           )}
         </div>
 
         {mode === 'edit' && (
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex shrink-0 flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <input
               type="text"
               value={summary}
               onChange={(e) => setSummary(e.target.value)}
               placeholder="Tóm tắt thay đổi (lưu kèm phiên bản mới)..."
-              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-500 focus:outline-none"
+              className="flex-1 rounded-xl border border-slate-200 bg-white/90 px-3 py-2 text-xs focus:border-teal-500 focus:outline-none"
             />
             <button
               type="button"
               disabled={saving}
               onClick={handleSave}
-              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
             >
               {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Save className="h-3.5 w-3.5" />}
               Lưu phiên bản mới
             </button>
           </div>
         )}
+        </div>
       </div>
-    </Modal>
+    </div>,
+    document.body
   );
 }

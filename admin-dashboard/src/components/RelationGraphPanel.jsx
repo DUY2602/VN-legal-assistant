@@ -202,7 +202,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                       <path
                         d={`M 92 ${rootY} C 145 ${rootY}, 145 ${br.y}, 196 ${br.y}`}
                         fill="none"
-                        stroke={brActive ? '#312e81' : '#6366f1'}
+                        stroke={brActive ? '#0f172a' : '#0d9488'}
                         strokeWidth={brActive ? 2.6 : 1.6}
                         className="transition-all duration-200 motion-reduce:transition-none"
                       />
@@ -220,7 +220,7 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                             <path
                               d={`M 268 ${br.y} C 304 ${br.y}, 304 ${lf.y}, 334 ${lf.y}`}
                               fill="none"
-                              stroke={lfActive ? '#312e81' : '#94a3b8'}
+                              stroke={lfActive ? '#0f172a' : '#94a3b8'}
                               strokeWidth={lfActive ? 2.4 : 1.3}
                               className="transition-all duration-200 motion-reduce:transition-none"
                             />
@@ -249,15 +249,15 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                                 width="118"
                                 height="22"
                                 rx="11"
-                                fill={lfActive ? '#4f46e5' : '#ffffff'}
-                                stroke={lfActive ? '#312e81' : '#6366f1'}
+                                fill={lfActive ? '#0d9488' : '#ffffff'}
+                                stroke={lfActive ? '#0f172a' : '#0d9488'}
                                 strokeWidth={lfActive ? 1.8 : 1.2}
                               />
                               <text
                                 x="393"
                                 y={lf.y + 3.5}
                                 textAnchor="middle"
-                                fill={lfActive ? '#ffffff' : '#1e1b4b'}
+                                fill={lfActive ? '#ffffff' : '#0f172a'}
                                 fontSize="8"
                                 fontWeight="600"
                               >
@@ -281,18 +281,18 @@ export default function RelationGraphPanel({ selectedDoc, hoveredId, onSelectDoc
                           width="72"
                           height="22"
                           rx="11"
-                          fill={brActive ? '#4f46e5' : '#eef2ff'}
-                          stroke={brActive ? '#312e81' : '#6366f1'}
+                          fill={brActive ? '#1e3a8a' : '#f0fdfa'}
+                          stroke={brActive ? '#0f172a' : '#0d9488'}
                           strokeWidth={brActive ? 1.8 : 1.2}
                         />
-                        <text x="232" y={br.y + 3.5} textAnchor="middle" fill={brActive ? '#ffffff' : '#312e81'} fontSize="8" fontWeight="700">
+                        <text x="232" y={br.y + 3.5} textAnchor="middle" fill={brActive ? '#ffffff' : '#0f172a'} fontSize="8" fontWeight="700">
                           {br.label}
                         </text>
                       </g>
                     </g>
                     );
                   })}
-                  <rect x="8" y={rootY - 14} width="84" height="28" rx="14" fill="#312e81">
+                  <rect x="8" y={rootY - 14} width="84" height="28" rx="14" fill="#0f172a">
                     <title>{selectedDoc.docNo}{selectedDoc.title ? ` — ${selectedDoc.title}` : ''}</title>
                   </rect>
                   <text x="50" y={rootY + 3.5} textAnchor="middle" fill="#ffffff" fontSize="8" fontWeight="700">
