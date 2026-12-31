@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
-import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react';
+import { createPortal } from 'react-dom';
+import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import Modal from './Modal';
 import GlassDropdown from './GlassDropdown';
 import {
@@ -21,6 +22,15 @@ const POLICY_STATUS_STYLE = {
   'Pending Review': 'bg-amber-50 text-amber-700 border-amber-200',
   Draft: 'bg-slate-100 text-slate-700 border-slate-200',
 };
+
+function handleSpotlight(e) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+  e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`);
+}
+
+const HEADER_AURORA_BG =
+  'radial-gradient(ellipse 65% 130% at 8% 0%, rgba(56,189,248,0.22) 0%, transparent 65%), radial-gradient(ellipse 55% 120% at 55% 0%, rgba(216,180,254,0.18) 0%, transparent 65%), radial-gradient(ellipse 60% 130% at 94% 0%, rgba(110,231,183,0.20) 0%, transparent 65%)';
 
 const EMPTY_FORM = {
   code: '',
@@ -64,7 +74,20 @@ export default function PoliciesPage({
   const [anchorId, setAnchorId] = useState(null);
   const cardRefs = useRef(new Map());
   const detailTabBarRef = useRef(null);
-  const detailPillStyle = useSlidingPill(detailTabBarRef, detailTab);
+  const detailPillStyle = useSlidingPill(
+    detailTabBarRef,
+    detailTab,
+    `${modalMode === 'view'}-${Boolean(selected)}-${readOnly}`
+  );
+
+  useEffect(() => {
+    if (modalMode !== 'view' || !selected || confirmRestoreVer) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') closeModal();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [modalMode, selected, confirmRestoreVer]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -655,124 +678,147 @@ export default function PoliciesPage({
         </form>
       </Modal>
 
-      {/* View Detail Modal */}
-      <Modal
-        open={modalMode === 'view' && !!selected}
-        title={selected ? `Thông tin chi tiết văn bản: (${selected.code})` : ''}
-        onClose={closeModal}
-        maxWidth="max-w-5xl"
-      >
-        {selected && (
-          <div className="flex h-[78vh] flex-col space-y-3 overflow-hidden text-sm">
-            {/* Synchronized status / category + action bar */}
-            <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
-              <div className="flex flex-wrap items-center gap-1.5 text-sm">
-                <span
-                  className={`rounded-full border px-2.5 py-0.5 text-sm font-medium ${
-                    POLICY_STATUS_STYLE[selected.status] || POLICY_STATUS_STYLE.Draft
-                  }`}
-                >
-                  {selected.status}
-                </span>
-                <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-sm font-medium text-slate-600">
-                  {selected.category}
-                </span>
-                <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-sm font-medium text-slate-500 tabular-nums">
-                  v{selected.version}
-                </span>
-              </div>
-              <div ref={detailTabBarRef} className="relative inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-md bg-white shadow-xs transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
-                  style={detailPillStyle}
-                />
-                <button
-                  type="button"
-                  data-tab-key="view"
-                  onClick={() => {
-                    setDetailTab('view');
-                    setShowHistory(false);
-                  }}
-                  className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                    detailTab === 'view'
-                      ? 'text-slate-900'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  <Eye className="h-4 w-4" />
-                  Xem
-                </button>
-                {!readOnly && (
-                  <>
-                    <button
-                      type="button"
-                      data-tab-key="history"
-                      onClick={handleToggleHistory}
-                      className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                        detailTab === 'history'
-                          ? 'text-slate-900'
-                          : 'text-slate-600 hover:text-slate-900'
-                      }`}
-                    >
-                      <History className="h-4 w-4" />
-                      Lịch sử phiên bản
-                    </button>
-                    <button
-                      type="button"
-                      data-tab-key="edit"
-                      onClick={() => {
-                        setForm({
-                          ...EMPTY_FORM,
-                          ...selected,
-                          content_text: selected.contentText ?? selected.content_text ?? selected.content ?? '',
-                        });
-                        setDetailTab('edit');
-                        setShowHistory(false);
-                        loadPolicyDetail(selected, true);
-                      }}
-                      className={`relative z-10 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors duration-150 motion-reduce:transition-none ${
-                        detailTab === 'edit'
-                          ? 'text-slate-900'
-                          : 'text-slate-600 hover:text-slate-900'
-                      }`}
-                    >
-                      <Pencil className="h-4 w-4" />
-                      Chỉnh sửa
-                    </button>
-                  </>
-                )}
-              </div>
+      {/* View Detail Modal — Light Liquid Glass + Aurora (synced with DocumentViewerModal) */}
+      {modalMode === 'view' && selected && createPortal(
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm sm:p-6"
+          onClick={closeModal}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={`Thông tin chi tiết văn bản: (${selected.code})`}
+            onClick={(e) => e.stopPropagation()}
+            className="animate-modal-pop flex h-[86vh] max-h-[90vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-white/90 bg-white/88 text-slate-900 shadow-2xl ring-1 ring-slate-200/70 backdrop-blur-xl"
+          >
+            {/* Header with subtle top aurora wash */}
+            <div
+              style={{ backgroundImage: HEADER_AURORA_BG }}
+              className="flex shrink-0 items-center justify-between border-b border-slate-200/80 px-6 py-4"
+            >
+              <h3 className="truncate pr-4 text-base font-bold tracking-tight text-slate-900">
+                Thông tin chi tiết văn bản: ({selected.code})
+              </h3>
+              <button
+                type="button"
+                onClick={closeModal}
+                className="rounded-lg p-1.5 text-slate-500 hover:bg-white/75 hover:text-slate-900"
+                aria-label="Đóng"
+              >
+                <X className="h-4 w-4" />
+              </button>
             </div>
 
-            {detailTab === 'view' && (
-            <div className="animate-tab-swap grid shrink-0 grid-cols-2 gap-2 sm:grid-cols-5">
-              <div className="col-span-2 rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-1.5 sm:col-span-5">
-                <p className="text-[11px] font-bold text-slate-700">Tên chính sách</p>
-                <p className="mt-0.5 text-sm font-semibold text-slate-900">{selected.title}</p>
+            {/* Body: flex-col with single scroll area inside */}
+            <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-6 py-4 text-sm">
+              {/* 5 labeled metadata chips + sliding pill tab bar */}
+              <div className="flex shrink-0 flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 ${
+                      POLICY_STATUS_STYLE[selected.status] || POLICY_STATUS_STYLE.Draft
+                    }`}
+                  >
+                    <span className="font-medium opacity-80">Trạng thái:</span>
+                    <span className="font-semibold">{selected.status}</span>
+                  </span>
+                  {selected.category && (
+                    <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700">
+                      <span className="font-medium opacity-80">Danh mục:</span>
+                      <span className="font-semibold text-slate-900">{selected.category}</span>
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700 tabular-nums">
+                    <span className="font-medium opacity-80">Phiên bản:</span>
+                    <span className="font-semibold text-slate-900">v{selected.version}</span>
+                  </span>
+                  {selected.effectiveDate && (
+                    <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700 tabular-nums">
+                      <span className="font-medium opacity-80">Hiệu lực:</span>
+                      <span className="font-semibold text-slate-900">{selected.effectiveDate}</span>
+                    </span>
+                  )}
+                  {selected.jurisdiction && (
+                    <span className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-0.5 text-slate-700">
+                      <span className="font-medium opacity-80">Phạm vi:</span>
+                      <span className="font-semibold text-slate-900">{selected.jurisdiction}</span>
+                    </span>
+                  )}
+                </div>
+
+                <div ref={detailTabBarRef} className="relative inline-flex items-center gap-1 rounded-xl border border-slate-200/70 bg-slate-100/80 p-1 text-sm">
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute top-1 bottom-1 left-0 rounded-lg border border-teal-500/45 bg-white shadow-sm transition-[transform,width] duration-200 ease-out motion-reduce:transition-none"
+                    style={detailPillStyle}
+                  />
+                  <button
+                    type="button"
+                    data-tab-key="view"
+                    onClick={() => {
+                      setDetailTab('view');
+                      setShowHistory(false);
+                    }}
+                    className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none ${
+                      detailTab === 'view'
+                        ? 'font-semibold text-slate-900'
+                        : 'font-medium text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    <Eye className={`h-3.5 w-3.5 ${detailTab === 'view' ? 'text-teal-600' : 'text-slate-500'}`} />
+                    Xem
+                  </button>
+                  {!readOnly && (
+                    <>
+                      <button
+                        type="button"
+                        data-tab-key="history"
+                        onClick={handleToggleHistory}
+                        className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none ${
+                          detailTab === 'history'
+                            ? 'font-semibold text-slate-900'
+                            : 'font-medium text-slate-600 hover:text-slate-900'
+                        }`}
+                      >
+                        <History className={`h-3.5 w-3.5 ${detailTab === 'history' ? 'text-teal-600' : 'text-slate-500'}`} />
+                        Lịch sử phiên bản
+                      </button>
+                      <button
+                        type="button"
+                        data-tab-key="edit"
+                        onClick={() => {
+                          setForm({
+                            ...EMPTY_FORM,
+                            ...selected,
+                            content_text: selected.contentText ?? selected.content_text ?? selected.content ?? '',
+                          });
+                          setDetailTab('edit');
+                          setShowHistory(false);
+                          loadPolicyDetail(selected, true);
+                        }}
+                        className={`relative z-10 inline-flex items-center gap-1.5 rounded-lg px-3 py-1 transition-colors duration-150 motion-reduce:transition-none ${
+                          detailTab === 'edit'
+                            ? 'font-semibold text-slate-900'
+                            : 'font-medium text-slate-600 hover:text-slate-900'
+                        }`}
+                      >
+                        <Pencil className={`h-3.5 w-3.5 ${detailTab === 'edit' ? 'text-teal-600' : 'text-slate-500'}`} />
+                        Chỉnh sửa
+                      </button>
+                    </>
+                  )}
+                </div>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
-                <p className="text-[11px] font-bold text-slate-700">Danh mục</p>
-                <p className="mt-0.5 truncate text-xs text-slate-800" title={selected.category}>{selected.category}</p>
-              </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
-                <p className="text-[11px] font-bold text-slate-700">Phiên bản</p>
-                <p className="mt-0.5 text-xs font-semibold text-slate-800 tabular-nums">v{selected.version}</p>
-              </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
-                <p className="text-[11px] font-bold text-slate-700">Ngày hiệu lực</p>
-                <p className="mt-0.5 text-xs text-slate-800 tabular-nums">{selected.effectiveDate}</p>
-              </div>
-              <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5">
-                <p className="text-[11px] font-bold text-slate-700">Trạng thái</p>
-                <p className="mt-0.5 text-xs font-medium text-slate-800">{selected.status}</p>
-              </div>
-              <div className="col-span-2 rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1.5 sm:col-span-1">
-                <p className="text-[11px] font-bold text-slate-700">Phạm vi áp dụng</p>
-                <p className="mt-0.5 truncate text-xs text-slate-800" title={selected.jurisdiction}>{selected.jurisdiction}</p>
-              </div>
-            </div>
-            )}
+
+              {detailTab === 'view' && selected.title && (
+                <div
+                  onMouseMove={handleSpotlight}
+                  className="animate-tab-swap spotlight-item shrink-0 rounded-xl border border-slate-200/70 bg-white/70 px-3.5 py-2.5 hover:border-teal-400/40"
+                >
+                  <p className="text-xs font-semibold text-slate-500">Tên chính sách</p>
+                  <p className="mt-0.5 text-[15px] font-semibold leading-snug text-slate-900 sm:text-base">{selected.title}</p>
+                </div>
+              )}
 
             {detailTab === 'edit' && !readOnly && (
               <form onSubmit={handleSubmit} className="animate-tab-swap space-y-3">
@@ -862,8 +908,7 @@ export default function PoliciesPage({
                 </div>
               </form>
             )}
-            <div className="border-t border-slate-100 pt-2.5">
-              <p className="mb-1.5 text-xs font-bold text-slate-800">Nội dung chính sách</p>
+            <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
               {!readOnly && showHistory && (
                 <div className="animate-tab-swap mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
                   {versionsLoading ? (
@@ -1021,23 +1066,25 @@ export default function PoliciesPage({
                 const safeHtml = sanitizePolicyHtml(raw);
                 return safeHtml ? (
                   <div
-                    className="min-h-[42vh] max-h-[58vh] overflow-y-auto space-y-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
+                    className="min-h-0 flex-1 overflow-y-auto overscroll-contain space-y-2.5 rounded-xl border border-slate-200/70 bg-white/85 px-6 py-5 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
                     dangerouslySetInnerHTML={{ __html: safeHtml }}
                   />
                 ) : (
-                  <div className="min-h-[42vh] max-h-[58vh] overflow-y-auto whitespace-pre-wrap break-words rounded-lg border border-slate-200 bg-slate-50 p-4 text-[13.5px] leading-relaxed text-slate-800">
+                  <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain whitespace-pre-wrap break-words rounded-xl border border-slate-200/70 bg-white/85 px-6 py-5 text-[13.5px] leading-relaxed text-slate-800">
                     {raw}
                   </div>
                 );
               })() : (
-                <div className="rounded-lg border border-dashed border-slate-200 bg-slate-50 px-3 py-4 text-center text-xs text-slate-500">
+                <div className="rounded-xl border border-dashed border-slate-200 bg-white/75 px-3 py-4 text-center text-xs text-slate-500">
                   Chưa có nội dung chi tiết.
                 </div>
               )}
             </div>
+            </div>
           </div>
-        )}
-      </Modal>
+        </div>,
+        document.body
+      )}
 
       {/* In-page Restore Confirmation Modal */}
       <Modal
