@@ -873,8 +873,7 @@ export default function PoliciesPage({
                     type="button"
                     onClick={() => setEditMetaOpen((prev) => !prev)}
                     aria-expanded={editMetaOpen}
-                    style={{ transform: 'none' }}
-                    className="flex w-full items-center justify-between rounded-xl px-4 py-2 text-left text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50/90 hover:text-slate-950"
+                    className="flex w-full items-center justify-between rounded-xl px-4 py-2 text-left text-xs font-semibold text-slate-700 transition-all duration-150 hover:!scale-[1.008] hover:bg-slate-50/90 hover:text-slate-950 active:!scale-[0.996] motion-reduce:transition-none"
                   >
                     <span>Điều chỉnh thông tin văn bản</span>
                     <ChevronDown
