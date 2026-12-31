@@ -821,16 +821,16 @@ export default function PoliciesPage({
               )}
 
             {detailTab === 'edit' && !readOnly && (
-              <form onSubmit={handleSubmit} className="animate-tab-swap space-y-3">
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  <div>
+              <form onSubmit={handleSubmit} className="animate-tab-swap flex min-h-0 flex-1 flex-col gap-3 overflow-hidden">
+                <div className="grid shrink-0 grid-cols-1 gap-2.5 sm:grid-cols-4">
+                  <div className="sm:col-span-3">
                     <label className="mb-1 block text-xs font-semibold text-slate-700">Tên chính sách *</label>
                     <input
                       type="text"
                       required
                       value={form.title}
                       onChange={(e) => setForm({ ...form, title: e.target.value })}
-                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-600 focus:outline-none"
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
                     />
                   </div>
                   <div>
@@ -839,75 +839,120 @@ export default function PoliciesPage({
                       type="text"
                       value={form.version}
                       onChange={(e) => setForm({ ...form, version: e.target.value })}
-                      className="w-full rounded-lg border border-slate-200 px-3 py-1.5 text-xs focus:border-slate-600 focus:outline-none"
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Danh mục</label>
+                    <input
+                      type="text"
+                      value={form.category ?? ''}
+                      onChange={(e) => setForm({ ...form, category: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Trạng thái</label>
+                    <select
+                      value={form.status ?? 'Approved'}
+                      onChange={(e) => setForm({ ...form, status: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    >
+                      <option value="Approved">Approved</option>
+                      <option value="Pending Review">Pending Review</option>
+                      <option value="Draft">Draft</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Ngày hiệu lực</label>
+                    <input
+                      type="text"
+                      value={form.effectiveDate ?? ''}
+                      onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">Phạm vi áp dụng</label>
+                    <input
+                      type="text"
+                      value={form.jurisdiction ?? ''}
+                      onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
                     />
                   </div>
                 </div>
-                <div>
-                  <label className="mb-1 block text-xs font-semibold text-slate-700">Nội dung chính sách (văn bản thuần)</label>
-                  {detailLoading ? (
-                    <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
-                      Đang tải nội dung đầy đủ...
-                    </div>
-                  ) : detailError ? (
-                    <div className="flex items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
-                      <span>{detailError}</span>
-                      <button
-                        type="button"
-                        onClick={() => loadPolicyDetail(selected, true)}
-                        className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
-                      >
-                        Thử lại
-                      </button>
-                    </div>
-                  ) : (
-                    <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+
+                {detailLoading ? (
+                  <div className="flex flex-1 items-center justify-center rounded-xl border border-slate-300 bg-white px-3 py-6 text-center text-xs text-slate-500">
+                    Đang tải nội dung đầy đủ...
+                  </div>
+                ) : detailError ? (
+                  <div className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
+                    <span>{detailError}</span>
+                    <button
+                      type="button"
+                      onClick={() => loadPolicyDetail(selected, true)}
+                      className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
+                    >
+                      Thử lại
+                    </button>
+                  </div>
+                ) : (
+                  <div className="grid min-h-0 flex-1 grid-cols-1 items-stretch gap-4 lg:grid-cols-2">
+                    <div className="flex min-h-0 flex-col">
+                      <label className="mb-1.5 shrink-0 text-xs font-semibold text-slate-700">
+                        Nội dung chính sách (văn bản thuần)
+                      </label>
                       <textarea
-                        rows={12}
                         value={form.content_text ?? ''}
                         onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                        className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-[13.5px] leading-relaxed text-slate-800 focus:border-slate-600 focus:outline-none"
+                        className="min-h-[200px] flex-1 resize-none overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 font-mono text-[13.5px] leading-relaxed text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
                       />
-                      <div className="flex flex-col rounded-lg border border-slate-300 bg-slate-50/70 p-3">
-                        <p className="mb-1.5 text-[11px] font-medium text-slate-900">
-                          Xem trước (chưa lưu — lưu xong mới tạo phiên bản mới)
-                        </p>
+                    </div>
+                    <div className="flex min-h-0 flex-col">
+                      <p className="mb-1.5 shrink-0 text-xs font-semibold text-slate-700">
+                        Xem trước (chưa lưu — lưu xong mới tạo phiên bản mới)
+                      </p>
+                      <div className="min-h-[200px] flex-1 overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-white px-4 py-3 text-[13.5px] leading-relaxed text-slate-800 hover:border-slate-400">
                         {(() => {
                           const pRaw = form.content_text ?? '';
                           const pSafe = sanitizePolicyHtml(pRaw);
                           return pSafe ? (
                             <div
-                              className="max-h-[320px] flex-1 overflow-y-auto space-y-2 text-[13.5px] leading-relaxed text-slate-800 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
+                              className="space-y-2 [&_h1]:text-base [&_h1]:font-bold [&_h2]:text-sm [&_h2]:font-semibold [&_h3]:text-[13.5px] [&_h3]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_a]:text-slate-900 [&_a]:underline"
                               dangerouslySetInnerHTML={{ __html: pSafe }}
                             />
                           ) : (
-                            <div className="max-h-[320px] flex-1 overflow-y-auto whitespace-pre-wrap break-words text-[13.5px] leading-relaxed text-slate-800">
+                            <div className="whitespace-pre-wrap break-words">
                               {pRaw || '(Nội dung trống)'}
                             </div>
                           );
                         })()}
                       </div>
                     </div>
-                  )}
-                </div>
-                <div className="flex justify-end gap-2 border-t border-slate-100 pt-2">
+                  </div>
+                )}
+
+                <div className="flex shrink-0 justify-end gap-2 border-t border-slate-200/70 bg-white/80 pt-3 backdrop-blur-sm">
                   <button
                     type="button"
                     onClick={() => setDetailTab('view')}
-                    className="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
+                    className="rounded-xl border border-slate-300 bg-white px-4 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
                   >
                     Hủy
                   </button>
                   <button
                     type="submit"
                     disabled={detailLoading || !detailLoaded}
-                    className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="rounded-xl bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Lưu thay đổi
                   </button>
                 </div>
               </form>
             )}
+            {detailTab !== 'edit' && (
             <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
               {!readOnly && showHistory && (
                 <div className="animate-tab-swap mb-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
@@ -1080,6 +1125,7 @@ export default function PoliciesPage({
                 </div>
               )}
             </div>
+            )}
             </div>
           </div>
         </div>,
