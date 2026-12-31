@@ -1,0 +1,157 @@
+{
+  "cluster_id": "cluster_coarse_064",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phương pháp xác định dự toán điều chỉnh",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Phương pháp xác định dự toán điều chỉnh; thuộc văn bản về Lập và quản lý chi phí đầu tư ứng dụng công nghệ thông tin, thuê dịch vụ… (18/2024/TT-BTTTT).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 13,
+  "member_articles": [
+    {
+      "node_id": "3aae0d47-3e6d-52eb-9d00-57d72c34def9",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Điều 12",
+      "span_start_char": 15534,
+      "span_end_char": 15951
+    },
+    {
+      "node_id": "2a3b1694-806f-583b-9f64-d826a1b0e852",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18022,
+      "span_end_char": 18079
+    },
+    {
+      "node_id": "ec0e40e4-b76d-5280-b486-276e7d769f73",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18079,
+      "span_end_char": 18130
+    },
+    {
+      "node_id": "4553f1fa-07b0-5377-b002-bd7105bbdf69",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18130,
+      "span_end_char": 18173
+    },
+    {
+      "node_id": "39a803b4-7c0e-5eec-8e83-e39c9f6ab1ee",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18173,
+      "span_end_char": 18243
+    },
+    {
+      "node_id": "b4aa02c8-509c-5805-a9b5-469bf40b53c0",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18243,
+      "span_end_char": 18286
+    },
+    {
+      "node_id": "3dc37eab-ef1d-5eb8-9b8e-aa2374f8ad3d",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18286,
+      "span_end_char": 18345
+    },
+    {
+      "node_id": "c8be8fa5-c180-5f1f-b9ed-cdc4325c3ddc",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18345,
+      "span_end_char": 18401
+    },
+    {
+      "node_id": "d1291143-284f-531e-b48b-35c279893687",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18401,
+      "span_end_char": 18455
+    },
+    {
+      "node_id": "ec4d8a68-86d3-5408-ae8a-e0a0e246a450",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18455,
+      "span_end_char": 18565
+    },
+    {
+      "node_id": "7d1072f3-423c-5428-b2b9-e62751f96047",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18565,
+      "span_end_char": 18644
+    },
+    {
+      "node_id": "09c34345-42cc-5a43-8af1-660db8f251a7",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18644,
+      "span_end_char": 18751
+    },
+    {
+      "node_id": "7e5c8acf-3a1f-5b56-999d-d1067c879df7",
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "label": "Phụ lục số",
+      "span_start_char": 18751,
+      "span_end_char": 18847
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "3aae0d47-3e6d-52eb-9d00-57d72c34def9",
+      "node_label": "Điều 12",
+      "chunk_id": "3aae0d47-3e6d-52eb-9d00-57d72c34def9",
+      "evidence_start": 15534,
+      "evidence_end": 15754,
+      "evidence_text": "Điều 12. Phương pháp xác định chi phí thuê dịch vụ theo yêu cầu riêng\nChi phí thuê dịch vụ theo yêu cầu riêng được xác định bằng một trong các phương pháp quy định tại điểm a khoản 2 Điều 55 Nghị định số 73/2019/NĐ-CP (đ",
+      "evidence_sha256": "7e526d2aada1c80466a4c79d4a9fc11641aafdb06ae9d50f295fe64167a1fddd"
+    },
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "2a3b1694-806f-583b-9f64-d826a1b0e852",
+      "node_label": "Phụ lục số",
+      "chunk_id": "2a3b1694-806f-583b-9f64-d826a1b0e852",
+      "evidence_start": 18022,
+      "evidence_end": 18242,
+      "evidence_text": "Phụ lục số 01\nPhương pháp xác định sơ bộ tổng mức đầu tư\nPhụ lục số 02\nPhương pháp xác định tổng mức đầu tư\nPhụ lục số 03\nPhương pháp xác định dự toán\nPhụ lục số 04\nPhương pháp xác định dự toán theo khối lượng và đơn giá",
+      "evidence_sha256": "ef02b710d3c33c5e5bc0be9f19deafba3b430b3d74275a16a215e2409c20b0af"
+    },
+    {
+      "vbpl_id": "174931",
+      "so_ky_hieu": "18/2024/TT-BTTTT",
+      "node_id": "ec0e40e4-b76d-5280-b486-276e7d769f73",
+      "node_label": "Phụ lục số",
+      "chunk_id": "ec0e40e4-b76d-5280-b486-276e7d769f73",
+      "evidence_start": 18079,
+      "evidence_end": 18299,
+      "evidence_text": "Phụ lục số 02\nPhương pháp xác định tổng mức đầu tư\nPhụ lục số 03\nPhương pháp xác định dự toán\nPhụ lục số 04\nPhương pháp xác định dự toán theo khối lượng và đơn giá\nPhụ lục số 05\nPhương pháp xác định đơn giá\nPhụ lục số 06",
+      "evidence_sha256": "cf7712836804418f8d5df92e0f40c50a790672c42b2cf911e2db08533f443901"
+    }
+  ],
+  "source_topic_name": "phụ lục số · Điều 12",
+  "topic_keywords": [
+    "Phương pháp xác định dự toán điều chỉnh",
+    "phụ lục số · Điều 12"
+  ]
+}

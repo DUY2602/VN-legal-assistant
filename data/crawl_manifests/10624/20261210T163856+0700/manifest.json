@@ -1,0 +1,70 @@
+{
+  "id": "10624",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "10624",
+    "Số ký hiệu": "49/CP",
+    "Tên văn bản": "Nghị quyết số 49/CP Về phát triển công nghệ thông tin ở nước ta trong những năm 90",
+    "Loại văn bản": "Nghị quyết",
+    "Cơ quan ban hành": "Chính phủ",
+    "Ngày ban hành": "1993-08-04",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/10624",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/10624/20261210T163856+0700/10624.html",
+      "format": "html",
+      "size_bytes": 143223,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "721c9e46e4b24f3fa9e19669d92fb77d3cbdce18268725e729ed373befc7d440"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:40:14+07:00",
+  "extracted_at": "2026-12-10T16:40:14+07:00",
+  "reviewed_at": "2026-12-10T16:40:14+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "3028579666560c19d9fe5abc61724ab00b585264ad33d4c661e7a975a5044e76",
+  "normalized_sha256": "f21da2fdc17cd8a6d63f9772aad031999e53a056f11d40230546b8a3bc5cc299",
+  "extracted_char_count": 21717,
+  "normalized_char_count": 21628,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 7,
+    "num_appendices": 0,
+    "num_roman_sections": 5,
+    "num_numbered_sections": 26,
+    "has_signature_block": false,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "non_article_structure_accepted: roman_sections=5, numbered_sections=26, norm_chars=21628"
+  ]
+}

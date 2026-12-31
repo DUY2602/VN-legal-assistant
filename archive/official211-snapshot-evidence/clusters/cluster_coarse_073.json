@@ -1,0 +1,184 @@
+{
+  "cluster_id": "cluster_coarse_073",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đơn phương chấm dứt hợp đồng nhượng quyền thương mại",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn phương chấm dứt hợp đồng nhượng quyền thương mại; văn bản nguồn: 35/2006/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "1b7eb305-3553-5e7f-b71c-ea1a5354407e",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 5903,
+      "span_end_char": 6069
+    },
+    {
+      "node_id": "39d5d475-2929-53cf-87ad-6e1049181178",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 6645,
+      "span_end_char": 7816
+    },
+    {
+      "node_id": "f45cc972-462a-5a8f-ab18-ac4bd7f016ab",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 7816,
+      "span_end_char": 8067
+    },
+    {
+      "node_id": "663f4125-7794-5b08-a47d-93b700e259c0",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 8595,
+      "span_end_char": 9048
+    },
+    {
+      "node_id": "cce79dc7-2769-56f1-bc07-266e037744ab",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 9048,
+      "span_end_char": 9287
+    },
+    {
+      "node_id": "c7648b85-2528-56e8-8e62-19b77fecf976",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 9287,
+      "span_end_char": 9549
+    },
+    {
+      "node_id": "fd467848-fea3-5c4f-ab1f-23ea22147b4e",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 11955,
+      "span_end_char": 12951
+    },
+    {
+      "node_id": "d31fa9d6-e4b2-5868-93b8-fe19a72c999a",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 16666,
+      "span_end_char": 17054
+    },
+    {
+      "node_id": "0c4c32c2-1d15-53b2-a9c4-22e16cd8e0f9",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 17523,
+      "span_end_char": 17768
+    },
+    {
+      "node_id": "e4e5f587-7d14-5d92-b97d-8636c931f6b6",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 19100,
+      "span_end_char": 19332
+    },
+    {
+      "node_id": "b6d2646d-cdb4-50ae-8456-5a2b720228fb",
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 19332,
+      "span_end_char": 19724
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "19fe21e8-3c9d-5709-9ba9-3e0d77485686",
+      "canonical_name": "trong trường hợp chấm dứt hợp đồng nhượng quyền thương mại chung",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e15a8497-96f7-5ecc-9d33-801b6f49d271",
+      "canonical_name": "có trách nhiệm cung cấp bản sao hợp đồng nhượng quyền thương mại mẫu và bản giới thiệu về",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "84a092b5-0859-519a-a2b6-b3af00699292",
+      "canonical_name": "có trách nhiệm thông báo ngay cho tất cả các Bên nhận quyền về mọi thay đổi quan trọng tro",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a8a2ed00-ce84-51ee-9865-b99136a0440e",
+      "canonical_name": "Trong trường hợp các bên lựa chọn áp dụng luật Việt Nam, hợp đồng nhượng quyền thương mại có",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "230bf9c2-2bc0-54ce-82e2-da6803fcb9eb",
+      "canonical_name": "trong trường hợp Bên nhượng quyền vi phạm nghĩa vụ quy định tại Điều 287 của Luật Thương mại",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "61ce1cdc-c393-524d-a735-dd1b9bf90db1",
+      "canonical_name": "có quyền đơn phương chấm dứt hợp đồng nhượng quyền thương mại trong các trường hợp s",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "39d5d475-2929-53cf-87ad-6e1049181178",
+      "node_label": "Điều 8",
+      "chunk_id": "915b1b97-6668-59f7-b384-d06d36f4624e",
+      "evidence_start": 7341,
+      "evidence_end": 7495,
+      "evidence_text": ".\n3. Nếu quyền thương mại là quyền thương mại chung thì ngoài việc cung cấp thông tin theo quy định tại khoản 1 Điều này, Bên nhượng quyền thứ cấp còn phả",
+      "evidence_sha256": "438c4ff7fd5e3225d378a751f8571ae7433de8fc075691a9446d7bc1ba194fde"
+    },
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "fd467848-fea3-5c4f-ab1f-23ea22147b4e",
+      "node_label": "Điều 16",
+      "chunk_id": "05bbc141-7ec0-5e39-881d-0756c4da1b8b",
+      "evidence_start": 12148,
+      "evidence_end": 12169,
+      "evidence_text": "quy định tại Điều 287",
+      "evidence_sha256": "a7873b659e82c03b467991261f6f3265c5d8d2fd0a96f889d9586e38133af505"
+    },
+    {
+      "vbpl_id": "16348",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "node_id": "b6d2646d-cdb4-50ae-8456-5a2b720228fb",
+      "node_label": "Điều 26",
+      "chunk_id": "c33eef44-c1fb-52fa-a0a3-b398ac2c79ef",
+      "evidence_start": 19492,
+      "evidence_end": 19545,
+      "evidence_text": "xử lý vi phạm trong hoạt động nhượng quyền thương mại",
+      "evidence_sha256": "a198cab2f7126f4bad9eb592bc7c0ad9ac103cca55681e4db1d3634c2945f46d"
+    }
+  ],
+  "source_topic_name": "nhượng quyền · trong trường hợp chấm dứt hợp đồng nhượng quyền thương mại chung",
+  "topic_keywords": [
+    "Đơn phương chấm dứt hợp đồng nhượng quyền thương mại",
+    "nhượng quyền · trong trường hợp chấm dứt hợp đồng nhượng quyền thương mại chung",
+    "trong trường hợp chấm dứt hợp đồng nhượng quyền thương mại chung",
+    "có trách nhiệm cung cấp bản sao hợp đồng nhượng quyền thương mại mẫu và bản giới thiệu về",
+    "có trách nhiệm thông báo ngay cho tất cả các Bên nhận quyền về mọi thay đổi quan trọng tro",
+    "Trong trường hợp các bên lựa chọn áp dụng luật Việt Nam, hợp đồng nhượng quyền thương mại có",
+    "trong trường hợp Bên nhượng quyền vi phạm nghĩa vụ quy định tại Điều 287 của Luật Thương mại",
+    "có quyền đơn phương chấm dứt hợp đồng nhượng quyền thương mại trong các trường hợp s"
+  ]
+}

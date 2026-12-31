@@ -1,0 +1,116 @@
+{
+  "id": "110180",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "110180",
+    "Số ký hiệu": "37-TC/HCSN",
+    "Tên văn bản": "Thông tư số 37-TC/HCSN quy định về công tác quản lý ngân sách chương trình quốc gia về công nghệ thông tin",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Ngày ban hành": "1996-07-16",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/110180",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/110180",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/110180/20261210T163856+0700/110180.html",
+      "format": "html",
+      "size_bytes": 101240,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ed0ed812941cf3069cee1da893ec9a6360d904a4c73033860de497ffce9ebcbd"
+    },
+    {
+      "path": "../VN-legal-raw-archive/110180/20261210T163856+0700/110180_api.html",
+      "format": "html",
+      "size_bytes": 14163,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "dad1910511ef6a8cba68af97346381d8fa6f80d39ce1594ba7344540c3f7cca6"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:40:10+07:00",
+  "extracted_at": "2026-12-10T16:40:10+07:00",
+  "reviewed_at": "2026-12-10T16:40:10+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "45eef0d88b9a0842395b21720b32c06754cfe6a727b5f948d689078306610aa4",
+  "normalized_sha256": "4d39a92ef1051066937d2597245c22a0177d5e4709a879c4b0d37b391b952398",
+  "extracted_char_count": 5851,
+  "normalized_char_count": 5816,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 4,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 3,
+    "num_numbered_sections": 4,
+    "has_signature_block": false,
+    "has_clear_ending": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "quy định về công tác quản lý ngân sách chương trình quốc gia về công nghệ thông tin",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Tài chính"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "16/07/1996",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": "2026-12-10T16:40:10+07:00",
+  "previous_raw_sha256": "ed0ed812941cf3069cee1da893ec9a6360d904a4c73033860de497ffce9ebcbd",
+  "diff_status": "unchanged",
+  "diff_summary": "Review adjudication only; source raw files and extracted/normalized text remain unchanged.",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "manual_override_applied: User-directed manual identity override: exact subject/title, issuing authority, document number variant, 17/07/1996 body date and duplicate corroboration establish the canonical instrument; metadata date conflict is preserved."
+  ],
+  "manual_override": {
+    "id": "110180",
+    "so_ky_hieu": "37-TC/HCSN",
+    "manifest_path": "data/crawl_manifests/110180/20261211T094551+0700/manifest.json",
+    "approved_by": "User-approved in conversation; Codex recorded",
+    "approved_at": "2026-12-11T09:45:51+07:00",
+    "variant_doc_no": "37 TC/HCSN",
+    "evidence": {
+      "document_number_in_text": "37 TC/HCSN",
+      "title": "Quy dinh ve cong tac quan ly ngan sach chuong trinh quoc gia ve cong nghe thong tin",
+      "issuing_authority": "Bo Tai chinh",
+      "body_date": "17/07/1996",
+      "source_metadata_date": "16/07/1996",
+      "duplicate_record": "30951 reports 17/07/1996 and the same instrument; user designated 110180 canonical",
+      "note": "Source/text date conflict is preserved; user approved identity override; no text correction."
+    },
+    "reason": "User-directed manual identity override: exact subject/title, issuing authority, document number variant, 17/07/1996 body date and duplicate corroboration establish the canonical instrument; metadata date conflict is preserved."
+  },
+  "structure_review_basis": "Legal content has 16 clauses (ID 107727) / 4 clauses (ID 110180), meeting the minimum alternative structure threshold for a Thong tu; source identity discrepancy is covered by the separately logged manual override.",
+  "version_created_at": "2026-12-11T09:45:51+07:00",
+  "prior_manifest_path": "data/crawl_manifests/110180/20261210T163856+0700/manifest.json"
+}

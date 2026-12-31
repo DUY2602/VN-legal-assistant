@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_320",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Giải quyết tranh chấp về công nghệ thông tin",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Giải quyết tranh chấp về công nghệ thông tin; văn bản nguồn: 39/VBHN-VPQH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "5d046609-1731-5023-a1ef-4a78b89d8bc5",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 75",
+      "span_start_char": 60812,
+      "span_end_char": 61165
+    },
+    {
+      "node_id": "25caa590-7273-53b2-8131-f5b2908fe44c",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 76",
+      "span_start_char": 61165,
+      "span_end_char": 61189
+    },
+    {
+      "node_id": "6a980af5-ce4f-56d5-bce0-299ce332863d",
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "label": "Điều 77",
+      "span_start_char": 61189,
+      "span_end_char": 61851
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "bd9d13b6-9379-5a2a-81fe-0805a2909ea7",
+      "canonical_name": "trong trường hợp các bên không hòa giải được thì giải quyết theo",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "5d046609-1731-5023-a1ef-4a78b89d8bc5",
+      "node_label": "Điều 75",
+      "chunk_id": "ec733ef8-cc54-516c-9147-e2746c691fb5",
+      "evidence_start": 60798,
+      "evidence_end": 60811,
+      "evidence_text": "XỬ LÝ VI PHẠM",
+      "evidence_sha256": "153d3ac24723064a4d3980d859387e5914035b3e2144db9247fb7275c7145261"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "25caa590-7273-53b2-8131-f5b2908fe44c",
+      "node_label": "Điều 76",
+      "chunk_id": "25caa590-7273-53b2-8131-f5b2908fe44c",
+      "evidence_start": 61165,
+      "evidence_end": 61385,
+      "evidence_text": "Điều 76.5 (được bãi bỏ)\nĐiều 77. Xử lý vi phạm pháp luật về công nghệ thông tin\n1. Cá nhân có hành vi vi phạm pháp luật về công nghệ thông tin thì tùy theo\ntính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chín",
+      "evidence_sha256": "1315ab4f80bf00461f4f46fe6b527ac13581ce42d6b115d669152f1d2792350c"
+    },
+    {
+      "vbpl_id": "165770",
+      "so_ky_hieu": "39/VBHN-VPQH",
+      "node_id": "6a980af5-ce4f-56d5-bce0-299ce332863d",
+      "node_label": "Điều 77",
+      "chunk_id": "6a980af5-ce4f-56d5-bce0-299ce332863d",
+      "evidence_start": 61189,
+      "evidence_end": 61409,
+      "evidence_text": "Điều 77. Xử lý vi phạm pháp luật về công nghệ thông tin\n1. Cá nhân có hành vi vi phạm pháp luật về công nghệ thông tin thì tùy theo\ntính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy\ncứu trách",
+      "evidence_sha256": "db663bc0393c00435909cb981adf382bb5f600906bc667efac5c91dc202fd6a2"
+    }
+  ],
+  "source_topic_name": "nghệ thông tin · trong trường hợp các bên không hòa giải được thì giải quyết theo",
+  "topic_keywords": [
+    "Giải quyết tranh chấp về công nghệ thông tin",
+    "nghệ thông tin · trong trường hợp các bên không hòa giải được thì giải quyết theo",
+    "trong trường hợp các bên không hòa giải được thì giải quyết theo"
+  ]
+}

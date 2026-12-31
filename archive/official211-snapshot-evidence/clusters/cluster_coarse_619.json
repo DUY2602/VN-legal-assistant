@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_619",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thủ tục rút và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: thủ tục rút; người đại diện. Văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "da9f8aa3-e5df-5129-ad65-8b89508bbb91",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 317",
+      "span_start_char": 297997,
+      "span_end_char": 300162
+    },
+    {
+      "node_id": "8494374e-1cbf-58f0-b613-2a72c594c50a",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 318",
+      "span_start_char": 300162,
+      "span_end_char": 301647
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2f371a72-3658-5a29-82a2-b6a45b23d46d",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "60d485da-09bd-53fe-a889-5418fc767354",
+      "canonical_name": "trừ trường hợp quy định tại điểm c khoản 1 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d49b0094-fca4-5e5e-9b44-2711d0f69f62",
+      "canonical_name": "trừ trường hợp đương sự ở nước ngoài và đương sự ở Việt Nam có thỏa thuận đề nghị Tòa án g",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a5c398a5-657f-5f49-a4b0-8ff993668809",
+      "canonical_name": "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được hồ sơ, Viện kiểm",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dbf3efc2-311a-58ba-a72c-4d930ba13d5e",
+      "canonical_name": "trong thời hạn 10 ngày, kể từ ngày ra quyết định",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "8494374e-1cbf-58f0-b613-2a72c594c50a",
+      "node_label": "Điều 318",
+      "chunk_id": "f1c4f80b-fd8a-5ceb-b221-5ff0b0db9bf1",
+      "evidence_start": 300859,
+      "evidence_end": 300880,
+      "evidence_text": "quy định tại Điều 187",
+      "evidence_sha256": "eb0e88c9e62cf3b33929c5e3c4319abd0f4cd47360d8488bef0665bd13820eaf"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "da9f8aa3-e5df-5129-ad65-8b89508bbb91",
+      "node_label": "Điều 317",
+      "chunk_id": "388ec193-083d-51d7-9451-b135f6bb19c9",
+      "evidence_start": 299910,
+      "evidence_end": 299961,
+      "evidence_text": "trừ trường hợp quy định tại điểm c khoản 1 Điều này",
+      "evidence_sha256": "d1fcf8de7098ccf232e4c6011d3192427b0c675997b27b38734fc5e355521824"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "thủ tục rút · người đại diện",
+  "topic_keywords": [
+    "Thủ tục rút và người đại diện",
+    "thủ tục rút · người đại diện",
+    "có quyền lợi, nghĩa vụ liên quan",
+    "trừ trường hợp quy định tại điểm c khoản 1 Điều này",
+    "trừ trường hợp đương sự ở nước ngoài và đương sự ở Việt Nam có thỏa thuận đề nghị Tòa án g",
+    "người đại diện",
+    "trong thời hạn 03 ngày làm việc, kể từ ngày nhận được hồ sơ, Viện kiểm",
+    "trong thời hạn 10 ngày, kể từ ngày ra quyết định"
+  ]
+}

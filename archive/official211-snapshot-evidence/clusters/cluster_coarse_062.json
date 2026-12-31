@@ -1,0 +1,209 @@
+{
+  "cluster_id": "cluster_coarse_062",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Thiệt hại và bồi thường thiệt hại",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: thiệt hại; bồi thường thiệt hại. Văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 14,
+  "member_articles": [
+    {
+      "node_id": "3ce27505-ccba-59e8-8169-1bb1fd0cefdb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 584",
+      "span_start_char": 307864,
+      "span_end_char": 308597
+    },
+    {
+      "node_id": "de701c19-ba30-57f5-b682-65c3617eee12",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 585",
+      "span_start_char": 308597,
+      "span_end_char": 309565
+    },
+    {
+      "node_id": "cad99904-4dd4-5801-81aa-bbb0f4462b29",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 586",
+      "span_start_char": 309565,
+      "span_end_char": 310708
+    },
+    {
+      "node_id": "0ba8f2cf-151c-5bdf-b59c-4ae4087ba39c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 590",
+      "span_start_char": 311630,
+      "span_end_char": 312808
+    },
+    {
+      "node_id": "4077b32c-48cf-51a1-be5b-e4d82e85f8d0",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 591",
+      "span_start_char": 312808,
+      "span_end_char": 313789
+    },
+    {
+      "node_id": "f443871d-ef62-5620-b34d-b77ccb7deef6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 592",
+      "span_start_char": 313789,
+      "span_end_char": 314515
+    },
+    {
+      "node_id": "cbfa12c8-4d82-5200-a35c-5c1c76d0d276",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 593",
+      "span_start_char": 314515,
+      "span_end_char": 315498
+    },
+    {
+      "node_id": "7e29f803-5aca-5c1e-941c-29d181c89167",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 595",
+      "span_start_char": 315846,
+      "span_end_char": 316244
+    },
+    {
+      "node_id": "16214b02-4bd8-5a69-b796-316154b4c45e",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 596",
+      "span_start_char": 316244,
+      "span_end_char": 316682
+    },
+    {
+      "node_id": "b19552d4-4d85-520e-af10-464cc974a5fb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 599",
+      "span_start_char": 317238,
+      "span_end_char": 318026
+    },
+    {
+      "node_id": "43c48a47-1903-5f80-b781-da23be79ebd8",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 601",
+      "span_start_char": 318365,
+      "span_end_char": 319720
+    },
+    {
+      "node_id": "caf72235-cc0b-5417-9caa-f24a19321f26",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 603",
+      "span_start_char": 319916,
+      "span_end_char": 320857
+    },
+    {
+      "node_id": "4e9ec7e2-8977-52d7-b4ab-5997f7f0a69b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 606",
+      "span_start_char": 321389,
+      "span_end_char": 322127
+    },
+    {
+      "node_id": "8e20d446-e971-5480-8cd4-b190b7d030c5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 607",
+      "span_start_char": 322127,
+      "span_end_char": 322896
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 30
+    },
+    {
+      "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+      "canonical_name": "pháp nhân",
+      "entity_type": "subject",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "56b0e85c-dc0c-5ddf-a470-3e93c1be73cf",
+      "canonical_name": "người giám hộ",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "5910afce-f40d-5ad7-a585-c6accba0aa41",
+      "canonical_name": "trong trường hợp thiệt hại phát sinh là do sự kiện bất khả kháng hoặc hoàn toàn do lỗi của b",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dad9c8e7-0ce2-521b-ac8e-b6bbfd3603f6",
+      "canonical_name": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "81da9492-1eef-5635-9dbb-d6b5aed34873",
+      "canonical_name": "trừ trường hợp thiệt hại phát sinh theo quy định tại khoản 2 Điều này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "caf72235-cc0b-5417-9caa-f24a19321f26",
+      "node_label": "Điều 603",
+      "chunk_id": "b88f9400-095b-59c0-9efb-42a51aa89d07",
+      "evidence_start": 319926,
+      "evidence_end": 319946,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "b19552d4-4d85-520e-af10-464cc974a5fb",
+      "node_label": "Điều 599",
+      "chunk_id": "9d59f4cf-3155-59c0-ad87-de559632c1e0",
+      "evidence_start": 317248,
+      "evidence_end": 317268,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "43c48a47-1903-5f80-b781-da23be79ebd8",
+      "node_label": "Điều 601",
+      "chunk_id": "a1130323-eaf8-57b7-ade3-082a879bd7df",
+      "evidence_start": 318375,
+      "evidence_end": 318395,
+      "evidence_text": "Bồi thường thiệt hại",
+      "evidence_sha256": "094361742c9450973efe610f1444e56070d59858b9d47ab7387b4941b75e4cf2"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "thiệt hại · bồi thường thiệt hại",
+  "topic_keywords": [
+    "Thiệt hại và bồi thường thiệt hại",
+    "thiệt hại · bồi thường thiệt hại",
+    "bồi thường thiệt hại",
+    "pháp nhân",
+    "người giám hộ",
+    "trong trường hợp thiệt hại phát sinh là do sự kiện bất khả kháng hoặc hoàn toàn do lỗi của b",
+    "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
+    "trừ trường hợp thiệt hại phát sinh theo quy định tại khoản 2 Điều này"
+  ]
+}

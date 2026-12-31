@@ -1,0 +1,3397 @@
+{
+  "note": "Preliminary retrieval eval on unapproved candidate Benchmark v1.2, no LLM attached, with time_scope hints.",
+  "pack10_runs": [
+    {
+      "attempt": 1,
+      "pack_size": 10,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "avg_pack_chars": 2634.9,
+      "avg_pack_est_tokens": 658.7,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.0,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 1600,
+          "lat_ms": 6163.727899999913,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2217,
+          "lat_ms": 4195.910799999865,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.07142857142857142,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4994.283799999948,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 6073.148700000047,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 4859.373700000106,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 1920,
+          "lat_ms": 3891.481399999975,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2909,
+          "lat_ms": 5931.067299999995,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3917.4253000001045,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3060,
+          "lat_ms": 5028.63739999998,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2457,
+          "lat_ms": 3689.792699999998,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3890.749200000073,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3678.5798000000796,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3166,
+          "lat_ms": 3995.669399999997,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 5001.974100000098,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 5686.820599999919,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3492.295100000092,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4544.751099999985,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3610.827900000004,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3780.503899999985,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2753,
+          "lat_ms": 3621.0347000001093,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2433,
+          "lat_ms": 3691.4863999998033,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4496.468999999934,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4265.39959999991,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3035,
+          "lat_ms": 4279.347500000085,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2887,
+          "lat_ms": 4356.912599999987,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3134,
+          "lat_ms": 4977.8636999999435,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2744,
+          "lat_ms": 4169.079999999894,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 2237,
+          "lat_ms": 4017.2600000000784,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2293,
+          "lat_ms": 3704.546600000185,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3787.939900000083,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2796,
+          "lat_ms": 3647.677799999883,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3723.6350000000584,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "pack_size": 10,
+      "clean": false,
+      "timeouts": 1,
+      "retries": 3,
+      "avg_pack_chars": 2664.0,
+      "avg_pack_est_tokens": 666.0,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.0,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 1600,
+          "lat_ms": 3754.288699999961,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2217,
+          "lat_ms": 3857.5843999999506,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.07142857142857142,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4931.091299999935,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 5775.322500000129,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 4662.649999999985,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 1920,
+          "lat_ms": 3914.9194999999963,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2909,
+          "lat_ms": 5855.011899999909,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3912.8865000000133,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3060,
+          "lat_ms": 4978.795300000002,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2457,
+          "lat_ms": 3531.642599999941,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3641.2374999999884,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3488.847699999951,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3166,
+          "lat_ms": 3810.3561999998874,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 5075.5547999999635,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 5483.951199999865,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3942.9953999999725,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4475.075500000003,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3485.271799999964,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3540.3948000000582,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2753,
+          "lat_ms": 3481.540300000006,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2433,
+          "lat_ms": 3616.253400000005,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4182.069899999988,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4157.484199999999,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3035,
+          "lat_ms": 4244.6981999999025,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2887,
+          "lat_ms": 4023.41239999987,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3134,
+          "lat_ms": 5042.545700000119,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2744,
+          "lat_ms": 4411.656100000073,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3169,
+          "lat_ms": 42827.859800000166,
+          "rpc_retries": 3,
+          "rpc_timed_out": true,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2293,
+          "lat_ms": 4132.397099999707,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4092.482999999902,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2796,
+          "lat_ms": 3807.5277999996615,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3800.8883000002243,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "pack_size": 10,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "avg_pack_chars": 2634.9,
+      "avg_pack_est_tokens": 658.7,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.0,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 1600,
+          "lat_ms": 3779.447599999912,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2217,
+          "lat_ms": 3943.4229000003143,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.07142857142857142,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4974.871500000063,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 6538.636700000097,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 5069.592999999713,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 1920,
+          "lat_ms": 4186.313400000017,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2909,
+          "lat_ms": 5871.822300000076,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3967.306899999585,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3060,
+          "lat_ms": 5706.027800000356,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2457,
+          "lat_ms": 3601.2823999999455,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3674.292499999865,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3543.358499999613,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3166,
+          "lat_ms": 3931.426399999964,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 5339.271400000143,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 5434.138999999959,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3521.9231999999465,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4154.370400000062,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3510.7803000000786,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3435.0209999997787,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2753,
+          "lat_ms": 3458.5344000001896,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2433,
+          "lat_ms": 3452.397000000019,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4441.391800000019,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4191.941299999598,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3035,
+          "lat_ms": 4733.306900000116,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2887,
+          "lat_ms": 4022.3368000001756,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3134,
+          "lat_ms": 4862.069599999813,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2744,
+          "lat_ms": 4195.274100000006,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 2237,
+          "lat_ms": 4037.36360000039,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2293,
+          "lat_ms": 3703.714400000081,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3849.734500000068,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2796,
+          "lat_ms": 3810.418600000048,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3822.1646000001783,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "pack_size": 10,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "avg_pack_chars": 2634.9,
+      "avg_pack_est_tokens": 658.7,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 69.0,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 1600,
+          "lat_ms": 3831.9236000002093,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2217,
+          "lat_ms": 3923.922400000265,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.07142857142857142,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 5196.487300000172,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 6110.699699999714,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 4635.314500000277,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 1920,
+          "lat_ms": 4064.386199999717,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2909,
+          "lat_ms": 6117.4346000002515,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3981.712400000106,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3060,
+          "lat_ms": 4977.762399999847,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2457,
+          "lat_ms": 3820.0192999997853,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3757.9703000001246,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3626.4555000002474,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3166,
+          "lat_ms": 3888.344599999982,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2167,
+          "lat_ms": 5161.475099999734,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 5547.107600000345,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3461.7444000000432,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4158.107899999777,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3565.5841999996483,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3519.601800000146,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2753,
+          "lat_ms": 3580.556400000205,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2433,
+          "lat_ms": 3456.669900000179,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4269.830600000205,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 4276.199500000075,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3035,
+          "lat_ms": 4534.270299999662,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2887,
+          "lat_ms": 4155.750500000067,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3134,
+          "lat_ms": 4856.679100000292,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2744,
+          "lat_ms": 4049.910899999759,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 2237,
+          "lat_ms": 4246.630899999673,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2293,
+          "lat_ms": 3751.770399999714,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3803.6919999999554,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2796,
+          "lat_ms": 3663.05790000024,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2880,
+          "lat_ms": 3705.326799999966,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    }
+  ],
+  "pack12_runs": [
+    {
+      "attempt": 1,
+      "pack_size": 12,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "avg_pack_chars": 3199.7,
+      "avg_pack_est_tokens": 799.9,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 70.6,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3792.128000000048,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2857,
+          "lat_ms": 3953.2686000002286,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 4990.451300000132,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 6263.582499999757,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2807,
+          "lat_ms": 4739.208099999814,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3950.257899999997,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3549,
+          "lat_ms": 6109.697899999901,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3862.5217999997403,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3700,
+          "lat_ms": 4949.369299999944,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2777,
+          "lat_ms": 3588.0310999996254,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3449,
+          "lat_ms": 3704.901200000222,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3629.478100000142,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3775,
+          "lat_ms": 4010.2909000002,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2807,
+          "lat_ms": 5223.302200000035,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 5380.161199999748,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2495,
+          "lat_ms": 3696.28640000019,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4243.819600000279,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3452.5809000001573,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3470.788099999936,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3393,
+          "lat_ms": 3680.932499999926,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3073,
+          "lat_ms": 3480.999200000042,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3840,
+          "lat_ms": 4230.727399999978,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4157.78679999994,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3675,
+          "lat_ms": 4252.289500000188,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3527,
+          "lat_ms": 4010.498500000267,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3774,
+          "lat_ms": 4844.933899999887,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3064,
+          "lat_ms": 4052.1633999996993,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 2877,
+          "lat_ms": 4058.925199999976,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2613,
+          "lat_ms": 3790.715099999943,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3767.7859999998873,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3436,
+          "lat_ms": 3824.889699999858,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3735.633400000097,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "pack_size": 12,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "avg_pack_chars": 3199.7,
+      "avg_pack_est_tokens": 799.9,
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 70.6,
+      "cit_match": 100.0,
+      "per_q": [
+        {
+          "id": "Q01",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2240,
+          "lat_ms": 3848.6355000000003,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q02",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2857,
+          "lat_ms": 3841.8282000002364,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q03",
+          "zone": 1,
+          "type": "A1",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 4894.123000000036,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12"
+          ]
+        },
+        {
+          "id": "Q04",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 5727.211599999919,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 12",
+            "16748:Điều 39"
+          ]
+        },
+        {
+          "id": "Q05",
+          "zone": 1,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2807,
+          "lat_ms": 4620.641200000136,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 115"
+          ]
+        },
+        {
+          "id": "Q06",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 2560,
+          "lat_ms": 3825.01880000018,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "16748:Điều 6",
+            "187492:Điều 2"
+          ]
+        },
+        {
+          "id": "Q07",
+          "zone": 1,
+          "type": "A3",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.16666666666666666,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3549,
+          "lat_ms": 5660.372400000142,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "160235:Điều 22",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 36",
+            "2e11a490-607e-11f1-8ef2-132418de204d:Điều 7"
+          ]
+        },
+        {
+          "id": "Q08",
+          "zone": 1,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3766.5357000000768,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q09",
+          "zone": 1,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.75,
+          "cit_match": 1.0,
+          "pack_chars": 3700,
+          "lat_ms": 4819.27799999994,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Điều 5",
+            "5f3b1630-58ec-11f1-baf0-b7b2f44c4f37:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q12",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2777,
+          "lat_ms": 3469.7203000000627,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q13",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3449,
+          "lat_ms": 3798.9629999997305,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q14",
+          "zone": 2,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3654.0335999998206,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q15",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3775,
+          "lat_ms": 7162.098900000274,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52",
+            "165913:Điều 9",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q16",
+          "zone": 2,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 2807,
+          "lat_ms": 4970.056099999965,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "147004:Điều 17",
+            "95942:Điều 295"
+          ]
+        },
+        {
+          "id": "Q17",
+          "zone": 2,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 5409.4310000000405,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "26687:Điều 21"
+          ]
+        },
+        {
+          "id": "Q18",
+          "zone": 2,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 1.0,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2495,
+          "lat_ms": 3428.9504999997007,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": []
+        },
+        {
+          "id": "Q19",
+          "zone": 2,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2502,
+          "lat_ms": 4134.639600000355,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "95942:Điều 418"
+          ]
+        },
+        {
+          "id": "Q22",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3557.9373999999007,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q23",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 3569.4361999999273,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q24",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3393,
+          "lat_ms": 3526.137600000311,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q25",
+          "zone": 3,
+          "type": "A1",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3073,
+          "lat_ms": 3435.5743999999504,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q26",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.3333333333333333,
+          "mrr": 0.5,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 3840,
+          "lat_ms": 4200.130100000024,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 21",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q27",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3200,
+          "lat_ms": 4267.33299999978,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165770:Điều 22",
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q28",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.125,
+          "ev_comp": 0.3333333333333333,
+          "cit_match": 1.0,
+          "pack_chars": 3675,
+          "lat_ms": 4311.0452000000805,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 10",
+            "165913:Điều 52",
+            "95942:Điều 119"
+          ]
+        },
+        {
+          "id": "Q29",
+          "zone": 3,
+          "type": "A2",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 0.5,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3527,
+          "lat_ms": 4198.550300000079,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "168208:Điều 41"
+          ]
+        },
+        {
+          "id": "Q30",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.25,
+          "mrr": 0.3333333333333333,
+          "ev_comp": 0.5,
+          "cit_match": 1.0,
+          "pack_chars": 3774,
+          "lat_ms": 4992.720299999746,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 12",
+            "171147:Điều 22",
+            "171147:Đầu văn bản"
+          ]
+        },
+        {
+          "id": "Q31",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 0.25,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3064,
+          "lat_ms": 4079.2013999998744,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 26"
+          ]
+        },
+        {
+          "id": "Q32",
+          "zone": 3,
+          "type": "A3",
+          "hit5": 1.0,
+          "recall5": 0.6666666666666666,
+          "mrr": 1.0,
+          "ev_comp": 0.6666666666666666,
+          "cit_match": 1.0,
+          "pack_chars": 2877,
+          "lat_ms": 4055.657799999608,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "132957:Điều 43"
+          ]
+        },
+        {
+          "id": "Q33",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 2613,
+          "lat_ms": 3710.4340999999295,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q34",
+          "zone": 3,
+          "type": "A4",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3842.7669000002425,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 38"
+          ]
+        },
+        {
+          "id": "Q35",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 1.0,
+          "recall5": 0.5,
+          "mrr": 1.0,
+          "ev_comp": 1.0,
+          "cit_match": 1.0,
+          "pack_chars": 3436,
+          "lat_ms": 3931.3559000001987,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "165913:Điều 52"
+          ]
+        },
+        {
+          "id": "Q36",
+          "zone": 3,
+          "type": "A5",
+          "hit5": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.0625,
+          "ev_comp": 0.0,
+          "cit_match": 1.0,
+          "pack_chars": 3520,
+          "lat_ms": 3661.2269000002016,
+          "rpc_retries": 0,
+          "rpc_timed_out": false,
+          "missing_top5": [
+            "179252:Điều 3",
+            "179252:Điều 38"
+          ]
+        }
+      ]
+    }
+  ],
+  "two_clean_each": true,
+  "rescued": [
+    {
+      "id": "Q17",
+      "p10": 0.5,
+      "p12": 1.0
+    }
+  ],
+  "regressed": [],
+  "hit5_changed": [],
+  "added_pack_chars": 564.8,
+  "added_pack_est_tokens": 141.2
+}

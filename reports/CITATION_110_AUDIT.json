@@ -1,0 +1,5 @@
+{
+  "total_targets": 110,
+  "valid_internal_links": 110,
+  "viewer_url_pattern": "http://localhost:5173/source.html?id={vbpl_id}&start={start}&end={end}"
+}

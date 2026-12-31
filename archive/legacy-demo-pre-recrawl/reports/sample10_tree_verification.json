@@ -1,0 +1,255 @@
+{
+  "verified_at": "2026-12-13T03:04:21.656206+00:00",
+  "sample_doc_ids": [
+    "16748",
+    "95942",
+    "123514",
+    "14957",
+    "179572",
+    "a1949f80-688f-11f1-86d3-03b574f4bb73",
+    "30948",
+    "170641",
+    "15694",
+    "6260"
+  ],
+  "backlog_excluded_count": 24,
+  "backlog_overlap_count": 0,
+  "total_docs": 10,
+  "manifest_sha256_matched_docs": 10,
+  "total_nodes": 4911,
+  "node_counts_by_type": {
+    "document": 10,
+    "article": 1035,
+    "clause": 2662,
+    "point": 1046,
+    "section": 80,
+    "chapter": 62,
+    "appendix_form": 3,
+    "non_article_section": 13
+  },
+  "total_chunks": 1257,
+  "orphan_chunks": 0,
+  "match_status_counts": {
+    "exact": 1257
+  },
+  "exceptions": [],
+  "per_document": [
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "version_id": "c47e0866-70ae-57f7-915e-0d3c3163cfde",
+      "manifest_timestamp": "20261210T135405+0700",
+      "normalized_sha256": "8153677ddb9463fcde56f9866f2d1f8dbd2ff131e7f6210caac1dd7c52860a9c",
+      "manifest_sha256_match": true,
+      "node_count": 1343,
+      "node_counts_by_type": {
+        "document": 1,
+        "article": 222,
+        "clause": 629,
+        "point": 441,
+        "section": 32,
+        "chapter": 18
+      },
+      "chunk_count": 278,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 278
+      }
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "version_id": "16fb55dd-2b49-5243-81c2-6cdb4a6f9f97",
+      "manifest_timestamp": "20261210T131355+0700",
+      "normalized_sha256": "62049c64380575a1c240abc9f6c1f1e7a3d08aefac9a23fb4363596eaa78d90a",
+      "manifest_sha256_match": true,
+      "node_count": 2489,
+      "node_counts_by_type": {
+        "document": 1,
+        "chapter": 27,
+        "article": 689,
+        "clause": 1418,
+        "section": 42,
+        "point": 312
+      },
+      "chunk_count": 716,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 716
+      }
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "version_id": "0cd4891a-27d9-5093-a574-65797ad745e3",
+      "manifest_timestamp": "20261210T132627+0700",
+      "normalized_sha256": "cac9931f4758ee268e54b787b7ec5a866cf1c0f650e6de4fdefab08d21058d20",
+      "manifest_sha256_match": true,
+      "node_count": 521,
+      "node_counts_by_type": {
+        "document": 1,
+        "chapter": 6,
+        "article": 60,
+        "clause": 264,
+        "point": 186,
+        "section": 4
+      },
+      "chunk_count": 88,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 88
+      }
+    },
+    {
+      "vbpl_id": "14957",
+      "so_ky_hieu": "138/2006/NĐ-CP",
+      "version_id": "a82ca817-d4ab-5bac-a37c-36ec5a27e106",
+      "manifest_timestamp": "20261210T134124+0700",
+      "normalized_sha256": "91a71bc0349c4d9442d2b2a81460220237e34bbdb0e6d8ba8cae734338fd4994",
+      "manifest_sha256_match": true,
+      "node_count": 66,
+      "node_counts_by_type": {
+        "document": 1,
+        "chapter": 3,
+        "article": 22,
+        "clause": 38,
+        "point": 2
+      },
+      "chunk_count": 23,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 23
+      }
+    },
+    {
+      "vbpl_id": "179572",
+      "so_ky_hieu": "12/2025/TT-BKHCN",
+      "version_id": "8b77eddd-19be-5a94-9052-69af3712b060",
+      "manifest_timestamp": "20261210T144529+0700",
+      "normalized_sha256": "870ebf947fee1172b928d0e6d554d2e37b8702d2bf359da5b1790534eb53d30f",
+      "manifest_sha256_match": true,
+      "node_count": 131,
+      "node_counts_by_type": {
+        "document": 1,
+        "chapter": 4,
+        "article": 14,
+        "clause": 95,
+        "point": 15,
+        "appendix_form": 2
+      },
+      "chunk_count": 35,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 35
+      }
+    },
+    {
+      "vbpl_id": "a1949f80-688f-11f1-86d3-03b574f4bb73",
+      "so_ky_hieu": "42/VBHN-BCT",
+      "version_id": "827ee2ae-fbc6-55f4-a0ea-7b8299afff23",
+      "manifest_timestamp": "20261210T144529+0700",
+      "normalized_sha256": "3cccd4ca680a340ceb597b2c95038ff6d2db6b84dcad48fdc3aa4a6eaf8c8abc",
+      "manifest_sha256_match": true,
+      "node_count": 147,
+      "node_counts_by_type": {
+        "document": 1,
+        "chapter": 4,
+        "article": 24,
+        "clause": 74,
+        "point": 40,
+        "section": 2,
+        "appendix_form": 1,
+        "non_article_section": 1
+      },
+      "chunk_count": 33,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 33
+      }
+    },
+    {
+      "vbpl_id": "30948",
+      "so_ky_hieu": "19/1997/TC-HCSN",
+      "version_id": "726d241a-27e1-56f6-9096-15e3047b8448",
+      "manifest_timestamp": "20261210T163856+0700",
+      "normalized_sha256": "101647a297b87dfd5b014e3f47bbf5662c62235cee49b343d4a7c2b17da893bc",
+      "manifest_sha256_match": true,
+      "node_count": 11,
+      "node_counts_by_type": {
+        "document": 1,
+        "non_article_section": 3,
+        "clause": 7
+      },
+      "chunk_count": 6,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 6
+      }
+    },
+    {
+      "vbpl_id": "170641",
+      "so_ky_hieu": "06/2024/TT-BKHCN",
+      "version_id": "9f9103de-206f-5948-863c-113666324386",
+      "manifest_timestamp": "20261210T132627+0700",
+      "normalized_sha256": "21c099aeb1614279e09f5cf388b146112c687986fb088ae060785ea9d8433546",
+      "manifest_sha256_match": true,
+      "node_count": 103,
+      "node_counts_by_type": {
+        "document": 1,
+        "article": 4,
+        "clause": 47,
+        "point": 50,
+        "non_article_section": 1
+      },
+      "chunk_count": 31,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 31
+      }
+    },
+    {
+      "vbpl_id": "15694",
+      "so_ky_hieu": "746/2005/NQ-UBTVQH11",
+      "version_id": "9ed70e76-71a8-52a6-8c79-3cb9ecfd4421",
+      "manifest_timestamp": "20261210T144529+0700",
+      "normalized_sha256": "0436cbd206b7f393dc1705f32e75a33d89862312a42eec5cb298fee56ac1fa33",
+      "manifest_sha256_match": true,
+      "node_count": 2,
+      "node_counts_by_type": {
+        "document": 1,
+        "non_article_section": 1
+      },
+      "chunk_count": 1,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 1
+      }
+    },
+    {
+      "vbpl_id": "6260",
+      "so_ky_hieu": "825/2000/TT-BKHCNMT",
+      "version_id": "c7565e4f-c646-5bb8-bc5d-1fda06ecfa34",
+      "manifest_timestamp": "20261210T135405+0700",
+      "normalized_sha256": "4b863ae7ef95fd00a57d3c92a34f66aa0731c73f9dbe5546bc98ec2b2fd0ca04",
+      "manifest_sha256_match": true,
+      "node_count": 98,
+      "node_counts_by_type": {
+        "document": 1,
+        "non_article_section": 7,
+        "clause": 90
+      },
+      "chunk_count": 46,
+      "orphan_count": 0,
+      "match_counts": {
+        "exact": 46
+      }
+    }
+  ],
+  "idempotency": {
+    "duplicate_node_ids_run1": 0,
+    "duplicate_chunk_ids_run1": 0,
+    "identical_node_ids_across_runs": true,
+    "identical_chunk_ids_across_runs": true,
+    "passed": true
+  }
+}

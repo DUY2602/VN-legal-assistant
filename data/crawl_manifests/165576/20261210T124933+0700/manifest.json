@@ -1,0 +1,56 @@
+{
+  "id": "165576",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "165576",
+    "Số ký hiệu": "03/2024/TT-BCT",
+    "Tên văn bản": "Thông tư số 03/2024/TT-BCT sửa đổi, bổ sung một số điều của các Thông tư của Bộ trưởng  Bộ Công Thương trong lĩnh vực nhượng quyền thương mại, văn phòng đại diện và chi nhánh của thương nhân nước ngoài,  hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến mua bán hàng hóa của nhà cung cấp dịch vụ nước ngoài",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/165576",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/165576/20261210T124933+0700/165576.html",
+      "format": "html",
+      "size_bytes": 113623,
+      "page_count": null,
+      "sha256": "490960869c6c2b7930ac79174c2b178212d6cd1c24824db2a5e48716d9ef0b38"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:37+07:00",
+  "extracted_at": "2026-12-10T12:49:37+07:00",
+  "reviewed_at": "2026-12-10T12:49:37+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "22bcaf1d57a085330abf06a12727ba626a114c7e50dc5187d81a715722c4f1bd",
+  "normalized_sha256": "a0682226dc413466a939d7c1523dc02b097e1a63929434039c31ad65f6f51bc7",
+  "extracted_char_count": 7577,
+  "normalized_char_count": 7504,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 3,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 10,
+    "num_points": 10,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

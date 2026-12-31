@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_497",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nhập khẩu và gia công hàng hóa CNTT thuộc danh mục cấm",
+  "naming_reason": "Rút từ tên văn bản nguồn: Việc nhập khẩu hàng hóa thuộc danh mục sản phẩm công nghệ thông tin đã… (26/2025/TT-BKHCN). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "625616bd-45bf-560d-8b9d-1273f69e0f84",
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 2116,
+      "span_end_char": 4102
+    },
+    {
+      "node_id": "edaa12cf-f318-5c5c-8be7-bac5d4927354",
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "label": "Điều 6",
+      "span_start_char": 9362,
+      "span_end_char": 9811
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "node_id": "625616bd-45bf-560d-8b9d-1273f69e0f84",
+      "node_label": "Điều 2",
+      "chunk_id": "625616bd-45bf-560d-8b9d-1273f69e0f84",
+      "evidence_start": 2116,
+      "evidence_end": 2336,
+      "evidence_text": "Điều 2. Giải thích từ ngữ\n1. Hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu là các sản phẩm công nghệ thông tin đã được thương mại hóa và đưa vào sử dụng; không áp dụng đối với các sản ",
+      "evidence_sha256": "837d574e55305a28f66d57c3be57262219aac0f190584c8d53d1d3b4156a22d1"
+    },
+    {
+      "vbpl_id": "186084",
+      "so_ky_hieu": "26/2025/TT-BKHCN",
+      "node_id": "edaa12cf-f318-5c5c-8be7-bac5d4927354",
+      "node_label": "Điều 6",
+      "chunk_id": "edaa12cf-f318-5c5c-8be7-bac5d4927354",
+      "evidence_start": 9362,
+      "evidence_end": 9582,
+      "evidence_text": "Điều 6. Điều khoản chuyển tiếp\nThương nhân đã được cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu và cho phép thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản",
+      "evidence_sha256": "18aa2e99afb7210e74358d80edbcb88ce1aceca6b40b10934a00f65796e420f2"
+    }
+  ],
+  "source_topic_name": "Thông tư số 26/2025/TT-BKHCN Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài — Nội dung cùng văn bản · Điều 2",
+  "topic_keywords": [
+    "Nhập khẩu và gia công hàng hóa CNTT thuộc danh mục cấm",
+    "Thông tư số 26/2025/TT-BKHCN Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài — Nội dung cùng văn bản · Điều 2"
+  ]
+}

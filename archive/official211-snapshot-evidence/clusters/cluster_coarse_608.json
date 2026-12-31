@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_608",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sở hữu và quyền sở hữu công nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: sở hữu; quyền sở hữu công nghiệp. Văn bản nguồn: 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "8c213446-1837-586f-9358-77b63c161e65",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 6",
+      "span_start_char": 13149,
+      "span_end_char": 14975
+    },
+    {
+      "node_id": "7f5ff981-51fe-54aa-9ed1-1a173f42b82a",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 9a",
+      "span_start_char": 18220,
+      "span_end_char": 20880
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1659c3ec-1d4e-5708-9c0b-3a39bf5a5f98",
+      "canonical_name": "Bộ Khoa học và Công nghệ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "8c213446-1837-586f-9358-77b63c161e65",
+      "node_label": "Điều 6",
+      "chunk_id": "54cf9fe1-9a00-56e2-930c-0d6941e66221",
+      "evidence_start": 13965,
+      "evidence_end": 13991,
+      "evidence_text": "theo quy định tại Điều 147",
+      "evidence_sha256": "c27d6087554c48ffa000869cd594effb3b2d085b8f6426e6395292798ad62827"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "7f5ff981-51fe-54aa-9ed1-1a173f42b82a",
+      "node_label": "Điều 9a",
+      "chunk_id": "8d36b83b-afeb-59f9-bd65-6b89708a343b",
+      "evidence_start": 18677,
+      "evidence_end": 18693,
+      "evidence_text": "giao dịch dân sự",
+      "evidence_sha256": "503eef80bbac1b1468c59ce6f8d082d495cfd752472d8c8a637dc111b52c2ece"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "sở hữu · quyền sở hữu công nghiệp",
+  "topic_keywords": [
+    "Sở hữu và quyền sở hữu công nghiệp",
+    "sở hữu · quyền sở hữu công nghiệp",
+    "quyền sở hữu công nghiệp",
+    "Doanh nghiệp",
+    "Bộ Khoa học và Công nghệ",
+    "quyền sử dụng",
+    "TÁC GIẢ",
+    "CHÍNH PHỦ"
+  ]
+}

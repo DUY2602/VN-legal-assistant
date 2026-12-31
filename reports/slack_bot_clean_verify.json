@@ -1,0 +1,17 @@
+[
+  {
+    "case": "channel_mention_answerable",
+    "latency_ms": 35273.2,
+    "reply": "Tìm thấy các căn cứ pháp lý liên quan:\n1. *50/2005/QH11 · Điều 6*\n   _Điều 6. Căn cứ phát sinh, xác lập quyền sở hữu trí tuệ 1. Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất ..._\n2. *50/2005/QH11 · Điều 13*\n   _Mục 1 ĐIỀU KIỆN BẢO HỘ QUYỀN TÁC GIẢ Điều 13. Tác giả, chủ sở hữu quyền tác giả có tác phẩm được bảo hộ quyền tác giả 1. Tổ chức, cá nhân có tác phẩm được bảo h..._\n3. *50/2005/QH11 · Điều 49*\n   _Chương V CHỨNG NHẬN ĐĂNG KÝ QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Điều 49. Đăng ký quyền tác giả, quyền liên quan 1. Đăng ký quyền tác giả, quyền liên quan là việc tác..._"
+  },
+  {
+    "case": "channel_mention_abstain",
+    "latency_ms": 9050.8,
+    "reply": "Chưa đủ căn cứ trong kho tri thức hiện tại để trả lời câu hỏi này. Bạn vui lòng thu hẹp phạm vi hoặc bổ sung thêm thông tin, văn bản cần tra cứu."
+  },
+  {
+    "case": "dm_answerable",
+    "latency_ms": 9902.5,
+    "reply": "Tìm thấy các căn cứ pháp lý liên quan:\n1. *91/2025/QH15 · Điều 2*\n   _Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc gi..._\n2. *91/2025/QH15 · Điều 14*\n   _6. Việc khử nhân dạng dữ liệu cá nhân được quy định như sau: a) Cơ quan, tổ chức, cá nhân khử nhận dạng dữ liệu cá nhân có trách nhiệm kiểm soát và giám sát chặ..._\n3. *91/2025/QH15 · Điều 14*\n   _Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân 1. Việc xóa, hủy dữ liệu cá nhân được thực hiện trong các trường hợp sau đây: a) Chủ thể dữ liệu cá nhân có yêu..._"
+  }
+]

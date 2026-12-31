@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_348",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Yêu cầu của việc tổ chức lấy ý kiến nhân dân",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Yêu cầu của việc tổ chức lấy ý kiến Nhân dân; văn bản nguồn: 857/NQ-UBTVQH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "d19f5007-05b2-5046-9485-4fec4f112846",
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "label": "Điều 1",
+      "span_start_char": 529,
+      "span_end_char": 784
+    },
+    {
+      "node_id": "c2e27b98-d943-5fbc-9ac0-8f52ebe17cfe",
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "label": "Điều 2",
+      "span_start_char": 784,
+      "span_end_char": 1251
+    },
+    {
+      "node_id": "e74fc62f-e959-5cdb-84f4-3e0f97f51679",
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "label": "Điều 3",
+      "span_start_char": 1251,
+      "span_end_char": 1934
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "node_id": "d19f5007-05b2-5046-9485-4fec4f112846",
+      "node_label": "Điều 1",
+      "chunk_id": "d19f5007-05b2-5046-9485-4fec4f112846",
+      "evidence_start": 529,
+      "evidence_end": 749,
+      "evidence_text": "Điều 1. Tổ chức lấy ý kiến Nhân dân về dự thảo Bộ luật dân sự (sửa đổi)\nGiao Chính phủ tổ chức lấy ý kiến Nhân dân về dự thảo Bộ luật dân sự (sửa đổi) đã được chỉnh lý trên cơ sở tiếp thu ý kiến của đại biểu Quốc hội tại",
+      "evidence_sha256": "41d0c64c52e7d78a6846885a13ead6c22f230cc7ce15d5ef9271c173ff99e906"
+    },
+    {
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "node_id": "c2e27b98-d943-5fbc-9ac0-8f52ebe17cfe",
+      "node_label": "Điều 2",
+      "chunk_id": "c2e27b98-d943-5fbc-9ac0-8f52ebe17cfe",
+      "evidence_start": 784,
+      "evidence_end": 1004,
+      "evidence_text": "Điều 2. Mục đích của việc tổ chức lấy ý kiến Nhân dân\nPhát huy quyền làm chủ, huy động trí tuệ của Nhân dân trong việc góp ý vào nội dung dự thảo Bộ luật dân sự (sửa đổi), bảo đảm cụ thể hóa quy định của Hiến pháp về côn",
+      "evidence_sha256": "f871e6c93b7d07615cdfdab0111c364da67ab4ab2b630268179e5970ba74c18f"
+    },
+    {
+      "vbpl_id": "46783",
+      "so_ky_hieu": "857/NQ-UBTVQH13",
+      "node_id": "e74fc62f-e959-5cdb-84f4-3e0f97f51679",
+      "node_label": "Điều 3",
+      "chunk_id": "e74fc62f-e959-5cdb-84f4-3e0f97f51679",
+      "evidence_start": 1251,
+      "evidence_end": 1471,
+      "evidence_text": "Điều 3. Yêu cầu của việc tổ chức lấy ý kiến Nhân dân\n1. Tổ chức lấy ý kiến Nhân dân với các hình thức thích hợp, tạo điều kiện thuận lợi để các tầng lớp Nhân dân góp ý vào dự thảo Bộ luật dân sự (sửa đổi). Việc tổ chức l",
+      "evidence_sha256": "61c2d90bdd74a3ea018facc642a69e710304deebf9caa2509a7db9bd7f6fbd6e"
+    }
+  ],
+  "source_topic_name": "chức lấy ý · Điều 1",
+  "topic_keywords": [
+    "Yêu cầu của việc tổ chức lấy ý kiến nhân dân",
+    "chức lấy ý · Điều 1"
+  ]
+}

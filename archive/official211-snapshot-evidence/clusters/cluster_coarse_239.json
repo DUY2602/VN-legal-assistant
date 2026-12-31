@@ -1,0 +1,107 @@
+{
+  "cluster_id": "cluster_coarse_239",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chuẩn bị phiên họp giải quyết tranh chấp",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chuẩn bị phiên họp giải quyết tranh chấp; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "070d6488-81eb-546e-ba5d-0148fcaac344",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 54",
+      "span_start_char": 50190,
+      "span_end_char": 50643
+    },
+    {
+      "node_id": "864b7c2d-d263-5578-a250-8a3907574ed6",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 56",
+      "span_start_char": 51309,
+      "span_end_char": 52148
+    },
+    {
+      "node_id": "d030d6dc-aac9-58ba-ae04-c4e77ab5991b",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 57",
+      "span_start_char": 52148,
+      "span_end_char": 52862
+    },
+    {
+      "node_id": "d20d85d8-b4d4-58cb-8666-0130bbea63f3",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 58",
+      "span_start_char": 52862,
+      "span_end_char": 53356
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3b8e3248-c4c6-5f6c-9380-7965b7b9d22e",
+      "canonical_name": "Trong trường hợp này, Hội đồng trọng tài tiếp tục giải quyết tranh chấp nếu bị đơn có yêu cầ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "98a11bdc-acf4-5bb4-9db8-96db9cb15da3",
+      "canonical_name": "không được Hội đồng trọng tài chấp thuận thì bị coi là đã rút đơn khởi kiện",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4a1d6906-5bd6-5a58-ab8e-cbeb75d6ffce",
+      "canonical_name": "không được Hội đồng trọng tài chấp thuận thì Hội đồng trọng tài vẫn tiếp tục giải",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "864b7c2d-d263-5578-a250-8a3907574ed6",
+      "node_label": "Điều 56",
+      "chunk_id": "b5bc9c39-4625-55ca-96ba-13a057cbed2e",
+      "evidence_start": 51582,
+      "evidence_end": 51674,
+      "evidence_text": "Trong trường hợp này, Hội đồng trọng tài tiếp tục giải quyết tranh chấp nếu bị đơn có yêu cầ",
+      "evidence_sha256": "576d2f57a5afa5d99aaa8a8d40a1e7aee1079d8baa5121049fee58fe5e353102"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "070d6488-81eb-546e-ba5d-0148fcaac344",
+      "node_label": "Điều 54",
+      "chunk_id": "070d6488-81eb-546e-ba5d-0148fcaac344",
+      "evidence_start": 50190,
+      "evidence_end": 50410,
+      "evidence_text": "Điều 54. Chuẩn bị phiên họp giải quyết tranh chấp\n1. Trường hợp các bên không có thoả thuận khác hoặc quy tắc tố tụng của Trung tâm trọng tài không có quy định khác, thời gian và địa điểm mở phiên họp do Hội đồng trọng t",
+      "evidence_sha256": "93b8f1a83619efb0f974a0cbc2fdad185584be6df49d82221bfdb0c7044107d2"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "d030d6dc-aac9-58ba-ae04-c4e77ab5991b",
+      "node_label": "Điều 57",
+      "chunk_id": "d030d6dc-aac9-58ba-ae04-c4e77ab5991b",
+      "evidence_start": 52148,
+      "evidence_end": 52368,
+      "evidence_text": "Điều 57. Hoãn phiên họp giải quyết tranh chấp\nKhi có lý do chính đáng, một hoặc các bên có thể yêu cầu Hội đồng trọng tài hoãn phiên họp giải quyết tranh chấp. Yêu cầu hoãn phiên họp giải quyết tranh chấp phải được lập b",
+      "evidence_sha256": "977a571b6319f0c1b0979bee523e9cec0716da36559cb0bc28aa30ea72efbab3"
+    }
+  ],
+  "source_topic_name": "phiên họp giải · Trong trường hợp này, Hội đồng trọng tài tiếp tục giải quyết tranh chấp nếu bị đơn có yêu cầ",
+  "topic_keywords": [
+    "Chuẩn bị phiên họp giải quyết tranh chấp",
+    "phiên họp giải · Trong trường hợp này, Hội đồng trọng tài tiếp tục giải quyết tranh chấp nếu bị đơn có yêu cầ",
+    "Trong trường hợp này, Hội đồng trọng tài tiếp tục giải quyết tranh chấp nếu bị đơn có yêu cầ",
+    "không được Hội đồng trọng tài chấp thuận thì bị coi là đã rút đơn khởi kiện",
+    "không được Hội đồng trọng tài chấp thuận thì Hội đồng trọng tài vẫn tiếp tục giải"
+  ]
+}

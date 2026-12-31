@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_334",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Hồ sơ xin cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Hồ sơ xin cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng; văn bản nguồn: 37/2009/TT-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "45ff766f-51d7-5848-abb3-b3aa2d395479",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 1775,
+      "span_end_char": 3716
+    },
+    {
+      "node_id": "b6d96c57-d48d-5df2-940b-2de9d669fa62",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 4494,
+      "span_end_char": 5207
+    },
+    {
+      "node_id": "b6ba1dbe-b111-5b2c-b587-eeea9c56c0e9",
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "label": "Điều 14",
+      "span_start_char": 15897,
+      "span_end_char": 16189
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "node_id": "45ff766f-51d7-5848-abb3-b3aa2d395479",
+      "node_label": "Điều 3",
+      "chunk_id": "78d87dfc-16b7-5533-9366-2f2b9919684d",
+      "evidence_start": 1939,
+      "evidence_end": 1986,
+      "evidence_text": "quy định tại Điều 16 Nghị định số 26/2007/NĐ-CP",
+      "evidence_sha256": "5ed1378b0708f4240f211eebb52c4bf90819d70868ac8c4c40729311426da06b"
+    },
+    {
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "node_id": "b6d96c57-d48d-5df2-940b-2de9d669fa62",
+      "node_label": "Điều 5",
+      "chunk_id": "79905eab-227f-5763-a66a-e434177641f4",
+      "evidence_start": 4816,
+      "evidence_end": 4868,
+      "evidence_text": "theo quy định tại Điều 46 Nghị định số 26/2007/NĐ-CP",
+      "evidence_sha256": "47cfece60db64aeb2571a5ac3f44647d8adf0d21b1a7d2d18f9a66c2c0f09076"
+    },
+    {
+      "vbpl_id": "26001",
+      "so_ky_hieu": "37/2009/TT-BTTTT",
+      "node_id": "b6ba1dbe-b111-5b2c-b587-eeea9c56c0e9",
+      "node_label": "Điều 14",
+      "chunk_id": "b6ba1dbe-b111-5b2c-b587-eeea9c56c0e9",
+      "evidence_start": 15897,
+      "evidence_end": 16117,
+      "evidence_text": "Điều 14. Phí và lệ phí\nCác cơ quan, tổ chức có trách nhiệm nộp phí và lệ phí khi thực hiện các thủ tục cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số. Trung tâm Chứng thực chữ ký số quốc g",
+      "evidence_sha256": "423675139a892e4d35a581280706a419af1c2975d35246c28bd348376e9ded46"
+    }
+  ],
+  "source_topic_name": "chữ ký số · Điều 3",
+  "topic_keywords": [
+    "Hồ sơ xin cấp phép cung cấp dịch vụ chứng thực chữ ký số công cộng",
+    "chữ ký số · Điều 3"
+  ]
+}

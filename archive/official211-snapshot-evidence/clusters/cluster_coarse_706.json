@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_706",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS",
+  "naming_reason": "Rút từ tên văn bản nguồn: Công bố chi tiết danh mục sản phẩm công nghệ thông tin đã qua sử dụng… (11/2018/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "909c0399-334d-578a-ae3b-455dc8b21e7d",
+      "vbpl_id": "137479",
+      "so_ky_hieu": "11/2018/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 886,
+      "span_end_char": 1322
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "137479",
+      "so_ky_hieu": "11/2018/TT-BTTTT",
+      "node_id": "909c0399-334d-578a-ae3b-455dc8b21e7d",
+      "node_label": "Điều 1",
+      "chunk_id": "909c0399-334d-578a-ae3b-455dc8b21e7d",
+      "evidence_start": 886,
+      "evidence_end": 1106,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\na) Phạm vi điều chỉnh\nThông tư này công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS tại Phụ lục kèm theo (sau đây gọi t",
+      "evidence_sha256": "b1fed28e902aa1ea03cee448633f3a2e26327f5231ba98cd823ff8c406c6fa59"
+    }
+  ],
+  "source_topic_name": "Thông tư số 11/2018/TT-BTTTT Công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS",
+    "Thông tư số 11/2018/TT-BTTTT Công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS — Nội dung cùng văn bản · Điều 1"
+  ]
+}

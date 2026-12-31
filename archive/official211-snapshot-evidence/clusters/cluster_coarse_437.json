@@ -1,0 +1,95 @@
+{
+  "cluster_id": "cluster_coarse_437",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Đối với cơ quan tiếp nhận yêu cầu chứng thực",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đối với cơ quan tiếp nhận yêu cầu chứng thực; văn bản nguồn: 92/2015/QH13; 116/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [
+    "2. Hợp đồng / dân sự / thương mại / tranh chấp"
+  ],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c19a994f-ca99-5532-b08a-e1156397f159",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 94",
+      "span_start_char": 96261,
+      "span_end_char": 96734
+    },
+    {
+      "node_id": "b926094a-8b81-5ca5-95a3-847d41379182",
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "label": "Điều 28",
+      "span_start_char": 60839,
+      "span_end_char": 61500
+    },
+    {
+      "node_id": "43e8c9a1-6ad4-572d-ad4d-3d26dbac655a",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 12",
+      "span_start_char": 13306,
+      "span_end_char": 13942
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "43e8c9a1-6ad4-572d-ad4d-3d26dbac655a",
+      "node_label": "Điều 12",
+      "chunk_id": "74c0f990-3194-587c-a089-234f222248ca",
+      "evidence_start": 13664,
+      "evidence_end": 13688,
+      "evidence_text": "theo quy định tại Điều 8",
+      "evidence_sha256": "ee2b7690b3fc496fbe75316f72f0dafd494866c7cae024e02760e125c2564eb2"
+    },
+    {
+      "vbpl_id": "187039",
+      "so_ky_hieu": "116/2025/QH15",
+      "node_id": "b926094a-8b81-5ca5-95a3-847d41379182",
+      "node_label": "Điều 28",
+      "chunk_id": "75c94194-9277-5423-bdb4-30b27dfe955b",
+      "evidence_start": 61462,
+      "evidence_end": 61471,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "c19a994f-ca99-5532-b08a-e1156397f159",
+      "node_label": "Điều 94",
+      "chunk_id": "c82bd2b0-5b47-5060-8e5f-6efb8b255e5a",
+      "evidence_start": 96374,
+      "evidence_end": 96381,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · CHÍNH PHỦ · Điều 94",
+  "topic_keywords": [
+    "Đối với cơ quan tiếp nhận yêu cầu chứng thực",
+    "dữ liệu · CHÍNH PHỦ · Điều 94",
+    "dữ liệu",
+    "CHÍNH PHỦ"
+  ]
+}

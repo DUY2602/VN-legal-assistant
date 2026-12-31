@@ -1,0 +1,136 @@
+{
+  "cluster_id": "cluster_coarse_200",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời; văn bản nguồn: 54/2010/QH12.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "31a3a0b8-3172-57e3-b904-1a68038bb174",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 49",
+      "span_start_char": 43248,
+      "span_end_char": 44779
+    },
+    {
+      "node_id": "c91d2eda-bc66-5973-8a9a-75e780a35428",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 50",
+      "span_start_char": 44779,
+      "span_end_char": 46550
+    },
+    {
+      "node_id": "7607c820-ce49-5012-a084-01bb3e8d61d5",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 51",
+      "span_start_char": 46550,
+      "span_end_char": 48080
+    },
+    {
+      "node_id": "98b447ba-4492-59e2-85c8-f45532f2bb1c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 52",
+      "span_start_char": 48080,
+      "span_end_char": 48392
+    },
+    {
+      "node_id": "b3a5c769-cf85-5795-abf5-153498ffafb2",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 53",
+      "span_start_char": 48392,
+      "span_end_char": 50146
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "673d54db-1ae8-572f-b2d2-e754b866e03e",
+      "canonical_name": "có quyền buộc bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời thực hiện nghĩa vụ bảo",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "029cbbf7-279d-546a-b09e-2b4d21e28cf5",
+      "canonical_name": "có quyền khởi kiện ra Tòa án để yêu cầu giải quyết bồi thường theo quy định của pháp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f2c8c331-e04b-5daa-9883-0992aa68a5b3",
+      "canonical_name": "Trong thời hạn 03 ngày làm việc, kể từ ngày nhận đơn, ngay sau khi bên",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0d164dab-ed7b-5f52-82c9-c08f4167e855",
+      "canonical_name": "trừ trường hợp bên yêu cầu Hội đồng trọng tài áp dụng biện pháp khẩn cấp tạm thời phải chị",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e056611f-419b-547c-9752-e7123d67678c",
+      "canonical_name": "có nghĩa vụ chấm dứt theo quy định của pháp luật",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "633e8314-ffba-592d-8c54-10ea05b4e5ed",
+      "canonical_name": "có quyền thay đổi, bổ sung, hủy bỏ biện pháp khẩn cấp tạm thời vào bất kỳ thời điểm",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "7607c820-ce49-5012-a084-01bb3e8d61d5",
+      "node_label": "Điều 51",
+      "chunk_id": "27c5968a-4493-5cb4-93de-666b05fde2f2",
+      "evidence_start": 46903,
+      "evidence_end": 46928,
+      "evidence_text": "theo quy định tại Điều 50",
+      "evidence_sha256": "bfad27995d9adf30ea8b9db4f01b8087d8a2ca659bf57e04ea3ccde809aa6743"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "b3a5c769-cf85-5795-abf5-153498ffafb2",
+      "node_label": "Điều 53",
+      "chunk_id": "82011c9e-253d-51f6-8332-48eb6cee6723",
+      "evidence_start": 50040,
+      "evidence_end": 50129,
+      "evidence_text": "trừ trường hợp yêu cầu áp dụng biện pháp khẩn cấp tạm thời không thuộc thẩm quyền của Hội",
+      "evidence_sha256": "da66273a80d8dc2bed939bbf5d7efa8265760cfe5d40aabb53fc287e49a8afdc"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "31a3a0b8-3172-57e3-b904-1a68038bb174",
+      "node_label": "Điều 49",
+      "chunk_id": "d8ced237-3bbe-5b66-9219-c9fe5fa520a8",
+      "evidence_start": 44343,
+      "evidence_end": 44427,
+      "evidence_text": "có quyền buộc bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời thực hiện nghĩa vụ bảo",
+      "evidence_sha256": "49fac7352ef8e433318bbd14230162bd718cac52156398dfa000adcc5d8e555f"
+    }
+  ],
+  "source_topic_name": "khẩn cấp tạm · có quyền buộc bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời thực hiện nghĩa vụ bảo",
+  "topic_keywords": [
+    "Trách nhiệm của bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời",
+    "khẩn cấp tạm · có quyền buộc bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời thực hiện nghĩa vụ bảo",
+    "có quyền buộc bên yêu cầu áp dụng biện pháp khẩn cấp tạm thời thực hiện nghĩa vụ bảo",
+    "có quyền khởi kiện ra Tòa án để yêu cầu giải quyết bồi thường theo quy định của pháp",
+    "Trong thời hạn 03 ngày làm việc, kể từ ngày nhận đơn, ngay sau khi bên",
+    "trừ trường hợp bên yêu cầu Hội đồng trọng tài áp dụng biện pháp khẩn cấp tạm thời phải chị",
+    "có nghĩa vụ chấm dứt theo quy định của pháp luật",
+    "có quyền thay đổi, bổ sung, hủy bỏ biện pháp khẩn cấp tạm thời vào bất kỳ thời điểm"
+  ]
+}

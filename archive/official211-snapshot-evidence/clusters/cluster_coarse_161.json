@@ -1,0 +1,130 @@
+{
+  "cluster_id": "cluster_coarse_161",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thỏa thuận hòa giải",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thỏa thuận hòa giải; văn bản nguồn: 22/2017/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "d24ef5b8-d9fd-5e6a-93b6-f87468c2ad7e",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 9333,
+      "span_end_char": 9543
+    },
+    {
+      "node_id": "e11aecb0-e261-5bf4-a1ba-c177931c558c",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 9543,
+      "span_end_char": 9987
+    },
+    {
+      "node_id": "f5888aaf-f7cf-5719-a840-ae25b02cd566",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 10914,
+      "span_end_char": 11771
+    },
+    {
+      "node_id": "f71ca755-4d35-58d6-a22e-bb259b431416",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 11771,
+      "span_end_char": 12554
+    },
+    {
+      "node_id": "1057f8dc-e58a-5ae1-a68d-124506280587",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 12554,
+      "span_end_char": 12697
+    },
+    {
+      "node_id": "3112fbb2-e079-51d5-b611-a7609c208427",
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 12697,
+      "span_end_char": 13009
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "0710c75c-a2d4-59fd-b5bb-996d264a90ef",
+      "canonical_name": "trong trường hợp các bên không có thỏa thuận",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4f2113cd-2a43-5a37-bb9d-7cae5d1b15d1",
+      "canonical_name": "có quyền lựa chọn Quy tắc hòa giải của tổ chức hòa giải thương mại để tiến hành hòa",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1dfee8cc-ae0e-56e2-9fb7-8fcdf3096e3a",
+      "canonical_name": "có quyền đưa ra đề xuất nhằm giải quyết tranh chấp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1cab6b16-61b9-55a2-b0d2-bb8fca59b273",
+      "canonical_name": "có quyền tiếp tục hòa giải hoặc yêu cầu Trọng tài hoặc Tòa án giải quyết tranh chấp",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "f5888aaf-f7cf-5719-a840-ae25b02cd566",
+      "node_label": "Điều 14",
+      "chunk_id": "491f3aa1-0e2a-5e6a-a827-b543d56abd67",
+      "evidence_start": 11725,
+      "evidence_end": 11769,
+      "evidence_text": "trong trường hợp các bên không có thỏa thuận",
+      "evidence_sha256": "5fbfe7795d366945712f4db93474a5d90307369cb12352797bdd0c3f8111d2f7"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "f71ca755-4d35-58d6-a22e-bb259b431416",
+      "node_label": "Điều 15",
+      "chunk_id": "11e61c60-7726-5e4e-adaf-4b4eadf0b7d7",
+      "evidence_start": 12441,
+      "evidence_end": 12524,
+      "evidence_text": "có quyền tiếp tục hòa giải hoặc yêu cầu Trọng tài hoặc Tòa án giải quyết tranh chấp",
+      "evidence_sha256": "b79a086d4360827428dc2a06800b41d325f70ecfbe4ad0772f553790a9675b35"
+    },
+    {
+      "vbpl_id": "119091",
+      "so_ky_hieu": "22/2017/NĐ-CP",
+      "node_id": "d24ef5b8-d9fd-5e6a-93b6-f87468c2ad7e",
+      "node_label": "Điều 11",
+      "chunk_id": "d24ef5b8-d9fd-5e6a-93b6-f87468c2ad7e",
+      "evidence_start": 9333,
+      "evidence_end": 9553,
+      "evidence_text": "Điều 11. Thỏa thuận hòa giải\n1. Thỏa thuận hòa giải có thể được xác lập dưới hình thức điều khoản hòa giải trong hợp đồng hoặc dưới hình thức thỏa thuận riêng.\n2. Thoả thuận hòa giải được xác lập bằng văn bản.\nĐiều 12. L",
+      "evidence_sha256": "dcddc37e215171872187abc1810446dabfb24c323a0bbcb899d157ea0c18449d"
+    }
+  ],
+  "source_topic_name": "hòa giải · trong trường hợp các bên không có thỏa thuận",
+  "topic_keywords": [
+    "Thỏa thuận hòa giải",
+    "hòa giải · trong trường hợp các bên không có thỏa thuận",
+    "trong trường hợp các bên không có thỏa thuận",
+    "có quyền lựa chọn Quy tắc hòa giải của tổ chức hòa giải thương mại để tiến hành hòa",
+    "có quyền đưa ra đề xuất nhằm giải quyết tranh chấp",
+    "có quyền tiếp tục hòa giải hoặc yêu cầu Trọng tài hoặc Tòa án giải quyết tranh chấp"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_464",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Sử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước; thuộc văn bản về Một số điều và biện pháp thi hành luật sở hữu trí tuệ về quyền tác giả… (17/2023/NĐ-CP).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "f7ccf71e-a891-593c-ae15-53c9492a7dc1",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 51757,
+      "span_end_char": 52126
+    },
+    {
+      "node_id": "76af8733-7dc3-5978-a163-5ade42baaabe",
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "label": "Điều 33",
+      "span_start_char": 60768,
+      "span_end_char": 61134
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "f7ccf71e-a891-593c-ae15-53c9492a7dc1",
+      "node_label": "Điều 27",
+      "chunk_id": "f7ccf71e-a891-593c-ae15-53c9492a7dc1",
+      "evidence_start": 51757,
+      "evidence_end": 51977,
+      "evidence_text": "Điều 27. Sử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước\nSử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước quy định tại điểm d khoản 1 Điều 25 của Luật Sở hữu trí tuệ là việc cán bộ, công chức s",
+      "evidence_sha256": "9f6554176bf017df7d16734e84c8c7238bf7ce2f15eafda09e3a8937f5adfaff"
+    },
+    {
+      "vbpl_id": "160235",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "node_id": "76af8733-7dc3-5978-a163-5ade42baaabe",
+      "node_label": "Điều 33",
+      "chunk_id": "76af8733-7dc3-5978-a163-5ade42baaabe",
+      "evidence_start": 60768,
+      "evidence_end": 60988,
+      "evidence_text": "Điều 33. Bản sao tạm thời\nBản sao tạm thời quy định tại điểm đ khoản 1 Điều 32 của Luật Sở hữu trí tuệ là bản định hình có thời hạn, do tổ chức phát sóng thực hiện bằng các phương tiện, thiết bị của mình, nhằm phục vụ ch",
+      "evidence_sha256": "341ca92dc68f1711dc55729e0dad85cda126ba168e3259fc263950ae01b7e7d9"
+    }
+  ],
+  "source_topic_name": "Nghị định số 17/2023/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan — Chương III · Điều 27",
+  "topic_keywords": [
+    "Sử dụng tác phẩm trong hoạt động công vụ của cơ quan nhà nước",
+    "Nghị định số 17/2023/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan — Chương III · Điều 27"
+  ]
+}

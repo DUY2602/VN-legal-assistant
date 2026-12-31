@@ -1,0 +1,448 @@
+{
+  "cluster_id": "cluster_coarse_020",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Xác lập quyền sở hữu đối với tài sản vô chủ, tài sản không xác định được chủ sở hữu",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Xác lập quyền sở hữu đối với tài sản vô chủ, tài sản không xác định được chủ sở hữu; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 44,
+  "member_articles": [
+    {
+      "node_id": "9decbc97-c86d-5a2c-8908-20748229e3a1",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 186",
+      "span_start_char": 113061,
+      "span_end_char": 113247
+    },
+    {
+      "node_id": "a1f574b1-d413-57d6-839d-1c21436a13fb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 187",
+      "span_start_char": 113247,
+      "span_end_char": 113625
+    },
+    {
+      "node_id": "11414e78-39ae-5669-bf95-d5de10e3fa10",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 189",
+      "span_start_char": 114252,
+      "span_end_char": 114458
+    },
+    {
+      "node_id": "b1af68a8-4b15-5e0a-9691-c8f61b3f58eb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 190",
+      "span_start_char": 114458,
+      "span_end_char": 114691
+    },
+    {
+      "node_id": "8acef491-91ad-5faa-8ad5-8ea6ae93282b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 191",
+      "span_start_char": 114691,
+      "span_end_char": 114894
+    },
+    {
+      "node_id": "5e045f33-cec4-55f5-bdd7-3df6e865de36",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 192",
+      "span_start_char": 114894,
+      "span_end_char": 115032
+    },
+    {
+      "node_id": "29b1b4f7-862f-5d28-973e-f4b7fbbf434b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 193",
+      "span_start_char": 115032,
+      "span_end_char": 115297
+    },
+    {
+      "node_id": "0dbb3f7f-923b-5979-8cc2-3f0c4ab60af1",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 194",
+      "span_start_char": 115297,
+      "span_end_char": 115540
+    },
+    {
+      "node_id": "5e235d25-6b0b-5c6c-9e62-a32c74c1106b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 195",
+      "span_start_char": 115540,
+      "span_end_char": 115729
+    },
+    {
+      "node_id": "8def1173-915c-5576-a6f1-96c0214bc430",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 197",
+      "span_start_char": 116206,
+      "span_end_char": 116493
+    },
+    {
+      "node_id": "3f437f99-2d88-568d-a99f-0affb4be2fdb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 199",
+      "span_start_char": 116821,
+      "span_end_char": 117025
+    },
+    {
+      "node_id": "741a5b7e-1f8a-59a4-b1cb-472eafa71e02",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 201",
+      "span_start_char": 117564,
+      "span_end_char": 118012
+    },
+    {
+      "node_id": "cab226df-d637-51da-a050-df555ad4cccf",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 202",
+      "span_start_char": 118012,
+      "span_end_char": 118808
+    },
+    {
+      "node_id": "0df569cf-2ed7-5f78-a089-01167ad437f4",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 203",
+      "span_start_char": 118808,
+      "span_end_char": 119141
+    },
+    {
+      "node_id": "7d4f8ceb-9648-5184-9965-314e65715c71",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 204",
+      "span_start_char": 119141,
+      "span_end_char": 119438
+    },
+    {
+      "node_id": "c7b9f3b0-9d2e-55c6-ba8f-ce6c1718544b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 207",
+      "span_start_char": 120110,
+      "span_end_char": 120292
+    },
+    {
+      "node_id": "ea9e1fe8-ea6a-5da5-80ce-76bbb69d1cfe",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 208",
+      "span_start_char": 120292,
+      "span_end_char": 120426
+    },
+    {
+      "node_id": "19d3a260-5b89-52eb-8b56-e3287ca38fdf",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 209",
+      "span_start_char": 120426,
+      "span_end_char": 120752
+    },
+    {
+      "node_id": "047c668c-f566-5c19-8d96-18c590f87e2b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 210",
+      "span_start_char": 120752,
+      "span_end_char": 121134
+    },
+    {
+      "node_id": "976fbf54-67a8-5a54-83d6-1efbe67e9c06",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 212",
+      "span_start_char": 121853,
+      "span_end_char": 122703
+    },
+    {
+      "node_id": "5581a568-342c-56e6-b153-95b1fd85753d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 213",
+      "span_start_char": 122703,
+      "span_end_char": 123320
+    },
+    {
+      "node_id": "c447d4a1-b1d3-5032-8d11-d32636d99f79",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 214",
+      "span_start_char": 123320,
+      "span_end_char": 123970
+    },
+    {
+      "node_id": "1248a09a-76ae-525c-a167-607622929180",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 215",
+      "span_start_char": 123970,
+      "span_end_char": 124665
+    },
+    {
+      "node_id": "7f069d67-0a2b-5851-9df8-1854d48dd378",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 216",
+      "span_start_char": 124665,
+      "span_end_char": 124838
+    },
+    {
+      "node_id": "1623caeb-abfd-5fee-bb07-d96f7626e73d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 217",
+      "span_start_char": 124838,
+      "span_end_char": 125244
+    },
+    {
+      "node_id": "dde008e5-f378-5494-823e-736550805d55",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 220",
+      "span_start_char": 128205,
+      "span_end_char": 128458
+    },
+    {
+      "node_id": "75b1b20d-7683-52b7-b744-1f0daf687261",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 221",
+      "span_start_char": 128527,
+      "span_end_char": 129375
+    },
+    {
+      "node_id": "e9ed6ab2-b226-515e-b899-2fa616173aa9",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 222",
+      "span_start_char": 129375,
+      "span_end_char": 129875
+    },
+    {
+      "node_id": "4551cedd-35c6-5a3d-a52f-f5351b7984c6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 223",
+      "span_start_char": 129875,
+      "span_end_char": 130099
+    },
+    {
+      "node_id": "2f5b0632-107e-5f34-bd1f-549ec72fc113",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 224",
+      "span_start_char": 130099,
+      "span_end_char": 130326
+    },
+    {
+      "node_id": "bf421fc7-70b8-5ec2-8e23-455d92eccc40",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 228",
+      "span_start_char": 133814,
+      "span_end_char": 135067
+    },
+    {
+      "node_id": "4e013e62-7165-5f61-b781-d714a01aeb8d",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 229",
+      "span_start_char": 135067,
+      "span_end_char": 136430
+    },
+    {
+      "node_id": "10f24248-8cfc-529c-b082-63ff387e3aee",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 230",
+      "span_start_char": 136430,
+      "span_end_char": 138050
+    },
+    {
+      "node_id": "eafb85fb-38fe-55f9-9ec5-314a12a8fe66",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 233",
+      "span_start_char": 139593,
+      "span_end_char": 140128
+    },
+    {
+      "node_id": "b2d939b7-d085-53a5-b5f4-d73634fb2289",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 234",
+      "span_start_char": 140128,
+      "span_end_char": 140286
+    },
+    {
+      "node_id": "d757727f-b370-5421-ab60-3be426fb0539",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 235",
+      "span_start_char": 140286,
+      "span_end_char": 140523
+    },
+    {
+      "node_id": "8ec9e82c-a17d-50a2-ba42-371eae6cb886",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 236",
+      "span_start_char": 140523,
+      "span_end_char": 140974
+    },
+    {
+      "node_id": "0d01efdb-2b7e-5564-9e89-db619c112e46",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 237",
+      "span_start_char": 140974,
+      "span_end_char": 141440
+    },
+    {
+      "node_id": "ccd86277-380a-5ca1-9882-a6b60f657417",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 238",
+      "span_start_char": 141440,
+      "span_end_char": 141846
+    },
+    {
+      "node_id": "29fea3ec-ab24-5edc-a559-dce5273270e5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 239",
+      "span_start_char": 141846,
+      "span_end_char": 142241
+    },
+    {
+      "node_id": "28e50089-4e9d-523a-a783-1ddb9b74f991",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 240",
+      "span_start_char": 142241,
+      "span_end_char": 142897
+    },
+    {
+      "node_id": "369b9b6a-ff22-53cc-8abd-6dac57f9eb20",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 242",
+      "span_start_char": 143552,
+      "span_end_char": 143692
+    },
+    {
+      "node_id": "365f7399-3172-5af7-a3ee-c42c9d5be1e0",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 243",
+      "span_start_char": 143692,
+      "span_end_char": 143929
+    },
+    {
+      "node_id": "440114fd-ffe6-58c5-afcc-a40034788a0b",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 244",
+      "span_start_char": 143929,
+      "span_end_char": 144203
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "e3eacc69-7da6-506a-93a7-34450789b2a8",
+      "canonical_name": "không được xác định đối với tài sản chung",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6cba164b-86ff-56c3-93dc-d99aa30f62d6",
+      "canonical_name": "trừ trường hợp quy định tại Điều 213 của Bộ luật này",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d86652b4-98bc-51f2-9457-5f149850733f",
+      "canonical_name": "có quyền ngang nhau trong việc chiếm hữu, sử dụng, định đoạt tài sản chung",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "aa71a382-ae18-510f-875f-f7d88f7217c8",
+      "canonical_name": "trừ trường hợp luật có quy định khác hoặc có thỏa thuận khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3309552d-a75a-584c-8860-aa2fd165a602",
+      "canonical_name": "trừ trường hợp luật có quy định khác hoặc tất cả các chủ sở hữu có thoả thuận khác",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2bb6ce2b-4eda-5459-b2ec-83e10b6f3adb",
+      "canonical_name": "có quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản chung tương ứng với",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "976fbf54-67a8-5a54-83d6-1efbe67e9c06",
+      "node_label": "Điều 212",
+      "chunk_id": "9ff312f1-2275-584f-88fa-7e7645f1fdc7",
+      "evidence_start": 122664,
+      "evidence_end": 122685,
+      "evidence_text": "quy định tại Điều 213",
+      "evidence_sha256": "dfe5b546d58c49e85209bc2c96869e3327f43ea5cf7f8e5f3d7795870426f87a"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "c447d4a1-b1d3-5032-8d11-d32636d99f79",
+      "node_label": "Điều 214",
+      "chunk_id": "ecd1547f-1c21-5725-b046-eb95d05c8f9d",
+      "evidence_start": 123794,
+      "evidence_end": 123854,
+      "evidence_text": "trừ trường hợp luật có quy định khác hoặc có thỏa thuận khác",
+      "evidence_sha256": "ccbfc9e3657f2c71295943960df0742c4bcfe727cb09ad5754355522c502c719"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "1623caeb-abfd-5fee-bb07-d96f7626e73d",
+      "node_label": "Điều 217",
+      "chunk_id": "15e46ac7-8c84-5d41-b1f9-1d867f52ec15",
+      "evidence_start": 124904,
+      "evidence_end": 124987,
+      "evidence_text": "có quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản chung tương ứng với",
+      "evidence_sha256": "4aec3fe8d21d59a3cb2ec5a25b2e8236ed14638a9ecf55e712b37661b360d5ac"
+    }
+  ],
+  "source_topic_name": "sở hữu · không được xác định đối với tài sản chung",
+  "topic_keywords": [
+    "Xác lập quyền sở hữu đối với tài sản vô chủ, tài sản không xác định được chủ sở hữu",
+    "sở hữu · không được xác định đối với tài sản chung",
+    "không được xác định đối với tài sản chung",
+    "trừ trường hợp quy định tại Điều 213 của Bộ luật này",
+    "có quyền ngang nhau trong việc chiếm hữu, sử dụng, định đoạt tài sản chung",
+    "trừ trường hợp luật có quy định khác hoặc có thỏa thuận khác",
+    "trừ trường hợp luật có quy định khác hoặc tất cả các chủ sở hữu có thoả thuận khác",
+    "có quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản chung tương ứng với"
+  ]
+}

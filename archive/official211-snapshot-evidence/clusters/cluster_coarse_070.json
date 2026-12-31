@@ -1,0 +1,178 @@
+{
+  "cluster_id": "cluster_coarse_070",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 12,
+  "member_articles": [
+    {
+      "node_id": "b5af6203-d344-5930-979c-593db91c66b5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 4",
+      "span_start_char": 4722,
+      "span_end_char": 5088
+    },
+    {
+      "node_id": "17759650-43e4-548a-8630-23c3345f2d90",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 5",
+      "span_start_char": 5088,
+      "span_end_char": 5672
+    },
+    {
+      "node_id": "5a3208b4-dfed-5500-a02a-ad075bc19abe",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 7",
+      "span_start_char": 6315,
+      "span_end_char": 6598
+    },
+    {
+      "node_id": "4c04e3d2-90b7-58ba-b57d-bd635a6a5db8",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 10",
+      "span_start_char": 7583,
+      "span_end_char": 7767
+    },
+    {
+      "node_id": "6f86f932-e671-5879-b377-43fcb7c16151",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 11",
+      "span_start_char": 7767,
+      "span_end_char": 8216
+    },
+    {
+      "node_id": "16712f88-ac37-55ef-b573-3a7d6036c56a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 12",
+      "span_start_char": 8216,
+      "span_end_char": 8537
+    },
+    {
+      "node_id": "c73f05bf-92c0-5cb6-8a0f-5f87af4e6658",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 13",
+      "span_start_char": 8537,
+      "span_end_char": 8846
+    },
+    {
+      "node_id": "bde84465-ef28-58d2-81b4-6fd5e55791f1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 15",
+      "span_start_char": 9265,
+      "span_end_char": 9542
+    },
+    {
+      "node_id": "0cd90f5d-d6a6-513f-bd0e-279d8e5919ac",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 17",
+      "span_start_char": 10544,
+      "span_end_char": 11234
+    },
+    {
+      "node_id": "4ffaf419-6f2a-57e3-9111-64328a463145",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 19",
+      "span_start_char": 11938,
+      "span_end_char": 12834
+    },
+    {
+      "node_id": "d3147fbf-e76a-542f-a072-2fc15cbb772a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 21",
+      "span_start_char": 13188,
+      "span_end_char": 13443
+    },
+    {
+      "node_id": "1c659357-1501-5430-940b-d9eac11d7072",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 23",
+      "span_start_char": 14560,
+      "span_end_char": 15432
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "08690228-0a02-50ba-902d-51336097f0e2",
+      "canonical_name": "không được quy định trong Luật Thương mại và trong các luật khác thì áp dụng quy",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "abcf94b5-bcc9-5a82-a917-bd7122b9d213",
+      "canonical_name": "có quyền tự do thỏa thuận không trái với các quy định của pháp luật, thuần phong mỹ",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b3e3b897-47cb-5f34-b8d7-fccd383f891d",
+      "canonical_name": "được phép hoạt động tại Việt Nam và chỉ được sử dụng tài khoản này vào hoạt động",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "eb1145af-d55c-5330-8824-89a76b10ee28",
+      "canonical_name": "được phép hoạt động tại Việt Nam",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "b5af6203-d344-5930-979c-593db91c66b5",
+      "node_label": "Điều 4",
+      "chunk_id": "6d884589-d5aa-5ce4-b19b-53cc3f075fe0",
+      "evidence_start": 4982,
+      "evidence_end": 5062,
+      "evidence_text": "không được quy định trong Luật Thương mại và trong các luật khác thì áp dụng quy",
+      "evidence_sha256": "d765a35e097eef83e12c8acf1da96464d2a393c0b6a1aa2c3d95e98f6ddae815"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "6f86f932-e671-5879-b377-43fcb7c16151",
+      "node_label": "Điều 11",
+      "chunk_id": "3fa53750-5269-5c77-bc74-4460fb9bdede",
+      "evidence_start": 7853,
+      "evidence_end": 7936,
+      "evidence_text": "có quyền tự do thỏa thuận không trái với các quy định của pháp luật, thuần phong mỹ",
+      "evidence_sha256": "19cd6c90e141ff36aa5cf9ff313f1f784a43f38b16857ca3e3d1201bf6836225"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "0cd90f5d-d6a6-513f-bd0e-279d8e5919ac",
+      "node_label": "Điều 17",
+      "chunk_id": "a72ab4ac-74db-58d3-afa1-c2b2e642e5c8",
+      "evidence_start": 11002,
+      "evidence_end": 11082,
+      "evidence_text": "được phép hoạt động tại Việt Nam và chỉ được sử dụng tài khoản này vào hoạt động",
+      "evidence_sha256": "8b0ece3e4dadb66a8102ba81d2356279ae15b183e3e593e791f8b348842f95ba"
+    }
+  ],
+  "source_topic_name": "thương mại · không được quy định trong Luật Thương mại và trong các luật khác thì áp dụng quy",
+  "topic_keywords": [
+    "Nguyên tắc áp dụng thói quen trong hoạt động thương mại được thiết lập giữa các bên",
+    "thương mại · không được quy định trong Luật Thương mại và trong các luật khác thì áp dụng quy",
+    "không được quy định trong Luật Thương mại và trong các luật khác thì áp dụng quy",
+    "có quyền tự do thỏa thuận không trái với các quy định của pháp luật, thuần phong mỹ",
+    "được phép hoạt động tại Việt Nam và chỉ được sử dụng tài khoản này vào hoạt động",
+    "được phép hoạt động tại Việt Nam"
+  ]
+}

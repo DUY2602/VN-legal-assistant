@@ -12,6 +12,7 @@ export default function Sidebar({
   activeTab,
   onSelectTab,
   counts,
+  apiConnected = false,
   mobileOpen,
   onCloseMobile,
 }) {
@@ -134,15 +135,16 @@ export default function Sidebar({
         <div className="border-t border-slate-200 p-4">
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
             <p className="text-xs font-semibold text-slate-700">
-              Sprint 2 Snapshot
+              Dữ liệu trực tiếp
             </p>
-            <p className="mt-0.5 text-[11px] text-slate-500">
-              Cập nhật: 30 Nov 2026
-            </p>
-            <div className="mt-2 flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-emerald-500" />
+            <div className="mt-1.5 flex items-center gap-1.5">
+              <span
+                className={`h-2 w-2 rounded-full ${
+                  apiConnected ? 'bg-emerald-500' : 'bg-amber-500'
+                }`}
+              />
               <span className="text-[11px] font-medium text-slate-600">
-                Hybrid RAG Prototype
+                {apiConnected ? 'Đã kết nối Supabase API' : 'Chưa kết nối API'}
               </span>
             </div>
           </div>

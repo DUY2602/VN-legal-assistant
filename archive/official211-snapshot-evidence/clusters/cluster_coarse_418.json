@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_418",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Mại điện tử và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: mại điện tử; Doanh nghiệp. Văn bản nguồn: 248/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "34f01eae-47d3-5e6e-9379-de0257c39510",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 35162,
+      "span_end_char": 37167
+    },
+    {
+      "node_id": "5310cefa-3f3e-55ee-bd3b-046be9007ee5",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 25",
+      "span_start_char": 39173,
+      "span_end_char": 41635
+    },
+    {
+      "node_id": "52ce6ce6-dfcd-5c0f-9fa1-ce1b0b416f72",
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "label": "Điều 30",
+      "span_start_char": 46268,
+      "span_end_char": 48152
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "deb28f91-90b1-51f8-9817-af503fff8b6f",
+      "canonical_name": "trong thời hạn 20 ngày làm việc kể từ ngày thay đổi một trong những thô",
+      "entity_type": "deadline",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "cde79046-20d4-511a-8260-9d414c659db2",
+      "canonical_name": "Bộ Công Thương",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "26c56f4d-2240-5f05-b8e6-0532569fd2e4",
+      "canonical_name": "trong trường hợp nền tảng có hoạt động livestream bán hàng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "34f01eae-47d3-5e6e-9379-de0257c39510",
+      "node_label": "Điều 23",
+      "chunk_id": "f197bb17-b492-558b-aa9e-b2097835388e",
+      "evidence_start": 35554,
+      "evidence_end": 35579,
+      "evidence_text": "theo quy định tại Điều 24",
+      "evidence_sha256": "29c3fc6a9a97229db2ea3255d5d443780cc3f9c4a0a097eeddfc723ed927340d"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "5310cefa-3f3e-55ee-bd3b-046be9007ee5",
+      "node_label": "Điều 25",
+      "chunk_id": "db4015ac-1b1a-5104-b7c0-4a6df3fc936d",
+      "evidence_start": 39781,
+      "evidence_end": 39806,
+      "evidence_text": "theo quy định tại Điều 27",
+      "evidence_sha256": "d9e5f0485706fc2f8a014b2b087e779484d47a64d883e602bbb2bb709f30759e"
+    },
+    {
+      "vbpl_id": "914f2b30-7ab5-11f1-9e84-897d9939f4f2",
+      "so_ky_hieu": "248/2026/NĐ-CP",
+      "node_id": "52ce6ce6-dfcd-5c0f-9fa1-ce1b0b416f72",
+      "node_label": "Điều 30",
+      "chunk_id": "1b2c4bba-6119-5fee-bbad-68aea37814df",
+      "evidence_start": 47334,
+      "evidence_end": 47387,
+      "evidence_text": "xử lý vi phạm trên nền tảng và cơ chế phối hợp với cơ",
+      "evidence_sha256": "66b89138fdba4af21e46761e6e88989dc8e37d2d869e7b048539db10009bd88a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "mại điện tử · Doanh nghiệp",
+  "topic_keywords": [
+    "Mại điện tử và doanh nghiệp",
+    "mại điện tử · Doanh nghiệp",
+    "Doanh nghiệp",
+    "Giấy chứng nhận đăng ký",
+    "trong thời hạn 20 ngày làm việc kể từ ngày thay đổi một trong những thô",
+    "Bộ Công Thương",
+    "trong trường hợp nền tảng có hoạt động livestream bán hàng",
+    "người đại diện"
+  ]
+}

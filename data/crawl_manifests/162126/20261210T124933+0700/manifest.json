@@ -1,0 +1,56 @@
+{
+  "id": "162126",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "162126",
+    "Số ký hiệu": "14/2023/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Công nghệ cao, chuyển giao công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/162126",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/162126/20261210T124933+0700/162126.html",
+      "format": "html",
+      "size_bytes": 108970,
+      "page_count": null,
+      "sha256": "a1421fb18becf3b704960a12cf9c819bf04e9411baba3376def6c1efb7fde1e4"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:42+07:00",
+  "extracted_at": "2026-12-10T12:49:42+07:00",
+  "reviewed_at": "2026-12-10T12:49:42+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "3c76b170d9c07be7e21c4a55b173ec848571d0ab6bc5bfc5d55b234f67c6bdde",
+  "normalized_sha256": "666391fc3dddba4b3f8e2cc5dc0841cff6d101b02a8aa9781bc30d130b97afce",
+  "extracted_char_count": 3254,
+  "normalized_char_count": 3222,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 7,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_352",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ; văn bản nguồn: 07/2017/QH14. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b30d893a-3eb8-55c9-ae83-a789c7764e88",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 34",
+      "span_start_char": 44202,
+      "span_end_char": 44491
+    },
+    {
+      "node_id": "23009945-d61b-5661-938e-aebc832d87f2",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 58",
+      "span_start_char": 72631,
+      "span_end_char": 73034
+    },
+    {
+      "node_id": "d264bba0-38b6-5734-8521-cecbdbdc78b3",
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "label": "Điều 59",
+      "span_start_char": 73064,
+      "span_end_char": 73254
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "b30d893a-3eb8-55c9-ae83-a789c7764e88",
+      "node_label": "Điều 34",
+      "chunk_id": "b30d893a-3eb8-55c9-ae83-a789c7764e88",
+      "evidence_start": 44202,
+      "evidence_end": 44422,
+      "evidence_text": "Điều 34. Nghĩa vụ bảo mật trong việc cấp Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng ký chuyển giao công nghệ\nCơ quan, cá nhân có trách nhiệm trong việc cấp Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng",
+      "evidence_sha256": "ec9b4c64966b29e2c3a1f108b82cd055f4c87e158bc87a5d3a7f302b6a91e18a"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "23009945-d61b-5661-938e-aebc832d87f2",
+      "node_label": "Điều 58",
+      "chunk_id": "23009945-d61b-5661-938e-aebc832d87f2",
+      "evidence_start": 72631,
+      "evidence_end": 72851,
+      "evidence_text": "Điều 58. Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ\nCơ quan đại diện ngoại giao Việt Nam ở nước ngoài có trách nhiệm tìm kiếm công nghệ, hỗ trợ, thúc đẩy hoạ",
+      "evidence_sha256": "ad9c6278853dc06fba13a54a3a0947051e389bab95a8afc3bd15425b3c5eec83"
+    },
+    {
+      "vbpl_id": "123514",
+      "so_ky_hieu": "07/2017/QH14",
+      "node_id": "d264bba0-38b6-5734-8521-cecbdbdc78b3",
+      "node_label": "Điều 59",
+      "chunk_id": "d264bba0-38b6-5734-8521-cecbdbdc78b3",
+      "evidence_start": 73064,
+      "evidence_end": 73284,
+      "evidence_text": "Điều 59. Hiệu lực thi hành\n1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2018.\n2. Luật Chuyển giao công nghệ số 80/2006/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.\nĐiều 60. Quy định chuyển tiếp\n",
+      "evidence_sha256": "c8334f3126b1e7ee60c1a97acb2cecffad5ed1d48724082280dbdb939c5f451a"
+    }
+  ],
+  "source_topic_name": "giao công nghệ · Điều 34",
+  "topic_keywords": [
+    "Trách nhiệm của cơ quan đại diện ngoại giao Việt Nam ở nước ngoài đối với hoạt động chuyển giao công nghệ",
+    "giao công nghệ · Điều 34"
+  ]
+}

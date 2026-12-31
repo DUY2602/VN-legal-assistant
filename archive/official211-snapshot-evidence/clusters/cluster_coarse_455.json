@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_455",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Lập dự toán chi thường xuyên cho hoạt động ứng dụng CNTT (03/2020/TT-BTTTT, Điều 1–2)",
+  "naming_reason": "Rút từ tên văn bản nguồn: Thông tư quy định về lập đề cương và dự toán chi tiết đối với hoạt động… (03/2020/TT-BTTTT). Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "99739dec-81b1-5612-9e0b-e7f7504431b2",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 1051,
+      "span_end_char": 1635
+    },
+    {
+      "node_id": "42f52a60-a8bc-5c7b-9616-56f59349e5fe",
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1635,
+      "span_end_char": 1885
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "99739dec-81b1-5612-9e0b-e7f7504431b2",
+      "node_label": "Điều 1",
+      "chunk_id": "99739dec-81b1-5612-9e0b-e7f7504431b2",
+      "evidence_start": 1051,
+      "evidence_end": 1271,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước có mức kinh phí trê",
+      "evidence_sha256": "ef24494ea21f47424a5de31afbd5e9246780e1fc600fed464ea2585eeefbadcc"
+    },
+    {
+      "vbpl_id": "147148",
+      "so_ky_hieu": "03/2020/TT-BTTTT",
+      "node_id": "42f52a60-a8bc-5c7b-9616-56f59349e5fe",
+      "node_label": "Điều 2",
+      "chunk_id": "42f52a60-a8bc-5c7b-9616-56f59349e5fe",
+      "evidence_start": 1635,
+      "evidence_end": 1855,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các cơ quan, tổ chức, cá nhân thực hiện hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước yêu cầu phải lập ",
+      "evidence_sha256": "f8df7c5528830b9a14800ca20a3ee78cf117939a5b65820a6e96c09ba1142f3d"
+    }
+  ],
+  "source_topic_name": "Thông tư số 03/2020/TT-BTTTT Ban hành Thông tư quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước — Chương I · Điều 1",
+  "topic_keywords": [
+    "Lập dự toán chi thường xuyên cho hoạt động ứng dụng CNTT (03/2020/TT-BTTTT, Điều 1–2)",
+    "Thông tư số 03/2020/TT-BTTTT Ban hành Thông tư quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước — Chương I · Điều 1"
+  ]
+}

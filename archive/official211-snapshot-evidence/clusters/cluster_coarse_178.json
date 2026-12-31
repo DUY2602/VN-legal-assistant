@@ -1,0 +1,124 @@
+{
+  "cluster_id": "cluster_coarse_178",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Cơ cấu lại vốn nhà nước tại doanh nghiệp",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cơ cấu lại vốn nhà nước tại doanh nghiệp; văn bản nguồn: 60/VBHN-VPQH.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "6fedbda6-1b82-58e7-acaf-57cc75183de8",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 29",
+      "span_start_char": 33242,
+      "span_end_char": 34327
+    },
+    {
+      "node_id": "adab739d-81a4-57f7-a52a-0fa5af86ab25",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 30",
+      "span_start_char": 34327,
+      "span_end_char": 36472
+    },
+    {
+      "node_id": "a6ee2de5-2f11-5028-ac5c-f74d5dbc64ee",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 31",
+      "span_start_char": 36472,
+      "span_end_char": 37705
+    },
+    {
+      "node_id": "6610d550-234d-56e0-a9b6-4eff05bcefaf",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 32",
+      "span_start_char": 37705,
+      "span_end_char": 38343
+    },
+    {
+      "node_id": "78b7ae11-a5ec-55ba-b9cb-c6952f2c0462",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 33",
+      "span_start_char": 38343,
+      "span_end_char": 39282
+    },
+    {
+      "node_id": "be863654-5615-5353-9af3-41a71b4fa3b7",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 34",
+      "span_start_char": 39282,
+      "span_end_char": 40248
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 53
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 15
+    },
+    {
+      "entity_id": "ac0da2a8-5cb5-53aa-9e77-e69b7ac811ef",
+      "canonical_name": "trong trường hợp tiền thu bán tài sản không bảo đảm khả năng thanh toán",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "adab739d-81a4-57f7-a52a-0fa5af86ab25",
+      "node_label": "Điều 30",
+      "chunk_id": "f151bdac-7f35-59f5-9af4-840a4d0841ea",
+      "evidence_start": 34917,
+      "evidence_end": 34926,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "6fedbda6-1b82-58e7-acaf-57cc75183de8",
+      "node_label": "Điều 29",
+      "chunk_id": "5fce4f7c-3c70-579d-aefa-37c89050d660",
+      "evidence_start": 33620,
+      "evidence_end": 33629,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "be863654-5615-5353-9af3-41a71b4fa3b7",
+      "node_label": "Điều 34",
+      "chunk_id": "2c57d624-8d7d-51aa-95d5-8760baac7ffa",
+      "evidence_start": 40030,
+      "evidence_end": 40039,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "doanh nghiệp · Doanh nghiệp · Điều 29",
+  "topic_keywords": [
+    "Cơ cấu lại vốn nhà nước tại doanh nghiệp",
+    "doanh nghiệp · Doanh nghiệp · Điều 29",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "trong trường hợp tiền thu bán tài sản không bảo đảm khả năng thanh toán"
+  ]
+}

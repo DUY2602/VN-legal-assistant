@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_234",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Gửi, nhận văn bản yêu cầu chứng thực, thiết bị lưu khóa bí mật",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Gửi, nhận văn bản yêu cầu chứng thực, thiết bị lưu khóa bí mật; văn bản nguồn: 68/2024/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "cbeea51a-4463-5450-ab59-ad9d01634e87",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 623,
+      "span_end_char": 891
+    },
+    {
+      "node_id": "cc0a341d-0f51-5011-a4c3-d9d5f8ee2fa0",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 2",
+      "span_start_char": 891,
+      "span_end_char": 1378
+    },
+    {
+      "node_id": "6eb45c6a-5daa-5e5c-b5d4-a53c1c7b8020",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 4434,
+      "span_end_char": 5149
+    },
+    {
+      "node_id": "8cba1944-1e64-5a31-b0ad-06319af3e9a5",
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 5149,
+      "span_end_char": 5579
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "cbeea51a-4463-5450-ab59-ad9d01634e87",
+      "node_label": "Điều 1",
+      "chunk_id": "cbeea51a-4463-5450-ab59-ad9d01634e87",
+      "evidence_start": 623,
+      "evidence_end": 843,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nNghị định này quy định chi tiết về dịch vụ chứng thực chữ ký số chuyên dùng công vụ; việc cung cấp, quản lý, sử dụng chữ ký số chuyên dùng công vụ, chứng thư chữ ký số chuyên dùng công vụ và dị",
+      "evidence_sha256": "4c5c647276cf65746b6bf9e62f395f52c9374f6754f0712a11bce5ca0647c39f"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "cc0a341d-0f51-5011-a4c3-d9d5f8ee2fa0",
+      "node_label": "Điều 2",
+      "chunk_id": "cc0a341d-0f51-5011-a4c3-d9d5f8ee2fa0",
+      "evidence_start": 891,
+      "evidence_end": 1111,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\n1. Các cơ quan, tổ chức thuộc các cơ quan nhà nước; tổ chức chính trị; tổ chức chính trị - xã hội; đơn vị sự nghiệp công lập.\n2. Cán bộ, công chức, viên chức, người làm việc trong lực lượng vũ t",
+      "evidence_sha256": "46ae850417afd6225a913ac9ea7ceefa330942e49de05ddbca0afb30dfa3a6a9"
+    },
+    {
+      "vbpl_id": "168208",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "node_id": "6eb45c6a-5daa-5e5c-b5d4-a53c1c7b8020",
+      "node_label": "Điều 4",
+      "chunk_id": "6eb45c6a-5daa-5e5c-b5d4-a53c1c7b8020",
+      "evidence_start": 4434,
+      "evidence_end": 4654,
+      "evidence_text": "Điều 4. Gửi, nhận văn bản yêu cầu chứng thực, thiết bị lưu khóa bí mật\n1. Gửi, nhận văn bản yêu cầu chứng thực giữa cơ quan, tổ chức quản lý trực tiếp và Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng công vụ ",
+      "evidence_sha256": "cba9857888736a9da6aacc222fb515a1889b5c28d9b9762c26542a34b896741a"
+    }
+  ],
+  "source_topic_name": "văn bản yêu · Điều 1",
+  "topic_keywords": [
+    "Gửi, nhận văn bản yêu cầu chứng thực, thiết bị lưu khóa bí mật",
+    "văn bản yêu · Điều 1"
+  ]
+}

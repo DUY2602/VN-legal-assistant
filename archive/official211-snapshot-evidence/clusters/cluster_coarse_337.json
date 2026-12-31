@@ -1,0 +1,92 @@
+{
+  "cluster_id": "cluster_coarse_337",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chi nhánh, văn phòng đại diện của trung tâm trọng tài được thành lập ở nước ngoài",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Chi nhánh, Văn phòng đại diện của Trung tâm trọng tài được thành lập ở nước ngoài; văn bản nguồn: 63/2011/NĐ-CP.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "66e2f0af-b519-5fba-8c6c-8bd416a5ab55",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 4622,
+      "span_end_char": 5772
+    },
+    {
+      "node_id": "df98d82e-8b66-5dda-8b97-8a91f4b4b70b",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 7813,
+      "span_end_char": 8162
+    },
+    {
+      "node_id": "a4e703e1-eaa0-5a2c-b570-261aed5614ee",
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 14546,
+      "span_end_char": 14995
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "28bbf237-b185-5cbe-a156-1cb2c4bc7e71",
+      "canonical_name": "Trong trường hợp Trung tâm trọng tài có tên bằng tiếng nước ngoài thì tên gọi đó phải là tên",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "a6156dca-ed6b-5936-a2f7-aab660f4c0c9",
+      "canonical_name": "không được sử dụng Quốc kỳ, Đảng kỳ, Quốc huy, hình ảnh lãnh tụ, hình ảnh đồng ti",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "66e2f0af-b519-5fba-8c6c-8bd416a5ab55",
+      "node_label": "Điều 6",
+      "chunk_id": "5363248d-ea31-5e71-92d2-91323333a310",
+      "evidence_start": 5091,
+      "evidence_end": 5183,
+      "evidence_text": "Trong trường hợp Trung tâm trọng tài có tên bằng tiếng nước ngoài thì tên gọi đó phải là tên",
+      "evidence_sha256": "cf56bf9688a475ddc028cd574c015995015ecb07bfa54ad042709fc0bd198007"
+    },
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "df98d82e-8b66-5dda-8b97-8a91f4b4b70b",
+      "node_label": "Điều 9",
+      "chunk_id": "df98d82e-8b66-5dda-8b97-8a91f4b4b70b",
+      "evidence_start": 7813,
+      "evidence_end": 8033,
+      "evidence_text": "Điều 9. Chi nhánh của Trung tâm trọng tài\n1. Chi nhánh là đơn vị phụ thuộc của Trung tâm trọng tài, hoạt động phù hợp với lĩnh vực hoạt động ghi trong Giấy phép thành lập của Trung tâm trọng tài.\n2. Trung tâm trọng tài p",
+      "evidence_sha256": "7a7438fd3192ba71c9a1f61c22e3b8f75c1ff3145a61fc6fd56e77056b27d80e"
+    },
+    {
+      "vbpl_id": "26687",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "node_id": "a4e703e1-eaa0-5a2c-b570-261aed5614ee",
+      "node_label": "Điều 14",
+      "chunk_id": "a4e703e1-eaa0-5a2c-b570-261aed5614ee",
+      "evidence_start": 14546,
+      "evidence_end": 14766,
+      "evidence_text": "Điều 14. Chi nhánh, Văn phòng đại diện của Trung tâm trọng tài được thành lập ở nước ngoài\nTrong thời hạn 30 ngày, kể từ ngày được cơ quan có thẩm quyền của nước ngoài cho phép thành lập Chi nhánh, Văn phòng đại diện của",
+      "evidence_sha256": "dbed53e2bb09aec3058b07660725ed09d7ae579e2fb7b0da150d1e70696173b7"
+    }
+  ],
+  "source_topic_name": "tâm trọng tài · Trong trường hợp Trung tâm trọng tài có tên bằng tiếng nước ngoài thì tên gọi đó phải là tên",
+  "topic_keywords": [
+    "Chi nhánh, văn phòng đại diện của trung tâm trọng tài được thành lập ở nước ngoài",
+    "tâm trọng tài · Trong trường hợp Trung tâm trọng tài có tên bằng tiếng nước ngoài thì tên gọi đó phải là tên",
+    "Trong trường hợp Trung tâm trọng tài có tên bằng tiếng nước ngoài thì tên gọi đó phải là tên",
+    "không được sử dụng Quốc kỳ, Đảng kỳ, Quốc huy, hình ảnh lãnh tụ, hình ảnh đồng ti"
+  ]
+}

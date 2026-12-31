@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_308",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phụ lục và mục iv",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: phụ lục; Mục IV. Văn bản nguồn: 09/2006/TT-BTM.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "7f5041f3-4f4e-5c93-8991-5cfecb4f7e79",
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "label": "Mục IV",
+      "span_start_char": 9990,
+      "span_end_char": 10526
+    },
+    {
+      "node_id": "de2f1fe9-f0b9-50af-af2f-d34040be4bf7",
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "label": "PHỤ LỤC I",
+      "span_start_char": 11527,
+      "span_end_char": 12686
+    },
+    {
+      "node_id": "4ec3a160-6942-52d6-b83c-06e3ca9073a8",
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "label": "PHỤ LỤC II",
+      "span_start_char": 12686,
+      "span_end_char": 32486
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "node_id": "7f5041f3-4f4e-5c93-8991-5cfecb4f7e79",
+      "node_label": "Mục IV",
+      "chunk_id": "7f5041f3-4f4e-5c93-8991-5cfecb4f7e79",
+      "evidence_start": 9990,
+      "evidence_end": 10210,
+      "evidence_text": "IV. XOÁ ĐĂNG KÝ HOẠT ĐỘNG NHƯỢNG QUYỀN THƯƠNG MẠI\nĐăng ký hoạt động nhượng quyền thương mại của thương nhân bị xoá trong những trường hợp quy định tại Điều 22 của Nghị định số 35/2006/NĐ-CP. Trong thời hạn 05 ngày làm vi",
+      "evidence_sha256": "d0d7839aa0d11a70557f8574cc1bf0b5b2ad40fb094f9082c8752415191b861b"
+    },
+    {
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "node_id": "de2f1fe9-f0b9-50af-af2f-d34040be4bf7",
+      "node_label": "PHỤ LỤC I",
+      "chunk_id": "de2f1fe9-f0b9-50af-af2f-d34040be4bf7",
+      "evidence_start": 11527,
+      "evidence_end": 11747,
+      "evidence_text": "PHỤ LỤC I\nMÃ SỐ TỈNH\n(Ban hành kèm theo Thông tư số  09 /2006/TT-BTM ngày  25  tháng  5  năm 2006 của Bộ Thương mại)\nSTT\nTỉnh, thành phố trực thuộc Trung ương\nMã số\n1\nHà Nội\n01\n2\nHải Phòng\n02\n3\nHà Tây\n03\n4\nHải Dương\n04\n5",
+      "evidence_sha256": "b1b7210eb9d29f3c01bd789f76281c898be5450d6e85659757c7a76552f62c9b"
+    },
+    {
+      "vbpl_id": "15928",
+      "so_ky_hieu": "09/2006/TT-BTM",
+      "node_id": "4ec3a160-6942-52d6-b83c-06e3ca9073a8",
+      "node_label": "PHỤ LỤC II",
+      "chunk_id": "4ec3a160-6942-52d6-b83c-06e3ca9073a8",
+      "evidence_start": 12686,
+      "evidence_end": 12906,
+      "evidence_text": "PHỤ LỤC II\nCÁC MẪU GIẤY DÙNG TRONG VIỆC ĐĂNG KÝ HOẠT ĐỘNG NHƯỢNG QUYỀN THƯƠNG MẠI\n(Ban hành kèm theo Thông tư số   09/2006/TT-BTM ngày 25 tháng 5 năm 2006 của Bộ Thương mại)\nMẫu MĐ-1\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộ",
+      "evidence_sha256": "f95a49e363927ce31d7dfcb9ea01c4fe4e2b2f8d705dbb2fdba492ea0263a7d6"
+    }
+  ],
+  "source_topic_name": "phụ lục · Mục IV",
+  "topic_keywords": [
+    "Phụ lục và mục iv",
+    "phụ lục · Mục IV"
+  ]
+}

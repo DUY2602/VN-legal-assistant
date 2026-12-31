@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_403",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Sở hữu trí và tác giả",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: sở hữu trí; tác giả. Văn bản nguồn: 50/2005/QH11; 131/2025/QH15.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "4cc7cbea-3c0e-5013-9ace-48385845e393",
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "label": "Điều 11b",
+      "span_start_char": 7165,
+      "span_end_char": 51286
+    },
+    {
+      "node_id": "fc432fe3-9c59-5a6e-b3cd-4d84427cfd32",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 199",
+      "span_start_char": 180341,
+      "span_end_char": 180909
+    },
+    {
+      "node_id": "31ad59c1-9968-507c-8549-fc1f8b9cb56b",
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "label": "Điều 200",
+      "span_start_char": 180909,
+      "span_end_char": 181769
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+      "canonical_name": "TÁC GIẢ",
+      "entity_type": "subject",
+      "count_in_cluster": 37
+    },
+    {
+      "entity_id": "cbdadadc-4153-5d32-9205-388f70444093",
+      "canonical_name": "kiểu dáng công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 33
+    },
+    {
+      "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+      "canonical_name": "sáng chế",
+      "entity_type": "object",
+      "count_in_cluster": 33
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 27
+    },
+    {
+      "entity_id": "5ae9eae0-7601-5239-ad1b-c6455de23939",
+      "canonical_name": "QUYỀN LIÊN QUAN",
+      "entity_type": "object",
+      "count_in_cluster": 25
+    },
+    {
+      "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+      "canonical_name": "nhãn hiệu",
+      "entity_type": "object",
+      "count_in_cluster": 24
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "187492",
+      "so_ky_hieu": "131/2025/QH15",
+      "node_id": "4cc7cbea-3c0e-5013-9ace-48385845e393",
+      "node_label": "Điều 11b",
+      "chunk_id": "42d225a3-29e4-5a39-bbca-f58d5680c193",
+      "evidence_start": 7931,
+      "evidence_end": 7963,
+      "evidence_text": "Sửa đổi, bổ sung khoản 3 Điều 16",
+      "evidence_sha256": "f8a96dd5a2b6a3dc6ceea09ea8e423100c8d988c81631c318a072a67f0ce8eea"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "31ad59c1-9968-507c-8549-fc1f8b9cb56b",
+      "node_label": "Điều 200",
+      "chunk_id": "e724d45c-9d93-54ec-980b-6e6e3c2ae334",
+      "evidence_start": 181497,
+      "evidence_end": 181589,
+      "evidence_text": "Trong trường hợp cần thiết, các cơ quan này có thể áp dụng biện pháp ngăn chặn và bảo đảm xử",
+      "evidence_sha256": "11e73b55c2595d13fb1b71bf042bb9048f8932959cb05fe9d62e9bbb64cade2b"
+    },
+    {
+      "vbpl_id": "16748",
+      "so_ky_hieu": "50/2005/QH11",
+      "node_id": "fc432fe3-9c59-5a6e-b3cd-4d84427cfd32",
+      "node_label": "Điều 199",
+      "chunk_id": "00bc9943-47e7-5a6c-b3a4-bff479096af2",
+      "evidence_start": 180600,
+      "evidence_end": 180692,
+      "evidence_text": "Trong trường hợp cần thiết, cơ quan nhà nước có thẩm quyền có thể áp dụng biện pháp khẩn cấp",
+      "evidence_sha256": "5043330a6d06ed3b5fe02e9a1816e7173df2c2b9f5941242d972970e16e41a7a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "sở hữu trí · TÁC GIẢ",
+  "topic_keywords": [
+    "Sở hữu trí và tác giả",
+    "sở hữu trí · TÁC GIẢ",
+    "TÁC GIẢ",
+    "kiểu dáng công nghiệp",
+    "sáng chế",
+    "văn bằng bảo hộ",
+    "QUYỀN LIÊN QUAN",
+    "nhãn hiệu"
+  ]
+}

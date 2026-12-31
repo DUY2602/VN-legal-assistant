@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_402",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Đơn yêu cầu xử lý xâm phạm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đơn yêu cầu xử lý xâm phạm; văn bản nguồn: 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "d12b421d-c11e-5f86-bf43-50062b8bdb29",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 88",
+      "span_start_char": 170065,
+      "span_end_char": 171533
+    },
+    {
+      "node_id": "b2b8a05f-7772-54d7-9fd9-1439ad072e59",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 89",
+      "span_start_char": 171533,
+      "span_end_char": 172821
+    },
+    {
+      "node_id": "18fc0a06-1141-5406-b320-d699b9cf6c3e",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 90",
+      "span_start_char": 172821,
+      "span_end_char": 173770
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2411d7ea-9be1-535f-883b-4f0a3cef0650",
+      "canonical_name": "quyền sở hữu công nghiệp",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "cb588af3-75bb-5c1f-a5c1-a8be81085a87",
+      "canonical_name": "hành vi xâm phạm",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "de0e1a1b-862e-5711-b360-2d1ef4765fda",
+      "canonical_name": "văn bằng bảo hộ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "4ca0e54e-3bac-524a-bc2c-87076d4a9ca6",
+      "canonical_name": "quyền tự bảo vệ",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "19a2875c-c661-5d9b-bad9-6d241af39442",
+      "canonical_name": "hành vi xâm phạm quy định tại điểm b khoản 1 Điều 198 của Luậ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "d12b421d-c11e-5f86-bf43-50062b8bdb29",
+      "node_label": "Điều 88",
+      "chunk_id": "96fe4e64-5963-5613-9a8f-580291341eb7",
+      "evidence_start": 170146,
+      "evidence_end": 170172,
+      "evidence_text": "theo quy định tại Điều 198",
+      "evidence_sha256": "494603c217330fb60723ab0effe5f266a4499e76826f8fe7c9a5e7f21cc69c3a"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "b2b8a05f-7772-54d7-9fd9-1439ad072e59",
+      "node_label": "Điều 89",
+      "chunk_id": "868a0e50-99a1-50ba-9e0e-7466a16ebd93",
+      "evidence_start": 172781,
+      "evidence_end": 172801,
+      "evidence_text": "quy định tại Điều 90",
+      "evidence_sha256": "00cce81c68a47de3968d1db762ca8cbbde9a52183c260021681ae352c012fa14"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "18fc0a06-1141-5406-b320-d699b9cf6c3e",
+      "node_label": "Điều 90",
+      "chunk_id": "a0bb421f-c645-5ca5-a547-52c0cf295638",
+      "evidence_start": 173486,
+      "evidence_end": 173578,
+      "evidence_text": "Trong trường hợp yêu cầu xử lý xâm phạm được thực hiện thông qua người đại diện theo ủy quyề",
+      "evidence_sha256": "f8e97bb395ebb22a9d3a97186a6ee446083499568d447a141dea9c8bd836074d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "cầu xử lý · quyền sở hữu công nghiệp · Điều 88",
+  "topic_keywords": [
+    "Đơn yêu cầu xử lý xâm phạm",
+    "cầu xử lý · quyền sở hữu công nghiệp · Điều 88",
+    "quyền sở hữu công nghiệp",
+    "người đại diện",
+    "hành vi xâm phạm",
+    "văn bằng bảo hộ",
+    "quyền tự bảo vệ",
+    "hành vi xâm phạm quy định tại điểm b khoản 1 Điều 198 của Luậ"
+  ]
+}

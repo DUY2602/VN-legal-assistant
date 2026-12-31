@@ -1,0 +1,67 @@
+{
+  "id": "141690",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "141690",
+    "Số ký hiệu": "35/2020/NĐ-CP",
+    "Tên văn bản": "Nghị định số 35/2020/NĐ-CP Quy định chi tiết một số điều của Luật Cạnh tranh",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/141690",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/141690/20261210T124933+0700/141690.html",
+      "format": "html",
+      "size_bytes": 180604,
+      "page_count": null,
+      "sha256": "1986861a77fdf3a9c4bb076980b65c54e4f60f66045660e37464e1bb6731cbd8"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:46+07:00",
+  "extracted_at": "2026-12-10T12:49:46+07:00",
+  "reviewed_at": "2026-12-10T12:49:46+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "fbebedc775780b5b8588db8e50a46187fb8a1da9e44ef1fdc0ff69e883ee063c",
+  "normalized_sha256": "1644d241f708a7c14461fdd8e4c553e2bed42b40fab78febcbceff5010e8963c",
+  "extracted_char_count": 42679,
+  "normalized_char_count": 42137,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 8,
+    "first_article": "1",
+    "last_article": "28",
+    "missing_or_duplicate_articles": [
+      "miss:4",
+      "miss:5",
+      "miss:6",
+      "miss:7",
+      "miss:8",
+      "miss:10",
+      "miss:11",
+      "miss:12",
+      "miss:13",
+      "miss:14"
+    ],
+    "num_clauses": 84,
+    "num_points": 72,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

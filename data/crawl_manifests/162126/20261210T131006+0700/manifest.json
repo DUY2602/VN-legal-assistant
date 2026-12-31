@@ -1,0 +1,62 @@
+{
+  "id": "162126",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "162126",
+    "Số ký hiệu": "14/2023/TT-BKHCN",
+    "Tên văn bản": "Thông tư số 14/2023/TT-BKHCN Ban hành Biểu mẫu hồ sơ thực hiện thủ tục hành chính quy định tại một số điều của Nghị định số 76/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Công nghệ cao, chuyển giao công nghệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/162126",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/162126/20261210T131006+0700/162126.html",
+      "format": "html",
+      "size_bytes": 108970,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "412b5612f50d638ee769f28b8409d0f54679d83d48a76941e1df807dd0084f99"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:10:16+07:00",
+  "extracted_at": "2026-12-10T13:10:16+07:00",
+  "reviewed_at": "2026-12-10T13:10:16+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "182152e63326461f14a42ca26077573117728ff389d7572fddfa068d86602cc1",
+  "normalized_sha256": "a8f5ddccc6918fda812612c488ae334ef80614228daef56c07ddf30651a70d0c",
+  "extracted_char_count": 3082,
+  "normalized_char_count": 3051,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 7,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T12:49:42+07:00",
+  "previous_raw_sha256": "a1421fb18becf3b704960a12cf9c819bf04e9411baba3376def6c1efb7fde1e4",
+  "diff_status": "source_changed",
+  "diff_summary": "SHA-256 bản gốc thay đổi so với phiên bản 2026-12-10T12:49:42+07:00",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

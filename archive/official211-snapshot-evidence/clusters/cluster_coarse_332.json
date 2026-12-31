@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_332",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực; văn bản nguồn: 54/2010/QH12. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "3739aa0d-40c1-5ecd-808d-285634a793b6",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 80",
+      "span_start_char": 72507,
+      "span_end_char": 73064
+    },
+    {
+      "node_id": "2c35996d-a72b-5f02-940a-9de6ef0bde69",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 81",
+      "span_start_char": 73064,
+      "span_end_char": 73415
+    },
+    {
+      "node_id": "f5f2f132-9915-52b0-ba5e-d9a8f9427e9c",
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "label": "Điều 82",
+      "span_start_char": 73415,
+      "span_end_char": 73910
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "3739aa0d-40c1-5ecd-808d-285634a793b6",
+      "node_label": "Điều 80",
+      "chunk_id": "3739aa0d-40c1-5ecd-808d-285634a793b6",
+      "evidence_start": 72507,
+      "evidence_end": 72727,
+      "evidence_text": "Điều 80. Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực\nCác Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực không phải làm thủ tục thành lập lại. Các Trung ",
+      "evidence_sha256": "62b8c3f252341b533d6639af2f35f4ca274bd169e39e302b94b51d32632b0073"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "2c35996d-a72b-5f02-940a-9de6ef0bde69",
+      "node_label": "Điều 81",
+      "chunk_id": "2c35996d-a72b-5f02-940a-9de6ef0bde69",
+      "evidence_start": 73064,
+      "evidence_end": 73284,
+      "evidence_text": "Điều 81. Hiệu lực thi hành\n1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2011.\n2. Pháp lệnh Trọng tài thương mại số 08/2003/PL-UBTVQH11 hết hiệu lực kể từ ngày Luật này có hiệu lực.\n3. Các thỏa thuận trọng tài",
+      "evidence_sha256": "56bd6ec7bec021ecfa3265bc7c6afd1aec7d958089978417b3edefae2debc984"
+    },
+    {
+      "vbpl_id": "25700",
+      "so_ky_hieu": "54/2010/QH12",
+      "node_id": "f5f2f132-9915-52b0-ba5e-d9a8f9427e9c",
+      "node_label": "Điều 82",
+      "chunk_id": "f5f2f132-9915-52b0-ba5e-d9a8f9427e9c",
+      "evidence_start": 73415,
+      "evidence_end": 73635,
+      "evidence_text": "Điều 82. Quy định chi tiết và hướng dẫn thi hành\nChính phủ, Toà án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quy định chi tiết và hướng dẫn thi hành các điều, khoản được ",
+      "evidence_sha256": "98e255d0b74209a5dae53d5579b217d29151a3be8251b102707b10650ed5a7a3"
+    }
+  ],
+  "source_topic_name": "hiệu lực · Điều 80",
+  "topic_keywords": [
+    "Áp dụng Luật đối với các Trung tâm trọng tài được thành lập trước ngày Luật này có hiệu lực",
+    "hiệu lực · Điều 80"
+  ]
+}

@@ -1,6 +1,16 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, Pencil, Trash2, Users, UserCheck, Shield } from 'lucide-react';
 import Modal from './Modal';
+import GlassDropdown from './GlassDropdown';
+import AuroraKpiCard from './AuroraKpiCard';
+import { TableSkeleton } from './Skeletons';
+import {
+  createEmployee,
+  updateEmployee,
+  deactivateEmployee,
+  updateEmployeePermissions,
+  fetchRoleAudit,
+} from '../services/adminApi';
 
 const EMP_STATUS_STYLE = {
   Active: 'bg-emerald-50 text-emerald-700 border-emerald-200',
@@ -8,7 +18,7 @@ const EMP_STATUS_STYLE = {
 };
 
 const ACCESS_STYLE = {
-  Admin: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+  Admin: 'bg-slate-100 text-slate-900 border-slate-300',
   Editor: 'bg-blue-50 text-blue-700 border-blue-200',
   Viewer: 'bg-slate-100 text-slate-700 border-slate-200',
 };
@@ -37,6 +47,67 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
   const [modalMode, setModalMode] = useState(null);
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
+  const [auditLogs, setAuditLogs] = useState([]);
+  const [auditLoading, setAuditLoading] = useState(true);
+  const [auditError, setAuditError] = useState('');
+  const [permForm, setPermForm] = useState({ system_role: 'user', is_authorised: true, is_active: true });
+
+  const loadAudit = useCallback(async () => {
+    setAuditLoading(true);
+    setAuditError('');
+    try {
+      const res = await fetchRoleAudit();
+      setAuditLogs(res.items || []);
+    } catch (err) {
+      setAuditLogs([]);
+      setAuditError(err.message || 'Không tải được nhật ký cấp quyền.');
+    } finally {
+      setAuditLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadAudit();
+  }, [loadAudit]);
+
+  const openPermissions = (item) => {
+    setSelected(item);
+    setPermForm({
+      system_role: item.systemRole || 'user',
+      is_authorised: Boolean(item.isAuthorised),
+      is_active: item.status !== 'Inactive',
+    });
+    setModalMode('permissions');
+  };
+
+  const handleSavePermissions = async (e) => {
+    e.preventDefault();
+    if (!selected) return;
+    try {
+      const res = await updateEmployeePermissions(selected.empCode || selected.id, permForm);
+      const u = res?.employee;
+      if (u) {
+        setEmployees((prev) =>
+          prev.map((item) =>
+            item.id === selected.id
+              ? {
+                  ...item,
+                  systemRole: u.system_role,
+                  isAuthorised: Boolean(u.is_authorised),
+                  isActive: Boolean(u.is_active),
+                  status: u.is_active ? 'Active' : 'Inactive',
+                }
+              : item
+          )
+        );
+      }
+      onNotify(`Đã cập nhật quyền hệ thống cho ${selected.name}`);
+      loadAudit();
+      closeModal();
+    } catch (err) {
+      onNotify(err.message || 'Không thể cập nhật quyền hệ thống.', 'error');
+    }
+  };
 
   const departments = useMemo(
     () => Array.from(new Set(employees.map((e) => e.department))),
@@ -86,111 +157,109 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
     setSelected(null);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.empCode.trim() || !form.name.trim() || !form.email.trim()) return;
 
-    if (modalMode === 'add') {
-      const newItem = { ...form, id: `emp-${Date.now()}` };
-      setEmployees((prev) => [newItem, ...prev]);
-      onNotify(`Đã thêm nhân viên ${form.name}`);
-    } else if (modalMode === 'edit' && selected) {
-      setEmployees((prev) =>
-        prev.map((item) => (item.id === selected.id ? { ...form, id: selected.id } : item))
-      );
-      onNotify(`Đã cập nhật nhân viên ${form.name}`);
+    try {
+      if (modalMode === 'add') {
+        const res = await createEmployee(form);
+        const created = res?.employee || { ...form, id: form.empCode };
+        setEmployees((prev) => [created, ...prev]);
+        onNotify(`Đã thêm nhân viên ${created.name}`);
+      } else if (modalMode === 'edit' && selected) {
+        const res = await updateEmployee(selected.empCode || selected.id, form);
+        const updated = res?.employee || { ...form, id: selected.id };
+        setEmployees((prev) =>
+          prev.map((item) => (item.id === selected.id ? updated : item))
+        );
+        onNotify(`Đã cập nhật nhân viên ${updated.name}`);
+      }
+      closeModal();
+    } catch (err) {
+      onNotify(`Lưu nhân viên thất bại: ${err.message}`, 'error');
     }
-    closeModal();
   };
 
-  const handleDelete = () => {
+  const handleDelete = async () => {
     if (!selected) return;
-    setEmployees((prev) => prev.filter((item) => item.id !== selected.id));
-    onNotify(`Đã xóa nhân viên ${selected.name}`);
-    closeModal();
+    try {
+      const res = await deactivateEmployee(selected.empCode || selected.id);
+      const updated = res?.employee || { ...selected, status: 'Inactive', isActive: false };
+      setEmployees((prev) => prev.map((item) => (item.id === selected.id ? updated : item)));
+      onNotify(`Đã ngưng hoạt động nhân viên ${selected.name}`);
+      closeModal();
+    } catch (err) {
+      onNotify(`Không thể ngưng hoạt động: ${err.message}`, 'error');
+    }
   };
 
   return (
     <div className="space-y-4">
-      {/* Mini Summary */}
+      {/* 3 Aurora KPI Cards (shared with OverviewPage) */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-indigo-50 p-2.5 text-indigo-700">
-            <Users className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Tổng nhân sự</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {employees.length}
-            </p>
-          </div>
-        </div>
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-emerald-50 p-2.5 text-emerald-700">
-            <UserCheck className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Đang hoạt động</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {activeCount}
-            </p>
-          </div>
-        </div>
-        <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
-          <div className="rounded-lg bg-blue-50 p-2.5 text-blue-700">
-            <Shield className="h-5 w-5" />
-          </div>
-          <div>
-            <p className="text-xs font-medium text-slate-500">Quản trị viên (Admin)</p>
-            <p className="text-xl font-bold text-slate-900 tabular-nums">
-              {adminCount}
-            </p>
-          </div>
-        </div>
+        <AuroraKpiCard
+          icon={Users}
+          value={employees.length}
+          label="Tổng nhân sự"
+          bg="radial-gradient(ellipse 85% 95% at 96% 10%, rgba(56,189,248,0.55) 0%, rgba(125,211,252,0.28) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 58% 0%, rgba(216,180,254,0.38) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(226,232,240,0.45) 0%, transparent 60%), #ffffff"
+        />
+        <AuroraKpiCard
+          icon={UserCheck}
+          value={activeCount}
+          label="Đang hoạt động"
+          bg="radial-gradient(ellipse 85% 95% at 96% 18%, rgba(251,146,60,0.42) 0%, rgba(253,186,116,0.20) 38%, transparent 72%), radial-gradient(ellipse 70% 85% at 52% 5%, rgba(110,231,183,0.45) 0%, transparent 66%), radial-gradient(ellipse 55% 65% at 15% 0%, rgba(207,250,254,0.45) 0%, transparent 60%), #ffffff"
+        />
+        <AuroraKpiCard
+          icon={Shield}
+          value={adminCount}
+          label="Quản trị viên (Admin)"
+          bg="radial-gradient(ellipse 85% 95% at 96% 15%, rgba(34,211,238,0.52) 0%, rgba(103,232,249,0.24) 38%, transparent 72%), radial-gradient(ellipse 70% 80% at 56% 5%, rgba(251,146,60,0.24) 0%, transparent 65%), radial-gradient(ellipse 55% 65% at 18% 0%, rgba(252,231,243,0.45) 0%, transparent 60%), #ffffff"
+        />
       </div>
 
-      {/* Toolbar */}
-      <div className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex flex-1 flex-wrap items-center gap-3">
-          <div className="relative min-w-[220px] flex-1 sm:max-w-xs">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Tìm mã NV, tên, email..."
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
-            />
-          </div>
-
-          <select
-            value={deptFilter}
-            onChange={(e) => setDeptFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
-          >
-            <option value="ALL">Tất cả phòng ban</option>
-            {departments.map((dept) => (
-              <option key={dept} value={dept}>
-                {dept}
-              </option>
-            ))}
-          </select>
-
-          <select
-            value={statusFilter}
-            onChange={(e) => setStatusFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 focus:border-indigo-500 focus:outline-none"
-          >
-            <option value="ALL">Tất cả trạng thái</option>
-            <option value="Active">Active</option>
-            <option value="Inactive">Inactive</option>
-          </select>
+      {/* Pill Toolbar (exact SearchFilterBar design) */}
+      <div className="sticky top-14 z-20 flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-white/95 p-2 shadow-xs backdrop-blur-xs lg:top-2">
+        <div className="flex min-w-[200px] flex-1 items-center gap-2">
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Tìm mã NV, tên, email..."
+            className="w-full bg-transparent py-1.5 pr-2 pl-4 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none"
+          />
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-900 text-white">
+            <Search className="h-4 w-4" />
+          </span>
         </div>
+
+        <GlassDropdown
+          value={deptFilter}
+          onChange={(val) => setDeptFilter(val)}
+          options={[
+            { value: 'ALL', label: 'Tất cả phòng ban' },
+            ...departments.map((dept) => ({ value: dept, label: dept })),
+          ]}
+        />
+
+        <GlassDropdown
+          value={statusFilter}
+          onChange={(val) => setStatusFilter(val)}
+          options={[
+            { value: 'ALL', label: 'Tất cả trạng thái' },
+            { value: 'Active', label: 'Active' },
+            { value: 'Inactive', label: 'Inactive' },
+          ]}
+        />
+
+        <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-800 tabular-nums">
+          Tìm thấy {filtered.length} nhân sự
+        </span>
 
         <button
           type="button"
           onClick={openAdd}
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-indigo-800"
+          className="inline-flex items-center justify-center gap-2 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-slate-800"
         >
           <Plus className="h-4 w-4" />
           Thêm nhân viên
@@ -220,14 +289,18 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                   </td>
                 </tr>
               ) : (
-                filtered.map((item) => (
-                  <tr key={item.id} className="hover:bg-slate-50/70">
+                filtered.map((item, idx) => (
+                  <tr
+                    key={item.id}
+                    style={{ animationDelay: `${Math.min(idx * 30, 240)}ms` }}
+                    className="animate-fade-rise hover:bg-slate-50/70"
+                  >
                     <td className="px-4 py-3 font-semibold whitespace-nowrap text-slate-700 tabular-nums">
                       {item.empCode}
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-3">
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-xs font-bold text-indigo-800">
+                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-800">
                           {getInitials(item.name)}
                         </div>
                         <div>
@@ -262,8 +335,16 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                       <div className="inline-flex items-center gap-1">
                         <button
                           type="button"
+                          onClick={() => openPermissions(item)}
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
+                          title="Cấp quyền hệ thống"
+                        >
+                          <Shield className="h-4 w-4" />
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => openEdit(item)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-indigo-700"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900"
                           title="Chỉnh sửa"
                         >
                           <Pencil className="h-4 w-4" />
@@ -304,7 +385,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.empCode}
                 onChange={(e) => setForm({ ...form, empCode: e.target.value })}
                 placeholder="VD: NV-009"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
             <div>
@@ -317,7 +398,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
                 placeholder="Nguyễn Văn A"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -332,7 +413,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
               placeholder="ten@katalon.com"
-              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
             />
           </div>
 
@@ -344,7 +425,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.department}
                 onChange={(e) => setForm({ ...form, department: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Legal">Legal</option>
                 <option value="Engineering">Engineering</option>
@@ -362,7 +443,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
                 value={form.role}
                 onChange={(e) => setForm({ ...form, role: e.target.value })}
                 placeholder="VD: Legal Counsel"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               />
             </div>
           </div>
@@ -375,7 +456,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.accessLevel}
                 onChange={(e) => setForm({ ...form, accessLevel: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Admin">Admin</option>
                 <option value="Editor">Editor</option>
@@ -389,7 +470,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
               <select
                 value={form.status}
                 onChange={(e) => setForm({ ...form, status: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
               >
                 <option value="Active">Active</option>
                 <option value="Inactive">Inactive</option>
@@ -407,7 +488,7 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
             </button>
             <button
               type="submit"
-              className="rounded-lg bg-indigo-700 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-800"
+              className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
             >
               {modalMode === 'add' ? 'Thêm mới' : 'Lưu thay đổi'}
             </button>
@@ -448,6 +529,102 @@ export default function EmployeesPage({ employees, setEmployees, onNotify }) {
           </div>
         )}
       </Modal>
+
+      {/* Permission Update Modal */}
+      <Modal
+        open={modalMode === 'permissions' && Boolean(selected)}
+        onClose={closeModal}
+        title={selected ? `Cấp quyền hệ thống: ${selected.name}` : 'Cấp quyền hệ thống'}
+      >
+        {selected && (
+          <form onSubmit={handleSavePermissions} className="space-y-4 text-sm">
+            <div>
+              <label className="mb-1 block text-xs font-medium text-slate-700">Vai trò hệ thống</label>
+              <select
+                value={permForm.system_role}
+                onChange={(e) => setPermForm((p) => ({ ...p, system_role: e.target.value }))}
+                className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+              >
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+            <div className="space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
+              <p className="text-xs font-semibold text-slate-700">Các quyền được cấp</p>
+              <label className="flex items-center gap-2 text-xs text-slate-700">
+                <input
+                  type="checkbox"
+                  checked={permForm.is_authorised}
+                  onChange={(e) => setPermForm((p) => ({ ...p, is_authorised: e.target.checked }))}
+                />
+                Được phép đăng nhập
+              </label>
+              <label className="flex items-center gap-2 text-xs text-slate-700">
+                <input
+                  type="checkbox"
+                  checked={permForm.is_active}
+                  onChange={(e) => setPermForm((p) => ({ ...p, is_active: e.target.checked }))}
+                />
+                Đang hoạt động
+              </label>
+            </div>
+            <div className="flex justify-end gap-2">
+              <button type="button" onClick={closeModal} className="rounded-lg border border-slate-200 px-4 py-2 text-xs font-medium text-slate-700">
+                Hủy
+              </button>
+              <button type="submit" className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800">
+                Lưu phân quyền
+              </button>
+            </div>
+          </form>
+        )}
+      </Modal>
+
+      {/* Role Audit Log */}
+      <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <h3 className="mb-2 text-sm font-semibold text-slate-900">Nhật ký cấp quyền</h3>
+        {auditLoading ? (
+          <TableSkeleton rows={3} cols={5} />
+        ) : auditError ? (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-800">
+            <span>{auditError}</span>
+            <button
+              type="button"
+              onClick={loadAudit}
+              className="rounded-lg border border-rose-300 bg-white px-2.5 py-1 font-semibold text-rose-700 hover:bg-rose-100"
+            >
+              Thử lại
+            </button>
+          </div>
+        ) : auditLogs.length === 0 ? (
+          <p className="text-xs text-slate-500">Chưa có thay đổi quyền nào.</p>
+        ) : (
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs text-slate-600">
+              <thead className="border-b border-slate-200 text-slate-500">
+                <tr>
+                  <th className="py-1.5 pr-3">Người thực hiện (ID)</th>
+                  <th className="py-1.5 pr-3">Nhân viên (ID)</th>
+                  <th className="py-1.5 pr-3">Quyền cũ → mới</th>
+                  <th className="py-1.5 pr-3">Cho phép cũ → mới</th>
+                  <th className="py-1.5">Thời gian</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {auditLogs.map((a) => (
+                  <tr key={a.id}>
+                    <td className="py-1.5 pr-3 font-mono">{a.actor_employee_id}</td>
+                    <td className="py-1.5 pr-3 font-mono">{a.target_employee_id}</td>
+                    <td className="py-1.5 pr-3">{a.old_system_role} → <strong>{a.new_system_role}</strong></td>
+                    <td className="py-1.5 pr-3">{String(a.old_is_authorised)} → <strong>{String(a.new_is_authorised)}</strong></td>
+                    <td className="py-1.5 text-slate-400">{a.created_at}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

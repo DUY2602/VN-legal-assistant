@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kho tri thức GraphRAG — 211 văn bản</title>
+  <style>
+    :root{font:15px/1.5 system-ui,"Segoe UI",sans-serif;color:#17243a;background:#f3f6fa}
+    *{box-sizing:border-box}body{margin:0}header{position:sticky;top:0;z-index:2;background:#fff;padding:14px 18px;border-bottom:1px solid #ccd8e6}
+    header strong{font-size:18px}.meta,.note{color:#52667d}.meta{margin-top:4px}main{display:grid;grid-template-columns:minmax(300px,40%) 1fr;gap:12px;padding:12px}
+    aside,.detail{background:#fff;border:1px solid #d5deea;border-radius:9px;padding:12px}aside{height:78vh;overflow:auto}.detail{height:78vh;overflow:auto}
+    button,input,select{font:inherit;padding:8px;border:1px solid #bdcada;border-radius:7px;background:#fff}button{cursor:pointer}.toolbar{display:grid;grid-template-columns:1fr auto;gap:8px}.toolbar select{grid-column:1/-1}
+    .card{display:block;width:100%;text-align:left;margin:6px 0}.zone{color:#0872a8;font-weight:700}.card-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:700}
+    h2,h3{margin:12px 0 6px}.group{padding:10px;margin:12px 0;background:#eef4fa;border:1px solid #b9cada;border-radius:8px}.member{padding:9px;border-bottom:1px solid #eee}.quote{white-space:pre-wrap;background:#f4f7fb;padding:9px;border-left:3px solid #1680ba;margin:8px 0}a{color:#1268a8}.note{font-size:13px;margin-top:8px}.error{color:#a11}
+    @media(max-width:800px){main{grid-template-columns:1fr}.detail,aside{height:auto;max-height:55vh}}
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Kho tri thức GraphRAG — 211 văn bản pháp luật</strong>
+    <div id="meta" class="meta">Đang tải chỉ mục…</div>
+    <div class="note">Mở trang qua máy chủ tĩnh: từ thư mục gốc repo chạy <code>python -m http.server 8000</code>, rồi truy cập <code>http://localhost:8000/reports/official211_graph_viewer/</code>. Trang tải chỉ mục và chi tiết kệ từ các tệp cùng thư mục.</div>
+    <div id="snapshot-note" class="note"></div>
+  </header>
+  <main>
+    <aside>
+      <div class="toolbar">
+        <input id="q" placeholder="Tìm số ký hiệu, tên văn bản, điều khoản hoặc thực thể" aria-label="Từ khóa tìm kiếm">
+        <button id="go">Tìm</button>
+        <select id="zone" aria-label="Lọc theo khu vực"><option value="">Tất cả khu vực</option></select>
+      </div>
+      <div id="cards"></div>
+    </aside>
+    <section class="detail" id="detail">Chọn một kệ chủ đề để xem điều khoản và chứng cứ.</section>
+  </main>
+  <script>
+    const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[char]));
+    let indexData, searchData, documentsById = {};
+
+    async function init() {
+      indexData = await (await fetch("./index.json")).json();
+      indexData.documents.forEach(doc => documentsById[doc.vbpl_id] = doc);
+      const units = indexData.clusters.filter(item => item.level !== "overflow_parent");
+      const parents = indexData.clusters.filter(item => item.level === "overflow_parent");
+      document.querySelector("#meta").textContent = `${indexData.documents.length} văn bản · ${units.length} kệ/ngăn · ${parents.length} kệ vượt ngưỡng được chia ngăn con · ảnh chụp ${indexData.snapshot_at}`;
+      document.querySelector("#snapshot-note").textContent = "Bản chụp gộp graph_snapshot.json.gz dùng để kiểm chứng, không cần nạp để mở viewer. Xác minh bằng scripts/verify_official211_snapshot.py.";
+      [...new Set(indexData.documents.map(doc => doc.domain_label))].forEach(zone => {
+        const option = document.createElement("option"); option.value = zone; option.textContent = zone;
+        document.querySelector("#zone").append(option);
+      });
+      drawShelves();
+      document.querySelector("#zone").onchange = drawShelves;
+      document.querySelector("#go").onclick = search;
+      document.querySelector("#q").onkeydown = event => { if (event.key === "Enter") search(); };
+    }
+
+    function card(item, label = "") {
+      return `<button class="card" data-id="${esc(item.cluster_id)}" title="${esc(item.topic_name)}"><span class="zone">${esc(item.primary_zone)}</span><br><span class="card-title">${esc(item.topic_name)}</span><br>${label || `${item.member_count} điều khoản`}</button>`;
+    }
+
+    function drawShelves() {
+      const zone = document.querySelector("#zone").value;
+      const all = indexData.clusters;
+      const ordinary = all.filter(item => item.level === "shelf" && (!zone || item.primary_zone === zone));
+      const visibleCompartments = new Set(all.filter(item => item.level === "compartment" && (!zone || item.primary_zone === zone)).map(item => item.cluster_id));
+      const parents = all.filter(item => item.level === "overflow_parent" && (!zone || item.primary_zone === zone || item.child_cluster_ids.some(id => visibleCompartments.has(id))));
+      let html = `<h3>Kệ chủ đề (${ordinary.length})</h3>` + ordinary.map(item => card(item)).join("");
+      for (const parent of parents) {
+        const childItems = parent.child_cluster_ids.map(id => all.find(item => item.cluster_id === id)).filter(Boolean).filter(item => !zone || item.primary_zone === zone);
+        html += `<div class="group"><button class="card parent" data-id="${esc(parent.cluster_id)}"><b>${esc(parent.topic_name)}</b><br>${parent.member_count} điều khoản · ${childItems.length} ngăn con</button><h3>Ngăn con</h3>${childItems.map(item => card(item)).join("")}</div>`;
+      }
+      document.querySelector("#cards").innerHTML = html;
+      document.querySelectorAll("#cards .card").forEach(button => button.onclick = () => openCluster(button.dataset.id));
+    }
+
+    async function openCluster(id) {
+      const cluster = await (await fetch(`./clusters/${encodeURIComponent(id)}.json`)).json();
+      let html = `<span class="zone">${esc(cluster.primary_zone)}</span><h2>${esc(cluster.topic_name)}</h2><p>${esc(cluster.naming_reason || "")}</p><h3>Thực thể chính</h3><p>${(cluster.key_entities || []).map(entity => esc(entity.canonical_name)).join(" · ") || "Không có thực thể liên kết"}</p>`;
+      if (cluster.child_cluster_ids) {
+        html += `<h3>Ngăn con (${cluster.child_cluster_ids.length})</h3>`;
+        for (const childId of cluster.child_cluster_ids) {
+          const child = indexData.clusters.find(item => item.cluster_id === childId);
+          if (child) html += card(child);
+        }
+      }
+      html += "<h3>Đoạn chứng cứ nguyên văn</h3>";
+      for (const point of cluster.summary_points || []) {
+        html += `<div class="quote">${esc(point.evidence_text)}<br><a target="_blank" rel="noopener" href="./source.html?id=${encodeURIComponent(point.vbpl_id)}&amp;start=${point.evidence_start}&amp;end=${point.evidence_end}">${esc(point.so_ky_hieu)} · Mở văn bản gốc</a></div>`;
+      }
+      html += "<h3>Điều khoản thành viên</h3>";
+      for (const member of cluster.member_articles || []) {
+        const doc = documentsById[member.vbpl_id] || {};
+        html += `<div class="member"><b>${esc(member.label || "Điều khoản")}</b> · ${esc(doc.so_ky_hieu || member.so_ky_hieu)}<br>${esc(doc.title || "")}<br><a target="_blank" rel="noopener" href="./source.html?id=${encodeURIComponent(member.vbpl_id)}&amp;start=${member.span_start_char || 0}&amp;end=${member.span_end_char || 0}">Mở văn bản gốc nội bộ</a></div>`;
+      }
+      document.querySelector("#detail").innerHTML = html;
+      document.querySelectorAll("#detail .card").forEach(button => button.onclick = () => openCluster(button.dataset.id));
+    }
+
+    function normalizeSearchText(value) {
+      return String(value ?? "")
+        .toLocaleLowerCase("vi")
+        .replace(/đ/g, "d")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim()
+        .split(/\s+/)
+        .filter(token => token && !["va", "ve", "cua", "trong", "theo", "tai", "cho", "duoc", "la", "mot", "cac", "nhung"].includes(token))
+        .join(" ");
+    }
+
+    async function search() {
+      const query = normalizeSearchText(document.querySelector("#q").value);
+      if (query.length < 2) return drawShelves();
+      if (!searchData) searchData = await (await fetch("./search_index.json")).json();
+      const terms = query.split(" ").filter(Boolean);
+      const hits = searchData.filter(item => {
+        const text = normalizeSearchText([
+          item.topic_name, ...(item.topic_keywords || []), item.so_ky_hieu,
+          item.title, item.label, item.excerpt, ...(item.entities || [])
+        ].join(" "));
+        return terms.every(term => text.includes(term));
+      });
+      const selectedZone = document.querySelector("#zone").value;
+      const directMatches = indexData.clusters.filter(cluster => {
+        const allowedZone = !selectedZone || cluster.primary_zone === selectedZone ||
+          (cluster.child_cluster_ids || []).some(childId => indexData.clusters.some(child => child.cluster_id === childId && child.primary_zone === selectedZone));
+        const text = normalizeSearchText([cluster.topic_name, ...(cluster.topic_keywords || [])].join(" "));
+        return allowedZone && terms.every(term => text.includes(term));
+      });
+      const directIds = new Set(directMatches.map(cluster => cluster.cluster_id));
+      const byCluster = new Map();
+      for (const item of hits) {
+        const key = item.cluster_id || `${item.so_ky_hieu}:${item.label}`;
+        if (directIds.has(key)) continue;
+        if (!byCluster.has(key)) byCluster.set(key, []);
+        if (byCluster.get(key).length < 3) byCluster.get(key).push(item);
+      }
+      const directHtml = directMatches.slice(0, 60).map(cluster => card(cluster, `${cluster.member_count} \u0111i\u1ec1u kho\u1ea3n trong k\u1ec7`)).join("");
+      const articleHtml = [...byCluster.entries()].slice(0, Math.max(0, 60 - directMatches.length)).map(([id, items]) => {
+        const first = items[0];
+        const cluster = indexData.clusters.find(entry => entry.cluster_id === id);
+        const name = cluster?.topic_name || first.topic_name || first.title;
+        return `<button class="card" data-id="${esc(id)}"><span class="zone">${esc(first.zone)}</span><br><span class="card-title">${esc(name)}</span><br><b>${items.length} \u0111i\u1ec1u kho\u1ea3n kh\u1edbp</b><br>${items.map(item => `${esc(item.so_ky_hieu)} \u00b7 ${esc(item.label)} \u2014 ${esc(item.title)}`).join("<br>")}</button>`;
+      }).join("");
+      document.querySelector("#cards").innerHTML = directHtml + articleHtml || "Kh\u00f4ng t\u00ecm th\u1ea5y k\u1ebft qu\u1ea3 ph\u00f9 h\u1ee3p.";
+      document.querySelectorAll("#cards .card").forEach(button => { if (button.dataset.id) button.onclick = () => openCluster(button.dataset.id); });
+    }
+
+    init().catch(error => { document.querySelector("#meta").textContent = `Không tải được dữ liệu: ${error.message}`; document.querySelector("#meta").classList.add("error"); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_506",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Mở rộng quyền của chủ bằng bảo hộ",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Mở rộng quyền của chủ bằng bảo hộ; văn bản nguồn: 88/2010/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "8486d73d-88eb-5aed-801a-10b51b700aba",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 24512,
+      "span_end_char": 24934
+    },
+    {
+      "node_id": "411dad16-f9bd-5f8f-9c3c-d9510f638056",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 27850,
+      "span_end_char": 29669
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "411dad16-f9bd-5f8f-9c3c-d9510f638056",
+      "node_label": "Điều 26",
+      "chunk_id": "82c7ab4c-406c-5b39-8d97-eccd5ce04f25",
+      "evidence_start": 28763,
+      "evidence_end": 28796,
+      "evidence_text": "theo quy định tại khoản 1 Điều 27",
+      "evidence_sha256": "4d1c555383e028f71aa57b9e0dc42e82904aea2c86a3e0a37d1bd2b55f0fec13"
+    },
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "8486d73d-88eb-5aed-801a-10b51b700aba",
+      "node_label": "Điều 23",
+      "chunk_id": "8486d73d-88eb-5aed-801a-10b51b700aba",
+      "evidence_start": 24512,
+      "evidence_end": 24732,
+      "evidence_text": "Điều 23. Mở rộng quyền của chủ bằng bảo hộ\nCác phương pháp tác động vào giống được bảo hộ (giống ban đầu) để tạo ra giống cây trồng mới có những tính trạng khác biệt với giống ban đầu theo quy định tại điểm 1 khoản 23 Đi",
+      "evidence_sha256": "c56bf69566d2bdf17b524b59df9c57103a648240943c9bf357a88964d5617ead"
+    }
+  ],
+  "source_topic_name": "bảo hộ · Điều 23",
+  "topic_keywords": [
+    "Mở rộng quyền của chủ bằng bảo hộ",
+    "bảo hộ · Điều 23"
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "run": 1,
+    "combined_all": {
+      "n": 32,
+      "hit5": 75.0,
+      "recall5": 47.7,
+      "mrr": 0.56,
+      "ev_comp": 56.8,
+      "cit_match": 100.0
+    },
+    "timeouts": [],
+    "retries": []
+  },
+  {
+    "run": 2,
+    "combined_all": {
+      "n": 32,
+      "hit5": 71.9,
+      "recall5": 45.1,
+      "mrr": 0.549,
+      "ev_comp": 51.6,
+      "cit_match": 100.0
+    },
+    "timeouts": [
+      {
+        "id": "Q28",
+        "lat_ms": 17728.0,
+        "retries": 2
+      },
+      {
+        "id": "Q29",
+        "lat_ms": 21950.0,
+        "retries": 2
+      },
+      {
+        "id": "Q30",
+        "lat_ms": 21749.0,
+        "retries": 2
+      },
+      {
+        "id": "Q31",
+        "lat_ms": 19211.0,
+        "retries": 2
+      }
+    ],
+    "retries": [
+      {
+        "id": "Q28",
+        "lat_ms": 17728.0,
+        "retries": 2
+      },
+      {
+        "id": "Q29",
+        "lat_ms": 21950.0,
+        "retries": 2
+      },
+      {
+        "id": "Q30",
+        "lat_ms": 21749.0,
+        "retries": 2
+      },
+      {
+        "id": "Q31",
+        "lat_ms": 19211.0,
+        "retries": 2
+      }
+    ]
+  }
+]

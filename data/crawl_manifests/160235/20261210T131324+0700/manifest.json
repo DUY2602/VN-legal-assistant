@@ -1,0 +1,62 @@
+{
+  "id": "160235",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "160235",
+    "Số ký hiệu": "17/2023/NĐ-CP",
+    "Tên văn bản": "Nghị định số 17/2023/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Hết hiệu lực một phần"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/160235",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/160235/20261210T131324+0700/160235.html",
+      "format": "html",
+      "size_bytes": 670934,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "87630a53fcc95c35e324bbbe1bea9bdb0414afb7906d2173629be7cb027367fb"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:13:27+07:00",
+  "extracted_at": "2026-12-10T13:13:27+07:00",
+  "reviewed_at": "2026-12-10T13:13:27+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "9809786e130c337384ad93d24ebca28c9c2b5dce6f40026c8333cebf994943bf",
+  "normalized_sha256": "6ed3ac3d9b21db3069325465092d30fbd759bf30165d3ab9f4b2194e8f451f24",
+  "extracted_char_count": 219577,
+  "normalized_char_count": 218531,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 7,
+    "num_articles_main": 116,
+    "first_article": "1",
+    "last_article": "116",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 411,
+    "num_points": 459,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": "2026-12-10T13:11:36+07:00",
+  "previous_raw_sha256": "18b0e29f7af94c379d970c18b05c5838ce7c73034b33bbafd2f8c595dd3a67d0",
+  "diff_status": "unchanged",
+  "diff_summary": "normalized_sha256 không đổi so với phiên bản 2026-12-10T13:11:36+07:00 (raw_sha256 khác do token động trên HTML)",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

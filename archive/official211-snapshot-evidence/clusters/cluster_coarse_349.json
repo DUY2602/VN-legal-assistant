@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_349",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành; văn bản nguồn: 26/NQ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "e46cec32-ad1e-5add-be63-72a336564680",
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "label": "Điều 1",
+      "span_start_char": 811,
+      "span_end_char": 1122
+    },
+    {
+      "node_id": "24f5be41-dda7-5f42-ba3f-d52a201091da",
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "label": "Điều 2",
+      "span_start_char": 1122,
+      "span_end_char": 1190
+    },
+    {
+      "node_id": "3a9481fe-24c9-500c-b181-fcb4f804ccbe",
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1190,
+      "span_end_char": 1447
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "node_id": "e46cec32-ad1e-5add-be63-72a336564680",
+      "node_label": "Điều 1",
+      "chunk_id": "e46cec32-ad1e-5add-be63-72a336564680",
+      "evidence_start": 811,
+      "evidence_end": 1031,
+      "evidence_text": "Điều 1. Ban hành kèm theo Nghị quyết này Chương trình hành động của Chính phủ thực hiện Nghị quyết số 36-NQ/TW ngày 01 tháng 7 năm 2014 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về đẩy mạnh ứng dụn",
+      "evidence_sha256": "f88eaacefb5b3d56af113fc5adcb84f17f37e838d2ec24fcb807c038e8c58b59"
+    },
+    {
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "node_id": "24f5be41-dda7-5f42-ba3f-d52a201091da",
+      "node_label": "Điều 2",
+      "chunk_id": "24f5be41-dda7-5f42-ba3f-d52a201091da",
+      "evidence_start": 1122,
+      "evidence_end": 1342,
+      "evidence_text": "Điều 2. Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.\nĐiều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ươ",
+      "evidence_sha256": "82932c734f5950371efd88ad5ddc4339f2829439674277c37c58e18be1c08db1"
+    },
+    {
+      "vbpl_id": "59813",
+      "so_ky_hieu": "26/NQ-CP",
+      "node_id": "3a9481fe-24c9-500c-b181-fcb4f804ccbe",
+      "node_label": "Điều 3",
+      "chunk_id": "3a9481fe-24c9-500c-b181-fcb4f804ccbe",
+      "evidence_start": 1190,
+      "evidence_end": 1410,
+      "evidence_text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.\nTM. CHÍNH PHỦ THỦ TƯỚ",
+      "evidence_sha256": "a268956c463a8405b9932db64c2e335a15ebc2a16d0349210b59bf42bfbc20bd"
+    }
+  ],
+  "source_topic_name": "nghị quyết · Điều 1",
+  "topic_keywords": [
+    "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành",
+    "nghị quyết · Điều 1"
+  ]
+}

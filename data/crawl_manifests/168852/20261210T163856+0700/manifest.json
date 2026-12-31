@@ -1,0 +1,86 @@
+{
+  "id": "168852",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "168852",
+    "Số ký hiệu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+    "Tên văn bản": "Thông tư liên tịch số 19/2012/TTLT-BTC-BKHĐT-BTTTT Hướng dẫn quản lý và sử dụng kinh phí thực hiện chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Cơ quan ban hành": "Bộ Thông tin",
+    "Ngày ban hành": "2012-02-15",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/168852",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/168852/20261210T163856+0700/168852.html",
+      "format": "html",
+      "size_bytes": 231335,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5413d6e045355675517a31aeb0a497f84c89864525ab63a05f27d7beb955db39"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:39:14+07:00",
+  "extracted_at": "2026-12-10T16:39:14+07:00",
+  "reviewed_at": "2026-12-10T16:39:14+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "16fd8c5f5ac5e9a31a6f8eec7ba789c14c04d0c51b0b7506934578a33810f31b",
+  "normalized_sha256": "8ef9a2ce63abc4d9afc7a5d12d8e765a64bcce50602436895de16f1c989f1ddc",
+  "extracted_char_count": 50862,
+  "normalized_char_count": 50327,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 3,
+    "num_articles_main": 12,
+    "first_article": "1",
+    "last_article": "12",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 56,
+    "num_points": 74,
+    "num_appendices": 1,
+    "num_roman_sections": 4,
+    "num_numbered_sections": 63,
+    "has_signature_block": true,
+    "has_clear_ending": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": true,
+    "alt_identity_evidence": {
+      "verified": true,
+      "is_joint_document": true,
+      "joint_doc_variant": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "thông tư liên tịch hướng dẫn quản lý và sử dụng kinh phí thực hiện chương trình quốc gia về ứng dụng công nghệ thông tin trong họat động của cơ quan nhà nước",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Thông tin"
+      ],
+      "missing_authorities": [],
+      "date_ok": true,
+      "expected_date": "15/02/2012",
+      "matched_date": "ngày 15 tháng 02 năm 2012"
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": [
+    "joint_doc_number_variant_verified: expected '19/2012/TTLT-BTC-BKHĐT-BTTTT', found variant '19/2012/TTLT-BTC-BKH&ĐT-BTTTT'; verified via title='thông tư liên tịch hướng dẫn quản lý và sử dụng kinh phí thực hiện chương trình quốc gia về ứng dụng công nghệ thông tin trong họat động của cơ quan nhà nước', authority=['Bộ Thông tin'], date='ngày 15 tháng 02 năm 2012'"
+  ]
+}

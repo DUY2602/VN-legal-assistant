@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_354",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng (04/VBHN-BKHCN, Điều 99, 100, 104)",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng; văn bản nguồn: 04/VBHN-BKHCN. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 04/VBHN-BKHCN, Điều 99, 100, 104. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "27b31355-eac4-56b3-be9a-d818f76292c1",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 99",
+      "span_start_char": 188306,
+      "span_end_char": 188877
+    },
+    {
+      "node_id": "2ae4d046-1083-500a-85e9-28207f5d410b",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 100",
+      "span_start_char": 188877,
+      "span_end_char": 189084
+    },
+    {
+      "node_id": "d35d83bc-6496-537d-a83d-89d509204fde",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 104",
+      "span_start_char": 195082,
+      "span_end_char": 195421
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "27b31355-eac4-56b3-be9a-d818f76292c1",
+      "node_label": "Điều 99",
+      "chunk_id": "27b31355-eac4-56b3-be9a-d818f76292c1",
+      "evidence_start": 188306,
+      "evidence_end": 188526,
+      "evidence_text": "Điều 99. Quyền yêu cầu kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng\nChủ thể quyền sở hữu công nghiệp, quyền đối với giống cây trồng có quyền trực tiếp hoặc",
+      "evidence_sha256": "6c2269a61b15c9e04586639c25c64c4506f4604d2c8e6d8a85ec5cf8f8e2af66"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "2ae4d046-1083-500a-85e9-28207f5d410b",
+      "node_label": "Điều 100",
+      "chunk_id": "2ae4d046-1083-500a-85e9-28207f5d410b",
+      "evidence_start": 188877,
+      "evidence_end": 189097,
+      "evidence_text": "Điều 100. Thẩm quyền tiếp nhận đơn\nCơ quan hải quan có thẩm quyền tiếp nhận đơn đề nghị kiểm tra, giám sát hoặc đơn yêu cầu tạm dừng làm thủ tục hải quan theo quy định tại khoản 1 Điều 75 của Luật Hải quan.\nĐiều 101. Thủ",
+      "evidence_sha256": "4c0671c2926a29febbd0a58ab1b84bdf22a99e0bf085c0097d9f3d6da77a040a"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "d35d83bc-6496-537d-a83d-89d509204fde",
+      "node_label": "Điều 104",
+      "chunk_id": "d35d83bc-6496-537d-a83d-89d509204fde",
+      "evidence_start": 195082,
+      "evidence_end": 195302,
+      "evidence_text": "Điều 104. Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng\nThủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyề",
+      "evidence_sha256": "b75e3428e42d1fb187961f2423ccf1388ea4f1f6a5011b9ba9abc364f3b347da"
+    }
+  ],
+  "source_topic_name": "sở hữu công · Điều 99 · Điều 99",
+  "topic_keywords": [
+    "Thủ tục kiểm soát hàng hóa xuất khẩu, nhập khẩu liên quan đến quyền sở hữu công nghiệp, quyền đối với giống cây trồng",
+    "sở hữu công · Điều 99 · Điều 99"
+  ]
+}

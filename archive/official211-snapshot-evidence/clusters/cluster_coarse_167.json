@@ -1,0 +1,101 @@
+{
+  "cluster_id": "cluster_coarse_167",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Đào tạo nghiệp vụ giám định quyền đối với giống cây trồng [127]",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Đào tạo nghiệp vụ giám định quyền đối với giống cây trồng [127]; văn bản nguồn: 04/VBHN-BKHCN.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 6,
+  "member_articles": [
+    {
+      "node_id": "c6a96983-913b-52cb-a41d-c19ebbe05187",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 105",
+      "span_start_char": 195631,
+      "span_end_char": 196445
+    },
+    {
+      "node_id": "02378422-5d6d-534f-9309-83d6016bb901",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 108",
+      "span_start_char": 200784,
+      "span_end_char": 200814
+    },
+    {
+      "node_id": "3c71117b-dad2-502a-b449-aadfcac00eba",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 111a",
+      "span_start_char": 232258,
+      "span_end_char": 234175
+    },
+    {
+      "node_id": "9b5e921b-3355-5324-b317-5ad3790d9817",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 115",
+      "span_start_char": 255378,
+      "span_end_char": 256401
+    },
+    {
+      "node_id": "f472f514-f779-59a8-aa91-f2d79d66e11f",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 118",
+      "span_start_char": 258907,
+      "span_end_char": 259457
+    },
+    {
+      "node_id": "a3967bee-4f43-52a4-b01c-b106fef4aa86",
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "label": "Điều 122",
+      "span_start_char": 264597,
+      "span_end_char": 264807
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "9b5e921b-3355-5324-b317-5ad3790d9817",
+      "node_label": "Điều 115",
+      "chunk_id": "87f84bbf-3176-5ca5-96bd-f8290dbbd5eb",
+      "evidence_start": 255814,
+      "evidence_end": 255840,
+      "evidence_text": "theo quy định tại Điều 120",
+      "evidence_sha256": "f3bbb366fdde689c3a19fae9cc5ea40a33f457ee58e50987b9e68922b4fc3db3"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "f472f514-f779-59a8-aa91-f2d79d66e11f",
+      "node_label": "Điều 118",
+      "chunk_id": "63732d6f-978d-5b1d-9736-cb4d31dddd7e",
+      "evidence_start": 259416,
+      "evidence_end": 259437,
+      "evidence_text": "quy định tại Điều 117",
+      "evidence_sha256": "e558561e2a5d0072043d418254ad89643c55694231876aa5042183ff5317f696"
+    },
+    {
+      "vbpl_id": "89fa0ef0-b245-11f1-887d-83005783852f",
+      "so_ky_hieu": "04/VBHN-BKHCN",
+      "node_id": "c6a96983-913b-52cb-a41d-c19ebbe05187",
+      "node_label": "Điều 105",
+      "chunk_id": "c6a96983-913b-52cb-a41d-c19ebbe05187",
+      "evidence_start": 195631,
+      "evidence_end": 195851,
+      "evidence_text": "Điều 105. Hình thức hoạt động giám định của giám định viên sở hữu công nghiệp, quyền đối với giống cây trồng\n1. Giám định viên sở hữu công nghiệp, quyền đối với giống cây trồng có thể hoạt động trong một tổ chức giám địn",
+      "evidence_sha256": "8da28f0609db1d301b74a4f74f0f854958c6732d9f7e165b667292af480cab82"
+    }
+  ],
+  "source_topic_name": "giám định · Điều 105",
+  "topic_keywords": [
+    "Đào tạo nghiệp vụ giám định quyền đối với giống cây trồng [127]",
+    "giám định · Điều 105"
+  ]
+}

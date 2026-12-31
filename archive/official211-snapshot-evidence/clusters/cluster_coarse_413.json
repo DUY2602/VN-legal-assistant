@@ -1,0 +1,107 @@
+{
+  "cluster_id": "cluster_coarse_413",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Nhiệm của và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: nhiệm của; Doanh nghiệp. Văn bản nguồn: 341/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "e9989a0d-7de5-5d5b-923a-29ad3a3b83e1",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 12",
+      "span_start_char": 15846,
+      "span_end_char": 18377
+    },
+    {
+      "node_id": "143ec509-db03-5411-9745-2b75979b31df",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 18377,
+      "span_end_char": 19766
+    },
+    {
+      "node_id": "20357644-9588-5a9f-bd2e-d29249206f60",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 20383,
+      "span_end_char": 21654
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 10
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0d7392d1-7f33-5168-b20e-e35f55e39be8",
+      "canonical_name": "quyền công bố",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "e9989a0d-7de5-5d5b-923a-29ad3a3b83e1",
+      "node_label": "Điều 12",
+      "chunk_id": "27c5d8ab-de11-5a06-bb42-6d6f9b6a1663",
+      "evidence_start": 17195,
+      "evidence_end": 17204,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "20357644-9588-5a9f-bd2e-d29249206f60",
+      "node_label": "Điều 16",
+      "chunk_id": "9cd4d374-2bf2-5378-b205-893e02213767",
+      "evidence_start": 21328,
+      "evidence_end": 21337,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "143ec509-db03-5411-9745-2b75979b31df",
+      "node_label": "Điều 13",
+      "chunk_id": "6cc48734-e0ec-5224-8786-aa068334fec2",
+      "evidence_start": 19674,
+      "evidence_end": 19727,
+      "evidence_text": "xử lý vi phạm pháp luật trong hoạt động mật mã dân sự",
+      "evidence_sha256": "3efc87adb0efcdaed0f46b09f77272aeed3e3749b7aeaa0dfa6d0bb60423024a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhiệm của · Doanh nghiệp",
+  "topic_keywords": [
+    "Nhiệm của và doanh nghiệp",
+    "nhiệm của · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Ủy ban nhân dân",
+    "quyền công bố"
+  ]
+}

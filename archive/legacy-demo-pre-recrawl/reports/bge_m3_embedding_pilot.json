@@ -1,0 +1,38 @@
+{
+  "model": "BAAI/bge-m3",
+  "model_path_outside_repo": "C:\\Uni\\COS40005 Project A\\Project Building\\VN-legal-models\\BAAI-bge-m3",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "pilot_rows": 100,
+  "dimensions": [
+    1024
+  ],
+  "shape": [
+    100,
+    1024
+  ],
+  "seconds": 8.19,
+  "rows_per_second": 12.21,
+  "batch_size": 1,
+  "inference_group": 8,
+  "start_gpu": {
+    "free_mib": 3306,
+    "total_mib": 4096,
+    "allocated_mib": 0,
+    "reserved_mib": 0,
+    "peak_allocated_mib": 0,
+    "peak_reserved_mib": 0
+  },
+  "peak_gpu": {
+    "free_mib": 2144,
+    "total_mib": 4096,
+    "allocated_mib": 1094,
+    "reserved_mib": 1136,
+    "peak_allocated_mib": 1109,
+    "peak_reserved_mib": 1136
+  },
+  "out_of_memory": false,
+  "vectors_written": 0,
+  "flag_embedding": "1.4.2"
+}

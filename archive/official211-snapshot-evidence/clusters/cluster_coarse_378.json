@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_378",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Mã dân sự và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: mã dân sự; Doanh nghiệp. Văn bản nguồn: 341/2026/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "617ab456-b059-522b-bf8b-0b0828ce78f4",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 10642,
+      "span_end_char": 12011
+    },
+    {
+      "node_id": "d54ae0b2-c7e5-5c28-8735-ef4644dacb73",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 12011,
+      "span_end_char": 13701
+    },
+    {
+      "node_id": "0a73b4ed-66e2-5511-a61c-4b1c06806123",
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "label": "Điều 11",
+      "span_start_char": 13701,
+      "span_end_char": 15753
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 13
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "13c3d51d-c0d9-54e6-96df-810a4652af56",
+      "canonical_name": "Trong thời hạn 01 ngày làm việc kể từ ngày nhận được văn bản thông báo,",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3921dbf8-3a42-585d-a007-b9ffc9c63fbf",
+      "canonical_name": "Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ban Cơ yếu",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "2f7f2118-43a8-510d-a910-b0e035714007",
+      "canonical_name": "trong thời hạn 01 ngày làm việc, Ban Cơ yếu Chính phủ thông báo bằng vă",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "d54ae0b2-c7e5-5c28-8735-ef4644dacb73",
+      "node_label": "Điều 10",
+      "chunk_id": "4daa7f56-b611-580f-9f2c-f329ab5d9713",
+      "evidence_start": 12569,
+      "evidence_end": 12601,
+      "evidence_text": "theo quy định tại khoản 3 Điều 5",
+      "evidence_sha256": "136f4a1c2ebbf4e3af2a3b247838c8693f30fc848706e4b63134af3767854701"
+    },
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "0a73b4ed-66e2-5511-a61c-4b1c06806123",
+      "node_label": "Điều 11",
+      "chunk_id": "f15c6be0-915e-50c8-83d4-59c8db6ce864",
+      "evidence_start": 15267,
+      "evidence_end": 15276,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "2f245690-acfd-11f1-830c-7f60c727e0b1",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "node_id": "617ab456-b059-522b-bf8b-0b0828ce78f4",
+      "node_label": "Điều 9",
+      "chunk_id": "b73e08ec-e4cd-5d7c-98b2-6086377b6fc0",
+      "evidence_start": 10947,
+      "evidence_end": 10956,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "mã dân sự · Doanh nghiệp",
+  "topic_keywords": [
+    "Mã dân sự và doanh nghiệp",
+    "mã dân sự · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Giấy chứng nhận đăng ký",
+    "Trong thời hạn 01 ngày làm việc kể từ ngày nhận được văn bản thông báo,",
+    "Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ban Cơ yếu",
+    "trong thời hạn 01 ngày làm việc, Ban Cơ yếu Chính phủ thông báo bằng vă"
+  ]
+}

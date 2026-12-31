@@ -1,0 +1,50 @@
+{
+  "default_threshold": 0.4,
+  "sweep": [
+    {
+      "threshold": 0.35,
+      "is_default": false,
+      "correct_refusal": 3,
+      "correct_refusal_pct": 37.5,
+      "false_refusal": 4,
+      "false_refusal_pct": 12.5,
+      "gate_accuracy_pct": 77.5
+    },
+    {
+      "threshold": 0.45,
+      "is_default": false,
+      "correct_refusal": 6,
+      "correct_refusal_pct": 75.0,
+      "false_refusal": 6,
+      "false_refusal_pct": 18.8,
+      "gate_accuracy_pct": 80.0
+    },
+    {
+      "threshold": 0.55,
+      "is_default": false,
+      "correct_refusal": 6,
+      "correct_refusal_pct": 75.0,
+      "false_refusal": 8,
+      "false_refusal_pct": 25.0,
+      "gate_accuracy_pct": 75.0
+    },
+    {
+      "threshold": 0.65,
+      "is_default": false,
+      "correct_refusal": 7,
+      "correct_refusal_pct": 87.5,
+      "false_refusal": 14,
+      "false_refusal_pct": 43.8,
+      "gate_accuracy_pct": 62.5
+    },
+    {
+      "threshold": 0.75,
+      "is_default": false,
+      "correct_refusal": 7,
+      "correct_refusal_pct": 87.5,
+      "false_refusal": 18,
+      "false_refusal_pct": 56.2,
+      "gate_accuracy_pct": 52.5
+    }
+  ]
+}

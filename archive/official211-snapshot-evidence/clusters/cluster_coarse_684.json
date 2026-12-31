@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_684",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thay thế phụ lục về thủ tục dịch vụ chứng thực chữ ký số",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 08/2011/TT-BTTTT; đối chiếu tiêu đề thành viên: Thay thế các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI của Thông tư 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số bằng các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI tương ứng được ban hành kèm theo Thông tư này. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "7190c89b-b6ac-5edd-a0d8-6f7ac986ed0e",
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 10903,
+      "span_end_char": 11295
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "26527",
+      "so_ky_hieu": "08/2011/TT-BTTTT",
+      "node_id": "7190c89b-b6ac-5edd-a0d8-6f7ac986ed0e",
+      "node_label": "Điều 2",
+      "chunk_id": "7190c89b-b6ac-5edd-a0d8-6f7ac986ed0e",
+      "evidence_start": 10903,
+      "evidence_end": 11123,
+      "evidence_text": "Điều 2. Thay thế các Phụ lục VI, Phụ lục VII, Phụ lục X, Phụ lục XI của Thông tư 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, ",
+      "evidence_sha256": "8280b508642dae3255d54c3854ddc6e951f10aed80aea541f8928370f60c609d"
+    }
+  ],
+  "source_topic_name": "phụ lục · Điều 2",
+  "topic_keywords": [
+    "Thay thế phụ lục về thủ tục dịch vụ chứng thực chữ ký số",
+    "phụ lục · Điều 2"
+  ]
+}

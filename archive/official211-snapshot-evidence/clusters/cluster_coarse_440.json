@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_440",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Trên môi trường và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: trên môi trường; dữ liệu. Văn bản nguồn: 137/2024/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "7ae34bf2-2115-5b0d-a462-475e7ac291e8",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 8",
+      "span_start_char": 11858,
+      "span_end_char": 15821
+    },
+    {
+      "node_id": "9602ec65-7f87-5f53-acdf-1f5551d7bf08",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 9",
+      "span_start_char": 15821,
+      "span_end_char": 21007
+    },
+    {
+      "node_id": "a234b48b-98c4-560f-ba4e-52a9754b0317",
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 21007,
+      "span_end_char": 28762
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 31
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 25
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 11
+    },
+    {
+      "entity_id": "82fb3fc2-fdee-568e-8aa5-8a55c0819019",
+      "canonical_name": "Ủy ban nhân dân",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "7f0b5247-edf9-54bc-9233-cbf87aff8057",
+      "canonical_name": "Trong trường hợp chưa thực hiện toàn trình trên môi trường điện tử, cơ quan nhà nước phải th",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "a234b48b-98c4-560f-ba4e-52a9754b0317",
+      "node_label": "Điều 10",
+      "chunk_id": "a437a8f2-ebec-5011-90fa-6e4148a81904",
+      "evidence_start": 22007,
+      "evidence_end": 22016,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "7ae34bf2-2115-5b0d-a462-475e7ac291e8",
+      "node_label": "Điều 8",
+      "chunk_id": "bb93deb0-d2f2-5f2b-b291-b0dea4c231e1",
+      "evidence_start": 13855,
+      "evidence_end": 13879,
+      "evidence_text": "theo quy định tại Điều 4",
+      "evidence_sha256": "f0935afd89e64c1e2b5123913699266244c8491d69e2e624700d93928174b722"
+    },
+    {
+      "vbpl_id": "171147",
+      "so_ky_hieu": "137/2024/NĐ-CP",
+      "node_id": "9602ec65-7f87-5f53-acdf-1f5551d7bf08",
+      "node_label": "Điều 9",
+      "chunk_id": "c767d408-4a0a-5440-bf0e-0d2a66f99e0a",
+      "evidence_start": 16751,
+      "evidence_end": 16810,
+      "evidence_text": "theo quy định tại khoản 2 Điều 8 Nghị định số 63/2010/NĐ-CP",
+      "evidence_sha256": "50564bfaa66759cdcbc0a1ba5a0a056c888a01072e57d61a42f0ef891a2516c0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "trên môi trường · dữ liệu",
+  "topic_keywords": [
+    "Trên môi trường và dữ liệu",
+    "trên môi trường · dữ liệu",
+    "dữ liệu",
+    "CHÍNH PHỦ",
+    "Thủ tướng Chính phủ",
+    "Ủy ban nhân dân",
+    "Bộ Thông tin và Truyền thông",
+    "Trong trường hợp chưa thực hiện toàn trình trên môi trường điện tử, cơ quan nhà nước phải th"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_708",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước",
+  "naming_reason": "Rút từ tên văn bản nguồn: Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước (64/2007/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "f52cf23b-9497-559c-b4d2-f7a8904d51ba",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 55",
+      "span_start_char": 41490,
+      "span_end_char": 41647
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "f52cf23b-9497-559c-b4d2-f7a8904d51ba",
+      "node_label": "Điều 55",
+      "chunk_id": "f52cf23b-9497-559c-b4d2-f7a8904d51ba",
+      "evidence_start": 41490,
+      "evidence_end": 41710,
+      "evidence_text": "Điều 55. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Những quy định trước đây trái Nghị định này đều bãi bỏ.\nĐiều 56. Hướng dẫn thi hành\n1. Bộ Bưu chính, Viễn thông trong p",
+      "evidence_sha256": "7a708cb72bcad8ddfc8cd05d1126aef92926cb34441b5ed074c450300d1e2b43"
+    }
+  ],
+  "source_topic_name": "Nghị định số 64/2007/NĐ-CP Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước — Chương V · Điều 55",
+  "topic_keywords": [
+    "Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước",
+    "Nghị định số 64/2007/NĐ-CP Ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước — Chương V · Điều 55"
+  ]
+}

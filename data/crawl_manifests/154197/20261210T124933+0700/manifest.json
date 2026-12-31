@@ -1,0 +1,56 @@
+{
+  "id": "154197",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "154197",
+    "Số ký hiệu": "01/VBHN-BKHCN",
+    "Tên văn bản": "Văn bản hợp nhất số 01/VBHN-BKHCN Quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/154197",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/154197/20261210T124933+0700/154197.html",
+      "format": "html",
+      "size_bytes": 86008,
+      "page_count": null,
+      "sha256": "2ae321bd967fe907fb650db68bb43e89361d37d183e5460edf153b890b101ad8"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:44+07:00",
+  "extracted_at": "2026-12-10T12:49:44+07:00",
+  "reviewed_at": "2026-12-10T12:49:44+07:00",
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "21b9da70f879199aa69c28a35c4063e5ee8a8e425c4559fc0a5f1c7925aec648",
+  "normalized_sha256": "b9211f6b3dfd060b1ddf0c42d381689cf8b75ea7eaf51488bf2a20586340d1cc",
+  "extracted_char_count": 351,
+  "normalized_char_count": 341,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

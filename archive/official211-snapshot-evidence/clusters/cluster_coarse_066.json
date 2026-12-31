@@ -1,0 +1,201 @@
+{
+  "cluster_id": "cluster_coarse_066",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Trung kinh tế và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: trung kinh tế; Doanh nghiệp. Văn bản nguồn: 23/2018/QH14.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 13,
+  "member_articles": [
+    {
+      "node_id": "2b265211-7afc-5ea7-a402-c79d138e6231",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 29",
+      "span_start_char": 23842,
+      "span_end_char": 25032
+    },
+    {
+      "node_id": "9084382f-d02d-5092-8ccf-4a4fe0aa9f20",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 31",
+      "span_start_char": 25212,
+      "span_end_char": 26436
+    },
+    {
+      "node_id": "0e91edaa-aa04-530a-b8ba-148ff3445827",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 32",
+      "span_start_char": 26436,
+      "span_end_char": 26973
+    },
+    {
+      "node_id": "2449ff2b-f3d3-515c-bc17-298e7ba9b971",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 33",
+      "span_start_char": 26973,
+      "span_end_char": 27757
+    },
+    {
+      "node_id": "49fb6d8e-151d-52bd-8c51-45f26323623b",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 34",
+      "span_start_char": 27757,
+      "span_end_char": 29400
+    },
+    {
+      "node_id": "53bceef7-d12b-5559-a24b-5be0a9926709",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 36",
+      "span_start_char": 30170,
+      "span_end_char": 31544
+    },
+    {
+      "node_id": "5253cf67-1a79-5aed-a53c-1b589ec95a64",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 37",
+      "span_start_char": 31544,
+      "span_end_char": 32611
+    },
+    {
+      "node_id": "f317f2f5-8492-5948-9ed3-3af9a91be693",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 38",
+      "span_start_char": 32611,
+      "span_end_char": 33479
+    },
+    {
+      "node_id": "0294ec7a-8871-5dcf-9230-5a23d65e49f4",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 39",
+      "span_start_char": 33479,
+      "span_end_char": 34098
+    },
+    {
+      "node_id": "061aaf0b-4253-5fef-9889-0aeb322b8d04",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 41",
+      "span_start_char": 34593,
+      "span_end_char": 35334
+    },
+    {
+      "node_id": "6e27b740-c1bf-512f-a63d-041db4ed2df6",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 42",
+      "span_start_char": 35334,
+      "span_end_char": 35922
+    },
+    {
+      "node_id": "aebc9136-13b5-588f-adac-670d1aa1b5c8",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 43",
+      "span_start_char": 35922,
+      "span_end_char": 36487
+    },
+    {
+      "node_id": "fc48358a-9958-54ce-bb89-370fa0a5d536",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 44",
+      "span_start_char": 36487,
+      "span_end_char": 37405
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 63
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "33f9102a-7729-5c44-a23c-e6e0d8ae99bf",
+      "canonical_name": "với điều kiện kinh tế - xã hội trong từng thời kỳ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "540eea48-2306-5544-ab9d-5057ef20d6f0",
+      "canonical_name": "Trong thời hạn 30 ngày kể từ ngày tiếp nhận hồ sơ thông báo tậ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ba219c74-7291-5d5a-b135-5c8a11059165",
+      "canonical_name": "có trách nhiệm thẩm định sơ bộ việc tập trung kinh tế",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "2b265211-7afc-5ea7-a402-c79d138e6231",
+      "node_label": "Điều 29",
+      "chunk_id": "7d50d9a2-c308-5100-a970-4bc754b39248",
+      "evidence_start": 24116,
+      "evidence_end": 24270,
+      "evidence_text": ".\n2. Sáp nhập doanh nghiệp là việc một hoặc một số doanh nghiệp chuyển toàn bộ tài sản, quyền, nghĩa vụ và lợi ích hợp pháp của mình sang một doanh nghiệp",
+      "evidence_sha256": "3b1eff9ce2d6c9863cc94483acf0f0d3d8e69d586ac3338cd27c1efc75008525"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "fc48358a-9958-54ce-bb89-370fa0a5d536",
+      "node_label": "Điều 44",
+      "chunk_id": "c8697b93-7016-58ed-a01d-207ceb3eacbc",
+      "evidence_start": 36745,
+      "evidence_end": 36773,
+      "evidence_text": "quy định tại khoản 2 Điều 36",
+      "evidence_sha256": "723de6d5f6d3b702c73754ac5bcfa1e9a70a5672f4bf7bede600b71b03314492"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "49fb6d8e-151d-52bd-8c51-45f26323623b",
+      "node_label": "Điều 34",
+      "chunk_id": "6dbd53ef-9d46-5655-ba7a-bbc8f6985913",
+      "evidence_start": 28079,
+      "evidence_end": 28102,
+      "evidence_text": "Giấy chứng nhận đăng ký",
+      "evidence_sha256": "965fd753fe3a110209f38d849094fc05bc69c675fbf0680f998b387b29b3eb4d"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "trung kinh tế · Doanh nghiệp",
+  "topic_keywords": [
+    "Trung kinh tế và doanh nghiệp",
+    "trung kinh tế · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "với điều kiện kinh tế - xã hội trong từng thời kỳ",
+    "Giấy chứng nhận đăng ký",
+    "Trong thời hạn 30 ngày kể từ ngày tiếp nhận hồ sơ thông báo tậ",
+    "có trách nhiệm thẩm định sơ bộ việc tập trung kinh tế"
+  ]
+}

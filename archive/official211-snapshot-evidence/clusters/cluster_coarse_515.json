@@ -1,0 +1,66 @@
+{
+  "cluster_id": "cluster_coarse_515",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Về việc thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng Dân sự",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 60/2011/QH12; thành viên gồm Điều 1 trong cụm. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c6009263-343c-53c7-8152-9d1ba49923a3",
+      "vbpl_id": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "label": "Điều 1",
+      "span_start_char": 452,
+      "span_end_char": 701
+    },
+    {
+      "node_id": "577f6134-cf3f-56d1-aea1-d736796f79c3",
+      "vbpl_id": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "label": "Điều 2",
+      "span_start_char": 701,
+      "span_end_char": 4280
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "21b961d2-b1c0-5430-b155-ff8ef66fa8da",
+      "canonical_name": "trừ trường hợp quy định tại điểm d khoản 2 Điều này, thì căn cứ để thực hiện việc kháng ng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "node_id": "577f6134-cf3f-56d1-aea1-d736796f79c3",
+      "node_label": "Điều 2",
+      "chunk_id": "ff6ca632-f0a6-559f-bec9-aabf6184cea3",
+      "evidence_start": 1086,
+      "evidence_end": 1112,
+      "evidence_text": "theo quy định tại Điều 288",
+      "evidence_sha256": "0f1d686be5f54ad8f7096d500bac40d0fcb900332891e0d9fbc64635528f652f"
+    },
+    {
+      "vbpl_id": "26675",
+      "so_ky_hieu": "60/2011/QH12",
+      "node_id": "c6009263-343c-53c7-8152-9d1ba49923a3",
+      "node_label": "Điều 1",
+      "chunk_id": "c6009263-343c-53c7-8152-9d1ba49923a3",
+      "evidence_start": 452,
+      "evidence_end": 672,
+      "evidence_text": "Điều 1.\nLuật sửa đổi, bổ sung một số điều của Bộ luật tố tụng dân sự số 65/2011/QH12 được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XII, kỳ họp thứ 9 thông qua ngày 29 tháng 3 năm 2011, có hiệu lực thi hành t",
+      "evidence_sha256": "230c08cb5a54c5f9a708b1300dd9c41c5e2e6036a462cdf9d7aa30875af5147a"
+    }
+  ],
+  "source_topic_name": "Nghị quyết số 60/2011/QH12 Về việc thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng Dân sự — Nội dung cùng văn bản · trừ trường hợp quy định tại điểm d khoản 2 Điều này, thì căn cứ để thực hiện việc kháng ng",
+  "topic_keywords": [
+    "Về việc thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng Dân sự",
+    "Nghị quyết số 60/2011/QH12 Về việc thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng Dân sự — Nội dung cùng văn bản · trừ trường hợp quy định tại điểm d khoản 2 Điều này, thì căn cứ để thực hiện việc kháng ng",
+    "trừ trường hợp quy định tại điểm d khoản 2 Điều này, thì căn cứ để thực hiện việc kháng ng"
+  ]
+}

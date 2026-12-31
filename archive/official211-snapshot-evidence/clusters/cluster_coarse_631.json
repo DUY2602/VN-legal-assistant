@@ -1,0 +1,74 @@
+{
+  "cluster_id": "cluster_coarse_631",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Cơ sở dữ liệu tài nguyên và môi trường",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Cơ sở dữ liệu tài nguyên và môi trường; văn bản nguồn: 58/2015/TT-BTNMT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4c8f893d-8857-5c03-a9f1-9ee7e7b2a808",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 17",
+      "span_start_char": 24579,
+      "span_end_char": 31671
+    },
+    {
+      "node_id": "6c6f865f-eaea-5889-a1d4-3329f7479c25",
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "label": "Điều 26",
+      "span_start_char": 52457,
+      "span_end_char": 53750
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 75
+    },
+    {
+      "entity_id": "e4aa9473-c90b-5b90-af00-ce1cc52868c5",
+      "canonical_name": "trong trường hợp hoàn thành 100% khối lượng thực hiện",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "node_id": "4c8f893d-8857-5c03-a9f1-9ee7e7b2a808",
+      "node_label": "Điều 17",
+      "chunk_id": "d9727386-440d-5263-bee1-aedc44d006bb",
+      "evidence_start": 30866,
+      "evidence_end": 30919,
+      "evidence_text": "trong trường hợp hoàn thành 100% khối lượng thực hiện",
+      "evidence_sha256": "71ad1034b7716cd7d05c67ed8ffd819041908d5bae6dab85598445148322713e"
+    },
+    {
+      "vbpl_id": "150226",
+      "so_ky_hieu": "58/2015/TT-BTNMT",
+      "node_id": "6c6f865f-eaea-5889-a1d4-3329f7479c25",
+      "node_label": "Điều 26",
+      "chunk_id": "8ad38480-15c3-5696-b9e6-eeb79f997153",
+      "evidence_start": 52731,
+      "evidence_end": 52738,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu · trong trường hợp hoàn thành 100% khối lượng thực hiện",
+  "topic_keywords": [
+    "Cơ sở dữ liệu tài nguyên và môi trường",
+    "dữ liệu · trong trường hợp hoàn thành 100% khối lượng thực hiện",
+    "dữ liệu",
+    "trong trường hợp hoàn thành 100% khối lượng thực hiện"
+  ]
+}

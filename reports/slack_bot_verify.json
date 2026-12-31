@@ -1,0 +1,36 @@
+{
+  "team": "Project A",
+  "user": "slackbot_assistant",
+  "cases": [
+    {
+      "case": "channel_mention_answerable",
+      "abstained": false,
+      "reason_codes": null,
+      "top1": [
+        "16748",
+        "6"
+      ],
+      "parity": true,
+      "reply_preview": "*Trạng thái cổng:* Đủ căn cứ (Pack-12)\n1. *50/2005/QH11 · Điều 6* (`vbpl_id=16748` )\n   _Điều 6. Căn cứ phát sinh, xác lập quyền sở hữu trí tuệ 1. Quyền tác giả phát sinh kể từ khi tác phẩm được sáng "
+    },
+    {
+      "case": "channel_mention_abstain",
+      "abstained": true,
+      "reason_codes": null,
+      "top1": null,
+      "parity": true,
+      "reply_preview": "*Trạng thái cổng:* Chưa đủ căn cứ (`insufficient_basis`)\nChưa đủ căn cứ trong kho tri thức hiện tại."
+    },
+    {
+      "case": "dm_answerable",
+      "abstained": false,
+      "reason_codes": null,
+      "top1": [
+        "179252",
+        "2"
+      ],
+      "parity": true,
+      "reply_preview": "*Trạng thái cổng:* Đủ căn cứ (Pack-12)\n1. *91/2025/QH15 · Điều 2* (`vbpl_id=179252` )\n   _Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Dữ liệu cá nhân là dữ liệu"
+    }
+  ]
+}

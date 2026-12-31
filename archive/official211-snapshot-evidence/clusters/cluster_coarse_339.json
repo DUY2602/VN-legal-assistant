@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_339",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi, bổ sung thủ tục hành chính tại một số Nghị định của Chính phủ quy định chi tiết Luật Thương mại",
+  "naming_reason": "Tên chủ đề lấy từ văn bản sửa đổi 120/2011/NĐ-CP; đối chiếu tiêu đề thành viên: Sửa đổi, bổ sung thủ tục hành chính tại một số nghị định của chính phủ…. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "fac753e2-f18d-51f9-888b-f2f1af184c6f",
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "label": "Điều 1",
+      "span_start_char": 411,
+      "span_end_char": 906
+    },
+    {
+      "node_id": "0cf83d2d-6956-5dfd-bde8-fcdc93eaed0e",
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "label": "Điều 5",
+      "span_start_char": 4036,
+      "span_end_char": 4130
+    },
+    {
+      "node_id": "2de2aa84-1006-57f3-8d98-a93a1b036848",
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 4130,
+      "span_end_char": 4423
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "node_id": "fac753e2-f18d-51f9-888b-f2f1af184c6f",
+      "node_label": "Điều 1",
+      "chunk_id": "fac753e2-f18d-51f9-888b-f2f1af184c6f",
+      "evidence_start": 411,
+      "evidence_end": 631,
+      "evidence_text": "Điều 1. Bổ sung khoản 14 vào Điều 3 của Nghị định số 158/2006/NĐ-CP ngày 28 tháng 12 năm 2006 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa như sau:\n\"14. Bản sao ",
+      "evidence_sha256": "9919c76b80ee4d514b09e0ed6ca027b9a2df5c75a230ffc7a1806296908c7854"
+    },
+    {
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "node_id": "0cf83d2d-6956-5dfd-bde8-fcdc93eaed0e",
+      "node_label": "Điều 5",
+      "chunk_id": "0cf83d2d-6956-5dfd-bde8-fcdc93eaed0e",
+      "evidence_start": 4036,
+      "evidence_end": 4256,
+      "evidence_text": "Điều 5. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2012.\nĐiều 6. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban n",
+      "evidence_sha256": "de1732e10a210327bd0ef85a24723fb6907339fb39232cf3ac876172ac898406"
+    },
+    {
+      "vbpl_id": "27260",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "node_id": "2de2aa84-1006-57f3-8d98-a93a1b036848",
+      "node_label": "Điều 6",
+      "chunk_id": "2de2aa84-1006-57f3-8d98-a93a1b036848",
+      "evidence_start": 4130,
+      "evidence_end": 4350,
+      "evidence_text": "Điều 6. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách",
+      "evidence_sha256": "1e64c4ba90310d7a2fce919caba9f6daeaf97f8fc56e1ec73144b04375b7bc1a"
+    }
+  ],
+  "source_topic_name": "hàng hóa · Điều 1",
+  "topic_keywords": [
+    "Sửa đổi, bổ sung thủ tục hành chính tại một số Nghị định của Chính phủ quy định chi tiết Luật Thương mại",
+    "hàng hóa · Điều 1"
+  ]
+}

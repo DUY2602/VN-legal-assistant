@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_526",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thông tư này có hiệu lực thi hành kể từ ngày 12 tháng 7 năm 2014",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thông tư này có hiệu lực thi hành kể từ ngày 12 tháng 7 năm 2014; văn bản nguồn: 10/2014/TT-BLĐTBXH.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "b7267ec8-3503-55d8-b141-2248ac50d236",
+      "vbpl_id": "36681",
+      "so_ky_hieu": "10/2014/TT-BLĐTBXH",
+      "label": "Điều 2",
+      "span_start_char": 2510,
+      "span_end_char": 2726
+    },
+    {
+      "node_id": "5dfa3309-d214-5e54-9b0c-449dc784b360",
+      "vbpl_id": "36681",
+      "so_ky_hieu": "10/2014/TT-BLĐTBXH",
+      "label": "Điều 3",
+      "span_start_char": 2726,
+      "span_end_char": 3217
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "36681",
+      "so_ky_hieu": "10/2014/TT-BLĐTBXH",
+      "node_id": "b7267ec8-3503-55d8-b141-2248ac50d236",
+      "node_label": "Điều 2",
+      "chunk_id": "b7267ec8-3503-55d8-b141-2248ac50d236",
+      "evidence_start": 2510,
+      "evidence_end": 2730,
+      "evidence_text": "Điều 2. Căn cứ quy định tại Thông tư này, hiệu trưởng các cơ sở dạy nghề có đăng ký hoạt động dạy nghề cho các nghề được quy định tại Thông tư này tổ chức xây dựng, thẩm định, duyệt chương trình dạy nghề của trường.\nĐiều",
+      "evidence_sha256": "ca966391c16bc2e15c8a1af6c6e54b9eaeb1969b0f39cc164d0fa6a0b03d678f"
+    },
+    {
+      "vbpl_id": "36681",
+      "so_ky_hieu": "10/2014/TT-BLĐTBXH",
+      "node_id": "5dfa3309-d214-5e54-9b0c-449dc784b360",
+      "node_label": "Điều 3",
+      "chunk_id": "5dfa3309-d214-5e54-9b0c-449dc784b360",
+      "evidence_start": 2726,
+      "evidence_end": 2946,
+      "evidence_text": "Điều 3. Thông tư này có hiệu lực thi hành kể từ ngày 12 tháng 7 năm 2014.\nCác Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, tổ chức Chính trị - Xã hội và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Tổng c",
+      "evidence_sha256": "22b4d1d0068b819668499b7bcf2cc4f0b887fb18cbbec356375b8f74dcb8d2da"
+    }
+  ],
+  "source_topic_name": "thông tư này · Điều 2",
+  "topic_keywords": [
+    "Thông tư này có hiệu lực thi hành kể từ ngày 12 tháng 7 năm 2014",
+    "thông tư này · Điều 2"
+  ]
+}

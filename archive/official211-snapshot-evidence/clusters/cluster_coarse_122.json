@@ -1,0 +1,139 @@
+{
+  "cluster_id": "cluster_coarse_122",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền và nghĩa vụ tố tụng của cơ quan ban hành quyết định cá biệt",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền và nghĩa vụ tham gia tố tụng của cơ quan, tổ chức, người có thẩm quyền của cơ quan, tổ chức ban hành quyết định cá biệt; văn bản nguồn: 01/2014/TTLT-TANDTC-VKSNDTC-BTP. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "035c8b04-57c2-5bd8-a6d0-70dcc0e4707c",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 1",
+      "span_start_char": 794,
+      "span_end_char": 1401
+    },
+    {
+      "node_id": "a7a7fd84-d79b-569e-9e66-9d29de2f67cf",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 3",
+      "span_start_char": 2306,
+      "span_end_char": 3010
+    },
+    {
+      "node_id": "a2786c11-05d9-5ce1-96ea-98f4a92dc36f",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 4",
+      "span_start_char": 3010,
+      "span_end_char": 3628
+    },
+    {
+      "node_id": "47d0f40d-74d5-5c43-89a1-99527d63d404",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 5",
+      "span_start_char": 3628,
+      "span_end_char": 3788
+    },
+    {
+      "node_id": "aec883b4-23f2-586a-8188-f48eefda4185",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 6",
+      "span_start_char": 3788,
+      "span_end_char": 3947
+    },
+    {
+      "node_id": "ed5a12cf-0d94-512f-bdee-40538c6a7154",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 9",
+      "span_start_char": 11152,
+      "span_end_char": 12318
+    },
+    {
+      "node_id": "f38adbdd-ae2c-5571-a3ed-27bdea713a4b",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 10",
+      "span_start_char": 12318,
+      "span_end_char": 12690
+    },
+    {
+      "node_id": "63a43932-719c-5337-b59e-5272df69de8f",
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "label": "Điều 11",
+      "span_start_char": 12690,
+      "span_end_char": 13259
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "f806ca72-e194-5881-b852-252c96c327d9",
+      "canonical_name": "có trách nhiệm lập biên bản",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "88e8ebdb-c1a2-5cc8-ba08-9acc86882342",
+      "canonical_name": "có nghĩa vụ cung cấp văn bản, tài liệu liên quan đến quyết định cá biệt rõ ràng trái ph",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3c293de8-172a-51a1-86a7-70506a798db8",
+      "canonical_name": "có quyền và nghĩa vụ tham gia tố tụng theo yêu cầu của Tòa án với tư cách là người c",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "node_id": "a7a7fd84-d79b-569e-9e66-9d29de2f67cf",
+      "node_label": "Điều 3",
+      "chunk_id": "79817b1d-8cb1-5bda-b2ca-d7f7cf2ba851",
+      "evidence_start": 2726,
+      "evidence_end": 2752,
+      "evidence_text": "theo quy định tại Điều 105",
+      "evidence_sha256": "c7b6eba680e5ff9e8abd838d742407e1a8067f8fa4c4d96c913fbc6ae6ba4f4e"
+    },
+    {
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "node_id": "ed5a12cf-0d94-512f-bdee-40538c6a7154",
+      "node_label": "Điều 9",
+      "chunk_id": "a7406254-09e6-5abc-91fd-20ec6115d992",
+      "evidence_start": 12128,
+      "evidence_end": 12215,
+      "evidence_text": "có nghĩa vụ cung cấp văn bản, tài liệu liên quan đến quyết định cá biệt rõ ràng trái ph",
+      "evidence_sha256": "d4d2d499b02e611fbe9de0d72a4edd13e1894763c8d5e0da3535a1c13aebf5af"
+    },
+    {
+      "vbpl_id": "37334",
+      "so_ky_hieu": "01/2014/TTLT-TANDTC-VKSNDTC-BTP",
+      "node_id": "035c8b04-57c2-5bd8-a6d0-70dcc0e4707c",
+      "node_label": "Điều 1",
+      "chunk_id": "035c8b04-57c2-5bd8-a6d0-70dcc0e4707c",
+      "evidence_start": 794,
+      "evidence_end": 1014,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư liên tịch này hướng dẫn thi hành quy định tại Điều 32a của Bộ luật tố tụng dân sự đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Bộ luật tố tụng dân sự được Quốc h",
+      "evidence_sha256": "32b5c8beced237b9faba801d99f946dff98e4685ee172273f6c8abe6eef44cd5"
+    }
+  ],
+  "source_topic_name": "định cá biệt · có trách nhiệm lập biên bản",
+  "topic_keywords": [
+    "Quyền và nghĩa vụ tố tụng của cơ quan ban hành quyết định cá biệt",
+    "định cá biệt · có trách nhiệm lập biên bản",
+    "có trách nhiệm lập biên bản",
+    "có nghĩa vụ cung cấp văn bản, tài liệu liên quan đến quyết định cá biệt rõ ràng trái ph",
+    "có quyền và nghĩa vụ tham gia tố tụng theo yêu cầu của Tòa án với tư cách là người c"
+  ]
+}

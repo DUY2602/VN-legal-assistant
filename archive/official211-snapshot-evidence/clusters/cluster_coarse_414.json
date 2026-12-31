@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_414",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Xác định và hành vi xâm phạm",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: xác định; hành vi xâm phạm. Văn bản nguồn: 105/2006/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "c047ca03-0c60-5bb9-8bf4-a66a8bee0086",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 15",
+      "span_start_char": 20190,
+      "span_end_char": 20920
+    },
+    {
+      "node_id": "5bbdc59d-15bb-5a69-8ddc-bf2b4dc16377",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 20945,
+      "span_end_char": 21976
+    },
+    {
+      "node_id": "b8a484e9-0e45-5777-be6c-f8eec1f8b520",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 17",
+      "span_start_char": 21976,
+      "span_end_char": 22699
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "cb588af3-75bb-5c1f-a5c1-a8be81085a87",
+      "canonical_name": "hành vi xâm phạm",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "b8fb8a04-cd06-52f3-827e-c111f1747477",
+      "canonical_name": "hành vi xâm phạm, mua chuộc, lừa dối, cưỡng ép người khác thự",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "257598ab-c32e-5612-8aff-b66456fb629c",
+      "canonical_name": "hành vi xâm phạm trực tiếp gây ra cho chủ thể quyền sở hữu tr",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6011f764-237a-5217-8692-e7e2ea90b442",
+      "canonical_name": "hành vi xâm phạm và hành vi xâm phạm là nguyên nhân trực tiếp",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "514e5684-daf7-5175-aec3-c8cd7bd230ce",
+      "canonical_name": "hành vi xâm phạm xảy ra so với khả năng đạt được lợi ích đó k",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "c047ca03-0c60-5bb9-8bf4-a66a8bee0086",
+      "node_label": "Điều 15",
+      "chunk_id": "1fd4783d-3430-5abc-86d9-c9a2ed31e810",
+      "evidence_start": 20266,
+      "evidence_end": 20296,
+      "evidence_text": "quy định tại khoản 1 Điều 7847",
+      "evidence_sha256": "54dcd2c4e69986afc654442169dcd95d8b690e6f3d4c2227a0557e89e843be1a"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "5bbdc59d-15bb-5a69-8ddc-bf2b4dc16377",
+      "node_label": "Điều 16",
+      "chunk_id": "a9adbaab-71de-5301-b5f8-6fdcbd6e626a",
+      "evidence_start": 21030,
+      "evidence_end": 21052,
+      "evidence_text": "quy định tại Điều 7889",
+      "evidence_sha256": "5aee85e092ded685014b92cd6a51f95fbd6fed35a510d97f28b0f7f8fee2cb2e"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "b8a484e9-0e45-5777-be6c-f8eec1f8b520",
+      "node_label": "Điều 17",
+      "chunk_id": "73dbd1a9-50f0-599a-aa2a-ba7bccc70aa2",
+      "evidence_start": 22355,
+      "evidence_end": 22368,
+      "evidence_text": "quyền sử dụng",
+      "evidence_sha256": "4640ea3372ffc4ce81595f893b7f9fc7ca34a40f03facbcdb27f1eb7265872c4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "xác định · hành vi xâm phạm",
+  "topic_keywords": [
+    "Xác định và hành vi xâm phạm",
+    "xác định · hành vi xâm phạm",
+    "hành vi xâm phạm",
+    "hành vi xâm phạm, mua chuộc, lừa dối, cưỡng ép người khác thự",
+    "hành vi xâm phạm trực tiếp gây ra cho chủ thể quyền sở hữu tr",
+    "hành vi xâm phạm và hành vi xâm phạm là nguyên nhân trực tiếp",
+    "hành vi xâm phạm xảy ra so với khả năng đạt được lợi ích đó k",
+    "quyền sử dụng"
+  ]
+}

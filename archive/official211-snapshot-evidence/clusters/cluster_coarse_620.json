@@ -1,0 +1,66 @@
+{
+  "cluster_id": "cluster_coarse_620",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Chứng thư số của cơ quan, tổ chức và người có thẩm quyền của cơ quan, tổ chức",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Chứng thư số của cơ quan, tổ chức và người có thẩm quyền của cơ quan, tổ chức; thuộc văn bản về Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số (130/2018/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "4532b289-e2d5-5490-a4f0-a4acfdf92a1c",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 6",
+      "span_start_char": 7504,
+      "span_end_char": 8445
+    },
+    {
+      "node_id": "466dc1f0-99d7-52f9-8ff1-a2d7b1dbf255",
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "label": "Điều 10",
+      "span_start_char": 10657,
+      "span_end_char": 11082
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "01820c78-91ce-5731-8de3-ac9f6dd2d5a2",
+      "canonical_name": "có quyền được cấp chứng thư số có giá trị như quy định tại khoản 2 Điều 8 Nghị định",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "4532b289-e2d5-5490-a4f0-a4acfdf92a1c",
+      "node_label": "Điều 6",
+      "chunk_id": "4c9d0873-cc3e-56ac-a3b8-3c164471db25",
+      "evidence_start": 7793,
+      "evidence_end": 7820,
+      "evidence_text": "quy định tại khoản 2 Điều 8",
+      "evidence_sha256": "7ccd9965cfd2cff8d94792d43be4dea32b6a0965d408ef478e17c474db60986b"
+    },
+    {
+      "vbpl_id": "134267",
+      "so_ky_hieu": "130/2018/NĐ-CP",
+      "node_id": "466dc1f0-99d7-52f9-8ff1-a2d7b1dbf255",
+      "node_label": "Điều 10",
+      "chunk_id": "466dc1f0-99d7-52f9-8ff1-a2d7b1dbf255",
+      "evidence_start": 10657,
+      "evidence_end": 10877,
+      "evidence_text": "Điều 10. Quy định về định dạng chứng thư số\nKhi cấp chứng thư số, các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng và các tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng của cơ quan, tổ chức được cấp",
+      "evidence_sha256": "cec462f8a5bb937a66b02ebb26c6ed90904baefc1f5807088ad9a43876de5db9"
+    }
+  ],
+  "source_topic_name": "cơ quan tổ · có quyền được cấp chứng thư số có giá trị như quy định tại khoản 2 Điều 8 Nghị định",
+  "topic_keywords": [
+    "Chứng thư số của cơ quan, tổ chức và người có thẩm quyền của cơ quan, tổ chức",
+    "cơ quan tổ · có quyền được cấp chứng thư số có giá trị như quy định tại khoản 2 Điều 8 Nghị định",
+    "có quyền được cấp chứng thư số có giá trị như quy định tại khoản 2 Điều 8 Nghị định"
+  ]
+}

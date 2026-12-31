@@ -1,0 +1,93 @@
+{
+  "cluster_id": "cluster_coarse_392",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Trách nhiệm của ban cơ yếu chính phủ — 64/2007/NĐ-CP, điều 48, 50, 51",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Trách nhiệm của Ban Cơ yếu Chính phủ; văn bản nguồn: 64/2007/NĐ-CP. Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 64/2007/NĐ-CP, Điều 48, 50, 51.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "3a783417-17b2-5cec-9f71-b1926cd177d9",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 48",
+      "span_start_char": 38009,
+      "span_end_char": 38756
+    },
+    {
+      "node_id": "4569fae4-b3a7-5816-834e-7dd7d76365d6",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 50",
+      "span_start_char": 39234,
+      "span_end_char": 39647
+    },
+    {
+      "node_id": "aa23e64a-ffbe-57f2-b73c-d1863f7d5c27",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 51",
+      "span_start_char": 39647,
+      "span_end_char": 40119
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "3a783417-17b2-5cec-9f71-b1926cd177d9",
+      "node_label": "Điều 48",
+      "chunk_id": "d33bb7ac-4e40-58c0-9507-4f8c4bba05b6",
+      "evidence_start": 38085,
+      "evidence_end": 38094,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "4569fae4-b3a7-5816-834e-7dd7d76365d6",
+      "node_label": "Điều 50",
+      "chunk_id": "4a8ecd01-07ce-5909-b1e6-5d952a9d387e",
+      "evidence_start": 39269,
+      "evidence_end": 39278,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "node_id": "aa23e64a-ffbe-57f2-b73c-d1863f7d5c27",
+      "node_label": "Điều 51",
+      "chunk_id": "10d5b4ec-98fc-537e-aa1d-000d5f2c3f46",
+      "evidence_start": 39683,
+      "evidence_end": 39692,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "nhiệm của · CHÍNH PHỦ · Điều 48",
+  "topic_keywords": [
+    "Trách nhiệm của ban cơ yếu chính phủ — 64/2007/NĐ-CP, điều 48, 50, 51",
+    "nhiệm của · CHÍNH PHỦ · Điều 48",
+    "CHÍNH PHỦ",
+    "Thủ tướng Chính phủ"
+  ]
+}

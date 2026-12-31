@@ -1,0 +1,13 @@
+﻿cluster_id,display_name,query,variant,matched
+cluster_coarse_035,Biểu mẫu đăng ký quyền tác giả và quyền liên quan,Biểu mẫu đăng ký quyền tác giả và quyền liên quan,natural,True
+cluster_coarse_035,Biểu mẫu đăng ký quyền tác giả và quyền liên quan,Bieu mau dang ky quyen tac gia va quyen lien quan,no_diacritics,True
+cluster_coarse_035,Biểu mẫu đăng ký quyền tác giả và quyền liên quan,Biểu mẫu đăng ký quyền tác giả / quyền liên quan,separator_variant,True
+cluster_coarse_034,Sửa đổi biểu mẫu và quy định về quyền tác giả,Sửa đổi biểu mẫu và quy định về quyền tác giả,natural,True
+cluster_coarse_034,Sửa đổi biểu mẫu và quy định về quyền tác giả,Sua doi bieu mau va quy dinh ve quyen tac gia,no_diacritics,True
+cluster_coarse_034,Sửa đổi biểu mẫu và quy định về quyền tác giả,Sửa đổi biểu mẫu / quy định về quyền tác giả,separator_variant,True
+parent_shelf_10,"Nhóm ngăn con về quyền tác giả, nhãn hiệu và sáng chế","Nhóm ngăn con về quyền tác giả, nhãn hiệu và sáng chế",natural,True
+parent_shelf_10,"Nhóm ngăn con về quyền tác giả, nhãn hiệu và sáng chế","Nhom ngan con ve quyen tac gia, nhan hieu va sang che",no_diacritics,True
+parent_shelf_10,"Nhóm ngăn con về quyền tác giả, nhãn hiệu và sáng chế","Nhóm ngăn con về quyền tác giả, nhãn hiệu / sáng chế",separator_variant,True
+parent_shelf_47,"Nhóm ngăn con về dữ liệu, phần mềm và giao dịch điện tử","Nhóm ngăn con về dữ liệu, phần mềm và giao dịch điện tử",natural,True
+parent_shelf_47,"Nhóm ngăn con về dữ liệu, phần mềm và giao dịch điện tử","Nhom ngan con ve du lieu, phan mem va giao dich dien tu",no_diacritics,True
+parent_shelf_47,"Nhóm ngăn con về dữ liệu, phần mềm và giao dịch điện tử","Nhóm ngăn con về dữ liệu, phần mềm / giao dịch điện tử",separator_variant,True

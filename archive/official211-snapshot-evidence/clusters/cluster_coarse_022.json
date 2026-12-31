@@ -1,0 +1,365 @@
+{
+  "cluster_id": "cluster_coarse_022",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Biểu mẫu thẩm định công nghệ và đăng ký chuyển giao công nghệ",
+  "naming_reason": "Tên nêu mục đích biểu mẫu theo tên văn bản và nhãn biểu mẫu thành viên.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 39,
+  "member_articles": [
+    {
+      "node_id": "6d810d0a-e26e-58ce-81d7-344fb4032ae1",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "PHỤ LỤC",
+      "span_start_char": 5026,
+      "span_end_char": 5518
+    },
+    {
+      "node_id": "2fab618b-b26b-5904-b88b-7bf4119802ee",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 1.1",
+      "span_start_char": 5518,
+      "span_end_char": 5650
+    },
+    {
+      "node_id": "dae84dae-25d9-5581-a23d-5cf7a951ff18",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 1.2",
+      "span_start_char": 5650,
+      "span_end_char": 5883
+    },
+    {
+      "node_id": "94c6b3b2-3662-55d0-80e3-93e8ef0c9987",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.1",
+      "span_start_char": 5883,
+      "span_end_char": 6032
+    },
+    {
+      "node_id": "5acce831-6029-5d2b-9c79-14ccd9638b49",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.2",
+      "span_start_char": 6032,
+      "span_end_char": 6100
+    },
+    {
+      "node_id": "919e0e6e-6a9e-569d-bd6a-bbc0d6c0b9fc",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.3",
+      "span_start_char": 6100,
+      "span_end_char": 6177
+    },
+    {
+      "node_id": "f5b8d794-d450-5551-8df6-1d7a4e180a3e",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.4",
+      "span_start_char": 6177,
+      "span_end_char": 6260
+    },
+    {
+      "node_id": "9684294b-004c-586a-a242-bfdceb01a0b8",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.5",
+      "span_start_char": 6260,
+      "span_end_char": 6320
+    },
+    {
+      "node_id": "0618d440-907e-5dda-bbcd-f1ef758b479c",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.6",
+      "span_start_char": 6320,
+      "span_end_char": 6510
+    },
+    {
+      "node_id": "e5063ddb-3b3f-577b-9266-64af0e3cd5b1",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.1",
+      "span_start_char": 6510,
+      "span_end_char": 6608
+    },
+    {
+      "node_id": "d90bb12b-8c0f-56e9-a4c3-058861fe3774",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.2",
+      "span_start_char": 6608,
+      "span_end_char": 6676
+    },
+    {
+      "node_id": "f818faea-07da-5647-b483-e79f8209e4e6",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.3",
+      "span_start_char": 6676,
+      "span_end_char": 6753
+    },
+    {
+      "node_id": "6b77b591-65c6-5cd5-9088-3c62c143cbab",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.4",
+      "span_start_char": 6753,
+      "span_end_char": 6836
+    },
+    {
+      "node_id": "a1ed5dc0-bb8b-5f56-9561-53666e317b16",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.5",
+      "span_start_char": 6836,
+      "span_end_char": 6896
+    },
+    {
+      "node_id": "c7914502-0a61-5f8b-be87-1cd7f33dd52d",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.6",
+      "span_start_char": 6896,
+      "span_end_char": 7035
+    },
+    {
+      "node_id": "9cbaca7e-a7ba-5ca5-b354-2e70c67d5063",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.1",
+      "span_start_char": 7035,
+      "span_end_char": 7090
+    },
+    {
+      "node_id": "13b5e55d-d2a3-50b2-b77a-1c1a816a770b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.2",
+      "span_start_char": 7090,
+      "span_end_char": 7157
+    },
+    {
+      "node_id": "6d1a6f30-4339-523e-8108-81cdca0fb927",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.3",
+      "span_start_char": 7157,
+      "span_end_char": 7237
+    },
+    {
+      "node_id": "2b3ee19e-6ed3-5bb6-a6b2-ad5d2f759dbd",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.4",
+      "span_start_char": 7237,
+      "span_end_char": 7336
+    },
+    {
+      "node_id": "2c341af0-a731-547d-8589-3d8092fc9b59",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.5",
+      "span_start_char": 7336,
+      "span_end_char": 7396
+    },
+    {
+      "node_id": "78d84fc4-61fa-5156-a79a-e5a7a4e95309",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.6",
+      "span_start_char": 7396,
+      "span_end_char": 7556
+    },
+    {
+      "node_id": "650ad906-1ee2-5b19-aeca-58dfcc8c6e96",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.1",
+      "span_start_char": 7556,
+      "span_end_char": 7636
+    },
+    {
+      "node_id": "b6130ac9-ac35-5967-943a-abdb13fb7888",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.2",
+      "span_start_char": 7636,
+      "span_end_char": 7691
+    },
+    {
+      "node_id": "ad22bd2d-71a3-50f3-97b1-fbe508a18609",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.3",
+      "span_start_char": 7691,
+      "span_end_char": 7771
+    },
+    {
+      "node_id": "0870f59c-b5dd-5b65-b869-5ede82bd3699",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.4",
+      "span_start_char": 7771,
+      "span_end_char": 7843
+    },
+    {
+      "node_id": "d7076774-15f9-56c8-8ecf-d05200c489fd",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.5",
+      "span_start_char": 7843,
+      "span_end_char": 7958
+    },
+    {
+      "node_id": "c2f5cb9e-70fe-5c8d-91f8-d2788e43638c",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.6",
+      "span_start_char": 7958,
+      "span_end_char": 8041
+    },
+    {
+      "node_id": "f42e3850-8c63-509f-8cae-dc7dfebc77ac",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.7",
+      "span_start_char": 8041,
+      "span_end_char": 8124
+    },
+    {
+      "node_id": "4fef67be-447f-5edd-add3-fc94446fc30c",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.8",
+      "span_start_char": 8124,
+      "span_end_char": 8285
+    },
+    {
+      "node_id": "55f09dad-6bfc-5fb4-9594-17c2a4c9029b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 6.1",
+      "span_start_char": 8285,
+      "span_end_char": 8378
+    },
+    {
+      "node_id": "2fb52b73-587e-52d1-815a-6efabeb064fc",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 6.2",
+      "span_start_char": 8378,
+      "span_end_char": 8555
+    },
+    {
+      "node_id": "c535addb-2ec7-50c7-bde3-e22b6a7f231b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 7.1",
+      "span_start_char": 8555,
+      "span_end_char": 8649
+    },
+    {
+      "node_id": "54d8c98b-7ec5-53c8-84b0-dc7ee66f0f9b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 7.2",
+      "span_start_char": 8649,
+      "span_end_char": 8878
+    },
+    {
+      "node_id": "a2d7632e-b561-52f0-93c6-0c8a3fb4922d",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 8.1",
+      "span_start_char": 8878,
+      "span_end_char": 8957
+    },
+    {
+      "node_id": "ca0e9e89-f990-5fc0-8bac-3e6e20f4b097",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 8.2",
+      "span_start_char": 8957,
+      "span_end_char": 9066
+    },
+    {
+      "node_id": "75965ebc-15ed-553a-aa63-8a8bfa9b7685",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 2.2",
+      "span_start_char": 22410,
+      "span_end_char": 24989
+    },
+    {
+      "node_id": "349c8ab2-714e-5759-979d-f4923e048b22",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 3.2",
+      "span_start_char": 47078,
+      "span_end_char": 49454
+    },
+    {
+      "node_id": "c6e3727d-39a6-5b0b-8a66-6650267a37d8",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 6.3",
+      "span_start_char": 120830,
+      "span_end_char": 122244
+    },
+    {
+      "node_id": "9830d4b5-7e6d-5a7e-a742-2f8c02f0462d",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 7.2",
+      "span_start_char": 125812,
+      "span_end_char": 127280
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "c6e3727d-39a6-5b0b-8a66-6650267a37d8",
+      "node_label": "Mẫu số 6.3",
+      "chunk_id": "429edcf8-8845-54ea-90ad-7e32784ae4a0",
+      "evidence_start": 121088,
+      "evidence_end": 121187,
+      "evidence_text": "Căn cứ Nghị định số 101/2026/NĐ-CP ngày 31 tháng 3 năm 2026 của Chính quy định chi tiết một số điều",
+      "evidence_sha256": "f3b3577bbcb99d9edec98fe0591ed49f548a091f5c6cf74e07fe85963244f37a"
+    },
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "9830d4b5-7e6d-5a7e-a742-2f8c02f0462d",
+      "node_label": "Mẫu số 7.2",
+      "chunk_id": "3038fb21-79e8-51b8-8e6c-f4b89f6e1bb8",
+      "evidence_start": 126070,
+      "evidence_end": 126169,
+      "evidence_text": "Căn cứ Nghị định số 101/2026/NĐ-CP ngày 31 tháng 3 năm 2026 của Chính quy định chi tiết một số điều",
+      "evidence_sha256": "f3b3577bbcb99d9edec98fe0591ed49f548a091f5c6cf74e07fe85963244f37a"
+    },
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "6d810d0a-e26e-58ce-81d7-344fb4032ae1",
+      "node_label": "PHỤ LỤC",
+      "chunk_id": "6d810d0a-e26e-58ce-81d7-344fb4032ae1",
+      "evidence_start": 5026,
+      "evidence_end": 5246,
+      "evidence_text": "PHỤ LỤC\nBIỂU MẪU PHỤC VỤ THẨM ĐỊNH CÔNG NGHỆ TRONG DỰ ÁN ĐẦU TƯ, ĐĂNG KÝ, CẤP PHÉP CHUYỂN GIAO CÔNG NGHỆ, CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG DỊCH VỤ ĐÁNH GIÁ, GIÁM ĐỊNH CÔNG NGHỆ VÀ BÁO CÁO TÌNH HÌNH THỰC HIỆN (Kèm theo T",
+      "evidence_sha256": "a3bbd48c2752e60dbaced703b227a969e25b8bfbdccab72376630473d34928cb"
+    }
+  ],
+  "source_topic_name": "mẫu số · Mẫu số 2.2",
+  "topic_keywords": [
+    "Biểu mẫu thẩm định công nghệ và đăng ký chuyển giao công nghệ",
+    "mẫu số · Mẫu số 2.2"
+  ]
+}

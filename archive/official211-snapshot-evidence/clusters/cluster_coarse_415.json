@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_415",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Cầu xử lý và người đại diện",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cầu xử lý; người đại diện. Văn bản nguồn: 105/2006/NĐ-CP.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "6069becc-84f4-53a3-9f42-22cab850becd",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 22",
+      "span_start_char": 26397,
+      "span_end_char": 28000
+    },
+    {
+      "node_id": "ec3a4070-ae98-528d-9d0a-2c4b3300146d",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 28000,
+      "span_end_char": 30450
+    },
+    {
+      "node_id": "ba5f169c-0af9-5930-a347-54128f31b9a4",
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "label": "Điều 26",
+      "span_start_char": 34674,
+      "span_end_char": 35038
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "b5dc723d-d7e2-534e-b4d9-3e8c02ea7667",
+      "canonical_name": "trong trường hợp yêu cầu tạm dừng làm thủ tục hải quan đối với hàng hoá xuất khẩu, nhập khẩu",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "cb588af3-75bb-5c1f-a5c1-a8be81085a87",
+      "canonical_name": "hành vi xâm phạm",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d036e813-f81b-568f-91c7-e51ce2d20bd8",
+      "canonical_name": "hành vi xâm phạm và các thông tin khác (nếu có)",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "1c3ad13d-d706-5b7d-94e4-9f024089dfe4",
+      "canonical_name": "trong trường hợp nộp đơn yêu cầu xử lý xâm phạm theo quy định tại điểm a khoản 1 Điều 7875 c",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "8829b17a-fbc8-57fd-a406-d5ee40389c33",
+      "canonical_name": "trong trường hợp nộp đơn yêu cầu xử lý xâm phạm theo quy định tại điểm b khoản 1 Điều 7875 c",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "ec3a4070-ae98-528d-9d0a-2c4b3300146d",
+      "node_label": "Điều 23",
+      "chunk_id": "be2a564d-2a87-55a0-a542-ddfa0dbe7ba8",
+      "evidence_start": 28879,
+      "evidence_end": 28921,
+      "evidence_text": "theo quy định tại điểm b khoản 1 Điều 7875",
+      "evidence_sha256": "b59c5211e9bdf125ae76501b55df393c85cb8827a7d70034d8f30b1aff498d1f"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "6069becc-84f4-53a3-9f42-22cab850becd",
+      "node_label": "Điều 22",
+      "chunk_id": "6019d1ae-1791-5352-938e-c950cf44df91",
+      "evidence_start": 26786,
+      "evidence_end": 26878,
+      "evidence_text": "trong trường hợp yêu cầu tạm dừng làm thủ tục hải quan đối với hàng hoá xuất khẩu, nhập khẩu",
+      "evidence_sha256": "4f1e72a8f26ddbf3366c0c88514a225e8d14dcc733c59e7bbcb9bfa0dd34d291"
+    },
+    {
+      "vbpl_id": "41624",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "node_id": "ba5f169c-0af9-5930-a347-54128f31b9a4",
+      "node_label": "Điều 26",
+      "chunk_id": "a78e0be2-c8eb-53ed-b4af-ddd0a5723d7f",
+      "evidence_start": 35016,
+      "evidence_end": 35036,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "cầu xử lý · người đại diện",
+  "topic_keywords": [
+    "Cầu xử lý và người đại diện",
+    "cầu xử lý · người đại diện",
+    "người đại diện",
+    "trong trường hợp yêu cầu tạm dừng làm thủ tục hải quan đối với hàng hoá xuất khẩu, nhập khẩu",
+    "hành vi xâm phạm",
+    "hành vi xâm phạm và các thông tin khác (nếu có)",
+    "trong trường hợp nộp đơn yêu cầu xử lý xâm phạm theo quy định tại điểm a khoản 1 Điều 7875 c",
+    "trong trường hợp nộp đơn yêu cầu xử lý xâm phạm theo quy định tại điểm b khoản 1 Điều 7875 c"
+  ]
+}

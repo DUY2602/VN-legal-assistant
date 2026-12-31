@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_331",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng (88/2010/NĐ-CP, Điều 39–41)",
+  "naming_reason": "Rút từ tên văn bản nguồn: Một số điều của luật sở hữu trí tuệ và luật sửa đổi, bổ sung một số điều… (88/2010/NĐ-CP). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 88/2010/NĐ-CP, Điều 39–41. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "f10db83e-aa94-5311-b55a-5af5b5bcf211",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 39",
+      "span_start_char": 45607,
+      "span_end_char": 46017
+    },
+    {
+      "node_id": "ece768cb-7e3d-553f-baa9-9af099ece265",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 40",
+      "span_start_char": 46017,
+      "span_end_char": 46311
+    },
+    {
+      "node_id": "c5b286af-7b84-58c6-b344-7c9727ce1bb9",
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "label": "Điều 41",
+      "span_start_char": 46311,
+      "span_end_char": 46588
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "f10db83e-aa94-5311-b55a-5af5b5bcf211",
+      "node_label": "Điều 39",
+      "chunk_id": "f10db83e-aa94-5311-b55a-5af5b5bcf211",
+      "evidence_start": 45607,
+      "evidence_end": 45827,
+      "evidence_text": "Điều 39. Điều khoản chuyển tiếp\n1. Các đơn đăng ký bảo hộ giống cây trồng nộp cho cơ quan bảo hộ giống cây trồng trước ngày Nghị định này có hiệu lực được xử lý theo các quy định của những văn bản pháp luật về bảo hộ giố",
+      "evidence_sha256": "a6d26373ce6d8a80f15aa1886dc944aaf599edf5104a22ad77b0cdb242764f85"
+    },
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "ece768cb-7e3d-553f-baa9-9af099ece265",
+      "node_label": "Điều 40",
+      "chunk_id": "ece768cb-7e3d-553f-baa9-9af099ece265",
+      "evidence_start": 46017,
+      "evidence_end": 46237,
+      "evidence_text": "Điều 40. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành kể từ ngày 01 tháng 10 năm 2010 và được thay thế Nghị định số 104/2006/NĐ-CP ngày 22 tháng 6 năm 2006 của Chính phủ về việc quy định chi tiết, hướng dẫn thi h",
+      "evidence_sha256": "d42fddc52826f36c237d2a75300e5183552bcd26524719ab023ff17573f502da"
+    },
+    {
+      "vbpl_id": "25653",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "node_id": "c5b286af-7b84-58c6-b344-7c9727ce1bb9",
+      "node_label": "Điều 41",
+      "chunk_id": "c5b286af-7b84-58c6-b344-7c9727ce1bb9",
+      "evidence_start": 46311,
+      "evidence_end": 46531,
+      "evidence_text": "Điều 41. Điều khoản thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.\nT",
+      "evidence_sha256": "1a4e41ac5b9376909d219c96986aa189a06341083d55bf7df427aedb3538a538"
+    }
+  ],
+  "source_topic_name": "thi hành · Điều 39",
+  "topic_keywords": [
+    "Quy định chi tiết, hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ và Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ về quyền đối với giống cây trồng",
+    "thi hành · Điều 39"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_333",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Người nộp phí",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Người nộp phí; thuộc văn bản về Mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định tiêu chuẩn… (222/2016/TT-BTC).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "9fe7e402-023f-5b46-a40e-1dc71d9a9898",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Điều 2",
+      "span_start_char": 1404,
+      "span_end_char": 1900
+    },
+    {
+      "node_id": "c32b1a90-05b2-5bff-a974-3f079321113e",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Điều 4",
+      "span_start_char": 2353,
+      "span_end_char": 3500
+    },
+    {
+      "node_id": "469ebb40-5c54-5596-a991-1db418d8e265",
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "label": "Phần mở đầu",
+      "span_start_char": 2353,
+      "span_end_char": 5896
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "node_id": "9fe7e402-023f-5b46-a40e-1dc71d9a9898",
+      "node_label": "Điều 2",
+      "chunk_id": "9fe7e402-023f-5b46-a40e-1dc71d9a9898",
+      "evidence_start": 1404,
+      "evidence_end": 1624,
+      "evidence_text": "Điều 2. Người nộp phí\n1. Tổ chức khi nộp hồ sơ đề nghị thành lập, đăng ký hoạt động Trung tâm trọng tài thương mại và đăng ký hoạt động Chi nhánh của Trung tâm trọng tài thương mại thì phải nộp phí theo quy định tại Thôn",
+      "evidence_sha256": "8b337f535627bd884871eccca6eb5d182876bb8faff331b076d2a10a343cc1fc"
+    },
+    {
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "node_id": "c32b1a90-05b2-5bff-a974-3f079321113e",
+      "node_label": "Điều 4",
+      "chunk_id": "c32b1a90-05b2-5bff-a974-3f079321113e",
+      "evidence_start": 2353,
+      "evidence_end": 2573,
+      "evidence_text": "Điều 4. Mức thu phí\nMức thu phí thẩm định tiêu chuẩn, điều kiện hành nghề trong lĩnh vực trọng tài thương mại như sau:\nStt\nNội dung\nMức thu\n(Đồng/lần)\n1\nThẩm định tiêu chuẩn, điều kiện thành lập, hoạt động Trung tâm trọn",
+      "evidence_sha256": "72c1910f966ff4f6790d1006651b8077d3dc957509b5c42bb1d6d5887642e3c4"
+    },
+    {
+      "vbpl_id": "119163",
+      "so_ky_hieu": "222/2016/TT-BTC",
+      "node_id": "469ebb40-5c54-5596-a991-1db418d8e265",
+      "node_label": "Phần mở đầu",
+      "chunk_id": "469ebb40-5c54-5596-a991-1db418d8e265",
+      "evidence_start": 2353,
+      "evidence_end": 2573,
+      "evidence_text": "Điều 4. Mức thu phí\nMức thu phí thẩm định tiêu chuẩn, điều kiện hành nghề trong lĩnh vực trọng tài thương mại như sau:\nStt\nNội dung\nMức thu\n(Đồng/lần)\n1\nThẩm định tiêu chuẩn, điều kiện thành lập, hoạt động Trung tâm trọn",
+      "evidence_sha256": "72c1910f966ff4f6790d1006651b8077d3dc957509b5c42bb1d6d5887642e3c4"
+    }
+  ],
+  "source_topic_name": "mức thu phí · Điều 2",
+  "topic_keywords": [
+    "Người nộp phí",
+    "mức thu phí · Điều 2"
+  ]
+}

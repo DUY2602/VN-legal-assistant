@@ -1,0 +1,85 @@
+{
+  "cluster_id": "cluster_coarse_252",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Căn cứ xác lập quyền dân sự",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Căn cứ xác lập quyền dân sự; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 4,
+  "member_articles": [
+    {
+      "node_id": "58a79ae5-f4ca-548a-8bba-7bb2604218c6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 8",
+      "span_start_char": 4112,
+      "span_end_char": 4642
+    },
+    {
+      "node_id": "74560ae0-bb62-531c-a10d-3ccc43fbc2d6",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 12",
+      "span_start_char": 6029,
+      "span_end_char": 6256
+    },
+    {
+      "node_id": "a97e849f-6951-5cfd-bbd2-1e1f1bd535ff",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 13",
+      "span_start_char": 6256,
+      "span_end_char": 6438
+    },
+    {
+      "node_id": "b6787d9a-5269-56c7-bff8-8ba1e0fcf7f2",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 15",
+      "span_start_char": 7112,
+      "span_end_char": 7536
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "58a79ae5-f4ca-548a-8bba-7bb2604218c6",
+      "node_label": "Điều 8",
+      "chunk_id": "58a79ae5-f4ca-548a-8bba-7bb2604218c6",
+      "evidence_start": 4112,
+      "evidence_end": 4332,
+      "evidence_text": "Điều 8. Căn cứ xác lập quyền dân sự\nQuyền dân sự được xác lập từ các căn cứ sau đây:\n1. Hợp đồng;\n2. Hành vi pháp lý đơn phương;\n3. Quyết định của Tòa án, cơ quan có thẩm quyền khác theo quy định của luật;\n4. Kết quả của",
+      "evidence_sha256": "c6368ead1806cf73db54e14508096faa8114091d3a88da6a4a3fa56667dc289f"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "74560ae0-bb62-531c-a10d-3ccc43fbc2d6",
+      "node_label": "Điều 12",
+      "chunk_id": "74560ae0-bb62-531c-a10d-3ccc43fbc2d6",
+      "evidence_start": 6029,
+      "evidence_end": 6249,
+      "evidence_text": "Điều 12. Tự bảo vệ quyền dân sự\nViệc tự bảo vệ quyền dân sự phải phù hợp với tính chất, mức độ xâm phạm đến quyền dân sự đó và không được trái với các nguyên tắc cơ bản của pháp luật dân sự quy định tại Điều 3 của Bộ luậ",
+      "evidence_sha256": "44115a97031729fba82018a3c771c781fe4d77c1d612e13ed5a3c4d3772703d9"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "a97e849f-6951-5cfd-bbd2-1e1f1bd535ff",
+      "node_label": "Điều 13",
+      "chunk_id": "a97e849f-6951-5cfd-bbd2-1e1f1bd535ff",
+      "evidence_start": 6256,
+      "evidence_end": 6476,
+      "evidence_text": "Điều 13. Bồi thường thiệt hại\nCá nhân, pháp nhân có quyền dân sự bị xâm phạm được bồi thường toàn bộ thiệt hại, trừ trường hợp các bên có thỏa thuận khác hoặc luật có quy định khác.\nĐiều 14. Bảo vệ quyền dân sự thông qua",
+      "evidence_sha256": "8d8d6f86341cecb67bf2f7de0cfe56d1b5b2b4b711a18ebe39a310376e674bf4"
+    }
+  ],
+  "source_topic_name": "quyền dân sự · Điều 8",
+  "topic_keywords": [
+    "Căn cứ xác lập quyền dân sự",
+    "quyền dân sự · Điều 8"
+  ]
+}

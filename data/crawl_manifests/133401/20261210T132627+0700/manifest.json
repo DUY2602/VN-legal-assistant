@@ -1,0 +1,62 @@
+{
+  "id": "133401",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "133401",
+    "Số ký hiệu": "23/2018/QH14",
+    "Tên văn bản": "Luật Cạnh tranh số 23/2018/QH14",
+    "Loại văn bản": "Luật",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Quản lý cạnh tranh",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/133401",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/133401/20261210T132627+0700/133401.html",
+      "format": "html",
+      "size_bytes": 452556,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d5d0993b82606c4907ea4a8af5663d0c6d884ff6d7efad788c7cc634d9cad7d3"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:09+07:00",
+  "extracted_at": "2026-12-10T13:27:09+07:00",
+  "reviewed_at": "2026-12-10T13:27:09+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "736a509f6d2b18074675eb9b6f19438ff705ce25e61560eb75caf554de209427",
+  "normalized_sha256": "be2ba77cc42ef2183e905b3f67b0c83f562244f7ac39a17a71bc907c211179cd",
+  "extracted_char_count": 106966,
+  "normalized_char_count": 106114,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 10,
+    "num_articles_main": 118,
+    "first_article": "1",
+    "last_article": "118",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 353,
+    "num_points": 310,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

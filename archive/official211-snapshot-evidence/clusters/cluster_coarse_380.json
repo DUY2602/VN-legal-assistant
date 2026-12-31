@@ -1,0 +1,121 @@
+{
+  "cluster_id": "cluster_coarse_380",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Tổ chức và doanh nghiệp",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: tổ chức; Doanh nghiệp. Văn bản nguồn: 60/VBHN-VPQH.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "1c127f42-98bb-5c88-9fc0-97205d3fe333",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 56",
+      "span_start_char": 65362,
+      "span_end_char": 65711
+    },
+    {
+      "node_id": "1dd758e3-a1bb-5ba9-b7af-f7838c301d9d",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 58",
+      "span_start_char": 66026,
+      "span_end_char": 66555
+    },
+    {
+      "node_id": "8340c58c-ebc4-5ec5-b034-9859766f6498",
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "label": "Điều 59",
+      "span_start_char": 66555,
+      "span_end_char": 72020
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 22
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e68be228-3902-538f-b18d-146b11556ffa",
+      "canonical_name": "trừ trường hợp quy định tại khoản 1, khoản 2, điểm a và điểm c khoản 3, khoản 4 Điều 27 củ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "68c7f5db-7fa9-54d4-8c75-569f78bfd52c",
+      "canonical_name": "Trong thời hạn 01 năm kể từ ngày Luật này có hiệu lực thi hàn",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "8340c58c-ebc4-5ec5-b034-9859766f6498",
+      "node_label": "Điều 59",
+      "chunk_id": "f545eba4-9d17-5236-a622-6d50f14007da",
+      "evidence_start": 71309,
+      "evidence_end": 71342,
+      "evidence_text": "theo quy định tại khoản 1 Điều 25",
+      "evidence_sha256": "8c9af0440c331f3c5f8e35bb3678e1ea5812d40f0a5cbc4d6a428a344a83dc1b"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "1c127f42-98bb-5c88-9fc0-97205d3fe333",
+      "node_label": "Điều 56",
+      "chunk_id": "706af1d7-1126-5d99-94ac-038e4461e38a",
+      "evidence_start": 65673,
+      "evidence_end": 65682,
+      "evidence_text": "Chính phủ",
+      "evidence_sha256": "98351a796659157ba857c76bc89a5df8015eb8e4d9d58d128abecffe50d49de4"
+    },
+    {
+      "vbpl_id": "579e1ee0-64b3-11f1-86ad-2fb8c72bc7d6",
+      "so_ky_hieu": "60/VBHN-VPQH",
+      "node_id": "1dd758e3-a1bb-5ba9-b7af-f7838c301d9d",
+      "node_label": "Điều 58",
+      "chunk_id": "37b7fe60-3f7f-53dd-8da9-7e3b35b636ad",
+      "evidence_start": 66520,
+      "evidence_end": 66540,
+      "evidence_text": "quy định tại Điều 59",
+      "evidence_sha256": "c65076ec8032c0b3e8d28438178202fea64b812f607119605baeba7cd70e838a"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "tổ chức · Doanh nghiệp",
+  "topic_keywords": [
+    "Tổ chức và doanh nghiệp",
+    "tổ chức · Doanh nghiệp",
+    "Doanh nghiệp",
+    "CHÍNH PHỦ",
+    "Quốc hội",
+    "người đại diện",
+    "trừ trường hợp quy định tại khoản 1, khoản 2, điểm a và điểm c khoản 3, khoản 4 Điều 27 củ",
+    "Trong thời hạn 01 năm kể từ ngày Luật này có hiệu lực thi hàn"
+  ]
+}

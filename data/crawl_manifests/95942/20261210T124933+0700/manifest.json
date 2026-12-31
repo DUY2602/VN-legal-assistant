@@ -1,0 +1,56 @@
+{
+  "id": "95942",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "95942",
+    "Số ký hiệu": "91/2015/QH13",
+    "Tên văn bản": "Bộ luật Dân sự số 91/2015/QH13",
+    "Loại văn bản": "Bộ luật",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/95942",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/95942/20261210T124933+0700/95942.html",
+      "format": "html",
+      "size_bytes": 1062195,
+      "page_count": null,
+      "sha256": "aa4fb24a94436c389f4b60a77bfd14afa7cc19612e6b7f3fd2c87d10466b7c02"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:38+07:00",
+  "extracted_at": "2026-12-10T12:49:38+07:00",
+  "reviewed_at": "2026-12-10T12:49:38+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "10aaa4087c6422f81facbed2efe5032eeeace9c6b9d134bfcf24549b67b3c58c",
+  "normalized_sha256": "17770f1bce09a69dbd11afb3e4d03ebd8d64b61377452667aebaec37404ada65",
+  "extracted_char_count": 371217,
+  "normalized_char_count": 368236,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 27,
+    "num_articles_main": 689,
+    "first_article": "1",
+    "last_article": "689",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 1418,
+    "num_points": 312,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

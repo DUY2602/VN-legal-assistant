@@ -1,0 +1,195 @@
+{
+  "snapshot_at": "2026-12-13T05:25:21.595283+00:00",
+  "external_mapping_summary": {
+    "total": 303,
+    "distinct_target_ref_count": 291,
+    "all_relation_target_identities": 458,
+    "internal_target_identities_excluded": 161,
+    "internal_external_identity_overlap": 6,
+    "mapped": 25,
+    "unmapped": 278,
+    "exceptions_by_reason": {
+      "internal_reference_without_document_number": 63,
+      "legal_term_or_definition": 196,
+      "outside_211_index": 19
+    }
+  },
+  "cluster_comparison": {
+    "coarse": {
+      "cluster_count": 57,
+      "avg_size": 18.39,
+      "min_size": 1,
+      "max_size": 205
+    },
+    "fine": {
+      "cluster_count": 61,
+      "avg_size": 17.18,
+      "min_size": 1,
+      "max_size": 189
+    },
+    "coarse_duplicate_names_after": 0,
+    "fine_duplicate_names_after": 0
+  },
+  "selected_default_level": "coarse",
+  "selection_reason": "Coarse (gamma=0.3) forms broader communities from shared-entity links; Fine (gamma=0.7) increases thematic detail. Dense same-document cliques are excluded. Nodes with no shared-entity edge are grouped under their source chapter or document.",
+  "unclustered_articles_count": 0,
+  "structural_fallback_nodes_count": 404,
+  "neo4j_2x_idempotency": {
+    "run1": {
+      "neo4j_nodes": 2864,
+      "neo4j_edges": 9551,
+      "cluster_nodes": 118
+    },
+    "run2": {
+      "neo4j_nodes": 2864,
+      "neo4j_edges": 9551,
+      "cluster_nodes": 118
+    },
+    "passed": true
+  },
+  "backlog_overlap": 0,
+  "manual_review_sampling_method": "Stratified by primary_zone (up to 4 largest clusters per zone, 12 clusters total)",
+  "manual_review_sample_count": 12,
+  "manual_review_sample": [
+    {
+      "cluster_id": "cluster_coarse_001",
+      "topic_name": "sở hữu · tác giả",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 222,
+      "summary_points_count": 3,
+      "sample_summary_text": "hướng dẫn thi hành một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hà"
+    },
+    {
+      "cluster_id": "cluster_coarse_010",
+      "topic_name": "bảo hộ",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 18,
+      "summary_points_count": 3,
+      "sample_summary_text": "Trong trường hợp quy định tại điểm a khoản 1 Điều này, hiệu lực Bằng bảo hộ giống cây trồng"
+    },
+    {
+      "cluster_id": "cluster_coarse_019",
+      "topic_name": "giống cây trồng",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 6,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại Điều 164"
+    },
+    {
+      "cluster_id": "cluster_coarse_024",
+      "topic_name": "bằng bảo hộ · Hành vi xâm phạm quyền đối với giống cây trồng",
+      "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+      "member_count": 4,
+      "summary_points_count": 3,
+      "sample_summary_text": "theo quy định tại Điều 189"
+    },
+    {
+      "cluster_id": "cluster_coarse_002",
+      "topic_name": "nghĩa vụ · bồi thường thiệt hại",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 190,
+      "summary_points_count": 3,
+      "sample_summary_text": "bồi thường thiệt hại"
+    },
+    {
+      "cluster_id": "cluster_coarse_003",
+      "topic_name": "dân sự · pháp nhân",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 144,
+      "summary_points_count": 3,
+      "sample_summary_text": "bồi thường thiệt hại"
+    },
+    {
+      "cluster_id": "cluster_coarse_004",
+      "topic_name": "nghĩa vụ",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 93,
+      "summary_points_count": 3,
+      "sample_summary_text": "1. Nghĩa vụ liên đới là nghĩa vụ do nhiều người cùng phải thực hiện và bên có quyền có thể yêu cầu bất cứ ai trong số những người có nghĩa vụ phải thực"
+    },
+    {
+      "cluster_id": "cluster_coarse_006",
+      "topic_name": "tài sản",
+      "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+      "member_count": 57,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại khoản 2 Điều 525"
+    },
+    {
+      "cluster_id": "cluster_coarse_005",
+      "topic_name": "công nghệ · dữ liệu",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 73,
+      "summary_points_count": 3,
+      "sample_summary_text": "Bộ Khoa học và Công nghệ"
+    },
+    {
+      "cluster_id": "cluster_coarse_020",
+      "topic_name": "đầu tư",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 5,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại điểm a khoản 3 Điều 13"
+    },
+    {
+      "cluster_id": "cluster_coarse_023",
+      "topic_name": "bãi bỏ",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 5,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại Điều 15"
+    },
+    {
+      "cluster_id": "cluster_coarse_027",
+      "topic_name": "công nghệ",
+      "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+      "member_count": 3,
+      "summary_points_count": 3,
+      "sample_summary_text": "quy định tại điểm d khoản 1 Điều 4"
+    }
+  ],
+  "cluster_comparison_before_naming": {
+    "stage2_5_baseline": {
+      "cluster_count": 382,
+      "avg_size": 6.42,
+      "min_size": 1,
+      "max_size": 120,
+      "modularity": 0.774036
+    },
+    "coarse": {
+      "cluster_count": 57,
+      "avg_size": 18.39,
+      "min_size": 1,
+      "max_size": 222,
+      "modularity_gds_connected_subgraph": 0.843575,
+      "shared_entity_edge_coverage": 0.657239
+    },
+    "fine": {
+      "cluster_count": 59,
+      "avg_size": 17.76,
+      "min_size": 1,
+      "max_size": 189,
+      "modularity_gds_connected_subgraph": 0.716634,
+      "shared_entity_edge_coverage": 0.611454
+    }
+  },
+  "naming_quality": {
+    "duplicate_names_before": 27,
+    "duplicate_names_after": 0,
+    "generic_name_count_before": 54,
+    "generic_name_count_after": 0,
+    "review_file": "reports/sample10_cluster_manual_review.csv"
+  },
+  "hierarchy_check": {
+    "fine_clusters_with_exactly_one_parent": 61,
+    "fine_clusters_not_subset_of_parent": 0,
+    "coarse_parent_count": 57,
+    "fine_clusters_with_same_members_as_parent": 53
+  },
+  "manual_name_review_sample": {
+    "method": "Purposeful sample: six formerly generic/repeated coarse topics plus one largest fine child of each shelf (12 rows).",
+    "count": 12,
+    "status": "pending_group_review",
+    "file": "reports/sample10_cluster_manual_review.csv"
+  }
+}

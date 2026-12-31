@@ -1,0 +1,62 @@
+{
+  "id": "119147",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "119147",
+    "Số ký hiệu": "211/2016/TT-BTC",
+    "Tên văn bản": "Thông tư số 211/2016/TT-BTC Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí đăng ký quyền tác giả, quyền liên quan đến tác giả",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "1. Bản quyền / SHTT / phần mềm",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/119147",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/119147/20261210T132627+0700/119147.html",
+      "format": "html",
+      "size_bytes": 124964,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e1cda6873496f3f39cac46d8a63375c3161eff7f17688d5bf7cb8d34d10c38ad"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:27:19+07:00",
+  "extracted_at": "2026-12-10T13:27:19+07:00",
+  "reviewed_at": "2026-12-10T13:27:19+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "ce26700eaf678c847de2b714a7e4d125e85dd5ddefc20590e9907442431db713",
+  "normalized_sha256": "2dcbfc1473bc939584d09b35cc12893d0f0c4bfa337b7ca451a4047060546892",
+  "extracted_char_count": 6298,
+  "normalized_char_count": 6214,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 7,
+    "first_article": "1",
+    "last_article": "7",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 12,
+    "num_points": 14,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

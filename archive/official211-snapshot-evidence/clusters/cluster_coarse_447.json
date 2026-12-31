@@ -1,0 +1,106 @@
+{
+  "cluster_id": "cluster_coarse_447",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thẩm định, phê duyệt kế hoạch thuê",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Thẩm định, phê duyệt kế hoạch thuê; văn bản nguồn: 73/2019/NĐ-CP.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "8c6a00c7-55cc-5233-b0b9-7b886b6ec175",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 56",
+      "span_start_char": 79399,
+      "span_end_char": 81437
+    },
+    {
+      "node_id": "6146008d-c19a-567c-9375-b64322c44944",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 57",
+      "span_start_char": 81437,
+      "span_end_char": 82722
+    },
+    {
+      "node_id": "85fd8a7d-97bc-5038-8ea9-c9ada37e8d7b",
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "label": "Điều 58",
+      "span_start_char": 82722,
+      "span_end_char": 83892
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "971f80ba-3a5a-580b-9d57-1f76b8eb5288",
+      "canonical_name": "10 ngày kể từ ngày người có thẩm quyền phê duyệt kế hoạch",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6ca1109f-c45f-54f0-955b-c144913cb297",
+      "canonical_name": "20 ngày kể từ ngày đơn vị đầu mối thẩm định nhận đủ hồ sơ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "e8854dd2-8cbb-580f-8677-7deb13798d80",
+      "canonical_name": "trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, đơn vị đầu mối t",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3a2f6d1f-d392-5188-846d-164dd7c31b13",
+      "canonical_name": "được phép tự tổ chức thẩm định, phê duyệt điều chỉnh",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "8c6a00c7-55cc-5233-b0b9-7b886b6ec175",
+      "node_label": "Điều 56",
+      "chunk_id": "ea3ef426-911e-50f6-b490-d7ecafadfb19",
+      "evidence_start": 79906,
+      "evidence_end": 79946,
+      "evidence_text": "theo quy định tại điểm b khoản 2 Điều 53",
+      "evidence_sha256": "447f40663fa1c693b0727af6820cd0fdb1b2eac9da0502f5660bdbdd6bfd55bb"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "6146008d-c19a-567c-9375-b64322c44944",
+      "node_label": "Điều 57",
+      "chunk_id": "2944b974-5ff3-5874-9b95-bd1de0587b94",
+      "evidence_start": 82194,
+      "evidence_end": 82246,
+      "evidence_text": "được phép tự tổ chức thẩm định, phê duyệt điều chỉnh",
+      "evidence_sha256": "52546b72a23b9d9216ed7e235ed6e6fd130acd840723e5d55492002e9d46c3f4"
+    },
+    {
+      "vbpl_id": "137805",
+      "so_ky_hieu": "73/2019/NĐ-CP",
+      "node_id": "85fd8a7d-97bc-5038-8ea9-c9ada37e8d7b",
+      "node_label": "Điều 58",
+      "chunk_id": "85fd8a7d-97bc-5038-8ea9-c9ada37e8d7b",
+      "evidence_start": 82722,
+      "evidence_end": 82942,
+      "evidence_text": "Điều 58. Tổ chức kiểm thử, vận hành thử\n1. Dịch vụ theo yêu cầu riêng phải được kiểm thử hoặc vận hành thử trước khi chính thức đưa vào sử dụng nhằm bảo đảm đáp ứng các yêu cầu của kế hoạch thuê.\n2. Trường hợp thực hiện ",
+      "evidence_sha256": "bd133e040be02b68afb433ec1f2d8d22fd6754b0a7cb86b1bb29e0840ccf8ffc"
+    }
+  ],
+  "source_topic_name": "kế hoạch thuê · 10 ngày kể từ ngày người có thẩm quyền phê duyệt kế hoạch",
+  "topic_keywords": [
+    "Thẩm định, phê duyệt kế hoạch thuê",
+    "kế hoạch thuê · 10 ngày kể từ ngày người có thẩm quyền phê duyệt kế hoạch",
+    "10 ngày kể từ ngày người có thẩm quyền phê duyệt kế hoạch",
+    "20 ngày kể từ ngày đơn vị đầu mối thẩm định nhận đủ hồ sơ",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, đơn vị đầu mối t",
+    "được phép tự tổ chức thẩm định, phê duyệt điều chỉnh"
+  ]
+}

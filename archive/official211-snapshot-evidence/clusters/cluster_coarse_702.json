@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_702",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Sửa đổi quy định về và hướng dẫn thi hành một số điều của luật trọng tài thương mại",
+  "naming_reason": "Chủ đề rút từ tên văn bản nguồn 124/2018/NĐ-CP; thành viên gồm Điều 3 trong cụm.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "e5b353a8-0e96-55b9-af54-38751db35f50",
+      "vbpl_id": "131266",
+      "so_ky_hieu": "124/2018/NĐ-CP",
+      "label": "Điều 3",
+      "span_start_char": 1785,
+      "span_end_char": 2658
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "131266",
+      "so_ky_hieu": "124/2018/NĐ-CP",
+      "node_id": "e5b353a8-0e96-55b9-af54-38751db35f50",
+      "node_label": "Điều 3",
+      "chunk_id": "e5b353a8-0e96-55b9-af54-38751db35f50",
+      "evidence_start": 1785,
+      "evidence_end": 2005,
+      "evidence_text": "Điều 3. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành kể từ ngày ký ban hành./.\nNơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ",
+      "evidence_sha256": "9ac18244c4697902599b8fb2fab5515e6716ffe8f7c8c496706f354ef56600d8"
+    }
+  ],
+  "source_topic_name": "Nghị định số 124/2018/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 63/2011/NĐ-CP ngày 28 tháng 7 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật trọng tài thương mại — Nội dung cùng văn bản · Điều 3",
+  "topic_keywords": [
+    "Sửa đổi quy định về và hướng dẫn thi hành một số điều của luật trọng tài thương mại",
+    "Nghị định số 124/2018/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 63/2011/NĐ-CP ngày 28 tháng 7 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật trọng tài thương mại — Nội dung cùng văn bản · Điều 3"
+  ]
+}

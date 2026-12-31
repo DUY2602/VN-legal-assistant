@@ -1,0 +1,95 @@
+{
+  "id": "107727",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "107727",
+    "Số ký hiệu": "19-TC/HCSN",
+    "Tên văn bản": "Thông tư số 19-TC/HCSN hướng dẫn quản lý và sử dụng kinh phí đào tạo thuộc chương trình quốc gia về công nghệ thông tin",
+    "Loại văn bản": "Thông tư",
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Ngày ban hành": "1997-04-13",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/107727",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/107727",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/107727/20261210T163856+0700/107727.html",
+      "format": "html",
+      "size_bytes": 166776,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1b42dbf5b51600e5b38b8ee88d91619759b574bbb74c6678aeec719363c56bf5"
+    },
+    {
+      "path": "../VN-legal-raw-archive/107727/20261210T163856+0700/107727_api.html",
+      "format": "html",
+      "size_bytes": 63693,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "sha256": "b5ba67b9cf8da085dcbdba16388add525c3d8bd1887ebd8126152689d6e073b3"
+    }
+  ],
+  "crawled_at": "2026-12-10T16:40:00+07:00",
+  "extracted_at": "2026-12-10T16:40:00+07:00",
+  "reviewed_at": "2026-12-10T16:40:00+07:00",
+  "extraction_method": "vbpl_gateway_api_html",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "ef43648cf5dfac168bfde85700ec356fb257f2cf0a03b84b3cca8b1fc4be37cf",
+  "normalized_sha256": "1a6fdc5aeb0ab4ed4d183c5bb0e2c909652241157e5626e9c3bdd7e6a34fe161",
+  "extracted_char_count": 11639,
+  "normalized_char_count": 11349,
+  "hash_match": true,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 16,
+    "num_points": 0,
+    "num_appendices": 0,
+    "num_roman_sections": 9,
+    "num_numbered_sections": 50,
+    "has_signature_block": false,
+    "has_clear_ending": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false,
+    "alt_identity_evidence": {
+      "verified": false,
+      "is_joint_document": false,
+      "joint_doc_variant": null,
+      "multi_agency_header_found": false,
+      "title_ok": true,
+      "matched_title": "hướng dẫn quản lý và sử dụng kinh phí đào tạo thuộc chương trình quốc gia về công nghệ thông tin",
+      "authority_ok": true,
+      "matched_authorities": [
+        "Bộ Tài chính"
+      ],
+      "missing_authorities": [],
+      "date_ok": false,
+      "expected_date": "13/04/1997",
+      "matched_date": null
+    }
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "quarantined",
+  "in_batch_index": false,
+  "failure_reason": "doc_number_mismatch: '19-TC/HCSN' not found in extracted text (alt_id missing: date)",
+  "issues": [
+    "doc_number_mismatch: '19-TC/HCSN' not found in extracted text (alt_id missing: date)"
+  ]
+}

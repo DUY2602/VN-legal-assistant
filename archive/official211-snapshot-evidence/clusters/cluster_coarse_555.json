@@ -1,0 +1,73 @@
+{
+  "cluster_id": "cluster_coarse_555",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Áp dụng pháp luật về cạnh tranh",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Áp dụng pháp luật về cạnh tranh; thuộc văn bản về Cạnh tranh số 23/2018/qh14 (23/2018/QH14).",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "5c55d74e-d48b-5421-af5a-04ea04d1d2cd",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 1",
+      "span_start_char": 234,
+      "span_end_char": 542
+    },
+    {
+      "node_id": "8c7a0caf-8c71-5f92-aaa4-10efd2608441",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 4",
+      "span_start_char": 2762,
+      "span_end_char": 3265
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "36da094c-ee1e-5c29-b425-7ad7e0c37579",
+      "canonical_name": "bị cấm và thông báo tập trung kinh tế phải áp dụng quy định của Luật này",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "b7af6b9c-8246-5092-a565-39d92caba1f6",
+      "canonical_name": "hành vi cạnh tranh không lành mạnh và việc xử lý hành vi cạnh tranh không lành",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "8c7a0caf-8c71-5f92-aaa4-10efd2608441",
+      "node_label": "Điều 4",
+      "chunk_id": "f9e8f8d9-cf37-5444-94f5-87406e9007de",
+      "evidence_start": 2946,
+      "evidence_end": 3018,
+      "evidence_text": "bị cấm và thông báo tập trung kinh tế phải áp dụng quy định của Luật này",
+      "evidence_sha256": "dc0d3250a5da8f1364e7a975771acbfceb3bc3c1ebbf006388d60420f601c9be"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "5c55d74e-d48b-5421-af5a-04ea04d1d2cd",
+      "node_label": "Điều 1",
+      "chunk_id": "5c55d74e-d48b-5421-af5a-04ea04d1d2cd",
+      "evidence_start": 234,
+      "evidence_end": 454,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định về hành vi hạn chế cạnh tranh, tập trung kinh tế gây tác động hoặc có khả năng gây tác động hạn chế cạnh tranh đến thị trường Việt Nam; hành vi cạnh tranh không lành mạnh; tố ",
+      "evidence_sha256": "2b30453b826d9ab6c07bf47b175ec042a96ab3a7c591a75fbfe5e37fd59517f8"
+    }
+  ],
+  "source_topic_name": "Luật Cạnh tranh số 23/2018/QH14 — Chương I · bị cấm và thông báo tập trung kinh tế phải áp dụng quy định của Luật này",
+  "topic_keywords": [
+    "Áp dụng pháp luật về cạnh tranh",
+    "Luật Cạnh tranh số 23/2018/QH14 — Chương I · bị cấm và thông báo tập trung kinh tế phải áp dụng quy định của Luật này",
+    "bị cấm và thông báo tập trung kinh tế phải áp dụng quy định của Luật này",
+    "hành vi cạnh tranh không lành mạnh và việc xử lý hành vi cạnh tranh không lành"
+  ]
+}

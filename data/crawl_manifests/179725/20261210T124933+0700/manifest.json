@@ -1,0 +1,58 @@
+{
+  "id": "179725",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "179725",
+    "Số ký hiệu": "42/2025/TT-BCT",
+    "Tên văn bản": "Thông tư số 42/2025/TT-BCT Ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung",
+    "Loại văn bản": "Thông tư",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/179725",
+  "raw_files": [
+    {
+      "path": "data/raw_archive/179725/20261210T124933+0700/179725.html",
+      "format": "html",
+      "size_bytes": 93878,
+      "page_count": null,
+      "sha256": "cedd9f043b1ecf963bfd2a0d297b8f41e5d3298b3d1c3295888fe46345439ec6"
+    }
+  ],
+  "crawled_at": "2026-12-10T12:49:37+07:00",
+  "extracted_at": "2026-12-10T12:49:37+07:00",
+  "reviewed_at": "2026-12-10T12:49:37+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "bs4-4.x+python3",
+  "norm_version": "v1.0",
+  "extracted_sha256": "0031ff73a2a24b941c867ff3dfa264dce505b5fb10f0c67a7e37faf9f50aa214",
+  "normalized_sha256": "15b9a2930808bad664e396dd6ef2330514edad6d1a6d3d69dd6f76c04a345e9c",
+  "extracted_char_count": 2136,
+  "normalized_char_count": 2108,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 2,
+    "first_article": "2",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "miss:1"
+    ],
+    "num_clauses": 2,
+    "num_points": 3,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_pilot_index": true,
+  "failure_reason": null,
+  "issues": []
+}

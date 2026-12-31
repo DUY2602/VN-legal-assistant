@@ -1,0 +1,67 @@
+{
+  "id": "106559",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "106559",
+    "Số ký hiệu": "19/VBHN-BCT",
+    "Tên văn bản": "Văn bản hợp nhất số 19/VBHN-BCT Quy định chi tiết luật thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Ngày ban hành": "2014-05-10 00:00:00",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/106559",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/106559/20261210T135405+0700/106559.html",
+      "format": "html",
+      "size_bytes": 87107,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "959447d25a8ca47e0f2c6790e6ee84ac5328eb486d7d29d9d2a0eadfebd9c534"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:55:35+07:00",
+  "extracted_at": null,
+  "reviewed_at": null,
+  "extraction_method": "vbpl_html_body",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": null,
+  "normalized_sha256": null,
+  "extracted_char_count": 0,
+  "normalized_char_count": 0,
+  "hash_match": false,
+  "structure_ok": false,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 0,
+    "first_article": null,
+    "last_article": null,
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 0,
+    "num_points": 0,
+    "num_appendices": 0,
+    "has_signature_block": false,
+    "trailing_text_after_signature": false,
+    "doc_number_found": false,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "not_applicable",
+  "diff_summary": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "scope_status": "in_scope",
+  "crawl_status": "ocr_pending",
+  "review_status": "ocr_unverified",
+  "in_batch_index": false,
+  "failure_reason": "Attached PDF/DOC has no extractable text layer (scanned PDF or binary attachment needs OCR)",
+  "issues": [
+    "scanned_pdf_or_attachment_needs_ocr"
+  ]
+}

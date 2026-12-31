@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_358",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Rút lại tuyên bố hứa thưởng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Rút lại tuyên bố hứa thưởng; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "a171f8e6-ab00-5b81-aaf1-0820a21bcb91",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 570",
+      "span_start_char": 300147,
+      "span_end_char": 300410
+    },
+    {
+      "node_id": "6ce062df-abc4-5b21-be62-bcfc5283743a",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 571",
+      "span_start_char": 300410,
+      "span_end_char": 300685
+    },
+    {
+      "node_id": "1622f7b8-e4ae-5e69-88d1-b00b42f037e5",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 572",
+      "span_start_char": 300685,
+      "span_end_char": 301343
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "a171f8e6-ab00-5b81-aaf1-0820a21bcb91",
+      "node_label": "Điều 570",
+      "chunk_id": "a171f8e6-ab00-5b81-aaf1-0820a21bcb91",
+      "evidence_start": 300147,
+      "evidence_end": 300367,
+      "evidence_text": "Điều 570. Hứa thưởng\n1. Người đã công khai hứa thưởng phải trả thưởng cho người đã thực hiện công việc theo yêu cầu của người hứa thưởng.\n2. Công việc được hứa thưởng phải cụ thể, có thể thực hiện được, không vi phạm điề",
+      "evidence_sha256": "a5987fb338b1aef6a366c9df11656067ac1b92f6917d664677c9aca2d3ce078c"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "6ce062df-abc4-5b21-be62-bcfc5283743a",
+      "node_label": "Điều 571",
+      "chunk_id": "6ce062df-abc4-5b21-be62-bcfc5283743a",
+      "evidence_start": 300410,
+      "evidence_end": 300630,
+      "evidence_text": "Điều 571. Rút lại tuyên bố hứa thưởng\nKhi chưa đến hạn bắt đầu thực hiện công việc thì người hứa thưởng có quyền rút lại tuyên bố hứa thưởng của mình. Việc rút lại tuyên bố hứa thưởng phải được thực hiện theo cách thức v",
+      "evidence_sha256": "c7aba2f1274d169315f1217aeb40d7f42b90ce3a876f10857ed163fdff356b3e"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "1622f7b8-e4ae-5e69-88d1-b00b42f037e5",
+      "node_label": "Điều 572",
+      "chunk_id": "1622f7b8-e4ae-5e69-88d1-b00b42f037e5",
+      "evidence_start": 300685,
+      "evidence_end": 300905,
+      "evidence_text": "Điều 572. Trả thưởng\n1. Trường hợp một công việc được hứa thưởng do một người thực hiện thì khi công việc hoàn thành, người thực hiện công việc đó được nhận thưởng.\n2. Khi một công việc được hứa thưởng do nhiều người cùn",
+      "evidence_sha256": "a672b2805509f98c37ff922280bbe315c7a9c4a17925210166a8ff98607ec21a"
+    }
+  ],
+  "source_topic_name": "hứa thưởng · Điều 570",
+  "topic_keywords": [
+    "Rút lại tuyên bố hứa thưởng",
+    "hứa thưởng · Điều 570"
+  ]
+}

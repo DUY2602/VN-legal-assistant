@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_593",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Doanh nghiệp và phần mềm",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: Doanh nghiệp; phần mềm. Văn bản nguồn: 142/2010/TTLT-BTC-BTTTT.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "c061057d-f31b-5e48-89f5-2b677858d59d",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 3",
+      "span_start_char": 3673,
+      "span_end_char": 11404
+    },
+    {
+      "node_id": "31460bf0-ef53-51c5-b930-4436c6960353",
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "label": "Điều 4",
+      "span_start_char": 11404,
+      "span_end_char": 21151
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 29
+    },
+    {
+      "entity_id": "e961b059-2ece-50bb-952d-36e4c751581e",
+      "canonical_name": "phần mềm",
+      "entity_type": "object",
+      "count_in_cluster": 18
+    },
+    {
+      "entity_id": "93fd6f2b-1e18-5aa0-8209-4e20f557225f",
+      "canonical_name": "Bộ Tài chính",
+      "entity_type": "authority",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "8522c6d4-aaf8-57ef-9041-6d846c576cda",
+      "canonical_name": "Thông tin điện tử",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "node_id": "31460bf0-ef53-51c5-b930-4436c6960353",
+      "node_label": "Điều 4",
+      "chunk_id": "e194c530-3e8b-5c32-98c9-c098c400775d",
+      "evidence_start": 16063,
+      "evidence_end": 16107,
+      "evidence_text": "theo quy định tại Thông tư số 97/2010/TT-BTC",
+      "evidence_sha256": "b311c44dc23680754a8a7bd86d3d844d3acd2129818481c2406ca54faaebc2a8"
+    },
+    {
+      "vbpl_id": "25768",
+      "so_ky_hieu": "142/2010/TTLT-BTC-BTTTT",
+      "node_id": "c061057d-f31b-5e48-89f5-2b677858d59d",
+      "node_label": "Điều 3",
+      "chunk_id": "b4f75f41-6da4-509c-8f91-70889992dee4",
+      "evidence_start": 4692,
+      "evidence_end": 4720,
+      "evidence_text": "Bộ Thông tin và Truyền thông",
+      "evidence_sha256": "65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "Doanh nghiệp · phần mềm",
+  "topic_keywords": [
+    "Doanh nghiệp và phần mềm",
+    "Doanh nghiệp · phần mềm",
+    "Doanh nghiệp",
+    "phần mềm",
+    "Bộ Tài chính",
+    "Bộ Thông tin và Truyền thông",
+    "Thông tin điện tử",
+    "dữ liệu"
+  ]
+}

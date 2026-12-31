@@ -1,0 +1,141 @@
+{
+  "cluster_id": "cluster_coarse_078",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bồi thường thiệt hại do cây cối gây ra",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bồi thường thiệt hại do cây cối gây ra; văn bản nguồn: 91/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 11,
+  "member_articles": [
+    {
+      "node_id": "766c70aa-9a3d-5b47-8fd2-1a5ca0d4400c",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 587",
+      "span_start_char": 310708,
+      "span_end_char": 311076
+    },
+    {
+      "node_id": "bb5d0ef6-e698-52bf-bd16-8c46f20ca8ec",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 588",
+      "span_start_char": 311076,
+      "span_end_char": 311295
+    },
+    {
+      "node_id": "b4fcd568-a241-592b-8c0b-b97ed6ff0787",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 589",
+      "span_start_char": 311320,
+      "span_end_char": 311630
+    },
+    {
+      "node_id": "9c1945cc-40da-563f-909b-c0cdf4d3dfeb",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 594",
+      "span_start_char": 315556,
+      "span_end_char": 315846
+    },
+    {
+      "node_id": "70186e03-2f08-5540-b85c-a56263896425",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 597",
+      "span_start_char": 316682,
+      "span_end_char": 317009
+    },
+    {
+      "node_id": "16d4c305-1e34-59a8-81ff-4ba47710bb70",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 598",
+      "span_start_char": 317009,
+      "span_end_char": 317238
+    },
+    {
+      "node_id": "91c351a6-2bf5-544c-a710-90332d2c8529",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 600",
+      "span_start_char": 318026,
+      "span_end_char": 318365
+    },
+    {
+      "node_id": "5b9f62ef-715f-51d8-914d-f2978739f744",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 602",
+      "span_start_char": 319720,
+      "span_end_char": 319916
+    },
+    {
+      "node_id": "7212beff-c020-5dc9-a292-c59bf42793f2",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 604",
+      "span_start_char": 320857,
+      "span_end_char": 321004
+    },
+    {
+      "node_id": "e6d1bc79-9b75-5cf9-bb78-d81a350d2cec",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 605",
+      "span_start_char": 321004,
+      "span_end_char": 321389
+    },
+    {
+      "node_id": "0b297f72-8618-5c5f-b3db-8d211a6ed8bc",
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "label": "Điều 608",
+      "span_start_char": 322896,
+      "span_end_char": 323127
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "766c70aa-9a3d-5b47-8fd2-1a5ca0d4400c",
+      "node_label": "Điều 587",
+      "chunk_id": "766c70aa-9a3d-5b47-8fd2-1a5ca0d4400c",
+      "evidence_start": 310708,
+      "evidence_end": 310928,
+      "evidence_text": "Điều 587. Bồi thường thiệt hại do nhiều người cùng gây ra\nTrường hợp nhiều người cùng gây thiệt hại thì những người đó phải liên đới bồi thường cho người bị thiệt hại. Trách nhiệm bồi thường của từng người cùng gây thiệt",
+      "evidence_sha256": "1142e747721a738b233811a6fa99475d84f00771dc1e30751eef33b937aaf456"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "bb5d0ef6-e698-52bf-bd16-8c46f20ca8ec",
+      "node_label": "Điều 588",
+      "chunk_id": "bb5d0ef6-e698-52bf-bd16-8c46f20ca8ec",
+      "evidence_start": 311076,
+      "evidence_end": 311296,
+      "evidence_text": "Điều 588. Thời hiệu khởi kiện yêu cầu bồi thường thiệt hại\nThời hiệu khởi kiện yêu cầu bồi thường thiệt hại là 03 năm, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm.\nM",
+      "evidence_sha256": "1f5eb08ef7ecb9fecc82a5a1d2b435776d67eb13d5b958a9865b8e720197116e"
+    },
+    {
+      "vbpl_id": "95942",
+      "so_ky_hieu": "91/2015/QH13",
+      "node_id": "b4fcd568-a241-592b-8c0b-b97ed6ff0787",
+      "node_label": "Điều 589",
+      "chunk_id": "b4fcd568-a241-592b-8c0b-b97ed6ff0787",
+      "evidence_start": 311320,
+      "evidence_end": 311540,
+      "evidence_text": "Điều 589. Thiệt hại do tài sản bị xâm phạm\nThiệt hại do tài sản bị xâm phạm bao gồm:\n1. Tài sản bị mất, bị huỷ hoại hoặc bị hư hỏng;\n2. Lợi ích gắn liền với việc sử dụng, khai thác tài sản bị mất, bị giảm sút;\n3. Chi phí",
+      "evidence_sha256": "6a285bdccbe336db2b23b99c2afbb40513feed05fbac1a7165a99c6b14f0c3c2"
+    }
+  ],
+  "source_topic_name": "thiệt hại · Điều 587",
+  "topic_keywords": [
+    "Bồi thường thiệt hại do cây cối gây ra",
+    "thiệt hại · Điều 587"
+  ]
+}

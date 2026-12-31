@@ -1,0 +1,81 @@
+{
+  "id": "64612",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "64612",
+    "Số ký hiệu": "16/VBHN-BKHCN",
+    "Tên văn bản": "Văn bản hợp nhất số 16/VBHN-BKHCN Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Chuyển giao công nghệ",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Ngày ban hành": "2015-03-10 00:00:00",
+    "Tình trạng hiệu lực": "Chưa xác định"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/64612",
+  "fallback_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/64612/tvVanBanGoc_16.VBHN.BKHCN.pdf/download",
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/64612/20261210T135405+0700/64612.html",
+      "format": "html",
+      "size_bytes": 86366,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "800e4ff448146312515143eba81fc590b220135c07807824b48fd821fd56f0d8"
+    },
+    {
+      "path": "../VN-legal-raw-archive/64612/20261210T135405+0700/tvVanBanGoc_16.VBHN.BKHCN.pdf",
+      "format": "pdf",
+      "size_bytes": 752329,
+      "page_count": 41,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "2af20c3e26cce0b10c903a457e20b1f2fc54b1df6f4934de3afc9e450ff7642b"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:55:29+07:00",
+  "extracted_at": "2026-12-10T13:55:29+07:00",
+  "reviewed_at": "2026-12-10T13:55:29+07:00",
+  "extraction_method": "vbpl_attached_pdf_pymupdf",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "8378249723374665d3ac7b89f08bd46d912cb6f8f9fe81816a8ebf50446b1168",
+  "normalized_sha256": "ca2e85eefb7f4b56476966940cea49a0b8926ced8402d2b691cd4bc196b49fab",
+  "extracted_char_count": 80507,
+  "normalized_char_count": 78099,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 44,
+    "first_article": "1",
+    "last_article": "3",
+    "missing_or_duplicate_articles": [
+      "dup:12",
+      "dup:2",
+      "dup:3",
+      "dup:1",
+      "dup:2",
+      "dup:3"
+    ],
+    "num_clauses": 250,
+    "num_points": 76,
+    "num_appendices": 14,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true,
+    "alt_identity_verified": false
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

@@ -1,0 +1,232 @@
+{
+  "cluster_id": "cluster_coarse_051",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phát biểu của kiểm sát viên tại phiên tòa phúc thẩm",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Phát biểu của Kiểm sát viên tại phiên tòa phúc thẩm; văn bản nguồn: 92/2015/QH13.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 17,
+  "member_articles": [
+    {
+      "node_id": "ce30dddb-0adc-52dc-8b67-a4c686838da0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 293",
+      "span_start_char": 280117,
+      "span_end_char": 280340
+    },
+    {
+      "node_id": "16f35274-8b9e-528f-a1fb-615ecb6903b0",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 294",
+      "span_start_char": 280340,
+      "span_end_char": 280810
+    },
+    {
+      "node_id": "ae7891cc-d2f8-5ad3-a73d-0ea403fc9973",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 295",
+      "span_start_char": 280810,
+      "span_end_char": 281021
+    },
+    {
+      "node_id": "cdb605e4-5b78-5217-a85f-bfb49fd5c0b4",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 297",
+      "span_start_char": 282698,
+      "span_end_char": 282947
+    },
+    {
+      "node_id": "560aba97-68e9-5792-8fe3-170cbe0a1668",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 298",
+      "span_start_char": 282947,
+      "span_end_char": 283816
+    },
+    {
+      "node_id": "ea9ae603-8a91-5123-8649-5d4e7b598a00",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 299",
+      "span_start_char": 283816,
+      "span_end_char": 284723
+    },
+    {
+      "node_id": "1045e1a5-e101-536f-8315-47f93ff39d9b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 300",
+      "span_start_char": 284723,
+      "span_end_char": 285246
+    },
+    {
+      "node_id": "a553eb41-3bc8-5ac0-862c-67051eeee85b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 301",
+      "span_start_char": 285287,
+      "span_end_char": 285474
+    },
+    {
+      "node_id": "a7650ac1-3400-5b6a-b5f0-373c8cb1d01e",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 303",
+      "span_start_char": 287046,
+      "span_end_char": 287456
+    },
+    {
+      "node_id": "7cea39f1-d05c-5dc6-9ee0-d53bb313a75b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 304",
+      "span_start_char": 287456,
+      "span_end_char": 287590
+    },
+    {
+      "node_id": "21367f19-9b8e-54a0-be74-28b408d17757",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 306",
+      "span_start_char": 288912,
+      "span_end_char": 289275
+    },
+    {
+      "node_id": "978edadb-aad9-5e0a-93f7-5462a3394092",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 307",
+      "span_start_char": 289275,
+      "span_end_char": 289458
+    },
+    {
+      "node_id": "aa885a13-d182-57de-bde2-1c99497dd85b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 309",
+      "span_start_char": 290279,
+      "span_end_char": 290714
+    },
+    {
+      "node_id": "21d7c6c9-fdb0-5a62-8f72-98137570c103",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 310",
+      "span_start_char": 290714,
+      "span_end_char": 291438
+    },
+    {
+      "node_id": "443322fe-d319-592e-b4ce-1dd78248d87d",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 311",
+      "span_start_char": 291438,
+      "span_end_char": 291732
+    },
+    {
+      "node_id": "dfdd818c-dc17-5559-978a-76efb4cb99a6",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 312",
+      "span_start_char": 291732,
+      "span_end_char": 292144
+    },
+    {
+      "node_id": "43938b50-279d-5ed7-8a5d-b75b028bd64b",
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "label": "Điều 314",
+      "span_start_char": 294223,
+      "span_end_char": 295666
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "3114630b-1099-5f2e-82dd-a57b13149818",
+      "canonical_name": "Trong trường hợp này, các đương sự vẫn phải chịu án phí sơ thẩm theo quyết định của Tòa án c",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "adc6046b-817b-5168-82b0-873ad1be165f",
+      "canonical_name": "có quyền khởi kiện lại vụ án theo thủ tục do Bộ luật này quy định",
+      "entity_type": "right",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "686c7a4c-21ce-5917-b7df-be25e61f59f1",
+      "canonical_name": "trừ trường hợp vụ án có người khác kháng cáo, Viện kiểm sát kháng nghị",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "6c349eef-f8ac-5a84-93d1-b7914e8c12cf",
+      "canonical_name": "trừ trường hợp cần phải nghe ý kiến của họ trước khi ra quyết định",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "dd441f5c-4219-5d0e-ad56-b732e2f24336",
+      "canonical_name": "trừ trường hợp Viện kiểm sát có kháng nghị",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "f6a11fec-62b7-57b9-b349-5d270d430680",
+      "canonical_name": "Trong thời hạn 01 tháng, kể từ ngày thụ lý vụ án có quyết định",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "dfdd818c-dc17-5559-978a-76efb4cb99a6",
+      "node_label": "Điều 312",
+      "chunk_id": "b69152d5-3a3f-54cf-a447-655494b78b84",
+      "evidence_start": 291896,
+      "evidence_end": 291930,
+      "evidence_text": "Theo quy định tại khoản 2 Điều 289",
+      "evidence_sha256": "db4b9d52c150586957864ab60e41227a43d25118761bdd6e41ffb733a8af0c06"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "43938b50-279d-5ed7-8a5d-b75b028bd64b",
+      "node_label": "Điều 314",
+      "chunk_id": "7bba0110-1662-5554-8f1b-38fcafe5f0c1",
+      "evidence_start": 294482,
+      "evidence_end": 294548,
+      "evidence_text": "trừ trường hợp cần phải nghe ý kiến của họ trước khi ra quyết định",
+      "evidence_sha256": "461715b8571f03615aadfea0198a4cdedc2dea9670bf1d28406b4e48dfa85c8e"
+    },
+    {
+      "vbpl_id": "96115",
+      "so_ky_hieu": "92/2015/QH13",
+      "node_id": "ea9ae603-8a91-5123-8649-5d4e7b598a00",
+      "node_label": "Điều 299",
+      "chunk_id": "9f2ad61f-bf60-57b8-a6d1-bf90f2ca51d3",
+      "evidence_start": 284349,
+      "evidence_end": 284441,
+      "evidence_text": "Trong trường hợp này, các đương sự vẫn phải chịu án phí sơ thẩm theo quyết định của Tòa án c",
+      "evidence_sha256": "cd609d789bf33fa9f406f5c9d289d159893daf0b47e409d4ca744548ea7de7ad"
+    }
+  ],
+  "source_topic_name": "phúc thẩm · trừ trường hợp Viện kiểm sát có kháng nghị",
+  "topic_keywords": [
+    "Phát biểu của kiểm sát viên tại phiên tòa phúc thẩm",
+    "phúc thẩm · trừ trường hợp Viện kiểm sát có kháng nghị",
+    "Trong trường hợp này, các đương sự vẫn phải chịu án phí sơ thẩm theo quyết định của Tòa án c",
+    "có quyền khởi kiện lại vụ án theo thủ tục do Bộ luật này quy định",
+    "trừ trường hợp vụ án có người khác kháng cáo, Viện kiểm sát kháng nghị",
+    "trừ trường hợp cần phải nghe ý kiến của họ trước khi ra quyết định",
+    "trừ trường hợp Viện kiểm sát có kháng nghị",
+    "Trong thời hạn 01 tháng, kể từ ngày thụ lý vụ án có quyết định"
+  ]
+}

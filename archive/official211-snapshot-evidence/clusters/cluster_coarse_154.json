@@ -1,0 +1,153 @@
+{
+  "cluster_id": "cluster_coarse_154",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Phân cấp chi ngân sách cho chương trình ứng dụng CNTT nhà nước",
+  "naming_reason": "Chủ đề cơ quan nhà; tiêu đề thành viên: Phân cấp nhiệm vụ chi ngân sách thực hiện Chương trình quốc gia về ứng dụng công nghệ thông tin trong cơ quan nhà nước; văn bản nguồn 343/2026/NĐ-CP; 19/2012/TTLT-BTC-BKHĐT-BTTTT. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "e4a0b09b-a2a0-5bc5-86dc-cba8f0dc5c52",
+      "vbpl_id": "3c4a2a40-b7f5-11f1-8bbd-ffebb4494ee6",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "label": "Phần mở đầu",
+      "span_start_char": 1749,
+      "span_end_char": 58300
+    },
+    {
+      "node_id": "eb7c6c1d-3ce7-530c-9449-6a7a6948acd1",
+      "vbpl_id": "168852",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKHĐT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 4554,
+      "span_end_char": 6369
+    },
+    {
+      "node_id": "ceb38611-bed2-5980-92f3-7483dee196c8",
+      "vbpl_id": "27487",
+      "so_ky_hieu": "19/2012/TTLT-BTC-BKH&ĐT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 4556,
+      "span_end_char": 6372
+    },
+    {
+      "node_id": "f3eebd67-ca76-5fdd-8382-f91bb06f52d6",
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "label": "Điều 5",
+      "span_start_char": 3991,
+      "span_end_char": 5890
+    },
+    {
+      "node_id": "63fcc91c-da76-5b82-8375-b6460404757c",
+      "vbpl_id": "14476",
+      "so_ky_hieu": "64/2007/NĐ-CP",
+      "label": "Điều 27",
+      "span_start_char": 23060,
+      "span_end_char": 24396
+    },
+    {
+      "node_id": "96da7ece-31df-5957-a9fd-2b790f7b3f7a",
+      "vbpl_id": "9181",
+      "so_ky_hieu": "37/TC-HCSN",
+      "label": "Mục II",
+      "span_start_char": 1706,
+      "span_end_char": 5742
+    },
+    {
+      "node_id": "cc05115f-0c6d-5642-9032-6f8ae3f88451",
+      "vbpl_id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "label": "Mục II",
+      "span_start_char": 1566,
+      "span_end_char": 5602
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "93fd6f2b-1e18-5aa0-8209-4e20f557225f",
+      "canonical_name": "Bộ Tài chính",
+      "entity_type": "authority",
+      "count_in_cluster": 27
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 12
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 7
+    },
+    {
+      "entity_id": "5435cc79-64e4-590b-a966-0a44a56e3d7f",
+      "canonical_name": "Thủ tướng Chính phủ",
+      "entity_type": "authority",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "1cff9e1b-4766-525b-9ab6-ef7400aba88b",
+      "canonical_name": "Bộ Thông tin và Truyền thông",
+      "entity_type": "authority",
+      "count_in_cluster": 3
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "9181",
+      "so_ky_hieu": "37/TC-HCSN",
+      "node_id": "96da7ece-31df-5957-a9fd-2b790f7b3f7a",
+      "node_label": "Mục II",
+      "chunk_id": "e6da7c45-40a1-58de-9868-03986717100a",
+      "evidence_start": 1369,
+      "evidence_end": 1381,
+      "evidence_text": "Bộ Tài chính",
+      "evidence_sha256": "d0299f4abf782fff20f86a272a8a40ec50462fa746a2d18429819b1bc74e79e1"
+    },
+    {
+      "vbpl_id": "110180",
+      "so_ky_hieu": "37-TC/HCSN",
+      "node_id": "cc05115f-0c6d-5642-9032-6f8ae3f88451",
+      "node_label": "Mục II",
+      "chunk_id": "338e65aa-fa8f-5e64-a461-7f8ae384dc33",
+      "evidence_start": 1229,
+      "evidence_end": 1241,
+      "evidence_text": "Bộ Tài chính",
+      "evidence_sha256": "d0299f4abf782fff20f86a272a8a40ec50462fa746a2d18429819b1bc74e79e1"
+    },
+    {
+      "vbpl_id": "110240",
+      "so_ky_hieu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+      "node_id": "f3eebd67-ca76-5fdd-8382-f91bb06f52d6",
+      "node_label": "Điều 5",
+      "chunk_id": "4f7c0b76-ee50-57d9-8e1c-de2e1b138b84",
+      "evidence_start": 5025,
+      "evidence_end": 5053,
+      "evidence_text": "Bộ Thông tin và Truyền thông",
+      "evidence_sha256": "65e8e757cbc34257eaafd113e0484a40fe2beb6ca61f90cb91380becfd89b534"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ quan nhà · Bộ Tài chính",
+  "topic_keywords": [
+    "Phân cấp chi ngân sách cho chương trình ứng dụng CNTT nhà nước",
+    "cơ quan nhà · Bộ Tài chính",
+    "Bộ Tài chính",
+    "dữ liệu",
+    "Quốc hội",
+    "Thủ tướng Chính phủ",
+    "Doanh nghiệp",
+    "Bộ Thông tin và Truyền thông"
+  ]
+}

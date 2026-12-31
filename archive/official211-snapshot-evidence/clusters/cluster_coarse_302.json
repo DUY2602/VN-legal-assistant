@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_302",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình",
+  "naming_reason": "Rút từ tên văn bản nguồn: Việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình (13/2020/TT-BTTTT).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "2c95e228-4c72-520f-b1cb-0e392f6d970a",
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "label": "Điều 1",
+      "span_start_char": 983,
+      "span_end_char": 1150
+    },
+    {
+      "node_id": "27fa051d-18e9-50fd-899f-b3335a1f8068",
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "label": "Điều 2",
+      "span_start_char": 1150,
+      "span_end_char": 1386
+    },
+    {
+      "node_id": "f7a17bbe-05af-5ecc-afa6-0aa3a11a50a4",
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "label": "Điều 6",
+      "span_start_char": 10003,
+      "span_end_char": 10278
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "node_id": "2c95e228-4c72-520f-b1cb-0e392f6d970a",
+      "node_label": "Điều 1",
+      "chunk_id": "2c95e228-4c72-520f-b1cb-0e392f6d970a",
+      "evidence_start": 983,
+      "evidence_end": 1203,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình để được hưởng ưu đãi thuế thu nhập doanh nghiệp.\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng đối vớ",
+      "evidence_sha256": "003a5940450e8ac84c6d7f50b19bc3626fb5d2d0ad0d72be689f7020e09cd277"
+    },
+    {
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "node_id": "27fa051d-18e9-50fd-899f-b3335a1f8068",
+      "node_label": "Điều 2",
+      "chunk_id": "27fa051d-18e9-50fd-899f-b3335a1f8068",
+      "evidence_start": 1150,
+      "evidence_end": 1370,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với các cơ quan quản lý, các tổ chức và doanh nghiệp liên quan đến hoạt động sản xuất sản phẩm phần mềm thuộc Danh mục sản phẩm phần mềm theo quy định của Bộ Thông tin v",
+      "evidence_sha256": "f2b6a0ff7f998fc025d98a7d63060c0649c9b0dd3e618839cd9801663715bef1"
+    },
+    {
+      "vbpl_id": "147143",
+      "so_ky_hieu": "13/2020/TT-BTTTT",
+      "node_id": "f7a17bbe-05af-5ecc-afa6-0aa3a11a50a4",
+      "node_label": "Điều 6",
+      "chunk_id": "f7a17bbe-05af-5ecc-afa6-0aa3a11a50a4",
+      "evidence_start": 10003,
+      "evidence_end": 10223,
+      "evidence_text": "Điều 6. Điều khoản chuyển tiếp\nCác hoạt động sản xuất phần mềm đã được xác định đáp ứng quy trình theo quy định trước thời điểm Thông tư này có hiệu lực vẫn tiếp tục được coi là đáp ứng quy trình sản xuất phần mềm cho đế",
+      "evidence_sha256": "b9f4bc09e9c4c4b10f7059e6415c3debb3c89d691936b5a1d2342190f83e79e0"
+    }
+  ],
+  "source_topic_name": "Thông tư số 13/2020/TT-BTTTT quy định việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình",
+    "Thông tư số 13/2020/TT-BTTTT quy định việc xác định hoạt động sản xuất sản phẩm phần mềm đáp ứng quy trình — Nội dung cùng văn bản · Điều 1"
+  ]
+}

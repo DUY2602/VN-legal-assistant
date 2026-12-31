@@ -1,0 +1,62 @@
+{
+  "id": "170812",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "170812",
+    "Số ký hiệu": "46/2024/NĐ-CP",
+    "Tên văn bản": "Nghị định số 46/2024/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi bổ sung một số điều theo Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 của Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Sở hữu trí tuệ",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/170812",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/170812/20261210T132627+0700/170812.html",
+      "format": "html",
+      "size_bytes": 208740,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "82c98642947ff8f55ec4ca648f1526f862a73b4e55187a8c18641c1deef5ee7a"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:43+07:00",
+  "extracted_at": "2026-12-10T13:26:43+07:00",
+  "reviewed_at": "2026-12-10T13:26:43+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "8b45e7a662544bc75af4511f949c04490daa0787a728ee41df25d9e99a017f23",
+  "normalized_sha256": "c013f9a9343bc41ee06f9fa1d37ce75d5e19cb1ad58d6ad36bc6f95e7be17e4d",
+  "extracted_char_count": 39111,
+  "normalized_char_count": 38879,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 4,
+    "first_article": "1",
+    "last_article": "4",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 62,
+    "num_points": 84,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

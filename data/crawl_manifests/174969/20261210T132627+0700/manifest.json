@@ -1,0 +1,62 @@
+{
+  "id": "174969",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "174969",
+    "Số ký hiệu": "173/2024/NĐ-CP",
+    "Tên văn bản": "Nghị định số 173/2024/NĐ-CP bãi bỏ một phần Nghị định số 59/2006/NĐ-CP ngày 12 tháng 6 năm 2006 của Chính phủ quy định chi tiết Luật Thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện (sau đây viết tắt là Nghị định 59/2006/NĐ-CP) và bãi bỏ Nghị định số 43/2009/NĐ-CP ngày 07 tháng 5 năm 2009 của Chính phủ sửa đổi, bổ sung Danh mục hàng hóa, dịch vụ cấm kinh doanh của Nghị định số 59/2006/NĐ-CP (sau đây viết tắt là Nghị định số 43/2009/NĐ-CP)",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/174969",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/174969/20261210T132627+0700/174969.html",
+      "format": "html",
+      "size_bytes": 105172,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "acdbaa288823a85abb6b97b25f2959f513d12213323ea16d112df6486cedbabc"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:37+07:00",
+  "extracted_at": "2026-12-10T13:26:37+07:00",
+  "reviewed_at": "2026-12-10T13:26:37+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "f3d1a04454fc136f3b8953907b5691b9df6f516fca83e253d06bf2395e1abbbd",
+  "normalized_sha256": "72d21b39cd1d4f3c5b4f7e3c2f8a5fdd75c2b2254e84ad79fd5109ff0bccd2ef",
+  "extracted_char_count": 3339,
+  "normalized_char_count": 3314,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 0,
+    "num_articles_main": 2,
+    "first_article": "1",
+    "last_article": "2",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 6,
+    "num_points": 3,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

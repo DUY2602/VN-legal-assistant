@@ -1,0 +1,153 @@
+{
+  "cluster_id": "cluster_coarse_155",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Dữ liệu cá và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: dữ liệu cá; dữ liệu. Văn bản nguồn: 91/2025/QH15.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 7,
+  "member_articles": [
+    {
+      "node_id": "578abc96-94fa-5ac7-9337-af0ff34eb16d",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 1",
+      "span_start_char": 351,
+      "span_end_char": 913
+    },
+    {
+      "node_id": "5ca9a1f1-6c70-5f85-b26a-cafea4c41778",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 2",
+      "span_start_char": 913,
+      "span_end_char": 3237
+    },
+    {
+      "node_id": "8ebed284-d71e-5845-9d3a-2f7d5a3fff23",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 3",
+      "span_start_char": 3237,
+      "span_end_char": 4252
+    },
+    {
+      "node_id": "e2169978-90da-569d-901e-6fe9b13932b1",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 4",
+      "span_start_char": 4252,
+      "span_end_char": 6479
+    },
+    {
+      "node_id": "333cb33b-f59c-5242-a5c3-5b54efe5a9ea",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 5",
+      "span_start_char": 6479,
+      "span_end_char": 7620
+    },
+    {
+      "node_id": "632b039e-010d-5066-927f-e0d018d3aa6c",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 6",
+      "span_start_char": 7620,
+      "span_end_char": 8570
+    },
+    {
+      "node_id": "d437273f-e6df-582d-9367-0896d60347e2",
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "label": "Điều 7",
+      "span_start_char": 8570,
+      "span_end_char": 9258
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 105
+    },
+    {
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "canonical_name": "Quốc hội",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "canonical_name": "CHÍNH PHỦ",
+      "entity_type": "authority",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "21d6035c-8706-51b3-870c-d415575a13b1",
+      "canonical_name": "có trách nhiệm tạo điều kiện thuận lợi, không được gây khó khăn, cản trở việc thực hiện qu",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+      "canonical_name": "bồi thường thiệt hại",
+      "entity_type": "penalty",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "9c49acca-6bf8-58b1-8383-f1163833ec2d",
+      "canonical_name": "không được gây khó khăn, cản trở việc thực hiện quyền và nghĩa vụ của chủ thể dữ",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "node_id": "5ca9a1f1-6c70-5f85-b26a-cafea4c41778",
+      "node_label": "Điều 2",
+      "chunk_id": "b7075fc7-2795-5c27-bc21-f1cc8b537e62",
+      "evidence_start": 994,
+      "evidence_end": 1143,
+      "evidence_text": "1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc giúp xác định một con người cụ thể, bao gồm: dữ liệu cá nhân cơ bản và d",
+      "evidence_sha256": "2e98d1f277982981651d7d578312a9938d0005f5fe3f8e90b0602ab4aae8473e"
+    },
+    {
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "node_id": "e2169978-90da-569d-901e-6fe9b13932b1",
+      "node_label": "Điều 4",
+      "chunk_id": "036ef5b2-ce77-565d-bc87-3af4b04b3767",
+      "evidence_start": 4688,
+      "evidence_end": 4708,
+      "evidence_text": "bồi thường thiệt hại",
+      "evidence_sha256": "60a418304e30b2681a358f7721f2480b2296758152ae5b0c2c58c6142f9fa732"
+    },
+    {
+      "vbpl_id": "179252",
+      "so_ky_hieu": "91/2025/QH15",
+      "node_id": "333cb33b-f59c-5242-a5c3-5b54efe5a9ea",
+      "node_label": "Điều 5",
+      "chunk_id": "43f2964f-25c8-5e97-9117-10117b1fd24d",
+      "evidence_start": 6738,
+      "evidence_end": 6746,
+      "evidence_text": "Quốc hội",
+      "evidence_sha256": "d6609fe792618aff73ec0de83d44502109e58ca382df6fd7202f15a1dc2acd5c"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "dữ liệu cá · dữ liệu",
+  "topic_keywords": [
+    "Dữ liệu cá và dữ liệu",
+    "dữ liệu cá · dữ liệu",
+    "dữ liệu",
+    "Quốc hội",
+    "CHÍNH PHỦ",
+    "có trách nhiệm tạo điều kiện thuận lợi, không được gây khó khăn, cản trở việc thực hiện qu",
+    "bồi thường thiệt hại",
+    "không được gây khó khăn, cản trở việc thực hiện quyền và nghĩa vụ của chủ thể dữ"
+  ]
+}

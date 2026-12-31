@@ -1,0 +1,62 @@
+{
+  "id": "164800",
+  "canonical_id": null,
+  "source_fields": {
+    "ID": "164800",
+    "Số ký hiệu": "79/2023/NĐ-CP",
+    "Tên văn bản": "Nghị định số 79/2023/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền đối với giống cây trồng",
+    "Loại văn bản": "Nghị định",
+    "Tình trạng hiệu lực": "Còn hiệu lực"
+  },
+  "domain_label": "Thanh tra",
+  "source_url": "https://vbpl.vn/van-ban/noi-dung/164800",
+  "fallback_url": null,
+  "source_http_status": 200,
+  "source_content_type": "text/html; charset=utf-8",
+  "raw_files": [
+    {
+      "path": "../VN-legal-raw-archive/164800/20261210T132627+0700/164800.html",
+      "format": "html",
+      "size_bytes": 242216,
+      "page_count": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "87dff6e87b12953cea029f755badab236ec2201c8d4b416a1c78c640e2930f0e"
+    }
+  ],
+  "crawled_at": "2026-12-10T13:26:49+07:00",
+  "extracted_at": "2026-12-10T13:26:49+07:00",
+  "reviewed_at": "2026-12-10T13:26:49+07:00",
+  "extraction_method": "vbpl_nextjs_rsc",
+  "extraction_tool_version": "htmlparser+pymupdf+python3",
+  "norm_version": "v1.1",
+  "extracted_sha256": "a7f8f932c211132a62b07c747afa87e5d5b63a66acb1dd04b965187cc400a338",
+  "normalized_sha256": "9db6e6aa9420920a7d684d989f783e1376fe10be64c33a1c5fa7b99523947308",
+  "extracted_char_count": 64937,
+  "normalized_char_count": 64571,
+  "hash_match": true,
+  "structure_ok": true,
+  "structure": {
+    "num_chapters": 6,
+    "num_articles_main": 37,
+    "first_article": "1",
+    "last_article": "37",
+    "missing_or_duplicate_articles": [],
+    "num_clauses": 98,
+    "num_points": 163,
+    "num_appendices": 0,
+    "has_signature_block": true,
+    "trailing_text_after_signature": false,
+    "doc_number_found": true
+  },
+  "previous_crawl_timestamp": null,
+  "previous_raw_sha256": null,
+  "diff_status": "first_crawl",
+  "diff_summary": "Lần crawl đầu tiên theo CRAWL_SPEC",
+  "scope_status": "in_scope",
+  "crawl_status": "crawled",
+  "review_status": "verified",
+  "in_batch_index": true,
+  "failure_reason": null,
+  "issues": []
+}

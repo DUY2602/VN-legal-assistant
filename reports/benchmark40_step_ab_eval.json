@@ -1,0 +1,203 @@
+{
+  "baseline_50999d0": {
+    "attempt": 2,
+    "clean": true,
+    "timeouts": 0,
+    "retries": 0,
+    "hit5_all": 78.1,
+    "hit5_v1": 66.7,
+    "hit5_v2": 75.0,
+    "hit5_v3": 86.7,
+    "recall5": 53.4,
+    "mrr": 0.643,
+    "ev_comp_12": 75.5,
+    "cit_match": 100.0,
+    "missed_hit5": [
+      "Q03",
+      "Q05",
+      "Q06",
+      "Q15",
+      "Q16",
+      "Q28",
+      "Q36"
+    ],
+    "missing_ev12": [
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q09",
+      "Q15",
+      "Q16",
+      "Q26",
+      "Q27",
+      "Q28",
+      "Q30",
+      "Q32",
+      "Q36"
+    ]
+  },
+  "stepA_runs": [
+    {
+      "attempt": 1,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "hit5_all": 78.1,
+      "hit5_v1": 66.7,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 54.9,
+      "mrr": 0.641,
+      "ev_comp_12": 72.4,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q03",
+        "Q05",
+        "Q06",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q03",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    },
+    {
+      "attempt": 2,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "hit5_all": 78.1,
+      "hit5_v1": 66.7,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 54.9,
+      "mrr": 0.641,
+      "ev_comp_12": 72.4,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q03",
+        "Q05",
+        "Q06",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q03",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    }
+  ],
+  "stepA_rescued_hit5": [],
+  "stepA_regressed_hit5": [],
+  "stepA_rescued_ev12": [],
+  "stepA_regressed_ev12": [
+    "Q03"
+  ],
+  "stepB_runs": [
+    {
+      "attempt": 1,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 1,
+      "hit5_all": 81.2,
+      "hit5_v1": 77.8,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 55.5,
+      "mrr": 0.635,
+      "ev_comp_12": 75.5,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q05",
+        "Q06",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    },
+    {
+      "attempt": 2,
+      "clean": true,
+      "timeouts": 0,
+      "retries": 0,
+      "hit5_all": 81.2,
+      "hit5_v1": 77.8,
+      "hit5_v2": 75.0,
+      "hit5_v3": 86.7,
+      "recall5": 55.5,
+      "mrr": 0.635,
+      "ev_comp_12": 75.5,
+      "cit_match": 100.0,
+      "missed_hit5": [
+        "Q05",
+        "Q06",
+        "Q15",
+        "Q16",
+        "Q28",
+        "Q36"
+      ],
+      "missing_ev12": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q09",
+        "Q15",
+        "Q16",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q30",
+        "Q32",
+        "Q36"
+      ]
+    }
+  ],
+  "stepB_rescued_hit5": [
+    "Q03"
+  ],
+  "stepB_regressed_hit5": [],
+  "stepB_rescued_ev12": [],
+  "stepB_regressed_ev12": []
+}

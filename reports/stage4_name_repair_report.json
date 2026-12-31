@@ -1,0 +1,28 @@
+{
+  "units": 711,
+  "ordinary_shelves": 410,
+  "child_compartments": 299,
+  "overflow_parents": 2,
+  "renamed_in_repair": 113,
+  "defects_before": {
+    "truncated_ellipsis": 113,
+    "machine_suffix": 26,
+    "repeated_components": 0
+  },
+  "defects_after": {
+    "truncated_ellipsis": 0,
+    "machine_suffix": 0,
+    "repeated_components": 0
+  },
+  "legacy_old_name_repeated_components_preserved": 22,
+  "duplicates_after": 0,
+  "single_word_names_after": 0,
+  "max_leaf_members": 240,
+  "structural_fingerprint_before_after": "e6f79eaa92365b865d8cb52a971d94a882df213116bdbe43e56b14255d018876",
+  "evidence_spans_checked": 1829,
+  "backlog_overlap": 0,
+  "search_checks": 12,
+  "search_checks_passed": 12,
+  "manual_review_status": "pending_group_review",
+  "name_table": "reports/stage4_cluster_name_changes.csv"
+}

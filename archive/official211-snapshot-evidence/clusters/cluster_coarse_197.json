@@ -1,0 +1,136 @@
+{
+  "cluster_id": "cluster_coarse_197",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Trình tự, thủ tục kiểm tra an ninh mạng",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Trình tự, thủ tục kiểm tra an ninh mạng; thuộc văn bản về Một số điều của luật an ninh mạng (53/2022/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 5,
+  "member_articles": [
+    {
+      "node_id": "b0a7b9c1-79f9-530d-bff6-2e7ffae03bfb",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 13",
+      "span_start_char": 26044,
+      "span_end_char": 28145
+    },
+    {
+      "node_id": "14bd4c4f-0ace-51c0-a802-fe245e6d0b24",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 14",
+      "span_start_char": 28145,
+      "span_end_char": 30295
+    },
+    {
+      "node_id": "f8589035-8767-5e77-b7be-c199f3103c84",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 16",
+      "span_start_char": 32536,
+      "span_end_char": 34215
+    },
+    {
+      "node_id": "65b61c11-3b02-5d2e-be18-00c310c4af92",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 18",
+      "span_start_char": 37109,
+      "span_end_char": 37974
+    },
+    {
+      "node_id": "a4f19d0b-287a-5c94-b78f-63784a18c3b8",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 21",
+      "span_start_char": 43054,
+      "span_end_char": 46391
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "44728f2c-7ce5-59ad-8de3-7fce9a1b7a5e",
+      "canonical_name": "trong trường hợp nâng cấp hệ thống thông tin quan trọng về an ninh quốc gia",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "36740691-e1be-5669-966b-54d71b649bf9",
+      "canonical_name": "trong thời hạn 30 ngày, kể từ ngày cấp giấy tiếp nhận hồ sơ ch",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ab41907c-a824-5b39-8e0f-fba1a6af449b",
+      "canonical_name": "trong thời hạn 30 ngày, kể từ ngày cấp giấy tiếp nhận đủ hồ sơ",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "d03f0e5e-fbbd-5e99-bf35-00c9849df9c7",
+      "canonical_name": "03 ngày làm việc kể từ ngày hoàn thành kiểm tra",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "ab277204-3654-5c94-a929-851a4753ee2d",
+      "canonical_name": "Trong trường hợp cấp bách, cần ngăn chặn kịp thời hoạt động của hệ thống thông tin tránh gây",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "c159ea70-d61c-5d97-a5c3-94da67f8b1a7",
+      "canonical_name": "chậm nhất là 24 giờ kể từ khi có yêu cầu, Cục An ninh mạng",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "b0a7b9c1-79f9-530d-bff6-2e7ffae03bfb",
+      "node_label": "Điều 13",
+      "chunk_id": "58e1009f-72ec-5009-bb4b-c91321bcc7c7",
+      "evidence_start": 26917,
+      "evidence_end": 26945,
+      "evidence_text": "quy định tại khoản 3 Điều 11",
+      "evidence_sha256": "011a8d8863538619a4259653d601f8d46b22e66e74def2f88147bc9d10d1128f"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "a4f19d0b-287a-5c94-b78f-63784a18c3b8",
+      "node_label": "Điều 21",
+      "chunk_id": "4c1f4524-4bfb-552d-b2c4-eb29b42905d2",
+      "evidence_start": 44511,
+      "evidence_end": 44603,
+      "evidence_text": "Trong trường hợp cấp bách, cần ngăn chặn kịp thời hoạt động của hệ thống thông tin tránh gây",
+      "evidence_sha256": "973c1f543a04b7041cec86d989127abdaaa25c1a4d4297a036a287e5724ff5fc"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "14bd4c4f-0ace-51c0-a802-fe245e6d0b24",
+      "node_label": "Điều 14",
+      "chunk_id": "7fea484b-115c-5208-9cee-db59185d4c67",
+      "evidence_start": 28826,
+      "evidence_end": 28859,
+      "evidence_text": "theo quy định tại khoản 3 Điều 12",
+      "evidence_sha256": "ca4ac43c86e407ab8c0fe51f3deddeb4a6f7e08e9e73b747f0b6f9564ee52b6d"
+    }
+  ],
+  "source_topic_name": "tự thủ tục · 03 ngày làm việc kể từ ngày hoàn thành kiểm tra",
+  "topic_keywords": [
+    "Trình tự, thủ tục kiểm tra an ninh mạng",
+    "tự thủ tục · 03 ngày làm việc kể từ ngày hoàn thành kiểm tra",
+    "trong trường hợp nâng cấp hệ thống thông tin quan trọng về an ninh quốc gia",
+    "trong thời hạn 30 ngày, kể từ ngày cấp giấy tiếp nhận hồ sơ ch",
+    "trong thời hạn 30 ngày, kể từ ngày cấp giấy tiếp nhận đủ hồ sơ",
+    "03 ngày làm việc kể từ ngày hoàn thành kiểm tra",
+    "Trong trường hợp cấp bách, cần ngăn chặn kịp thời hoạt động của hệ thống thông tin tránh gây",
+    "chậm nhất là 24 giờ kể từ khi có yêu cầu, Cục An ninh mạng"
+  ]
+}

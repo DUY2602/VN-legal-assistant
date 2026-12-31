@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_386",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Bảo đảm nguồn nhân lực bảo vệ an ninh mạng",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Bảo đảm nguồn nhân lực bảo vệ an ninh mạng; văn bản nguồn: 24/2018/QH14.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "4722541c-d80c-5eaa-a2ce-76d0e95dd88b",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 31",
+      "span_start_char": 52466,
+      "span_end_char": 53197
+    },
+    {
+      "node_id": "2cb5e245-0c0a-550d-b4c2-17b505df2012",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 32",
+      "span_start_char": 53197,
+      "span_end_char": 53777
+    },
+    {
+      "node_id": "5e79af1a-ce1f-50da-b777-b6febc228729",
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "label": "Điều 35",
+      "span_start_char": 55036,
+      "span_end_char": 55490
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "4722541c-d80c-5eaa-a2ce-76d0e95dd88b",
+      "node_label": "Điều 31",
+      "chunk_id": "4722541c-d80c-5eaa-a2ce-76d0e95dd88b",
+      "evidence_start": 52466,
+      "evidence_end": 52686,
+      "evidence_text": "Điều 31. Bảo đảm nguồn nhân lực bảo vệ an ninh mạng\n1. Công dân Việt Nam có kiến thức về an ninh mạng, an toàn thông tin mạng, công nghệ thông tin là nguồn lực cơ bản, chủ yếu bảo vệ an ninh mạng.\n2. Nhà nước có chương t",
+      "evidence_sha256": "3a06a05a7b624681d66fa8ce8213fec0aa6a498d57978ce44f7c00c7e995791a"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "2cb5e245-0c0a-550d-b4c2-17b505df2012",
+      "node_label": "Điều 32",
+      "chunk_id": "2cb5e245-0c0a-550d-b4c2-17b505df2012",
+      "evidence_start": 53197,
+      "evidence_end": 53417,
+      "evidence_text": "Điều 32. Tuyển chọn, đào tạo, phát triển lực lượng bảo vệ an ninh mạng\n1. Công dân Việt Nam có đủ tiêu chuẩn về phẩm chất đạo đức, sức khỏe, trình độ, kiến thức về an ninh mạng, an toàn thông tin mạng, công nghệ thông ti",
+      "evidence_sha256": "17f503f1a867299f502ec8ce44f7f449c7ffc8f2413fb0bb1c90308d6d7a68c5"
+    },
+    {
+      "vbpl_id": "132957",
+      "so_ky_hieu": "24/2018/QH14",
+      "node_id": "5e79af1a-ce1f-50da-b777-b6febc228729",
+      "node_label": "Điều 35",
+      "chunk_id": "5e79af1a-ce1f-50da-b777-b6febc228729",
+      "evidence_start": 55036,
+      "evidence_end": 55256,
+      "evidence_text": "Điều 35. Kinh phí bảo vệ an ninh mạng\n1. Kinh phí bảo vệ an ninh mạng của cơ quan nhà nước, tổ chức chính trị do ngân sách nhà nước bảo đảm, được bố trí trong dự toán ngân sách nhà nước hằng năm. Việc quản lý, sử dụng ki",
+      "evidence_sha256": "358f8c5896ea2a5a576ddeec1bfe87671377bb9787d5ca248d46566013092247"
+    }
+  ],
+  "source_topic_name": "bảo vệ an · Điều 31",
+  "topic_keywords": [
+    "Bảo đảm nguồn nhân lực bảo vệ an ninh mạng",
+    "bảo vệ an · Điều 31"
+  ]
+}

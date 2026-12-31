@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_coarse_588",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "2026 tt bkhcn và giấy chứng nhận đăng ký",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: 2026 tt bkhcn; Giấy chứng nhận đăng ký. Văn bản nguồn: 09/2026/TT-BKHCN.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "cc319602-8e0d-52cd-8123-48b917ed132b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 4.1",
+      "span_start_char": 60837,
+      "span_end_char": 66790
+    },
+    {
+      "node_id": "901d75b6-a509-5de2-b347-59a53afbb87b",
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "label": "Mẫu số 5.2",
+      "span_start_char": 91401,
+      "span_end_char": 93236
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "96069436-ea6e-54b8-a0f9-afe92d9708c9",
+      "canonical_name": "Giấy chứng nhận đăng ký",
+      "entity_type": "object",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "canonical_name": "quyền sử dụng",
+      "entity_type": "right",
+      "count_in_cluster": 6
+    },
+    {
+      "entity_id": "dd9e71c6-a4cc-5605-84da-c05c9a541d37",
+      "canonical_name": "Doanh nghiệp",
+      "entity_type": "subject",
+      "count_in_cluster": 5
+    },
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 4
+    },
+    {
+      "entity_id": "23a25a16-9bcd-580f-bab3-8ded6af1d3ad",
+      "canonical_name": "người đại diện",
+      "entity_type": "subject",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "41ca2502-e40c-5087-ab1a-703b917bb672",
+      "canonical_name": "hợp đồng chuyển giao công nghệ",
+      "entity_type": "object",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "cc319602-8e0d-52cd-8123-48b917ed132b",
+      "node_label": "Mẫu số 4.1",
+      "chunk_id": "a4e26b28-7d66-56a7-96cf-5633e42037c2",
+      "evidence_start": 61060,
+      "evidence_end": 61084,
+      "evidence_text": "Bộ Khoa học và Công nghệ",
+      "evidence_sha256": "16fd046b219f9461d2fcfed2949de29698d9ce3a0520d8bc166729af80930880"
+    },
+    {
+      "vbpl_id": "1a902710-b179-11f1-ba0a-b9e37e0b9d54",
+      "so_ky_hieu": "09/2026/TT-BKHCN",
+      "node_id": "901d75b6-a509-5de2-b347-59a53afbb87b",
+      "node_label": "Mẫu số 5.2",
+      "chunk_id": "5b6f87a5-f06b-5dea-bcb9-6a1ec7751c37",
+      "evidence_start": 92747,
+      "evidence_end": 92783,
+      "evidence_text": "trong trường hợp tiếp nhận công nghệ",
+      "evidence_sha256": "5662a3bc717f537d9085e990bbad69e933dd0eaa60a03df2a11207030a1d87b0"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "2026 tt bkhcn · Giấy chứng nhận đăng ký",
+  "topic_keywords": [
+    "2026 tt bkhcn và giấy chứng nhận đăng ký",
+    "2026 tt bkhcn · Giấy chứng nhận đăng ký",
+    "Giấy chứng nhận đăng ký",
+    "quyền sử dụng",
+    "Doanh nghiệp",
+    "dữ liệu",
+    "người đại diện",
+    "hợp đồng chuyển giao công nghệ"
+  ]
+}

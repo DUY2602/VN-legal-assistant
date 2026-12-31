@@ -1,0 +1,656 @@
+{
+  "cluster_id": "cluster_coarse_016",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Quyền của người bán hàng không phải là người tổ chức đấu giá",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Quyền của người bán hàng không phải là người tổ chức đấu giá; văn bản nguồn: 36/2005/QH11.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 70,
+  "member_articles": [
+    {
+      "node_id": "5ed6e11e-0f4c-582a-8a94-63a650e560f1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 178",
+      "span_start_char": 98059,
+      "span_end_char": 98360
+    },
+    {
+      "node_id": "06879849-0908-599b-ad8c-3e400e39f4da",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 179",
+      "span_start_char": 98360,
+      "span_end_char": 98491
+    },
+    {
+      "node_id": "daca021f-8f76-56bc-8b7d-a4d4f36aeefd",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 182",
+      "span_start_char": 99852,
+      "span_end_char": 100780
+    },
+    {
+      "node_id": "9a094dff-1d1e-5c72-bc0a-4b07bbcbd2ce",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 183",
+      "span_start_char": 100780,
+      "span_end_char": 101184
+    },
+    {
+      "node_id": "2fdaf88c-4fd7-5210-adb2-bbe3955451c6",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 184",
+      "span_start_char": 101184,
+      "span_end_char": 101474
+    },
+    {
+      "node_id": "7555798a-af6b-529f-b880-033ec28253a7",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 185",
+      "span_start_char": 101497,
+      "span_end_char": 102110
+    },
+    {
+      "node_id": "f69d432e-047c-522e-923c-e62491210d10",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 187",
+      "span_start_char": 102483,
+      "span_end_char": 102749
+    },
+    {
+      "node_id": "a6909229-0281-5c2e-9929-d8f61ac569dd",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 188",
+      "span_start_char": 102749,
+      "span_end_char": 102930
+    },
+    {
+      "node_id": "b027ac5c-c682-5a79-9616-5aac0af8f00e",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 189",
+      "span_start_char": 102930,
+      "span_end_char": 103693
+    },
+    {
+      "node_id": "3b6e6461-dd0c-5907-8606-2f801f632bf2",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 190",
+      "span_start_char": 103693,
+      "span_end_char": 105016
+    },
+    {
+      "node_id": "bb94109a-4075-5ca5-9c70-91d13425deaa",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 191",
+      "span_start_char": 105016,
+      "span_end_char": 105389
+    },
+    {
+      "node_id": "83610437-c856-501a-97e6-aaa9e5a37783",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 192",
+      "span_start_char": 105389,
+      "span_end_char": 105838
+    },
+    {
+      "node_id": "ef930be9-8460-55e7-bc6a-5d5a15dd7f86",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 194",
+      "span_start_char": 106582,
+      "span_end_char": 107237
+    },
+    {
+      "node_id": "67060c32-1421-51b5-99e5-be3940031bf5",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 195",
+      "span_start_char": 107237,
+      "span_end_char": 107665
+    },
+    {
+      "node_id": "8d43c9df-f623-5bc6-8a8c-1da347f0d8b9",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 196",
+      "span_start_char": 107665,
+      "span_end_char": 108120
+    },
+    {
+      "node_id": "8fce12ec-6c39-5f14-8106-b1de2ebd1bd8",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 197",
+      "span_start_char": 108120,
+      "span_end_char": 108620
+    },
+    {
+      "node_id": "bc66f6a4-51ab-5d05-9a74-00063691ad6b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 198",
+      "span_start_char": 108620,
+      "span_end_char": 109194
+    },
+    {
+      "node_id": "f938a660-2a13-5715-b667-1b818282d129",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 199",
+      "span_start_char": 109194,
+      "span_end_char": 109919
+    },
+    {
+      "node_id": "ded049c1-113f-5e7e-b1d3-06332f45ba5b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 200",
+      "span_start_char": 109919,
+      "span_end_char": 110124
+    },
+    {
+      "node_id": "c80c50c2-339d-5522-85fe-7d2cbbf156d1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 201",
+      "span_start_char": 110124,
+      "span_end_char": 111943
+    },
+    {
+      "node_id": "2145afc8-649f-5d77-b843-4f114d58f8b2",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 202",
+      "span_start_char": 111943,
+      "span_end_char": 112168
+    },
+    {
+      "node_id": "89c43524-c63e-5710-bf73-71a3e163b3bb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 203",
+      "span_start_char": 112168,
+      "span_end_char": 112908
+    },
+    {
+      "node_id": "41af8597-c95b-5e82-9272-61e9c666a8b4",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 204",
+      "span_start_char": 112908,
+      "span_end_char": 113908
+    },
+    {
+      "node_id": "4cf1be41-5a88-57c0-8068-d2f90932e845",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 205",
+      "span_start_char": 113908,
+      "span_end_char": 114398
+    },
+    {
+      "node_id": "e845be36-0b0c-5e7b-bb42-3fd90e4bc8dc",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 206",
+      "span_start_char": 114398,
+      "span_end_char": 115006
+    },
+    {
+      "node_id": "ee964776-f084-5b08-b5f6-bde544996a77",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 207",
+      "span_start_char": 115006,
+      "span_end_char": 115281
+    },
+    {
+      "node_id": "3d5b193d-fb8e-5d3c-9648-a85055095062",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 208",
+      "span_start_char": 115281,
+      "span_end_char": 115518
+    },
+    {
+      "node_id": "e8cc624e-9b42-52f1-8305-c2440816e318",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 209",
+      "span_start_char": 115518,
+      "span_end_char": 116067
+    },
+    {
+      "node_id": "51e1dac1-cdff-5528-9b01-54d13db87944",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 210",
+      "span_start_char": 116067,
+      "span_end_char": 116372
+    },
+    {
+      "node_id": "2e93ef3c-fa59-54c4-98a2-38ee81c89f52",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 211",
+      "span_start_char": 116372,
+      "span_end_char": 116758
+    },
+    {
+      "node_id": "fae610a4-f5fb-54c7-a67b-9d2a35037a5a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 212",
+      "span_start_char": 116758,
+      "span_end_char": 117284
+    },
+    {
+      "node_id": "9d26bdfe-4253-5373-9176-71c3cbecd1d4",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 215",
+      "span_start_char": 118396,
+      "span_end_char": 118804
+    },
+    {
+      "node_id": "2bb3d27a-76f7-5092-a157-b900494e899c",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 216",
+      "span_start_char": 118804,
+      "span_end_char": 119551
+    },
+    {
+      "node_id": "9a58895a-2da4-5dc5-847c-1f57340ca083",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 217",
+      "span_start_char": 119551,
+      "span_end_char": 119729
+    },
+    {
+      "node_id": "4264d82c-a7e1-5071-a144-116b8f008b09",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 218",
+      "span_start_char": 119729,
+      "span_end_char": 120058
+    },
+    {
+      "node_id": "9b8bb071-4392-5f19-ac98-30691d7a9a2b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 219",
+      "span_start_char": 120058,
+      "span_end_char": 120588
+    },
+    {
+      "node_id": "4e7387fe-ec92-5e31-b01d-870d7531a255",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 220",
+      "span_start_char": 120588,
+      "span_end_char": 120791
+    },
+    {
+      "node_id": "59c07406-e6fe-503c-9a7c-2f181fa65cea",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 221",
+      "span_start_char": 120791,
+      "span_end_char": 120874
+    },
+    {
+      "node_id": "f0967096-c46e-5a9b-a808-425e6a608075",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 222",
+      "span_start_char": 120874,
+      "span_end_char": 121901
+    },
+    {
+      "node_id": "2f4a9efd-ff2c-5533-84d2-fa7e6ae0aa82",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 223",
+      "span_start_char": 121901,
+      "span_end_char": 122113
+    },
+    {
+      "node_id": "988f6ea5-2215-5a5d-8f10-cbc8163a098f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 224",
+      "span_start_char": 122113,
+      "span_end_char": 122543
+    },
+    {
+      "node_id": "b93e052c-7b18-5aa9-8631-5a7248f9dafd",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 225",
+      "span_start_char": 122543,
+      "span_end_char": 122806
+    },
+    {
+      "node_id": "d3aaf6f0-6d6d-54da-b8fc-41cb9eeb37fe",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 226",
+      "span_start_char": 122806,
+      "span_end_char": 123193
+    },
+    {
+      "node_id": "68962ded-9e2e-5c9a-9ce4-61a7c02ec6bf",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 227",
+      "span_start_char": 123193,
+      "span_end_char": 123559
+    },
+    {
+      "node_id": "166ec2e0-4593-5606-ad4b-67d865704565",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 228",
+      "span_start_char": 123559,
+      "span_end_char": 124190
+    },
+    {
+      "node_id": "11224fe8-2b71-5911-9193-847e9a0a1e64",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 229",
+      "span_start_char": 124190,
+      "span_end_char": 124501
+    },
+    {
+      "node_id": "df7421cb-cca9-58b8-bdd0-338d41069699",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 230",
+      "span_start_char": 124501,
+      "span_end_char": 124860
+    },
+    {
+      "node_id": "1e905894-90dd-5c53-a2f8-de5af350085e",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 231",
+      "span_start_char": 124860,
+      "span_end_char": 125622
+    },
+    {
+      "node_id": "0488782c-0b99-58ca-ab13-d04f60474e17",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 232",
+      "span_start_char": 125622,
+      "span_end_char": 125811
+    },
+    {
+      "node_id": "78f1f13b-6c86-5e05-ba7e-ff4a181c1f1b",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 233",
+      "span_start_char": 125835,
+      "span_end_char": 126296
+    },
+    {
+      "node_id": "3f996e47-a56c-5257-a103-518768c0bf6d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 243",
+      "span_start_char": 134134,
+      "span_end_char": 134606
+    },
+    {
+      "node_id": "25464fd4-066d-56f7-858e-62382b42e717",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 244",
+      "span_start_char": 134606,
+      "span_end_char": 134795
+    },
+    {
+      "node_id": "a7745ca8-ebea-5f56-81bb-626e9a2df83f",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 245",
+      "span_start_char": 134795,
+      "span_end_char": 134954
+    },
+    {
+      "node_id": "cf43dcf4-9cb6-5328-98c9-1d9d139c9e97",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 246",
+      "span_start_char": 134954,
+      "span_end_char": 135866
+    },
+    {
+      "node_id": "89cd7e3c-fafb-5a5c-aabd-59144afe3ac1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 248",
+      "span_start_char": 136379,
+      "span_end_char": 136551
+    },
+    {
+      "node_id": "ba168eb4-6562-5138-9c93-a1570e525de1",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 249",
+      "span_start_char": 136551,
+      "span_end_char": 136780
+    },
+    {
+      "node_id": "9844a84a-6b45-5d9a-8604-bd4f771a5925",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 250",
+      "span_start_char": 136780,
+      "span_end_char": 136998
+    },
+    {
+      "node_id": "8e6e2a53-f571-57ff-9063-0cdf32d86927",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 251",
+      "span_start_char": 136998,
+      "span_end_char": 137145
+    },
+    {
+      "node_id": "1f50d0cc-5075-5ea5-b644-8cd9f731c791",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 254",
+      "span_start_char": 139557,
+      "span_end_char": 139810
+    },
+    {
+      "node_id": "17eb97dc-f0f8-5a34-82f4-ab7e01fc036d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 255",
+      "span_start_char": 139810,
+      "span_end_char": 140111
+    },
+    {
+      "node_id": "4e2e9291-e550-58be-9b7e-8ef236148219",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 256",
+      "span_start_char": 140111,
+      "span_end_char": 140383
+    },
+    {
+      "node_id": "58a42965-6a75-5995-8ad5-e8f0892f95a3",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 258",
+      "span_start_char": 140878,
+      "span_end_char": 141132
+    },
+    {
+      "node_id": "af6a139d-b304-5962-9fb1-4a901d5b7d7a",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 261",
+      "span_start_char": 142284,
+      "span_end_char": 142577
+    },
+    {
+      "node_id": "f1cc6477-3f26-5600-b578-7bf97e269461",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 267",
+      "span_start_char": 146091,
+      "span_end_char": 146450
+    },
+    {
+      "node_id": "4090cf85-5251-5800-9603-ab55d227078e",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 269",
+      "span_start_char": 146866,
+      "span_end_char": 147101
+    },
+    {
+      "node_id": "3dcaf004-8429-53bb-9c60-c6c991380be8",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 282",
+      "span_start_char": 155011,
+      "span_end_char": 155176
+    },
+    {
+      "node_id": "90e1cd41-fd2c-5907-a7e8-9c3d8ead593d",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 283",
+      "span_start_char": 155176,
+      "span_end_char": 155335
+    },
+    {
+      "node_id": "194c8bf8-fc09-576f-b871-a8d64fa7c5d9",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 285",
+      "span_start_char": 155978,
+      "span_end_char": 156139
+    },
+    {
+      "node_id": "64aec169-25b6-5c41-80f6-f2d5c5029ccb",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 290",
+      "span_start_char": 158655,
+      "span_end_char": 158943
+    },
+    {
+      "node_id": "47b5dc91-4586-5846-ba37-0b87f9549ae0",
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "label": "Điều 291",
+      "span_start_char": 158943,
+      "span_end_char": 159227
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "ae2b40e5-7e9b-5457-a337-830202fd3af5",
+      "canonical_name": "có quyền mua hàng",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "1162edc4-ccb9-5c82-9330-4a8fdfd36d1d",
+      "canonical_name": "trong trường hợp hàng hoá gia công thuộc diện cấm kinh doanh, cấm xuất khẩu, cấm nhập khẩu",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "0236133e-6745-5b32-ab25-65c36ef243d5",
+      "canonical_name": "trong trường hợp người tổ chức đấu giá không phải là người bán hàng đấu giá",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "31429fa5-eb5e-5807-af68-d84cb0984ba8",
+      "canonical_name": "trong trường hợp người tổ chức đấu giá là người bán hàng đấu giá hoặc được người bán hàng uỷ",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "81c95f4b-b1e3-521b-868d-be7e1bbfdc75",
+      "canonical_name": "Trừ trường hợp có thoả thuận khác, người tổ chức đấu giá có các quyền sau đây",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "4ae89d97-78cf-5cd1-bc26-0f033bc40bc1",
+      "canonical_name": "trừ trường hợp có thỏa thuận khác với người bán hàng",
+      "entity_type": "condition",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "f0967096-c46e-5a9b-a808-425e6a608075",
+      "node_label": "Điều 222",
+      "chunk_id": "49ed36de-052b-5091-a2c4-95a8000a4d0f",
+      "evidence_start": 121567,
+      "evidence_end": 121659,
+      "evidence_text": "trong trường hợp rút hồ sơ dự thầu sau thời điểm hết hạn nộp hồ sơ dự thầu (gọi là thời điểm",
+      "evidence_sha256": "da01a946071a2c50ace8a445058eb1e5ab8485347a34797691ab1236a789d4ca"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "b027ac5c-c682-5a79-9616-5aac0af8f00e",
+      "node_label": "Điều 189",
+      "chunk_id": "9469827c-39ed-5767-8f82-73e917ada626",
+      "evidence_start": 103652,
+      "evidence_end": 103678,
+      "evidence_text": "theo quy định tại Điều 211",
+      "evidence_sha256": "84679672878970b359521dffe80e7176f85d5018c2193d388481050f3ffeae7b"
+    },
+    {
+      "vbpl_id": "26117",
+      "so_ky_hieu": "36/2005/QH11",
+      "node_id": "988f6ea5-2215-5a5d-8f10-cbc8163a098f",
+      "node_label": "Điều 224",
+      "chunk_id": "4c5c1c45-7c85-5583-a6b7-b4bad8cc7403",
+      "evidence_start": 122131,
+      "evidence_end": 122268,
+      "evidence_text": "1. Mở thầu là việc tổ chức mở hồ sơ dự thầu tại thời điểm đã được ấn định hoặc trong trường hợp không có thời điểm được ấn định trước thì",
+      "evidence_sha256": "906b21e68a272f5692793711d867b0692e6639adcd21d9466770857370f33db1"
+    }
+  ],
+  "source_topic_name": "đấu giá · có quyền mua hàng",
+  "topic_keywords": [
+    "Quyền của người bán hàng không phải là người tổ chức đấu giá",
+    "đấu giá · có quyền mua hàng",
+    "có quyền mua hàng",
+    "trong trường hợp hàng hoá gia công thuộc diện cấm kinh doanh, cấm xuất khẩu, cấm nhập khẩu",
+    "trong trường hợp người tổ chức đấu giá không phải là người bán hàng đấu giá",
+    "trong trường hợp người tổ chức đấu giá là người bán hàng đấu giá hoặc được người bán hàng uỷ",
+    "Trừ trường hợp có thoả thuận khác, người tổ chức đấu giá có các quyền sau đây",
+    "trừ trường hợp có thỏa thuận khác với người bán hàng"
+  ]
+}

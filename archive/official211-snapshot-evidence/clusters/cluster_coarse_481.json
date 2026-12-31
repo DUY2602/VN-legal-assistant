@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_coarse_481",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung (07/2024/QĐ-TTg, Điều 1, 3)",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung; thuộc văn bản về Về việc ban hành danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp… (07/2024/QĐ-TTg). Phần phân biệt hiển thị dựa trên văn bản/điều khoản thành viên: 07/2024/QĐ-TTg, Điều 1, 3. Mã nhóm là hậu tố phân biệt cho các cụm có cùng văn bản và dải điều khoản hiển thị. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 2,
+  "member_articles": [
+    {
+      "node_id": "a2313478-310c-5ae8-99e2-32ca679e6b58",
+      "vbpl_id": "167804",
+      "so_ky_hieu": "07/2024/QĐ-TTg",
+      "label": "Điều 1",
+      "span_start_char": 714,
+      "span_end_char": 1018
+    },
+    {
+      "node_id": "06c243ea-7706-56f2-b2d0-b31320a644fa",
+      "vbpl_id": "167804",
+      "so_ky_hieu": "07/2024/QĐ-TTg",
+      "label": "Điều 3",
+      "span_start_char": 2392,
+      "span_end_char": 2696
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "167804",
+      "so_ky_hieu": "07/2024/QĐ-TTg",
+      "node_id": "a2313478-310c-5ae8-99e2-32ca679e6b58",
+      "node_label": "Điều 1",
+      "chunk_id": "a2313478-310c-5ae8-99e2-32ca679e6b58",
+      "evidence_start": 714,
+      "evidence_end": 934,
+      "evidence_text": "Điều 1. Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung\nBan hành kèm theo Quyết định này Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao ",
+      "evidence_sha256": "97ada41566f5f0102579ea1b03187cd18ef6bfa2bb7556654196d413c03071d0"
+    },
+    {
+      "vbpl_id": "167804",
+      "so_ky_hieu": "07/2024/QĐ-TTg",
+      "node_id": "06c243ea-7706-56f2-b2d0-b31320a644fa",
+      "node_label": "Điều 3",
+      "chunk_id": "06c243ea-7706-56f2-b2d0-b31320a644fa",
+      "evidence_start": 2392,
+      "evidence_end": 2612,
+      "evidence_text": "Điều 3. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu tr",
+      "evidence_sha256": "cc655a72b412f5e5447f1cab9732531288038f37a17ff61620df720877ed13e7"
+    }
+  ],
+  "source_topic_name": "Quyết định số 07/2024/QĐ-TTg về việc ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung — Nội dung cùng văn bản · Điều 1",
+  "topic_keywords": [
+    "Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung",
+    "Quyết định số 07/2024/QĐ-TTg về việc ban hành Danh mục sản phẩm, hàng hóa, dịch vụ phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung — Nội dung cùng văn bản · Điều 1"
+  ]
+}

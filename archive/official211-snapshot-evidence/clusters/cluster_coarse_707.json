@@ -1,0 +1,39 @@
+{
+  "cluster_id": "cluster_coarse_707",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Thành lập, công nhận và ưu đãi đầu tư khu công nghệ thông tin tập trung",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Thành lập, công nhận và ưu đãi đầu tư khu công nghệ thông tin tập trung; thuộc văn bản về Thực hiện một số điều của luật công nghệ thông tin về công nghiệp công… (71/2007/NĐ-CP).",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 1,
+  "member_articles": [
+    {
+      "node_id": "8ad12ddb-07bb-5739-9f81-780efc4e04dc",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 20",
+      "span_start_char": 19976,
+      "span_end_char": 20754
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "8ad12ddb-07bb-5739-9f81-780efc4e04dc",
+      "node_label": "Điều 20",
+      "chunk_id": "2f13b4ea-bea1-5fac-9e68-401263540a06",
+      "evidence_start": 20436,
+      "evidence_end": 20461,
+      "evidence_text": "theo quy định tại Điều 21",
+      "evidence_sha256": "026d85e3ae547e0791a4d5411e09114220a1c098a8f4b0a36cd6716f5fe67e5f"
+    }
+  ],
+  "source_topic_name": "Nghị định số 71/2007/NĐ-CP Quy định chi tiết và hướng dẫn thực hiện một số điều của Luật Công nghệ thông tin về công nghiệp công nghệ thông tin — Chương III · Điều 20",
+  "topic_keywords": [
+    "Thành lập, công nhận và ưu đãi đầu tư khu công nghệ thông tin tập trung",
+    "Nghị định số 71/2007/NĐ-CP Quy định chi tiết và hướng dẫn thực hiện một số điều của Luật Công nghệ thông tin về công nghiệp công nghệ thông tin — Chương III · Điều 20"
+  ]
+}

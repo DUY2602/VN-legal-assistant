@@ -1,0 +1,820 @@
+{
+  "generated_at": "2026-12-13T12:33:35.192865+00:00",
+  "source": "deterministic replay over frozen Stage 5 combined top-5; no Supabase calls",
+  "baseline_report": "reports/graphrag_stage5_eval.json",
+  "question_set": {
+    "path": "data/evaluation/graphrag_stage5_questions.json",
+    "total": 36,
+    "answerable": 30,
+    "unsupported": 6,
+    "team_confirmed": false
+  },
+  "corpus_as_of": "2026-12-13",
+  "threshold_sweep": [
+    {
+      "threshold": 0.3,
+      "correct_abstentions": 6,
+      "unsupported_total": 6,
+      "false_abstentions": 0,
+      "answerable_total": 30,
+      "answerable_passed": 30,
+      "retained_hit_at_5": 22,
+      "baseline_hit_at_5": 22,
+      "deterministic_two_pass": true,
+      "false_abstention_ids": [],
+      "correct_abstention_ids": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06"
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "correct_abstentions": 6,
+      "unsupported_total": 6,
+      "false_abstentions": 0,
+      "answerable_total": 30,
+      "answerable_passed": 30,
+      "retained_hit_at_5": 22,
+      "baseline_hit_at_5": 22,
+      "deterministic_two_pass": true,
+      "false_abstention_ids": [],
+      "correct_abstention_ids": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06"
+      ]
+    },
+    {
+      "threshold": 0.4,
+      "correct_abstentions": 6,
+      "unsupported_total": 6,
+      "false_abstentions": 0,
+      "answerable_total": 30,
+      "answerable_passed": 30,
+      "retained_hit_at_5": 22,
+      "baseline_hit_at_5": 22,
+      "deterministic_two_pass": true,
+      "false_abstention_ids": [],
+      "correct_abstention_ids": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06"
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "correct_abstentions": 6,
+      "unsupported_total": 6,
+      "false_abstentions": 0,
+      "answerable_total": 30,
+      "answerable_passed": 30,
+      "retained_hit_at_5": 22,
+      "baseline_hit_at_5": 22,
+      "deterministic_two_pass": true,
+      "false_abstention_ids": [],
+      "correct_abstention_ids": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06"
+      ]
+    }
+  ],
+  "selected": {
+    "threshold": 0.4,
+    "correct_abstentions": 6,
+    "unsupported_total": 6,
+    "false_abstentions": 0,
+    "answerable_total": 30,
+    "answerable_passed": 30,
+    "retained_hit_at_5": 22,
+    "baseline_hit_at_5": 22,
+    "deterministic_two_pass": true,
+    "false_abstention_ids": [],
+    "correct_abstention_ids": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06"
+    ],
+    "rows": [
+      {
+        "id": "S01",
+        "question": "Luật Sở hữu trí tuệ quy định những hành vi nào bị coi là xâm phạm quyền tác giả?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 5,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.9,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S02",
+        "question": "Quyền tác giả đối với chương trình máy tính được quy định thế nào trong Nghị định 17/2023/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8889,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S03",
+        "question": "Tờ khai đăng ký quyền tác giả đối với chương trình máy tính là mẫu nào theo Thông tư 08/2026/TT-BVHTTDL?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 2,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S04",
+        "question": "Luật Giao dịch điện tử quy định về chữ ký điện tử an toàn như thế nào?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 11,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8333,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S05",
+        "question": "Thời hạn khiếu nại trong mua bán hàng hóa theo Luật Thương mại là bao lâu?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S06",
+        "question": "Nghĩa vụ của bên vận chuyển hành khách theo Bộ luật Dân sự gồm những gì?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 3,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8571,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S07",
+        "question": "Căn cứ phát sinh trách nhiệm bồi thường thiệt hại ngoài hợp đồng được quy định ở điều nào của Bộ luật Dân sự?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.9,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S08",
+        "question": "Bên bị chậm thanh toán trong hoạt động thương mại có quyền yêu cầu tiền lãi theo quy định nào?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 3,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S09",
+        "question": "Giá trị pháp lý của chữ ký điện tử được quy định ở điều nào của Luật Giao dịch điện tử 2023?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 2,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S10",
+        "question": "Luật Chuyển giao công nghệ quy định những hình thức chuyển giao công nghệ nào?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 5,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S11",
+        "question": "Giấy phép cung cấp dịch vụ chứng thực chữ ký số công cộng có thời hạn bao nhiêu năm?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 4,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8571,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "S12",
+        "question": "Luật An ninh mạng giao trách nhiệm gì cho Bộ Công an?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8333,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y01",
+        "question": "Muốn đối chiếu hành vi xâm phạm quyền tác giả với các hình thức xử phạt hành chính, cần đọc điều khoản nào trong Luật Sở hữu trí tuệ và Nghị định 341/2025/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 30,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.7333,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y02",
+        "question": "Khi tranh chấp hợp đồng mua bán hàng hóa có thiệt hại, cần xem thời hạn khiếu nại và nguyên tắc bồi thường ở những điều khoản nào?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 4,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.625,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y03",
+        "question": "Để kiểm tra cả thời hạn giấy phép dịch vụ chứng thực chữ ký số và thời gian thẩm tra hồ sơ, cần xem điều nào của Nghị định 130/2018/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 30,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8462,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y04",
+        "question": "Cần tra cứu ở đâu về giá trị chữ ký điện tử và cách chuyển đổi thông điệp dữ liệu sang văn bản giấy?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 16,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y05",
+        "question": "Muốn biết hình thức chuyển giao công nghệ và quy định hướng dẫn thi hành Luật Chuyển giao công nghệ, cần đối chiếu văn bản nào?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 1450,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.9,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "Y06",
+        "question": "Khi yêu cầu vận chuyển hành khách và trách nhiệm bồi thường ngoài hợp đồng cùng phát sinh, điều khoản nào của Bộ luật Dân sự cần đối chiếu?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 3,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.5714,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A01",
+        "question": "Nghị định 186/2026/NĐ-CP sửa đổi quy định nào của Nghị định 99/2013/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A02",
+        "question": "Nghị định 134/2026/NĐ-CP sửa đổi, bổ sung nội dung nào trong Nghị định 17/2023/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.7143,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A03",
+        "question": "Nghị định 126/2021/NĐ-CP sửa đổi quy định xử phạt nào tại Nghị định 99/2013/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A04",
+        "question": "Nghị định 156/2016/NĐ-CP sửa đổi quy định nào về chữ ký số tại Nghị định 27/2007/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A05",
+        "question": "Thông tư 21/2018/TT-BCT sửa đổi quy định nào trong Thông tư 47/2014 và Thông tư 59/2015 về thương mại điện tử?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "A06",
+        "question": "Nghị định 82/2024/NĐ-CP sửa đổi quy định nào về quản lý đầu tư ứng dụng công nghệ thông tin tại Nghị định 73/2019/NĐ-CP?",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 1,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 1.0,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L01",
+        "question": "Liệt kê các điều của Luật An ninh mạng quy định trách nhiệm của cơ quan nhà nước và các bộ, ngành trong bảo vệ an ninh mạng.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 4,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.7,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L02",
+        "question": "Liệt kê điều khoản của Luật Thương mại quy định thời hạn khiếu nại và thời hiệu khởi kiện tranh chấp thương mại.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 3,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L03",
+        "question": "Liệt kê các điều của Bộ luật Dân sự quy định căn cứ và nguyên tắc bồi thường thiệt hại ngoài hợp đồng.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 15,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L04",
+        "question": "Liệt kê văn bản và điều khoản trong Luật Sở hữu trí tuệ, Nghị định 17/2023 và Nghị định 341/2025 nói về bảo hộ hoặc xâm phạm quyền tác giả.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 31,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6667,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L05",
+        "question": "Liệt kê quy định chính về trách nhiệm của tổ chức cung cấp dịch vụ website thương mại điện tử và chủ sở hữu ứng dụng bán hàng.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": true,
+        "baseline_hit_at_5": true,
+        "primary_rank": 5,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8333,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "L06",
+        "question": "Liệt kê các điều của Luật Giao dịch điện tử quy định về chữ ký điện tử và giá trị pháp lý của chữ ký điện tử.",
+        "answerable": true,
+        "abstained": false,
+        "correct_abstention": false,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": 28,
+        "reason_codes": [],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.875,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U01",
+        "question": "Theo văn bản VBPL số 106559, Điều 4 quy định nghĩa vụ báo cáo nào?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "primary_explicit_source_not_found_in_retrieved_evidence"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.8,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U02",
+        "question": "Văn bản VBPL số 106467 quy định mức phạt nào tại Điều 9?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "primary_explicit_source_not_found_in_retrieved_evidence"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.75,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U03",
+        "question": "Theo DMCA của Hoa Kỳ, Điều 1201 cho phép ngoại lệ nào đối với mọi trường hợp huấn luyện AI?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "foreign_jurisdiction_outside_corpus",
+          "retrieved_evidence_below_anchor_coverage_floor"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.2857,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U04",
+        "question": "Luật Việt Nam khẳng định mọi hoạt động huấn luyện AI trên dữ liệu công khai đều xâm phạm bản quyền ở điều nào?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "universal_claim_lacks_direct_textual_support",
+          "retrieved_evidence_below_anchor_coverage_floor"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.3077,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U05",
+        "question": "Nghị định 99/2099/NĐ-CP quy định thời hạn khiếu nại bao lâu?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "requested_year_after_corpus_snapshot"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.7143,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      },
+      {
+        "id": "U06",
+        "question": "Nghị định sửa đổi Luật Giao dịch điện tử năm 2027 bổ sung nghĩa vụ lưu trữ nào?",
+        "answerable": false,
+        "abstained": true,
+        "correct_abstention": true,
+        "false_abstention": false,
+        "retained_hit_at_5": false,
+        "baseline_hit_at_5": false,
+        "primary_rank": null,
+        "reason_codes": [
+          "requested_year_after_corpus_snapshot"
+        ],
+        "signals": {
+          "usable_citations": 5,
+          "independent_provisions": 5,
+          "best_anchor_coverage": 0.6,
+          "anchor_coverage_floor": 0.4,
+          "corpus_as_of": "2026-12-13"
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Frozen Stage 5 report stores top-5 citations/ranks, not raw semantic/keyword/RRF scores.",
+    "Exact-source refusal on frozen top-5 can be a false abstention when the named document ranks below 5; live wrapper searches up to 100 for explicit source references.",
+    "Self-authored question set; re-calibrate after team approval."
+  ]
+}

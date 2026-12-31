@@ -1,0 +1,758 @@
+{
+  "generated_at": "2026-12-13T04:05:56.614214+00:00",
+  "stage": "2.5_deterministic_noise_pruning",
+  "rules": [
+    {
+      "rule_id": "R1_generic_stop_entity",
+      "action": "removed",
+      "description": "Explicitly curated overly generic stop-entities (e.g., 'công nghệ', 'tài sản', 'tổ chức, cá nhân', 'cơ quan có thẩm quyền', 'cơ quan quản lý nhà nước', 'quyền sở hữu') that form noisy mega-hubs with low legal specificity."
+    },
+    {
+      "rule_id": "R2_boilerplate_condition",
+      "action": "removed",
+      "description": "Generic Vietnamese statutory boilerplate condition phrases (e.g., 'trong trường hợp sau đây', 'trừ trường hợp có thỏa thuận khác', 'trừ trường hợp pháp luật có quy định khác')."
+    },
+    {
+      "rule_id": "R3_high_doc_freq_non_authority",
+      "action": "removed",
+      "description": "Any non-authority entity appearing in >= 7/10 documents (doc_freq >= 70% of corpus)."
+    },
+    {
+      "rule_id": "D1_high_doc_freq_authority",
+      "action": "downweighted",
+      "weight": 0.25,
+      "description": "Named institutional authorities appearing in >= 6/10 documents (e.g., 'Chính phủ', 'QUỐC HỘI'): kept in graph for provenance but downweighted to 0.25 to prevent boilerplate promulgation dominance."
+    },
+    {
+      "rule_id": "D2_high_freq_short_term",
+      "action": "downweighted",
+      "weight": 0.35,
+      "description": "Short (<= 3 tokens) right/object entities with doc_freq >= 5/10 and mention_count >= 150 (e.g., 'quyền sử dụng', 'dữ liệu'): kept but downweighted to 0.35."
+    }
+  ],
+  "counts_before": {
+    "total_docs": 10,
+    "structure_nodes": 1173,
+    "entity_nodes": 1310,
+    "total_graph_nodes": 2483,
+    "contains_edges": 1163,
+    "relation_edges": 857,
+    "triple_edges": 448,
+    "mention_edges_dedup": 3878,
+    "total_entity_mentions": 8498,
+    "total_graph_edges": 6346,
+    "semantic_edges_excluding_mentions": 2468
+  },
+  "counts_after": {
+    "total_docs": 10,
+    "structure_nodes": 1170,
+    "entity_nodes": 1283,
+    "total_graph_nodes": 2453,
+    "contains_edges": 1160,
+    "relation_edges": 857,
+    "triple_edges": 187,
+    "mention_edges_dedup": 2833,
+    "total_entity_mentions": 5367,
+    "total_graph_edges": 5037,
+    "semantic_edges_excluding_mentions": 2204
+  },
+  "counts_delta": {
+    "total_docs": 0,
+    "structure_nodes": -3,
+    "entity_nodes": -27,
+    "total_graph_nodes": -30,
+    "contains_edges": -3,
+    "relation_edges": 0,
+    "triple_edges": -261,
+    "mention_edges_dedup": -1045,
+    "total_entity_mentions": -3131,
+    "total_graph_edges": -1309,
+    "semantic_edges_excluding_mentions": -264
+  },
+  "entities_removed_count": 27,
+  "entities_downweighted_count": 4,
+  "triples_removed_count": 261,
+  "pruned_entities_table": [
+    {
+      "entity_name": "tài sản",
+      "entity_type": "object",
+      "mention_count": 1272,
+      "doc_freq": 5,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: mega-hub generic noun with low legal specificity; specific terms like 'tài sản trí tuệ' preserved",
+      "normalized_name": "tài sản",
+      "entity_id": "921603b4-2099-5d2f-842c-8f29dd04adeb",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "công nghệ",
+      "entity_type": "object",
+      "mention_count": 754,
+      "doc_freq": 7,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: overly broad domain-wide noun (high df/mentions); specific terms like 'hợp đồng chuyển giao công nghệ' preserved (also doc_freq=7/10 >= 7/10)",
+      "normalized_name": "công nghệ",
+      "entity_id": "899408e4-ba8a-5537-abc0-f6555a5d8a57",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "quyền sở hữu",
+      "entity_type": "right",
+      "mention_count": 445,
+      "doc_freq": 7,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: overly broad bare right across >=7/10 docs; specific ownership rights preserved (also doc_freq=7/10 >= 7/10)",
+      "normalized_name": "quyền sở hữu",
+      "entity_id": "a3510ef8-4756-58d3-95dc-2c5a51ad6bc6",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "tổ chức, cá nhân",
+      "entity_type": "subject",
+      "mention_count": 260,
+      "doc_freq": 8,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: generic catch-all subject placeholder appearing across corpus (also doc_freq=8/10 >= 7/10)",
+      "normalized_name": "tổ chức, cá nhân",
+      "entity_id": "a34ca5ca-7c2b-5c16-948b-81cfc9bd4750",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "Cơ quan quản lý nhà nước",
+      "entity_type": "authority",
+      "mention_count": 99,
+      "doc_freq": 4,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: unnamed placeholder state agency with low legal specificity",
+      "normalized_name": "cơ quan quản lý nhà nước",
+      "entity_id": "d305368e-646e-5461-aad8-5f821c7fdcf4",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "cơ quan có thẩm quyền",
+      "entity_type": "authority",
+      "mention_count": 64,
+      "doc_freq": 6,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: unnamed placeholder authority with low legal specificity",
+      "normalized_name": "cơ quan có thẩm quyền",
+      "entity_id": "09f1911a-6fe5-5dc0-8c08-78e65ddff73a",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thoả thuận khác",
+      "entity_type": "condition",
+      "mention_count": 64,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thoả thuận khác",
+      "entity_id": "d921b882-c00f-544e-b917-5971b27fc8ba",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trong trường hợp sau đây",
+      "entity_type": "condition",
+      "mention_count": 48,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trong trường hợp sau đây",
+      "entity_id": "9b1cd029-9a9f-5d15-bb47-fea689da1852",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thỏa thuận khác",
+      "entity_type": "condition",
+      "mention_count": 31,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thỏa thuận khác",
+      "entity_id": "9e90e572-d7dc-597e-a0be-aa85cda293e1",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp pháp luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 17,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp pháp luật có quy định khác",
+      "entity_id": "fd4e3d13-7efa-56bd-83c3-81807329b0bd",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 12,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp luật có quy định khác",
+      "entity_id": "24a1b257-7d40-5e4f-87ce-41cb079cdf40",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 9,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác",
+      "entity_id": "b4dcc430-89eb-579d-be09-6a07d80fcdb8",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp luật liên quan có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 9,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp luật liên quan có quy định khác",
+      "entity_id": "ff0d3006-426b-5473-a025-cd96abc8831f",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "có nghĩa vụ sau đây",
+      "entity_type": "obligation",
+      "mention_count": 7,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "có nghĩa vụ sau đây",
+      "entity_id": "73e7af2b-c879-5843-adad-f815c3e39a42",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 6,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác",
+      "entity_id": "87cfd45a-f2d3-542f-b816-a42732c5c8fc",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "có quyền sau đây",
+      "entity_type": "right",
+      "mention_count": 5,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "có quyền sau đây",
+      "entity_id": "51515356-97aa-515e-9a2e-4f4ed9b321e4",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "có trách nhiệm sau đây",
+      "entity_type": "obligation",
+      "mention_count": 4,
+      "doc_freq": 2,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "có trách nhiệm sau đây",
+      "entity_id": "77dfea51-3ad4-503c-8741-2081a14856cd",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp sau đây",
+      "entity_type": "condition",
+      "mention_count": 4,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp sau đây",
+      "entity_id": "284b3044-6e64-503f-9a98-8bd4afcdc456",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "cá nhân, tổ chức",
+      "entity_type": "subject",
+      "mention_count": 3,
+      "doc_freq": 3,
+      "action": "removed",
+      "reason": "R1_generic_stop_entity: symmetric variant of generic catch-all subject placeholder",
+      "normalized_name": "cá nhân, tổ chức",
+      "entity_id": "99a5d7a4-f20f-572f-9498-f1b9cbbdeb10",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trong trường hợp luật quy định",
+      "entity_type": "condition",
+      "mention_count": 3,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trong trường hợp luật quy định",
+      "entity_id": "30707f00-6147-5c1c-9ec3-087abc642d55",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thoả thuận khác hoặc luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 3,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thoả thuận khác hoặc luật có quy định khác",
+      "entity_id": "33210ed9-1f57-5579-a382-ce52adab0bb0",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thoả thuận khác với bên liên quan",
+      "entity_type": "condition",
+      "mention_count": 3,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thoả thuận khác với bên liên quan",
+      "entity_id": "6b4a23fd-6954-5fcb-bff6-e9472eda402f",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thỏa thuận khác hoặc luật liên quan có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 3,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thỏa thuận khác hoặc luật liên quan có quy định khác",
+      "entity_id": "08265380-1627-5d52-9ac6-34af80464b21",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trong trường hợp luật có quy định",
+      "entity_type": "condition",
+      "mention_count": 2,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trong trường hợp luật có quy định",
+      "entity_id": "45ec4c08-73fe-5450-96d4-4328463c420b",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác",
+      "entity_type": "condition",
+      "mention_count": 2,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác",
+      "entity_id": "66489fee-aefa-59f8-a213-2dabcbff3a18",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trong trường hợp pháp luật có quy định",
+      "entity_type": "condition",
+      "mention_count": 1,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trong trường hợp pháp luật có quy định",
+      "entity_id": "fc3fa0cb-5c30-5e29-b6b8-7b9e3322f335",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên",
+      "entity_type": "condition",
+      "mention_count": 1,
+      "doc_freq": 1,
+      "action": "removed",
+      "reason": "R2_boilerplate_clause: generic statutory boilerplate lead-in or savings clause",
+      "normalized_name": "trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên",
+      "entity_id": "49403d17-9fc9-561f-9499-289b11c28ce2",
+      "relevance_weight": 0.0
+    },
+    {
+      "entity_name": "QUYỀN SỬ DỤNG",
+      "entity_type": "right",
+      "mention_count": 212,
+      "doc_freq": 5,
+      "action": "downweighted",
+      "reason": "D2_high_freq_short_term: short right (3 tokens) with doc_freq=5/10 and mention_count=212; retained at weight=0.35",
+      "normalized_name": "quyền sử dụng",
+      "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+      "relevance_weight": 0.35
+    },
+    {
+      "entity_name": "dữ liệu",
+      "entity_type": "object",
+      "mention_count": 155,
+      "doc_freq": 5,
+      "action": "downweighted",
+      "reason": "D2_high_freq_short_term: short object (2 tokens) with doc_freq=5/10 and mention_count=155; retained at weight=0.35",
+      "normalized_name": "dữ liệu",
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "relevance_weight": 0.35
+    },
+    {
+      "entity_name": "Chính phủ",
+      "entity_type": "authority",
+      "mention_count": 85,
+      "doc_freq": 10,
+      "action": "downweighted",
+      "reason": "D1_high_doc_freq_authority: named authority with doc_freq=10/10 >= 6/10; retained at weight=0.25",
+      "normalized_name": "chính phủ",
+      "entity_id": "d1334731-4cd3-5f7b-adca-da1af6c305d9",
+      "relevance_weight": 0.25
+    },
+    {
+      "entity_name": "QUỐC HỘI",
+      "entity_type": "authority",
+      "mention_count": 25,
+      "doc_freq": 6,
+      "action": "downweighted",
+      "reason": "D1_high_doc_freq_authority: named authority with doc_freq=6/10 >= 6/10; retained at weight=0.25",
+      "normalized_name": "quốc hội",
+      "entity_id": "5ac64031-2532-559d-8762-8389205d26ec",
+      "relevance_weight": 0.25
+    }
+  ],
+  "verification_after_pruning": {
+    "backlog_overlap_count": 0,
+    "evidence_verification": {
+      "relations_checked": 857,
+      "relations_exact_matched": 857,
+      "relations_mismatched": 0,
+      "entity_mentions_checked": 5367,
+      "entity_mentions_exact_matched": 5367,
+      "entity_mentions_mismatched": 0,
+      "triples_checked": 187,
+      "triples_exact_matched": 187,
+      "triples_mismatched": 0,
+      "ungrounded_in_graph": 0
+    },
+    "duplicate_id_check": {
+      "duplicate_relation_ids": 0,
+      "duplicate_entity_ids": 0,
+      "duplicate_triple_ids": 0
+    },
+    "idempotency_check": {
+      "passed": true,
+      "run1_relations": 857,
+      "run2_relations": 857,
+      "run1_entities": 1283,
+      "run2_entities": 1283,
+      "run1_triples": 187,
+      "run2_triples": 187,
+      "run1_pruned_rows": 31,
+      "run2_pruned_rows": 31
+    }
+  },
+  "manual_review_sample_after_pruning": {
+    "sampling_method": "Stratified deterministic sampling: up to 3 relations per relation_type (across 7 types, padded to 15) and up to 2 highest-mention entities per entity_type (across 9 types, capped at 15).",
+    "relations_sample_count": 15,
+    "entities_sample_count": 15,
+    "relations_sample": [
+      {
+        "relation_id": "571f38f2-81ce-56a5-b1f0-1313eb74ae8a",
+        "relation_type": "amends",
+        "so_ky_hieu": "42/VBHN-BCT",
+        "source_node_path": "doc/non_article:Phần mở đầu",
+        "target_ref": "Thông tư số 47/2014/TT-BCT",
+        "evidence_start": 471,
+        "evidence_end": 521,
+        "evidence_text": "sửa đổi một số điều của Thông tư số 47/2014/TT-BCT"
+      },
+      {
+        "relation_id": "a40b52a3-a97c-541c-8aa8-3d716fc4d894",
+        "relation_type": "amends",
+        "so_ky_hieu": "42/VBHN-BCT",
+        "source_node_path": "doc/non_article:Phần mở đầu",
+        "target_ref": "Thông tư số 47/2014/TT-BCT",
+        "evidence_start": 884,
+        "evidence_end": 943,
+        "evidence_text": "sửa đổi, bổ sung một số điều của Thông tư số 47/2014/TT-BCT"
+      },
+      {
+        "relation_id": "c7c5d857-b5e1-58c9-8b8c-3226d155c993",
+        "relation_type": "amends",
+        "so_ky_hieu": "06/2024/TT-BKHCN",
+        "source_node_path": "doc/non_article:Phần mở đầu",
+        "target_ref": "Thông tư số 11/2015/TT-BKHCN",
+        "evidence_start": 175,
+        "evidence_end": 236,
+        "evidence_text": "Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN"
+      },
+      {
+        "relation_id": "7b991097-2ac0-556c-ba78-cb9c213c4875",
+        "relation_type": "supplements",
+        "so_ky_hieu": "91/2015/QH13",
+        "source_node_path": "doc/chapter:Chương IV/article:77",
+        "target_ref": "điều l",
+        "evidence_start": 53236,
+        "evidence_end": 53250,
+        "evidence_text": "bổ sung điều l"
+      },
+      {
+        "relation_id": "4bdfd5a2-c06b-5a1c-b200-f040f2608fc3",
+        "relation_type": "supplements",
+        "so_ky_hieu": "06/2024/TT-BKHCN",
+        "source_node_path": "doc/article:1/clause:article:1:1",
+        "target_ref": "Điều 1",
+        "evidence_start": 3158,
+        "evidence_end": 3172,
+        "evidence_text": "bổ sung Điều 1"
+      },
+      {
+        "relation_id": "72c4c6ed-6257-511a-8dca-7c29751444c9",
+        "relation_type": "supplements",
+        "so_ky_hieu": "06/2024/TT-BKHCN",
+        "source_node_path": "doc/article:1",
+        "target_ref": "Điều 3",
+        "evidence_start": 4126,
+        "evidence_end": 4140,
+        "evidence_text": "bổ sung Điều 3"
+      },
+      {
+        "relation_id": "54c166e5-c65d-5e97-87f6-577075cdefb7",
+        "relation_type": "supersedes",
+        "so_ky_hieu": "06/2024/TT-BKHCN",
+        "source_node_path": "doc/article:2/clause:article:2:2",
+        "target_ref": "Điều 2",
+        "evidence_start": 33965,
+        "evidence_end": 33978,
+        "evidence_text": "Bãi bỏ Điều 2"
+      },
+      {
+        "relation_id": "b163d3e2-d90f-5de5-82b8-3602b7fb4418",
+        "relation_type": "guides",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/part:PHẦN THỨ TƯ/chapter:Chương XVIII/section:Mục 2#10/article:222",
+        "target_ref": "Luật này",
+        "evidence_start": 202336,
+        "evidence_end": 202363,
+        "evidence_text": "hướng dẫn thi hành Luật này"
+      },
+      {
+        "relation_id": "8ae4838f-591d-5c63-9300-79c562e4857e",
+        "relation_type": "guides",
+        "so_ky_hieu": "91/2015/QH13",
+        "source_node_path": "doc/part:Phần thứ tư/chapter:Chương XXVII/article:688/clause:article:688:1",
+        "target_ref": "Bộ luật dân sự số 33/2005/QH11 , trừ trường hợp các bên của giao dịch dân sự có thỏa thu",
+        "evidence_start": 366439,
+        "evidence_end": 366545,
+        "evidence_text": "quy định chi tiết Bộ luật dân sự số 33/2005/QH11 , trừ trường hợp các bên của giao dịch dân sự có thỏa thu"
+      },
+      {
+        "relation_id": "a1d40d66-38ff-5fad-b6c5-2ea706dd030a",
+        "relation_type": "guides",
+        "so_ky_hieu": "91/2015/QH13",
+        "source_node_path": "doc/part:Phần thứ tư/chapter:Chương XXVII/article:688/clause:article:688:1",
+        "target_ref": "Bộ luật dân sự số 33/2005/QH11",
+        "evidence_start": 366861,
+        "evidence_end": 366909,
+        "evidence_text": "quy định chi tiết Bộ luật dân sự số 33/2005/QH11"
+      },
+      {
+        "relation_id": "a5397bee-c5b1-5a45-abc2-34cf6a842ad6",
+        "relation_type": "refers_to",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/part:PHẦN THỨ HAI/chapter:Chương I/section:Mục 2/article:16",
+        "target_ref": "khoản 1 Điều 44",
+        "evidence_start": 15883,
+        "evidence_end": 15911,
+        "evidence_text": "quy định tại khoản 1 Điều 44"
+      },
+      {
+        "relation_id": "740ea925-0b1f-53ba-94ba-31c9f8a68dbc",
+        "relation_type": "refers_to",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/part:PHẦN THỨ HAI/chapter:Chương I/section:Mục 2/article:17",
+        "target_ref": "Điều 30",
+        "evidence_start": 16510,
+        "evidence_end": 16535,
+        "evidence_text": "theo quy định tại Điều 30"
+      },
+      {
+        "relation_id": "9c26a49e-ad16-56ca-bfa2-888a1987d546",
+        "relation_type": "refers_to",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/part:PHẦN THỨ HAI/chapter:Chương I/section:Mục 2/article:17",
+        "target_ref": "Điều 31",
+        "evidence_start": 16642,
+        "evidence_end": 16667,
+        "evidence_text": "theo quy định tại Điều 31"
+      },
+      {
+        "relation_id": "99e2357a-430e-5a73-90e0-c00a45e9484d",
+        "relation_type": "defines",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/article:4",
+        "target_ref": "Quyền sở hữu trí tuệ",
+        "evidence_start": 1574,
+        "evidence_end": 1725,
+        "evidence_text": "1. Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với tài sản trí tuệ, bao gồm quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu"
+      },
+      {
+        "relation_id": "2c9973a6-f195-5ef9-94fa-fdac51128520",
+        "relation_type": "defines",
+        "so_ky_hieu": "50/2005/QH11",
+        "source_node_path": "doc/article:4",
+        "target_ref": "Quyền tác giả",
+        "evidence_start": 1770,
+        "evidence_end": 1867,
+        "evidence_text": ".\n2. Quyền tác giả là quyền của tổ chức, cá nhân đối với tác phẩm do mình sáng tạo ra hoặc sở hữu"
+      }
+    ],
+    "entities_sample": [
+      {
+        "entity_id": "349a4b91-49be-5df7-a7b6-45268ad5270e",
+        "entity_type": "subject",
+        "canonical_name": "pháp nhân",
+        "mention_count": 286,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 404,
+        "sample_evidence_end": 413,
+        "sample_evidence_text": "pháp nhân"
+      },
+      {
+        "entity_id": "a4211ade-930b-5ee0-bd2b-8b0ee094d956",
+        "entity_type": "subject",
+        "canonical_name": "tác giả",
+        "mention_count": 212,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 597,
+        "sample_evidence_end": 604,
+        "sample_evidence_text": "tác giả"
+      },
+      {
+        "entity_id": "9f11692e-069a-539c-841b-e2c49e52ee1e",
+        "entity_type": "object",
+        "canonical_name": "nhãn hiệu",
+        "mention_count": 285,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 1362,
+        "sample_evidence_end": 1371,
+        "sample_evidence_text": "nhãn hiệu"
+      },
+      {
+        "entity_id": "b4c2e9fe-a409-5d5d-aa55-2bb0fb0ddd22",
+        "entity_type": "object",
+        "canonical_name": "sáng chế",
+        "mention_count": 227,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 1271,
+        "sample_evidence_end": 1279,
+        "sample_evidence_text": "sáng chế"
+      },
+      {
+        "entity_id": "11196946-9a1f-53a8-815a-689033748c7f",
+        "entity_type": "right",
+        "canonical_name": "QUYỀN SỬ DỤNG",
+        "mention_count": 212,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 39961,
+        "sample_evidence_end": 39974,
+        "sample_evidence_text": "QUYỀN SỬ DỤNG"
+      },
+      {
+        "entity_id": "a8cf211a-943a-58ad-8845-0ad76a1f22ec",
+        "entity_type": "right",
+        "canonical_name": "quyền yêu cầu",
+        "mention_count": 41,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 80389,
+        "sample_evidence_end": 80402,
+        "sample_evidence_text": "quyền yêu cầu"
+      },
+      {
+        "entity_id": "42e3eaaf-87e0-58c2-acbd-8dc7b8c981e1",
+        "entity_type": "obligation",
+        "canonical_name": "nghĩa vụ thanh toán",
+        "mention_count": 7,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 45163,
+        "sample_evidence_end": 45182,
+        "sample_evidence_text": "nghĩa vụ thanh toán"
+      },
+      {
+        "entity_id": "586661d1-0aaf-5290-828b-b6e1ac736936",
+        "entity_type": "obligation",
+        "canonical_name": "có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ",
+        "mention_count": 3,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 167254,
+        "sample_evidence_end": 167316,
+        "sample_evidence_text": "có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ"
+      },
+      {
+        "entity_id": "d4d6f340-b0de-5f6d-8ec4-4d17c6826f7e",
+        "entity_type": "permitted_or_prohibited_act",
+        "canonical_name": "hành vi xâm phạm quyền sở hữu trí tuệ",
+        "mention_count": 5,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 179276,
+        "sample_evidence_end": 179313,
+        "sample_evidence_text": "hành vi xâm phạm quyền sở hữu trí tuệ"
+      },
+      {
+        "entity_id": "de11cad5-5785-5d63-a00a-df36ff0732b5",
+        "entity_type": "permitted_or_prohibited_act",
+        "canonical_name": "hành vi cạnh tranh không lành mạnh liên quan đến việc chiếm hữu, sử dụng tên mi",
+        "mention_count": 3,
+        "sample_so_ky_hieu": "06/2024/TT-BKHCN",
+        "sample_evidence_start": 5146,
+        "sample_evidence_end": 5225,
+        "sample_evidence_text": "hành vi cạnh tranh không lành mạnh liên quan đến việc chiếm hữu, sử dụng tên mi"
+      },
+      {
+        "entity_id": "e814ee31-4086-5d69-b8b4-ffd991b684a6",
+        "entity_type": "condition",
+        "canonical_name": "trừ trường hợp quy định tại khoản 2 Điều này",
+        "mention_count": 8,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 74784,
+        "sample_evidence_end": 74828,
+        "sample_evidence_text": "trừ trường hợp quy định tại khoản 2 Điều này"
+      },
+      {
+        "entity_id": "dad9c8e7-0ce2-521b-ac8e-b6bbfd3603f6",
+        "entity_type": "condition",
+        "canonical_name": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác",
+        "mention_count": 7,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 8314,
+        "sample_evidence_end": 8378,
+        "sample_evidence_text": "trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác"
+      },
+      {
+        "entity_id": "4ac62cc0-663c-5633-8404-d7068c256e6e",
+        "entity_type": "deadline",
+        "canonical_name": "trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án đầu tư,",
+        "mention_count": 4,
+        "sample_so_ky_hieu": "07/2017/QH14",
+        "sample_evidence_start": 21784,
+        "sample_evidence_end": 21854,
+        "sample_evidence_text": "trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án đầu tư,"
+      },
+      {
+        "entity_id": "adc091cb-031f-5541-a62f-8ddff15d5147",
+        "entity_type": "deadline",
+        "canonical_name": "trong thời hạn 15 ngày, kể từ ngày chấm dứt việc giám hộ, ngườ",
+        "mention_count": 2,
+        "sample_so_ky_hieu": "91/2015/QH13",
+        "sample_evidence_start": 41659,
+        "sample_evidence_end": 41721,
+        "sample_evidence_text": "trong thời hạn 15 ngày, kể từ ngày chấm dứt việc giám hộ, ngườ"
+      },
+      {
+        "entity_id": "3e8adb82-21be-5881-acd4-fdc94f598943",
+        "entity_type": "penalty",
+        "canonical_name": "bồi thường thiệt hại",
+        "mention_count": 220,
+        "sample_so_ky_hieu": "50/2005/QH11",
+        "sample_evidence_start": 96544,
+        "sample_evidence_end": 96564,
+        "sample_evidence_text": "bồi thường thiệt hại"
+      }
+    ]
+  }
+}

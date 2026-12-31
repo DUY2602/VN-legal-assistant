@@ -1,0 +1,77 @@
+{
+  "cluster_id": "cluster_coarse_315",
+  "level": "shelf",
+  "parent_cluster_id": null,
+  "topic_name": "Phí, lệ phí sở hữu công nghiệp",
+  "naming_reason": "Tiêu đề điều khoản tiêu biểu: Phí, lệ phí sở hữu công nghiệp; thuộc văn bản về Một số điều của luật sở hữu trí tuệ và biện pháp thi hành nghị định số… (23/2023/TT-BKHCN).",
+  "primary_zone": "1. Bản quyền / SHTT / phần mềm",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "917e580b-b058-5397-a4d8-17eb748dda13",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 1",
+      "span_start_char": 2017,
+      "span_end_char": 2552
+    },
+    {
+      "node_id": "afc17c98-41b3-5186-b57e-589b48956e73",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 2",
+      "span_start_char": 2552,
+      "span_end_char": 2792
+    },
+    {
+      "node_id": "de156838-47ba-524c-857d-2c70bb09eff7",
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "label": "Điều 7",
+      "span_start_char": 10709,
+      "span_end_char": 11544
+    }
+  ],
+  "key_entities": [],
+  "summary_points": [
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "917e580b-b058-5397-a4d8-17eb748dda13",
+      "node_label": "Điều 1",
+      "chunk_id": "917e580b-b058-5397-a4d8-17eb748dda13",
+      "evidence_start": 2017,
+      "evidence_end": 2237,
+      "evidence_text": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành các quy định của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một",
+      "evidence_sha256": "2b6a7f9e6ca167ceee5259d0b9f39ebe86e4ebd69bbf17b7fbc19a3f58c53c31"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "afc17c98-41b3-5186-b57e-589b48956e73",
+      "node_label": "Điều 2",
+      "chunk_id": "afc17c98-41b3-5186-b57e-589b48956e73",
+      "evidence_start": 2552,
+      "evidence_end": 2772,
+      "evidence_text": "Điều 2. Đối tượng áp dụng\nTổ chức, cá nhân thực hiện thủ tục đăng ký, thủ tục khiếu nại, giải quyết khiếu nại các trong hoạt động xác lập quyền sở hữu công nghiệp, bảo đảm thông tin sở hữu công nghiệp và tổ chức, cá nhân",
+      "evidence_sha256": "fb8d0f15ae6c4e0b8249930a7d7c4607136ae0f93486d9c59b7f32c030c63e98"
+    },
+    {
+      "vbpl_id": "164373",
+      "so_ky_hieu": "23/2023/TT-BKHCN",
+      "node_id": "de156838-47ba-524c-857d-2c70bb09eff7",
+      "node_label": "Điều 7",
+      "chunk_id": "de156838-47ba-524c-857d-2c70bb09eff7",
+      "evidence_start": 10709,
+      "evidence_end": 10929,
+      "evidence_text": "Điều 7. Phí, lệ phí sở hữu công nghiệp\n1. Người nộp đơn và người sử dụng dịch vụ sở hữu công nghiệp phải nộp phí, lệ phí theo quy định của Bộ Tài chính và phí dịch vụ khác theo quy định.\n2. Việc thu phí, lệ phí được thực",
+      "evidence_sha256": "1c6dc63bff9a63407b4aee348d6ee895db110c627dc01269753d103373aa6ad5"
+    }
+  ],
+  "source_topic_name": "Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp — Chương I · Điều 1",
+  "topic_keywords": [
+    "Phí, lệ phí sở hữu công nghiệp",
+    "Thông tư số 23/2023/TT-BKHCN Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp — Chương I · Điều 1"
+  ]
+}

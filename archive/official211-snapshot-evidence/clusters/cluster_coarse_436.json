@@ -1,0 +1,100 @@
+{
+  "cluster_id": "cluster_coarse_436",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_47",
+  "topic_name": "Cơ quan và dữ liệu",
+  "naming_reason": "Hai thực thể/chủ đề thành viên: cơ quan; dữ liệu. Văn bản nguồn: 53/2022/NĐ-CP; 05/2010/TT-BNV.",
+  "primary_zone": "3. Công nghệ / giao dịch điện tử / dữ liệu",
+  "related_zones": [],
+  "member_count": 3,
+  "member_articles": [
+    {
+      "node_id": "b7a60a16-b27e-58b8-9515-ddbf5fc6787b",
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "label": "Điều 23",
+      "span_start_char": 48372,
+      "span_end_char": 50166
+    },
+    {
+      "node_id": "2451fe0c-6316-540a-a489-3c923af0adf8",
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "label": "Điều 10",
+      "span_start_char": 11131,
+      "span_end_char": 12494
+    },
+    {
+      "node_id": "06c55033-6c4e-57b1-b256-2709a9c550e2",
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "label": "Điều 4",
+      "span_start_char": 4024,
+      "span_end_char": 5388
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "076555e9-061a-51bb-912d-e02088c9fb3b",
+      "canonical_name": "dữ liệu",
+      "entity_type": "object",
+      "count_in_cluster": 3
+    },
+    {
+      "entity_id": "bc944702-a0af-5073-94b9-d5e2ece9645a",
+      "canonical_name": "05 năm kể từ ngày chứng thư số hết hiệu lực",
+      "entity_type": "deadline",
+      "count_in_cluster": 1
+    },
+    {
+      "entity_id": "19f5921e-fc80-5807-8291-dc91f7a7a67d",
+      "canonical_name": "có trách nhiệm trong việc đăng ký, cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký",
+      "entity_type": "obligation",
+      "count_in_cluster": 1
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "25436",
+      "so_ky_hieu": "05/2010/TT-BNV",
+      "node_id": "2451fe0c-6316-540a-a489-3c923af0adf8",
+      "node_label": "Điều 10",
+      "chunk_id": "519940c3-b52e-55bc-8d38-63441018167d",
+      "evidence_start": 11698,
+      "evidence_end": 11741,
+      "evidence_text": "05 năm kể từ ngày chứng thư số hết hiệu lực",
+      "evidence_sha256": "21886583602aa54f57ccaeffa83f0ba036c0a657105878016e8f33aa96956ee1"
+    },
+    {
+      "vbpl_id": "14363",
+      "so_ky_hieu": "71/2007/NĐ-CP",
+      "node_id": "06c55033-6c4e-57b1-b256-2709a9c550e2",
+      "node_label": "Điều 4",
+      "chunk_id": "f82796ac-24c1-5390-b2cb-f6d2b978c884",
+      "evidence_start": 5146,
+      "evidence_end": 5199,
+      "evidence_text": "xử lý vi phạm pháp luật trong lĩnh vực công nghiệp cô",
+      "evidence_sha256": "db9eb59566b8e0463771ab2ad619105fd74f37255b287062defa7ef8d78ccbf2"
+    },
+    {
+      "vbpl_id": "180306",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "node_id": "b7a60a16-b27e-58b8-9515-ddbf5fc6787b",
+      "node_label": "Điều 23",
+      "chunk_id": "ec42b119-6754-57b0-a67c-1ade429b4053",
+      "evidence_start": 49656,
+      "evidence_end": 49663,
+      "evidence_text": "dữ liệu",
+      "evidence_sha256": "e12380c75c0e42f5a22e6598befd43172e916b47ddd56770c35c0903cea68cdf"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: dữ liệu, phần mềm và giao dịch điện tử",
+  "source_topic_name": "cơ quan · dữ liệu",
+  "topic_keywords": [
+    "Cơ quan và dữ liệu",
+    "cơ quan · dữ liệu",
+    "dữ liệu",
+    "05 năm kể từ ngày chứng thư số hết hiệu lực",
+    "có trách nhiệm trong việc đăng ký, cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký"
+  ]
+}

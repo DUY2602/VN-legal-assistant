@@ -1,0 +1,161 @@
+{
+  "cluster_id": "cluster_coarse_128",
+  "level": "compartment",
+  "parent_cluster_id": "parent_shelf_10",
+  "topic_name": "Người bảo vệ quyền lợi trong vụ việc khiếu nại, điều tra",
+  "naming_reason": "Rút từ tiêu đề điều khoản thành viên: Người bảo vệ quyền và lợi ích hợp pháp của bên khiếu nại, bên bị khiếu nại, bên bị điều tra, người có quyền lợi, nghĩa vụ liên quan; văn bản nguồn: 23/2018/QH14. Tên hiển thị được hoàn thiện từ tiêu đề điều khoản và dẫn chiếu thành viên; không đổi thành viên cụm hoặc chứng cứ.",
+  "primary_zone": "2. Hợp đồng / dân sự / thương mại / tranh chấp",
+  "related_zones": [],
+  "member_count": 8,
+  "member_articles": [
+    {
+      "node_id": "43804bd5-c4e6-58b1-beb2-07907d52bbd6",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 66",
+      "span_start_char": 54982,
+      "span_end_char": 55324
+    },
+    {
+      "node_id": "fd769d17-0559-513d-ab75-76b0b7086acf",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 67",
+      "span_start_char": 55324,
+      "span_end_char": 58007
+    },
+    {
+      "node_id": "a4cf1d93-a5b0-552e-a24c-e8b0d921c26a",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 68",
+      "span_start_char": 58007,
+      "span_end_char": 60934
+    },
+    {
+      "node_id": "389cf562-579e-5173-a64e-8d50e222af27",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 70",
+      "span_start_char": 63188,
+      "span_end_char": 65962
+    },
+    {
+      "node_id": "9bf7be1e-ac7f-57a1-92ee-8a53a9e153c1",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 71",
+      "span_start_char": 65962,
+      "span_end_char": 68026
+    },
+    {
+      "node_id": "6d15b08f-d8f0-5e90-868b-9a6fb24a0f54",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 72",
+      "span_start_char": 68026,
+      "span_end_char": 69396
+    },
+    {
+      "node_id": "c0029ef7-dfa7-5a0c-afb7-013e2370b6fb",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 74",
+      "span_start_char": 69633,
+      "span_end_char": 70308
+    },
+    {
+      "node_id": "7e9eb2ad-c857-5e5b-bf53-c9b450d7c029",
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "label": "Điều 99",
+      "span_start_char": 87502,
+      "span_end_char": 88165
+    }
+  ],
+  "key_entities": [
+    {
+      "entity_id": "2f371a72-3658-5a29-82a2-b6a45b23d46d",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan",
+      "entity_type": "right",
+      "count_in_cluster": 9
+    },
+    {
+      "entity_id": "3bc09f43-e5ab-5257-9a14-6562cf9f6f9f",
+      "canonical_name": "không được sử dụng tài liệu đã ghi chép, sao chụp trong hồ sơ vụ việc cạnh tranh",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "ba8aa92a-64b2-5e73-b183-6fd1c21d17d3",
+      "canonical_name": "Không được tiết lộ bí mật điều tra mà mình biết trong quá trình tham gia tố tụng",
+      "entity_type": "permitted_or_prohibited_act",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "a4946ebd-09e5-519e-a9b4-0ec6f3ecf1ed",
+      "canonical_name": "trong trường hợp Thủ trưởng Cơ quan điều tra vụ việc cạnh tranh, Hội đồng xử lý vụ việc hạn",
+      "entity_type": "condition",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "2102f7fc-a88d-5cf0-84df-7074178f0516",
+      "canonical_name": "có quyền lợi, nghĩa vụ liên quan hoặc là người thân thích của bên khiếu nại, bên bị",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    },
+    {
+      "entity_id": "e58a59b7-d37e-54e3-ae4d-8937587dda8a",
+      "canonical_name": "có quyền và nghĩa vụ sau đây",
+      "entity_type": "right",
+      "count_in_cluster": 2
+    }
+  ],
+  "summary_points": [
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "fd769d17-0559-513d-ab75-76b0b7086acf",
+      "node_label": "Điều 67",
+      "chunk_id": "83d86f64-87ef-52c3-ba30-3356aab7f02a",
+      "evidence_start": 55460,
+      "evidence_end": 55480,
+      "evidence_text": "quy định tại Điều 77",
+      "evidence_sha256": "a7aa20286775973aff90fe83eca07bccd767300fee234ec3f493f78c5409cf32"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "a4cf1d93-a5b0-552e-a24c-e8b0d921c26a",
+      "node_label": "Điều 68",
+      "chunk_id": "dbb52b07-78a3-55b7-a1b7-951f0ac64f14",
+      "evidence_start": 60344,
+      "evidence_end": 60425,
+      "evidence_text": "không được mua chuộc, cưỡng ép hoặc xúi giục người khác khai báo gian dối, cung c",
+      "evidence_sha256": "9350ff573e7c4ac775b314b04479ccba152b786b5c5372fd514a789b4af2f9d7"
+    },
+    {
+      "vbpl_id": "133401",
+      "so_ky_hieu": "23/2018/QH14",
+      "node_id": "6d15b08f-d8f0-5e90-868b-9a6fb24a0f54",
+      "node_label": "Điều 72",
+      "chunk_id": "e8ab0874-9245-5379-ae4f-4bb24135979d",
+      "evidence_start": 69296,
+      "evidence_end": 69383,
+      "evidence_text": "có nghĩa vụ thì có các quyền và nghĩa vụ theo quy định tại khoản 3 và khoản 4 Điều 67 c",
+      "evidence_sha256": "bb5c3790aef4494004de3043378946fbdf7e690986f82e4b1f8f2ab3a46797ac"
+    }
+  ],
+  "parent_shelf_name": "Kệ vượt ngưỡng: quyền tác giả, nhãn hiệu và sáng chế",
+  "source_topic_name": "khiếu nại · có quyền lợi, nghĩa vụ liên quan",
+  "topic_keywords": [
+    "Người bảo vệ quyền lợi trong vụ việc khiếu nại, điều tra",
+    "khiếu nại · có quyền lợi, nghĩa vụ liên quan",
+    "có quyền lợi, nghĩa vụ liên quan",
+    "không được sử dụng tài liệu đã ghi chép, sao chụp trong hồ sơ vụ việc cạnh tranh",
+    "Không được tiết lộ bí mật điều tra mà mình biết trong quá trình tham gia tố tụng",
+    "trong trường hợp Thủ trưởng Cơ quan điều tra vụ việc cạnh tranh, Hội đồng xử lý vụ việc hạn",
+    "có quyền lợi, nghĩa vụ liên quan hoặc là người thân thích của bên khiếu nại, bên bị",
+    "có quyền và nghĩa vụ sau đây"
+  ]
+}
