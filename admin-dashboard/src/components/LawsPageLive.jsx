@@ -573,6 +573,7 @@ export default function LawsPageLive({
       <DocumentFormModal
         open={modalOpen}
         initialDoc={editingDoc}
+        agencyOptions={Array.from(new Set(items.map((it) => String(it.agency || '').trim()).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'vi'))}
         onClose={() => {
           setModalOpen(false);
           setEditingDoc(null);

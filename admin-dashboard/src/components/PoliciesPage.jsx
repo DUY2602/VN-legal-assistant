@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { Plus, Search, Eye, History, Pencil, Trash2, ChevronLeft, ChevronRight, ChevronDown, X } from 'lucide-react';
 import Modal from './Modal';
 import GlassDropdown from './GlassDropdown';
 import {
@@ -59,6 +59,7 @@ export default function PoliciesPage({
 
   const [modalMode, setModalMode] = useState(null);
   const [detailTab, setDetailTab] = useState('view');
+  const [editMetaOpen, setEditMetaOpen] = useState(false);
   const [selected, setSelected] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
   const [detailLoading, setDetailLoading] = useState(false);
@@ -81,7 +82,8 @@ export default function PoliciesPage({
   );
 
   useEffect(() => {
-    if (modalMode !== 'view' || !selected || confirmRestoreVer) return;
+    if (!modalMode || confirmRestoreVer) return;
+    if (modalMode === 'view' && !selected) return;
     const onKeyDown = (e) => {
       if (e.key === 'Escape') closeModal();
     };
@@ -107,7 +109,18 @@ export default function PoliciesPage({
   }, [confirmRestoreVer]);
 
   const categories = useMemo(
-    () => Array.from(new Set(policies.map((p) => p.category))),
+    () =>
+      Array.from(new Set(policies.map((p) => String(p.category || '').trim()).filter(Boolean))).sort((a, b) =>
+        a.localeCompare(b, 'vi')
+      ),
+    [policies]
+  );
+
+  const jurisdictions = useMemo(
+    () =>
+      Array.from(new Set(policies.map((p) => String(p.jurisdiction || '').trim()).filter(Boolean))).sort((a, b) =>
+        a.localeCompare(b, 'vi')
+      ),
     [policies]
   );
 
@@ -529,154 +542,195 @@ export default function PoliciesPage({
           </div>
       </div>
 
-      {/* Add / Edit Modal */}
-      <Modal
-        open={modalMode === 'add' || modalMode === 'edit'}
-        title={modalMode === 'add' ? 'Thêm chính sách nội bộ' : 'Chỉnh sửa chính sách'}
-        onClose={closeModal}
-      >
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Mã chính sách *
-              </label>
-              <input
-                type="text"
-                required
-                value={form.code}
-                onChange={(e) => setForm({ ...form, code: e.target.value })}
-                placeholder="VD: POL-11"
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Phiên bản
-              </label>
-              <input
-                type="text"
-                value={form.version}
-                onChange={(e) => setForm({ ...form, version: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="mb-1 block text-xs font-semibold text-slate-700">
-              Tên chính sách *
-            </label>
-            <textarea
-              required
-              rows={2}
-              value={form.title}
-              onChange={(e) => setForm({ ...form, title: e.target.value })}
-              className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-            />
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Danh mục
-              </label>
-              <input
-                type="text"
-                value={form.category}
-                onChange={(e) => setForm({ ...form, category: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Phạm vi áp dụng
-              </label>
-              <input
-                type="text"
-                value={form.jurisdiction}
-                onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-              />
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Ngày hiệu lực
-              </label>
-              <input
-                type="date"
-                value={form.effectiveDate}
-                onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Trạng thái
-              </label>
-              <select
-                value={form.status}
-                onChange={(e) => setForm({ ...form, status: e.target.value })}
-                className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-slate-600 focus:outline-none"
+      {/* Add / Edit Modal — Light Liquid Glass + Aurora */}
+      {(modalMode === 'add' || modalMode === 'edit') && createPortal(
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm sm:p-6"
+          onClick={closeModal}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={modalMode === 'add' ? 'Thêm chính sách nội bộ' : 'Chỉnh sửa chính sách'}
+            onClick={(e) => e.stopPropagation()}
+            className="animate-modal-pop flex max-h-[90vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-white/90 bg-white/88 text-slate-900 shadow-2xl ring-1 ring-slate-200/70 backdrop-blur-xl"
+          >
+            <div
+              style={{ backgroundImage: HEADER_AURORA_BG }}
+              className="flex shrink-0 items-center justify-between border-b border-slate-200/80 px-6 py-4"
+            >
+              <h3 className="text-base font-bold tracking-tight text-slate-900">
+                {modalMode === 'add' ? 'Thêm chính sách nội bộ' : 'Chỉnh sửa chính sách'}
+              </h3>
+              <button
+                type="button"
+                onClick={closeModal}
+                className="rounded-lg p-1.5 text-slate-500 hover:bg-white/75 hover:text-slate-900"
+                aria-label="Đóng"
               >
-                <option value="Approved">Approved</option>
-                <option value="Pending Review">Pending Review</option>
-                <option value="Draft">Draft</option>
-              </select>
-            </div>
-          </div>
-
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700">
-                Nội dung chính sách (văn bản thuần)
-              </label>
-              {modalMode === 'edit' && detailLoading ? (
-                <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-6 text-center text-xs text-slate-500">
-                  Đang tải nội dung đầy đủ...
-                </div>
-              ) : modalMode === 'edit' && detailError ? (
-                <div className="flex items-center justify-between gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
-                  <span>{detailError}</span>
-                  <button
-                    type="button"
-                    onClick={() => selected && loadPolicyDetail(selected, true)}
-                    className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
-                  >
-                    Thử lại
-                  </button>
-                </div>
-              ) : (
-                <textarea
-                  rows={8}
-                  value={form.content_text ?? ''}
-                  onChange={(e) => setForm({ ...form, content_text: e.target.value })}
-                  placeholder="Nhập nội dung chính sách..."
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs leading-relaxed text-slate-800 focus:border-slate-600 focus:outline-none"
-                />
-              )}
+                <X className="h-4 w-4" />
+              </button>
             </div>
 
-          <div className="flex justify-end gap-2 border-t border-slate-100 pt-4">
-            <button
-              type="button"
-              onClick={closeModal}
-              className="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
-            >
-              Hủy
-            </button>
-            <button
-              type="submit"
-              disabled={modalMode === 'edit' && (detailLoading || !detailLoaded)}
-              className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              {modalMode === 'add' ? 'Thêm mới' : 'Lưu thay đổi'}
-            </button>
+            <form onSubmit={handleSubmit} className="flex min-h-0 flex-1 flex-col overflow-hidden">
+              <div className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain px-6 py-4">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Mã chính sách *
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      value={form.code}
+                      onChange={(e) => setForm({ ...form, code: e.target.value })}
+                      placeholder="VD: POL-11"
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Phiên bản
+                    </label>
+                    <input
+                      type="text"
+                      value={form.version}
+                      onChange={(e) => setForm({ ...form, version: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-700">
+                    Tên chính sách *
+                  </label>
+                  <textarea
+                    required
+                    rows={2}
+                    value={form.title}
+                    onChange={(e) => setForm({ ...form, title: e.target.value })}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                  />
+                </div>
+
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Danh mục
+                    </label>
+                    <select
+                      value={form.category ?? ''}
+                      onChange={(e) => setForm({ ...form, category: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    >
+                      {form.category && !categories.includes(form.category) && (
+                        <option value={form.category}>{form.category}</option>
+                      )}
+                      {categories.map((cat) => (
+                        <option key={cat} value={cat}>{cat}</option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Phạm vi áp dụng
+                    </label>
+                    <select
+                      value={form.jurisdiction ?? ''}
+                      onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    >
+                      {form.jurisdiction && !jurisdictions.includes(form.jurisdiction) && (
+                        <option value={form.jurisdiction}>{form.jurisdiction}</option>
+                      )}
+                      {jurisdictions.map((jur) => (
+                        <option key={jur} value={jur}>{jur}</option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Ngày hiệu lực
+                    </label>
+                    <input
+                      type="date"
+                      value={form.effectiveDate}
+                      onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-700">
+                      Trạng thái
+                    </label>
+                    <select
+                      value={form.status}
+                      onChange={(e) => setForm({ ...form, status: e.target.value })}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    >
+                      <option value="Approved">Approved</option>
+                      <option value="Pending Review">Pending Review</option>
+                      <option value="Draft">Draft</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-700">
+                    Nội dung chính sách (văn bản thuần)
+                  </label>
+                  {modalMode === 'edit' && detailLoading ? (
+                    <div className="rounded-xl border border-slate-300 bg-white px-3 py-6 text-center text-xs text-slate-500">
+                      Đang tải nội dung đầy đủ...
+                    </div>
+                  ) : modalMode === 'edit' && detailError ? (
+                    <div className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3 py-3 text-xs text-rose-700">
+                      <span>{detailError}</span>
+                      <button
+                        type="button"
+                        onClick={() => selected && loadPolicyDetail(selected, true)}
+                        className="shrink-0 rounded border border-rose-300 bg-white px-2 py-1 font-medium text-rose-700 hover:bg-rose-50"
+                      >
+                        Thử lại
+                      </button>
+                    </div>
+                  ) : (
+                    <textarea
+                      rows={8}
+                      value={form.content_text ?? ''}
+                      onChange={(e) => setForm({ ...form, content_text: e.target.value })}
+                      placeholder="Nhập nội dung chính sách..."
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 font-mono text-xs leading-relaxed text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                    />
+                  )}
+                </div>
+              </div>
+
+              <div className="flex shrink-0 justify-end gap-2 border-t border-slate-200/70 bg-white/80 px-6 py-3.5 backdrop-blur-sm">
+                <button
+                  type="button"
+                  onClick={closeModal}
+                  className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+                >
+                  Hủy
+                </button>
+                <button
+                  type="submit"
+                  disabled={modalMode === 'edit' && (detailLoading || !detailLoaded)}
+                  className="rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {modalMode === 'add' ? 'Thêm chính sách' : 'Lưu thay đổi'}
+                </button>
+              </div>
+            </form>
           </div>
-        </form>
-      </Modal>
+        </div>,
+        document.body
+      )}
 
       {/* View Detail Modal — Light Liquid Glass + Aurora (synced with DocumentViewerModal) */}
       {modalMode === 'view' && selected && createPortal(
@@ -793,6 +847,7 @@ export default function PoliciesPage({
                             content_text: selected.contentText ?? selected.content_text ?? selected.content ?? '',
                           });
                           setDetailTab('edit');
+                          setEditMetaOpen(false);
                           setShowHistory(false);
                           loadPolicyDetail(selected, true);
                         }}
@@ -822,65 +877,94 @@ export default function PoliciesPage({
 
             {detailTab === 'edit' && !readOnly && (
               <form onSubmit={handleSubmit} className="animate-tab-swap flex min-h-0 flex-1 flex-col gap-3 overflow-hidden">
-                <div className="grid shrink-0 grid-cols-1 gap-2.5 sm:grid-cols-4">
-                  <div className="sm:col-span-3">
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Tên chính sách *</label>
-                    <input
-                      type="text"
-                      required
-                      value={form.title}
-                      onChange={(e) => setForm({ ...form, title: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                <div className="shrink-0 rounded-xl border border-slate-200/80 bg-white/75">
+                  <button
+                    type="button"
+                    onClick={() => setEditMetaOpen((prev) => !prev)}
+                    aria-expanded={editMetaOpen}
+                    className="flex w-full items-center justify-between px-3.5 py-2 text-left text-xs font-semibold text-slate-700 hover:!scale-100 hover:text-slate-950"
+                  >
+                    <span>Thông tin metadata · Chỉnh sửa khi cần</span>
+                    <ChevronDown
+                      className={`h-4 w-4 text-slate-500 transition-transform duration-200 motion-reduce:transition-none ${
+                        editMetaOpen ? 'rotate-180' : ''
+                      }`}
                     />
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Phiên bản</label>
-                    <input
-                      type="text"
-                      value={form.version}
-                      onChange={(e) => setForm({ ...form, version: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    />
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Danh mục</label>
-                    <input
-                      type="text"
-                      value={form.category ?? ''}
-                      onChange={(e) => setForm({ ...form, category: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    />
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Trạng thái</label>
-                    <select
-                      value={form.status ?? 'Approved'}
-                      onChange={(e) => setForm({ ...form, status: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    >
-                      <option value="Approved">Approved</option>
-                      <option value="Pending Review">Pending Review</option>
-                      <option value="Draft">Draft</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Ngày hiệu lực</label>
-                    <input
-                      type="text"
-                      value={form.effectiveDate ?? ''}
-                      onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    />
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-xs font-semibold text-slate-700">Phạm vi áp dụng</label>
-                    <input
-                      type="text"
-                      value={form.jurisdiction ?? ''}
-                      onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-                    />
-                  </div>
+                  </button>
+                  {editMetaOpen && (
+                    <div className="grid grid-cols-1 gap-2.5 border-t border-slate-200/70 px-3.5 py-3 sm:grid-cols-4">
+                      <div className="sm:col-span-3">
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Tên chính sách *</label>
+                        <input
+                          type="text"
+                          required
+                          value={form.title}
+                          onChange={(e) => setForm({ ...form, title: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Phiên bản</label>
+                        <input
+                          type="text"
+                          value={form.version}
+                          onChange={(e) => setForm({ ...form, version: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Danh mục</label>
+                        <select
+                          value={form.category ?? ''}
+                          onChange={(e) => setForm({ ...form, category: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        >
+                          {form.category && !categories.includes(form.category) && (
+                            <option value={form.category}>{form.category}</option>
+                          )}
+                          {categories.map((cat) => (
+                            <option key={cat} value={cat}>{cat}</option>
+                          ))}
+                        </select>
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Trạng thái</label>
+                        <select
+                          value={form.status ?? 'Approved'}
+                          onChange={(e) => setForm({ ...form, status: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        >
+                          <option value="Approved">Approved</option>
+                          <option value="Pending Review">Pending Review</option>
+                          <option value="Draft">Draft</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Ngày hiệu lực</label>
+                        <input
+                          type="text"
+                          value={form.effectiveDate ?? ''}
+                          onChange={(e) => setForm({ ...form, effectiveDate: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 tabular-nums hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-xs font-semibold text-slate-700">Phạm vi áp dụng</label>
+                        <select
+                          value={form.jurisdiction ?? ''}
+                          onChange={(e) => setForm({ ...form, jurisdiction: e.target.value })}
+                          className="w-full rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs text-slate-900 hover:border-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        >
+                          {form.jurisdiction && !jurisdictions.includes(form.jurisdiction) && (
+                            <option value={form.jurisdiction}>{form.jurisdiction}</option>
+                          )}
+                          {jurisdictions.map((jur) => (
+                            <option key={jur} value={jur}>{jur}</option>
+                          ))}
+                        </select>
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 {detailLoading ? (
